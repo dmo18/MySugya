@@ -1,0 +1,1001 @@
+{
+ "reviewId": "mc1-78b-d1",
+ "daf": "78b",
+ "pageReading": "Lines 1-8: the question left open at the foot of 78a (going out in a sandal of cork) is answered by testimony. Rabbi Yitzchak bar Nachmani saw Rabbi Yehoshua ben Levi go out in cork on Yom Kippur, who said a public fast is no different; Rabba bar bar Chana saw Rabbi Elazar of Nineveh do so on a public fast, who said Yom Kippur is no different. Lines 8-10: Rav Yehuda, Abaye, Rava and Rabba bar Rav Huna each went out in other materials or a wrapped scarf. Lines 10-13: Rami bar Chama objects from the amputee's wooden leg (Rabbi Meir permits, Rabbi Yosei forbids, both forbid on Yom Kippur). Lines 13-14: Abaye: there it has rags, and the reason is comfort. Lines 14-20: Rava refutes Abaye three ways. Lines 20-23: Rava: all agree it is a shoe; on Shabbat they dispute a decree lest it slip off and he carry it four cubits. Lines 24-31: a baraita permits children everything except shoes; shoes cannot be assumed put on yesterday, as Shmuel says about sleeping in shoes. Lines 31-37: objection, the others are permitted outright; rather, the Sages decreed on what is not for growth and not on what is; Abaye's mother on hot water and oil, egg in kutach, breaking vessels; Rabba bought cracked pots. Lines 37-41: the Mishnah on king and bride is Rabbi Chananya ben Teradyon in the name of Rabbi Eliezer, against an anonymous tanna, also on the new mother's shoes. Lines 41-44: reasons for king and bride; Rav asks Rabbi Chiyya how long she is a bride, who answers from a baraita, thirty days. Line 44: new mother because of cold. Lines 44-45: Shmuel permits shoes for danger of a scorpion. Lines 45-46: the Mishnah's large date; Rav Pappa's question begins and is cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 wrong line's English",
+   "quote": "cracked earthenware vessels, at a cheap price.",
+   "problem": "This is the English of Rashi 32 (cracked vessels). Rashi 1 explains cork as a kind of reed and 'public fast' as one decreed over rain.",
+   "fix": "'Cork' - a type of reed called 'poyi.' 'on a public fast' - decreed on account of rains,",
+   "hebrew": {
+    "src": "r",
+    "lines": 1,
+    "quote": "שעם. מין גומא"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 wrong line's English",
+   "quote": "'Cork' - a type of reed called 'poyi.' 'on a public fast' - decreed on account of rains",
+   "problem": "This is the English of Rashi 1. Rashi 32 explains the cracked pottery bought cheaply.",
+   "fix": "cracked earthenware vessels, at a cheap price.",
+   "hebrew": {
+    "src": "r",
+    "lines": 32,
+    "quote": "כלים סדוקים של חרם בדמים קלים"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 reversed term",
+   "quote": "it is permitted to wear a sandal",
+   "problem": "Rashi quotes that wearing a sandal is forbidden on the fast; the English says permitted.",
+   "fix": "it is forbidden to wear a sandal",
+   "hebrew": {
+    "src": "r",
+    "lines": 2,
+    "quote": "אסור בנעילת הסנדל"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 wrong line's English",
+   "quote": "and his wine mixed and ready, and the father of the groom or",
+   "problem": "This is the English of Rashi 36. Rashi 5 gives Rabbi Yosei's reason: it is not a shoe, since it is not uniform for everyone.",
+   "fix": "it is not a shoe, since it is not uniform for everyone,",
+   "hebrew": {
+    "src": "r",
+    "lines": 5,
+    "quote": "לאו מנעל הוא הואיל ואינו שוה בכל"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 wrong line's English",
+   "quote": "it is not a shoe, since it is not uniform for everyone,",
+   "problem": "This is the English of Rashi 5. Rashi 36 describes the prepared wedding when the groom's father dies.",
+   "fix": "and his wine mixed and ready, and the father of the groom or",
+   "hebrew": {
+    "src": "r",
+    "lines": 36,
+    "quote": "טבוח ויינו מזוג ומת אביו של חתן"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 wording",
+   "quote": "on Shabbat, a peg-leg is called 'ashkatza' in the vernacular",
+   "problem": "Two glosses are run together: 'he goes out' means on Shabbat; separately, 'kav' is ashkatza in the vernacular. As written it reads as if the leg has that name on Shabbat.",
+   "fix": "'he goes out with his kav' - on Shabbat. 'Kav' - ['ashkatza' in the vernacular, a peg-leg]",
+   "hebrew": {
+    "src": "r",
+    "lines": 4,
+    "quote": "בשבת קב אשקצ\"א"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name",
+   "quote": "Abaye ben Levi",
+   "problem": "The sage seen in cork sandals is Rabbi Yehoshua ben Levi, not 'Abaye ben Levi'.",
+   "fix": "Rabbi Yehoshua ben Levi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "רבי יהושע בן לוי שיצא בסנדל של שעם"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name",
+   "quote": "Rav Yehuda, Rabbi Yehoshua, Rava, and Rabba bar Rav Huna",
+   "problem": "The one who went out in palm fiber sandals between Rav Yehuda and Rava is Abaye, not Rabbi Yehoshua.",
+   "fix": "Rav Yehuda, Abaye, Rava, and Rabba bar Rav Huna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "אביי נפיק בדהוצי"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].label",
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].argumentFlow[2].label",
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].quizSeeds[0].question",
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehoshua",
+   "problem": "The answer that the prosthesis is forbidden because of its rags and their comfort is Abaye's, and Rava's refutation is addressed to Abaye. Rabbi Yehoshua says nothing here.",
+   "fix": "Abaye (in every one of these fields)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "אמר אביי התם דאית ביה כתיתין ומשום תענוג"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "five cubits",
+   "problem": "The decree concerns carrying four cubits, not five.",
+   "fix": "four cubits",
+   "hebrew": {
+    "src": "g",
+    "lines": 23,
+    "quote": "ואתי לאתויי ד' אמות"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S1/S2 speaker label, P15 reasoning",
+   "quote": "Gemara",
+   "problem": "The objection is Rami bar Chama's and the reply Abaye's; the step's own text names speakers, so the label 'Gemara' contradicts the screen.",
+   "fix": "Rami bar Chama; Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "מתיב רמי בר חמא"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S1/S2 speaker label, P15 reasoning",
+   "quote": "Gemara",
+   "problem": "The whole refutation is spoken by Rava, as the step's text says; the label credits the Gemara.",
+   "fix": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "אמר ליה רבא"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S1/S2 speaker label, P15 reasoning",
+   "quote": "Gemara",
+   "problem": "This account is Rava's, as the label and text of the step say; the speaker field credits the Gemara.",
+   "fix": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "אלא אמר רבא"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker"
+   ],
+   "severity": "S3",
+   "rule": "P8/P4 loose speaker",
+   "quote": "Gemara",
+   "problem": "The step reports testimony by Rabbi Yitzchak bar Nachmani and the Gemara's list of practices; the label names only the Gemara.",
+   "fix": "Rabbi Yitzchak bar Nachmani; Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": 1,
+    "quote": "עמד רבי יצחק בר נחמני"
+   }
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason",
+   "quote": "the prohibition targets the dignity marker",
+   "problem": "Nothing on the page (Gemara or Rashi) makes dignity or social status the test. The page permits cork by reported practice, and the debate is whether an item is a shoe and whether comfort that is not from a shoe is forbidden.",
+   "fix": "Rebuild these fields on the page: sages wore cork, palm and grass sandals; Abaye explains the forbidden wooden leg by its comfort, and Rava answers that only a shoe is forbidden and the wooden leg is a shoe.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     17
+    ],
+    "quote": "ועוד כל תענוג דלאו מנעל הוא ביוה\"כ מי אסור"
+   }
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason",
+   "quote": "Since cork provides only minimal protection",
+   "problem": "The page never says cork is allowed or doubtful because it protects the foot only minimally. It reports that sages wore it.",
+   "fix": "May one go out in a cork sandal on Yom Kippur, and what do the sages' own practice and the wooden leg teach about what counts as a shoe?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "אני ראיתי את רבי יהושע בן לוי שיצא בסנדל של שעם"
+   }
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason, against Rava",
+   "quote": "because they do not provide the comfort of a real shoe",
+   "problem": "The page gives no such reason, and Rava rejects comfort as the test. Rashi says only that these sandals are not shoes.",
+   "fix": "Cork and similar sandals are permitted because they are not considered shoes (Rashi); Rava counts even a wooden leg as a shoe, so not everything that is not leather is allowed.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "כל תענוג דלאו מנעל הוא ביוה\"כ מי אסור"
+   }
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 derived ruling",
+   "quote": "and similar non-leather footwear, are permitted on Yom Kippur",
+   "problem": "The page reports particular sandals. The general rule for 'non-leather footwear' is the write-up's own, and Rava's explanation that a wooden leg is a shoe (so forbidden) goes against it. Rava's account of a dispute is also presented as a settled ruling.",
+   "fix": "Leave empty, or limit to the reports: Rabbi Yehoshua ben Levi went out in cork sandals on Yom Kippur and said a public fast is no different.",
+   "hebrew": {
+    "src": "g",
+    "lines": 21,
+    "quote": "לעולם דכ\"ע מנעל הוא"
+   }
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "Young children permitted to wear shoes on Yom Kippur",
+   "problem": "The baraita permits children everything except wearing shoes.",
+   "fix": "Young children are permitted all the Yom Kippur restrictions except wearing shoes",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "תינוקות מותרין בכולן חוץ מנעילת הסנדל"
+   }
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "Young children are permitted to wear shoes on Yom Kippur",
+   "problem": "Shoes are the one thing the baraita does not permit children. These fields state the opposite and contradict step 1.",
+   "fix": "Young children may wash, anoint, eat and drink on Yom Kippur, but not wear shoes. Why are shoes different?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "תינוקות מותרין בכולן חוץ מנעילת הסנדל"
+   }
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "Young children are permitted to wear shoes on Yom Kippur because, unlike bathing or oil",
+   "problem": "The ruling is reversed: shoes are excluded. The reason it cites (shoes cannot have been put on yesterday) was offered for forbidding them.",
+   "fix": "The baraita permits young children all of these except wearing shoes; the Gemara explains that the Sages decreed against what is not needed for a child's growth and not against what is.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "תינוקות מותרין בכולן חוץ מנעילת הסנדל"
+   }
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason",
+   "quote": "Children are exempt from the mitzvah, so they are exempt from the affliction",
+   "problem": "The Gemara never reasons from the child's exemption from mitzvot. Its reason is whether the act serves the child's growth; Rashi adds that adults are warned not to do forbidden things to minors.",
+   "fix": "State the page's reason: no decree on what a child needs to grow (hot water, oil); a decree on what is not needed for growth, such as shoes.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     34
+    ],
+    "quote": "הנך דלאו רביתייהו גזרו בהו רבנן הנך דרביתייהו הוא לא גזרו בהו רבנן"
+   }
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "Since the mishna permits children's shoes ab initio",
+   "problem": "The objection is that the baraita permits the other acts outright (Rashi: 'feed him and wash him'), so onlookers' belief that it was done yesterday cannot be the reason. It does not permit shoes.",
+   "fix": "Since the baraita says the other acts are permitted outright,",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "והא מותרין לכתחלה קתני"
+   }
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Since the mishna permits",
+   "problem": "The word 'permitted' being quoted is from the baraita of line 24, not a Mishnah.",
+   "fix": "Since the baraita permits",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "תנו רבנן תינוקות מותרין בכולן"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F25",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[1].question",
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "Footwear and care that support the child's development are allowed",
+   "problem": "Shoes are forbidden to children and fall among the acts not needed for growth. The question's 'permitting children's shoes ab initio' is wrong too.",
+   "fix": "Q: Why did the Gemara drop the 'done yesterday' answer, and what replaced it? A: The baraita permits the other acts outright; so the Sages decreed only on what is not needed for growth, such as shoes, and not on washing and oil.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "מותרין בכולן חוץ מנעילת הסנדל"
+   }
+  },
+  {
+   "id": "F26",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].answer",
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 rejected reason given as the reason",
+   "quote": "Shoes are treated differently because they signal same-day adult involvement",
+   "problem": "The onlooker explanation is objected to and replaced ('rather'): shoes are forbidden because they are not needed for growth. These fields give the replaced reason as the standing one.",
+   "fix": "Say this was the Gemara's first explanation, and that it was replaced by the growth distinction.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     33
+    ],
+    "quote": "והא מותרין לכתחלה קתני אלא הנך דלאו רביתייהו גזרו בהו רבנן"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F27",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Mishnah",
+   "problem": "'The Sages taught' opens a baraita, as the step's text itself says, followed by the Gemara's question; it is not a Mishnah.",
+   "fix": "Baraita; Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": 24,
+    "quote": "תנו רבנן תינוקות מותרין"
+   }
+  },
+  {
+   "id": "F28",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer / speaker",
+   "quote": "Mishnah",
+   "problem": "The question and answer are the Gemara's, citing Shmuel. No Mishnah speaks here.",
+   "fix": "Gemara, citing Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "דאמר שמואל האי מאן דבעי"
+   }
+  },
+  {
+   "id": "F29",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer / speaker",
+   "quote": "Mishnah",
+   "problem": "The objection and the growth distinction are the Gemara's, citing Abaye. No Mishnah speaks here.",
+   "fix": "Gemara, citing Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": 34,
+    "quote": "דאמר אביי אמרה לי אם"
+   }
+  },
+  {
+   "id": "F30",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "Shmuel further forbids shoes for anyone who fears a scorpion",
+   "problem": "Shmuel permits shoes where there is danger from a scorpion.",
+   "fix": "Shmuel permits shoes for anyone who fears a scorpion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "אמר שמואל אם מחמת סכנת עקרב מותר"
+   }
+  },
+  {
+   "id": "F31",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 undecided dispute decided",
+   "quote": "The halacha follows Rabbi Eliezer",
+   "problem": "The page only identifies the Mishnah with this view against another tanna. It never says the halacha follows it.",
+   "fix": "The Mishnah, identified with Rabbi Chananya ben Teradyon in the name of Rabbi Eliezer, permits a king and a bride to wash their faces and a new mother to wear shoes.",
+   "hebrew": {
+    "src": "g",
+    "lines": 38,
+    "quote": "מתני' מני ר' חנניא בן תרדיון היא"
+   }
+  },
+  {
+   "id": "F32",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "The Rambam's ruling is not on the page.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": 38,
+    "quote": "מתני' מני ר' חנניא בן תרדיון היא"
+   }
+  },
+  {
+   "id": "F33",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "a status Rav limits to her first thirty days",
+   "problem": "Rav asks how long she is a bride; Rabbi Chiyya answers thirty days from a baraita.",
+   "fix": "a status Rabbi Chiyya, answering Rav from a baraita, extends to her first thirty days",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "אמר ליה רב לר' חייא כלה עד כמה אמר ליה כדתניא"
+   }
+  },
+  {
+   "id": "F34",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Rav learns from a Mishnah",
+   "problem": "The source is a baraita (Rashi 33 says so too), and it is Rabbi Chiyya who cites it in answer to Rav.",
+   "fix": "Rabbi Chiyya answers Rav from a baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": 43,
+    "quote": "אמר ליה כדתניא אין מונעין תכשיטין"
+   }
+  },
+  {
+   "id": "F35",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong scope",
+   "quote": "a new mother may wear shoes for warmth or scorpion danger",
+   "problem": "The scorpion permission is Shmuel's separate rule for anyone (Rashi: any person), not a second reason for a new mother.",
+   "fix": "a new mother may wear shoes because of the cold, and anyone may where scorpions are a danger",
+   "hebrew": {
+    "src": "r",
+    "lines": 44,
+    "quote": "לעקרבים מותר כל אדם לנעול"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F36",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text"
+   ],
+   "severity": "S3",
+   "rule": "P5",
+   "quote": "Rabbi Eliezer's reasons",
+   "problem": "The reasons are supplied by the Gemara, not stated by Rabbi Eliezer.",
+   "fix": "The Gemara explains his view",
+   "hebrew": {
+    "src": "g",
+    "lines": 41,
+    "quote": "מ\"ט מלך משום דכתיב"
+   }
+  },
+  {
+   "id": "F37",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S3",
+   "rule": "wrong layer, secondary",
+   "quote": "The Mishnah's exceptions split into two different grounds",
+   "problem": "The scorpion case is counted among the Mishnah's exceptions, but on this page it is Shmuel's statement.",
+   "fix": "The exceptions on this page split into two different grounds",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "אמר שמואל אם מחמת סכנת עקרב מותר"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F38",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S3",
+   "rule": "P5",
+   "quote": "could make her ill in her weakened state after childbirth",
+   "problem": "The Gemara says only 'because of the cold'; the weakness and illness are explanatory additions.",
+   "fix": "because of the cold",
+   "hebrew": {
+    "src": "g",
+    "lines": 44,
+    "quote": "החיה תנעול את הסנדל משום צינה"
+   }
+  },
+  {
+   "id": "F39",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "What measure of food makes one exempt for eating on Yom Kippur",
+   "problem": "The large date is the measure for liability, as the answer says, not for exemption.",
+   "fix": "What measure of food makes one liable for eating on Yom Kippur",
+   "hebrew": {
+    "src": "g",
+    "lines": 45,
+    "quote": "האוכל ככותבת הגסה"
+   }
+  },
+  {
+   "id": "F40",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "problem": "Nothing on the page speaks of later practice.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": 45,
+    "quote": "האוכל ככותבת הגסה"
+   }
+  },
+  {
+   "id": "F41",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].learning.memoryAnchor",
+    "sugyot[3].learning.learnerQuestion",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason",
+   "quote": "The Gemara establishes that YK uses the larger kotevet because the prohibition targets the relief of affliction",
+   "problem": "This topic holds only the Mishnah's opening words and 'Rav Pappa asked'. No olive-bulk comparison and no satisfaction reason stand on this page.",
+   "fix": "Limit to the page: the Gemara turns to the Mishnah's large date measure and Rav Pappa begins a question about it, cut off at the end of the amud.",
+   "hebrew": {
+    "src": "g",
+    "lines": 45,
+    "quote": "האוכל ככותבת הגסה בעי רב פפא"
+   }
+  },
+  {
+   "id": "F42",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.hint"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "eating less than this does not incur a sin offering",
+   "problem": "No sin offering and no rule about eating less appear on the page.",
+   "fix": "What measure does the Mishnah give for eating on Yom Kippur, and who begins to ask about it?",
+   "hebrew": {
+    "src": "g",
+    "lines": 45,
+    "quote": "האוכל ככותבת הגסה"
+   }
+  },
+  {
+   "id": "F43",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].misconceptions[0].correction",
+    "sugyot[3].quizSeeds[0].answer"
+   ],
+   "severity": "S2",
+   "rule": "P1 content of the next amud",
+   "quote": "raising whether it includes the pit",
+   "problem": "The amud breaks off after 'Rav Pappa asked'. That the question is about the pit is shown only on 79a.",
+   "fix": "Rav Pappa begins a question about this measure; the amud ends before its content is stated.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "בעי רב פפא ככותבת"
+   }
+  },
+  {
+   "id": "F44",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].speaker"
+   ],
+   "severity": "S3",
+   "rule": "speaker of a mixed step",
+   "quote": "Mishnah",
+   "problem": "The step is typed as a question, and the asker is Rav Pappa; only the quoted opening words are the Mishnah's.",
+   "fix": "Mishnah (quoted); Rav Pappa",
+   "hebrew": {
+    "src": "g",
+    "lines": 45,
+    "quote": "בעי רב פפא"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F45",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].text",
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S3",
+   "rule": "P1/P16 placement",
+   "quote": "Rav Pappa",
+   "problem": "Saying the Gemara takes the question up 'in full' on the next page describes the next amud, and a cut-off question does not belong in a bottom line.",
+   "fix": "The amud ends as Rav Pappa's question begins.",
+   "hebrew": {
+    "src": "g",
+    "lines": 45,
+    "quote": "בעי רב פפא"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F46",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint",
+    "sugyot[1].display.hint",
+    "sugyot[3].display.hint"
+   ],
+   "severity": "S3",
+   "rule": "wording",
+   "quote": "Young children are permitted to wear shoes on Yom Kippur since the affliction obligations do not apply to them.",
+   "problem": "These hints are statements where the field is meant to be a question.",
+   "fix": "Reword as questions."
+  },
+  {
+   "id": "F47",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]",
+    "sugyot[1].prerequisiteKnowledge[0]",
+    "sugyot[3].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S3",
+   "rule": "wording",
+   "quote": "Background knowledge of cork sandal context",
+   "problem": "Empty background items that tell the learner nothing.",
+   "fix": "Name a real prerequisite or remove."
+  },
+  {
+   "id": "F48",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[0].item",
+    "sugyot[3].visualizableElements[0].item"
+   ],
+   "severity": "S3",
+   "rule": "wording",
+   "quote": "is it a real shoe? Permit",
+   "problem": "The text is cut off mid word.",
+   "fix": "Complete the text."
+  },
+  {
+   "id": "F49",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].topicTags",
+    "sugyot[1].topicTags",
+    "sugyot[3].topicTags"
+   ],
+   "severity": "S3",
+   "rule": "P4",
+   "quote": "cork sandal",
+   "problem": "Tags are display labels with spaces and capitals, not slugs.",
+   "fix": "cork-sandal, and so on"
+  },
+  {
+   "id": "F50",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-078b-l31].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 gloss contradicts Hebrew and Rashi",
+   "quote": "to wear shoes",
+   "problem": "The added words 'to wear shoes' are wrong: the baraita excludes shoes, and what is permitted outright is the other acts (Rashi 25 and 26: feed him and wash him).",
+   "fix": "But the baraita is teaching that they are permitted these acts ab initio.",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-078b-l31",
+    "quote": "וְהָא מוּתָּרִין\nלְכַתְּחִלָּה קָתָנֵי"
+   }
+  },
+  {
+   "id": "F51",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-078b-l31].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "the mishna",
+   "problem": "The text being quoted and explained is the baraita of line 24, not a mishna.",
+   "fix": "the baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": 24,
+    "quote": "תנו רבנן תינוקות מותרין"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F52",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-078b-l41].en"
+   ],
+   "severity": "S3",
+   "rule": "wording",
+   "quote": "perfumes",
+   "problem": "The word means ornaments or adornments; Rashi 42 speaks of adornment.",
+   "fix": "ornaments",
+   "hebrew": {
+    "src": "g",
+    "lines": 43,
+    "quote": "אין מונעין תכשיטין"
+   },
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 202,
+  "rashiLinesChecked": 45,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Whether the 'latter clause' about a receptacle for rags (line 18-19), called a baraita in the write-up and the shown English, is a Mishnah: the page does not say.",
+  "Rashi's vernacular words and his references to Taanit, Yevamot and Ketubot were not checked against those tractates.",
+  "Line ranges end on the line where the last segment begins (lines 21-23 and 32-36 are inside owned segments); treated as the P11 convention, not a finding."
+ ]
+}

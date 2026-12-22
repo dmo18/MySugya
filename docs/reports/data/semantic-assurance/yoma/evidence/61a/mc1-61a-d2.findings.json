@@ -1,0 +1,1476 @@
+{
+ "reviewId": "mc1-61a-d2",
+ "daf": "61a",
+ "pageReading": "L1: answer that the earlier source is not dealing with the incense. L1-6: Ulla, a goat slaughtered before the bull's blood is presented is nothing; objection from the Mishnah (it should say slaughter again); Ulla explains it of the Sanctuary presentations, and so R. Afes. L7-19: Mishnah lemma, baraita on Lev 16:33, R. Yehuda all equal in the scapegoat, R. Shimon bull's confession atones for priests. L19-32: baraita, each atonement is separate; restart after spilled blood or oil, first tanna versus R. Elazar and R. Shimon; after the altar's applications all agree the rest does not invalidate. L32-35: R. Yochanan, one verse, R. Meir one sin offering, R. Elazar and R. Shimon one purification. L35-43: Rabbi, R. Yaakov distinguished about the log; objection from a baraita; emended to 'taught me'. L43-45: why head applications are not indispensable; meal offering counter-case; answered by doubled wording. L45: R. Yochanan said, then catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicts the page",
+   "quote": "First, which Yom Kippur services are me'akev (essential) and which are required but not invalidating. Second, what happens if the HP serves while impure",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "ששחטו קודם מתן דמו של פר לא עשה ולא"
+   },
+   "problem": "The whole summary describes material that is not on 61a (essential services, impure HP, deputy HP, closing rams and Musaf). The page has the incense answer, Ulla's goat slaughtered too early, the baraitot on which atonements are separate and on restarting after spilled blood, and the leper's log of oil.",
+   "fix": "The amud closes the incense proof, brings Ulla on a goat slaughtered before the bull's blood, two baraitot on the atonements and on restarting after spilled blood (with R. Yochanan's explanation), and the parallel dispute on the leper's log of oil."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].display.title",
+    "sugyot[0].display.hint",
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].argumentFlow[0].label",
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicts the page",
+   "quote": "Which Yom Kippur services are essential (me'akev) and which are not",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "בקטורת לא קא מיירי"
+   },
+   "problem": "Line 1 only says that the earlier source is not dealing with the incense; no question about which services are indispensable is asked or answered.",
+   "fix": "The Gemara answers the incense proof: that source is not dealing with the incense."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicts the page",
+   "quote": "The Gemara categorizes service elements as either me'akev (blood services and confessions, whose omission voids atonement)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "בקטורת לא קא מיירי"
+   },
+   "problem": "The Gemara makes no such categorization on these words.",
+   "fix": "The Gemara answers that the case cited does not speak about the incense."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicts the page",
+   "quote": "The blood services and confessions are me'akev",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "בקטורת לא קא מיירי"
+   },
+   "problem": "This rule is not stated on the page.",
+   "fix": "The cited source does not deal with the incense, so it is no proof about it."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.type"
+   ],
+   "severity": "S2",
+   "rule": "P4",
+   "quote": "legal_principle",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "בקטורת לא קא מיירי"
+   },
+   "problem": "The line is an answer deflecting a proof, not a legal principle.",
+   "fix": "answer / deflection",
+   "doubt": true
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "the blood services and confessions are the load-bearing structure",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "בקטורת לא קא מיירי"
+   },
+   "problem": "These teach a me'akev hierarchy that the page does not state.",
+   "fix": "Rewrite around the incense answer."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicts the page",
+   "quote": "only the blood services and confessions are me'akev",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "בקטורת לא קא מיירי"
+   },
+   "problem": "The correction attributes to the Gemara a distinction it does not make here.",
+   "fix": "Rewrite around the incense answer."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicts the page",
+   "quote": "The blood services (bull and goat), the confessions, and the scapegoat dispatch are essential.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "בקטורת לא קא מיירי"
+   },
+   "problem": "Nothing on the line says this.",
+   "fix": "Replace with a question on the incense answer."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The blood services, confessions, and scapegoat are me'akev",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "בקטורת לא קא מיירי"
+   },
+   "problem": "A bottom line is filled in that the topic's line does not state.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[0].item",
+    "sugyot[0].visualizableElements[1].item",
+    "sugyot[0].topicTags",
+    "sugyot[0].prerequisiteKnowledge"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "essential services: blood, confessions, scapegoat",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "בקטורת לא קא מיירי"
+   },
+   "problem": "Visual elements, tags and prerequisites describe a subject the topic's line does not discuss.",
+   "fix": "Base them on the incense answer."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].display.title",
+    "sugyot[1].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicts the page",
+   "quote": "HP who performed service while impure: service is valid but he is punished",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "ששחטו קודם מתן דמו של פר לא עשה ולא"
+   },
+   "problem": "The topic is Ulla's ruling that a goat slaughtered before the bull's blood was presented is nothing, the objection from the Mishnah and the answer about the Sanctuary presentations. Impurity of the HP is never mentioned.",
+   "fix": "Ulla: a goat slaughtered before the bull's blood was presented is of no effect."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[0].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicts the page",
+   "quote": "If the HP served while impure, the service is valid but he is personally liable.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "ששחטו קודם מתן דמו של פר לא עשה ולא"
+   },
+   "problem": "The page says the opposite kind of thing: Ulla rules the early slaughter invalid, and nothing concerns impurity.",
+   "fix": "Ulla: a goat slaughtered before the bull's blood was presented is as nothing."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "אמר עולא שעיר"
+   },
+   "problem": "The ruling on these lines is Ulla's.",
+   "fix": "Ulla"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[1].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicts the page",
+   "quote": "Impurity does not retroactively void completed Temple service",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     5
+    ],
+    "quote": "יחזור וישחוט מבעי ליה"
+   },
+   "problem": "No such principle is on the page; the step's place holds the objection from the Mishnah and its answer.",
+   "fix": "Objection from the Mishnah, answered: it speaks of the presentations in the Sanctuary."
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicts the page",
+   "quote": "The HP's personal impurity does not undermine Israel's atonement",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "ששחטו קודם מתן דמו של פר לא עשה ולא"
+   },
+   "problem": "Impurity of the HP is not discussed; the page is about the order of goat and bull.",
+   "fix": "Rewrite around the order of the goat's slaughter and the bull's blood."
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "declaring the service void whenever the HP was technically pure",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "ששחטו קודם מתן דמו של פר לא עשה ולא"
+   },
+   "problem": "Pure is reversed for impure, and the subject is not on the page at all.",
+   "fix": "Rewrite around the order of the goat's slaughter and the bull's blood."
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicts the page",
+   "quote": "The Gemara rules that impurity does not retroactively invalidate a completed Temple service",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "ששחטו קודם מתן דמו של פר לא עשה ולא"
+   },
+   "problem": "The Gemara rules nothing about impurity here.",
+   "fix": "Ulla holds an early goat slaughter is of no effect; the Mishnah is explained as speaking of the Sanctuary presentations."
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicts the page",
+   "quote": "The Gemara rules the service is bedi'avad valid even if performed by an impure HP",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "ששחטו קודם מתן דמו של פר לא עשה ולא"
+   },
+   "problem": "No such ruling exists on the page.",
+   "fix": "Rewrite around Ulla's ruling."
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].answer",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicts the page",
+   "quote": "Yes, the services are valid after the fact (bedi'avad)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "ששחטו קודם מתן דמו של פר לא עשה ולא"
+   },
+   "problem": "The quiz tests a subject absent from the page and answers that the service is valid.",
+   "fix": "Ask whether a goat slaughtered before the bull's blood counts: per Ulla it does not."
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "P3",
+   "quote": "A HP who served while impure: the service is valid",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "ששחטו קודם מתן דמו של פר לא עשה ולא"
+   },
+   "problem": "Invented ruling; the topic's ruling is Ulla's invalidation of an early goat slaughter.",
+   "fix": "Ulla: a goat slaughtered before the bull's blood was presented is of no effect."
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[0].item",
+    "sugyot[1].visualizableElements[1].item",
+    "sugyot[1].topicTags",
+    "sugyot[1].prerequisiteKnowledge"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "service validity vs. personal liability of impure HP",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "ששחטו קודם מתן דמו של פר לא עשה ולא"
+   },
+   "problem": "Visual elements, tags and prerequisites concern impurity, which the topic does not discuss.",
+   "fix": "Base them on the order of the goat's slaughter and the bull's blood."
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].display.title",
+    "sugyot[2].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicts the page",
+   "quote": "The deputy HP (Mishneh) prepared to substitute if the main HP becomes unfit",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "מלמד שכולן כפרה"
+   },
+   "problem": "Lines 7 to 34 are the baraitot on which atonements are separate and on restarting after spilled blood; no deputy priest appears.",
+   "fix": "Which atonements are separate, and where to restart when the blood spills."
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "מלמד שכולן כפרה"
+   },
+   "problem": "A later ruling is added that is not on the page.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "מלמד שכולן כפרה"
+   },
+   "problem": "An added general rule that the page never states.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F25",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].argumentFlow[0].label",
+    "sugyot[2].finalRuling",
+    "sugyot[2].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "eight days",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "וכפר את מקדש הקודש"
+   },
+   "problem": "No deputy or preparation period is on these lines, and the number eight contradicts the seven days the page summary itself names.",
+   "fix": "Delete; line 7 opens the baraita on 'and he shall atone for the most sacred place'."
+  },
+  {
+   "id": "F26",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].argumentFlow[1].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicts the page",
+   "quote": "In case the primary HP becomes impure or dies",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "עם הקהל אלו ישראל"
+   },
+   "problem": "These lines expound priests, Israelites and Levites as equal in the scapegoat's atonement.",
+   "fix": "R. Yehuda: priests, Israelites and Levites are all atoned by the scapegoat for other sins."
+  },
+  {
+   "id": "F27",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].argumentFlow[2].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicts the page",
+   "quote": "Does the Mishneh substitute for all services",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "וכלה מכפר את הקודש"
+   },
+   "problem": "Line 19 opens a second baraita teaching that each atonement is separate.",
+   "fix": "A baraita: each of the atonements (Holy of Holies, Sanctuary, altar) is separate."
+  },
+  {
+   "id": "F28",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].argumentFlow[3].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicts the page",
+   "quote": "Some services are exclusive to the primary HP",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     28
+    ],
+    "quote": "רבי אלעזר ור' שמעון אומרים אינו מתחיל אלא ממקום שפסק"
+   },
+   "problem": "These lines are about restarting after the blood spills in the Sanctuary.",
+   "fix": "The first tanna restarts the set; R. Elazar and R. Shimon resume from where he stopped."
+  },
+  {
+   "id": "F29",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].argumentFlow[4].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicts the page",
+   "quote": "The Mishneh can substitute for all services if necessary.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "ושניהם מקרא אחד דרשו"
+   },
+   "problem": "These lines are R. Yochanan: both sides expound one verse.",
+   "fix": "R. Yochanan: both sides derive their view from one verse."
+  },
+  {
+   "id": "F30",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     7
+    ],
+    "quote": "ת\"ר וכפר את"
+   },
+   "problem": "The words on these lines are a baraita, not a Mishnah.",
+   "fix": "Baraita"
+  },
+  {
+   "id": "F31",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     19
+    ],
+    "quote": "בשאר עבירות ת\"ר וכלה מכפר"
+   },
+   "problem": "Line 19 is a baraita.",
+   "fix": "Baraita"
+  },
+  {
+   "id": "F32",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     28
+    ],
+    "quote": "רבי אלעזר ור' שמעון אומרים"
+   },
+   "problem": "The opinion stated at line 26 to 28 is the first tanna's and then R. Elazar and R. Shimon's, not R. Yehuda's.",
+   "fix": "Baraita; R. Elazar and R. Shimon"
+  },
+  {
+   "id": "F33",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Sages",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "אמר ר' יוחנן ושניהם"
+   },
+   "problem": "The speaker at line 32 is R. Yochanan.",
+   "fix": "R. Yochanan"
+  },
+  {
+   "id": "F34",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learnerQuestion",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicts the page",
+   "quote": "A tannaitic dispute arises over whether the blood services",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "רבי מאיר סבר חטאת אחת אמרתי לך"
+   },
+   "problem": "The dispute on the page is whether spilled blood forces a restart of the set or only resumption (one sin offering versus one purification), not who may serve.",
+   "fix": "R. Meir requires one sin offering, so he restarts; R. Elazar and R. Shimon require one purification, so he resumes."
+  },
+  {
+   "id": "F35",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicts the page",
+   "quote": "The Mishneh is a backup that protects the day",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "מלמד שכולן כפרה"
+   },
+   "problem": "No deputy priest appears anywhere in the topic.",
+   "fix": "Rewrite around the separate atonements and the restart dispute."
+  },
+  {
+   "id": "F36",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicts the page",
+   "quote": "A tannaitic dispute exists over whether the Mishneh can perform the blood services",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "מלמד שכולן כפרה"
+   },
+   "problem": "No such dispute is on the page.",
+   "fix": "Rewrite around the restart dispute."
+  },
+  {
+   "id": "F37",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[0].answer",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicts the page",
+   "quote": "a deputy was ready",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "מלמד שכולן כפרה"
+   },
+   "problem": "The quiz tests content absent from these lines.",
+   "fix": "Ask where the priest resumes if the blood spills."
+  },
+  {
+   "id": "F38",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].visualizableElements[0].item",
+    "sugyot[2].visualizableElements[1].item",
+    "sugyot[2].topicTags"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "R. Yehuda vs. Sages on Mishneh's scope",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "מלמד שכולן כפרה"
+   },
+   "problem": "Visuals and tags describe a deputy dispute that the topic does not contain.",
+   "fix": "Base them on the restart dispute."
+  },
+  {
+   "id": "F39",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].display.title",
+    "sugyot[3].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicts the page",
+   "quote": "The closing services of Yom Kippur: personal and communal offerings completing the day",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     36
+    ],
+    "quote": "לי חלק ר' יעקב בלוגין"
+   },
+   "problem": "Lines 35 to 45 are about the leper's log of oil: whether R. Elazar and R. Shimon also resume there, and why the head applications are not indispensable.",
+   "fix": "The leper's log of oil: does the restart dispute apply to it too?"
+  },
+  {
+   "id": "F40",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].text",
+    "sugyot[3].argumentFlow[0].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicts the page",
+   "quote": "HP offers his personal ram and the people's ram in golden garments.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     36
+    ],
+    "quote": "לי חלק ר' יעקב בלוגין"
+   },
+   "problem": "Line 35 is Rabbi's report of what R. Yaakov distinguished about the logs.",
+   "fix": "Rabbi: R. Yaakov distinguished for me regarding logs."
+  },
+  {
+   "id": "F41",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].text",
+    "sugyot[3].argumentFlow[1].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicts the page",
+   "quote": "He offers the additional Musaf offerings for Yom Kippur.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "והתניא נתן מקצת מתנות שבפנים ונשפך"
+   },
+   "problem": "Line 36 is the objection from a baraita about spilled oil.",
+   "fix": "Objection from a baraita: they dispute about the log too."
+  },
+  {
+   "id": "F42",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].text",
+    "sugyot[3].argumentFlow[2].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicts the page",
+   "quote": "With these offerings, the formal Yom Kippur service is complete.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "אימא לי שנה ר' יעקב בלוגין"
+   },
+   "problem": "Line 42 emends Rabbi's statement to 'R. Yaakov taught me about logs'.",
+   "fix": "Answer: say R. Yaakov taught me (the dispute) concerning logs."
+  },
+  {
+   "id": "F43",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[3].text",
+    "sugyot[3].argumentFlow[3].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicts the page",
+   "quote": "The closing ram offerings mirror the opening bull-and-goat structure.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     45
+    ],
+    "quote": "שאני התם דכתיב ומיתר והנותר"
+   },
+   "problem": "Line 45 distinguishes the leper's oil from the meal offering by the doubled wording.",
+   "fix": "It is different there, since it is written 'from the remainder' and 'what is left'."
+  },
+  {
+   "id": "F44",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     35
+    ],
+    "quote": "תניא אמר רבי"
+   },
+   "problem": "Line 35 is Rabbi in a baraita.",
+   "fix": "Rabbi (baraita)"
+  },
+  {
+   "id": "F45",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     36
+    ],
+    "quote": "ולא והתניא נתן"
+   },
+   "problem": "The Gemara raises an objection from a baraita here.",
+   "fix": "Gemara, citing a baraita"
+  },
+  {
+   "id": "F46",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "אימא לי שנה ר' יעקב"
+   },
+   "problem": "Line 42 is the Gemara's emendation.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F47",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     45
+    ],
+    "quote": "שאני התם דכתיב"
+   },
+   "problem": "Line 45 is the Gemara's answer.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F48",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].learning.memoryAnchor",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].learning.learnerQuestion"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicts the page",
+   "quote": "ends with the HP's personal ram and the nation's ram",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     36
+    ],
+    "quote": "לי חלק ר' יעקב בלוגין"
+   },
+   "problem": "No rams or closing offerings are on these lines.",
+   "fix": "Rewrite around the leper's log of oil."
+  },
+  {
+   "id": "F49",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicts the page",
+   "quote": "this return to gold marks the transition",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "מתנות הראש לא מעכבות"
+   },
+   "problem": "Nothing about garments is on these lines.",
+   "fix": "Rewrite around the leper's log of oil and the head applications."
+  },
+  {
+   "id": "F50",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].misconceptions[0].correction",
+    "sugyot[3].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicts the page",
+   "quote": "The HP changes back to golden garments for the closing animal offerings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     36
+    ],
+    "quote": "לי חלק ר' יעקב בלוגין"
+   },
+   "problem": "The topic has nothing about garments or closing offerings.",
+   "fix": "Rewrite around the leper's log."
+  },
+  {
+   "id": "F51",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].quizSeeds[0].answer",
+    "sugyot[3].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicts the page",
+   "quote": "The HP offers his personal ram and the people's ram in golden garments",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     36
+    ],
+    "quote": "לי חלק ר' יעקב בלוגין"
+   },
+   "problem": "The quiz tests content absent from the topic.",
+   "fix": "Ask whether the restart dispute applies to the leper's oil."
+  },
+  {
+   "id": "F52",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "P3",
+   "quote": "The HP closes Yom Kippur with his personal ram",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "מתנות הראש לא מעכבות"
+   },
+   "problem": "Invented ruling.",
+   "fix": "Head applications of the oil are not indispensable (baraita)."
+  },
+  {
+   "id": "F53",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].visualizableElements[0].item",
+    "sugyot[3].visualizableElements[1].item",
+    "sugyot[3].topicTags",
+    "sugyot[3].prerequisiteKnowledge"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "personal ram, communal ram, Musaf offerings in golden garments",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     36
+    ],
+    "quote": "לי חלק ר' יעקב בלוגין"
+   },
+   "problem": "Visuals, tags and prerequisites describe offerings absent from the topic.",
+   "fix": "Base them on the leper's log of oil."
+  },
+  {
+   "id": "F54",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[2].argumentFlow[0].sourceRefs"
+   ],
+   "severity": "S2",
+   "rule": "S2 source link lands on text that does not say this",
+   "quote": "yoma-061a-l07",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     7
+    ],
+    "quote": "וכן בהיכל וכן במזבח וכו': ת\"ר וכפר את"
+   },
+   "problem": "The link for this step leads to words that say nothing of the step's claim.",
+   "fix": "Relink when the step is rewritten."
+  },
+  {
+   "id": "F55",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[2].argumentFlow[1].sourceRefs"
+   ],
+   "severity": "S2",
+   "rule": "S2 source link lands on text that does not say this",
+   "quote": "yoma-061a-l10",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     10
+    ],
+    "quote": "הכהנים כמשמען עם הקהל אלו ישראל יכפר"
+   },
+   "problem": "The link for this step leads to words that say nothing of the step's claim.",
+   "fix": "Relink when the step is rewritten."
+  },
+  {
+   "id": "F56",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[2].argumentFlow[2].sourceRefs"
+   ],
+   "severity": "S2",
+   "rule": "S2 source link lands on text that does not say this",
+   "quote": "yoma-061a-l19",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     19
+    ],
+    "quote": "הכהנים בשאר עבירות ת\"ר וכלה מכפר"
+   },
+   "problem": "The link for this step leads to words that say nothing of the step's claim.",
+   "fix": "Relink when the step is rewritten."
+  },
+  {
+   "id": "F57",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[2].argumentFlow[3].sourceRefs"
+   ],
+   "severity": "S2",
+   "rule": "S2 source link lands on text that does not say this",
+   "quote": "yoma-061a-l26",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     26
+    ],
+    "quote": "שבפנים ונשפך הדם יביא דם אחר ויתחיל בתחילה במתנות שבהיכל נתן"
+   },
+   "problem": "The link for this step leads to words that say nothing of the step's claim.",
+   "fix": "Relink when the step is rewritten."
+  },
+  {
+   "id": "F58",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[2].argumentFlow[4].sourceRefs"
+   ],
+   "severity": "S2",
+   "rule": "S2 source link lands on text that does not say this",
+   "quote": "yoma-061a-l32",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     32
+    ],
+    "quote": "מתחיל גמר מתנות שבמזבח ונשפך הדם דברי הכל לא מעכבי אמר"
+   },
+   "problem": "The link for this step leads to words that say nothing of the step's claim.",
+   "fix": "Relink when the step is rewritten."
+  },
+  {
+   "id": "F59",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[3].argumentFlow[0].sourceRefs"
+   ],
+   "severity": "S2",
+   "rule": "S2 source link lands on text that does not say this",
+   "quote": "yoma-061a-l35",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     35
+    ],
+    "quote": "ורבי שמעון סברי חטוי אחד אמרתי לך ולא שני חטויין תניא אמר רבי"
+   },
+   "problem": "The link for this step leads to words that say nothing of the step's claim.",
+   "fix": "Relink when the step is rewritten."
+  },
+  {
+   "id": "F60",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[3].argumentFlow[1].sourceRefs"
+   ],
+   "severity": "S2",
+   "rule": "S2 source link lands on text that does not say this",
+   "quote": "yoma-061a-l36",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     36
+    ],
+    "quote": "לי חלק ר' יעקב בלוגין ולא והתניא נתן מקצת מתנות שבפנים ונשפך"
+   },
+   "problem": "The link for this step leads to words that say nothing of the step's claim.",
+   "fix": "Relink when the step is rewritten."
+  },
+  {
+   "id": "F61",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[3].argumentFlow[2].sourceRefs"
+   ],
+   "severity": "S2",
+   "rule": "S2 source link lands on text that does not say this",
+   "quote": "yoma-061a-l42",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     42
+    ],
+    "quote": "שבבהונות ונשפך הלוג דברי הכל מתנות הראש לא מעכבות אימא לי"
+   },
+   "problem": "The link for this step leads to words that say nothing of the step's claim.",
+   "fix": "Relink when the step is rewritten."
+  },
+  {
+   "id": "F62",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "for one who became pure in the Courtyard",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17,
+     17
+    ],
+    "quote": "למי שנטמא בעזרה:"
+   },
+   "problem": "The Hebrew says one who became impure.",
+   "fix": "for one who became impure in the Courtyard"
+  },
+  {
+   "id": "F63",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "for there we do not say that from the place where he stopped, from there",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40,
+     40
+    ],
+    "quote": "וכו'. לאו אנתן"
+   },
+   "problem": "This English belongs to another Rashi line; this line says 'etc.: it does not refer to he gave some of the applications'.",
+   "fix": "etc.: it does not refer to 'he gave some of the applications',"
+  },
+  {
+   "id": "F64",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "it does not refer to 'he gave some of the applications'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54,
+     54
+    ],
+    "quote": "דלא אמרינן ממקום"
+   },
+   "problem": "This English belongs to another line; this line says 'that we do not say from where he stopped, from there'.",
+   "fix": "that we do not say that from the place where he stopped, from there"
+  },
+  {
+   "id": "F65",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "he resumes, since it is written 'one log of oil'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50,
+     50
+    ],
+    "quote": "של מצורע שלא"
+   },
+   "problem": "This English belongs to another line; this line says 'of the metzora, that they were not equated to the blood applications'.",
+   "fix": "of the metzora, that they were not equated to the blood applications"
+  },
+  {
+   "id": "F66",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "of the metzora, that it was not equated to the blood applications",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55,
+     55
+    ],
+    "quote": "הוא מתחיל דכתיב"
+   },
+   "problem": "This English belongs to another line; this line says 'he begins, as it is written: one log of oil'.",
+   "fix": "he resumes, since it is written 'one log of oil'"
+  },
+  {
+   "id": "F67",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[64].en"
+   ],
+   "severity": "S3",
+   "rule": "P1 with P12",
+   "quote": "the daf ends mid-comment with this single word",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     64,
+     64
+    ],
+    "quote": "אשם"
+   },
+   "problem": "The word is the catchword; the previous comment is complete. The entry is shown under no segment.",
+   "fix": "'Asham': catchword of the next amud."
+  },
+  {
+   "id": "F68",
+   "layer": "rashiLink",
+   "paths": [
+    "rashi[46].links",
+    "rashi[47].links",
+    "rashi[48].links",
+    "rashi[49].links",
+    "rashi[50].links",
+    "rashi[51].links",
+    "rashi[52].links",
+    "rashi[53].links",
+    "rashi[54].links",
+    "rashi[55].links",
+    "rashi[56].links",
+    "rashi[57].links",
+    "rashi[58].links",
+    "rashi[59].links",
+    "rashi[60].links",
+    "rashi[61].links",
+    "rashi[62].links",
+    "rashi[63].links"
+   ],
+   "severity": "S2",
+   "rule": "Rashi line not shown under the Gemara it explains",
+   "quote": "",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49,
+     49
+    ],
+    "quote": "לי נתן רבי"
+   },
+   "problem": "Rashi lines 46 to 63 comment on words that stand on this amud (lines 34 to 45) but are linked to no segment, so the learner never sees them.",
+   "fix": "Link 46-47 to l34, 48-58 to l35, 59-60 to l36/l38, 61 to l42 and l43, 62-63 to l43/l45a.",
+   "doubt": true
+  },
+  {
+   "id": "F69",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-061a-l01b].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation that changes the meaning",
+   "quote": "slaughter</b> another bull",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     5
+    ],
+    "quote": "יחזור וישחוט מבעי ליה"
+   },
+   "problem": "Ulla disqualifies a goat slaughtered too early, so the Mishnah would have to say he slaughters another goat, not another bull.",
+   "fix": "he must return and slaughter another goat."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 192,
+  "rashiLinesChecked": 64,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Whether Rashi 46-63 are authorized boundary entries (the packet does not say).",
+  "Sefaria verse numbers were checked from memory, not against a source."
+ ]
+}

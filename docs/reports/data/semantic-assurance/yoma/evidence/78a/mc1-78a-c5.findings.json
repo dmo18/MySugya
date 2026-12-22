@@ -1,0 +1,358 @@
+{
+ "reviewId": "mc1-78a-c5",
+ "daf": "78a",
+ "pageReading": "Lines 1-7: end of a statement begun on 77b; waters bubbling from under the threshold grow until at the house of David they are a flowing river where zavim, zavot, niddot and yoledot bathe, with the verse of the fountain. 7-9: Rav Yosef hints that a niddah sits in water to her neck; halakha not like him. 9-13: on Shabbat with a shoe? Nechemya saw R. Ami and R. Asi cross shod; a sandal? Rav Richumi saw Ravina cross; Rav Ashi: not at the outset. 14-19: Ravina misses the Exilarch's lecture, is questioned by Rafram, and ends by citing Rav Ashi. 19-21: Yehuda bar Gerogarot forbids sitting on clay on Yom Kippur; R. Yehoshua ben Levi: dripping; Abaye: wet enough to wet. 21-25: Rav Yehuda permits fruit; gourd, child, silver cup; Rav Pappa: full silver forbidden, not full permitted, pottery forbidden; Rav: not full silver also forbidden. 25-30: Ze'eira's report of R. Yehoshua ben Levi's cloth. 30-33: Rabba bar Mari's reversed report. 34: R. Yaakov to R. Yirmeya: you told us the opposite, and we objected about wringing. 35-39: R. Elazar asked if an elder of the yeshiva needs permission to permit firstborns; two sides. 39-41: R. Tzadok saw R. Yosei ben Zimra take permission. 41-44: R. Abba: he was a priest asking about R. Meir or Rabban Shimon ben Gamliel; answered like Rabban Shimon ben Gamliel. 44: a further question on a sandal of, cut off; 45 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 false, P7",
+   "quote": "enough moisture to wring out.' 'they asked Rabbi Elazar' -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "כמין הפך הן כשמגיעין למפתן ההיכל"
+   },
+   "problem": "The English belongs to Rashi line 30 (wringing; they asked Rabbi Elazar). Line 1 explains 'mefakkin' and begins the hint for a niddah.",
+   "fix": "'Bubbling' - they are like a flask when they reach the threshold of the Sanctuary. 'from here a hint for a niddah' - since it does not call it fit for a niddah until it becomes stronger, like a flowing river that reaches the opening of the house"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 false, P7",
+   "quote": "'Bubbling' - they are like a flask when they reach the threshold of the Sanctuary.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30,
+     30
+    ],
+    "quote": "כדי לסחוט: שאלו את רבי אלעזר"
+   },
+   "problem": "The English belongs to Rashi line 1. Line 30 says 'enough to wring out' and opens the comment 'they asked Rabbi Elazar'.",
+   "fix": "enough moisture to wring out.' 'they asked Rabbi Elazar' -"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 false, P7",
+   "quote": "a firstborn animal alone, to examine its blemish",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31,
+     31
+    ],
+    "quote": "גרסינן והוא רבי אלעזר בן פדת"
+   },
+   "problem": "The English belongs to Rashi line 34. Line 31 gives the reading and identifies Rabbi Elazar as ben Pedat.",
+   "fix": "this is the correct reading, and he is Rabbi Elazar ben Pedat."
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 false, P7",
+   "quote": "this is the correct reading, and he is Rabbi Elazar ben Pedat.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34,
+     34
+    ],
+    "quote": "את הבכור ביחיד לראות את מומו"
+   },
+   "problem": "The English belongs to Rashi line 31. Line 34 speaks of permitting the firstborn alone, examining its blemish.",
+   "fix": "a firstborn animal alone, to examine its blemish"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 false, P7",
+   "quote": "'full is permitted' - lest the water spill",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11,
+     11
+    ],
+    "quote": "מלא אסור"
+   },
+   "problem": "Rashi's lemma says a full cup is forbidden; the English says permitted.",
+   "fix": "water. 'full is forbidden' - lest the water spill"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Gemara for Rashi)",
+   "quote": "The Gemara states the hint: the waters are not called fit for a menstruating woman until they have grown like a flowing river",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "מדלא קרי ליה ראוי לנדה עד שמתגבר כנחל שוטף"
+   },
+   "problem": "This explanation of the hint, including that the verse does not hint at 'up to her neck', is Rashi's. The Gemara gives only Rav Yosef's statement and the rejection.",
+   "fix": "Rashi explains the hint: the waters are not called fit ..."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].argumentFlow[8].label",
+    "sugyot[1].argumentFlow[8].text",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[1].misconception",
+    "sugyot[1].misconceptions[1].correction",
+    "sugyot[1].visualizableElements[2].item",
+    "sugyot[1].quizSeeds[0].answer",
+    "sugyot[1].quizSeeds[2].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Ami",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     13
+    ],
+    "quote": "רב אשי אמר סנדל לכתחלה לא"
+   },
+   "problem": "'A sandal, not at the outset' is said by Rav Ashi, and Ravina cites Rav Ashi (line 19). The topic credits it to R. Ami throughout, against the Hebrew, the page summary and its own finalRuling.",
+   "fix": "Rav Ashi"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].argumentFlow[1].label",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].visualizableElements[0].item",
+    "sugyot[1].quizSeeds[0].answer",
+    "sugyot[1].glossary[0].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name",
+   "quote": "Rav Ashi and R. Asi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     11
+    ],
+    "quote": "אנא חזיתיה לרבי אמי ורבי אסי"
+   },
+   "problem": "Those seen crossing the pool in their shoes are R. Ami and R. Asi, not Rav Ashi and R. Asi.",
+   "fix": "R. Ami and R. Asi"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     13
+    ],
+    "quote": "דעבר דרך מלבוש רב אשי אמר סנדל לכתחלה לא"
+   },
+   "problem": "No line states that the halakha follows this. The Gemara sets Ravina's conduct beside Rav Ashi's statement without a decision, as the topic's own resolution says.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three reports are set side by side ... the three cloth reports",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     30
+    ],
+    "quote": "וכן כי אתא רבה בר מרי אמר"
+   },
+   "problem": "Only two cloth reports stand here, Ze'eira's and Rabba bar Mari's. The topic itself then describes only two and elsewhere says 'both reports' and 'Two cloth reports'.",
+   "fix": "two reports are set side by side; the two cloth reports"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "Fruit is forbidden",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "מותר להצטנן בפירות"
+   },
+   "problem": "Rav Yehuda permits cooling off with fruit; the label reverses this and contradicts its own step text.",
+   "fix": "Fruit is permitted"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[9].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Pappa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     30
+    ],
+    "quote": "כי אתא רבה בר מרי אמר"
+   },
+   "problem": "The report is spoken by Rabba bar Mari, as the step's own label and text say.",
+   "fix": "Rabba bar Mari"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[10].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rashi gives three explanations.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "לשון ששמעתי הכי קאמר"
+   },
+   "problem": "Rashi gives two explanations: the first (lines 20 to 23) and the one by the version he heard (lines 24 to 30). The step itself lists only two.",
+   "fix": "Rashi gives two explanations."
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     42
+    ],
+    "quote": "ר' יוסי בן זימרא כהן היה"
+   },
+   "problem": "Nothing on the page speaks of later practice, and it is unclear what 'this' would be.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-078a-l22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Ashi said: A silver cup that is not full is also prohibited",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-078a-l22",
+    "quote": "רַב אָמַר: כָּסָא דְכַסְפָּא, חָסֵר"
+   },
+   "problem": "The Hebrew names Rav (the print has 'Rav (Pappa)'), not Rav Ashi. The added 'Ashi' names a different sage and disagrees with the write-up, which says Rav.",
+   "fix": "Rav said: A silver cup that is not full is also prohibited"
+  },
+  {
+   "id": "F16",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-078a-l44].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 gloss against Rashi",
+   "quote": "the same Sages mentioned",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51,
+     51
+    ],
+    "quote": "קמיה דרבי אלעזר"
+   },
+   "problem": "The gloss has the dilemma raised before the Sages mentioned; Rashi on these words says it was asked before Rabbi Elazar. The write-up follows Rashi.",
+   "fix": "They raised another dilemma before Rabbi Elazar",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 594,
+  "rashiLinesChecked": 52,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Whether the name on line 39 is 'ben Chaluka' (print, shown English) or 'ben Chakola' (pointed text): the packet shows both and cannot settle it; the write-up states the difference.",
+  "Whether the parenthesized 'Pappa' on line 24 stands in other editions."
+ ]
+}

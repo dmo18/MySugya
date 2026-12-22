@@ -1,0 +1,621 @@
+{
+ "reviewId": "mc1-78b-d2",
+ "daf": "78b",
+ "pageReading": "L1-10: cork sandals on YK and public fast (R. Yitzchak bar Nachmani on R. Yehoshua ben Levi; Rabba bar bar Chana on R. Elazar of Nineveh); practice of Rav Yehuda, Abaye, Rava, Rabba bar Rav Huna. L10-13: Rami bar Chama objects from the amputee's kav (R. Meir / R. Yosei; all agree forbidden on YK). L13-20: Abaye: rags, pleasure; Rava refutes three ways. L20-23: Rava: all agree it is a shoe; Shabbat dispute is a decree. L24-37: baraita: children permitted all but sandal; Gemara's yesterday explanation is rejected; instead acts not needed for growth are decreed; Abaye, Rabba. L37-41: Mishnah king and bride follows R. Chananya ben Teradyon in R. Eliezer's name; new mother too. L41-44: reasons; Rav asks R. Chiyya, 30 days; new mother cold; Shmuel scorpion. L45-46: Mishnah date measure; Rav Pappa's question opens and is cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "Rabbi Yosei permits",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "ורבי יוסי אוסר"
+   },
+   "problem": "The Hebrew says Rabbi Yosei prohibits.",
+   "fix": "'and Rabbi Yosei prohibits' - he holds"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "even so it is permitted",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "הכי אסיר"
+   },
+   "problem": "Asir means forbidden, not permitted.",
+   "fix": "even so it is forbidden,"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation / exchanged lines",
+   "quote": "'they do not withhold ornaments, etc.' - this is a baraita",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "להפקיר לו כלים לשבר"
+   },
+   "problem": "This English belongs to entry 33; entry 30 says to let him have vessels to break.",
+   "fix": "'vessels' - to let him freely break vessels"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation / exchanged lines",
+   "quote": "vessels' - to let him freely break vessels",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "אין מונעין תכשיטין"
+   },
+   "problem": "This English belongs to entry 30; entry 33 is 'they do not withhold ornaments - this is a baraita'.",
+   "fix": "'they do not withhold ornaments, etc.' - this is a baraita"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].authored.argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8",
+   "quote": "Rav Yehuda, Rav Huna, Rava, and Rabba bar Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "רב יהודה נפיק בדהיטני אביי נפיק"
+   },
+   "problem": "The page names Rav Yehuda, Abaye, Rava and Rabba bar Rav Huna.",
+   "fix": "Rav Yehuda, Abaye, Rava, and Rabba bar Rav Huna"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].authored.argumentFlow[1].label",
+    "sugyot[0].authored.argumentFlow[1].text",
+    "sugyot[0].authored.argumentFlow[2].label",
+    "sugyot[0].authored.argumentFlow[2].text",
+    "sugyot[0].authored.quizSeeds[0].question",
+    "sugyot[0].authored.quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Huna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "אמר אביי התם"
+   },
+   "problem": "The answer about the rags is Abaye's, not Rav Huna's; and the man with wrapped feet is Rabba bar Rav Huna, not 'Rabba bar Abaye'.",
+   "fix": "Abaye; Rabba bar Rav Huna"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[1].authored.display.whats",
+    "sugyot[1].authored.display.hint",
+    "sugyot[1].authored.learning.ahaMoment",
+    "sugyot[1].authored.learning.memoryAnchor",
+    "sugyot[1].authored.learning.learnerQuestion",
+    "sugyot[1].authored.finalRuling",
+    "sugyot[1].authored.visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling",
+   "quote": "oung children",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "תינוקות מותרין בכולן חוץ"
+   },
+   "problem": "These fields say children may wear shoes. The baraita permits them everything except wearing sandals, and the conclusion (not needed for growth, so decreed) keeps shoes forbidden.",
+   "fix": "Young children are permitted the other afflicted acts but not wearing shoes."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].authored.quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling",
+   "quote": "Footwear and care that support the child's development are allowed",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "הנך דלאו רביתייהו"
+   },
+   "problem": "Footwear is exactly what the page treats as not needed for growth and therefore decreed against.",
+   "fix": "Washing and anointing support growth and are allowed; shoes do not and stay forbidden."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].authored.argumentFlow[0].speaker",
+    "sugyot[1].authored.argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "תנו רבנן תינוקות מותרין"
+   },
+   "problem": "The children's rule is a baraita (tanu rabbanan), not a Mishnah.",
+   "fix": "A baraita"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].authored.argumentFlow[1].speaker",
+    "sugyot[1].authored.argumentFlow[2].speaker",
+    "sugyot[1].authored.argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / wrong layer",
+   "quote": "Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "לכתחלה קתני אלא הנך"
+   },
+   "problem": "The questions, answers and reinterpretation are the Gemara's, about a baraita; no Mishnah speaks here.",
+   "fix": "Gemara (about the baraita)"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].authored.learning.coreTension",
+    "sugyot[1].authored.learning.coreMove",
+    "sugyot[1].authored.learning.takeaway.text",
+    "sugyot[1].authored.learning.learningBlocker",
+    "sugyot[1].authored.learning.ahaMoment",
+    "sugyot[1].authored.learning.memoryAnchor"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason",
+   "quote": "affliction",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "הנך דרביתייהו הוא לא"
+   },
+   "problem": "The page's reason is the Rabbis' decree versus what a child needs to grow; it says nothing about exemption from mitzvot, chinuch or later accepted practice.",
+   "fix": "The Sages did not decree against acts needed for the child's growth; they did against others, such as shoes."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].authored.misconceptions[0].correction",
+    "sugyot[1].authored.quizSeeds[0].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 rejected explanation presented as final",
+   "quote": "day",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "והא מותרין לכתחלה קתני"
+   },
+   "problem": "The onlooker / put-on-yesterday explanation is refuted by 'but it teaches permitted ab initio' and replaced by the growth distinction.",
+   "fix": "Shoes differ because they are not needed for the child's growth."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].authored.display.hint",
+    "sugyot[0].authored.learning.ahaMoment",
+    "sugyot[0].authored.learning.memoryAnchor",
+    "sugyot[0].authored.learning.coreTension",
+    "sugyot[0].authored.learning.coreMove",
+    "sugyot[0].authored.learning.takeaway.text",
+    "sugyot[0].authored.learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason",
+   "quote": "minimal",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "ועוד כל תענוג דלאו מנעל"
+   },
+   "problem": "The page gives no dignity or status-marker or minimal-protection criterion.",
+   "fix": "The question is only whether the item counts as a shoe."
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].authored.misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason",
+   "quote": "because they do not provide the comfort of a real shoe",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "ועוד כל תענוג דלאו מנעל"
+   },
+   "problem": "The page gives no comfort test; Rava says comfort that is not a shoe is not forbidden.",
+   "fix": "They are permitted because they are not considered shoes."
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].authored.finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 / S2 generalisation",
+   "quote": "similar non-leather footwear",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "לעולם דכ\"ע מנעל הוא"
+   },
+   "problem": "The topic states no rule for all non-leather footwear; its conclusion even calls the wooden leg a shoe. The 'universally agreed' claim is Rava's account only.",
+   "fix": "Leave empty, or report only the sages' own practice with cork, reed and palm sandals and wraps."
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].authored.learning.ahaMoment",
+    "sugyot[2].authored.learning.coreMove",
+    "sugyot[2].authored.learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     40
+    ],
+    "quote": "המלך והכלה ירחצו"
+   },
+   "problem": "Only two afflictions are relaxed here: washing and wearing shoes.",
+   "fix": "two afflictions"
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].authored.learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "a status Rav limits to her first thirty days",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "אמר ליה כדתניא אין"
+   },
+   "problem": "Rav asked the question; Rabbi Chiyya answered it from the baraita.",
+   "fix": "a status Rabbi Chiyya, answering Rav, limits to thirty days"
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].authored.argumentFlow[0].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "Who forbids the king and bride to wash their faces?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38
+    ],
+    "quote": "מתני' מני ר' חנניא"
+   },
+   "problem": "The Gemara asks whose view the Mishnah that permits washing follows, not who forbids it.",
+   "fix": "Whose view is the Mishnah that lets the king and bride wash?"
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].authored.finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows Rabbi Eliezer",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38
+    ],
+    "quote": "מתני' מני ר' חנניא"
+   },
+   "problem": "The page identifies the Mishnah's tanna but states no ruling that the halakhah follows Rabbi Eliezer.",
+   "fix": "Rabbi Eliezer, as reported by Rabbi Chananya ben Teradyon, permits these; Shmuel permits shoes for scorpion danger."
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].authored.learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added sentence",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45
+    ],
+    "quote": "בעי רב פפא"
+   },
+   "problem": "Nothing on the page says anything about a rule for doubts.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].authored.learning.ahaMoment",
+    "sugyot[3].authored.learning.memoryAnchor",
+    "sugyot[3].authored.learning.coreMove",
+    "sugyot[3].authored.learning.takeaway.text",
+    "sugyot[3].authored.learning.learnerQuestion",
+    "sugyot[3].authored.learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason / outside the page",
+   "quote": "satisf",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45
+    ],
+    "quote": "האוכל ככותבת הגסה"
+   },
+   "problem": "The page gives no reason for the measure and no comparison with an olive-bulk; it only quotes the Mishnah and opens Rav Pappa's question.",
+   "fix": "State the measure and that Rav Pappa begins a question."
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].authored.misconceptions[0].correction",
+    "sugyot[3].authored.quizSeeds[0].answer"
+   ],
+   "severity": "S2",
+   "rule": "P1 content of continuation",
+   "quote": "with or without its pit",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45
+    ],
+    "quote": "בעי רב פפא"
+   },
+   "problem": "The question is cut off; that it concerns the pit is only on 79a.",
+   "fix": "Rav Pappa begins a question that continues on the next amud."
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].authored.display.hint"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "does not incur a sin offering",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45
+    ],
+    "quote": "האוכל ככותבת הגסה"
+   },
+   "problem": "The page mentions no sin offering.",
+   "fix": "eating less than this does not create liability"
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[2].authored.display.whats"
+   ],
+   "severity": "S3",
+   "rule": "S2/S3 wording",
+   "quote": "a new mother may wear shoes for warmth or scorpion danger",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45
+    ],
+    "quote": "מחמת סכנת עקרב"
+   },
+   "problem": "Shmuel's scorpion leniency is not limited to a new mother (Rashi 44: any person).",
+   "fix": "a new mother may wear shoes against the cold; anyone may where scorpions are a danger",
+   "doubt": true
+  },
+  {
+   "id": "F25",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-078b-l31].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "mishna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "תנו רבנן תינוקות מותרין"
+   },
+   "problem": "The text under discussion is the baraita just quoted, not the Mishnah.",
+   "fix": "the baraita is teaching",
+   "doubt": true
+  },
+  {
+   "id": "F26",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-078b-l41].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "perfumes",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "אין מונעין תכשיטין"
+   },
+   "problem": "Takhshitin are adornments; the Rashi English says ornaments.",
+   "fix": "adornments",
+   "doubt": true
+  },
+  {
+   "id": "F27",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].authored.argumentFlow[1].speaker",
+    "sugyot[0].authored.argumentFlow[2].speaker",
+    "sugyot[0].authored.argumentFlow[3].speaker",
+    "sugyot[2].authored.argumentFlow[3].speaker"
+   ],
+   "severity": "S3",
+   "rule": "S3 loose speaker label",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "מתיב רמי"
+   },
+   "problem": "These steps have named speakers (Rami bar Chama with Abaye, Rava, Rava, Shmuel).",
+   "fix": "Name the sage."
+  },
+  {
+   "id": "F28",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].authored.argumentFlow[1].text"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "Rav learns from a baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "אמר ליה כדתניא אין"
+   },
+   "problem": "Rabbi Chiyya, asked by Rav, cites the baraita; his role is left out.",
+   "fix": "Rabbi Chiyya answers Rav from a baraita"
+  },
+  {
+   "id": "F29",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].authored.visualizableElements[0].item",
+    "sugyot[3].authored.visualizableElements[0].item"
+   ],
+   "severity": "S3",
+   "rule": "S3",
+   "quote": "on YK",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45
+    ],
+    "quote": "האוכל ככותבת הגסה"
+   },
+   "problem": "Visual element strings are cut off mid word ('Permit', 'who ea').",
+   "fix": "Complete the strings."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 110,
+  "rashiLinesChecked": 45,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Whether 'em' in Abaye's saying means nurse rather than mother; not decidable from the page",
+  "Isaiah verse number checked from memory only"
+ ]
+}
