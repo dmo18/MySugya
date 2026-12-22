@@ -31,7 +31,7 @@ which also lists the defects that are still open.
 | Displayed row breaks in the wrong place (the break inside `he`, no word or label change) | `vilna-line-breaks`, `--authorize ownerApprovedLineBreaks`, no `--range`. Find candidates with `npm run audit:line-breaks:yoma`, confirm every moved break on a scan of the printed page, apply with `python3 scripts/vilna_break_audit.py --module yoma --apply --daf <pages>`, rebuild, and list the confirmations in `docs/reports/vilna-line-breaks-<date>.md`. The scope check runs `scripts/check_line_break_only.py`, which fails on any change other than break positions, so no fingerprint or certificate moves. Not for a segment whose `vilna_line` label is wrong, and not for a page with a MEASURED record unless that page is being re-measured anyway. | Many pages in one PR |
 | Tosafot column for the Vilna page view | `tosafot-layer`, `--authorize ownerApprovedTosafotLayer`, no `--range`. Files under `modules/yoma/assets/tosafot/` are written only by `modules/yoma/scripts/fetch_tosafot.py`; never edit one by hand. Report the word agreement from `validate_tosafot.py --compare <dir of Sefaria responses>`. The layer is text only and outside every fingerprint. | One PR for the tractate |
 | Missing printed catchword row (first word of the next amud under the last line) | Semantic repair PR for that daf with `make_semantic_repair_manifest.py --all-sugyot --catchword-row <line> --authorize ownerApprovedCatchwordRow --approval "<owner decision>"`. The PR adds exactly one two-line segment with empty English to `source_store.js`, extends the last topic's line range, and carries fresh certificates. Owner approval per page plus outside witnesses for the word. | Full certification of that page |
-| Gemara segment under the wrong topic, labelled with the wrong printed line, or with a wrong display break (the Hebrew and English themselves are right) | Semantic repair PR for that daf with `make_semantic_repair_manifest.py --all-sugyot --placement-change "<what moves>" [--rename-line-id OLD=NEW] --authorize ownerApprovedSegmentPlacement --approval "<owner decision>"`. In `source_store.js` the segment may move between topics, change its `vilna_line` or its `\n` breaks; the scope check proves that no Hebrew or English letter, no other daf and no topic header changed. The learning file follows (`lines`, `lineRange`, renamed line ids in `sourceRefs` and in Rashi `linkedGemaraLineIds` only), and the PR carries fresh certificates for every topic. Two report files that store line ids, `docs/reports/data/rashi-translation-quality-inventory.json` and the frozen `docs/reports/data/rashi-pilot-cohort.json` (owner decision 2026-12-16), may change in the same PR by the declared renames and nothing else. For the cohort, `check_rashi_pr_scope.py` accepts the file only when the manifest carries an authorized placement with renames. Owner approval per page. Not for adding or removing a segment or a line. | Full certification of that page |
+| Gemara segment under the wrong topic, labelled with the wrong printed line, or with a wrong display break (the Hebrew and English themselves are right) | Semantic repair PR for that daf with `make_semantic_repair_manifest.py --all-sugyot --placement-change "<what moves>" [--rename-line-id OLD=NEW] --authorize ownerApprovedSegmentPlacement --approval "<owner decision>"`. In `source_store.js` the segment may move between topics, change its `vilna_line` or its `\n` breaks; the scope check proves that no Hebrew or English letter, no other daf and no topic header changed. The learning file follows (`lines`, `lineRange`, renamed line ids in `sourceRefs` and in Rashi `linkedGemaraLineIds` only), and the PR carries fresh certificates for every topic. Two report files that store line ids, `docs/reports/data/rashi-translation-quality-inventory.json` and the frozen `docs/reports/data/rashi-pilot-cohort.json` (owner decision 2026-12-16), may change in the same PR by the declared renames and nothing else. So may `modules/<id>/assets/en_corrections.json`, which names its lines by id. For the cohort, `check_rashi_pr_scope.py` accepts the file only when the manifest carries an authorized placement with renames. Owner approval per page. Not for adding or removing a segment or a line. | Full certification of that page |
 | A topic whose line range runs past the end of the page (13 pages as of 2026-12-10: 20a, 20b, 21a, 21b, 22a, 23b, 24a, 24b, 67a, 68a, 68b, 69a, 71b) | Part of that page's certification. The packet shows it as `boundaryDefect`. Record the first pass as `REPAIR_REQUIRED` on the page as found (`VERIFIED` is refused), fix the range in the repair with `--all-sugyot`, then `repaired`. Any other state on such a record computes INVALID. | Full certification of that page |
 | Printed line break (raw Vilna layout) | `gemara-layout-repair`. It changes the source fingerprint, so the same PR must carry fresh certificates for the affected sugyot. Only for a fix that keeps the line count and every lineRange. | One PR per daf |
 | Chapter table (chapter names, chapter of each daf) | `chapter-table-correction`. The scope check proves nothing but the PERAKIM block and `perek:` numbers changed in the source store. Name the outside witnesses in the PR. | One PR |
@@ -61,6 +61,34 @@ which also lists the defects that are still open.
 8. Bump `VERSION`, then run `python3 scripts/sync_version.py`. It also
    regenerates the Rashi audit doc, which an offline gate compares.
 9. Run `npm ci` before `npm run lint`. Lint is the first required CI check.
+
+## Measuring a range of pages: what saved time on 81a to 88a
+
+1. Have every agent write its closing message to a file before sending it. All
+   hand-backs of 15 pages were kept that way.
+2. Run a claim ledger on the draft before the first final reviews. It costs one
+   agent and found the defects that would have cost a whole version. A ledger
+   of a version nobody reviewed cannot enter the record: say so in the notes.
+3. Run the Rashi grammar sweep and the outside check of the Sefaria English
+   before the final reviews too. Every later change to the page means two new
+   reviews, a new ledger and a new adjudicator.
+4. Compare the Hebrew letters with the printed page first. Three pages had to
+   be measured again because a letter was wrong in our Rashi file.
+5. Read a ledger's checker result after its defects are ruled, not before. An
+   entry with an open defect used to hide a quote problem on the same entry
+   (87a, one extra version).
+6. Give the independent adjudicator every finding on the final page: planted,
+   S3, and also each S2 on the Sefaria English that the lead confirms. Without
+   that last group the finding counts against the page. For ledger defects the
+   ruling fields are `verdict`, `severity` and `reason`.
+7. A reviewer S3 on the Sefaria English needs its Hebrew quoted. If the
+   adjudicator raises one without a quote to S2, it counts against the page.
+8. Build the work folder and run `measured_pr.py batch` on it as soon as a page
+   passes. It finds gaps in the evidence that no single check reports.
+9. At most 32 agents run at once. More are refused, not queued.
+10. A page whose line labels change carries a `placement` block in `plan.json`
+    (see `scripts/measured_pr.py`); its English corrections are filed under the
+    old line id and follow the rename.
 
 ## Landing measured pages: one batch pull request
 

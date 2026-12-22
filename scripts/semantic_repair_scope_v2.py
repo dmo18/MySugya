@@ -44,6 +44,17 @@ RASHI_INVENTORY = "docs/reports/data/rashi-translation-quality-inventory.json"
 # a line id, so the cohort must follow, by the declared renames and nothing else.
 RASHI_PILOT_COHORT = "docs/reports/data/rashi-pilot-cohort.json"
 RENAME_FOLLOWERS = (RASHI_INVENTORY, RASHI_PILOT_COHORT)
+
+
+def rename_followers(module: str) -> tuple[str, ...]:
+    """Every file that stores Gemara line ids and must follow a declared rename.
+
+    The English corrections name their line by id and the build refuses an id
+    that is not on the page, so without this a page whose corrected line is
+    renumbered has no legal path (Yoma 81a, 2026-12-22)."""
+    return (*RENAME_FOLLOWERS, f"modules/{module}/assets/en_corrections.json")
+
+
 _DAF_HEADER_RE = re.compile(r'^  "(\d+[ab])": \{\s*$')
 _VILNA_LINE_RE = re.compile(r"\bvilna_line\s*:\s*\d+")
 
@@ -462,7 +473,7 @@ def path_allowed(path: str, manifest: Dict[str, Any], placement: Dict[str, Any] 
         or (path == f"modules/{module}/source_store.js" and "catchwordRow" in manifest)
         or (path == f"modules/{module}/source_store.js" and placement is not None)
         or (path == f"modules/{module}/source_store.js" and structure is not None)
-        or (path in RENAME_FOLLOWERS and placement is not None and placement["lineIdRenames"])
+        or (path in rename_followers(module) and placement is not None and placement["lineIdRenames"])
     )
 
 
@@ -505,7 +516,7 @@ def page_errors(base: str, files: list[str], manifest: Dict[str, Any], placement
             new_store = (ROOT / source_store).read_text(encoding="utf-8")
             errors.extend(segment_placement_errors(
                 old_store.stdout if old_store.returncode == 0 else None, new_store, daf))
-        for follower in RENAME_FOLLOWERS:
+        for follower in rename_followers(module):
             if follower not in files:
                 continue
             old_doc = git_json(base, follower)

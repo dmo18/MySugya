@@ -140,6 +140,51 @@ def main() -> int:
     for doc in (a, batch_of(a, b), batch_of(a, dict(b, module="kiddushin")), {"type": "measured-batch", "pages": "x"}, None):
         check(rashi.semantic_pages(doc) == scope.page_manifests(doc), f"same page list for {str(doc)[:60]}")
 
+    print("files that follow a renamed line id")
+    renames = {"yoma-081a-l48a": "yoma-081a-l48"}
+    corr = "modules/yoma/assets/en_corrections.json"
+    moving = {"changes": ["x"], "approval": "x", "lineIdRenames": renames}
+    check(scope.path_allowed(corr, a, moving, None), "a declared rename may touch the English corrections")
+    check(not scope.path_allowed(corr, a, None, None), "a page with no placement change may not")
+    check(not scope.path_allowed(corr, a, dict(moving, lineIdRenames={}), None), "nor one that renames no line")
+    before = {"corrections": [{"lineId": "yoma-081a-l48a", "en": "one"}, {"lineId": "yoma-081a-l48b", "en": "two"}]}
+    after = scope._apply_renames(before, renames)
+    check(after["corrections"] == [{"lineId": "yoma-081a-l48", "en": "one"}, before["corrections"][1]], "only the renamed id moves", after)
+    keep_root, keep_json, keep_run = scope.ROOT, scope.git_json, scope.run
+    with tempfile.TemporaryDirectory() as tmp:
+        try:
+            scope.ROOT = Path(tmp)
+            for rel, text in ((corr, ""), ("modules/yoma/source_store.js", "x")):
+                (Path(tmp) / rel).parent.mkdir(parents=True, exist_ok=True)
+                (Path(tmp) / rel).write_text(text, encoding="utf-8")
+            scope.git_json = lambda ref, path: copy.deepcopy(before) if path == corr else None
+            files_now = [corr, "modules/yoma/source_store.js"]
+            for text, bad in ((after, False), (dict(after, corrections=[dict(after["corrections"][0], en="uno"), after["corrections"][1]]), True),
+                              (dict(after, corrections=after["corrections"][:1]), True)):
+                (Path(tmp) / corr).write_text(json.dumps(text), encoding="utf-8")
+                got = has(scope.page_errors("HEAD", files_now, a, moving, None), "en_corrections.json: changed beyond")
+                check(got == bad, "a correction whose English changed or that vanished fails" if bad else "the pure rename passes", got)
+        finally:
+            scope.ROOT, scope.git_json, scope.run = keep_root, keep_json, keep_run
+
+    print("placement in a work folder")
+    keep_root = measured_pr.ROOT
+    with tempfile.TemporaryDirectory() as tmp:
+        try:
+            measured_pr.ROOT = Path(tmp)
+            store = lambda n1, n2, other: f'const X = {{\n  "1a": {{\n    vilna_line: {other},\n  }},\n  "1b": {{\n    vilna_line: {n1},\n  }},\n  "2a": {{\n    vilna_line: {n2},\n  }},\n}};\n'  # noqa: E731
+            dest = Path(tmp) / "modules/yoma/source_store.js"
+            dest.parent.mkdir(parents=True)
+            dest.write_text(store(1, 5, 7), encoding="utf-8")
+            src = Path(tmp) / "mine.js"
+            src.write_text(store(3, 9, 9), encoding="utf-8")
+            measured_pr.apply_placement(src, "yoma", "1b", {})
+            check(dest.read_text(encoding="utf-8") == store(3, 5, 7), "only this daf's block is taken from the folder", dest.read_text(encoding="utf-8"))
+            measured_pr.apply_placement(src, "yoma", "2a", {})
+            check(dest.read_text(encoding="utf-8") == store(3, 9, 7), "the last daf too, with nothing added at the end", dest.read_text(encoding="utf-8"))
+        finally:
+            measured_pr.ROOT = keep_root
+
     print("known-finding lists")
     keep_root = measured_pr.ROOT
     with tempfile.TemporaryDirectory() as tmp:
@@ -189,20 +234,6 @@ def main() -> int:
         row = filed(agent, "confirmation")
         check(isinstance(row, dict) and "provenance" not in row and (ev / f"{rid}.handback.txt").exists(),
               "a review with its hand-back is filed as before", row)
-
-    print("placement block")
-    check(measured_pr.placement_manifest_args({}) == [], "a page without a placement block gets no extra authorization")
-    args = measured_pr.placement_manifest_args({"approval": "who and when", "changes": ["line 37 to 39"], "renames": {"a": "b"}})
-    check("ownerApprovedSegmentPlacement" in args and "a=b" in args and "line 37 to 39" in args, "the block reaches the manifest", args)
-    check(measured_pr.rename_ids({"x": ["a", "ab", {"y": "a"}], "n": 1}, {"a": "b"}) == {"x": ["b", "ab", {"y": "b"}], "n": 1},
-          "only a string that is exactly the old id is renamed")
-    check(measured_pr.edit_once("one two", [["two", "three"]]) == "one three", "a unique edit applies")
-    for text in ("two two", "one"):
-        try:
-            measured_pr.edit_once(text, [["two", "three"]])
-            check(False, f"an edit that is not unique is refused: {text}")
-        except SystemExit:
-            check(True, f"an edit that is not unique is refused: {text}")
 
     print("measured batch tests: " + ("FAILED" if failures else "OK"))
     return 1 if failures else 0

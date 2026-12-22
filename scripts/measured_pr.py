@@ -33,7 +33,9 @@ Work folder layout (one per amud, WORK/<daf>/), every name fixed:
                             is (for example verification/<module>/structure_exceptions.json
                             when a repair removes a listed finding; only the
                             removals about this daf are applied, so the copy
-                            may be older than main)
+                            may be older than main). With a "placement" block
+                            in the plan, source_store.js here gives only this
+                            daf's block; the rest stays as on the base
   mc1-<daf>-x<n>.*          escalation or cap-ruling files, copied to the evidence
 
 PLAN (plan.json):
@@ -51,19 +53,18 @@ PLAN (plan.json):
                    {"id": "mc1-18a-i2", "ledgerReview": "mc1-18a-l1"}],
    "meta": {"ownerLayerFlags": [], "notes": [], "limitations": []}}
 
-A page whose repair renumbers a Gemara line's printed line (47b and 48b,
-2026-12-22) also names the change, and nothing else may touch source_store.js:
-
-   "placement": {"approval": "who approved it, when and where",
-                 "changes": ["each change in words"],
-                 "renames": {"yoma-047b-l37": "yoma-047b-l39"},
-                 "sourceEdits": [["exact text on main", "replacement"]]}
-
-The candidate uses the new line ids; main's Rashi English keeps the old ones.
-
 The last version is the final page; its reviews are recorded as
 confirmation reviews, all earlier ones as discovery reviews. A version's
 candidateFingerprint is read from its ledger when it has one.
+
+A page whose printed line labels or display breaks change (owner approval per
+page, docs/operator-recipes.md) adds to plan.json:
+
+  "placement": {"approval": "<owner decision, where and when>",
+                "changes": ["<each change in words>"],
+                "lineIdRenames": {"<old line id>": "<new line id>"}}
+
+The renames are then also applied to the other files that store line ids.
 
 Usage:
 
@@ -116,52 +117,6 @@ def _entries(node, out):
         for v in node.values():
             _entries(v, out)
     return out
-
-
-def rename_ids(value, renames: dict):
-    """`value` with every string that is exactly an old line id renamed."""
-    if isinstance(value, dict):
-        return {k: rename_ids(v, renames) for k, v in value.items()}
-    if isinstance(value, list):
-        return [rename_ids(v, renames) for v in value]
-    return renames.get(value, value) if isinstance(value, str) else value
-
-
-def placement_manifest_args(placement: dict) -> list:
-    """The manifest options for a plan's `placement` block, none without one."""
-    if not placement:
-        return []
-    args = ["--authorize", "ownerApprovedSegmentPlacement", "--approval", placement["approval"]]
-    for c in placement["changes"]:
-        args += ["--placement-change", c]
-    for old, new in (placement.get("renames") or {}).items():
-        args += ["--rename-line-id", f"{old}={new}"]
-    return args
-
-
-def edit_once(text: str, edits: list) -> str:
-    """Apply exact replacements; refuse one that is missing or not unique."""
-    for old, new in edits:
-        if text.count(old) != 1:
-            raise SystemExit(f"placement edit found {text.count(old)} times, expected once: {old[:80]}")
-        text = text.replace(old, new)
-    return text
-
-
-def apply_placement(placement: dict, module: str) -> None:
-    """Edit the source store and rename the ids in the files that follow it.
-    The scope guard then proves that nothing but the placement changed."""
-    from semantic_repair_scope_v2 import RENAME_FOLLOWERS
-    store = ROOT / "modules" / module / "source_store.js"
-    store.write_text(edit_once(store.read_text(encoding="utf-8"), placement["sourceEdits"]), encoding="utf-8")
-    renames = placement.get("renames") or {}
-    for rel in RENAME_FOLLOWERS if renames else ():
-        f = ROOT / rel
-        old = f.read_text(encoding="utf-8")
-        doc = json.loads(old)
-        new = rename_ids(doc, renames)
-        if new != doc:
-            f.write_text(json.dumps(new, ensure_ascii=False, indent=json_indent(f)) + "\n" * old.endswith("\n"), encoding="utf-8")
 
 
 def unchanged_topics(module: str, daf: str, doc: dict, cand: dict, work: Path, plan: dict) -> set:
@@ -259,10 +214,31 @@ def json_indent(path: Path) -> int:
     return len(m.group(1)) if m else 1
 
 
+def apply_placement(src: Path, module: str, daf: str, placement: dict) -> None:
+    """Take this daf's source store block from the work folder's copy and let
+    every file that stores line ids follow the declared renames. The scope
+    check then proves that no letter and no other daf changed."""
+    import semantic_repair_scope_v2 as scope
+    dest = ROOT / "modules" / module / "source_store.js"
+    old = scope._split_source_store(dest.read_text(encoding="utf-8"), daf)
+    new = scope._split_source_store(src.read_text(encoding="utf-8"), daf)
+    if old is None or new is None:
+        raise SystemExit(f"cannot find the {daf} block in the source store")
+    dest.write_text("\n".join([old[0], *new[1], *([old[2]] if old[2] else [])]), encoding="utf-8")
+    renames = placement.get("lineIdRenames") or {}
+    for follower in scope.rename_followers(module):
+        path = ROOT / follower
+        if not renames or not path.exists():
+            continue
+        doc = json.loads(path.read_text(encoding="utf-8"))
+        moved = scope._apply_renames(doc, renames)
+        if moved != doc:
+            write_json(path, moved, json_indent(path))
+
+
 def content(work: Path, plan: dict, module: str, base: str, batch_pages: list | None = None) -> None:
     daf = plan["daf"]
     agents = plan["agents"]
-    placement = plan.get("placement") or {}
     learning = ROOT / "modules" / module / "assets" / "learning" / module / f"{daf}.learning.json"
     doc = json.loads(learning.read_text(encoding="utf-8"))
     sids = [s["id"] for s in doc["sugyot"]]
@@ -279,6 +255,19 @@ def content(work: Path, plan: dict, module: str, base: str, batch_pages: list | 
         " adjudicators' rulings in that evidence. Every topic is re-reviewed.")})
     cand = json.loads((work / "candidate.learning.json").read_text(encoding="utf-8"))
     same = unchanged_topics(module, daf, doc, cand, work, plan)
+    import semantic_repair_scope_v2 as scope
+    source_store = f"modules/{module}/source_store.js"
+    placement = plan.get("placement") or {}
+    renames = placement.get("lineIdRenames") or {}
+    placement_args = []
+    if placement:
+        if not (work / "files" / source_store).is_file():
+            raise SystemExit(f"the plan declares a placement change but files/{source_store} is missing")
+        for change in placement["changes"]:
+            placement_args += ["--placement-change", change]
+        for old_id, new_id in renames.items():
+            placement_args += ["--rename-line-id", f"{old_id}={new_id}"]
+        placement_args += ["--authorize", scope.SEGMENT_PLACEMENT_AUTHORIZATION, "--approval", placement["approval"]]
     write_json(tmp / "first-verified.json", {"reviewId": first, "summary": (
         f"First source-first pass under the measured process. Blind reviewer {first} ({agents[first]['model']})"
         " read the Hebrew first from a seeded packet of the page as found. No S1 or S2 was confirmed on this topic"
@@ -288,8 +277,7 @@ def content(work: Path, plan: dict, module: str, base: str, batch_pages: list | 
         sh("python3", "scripts/semantic_review_state.py", "first", "--module", module, "--sugya", s, "--review-id", first,
            "--reviewer-context-id", agents[first]["agentId"], "--verdict", verdict, "--evidence-file", str(tmp / evidence))
     sh("python3", "scripts/make_semantic_repair_manifest.py", "--module", module, "--daf", daf, "--type", "semantic-daf-certify" if same == set(sids) else "semantic-daf-repair",
-       "--review-id", first, "--all-sugyot", "--out", ".semantic-repair-manifest.json",
-       *placement_manifest_args(placement))
+       "--review-id", first, "--all-sugyot", *placement_args, "--out", ".semantic-repair-manifest.json")
     if batch_pages is not None:
         # The manifest on the branch always names every page built so far, so
         # the pre-commit scope check passes on each commit of the batch.
@@ -300,11 +288,9 @@ def content(work: Path, plan: dict, module: str, base: str, batch_pages: list | 
     registry = ROOT / "docs" / "reports" / "data" / f"{module}-semantic-certifications.json"
     commit(f"{TITLE} {daf}: first pass on the page as found ({first})", (registry,))
 
-    if cand.get("rashiTranslations") != rename_ids(doc.get("rashiTranslations"), placement.get("renames") or {}):
+    if cand.get("rashiTranslations") != scope._apply_renames(doc.get("rashiTranslations"), renames):
         raise SystemExit("candidate Rashi English differs from main: land it first in a rashi-translation-review PR")
     write_json(learning, cand, json_indent(learning))
-    if placement:
-        apply_placement(placement, module)
     extra = work / "files"
     if extra.exists():
         for f in extra.rglob("*"):
@@ -314,6 +300,8 @@ def content(work: Path, plan: dict, module: str, base: str, batch_pages: list | 
                     raise SystemExit(f"files/{rel} is not a tracked file; the write-up PR only changes existing files")
                 if KNOWN_FINDING_LIST.match(rel):
                     apply_known_finding_removals(f, rel, daf)
+                elif placement and rel == source_store:
+                    apply_placement(f, module, daf, placement)
                 else:
                     shutil.copy(f, ROOT / rel)
     sh("npm", "run", "-s", f"build:{module}")

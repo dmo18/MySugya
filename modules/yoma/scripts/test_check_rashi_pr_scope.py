@@ -210,6 +210,7 @@ class CheckAllowlistRatchetTestCase(unittest.TestCase):
     def test_pilot_cohort_needs_an_authorized_placement_with_renames(self):
         # Owner decision 2026-12-16. The cohort file is never always-allowed.
         self.assertNotIn(scope.RASHI_PILOT_COHORT, scope.ALWAYS_ALLOWED)
+        self.assertNotIn(scope.EN_CORRECTIONS, scope.ALWAYS_ALLOWED)
         good = {"authorization": "ownerApprovedSegmentPlacement", "lineIdRenames": {"yoma-002a-l01": "yoma-002a-l02"}}
         self.assertTrue(scope.placement_declares_renames(good))
         self.assertFalse(scope.placement_declares_renames(dict(good, authorization="self")))

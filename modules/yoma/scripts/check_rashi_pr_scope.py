@@ -102,6 +102,8 @@ KNOWN_FINDING_LISTS = {
 # it may follow an authorized segmentPlacement that declares line id renames.
 # semantic_repair_scope_v2.py proves the file changed by those renames only.
 RASHI_PILOT_COHORT = "docs/reports/data/rashi-pilot-cohort.json"
+# The English corrections name their line by id too (Yoma 81a, 2026-12-22).
+EN_CORRECTIONS = "modules/yoma/assets/en_corrections.json"
 
 
 def placement_declares_renames(placement) -> bool:
@@ -353,7 +355,7 @@ def main():
             or p.startswith(RASHI_STEP6_REPORT_PREFIX)
             or p.startswith(RASHI_STEP6_RECORDS_PREFIX)
             or (p == "modules/yoma/source_store.js" and catchword_row_ok)
-            or (p == RASHI_PILOT_COHORT and cohort_rename_ok)
+            or (p in (RASHI_PILOT_COHORT, EN_CORRECTIONS) and cohort_rename_ok)
             or (p.startswith(ASSURANCE_PREFIX) and assurance_ok)
         )
         if not allowed and not any(p.startswith(fp) for fp in FORBIDDEN_PREFIXES):
