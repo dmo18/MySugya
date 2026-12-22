@@ -31,6 +31,13 @@ const TRACTATE_META = {
   ]
 };
 TRACTATE_META.dataVersion = DATA_VERSION;  // always mirrors DATA_VERSION - never a stale literal
+TRACTATE_META.enCorrections = {
+  "kiddushin-044b-l41": {
+    "sefariaEn": "The Gemara comments: Rav Kahana <b>raised the objection and he resolved it:</b> The mishna refers to a case <b>where she became</b> like <b>an orphan in her father’s lifetime,</b> i.e., her father betrothed her to a man, and she was subsequently widowed or divorced while still a minor. In that case, the same <i>halakha</i> as that of an orphan applies to her, in that her father does not have the right to betroth her again, although he is still alive. If she then would betroth herself, her betrothal is not effective by Torah law, because she is still a minor. It does take effect by rabbinic law, and she can annul that marriage by performing refusal. This would not be a question for Ulla, as he stated his ruling in a case where it was the first betrothal of the minor.",
+    "en": "The Gemara comments: Rav Kahana <b>raised the objection and he resolved it:</b> The mishna refers to a case <b>where she became</b> like <b>an orphan in her father’s lifetime,</b> i.e., her father married her off to a man, and she was subsequently widowed or divorced while still a minor. In that case, the same <i>halakha</i> as that of an orphan applies to her, in that her father does not have the right to betroth her again, although he is still alive. If she then would betroth herself, her betrothal is not effective by Torah law, because she is still a minor. It does take effect by rabbinic law, and she can annul that marriage by performing refusal. This would not be a question for Ulla, as he stated his ruling in a case where it was the first betrothal of the minor.",
+    "reason": "Rashi: כגון שהשיאה אביה לאחר ונתארמלה או נתגרשה בקטנותה ... דכיון שהשיאה אין לאביה רשות בה. The father's authority ends when he marries her off (nisuin), not when he betroths her; after betrothal alone she returns to his authority and the resolution would fail. Steinsaltz's own Hebrew also says שהשיאה אביה, and Soncino writes 'marries (not merely betroths)'."
+  }
+};  // owner-approved, see assets/en_corrections.json
 const PERAKIM = [
   { n: 2, name_he: "הָאִישׁ מְקַדֵּשׁ", name_en: "HaIsh Mekadesh", topic: "Betrothal and divorce through an agent, and who may accept them", start: "42a", end: "44b" },
 ];
