@@ -1,0 +1,238 @@
+{
+ "reviewId": "mc1-26b-c7",
+ "daf": "26b",
+ "pageReading": "L1-2a: end of Rava's statement from 26a: the tanna of five lotteries follows neither R. Eliezer ben Yaakov nor R. Yehuda (Rashi: fire-pan lottery not R. Yehuda; ramp-to-altar not REbY). L2-10 Mishnah: tamid by 9/10/11/12, no fewer no more; itself 9; festival +1 water flask =10; afternoon 9+2 with two logs =11; Shabbat 9+2 with two frankincense bowls of the showbread =11; Shabbat in festival +1 water (=12). L10-15 Gemara: R. Abba / Rami bar Hama / R. Yochanan: water poured on the festival only with the morning tamid, proven since otherwise twelve would occur on a weekday afternoon. L15-18 Rav Ashi supports from the pourer told 'raise your hands' and pelted with etrogim; shema minah. L18-23 baraita R. Shimon ben Yochai: afternoon tamid needs two logs by two priests from 've-archu etzim' (Lev 1:7), since Lev 6:5 covers the morning. L24-29 challenge both are morning, do and do again; answers via ubi'er ubi'er, one vs two, ubi'er/ubi'aru or ve-arach/ve-archu; the two different verbs confirm. L30-32 R. Chiyya: lottery 13,14,15,16; a baraita of 17 is not REbY but R. Yehuda. L32-40 Mishnah: ram by 11 (flesh 5, innards, flour, wine 2 each); bull by 24 with parts; this for communal offerings, individual may be offered by one priest; flaying and cutting of both equal. L40-42 Gemara: equal in being valid by a non-priest; Chizkiya from Lev 1:7 fire needs priesthood, flaying and cutting do not. L43 catchword האי.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[2].label",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[9].label",
+    "sugyot[1].argumentFlow[9].text",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].misconceptions[3].correction",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[2].answer",
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8): R. Abba and R. Yehuda exchanged through the topic",
+   "quote": "R. Yehuda (some say Rami bar Hama, some say R. Yochanan)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "אמר ר' אבא ואיתימא רמי בר חמא"
+   },
+   "problem": "The water-libation statement is by R. Abba (or Rami bar Hama, or R. Yochanan), not R. Yehuda; and the baraita of seventeen follows R. Yehuda (line 32 אלא כרבי יהודה), not R. Abba. The topic exchanges the two names in every field listed.",
+   "fix": "Name R. Abba as author of the water-libation statement and R. Yehuda as the view the seventeen-baraita follows (also in Rashi's 'who says there was no lottery for the fire-pan')."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "names three tannaim",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "דלא כרבי אליעזר בן יעקב ודלא כר' יהודה"
+   },
+   "problem": "Line 1 names two tannaim, R. Eliezer ben Yaakov and R. Yehuda, not three. ahaMoment repeats 'differ from three tannaim at once'.",
+   "fix": "The line names two tannaim and says that one agrees with neither of them. / One view can differ from two tannaim at once."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "ההוא דלא כרבי אליעזר בן יעקב"
+   },
+   "problem": "Line 1 is an analytical attribution of a tanna's view, not a ruling; the field presents it as halacha.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "baraita: nine to twelve priests",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "מתני' תמיד קרב בתשעה"
+   },
+   "problem": "The count of nine to twelve priests is the Mishnah (מתני'), not a baraita.",
+   "fix": "Mishnah: nine to twelve priests"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "A Mishnah: R. Shimon ben Yochai says",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "תניא רשב\"י"
+   },
+   "problem": "R. Shimon ben Yochai's derivation is introduced by תניא, a baraita, not a Mishnah (the summary and display.whats call it a baraita).",
+   "fix": "A baraita: R. Shimon ben Yochai says"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (communal / individual)",
+   "quote": "with an communal's offering",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "אבל בקרבן יחיד אם רצה להקריב מקריב"
+   },
+   "problem": "The Mishnah says the 'if he wishes to offer, he offers' rule applies to an individual's offering, in contrast to communal offerings.",
+   "fix": "with an individual's offering"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42
+    ],
+    "quote": "נתינת אש בעיא כהונה הפשט וניתוח לא בעיא כהונה"
+   },
+   "problem": "Chizkiya derives only that putting fire needs priesthood and flaying and cutting do not; nothing on the page speaks of doubts or stringency.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en",
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English exchanged between lines",
+   "quote": "to bring the limbs up from the ramp to the altar, but they themselves, who brought them up to the ramp, would bring them up to the altar. Mishnah: the flesh by five - like the lamb of the daily-offering. The fine flour -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "ואחד לחביתין ואחד ליין"
+   },
+   "problem": "Rashi 5 (one for the chavitin, one for the wine, and this follows R. Eliezer) and Rashi 58 (to bring limbs up from the ramp... the flesh by five... the fine flour) carry each other's English.",
+   "fix": "rashi[5].en: 'one for the griddle-cakes, and one for the wine; and this follows Rabbi Eliezer'; rashi[58].en: 'to bring the limbs up from the ramp to the altar, but they themselves ... Mishnah: the flesh by five - like the lamb of the daily-offering. The fine flour -'."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en",
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English exchanged between lines",
+   "quote": "follow Rabbi Eliezer ben Yaakov but Rabbi Yehuda,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "אינו אלא בשעת נטילת לולב"
+   },
+   "problem": "Rashi 35 says the water libation is only at the time of taking the lulav; Rashi 53 says 'Rabbi Eliezer ben Yaakov but Rabbi Yehuda'. Their English is exchanged.",
+   "fix": "rashi[35].en: 'applies only at the time of taking the lulav.'; rashi[53].en: 'follow Rabbi Eliezer ben Yaakov but Rabbi Yehuda,'"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English says the opposite (valid / invalid)",
+   "quote": "being invalid by a non-priest",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60
+    ],
+    "quote": "שוין להיות כשירין בזר"
+   },
+   "problem": "כשירין means valid: flaying and cutting are valid when done by a non-priest.",
+   "fix": "being valid by a non-priest"
+  },
+  {
+   "id": "F11",
+   "layer": "layout",
+   "paths": [
+    "segments[yoma-026b-l05].layout",
+    "segments[yoma-026b-l39].layout"
+   ],
+   "severity": "S3",
+   "rule": "S3 layout label (owner layer)",
+   "quote": "",
+   "problem": "Segments l05 (afternoon, Shabbat, Shabbat within the festival) and l39 (communal vs individual, flaying and cutting) are Mishnah text but carry kind 'gemara'; the write-up correctly cites them as mishnah.",
+   "fix": "Mark both segments kind mishnah.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 61,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "relatedSugyot targets on 25a, 26a and 27a (their content is not in the packet)",
+  "Rashi 36 to 40 are linked to l24 although the words דנעביד חד stand in l26 (line 27); the lemma ואימא is on line 24, so not filed"
+ ]
+}

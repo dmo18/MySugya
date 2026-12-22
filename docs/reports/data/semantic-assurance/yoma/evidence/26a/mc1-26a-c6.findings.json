@@ -1,0 +1,281 @@
+{
+ "reviewId": "mc1-26a-c6",
+ "daf": "26a",
+ "pageReading": "1-3: what is the second mention of fat for; baraita: fat placed on the place of slaughter and brought up, respectful way. 3-6: Mishnah, third lottery (incense, new priests), fourth (ramp to altar, new with old). 6-7: taught no one performed incense twice; R. Chanina: it enriches. 7-11: Rav Pappa to Abaye, then olah too; Abaye: one frequent, one not. 11-18: Rava: ruling scholars come from Levi or Issachar; Judah too? he meant bringing out halakha. 18-20: R. Yochanan: no lottery for afternoon tamid. 20-28: three baraitot: incense; read lah; Rav Shmuel bar Rav Yitzchak: Shabbat, watches change. 28-31: too many lotteries? all came in morning. 31-34: Mishnah not like R. Eliezer ben Yaakov. 34-35: multitude vs. place of Shechina. 35-37: Rava: REBY and R. Yehuda differ, else too few lotteries; 'if you find a tanna who teaches five' left open; 38 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title",
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].argumentFlow[0].label",
+    "sugyot[2].misconceptions[1].misconception",
+    "sugyot[2].visualizableElements[0].item",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Shmuel bar Rav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "א\"ר יוחנן אין מפייסין"
+   },
+   "problem": "The statement that there is no lottery for the afternoon tamid is R. Yochanan's, not Rav Shmuel bar Rav's.",
+   "fix": "R. Yochanan"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].argumentFlow[6].label",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "R. Yochanan Yitzchak",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "אמר רב שמואל בר רב יצחק"
+   },
+   "problem": "The Shabbat answer is given by Rav Shmuel bar Rav Yitzchak; no 'R. Yochanan Yitzchak' is on the page.",
+   "fix": "Rav Shmuel bar Rav Yitzchak"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi helper English",
+   "quote": "the whole length of the ramp, and he goes and climbs the ramp, and when he reaches",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "בכלל עריכה אלא נתחים"
+   },
+   "problem": "This is the English of another line (33); this line speaks of what is included in the arranging and the head.",
+   "fix": "in the arranging, only pieces that are included in the flaying; from where do we include the head,"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi helper English",
+   "quote": "thought only the pieces included in the flaying belong to the arranging; from where do we include the head,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "כל הכבש והולך ועולה בכבש"
+   },
+   "problem": "This is the English of another line (3); this line speaks of the ramp.",
+   "fix": "the whole ramp, and he goes and climbs the ramp, and when he reaches"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi helper English",
+   "quote": "Catchword: 'That not' - printed at the foot of the page to show how the next amud begins; it is not a comment of its own.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "פדר בכלל המופשטים הוא"
+   },
+   "problem": "The line is real commentary about the fat, not the catchword.",
+   "fix": "the fat is included among the flayed parts, so for what"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi helper English",
+   "quote": "the fat is already included among the flayed parts, so for what purpose",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "דלא"
+   },
+   "problem": "The line is only the page-end catchword.",
+   "fix": "Catchword: 'That not', the first word of the next amud's Rashi."
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi helper English",
+   "quote": "the place where the limbs are, he takes them; and thus we learned",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "דכי כתיב עושר אדלא שכיחא"
+   },
+   "problem": "This is the English of line 34; this line says wealth is written of the uncommon service.",
+   "fix": "that when wealth is written, it is about what is uncommon, for if"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi helper English",
+   "quote": "that when wealth is written about, it is regarding what is uncommon, for if",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "למקום שהאיברים שם נוטלן"
+   },
+   "problem": "This is the English of line 15; this line speaks of the place where the limbs are.",
+   "fix": "to the place where the limbs are, he takes them; and so we learned"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "baraita: the third and fourth lotteries",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "הפייס השלישי חדשים"
+   },
+   "problem": "The step is the Mishnah, not a baraita.",
+   "fix": "Mishnah: the third and fourth lotteries"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Mishnah says it of one act",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "לכדתניא כיצד היה עושה"
+   },
+   "problem": "The 'respectful way' words are in a baraita (לכדתניא), not the Mishnah.",
+   "fix": "The baraita says it of one act"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "כיצד היה עושה נותן"
+   },
+   "problem": "The page states no halachic ruling here; the topic is analytical.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "נותן את הפדר"
+   },
+   "problem": "Nothing on the page or in Rashi mentions the Rambam or a later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Which three tribes does Rava name",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "משבט לוי או משבט יששכר"
+   },
+   "problem": "Rava names two tribes, Levi and Issachar; Judah is raised against him.",
+   "fix": "Which two tribes does Rava name, and how is the question from Judah answered?"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 456,
+  "rashiLinesChecked": 42,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Chullin 27a and Shekalim 13a references in Rashi were not looked up (outside the packet)."
+ ]
+}

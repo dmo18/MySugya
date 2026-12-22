@@ -1,0 +1,300 @@
+{
+ "reviewId": "mc1-26a-c4",
+ "daf": "26a",
+ "pageReading": "1-3 baraita on placing the fat (answer to 'for what does it come'). 3-6 Mishnah: third lottery new to incense, fourth new with old for ramp to altar. 6-11 never twice, R. Chanina enriches; Rav Pappa to Abaye on burnt offering; frequent vs not. 11-18 Rava: Levi or Issachar; Judah; drawing out halakha. 18-31 R. Yochanan no afternoon lottery; three baraitot (incense; lah; Shabbat, R. Shmuel bar R. Yitzchak); too many lotteries, all came in the morning. 31-37 Mishnah not like R. Eliezer b. Yaakov; grounds; Rava; five-lottery sentence cut off; 38 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.title",
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.learnerQuestion",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].argumentFlow[0].label",
+    "sugyot[3].argumentFlow[0].text",
+    "sugyot[3].argumentFlow[2].text",
+    "sugyot[3].misconceptions[1].misconception",
+    "sugyot[3].misconceptions[2].misconception",
+    "sugyot[3].visualizableElements[0].item",
+    "sugyot[3].visualizableElements[1].item",
+    "sugyot[3].quizSeeds[0].question",
+    "sugyot[3].quizSeeds[2].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P8",
+   "quote": "R. Yehuda",
+   "problem": "Through this topic R. Yehuda and R. Eliezer ben Yaakov are exchanged: the Mishnah is said to differ from R. Yehuda, the Tamid mishnah is given to him, and the Rashi fire-pan and ramp positions are swapped. It contradicts the summary and glossary.",
+   "fix": "The Mishnah is not like R. Eliezer ben Yaakov, who says the one who brings the limbs up to the ramp brings them up to the altar; R. Yehuda has no fire-pan lottery and R. Eliezer ben Yaakov has one in place of the ramp-to-altar lottery.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "מתניתין דלא כרבי אליעזר"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate this line",
+   "quote": "the priestly watches are renewed, and a watch that served",
+   "problem": "The helper English belongs to another Rashi line and does not say what this line says.",
+   "fix": "it were not so, everyone would turn out wealthy. Who rules -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "נמצאו הכל עשירים"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate this line",
+   "quote": "it were not so, everyone would turn out wealthy. Who rules -",
+   "problem": "The helper English belongs to another Rashi line and does not say what this line says.",
+   "fix": "and the watches are renewed - and a watch that served",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "ומשמרות מתחדשות"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate this line",
+   "quote": "It is not proper conduct - to appear like one",
+   "problem": "The helper English belongs to another Rashi line and does not say what this line says.",
+   "fix": "for who shall merit the morning one and who the",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "מי יזכה לשל שחרית"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate this line",
+   "quote": "for who shall merit the morning one and who the",
+   "problem": "The helper English belongs to another Rashi line and does not say what this line says.",
+   "fix": "It is not proper conduct - to appear like one",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "לאו אורח ארעא"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate this line",
+   "quote": "the place where the limbs are, he takes them; and thus we learned",
+   "problem": "The helper English belongs to another Rashi line and does not say what this line says.",
+   "fix": "afternoon one. He brings it up to the altar -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "הוא מעלה לגבי"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate this line",
+   "quote": "afternoon one. He brings it up to the altar -",
+   "problem": "The helper English belongs to another Rashi line and does not say what this line says.",
+   "fix": "the place where the limbs are, he takes them; and thus we learned",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "למקום שהאיברים שם"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "four",
+   "problem": "Only three baraitot are brought against R. Yochanan (lines 20 to 26), as this topic's own summary of them and the page summary say.",
+   "fix": "three baraitot",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "מיתיבי כשם שמפייסין"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three tribes",
+   "problem": "Rava names two tribes, Levi and Issachar; Judah is raised in a challenge and not added.",
+   "fix": "Which two tribes does Rava name, and how is the question from Judah answered?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "משבט לוי או"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "the Mishnah that names both lo and lah",
+   "problem": "The text naming lo and lah is a baraita, not a Mishnah.",
+   "fix": "How does the Gemara answer the baraita that names both lo and lah?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "והתניא כשם שמפייסין"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[1].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Mishnah calls it the respectful way",
+   "problem": "The respectful-way statement is a baraita, not the Mishnah.",
+   "fix": "The baraita calls it the respectful way toward on high",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "לכדתניא כיצד היה"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The page states no halakhic conclusion; the text derives a ruling and records how objections were answered.",
+   "fix": "Leave empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "אין מפייסין על תמיד"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added fact beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "Nothing on the page or in Rashi mentions the Rambam.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "כיצד היה עושה"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S3",
+   "rule": "S3 layer",
+   "quote": "the Gemara derived",
+   "problem": "The context lines show the derivation is a baraita's (דתניא).",
+   "fix": "a baraita derived"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 230,
+  "rashiLinesChecked": 42,
+  "segmentsChecked": 13
+ },
+ "notChecked": [
+  "Chullin 27a content itself; only Rashi's citation of it was checked"
+ ]
+}

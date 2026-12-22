@@ -1,0 +1,130 @@
+{
+  "reviewId": "mc1-25a-c3",
+  "daf": "25a",
+  "pageReading": "L1-3: the question (continuing Rav Nachman's proof from the mishna cited at the foot of 24b) whether the stripping that leaves only trousers is about those who won the lottery; Rav Huna bar Yehuda in Rav Sheshet's name: no, about those who did not win. L3-7: the Gemara supports this (hakhi nami mistabra): if the winners, how were they left with only trousers, when a baraita (vehatanya) derives from 'and linen trousers shall be on his flesh' that nothing precedes the trousers. L7-10: the other side (Rav Nachman) answers: sacred trousers were put on while non-sacred garments were still on, then the non-sacred garments removed. L10-17: Rav Sheshet's proof from a baraita: the Chamber of Hewn Stone like a large basilica, lottery in its east, elder sitting in its west, priests standing in a kulyar circle, the appointee takes the mitre off one priest's head and the count starts from him; is there a mitre in non-sacred garments? L17-19: yes, as Rav Yehuda (or Rav Shmuel bar Yehuda) taught: a priest whose mother made him a tunic serves in it an individual service (avodat yachid). L19-35: Abaye infers the chamber was half sacred half non-sacred (elder cannot sit in courtyard except Davidic kings; lottery needs 'in the house of God we walk with the throng'), and had two doorways (mishnayot: built in non-sacred, open to sacred, inside sacred; built in sacred, open to non-sacred, inside non-sacred). L35-42 Mishnah: second lottery: slaughter, sprinkle, inner altar ash, menorah, limbs to the ramp (head and leg, two forelegs, tail and leg, breast and throat, two flanks, innards, fine flour, chavitin, wine); thirteen priests won. Ben Azzai said before Rabbi Akiva in the name of Rabbi Yehoshua: it was offered in the way it walks. L42-48 Gemara: dilemma, one lottery for one service or for each service; come hear: four lotteries there, if for each there would be many; Rav Nachman bar Yitzchak: four times they entered, each with many lotteries. L49 catchword ta. Nothing decided on the amud on either question; no halachic ruling stated.",
+  "findings": [
+    {
+      "id": "F1",
+      "layer": "writeup",
+      "paths": ["sugyot[0].display.whats"],
+      "severity": "S2",
+      "rule": "S2 beyond the page (later practice/codification added)",
+      "quote": "The Rambam rules in accordance with this view.",
+      "hebrew": {"src": "g", "lines": [33, 34], "quote": "שני פתחים היו לה"},
+      "problem": "Nothing on the page mentions the Rambam or any later ruling; Abaye's inference ends at the two doorways.",
+      "fix": "Delete the sentence."
+    },
+    {
+      "id": "F2",
+      "layer": "writeup",
+      "paths": ["sugyot[0].learning.ahaMoment"],
+      "severity": "S2",
+      "rule": "S2 beyond the page (later practice/codification added)",
+      "quote": "The Rambam rules in accordance with this view.",
+      "hebrew": {"src": "g", "lines": [27, 28], "quote": "חציה בקדש וחציה בחול"},
+      "problem": "Added claim about the Rambam's ruling, not on the page.",
+      "fix": "Delete the sentence."
+    },
+    {
+      "id": "F3",
+      "layer": "writeup",
+      "paths": ["sugyot[0].learning.coreMove"],
+      "severity": "S1",
+      "rule": "S1 reversed term (individual/communal)",
+      "quote": "may serve in it an communal service",
+      "hebrew": {"src": "g", "lines": [19], "quote": "עובד בה עבודת יחיד"},
+      "problem": "The Hebrew says an individual service (avodat yachid), not a communal one.",
+      "fix": "may serve in it an individual service"
+    },
+    {
+      "id": "F4",
+      "layer": "rashiEn",
+      "paths": ["rashi[22].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English says the opposite (P7)",
+      "quote": "an communal service in it",
+      "hebrew": {"src": "r", "lines": [22], "quote": "בה עבודת יחיד"},
+      "problem": "Rashi quotes avodat yachid, an individual service; the English says communal.",
+      "fix": "an individual service in it."
+    },
+    {
+      "id": "F5",
+      "layer": "writeup",
+      "paths": ["sugyot[0].finalRuling"],
+      "severity": "S2",
+      "rule": "P3 bottom line",
+      "quote": "The halacha follows this conclusion",
+      "hebrew": {"src": "g", "lines": [33], "quote": "אלא לאו ש\"מ שני"},
+      "problem": "The topic is analytical (the garments dispute is undecided, Abaye's inference is about the chamber's layout); no halachic ruling is stated on these lines, and the field copies the takeaway as a ruling.",
+      "fix": "Leave finalRuling empty."
+    },
+    {
+      "id": "F6",
+      "layer": "writeup",
+      "paths": ["sugyot[1].finalRuling"],
+      "severity": "S2",
+      "rule": "P3 bottom line",
+      "quote": "The halacha follows this conclusion",
+      "hebrew": {"src": "g", "lines": [42, 43], "quote": "איבעיא להו כשהן מפייסין"},
+      "problem": "The dilemma stays open on this amud (resolution says so); a halacha line here contradicts the topic's own resolution.",
+      "fix": "Leave finalRuling empty."
+    },
+    {
+      "id": "F7",
+      "layer": "writeup",
+      "paths": ["sugyot[0].quizSeeds[0].answer"],
+      "severity": "S2",
+      "rule": "S2 wrong layer credited",
+      "quote": "yet a Mishnah teaches from 'and linen trousers shall be on his flesh' that nothing precedes the trousers",
+      "hebrew": {"src": "g", "lines": [5, 6], "quote": "והתניא מניין שלא יהא דבר"},
+      "problem": "The source is a baraita (vehatanya), not a Mishnah.",
+      "fix": "yet a baraita teaches from 'and linen trousers shall be on his flesh' that nothing precedes the trousers"
+    },
+    {
+      "id": "F8",
+      "layer": "writeup",
+      "paths": ["sugyot[1].display.whats", "sugyot[1].argumentFlow[2].text", "sugyot[1].misconceptions[2].correction"],
+      "severity": "S1",
+      "rule": "S1 wrong speaker / names exchanged (P8)",
+      "quote": "before Rabbi Yehoshua in the name of Rabbi Akiva",
+      "hebrew": {"src": "g", "lines": [40, 41], "quote": "לפני ר' עקיבא משום ר' יהושע"},
+      "problem": "The Mishnah says Ben Azzai spoke before Rabbi Akiva in the name of Rabbi Yehoshua; the write-up exchanges the two sages (the misconception correction even quotes mishum Rabbi Yehoshua against its own English). The summary has it right, so the screen also contradicts itself.",
+      "fix": "before Rabbi Akiva in the name of Rabbi Yehoshua"
+    },
+    {
+      "id": "F9",
+      "layer": "rashiEn",
+      "paths": ["rashi[7].en", "rashi[11].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English exchanged between lines (P7)",
+      "quote": "And an elder - of the court, who instructs them in the order",
+      "hebrew": {"src": "r", "lines": [7], "quote": "כשהפשיטום: לשכת הגזית. ששם"},
+      "problem": "Rashi 7 says 'when they stripped them. The Chamber of Hewn Stone: for there' and Rashi 11 says 'And an elder: of the court, who instructs them in the order'; their English lines are exchanged.",
+      "fix": "rashi[7].en: when they strip them. The Chamber of Hewn Stone - for there; rashi[11].en: And an elder - of the court, who instructs them in the order"
+    },
+    {
+      "id": "F10",
+      "layer": "rashiEn",
+      "paths": ["rashi[26].en", "rashi[54].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English exchanged between lines (P7)",
+      "quote": "there is no further lottery for the remaining twelve services, but rather",
+      "hebrew": {"src": "r", "lines": [26], "quote": "ויבא המלך דוד וישב לפני"},
+      "problem": "Rashi 26 cites II Samuel 7 (King David came and sat before) and Rashi 54 says there is no further lottery for the other twelve services; their English lines are exchanged.",
+      "fix": "rashi[26].en: (II Samuel 7), 'and King David came and sat before; rashi[54].en: there is no further lottery for the remaining twelve services, but rather"
+    },
+    {
+      "id": "F11",
+      "layer": "layout",
+      "paths": ["segments[yoma-025a-l37].layout", "segments[yoma-025a-l40].layout"],
+      "severity": "S3",
+      "rule": "S3 layout (owner layer)",
+      "quote": "",
+      "problem": "Segments l37 and l40 (lines 37 to 42, the rest of the Mishnah's list and Ben Azzai) are tagged kind gemara, though they stand before the gemara heading on line 42 and are Mishnah text; the write-up rightly treats them as Mishnah.",
+      "fix": "Tag both segments as mishna.",
+      "doubt": true
+    }
+  ],
+  "counts": {"writeupFieldsChecked": 62, "rashiLinesChecked": 61, "segmentsChecked": 12},
+  "notChecked": ["relatedSugyot targets (23a, 24a, 22b, 25b) are not in the packet and could not be checked."]
+}

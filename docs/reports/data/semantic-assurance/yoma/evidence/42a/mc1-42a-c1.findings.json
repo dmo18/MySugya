@@ -1,0 +1,256 @@
+{
+ "reviewId": "mc1-42a-c1",
+ "daf": "42a",
+ "pageReading": "Lines 1-3: weights, continuing Ravin's report in R. Yonatan's name from 41b: heifer ten zuz, goat two sela, leper a shekel. Lines 3-6: R. Yochanan: R. Shimon ben Chalafta and the Rabbis dispute the heifer's strip, ten or a shekel, with a mnemonic. Lines 6-10: R. Yirmeya of Difti tells Ravina the dispute is about the goat; mnemonic from the death of Ravya bar Kisi. Lines 10-13: R. Yitzchak heard of two slaughters, heifer and the High Priest's bull, one valid and one invalid by a non-priest, and does not know which. Lines 13-16: Rav and Shmuel dispute it, unassigned. Lines 16-19: Rav is shown to invalidate the heifer, from R. Zeira's statement and Rav's comment 'Elazar' and 'statute'. Lines 19-22: Gemara to Rav: the bull has 'Aaron' and 'statute'; slaughter is not a service; then the heifer too should be valid; it is Temple upkeep sanctity. Lines 22-25: is it not all the more so valid? Rav Shisha: like leprous marks, not a service yet needing a priest. Lines 25-29: Gemara to Shmuel: the heifer has 'Elazar' and 'statute'; 'before him' means a non-priest slaughters and Elazar watches. Lines 29-32: Rav takes 'before him' as not diverting attention; Shmuel learns that from 'in his sight' at the burning; Rav applies one to slaughter and one to burning. Lines 32-36: why both are needed. Lines 36-37: what is excluded? The first suggestion, gathering ash and filling water, is cut off. Line 38: catchword. No ruling is given.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Ravin in the name of R. Yonatan (continued from 41b)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "אמר ר' יצחק שתי שחיטות שמעתי"
+   },
+   "problem": "The statement about two slaughters opens with its own speaker formula and is R. Yitzchak's, not Ravin's. It also contradicts this step's own label.",
+   "fix": "R. Yitzchak"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "Rashi: wherever 'statute' is written, it is dispensable.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "וכל היכא דכתי' חוקה עיכובא הוא"
+   },
+   "problem": "Rashi says the word 'statute' makes the matter indispensable. 'Dispensable' is the opposite, undoes the proof, and contradicts the glossary.",
+   "fix": "Rashi: wherever 'statute' is written, it is indispensable."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "If so, the heifer too should be invalid.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     21
+    ],
+    "quote": "אי הכי פרה נמי"
+   },
+   "problem": "The Gemara asks that if slaughter is not a service, the heifer too should be valid by a non-priest, like the bull. 'Invalid' reverses the objection.",
+   "fix": "If so, the heifer too should be valid."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[8].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "Rashi cites for this the Mishnah 'he shall be brought to Aaron the priest'.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39,
+     41
+    ],
+    "quote": "דכתיב (ויקרא יג) (כנגע נראה) והובא אל אהרן הכהן"
+   },
+   "problem": "Rashi introduces the words with 'as it is written' and they are a verse in Leviticus 13, not a Mishnah.",
+   "fix": "Rashi cites for this the verse 'he shall be brought to Aaron the priest'."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[9].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav and Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     27
+    ],
+    "quote": "ולשמואל דאמר פרו פסולה מאי שנא פרו"
+   },
+   "problem": "The anonymous Gemara asks this question about Shmuel's view. Rav and Shmuel do not speak here, and Shmuel is the one being questioned.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "למעוטי מאי אילימא למעוטי אסיפת אפרה"
+   },
+   "problem": "Nothing on the amud mentions the Rambam or any later ruling, and the amud ends in an open question. 'This view' also names no view.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion: Rav invalidates a non-priest's slaughter of the red heifer and validates it for the High Priest's bull; Shmuel holds the reverse.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     16
+    ],
+    "quote": "חד אמר פרה פסולה פרו כשרה וחד אמר פרו פסולה פרה כשרה"
+   },
+   "problem": "The page states no halacha between Rav and Shmuel; it is an undecided dispute, as learning.resolution says. The text presents two opposite views as one ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, opposite of the Hebrew",
+   "quote": "the word 'statute' is written, it is dispensable.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23,
+     23
+    ],
+    "quote": "חוקה עיכובא הוא"
+   },
+   "problem": "The Hebrew says that 'statute' is a matter of indispensability; the English says the opposite.",
+   "fix": "the word 'statute' is written, it is indispensable. 'Aaron and a statute' -"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "since it is slaughtered on the Mount of Anointing; therefore",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28,
+     28
+    ],
+    "quote": "לכם לחקת עולם לכפר על בני ישראל"
+   },
+   "problem": "This line is the end of the verse in Leviticus 16:34. The English is a translation of Rashi line 33.",
+   "fix": "an eternal statute for you, to atone for the Children of Israel.'"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "an eternal statute for you, to atone for the Children of Israel.'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33,
+     33
+    ],
+    "quote": "שהרי שחיטתה בהר המשחה הלכך"
+   },
+   "problem": "This line gives Rashi's reason that the heifer lacks altar sanctity. The English is a translation of Rashi line 28.",
+   "fix": "since it is slaughtered on the Mount of Anointing; therefore"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "'before him,' it follows that the slaughtering does not pertain to Elazar",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35,
+     35
+    ],
+    "quote": "העבודות שוות בה"
+   },
+   "problem": "This line says that all the services are equal in the heifer and then opens the next comment. The English is a translation of Rashi line 42.",
+   "fix": "its services are equal. 'And is this not a fortiori"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "its services are equal. 'And is this not a fortiori",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42,
+     42
+    ],
+    "quote": "לפניו מכלל דהשחיטה לאו אאלעזר"
+   },
+   "problem": "This line explains that 'before him' implies the slaughter is not said of Elazar. The English is a translation of Rashi line 35.",
+   "fix": "'before him,' it follows that the slaughtering does not pertain to Elazar"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 138,
+  "rashiLinesChecked": 52,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page: only the packet was available.",
+  "Verse references were checked from general knowledge of the verses, since the packet has no Bible text."
+ ]
+}

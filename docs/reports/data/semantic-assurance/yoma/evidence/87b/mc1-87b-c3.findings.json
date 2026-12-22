@@ -1,0 +1,331 @@
+{
+ "reviewId": "mc1-87b-c3",
+ "daf": "87b",
+ "pageReading": "Lines 1-5: (Rav, reciting a portion) goes back to the beginning for R. Chiyya, bar Kappara and R. Shimon son of Rabbi, but not for R. Chanina bar Chama, who is offended; Rav goes to him thirteen Yom Kippur eves and he is not appeased. 6-8: how could Rav, given R. Yosei bar Chanina's limit of three; Rav is different (Rashi: stringent with himself). 8-10: how could R. Chanina, given Rava's saying on one who forgoes his due. 10-14: R. Chanina dreamed Rav was hung on a palm, a sign of headship, so he was not appeased, so that Rav would go to Babylonia (Rashi: he feared dying). 15-22: baraita on confession with nightfall, before the meal, after it, and at evening, shacharit, musaf, mincha, ne'ila. 22-23: individual after his prayer, prayer leader in the middle. 24-35: wordings of Rav, Shmuel, Levi, R. Yochanan, R. Yehuda, Rav Hamnuna; the last is Rava's all year and Rav Hamnuna Zuta's on Yom Kippur. 35-41: Mar Zutra, 'But we have sinned' suffices; bar Hamdudei on Shmuel standing. 41-45: mishnah, three times a year priests raise hands four times a day. 45-47: closing of the gates: Rav, added prayer; Shmuel, 'What are we'. 47-49: objection, seven and confession at ne'ila. 49-51: tannaim, baraita of R. Meir and the Sages on ending with confession; Shmuel refuted. 51-52: Ulla bar Rav before Rava; Rav Huna son of Rav Natan on the individual. 52-54: Rav, ne'ila exempts the evening prayer; conflict with his ruling that it is optional; he spoke for the view that it is obligatory. 54-56: objection from a teaching listing ne'ila and an evening prayer of seven resembling eighteen; R. Chanina ben Gamliel, full eighteen; cut off at the catchword on 57.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].visualizableElements[0].item",
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong person (P8)",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "אתא ר' חנינא (בר) חמא אמר כולי האי"
+   },
+   "problem": "The sage who came in last, for whom Rav did not go back, who was offended and was not appeased, is R. Chanina bar Chama, not Rava. Rava appears in this topic only as the author of the saying on lines 9 to 10. The same fields and the summary elsewhere name R. Chanina, so the screen contradicts itself.",
+   "fix": "Replace 'Rava' with 'R. Chanina' (R. Chanina bar Chama) in every listed field."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "R. Chanina bar Chama sa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "והאמר רבא כל המעביר על"
+   },
+   "problem": "The saying that one who forgoes his due has all his sins passed over is Rava's. It is raised against R. Chanina, not said by him.",
+   "fix": "'Rava says that whoever forgoes his due...' and 'Rava said: whoever forgoes his due...'"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of Rashi",
+   "quote": "he was lenient with himself",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "מחמיר היה לעצמו"
+   },
+   "problem": "Rashi says Rav was stringent with himself. 'Lenient' reverses it and contradicts the other fields of the topic.",
+   "fix": "Rashi: he was stringent with himself."
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 opposite of the Hebrew",
+   "quote": "he was lenient with himself",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "מחמיר היה לעצמו"
+   },
+   "problem": "The Hebrew means he was stringent with himself. The English says the opposite.",
+   "fix": "'Rav is different' - he was stringent with himself."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "רב שאני ור' חנינא היכי"
+   },
+   "problem": "Nothing on the page mentions the Rambam or a ruling. The topic is a narrative with two answers.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "בעי למעבד רשותא ולא איפייס כי היכי דליזיל"
+   },
+   "problem": "The page reports one sage's act because of one dream. It says nothing about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "at four times in the year",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "בשלשה פרקים בשנה"
+   },
+   "problem": "The mishnah says three times in the year. Only the raising of hands in the day is four times. The step's own label says three.",
+   "fix": "at three times in the year the priests raise their hands four times in the day"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "These are the four times",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44
+    ],
+    "quote": "ואלו הן שלשה פרקים"
+   },
+   "problem": "The mishnah says 'these are the three times', and three are then listed.",
+   "fix": "These are the three times: fasts, ma'amadot and Yom Kippur."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "citing a Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49
+    ],
+    "quote": "דתניא יום הכפורים עם חשיכה"
+   },
+   "problem": "The dispute of R. Meir and the Sages is introduced with 'detanya', a baraita, as the step and the overview of the same topic say. It is not a mishnah.",
+   "fix": "citing a baraita"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[11].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number in Rashi",
+   "quote": "the first four blessings, the last four",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52
+    ],
+    "quote": "ג' ראשונות וג' אחרונות"
+   },
+   "problem": "Rashi says the first three and the last three, with Havinenu in the middle, which makes seven. Four and four with one between would make nine.",
+   "fix": "the seven are the first three blessings, the last three, and Havinenu in the middle"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: Shmuel's view of ne'ila is refuted",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50,
+     51
+    ],
+    "quote": "תיובתא דשמואל תיובתא"
+   },
+   "problem": "The page states a refutation of Shmuel, not a halachic ruling. The topic's own resolution says its last objection is cut off on this amud, so P3 requires this field to be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 English of another line",
+   "quote": "who forgives. 'and the Sages say' - wherever",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "שאר ימות השנה אין נשיאות כפים"
+   },
+   "problem": "This is the English of Rashi line 34. Line 26 says that on the rest of the days of the year there is no raising of hands.",
+   "fix": "the rest of the days of the year, there is no raising of hands"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 English of another line",
+   "quote": "the rest of the days of the year, there is no raising of hands",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "הסולחן וחכמים אומרים כל מקום"
+   },
+   "problem": "This is the English of Rashi line 26. Line 34 completes 'the God who forgives' and opens the comment on the Sages.",
+   "fix": "who forgives. 'and the Sages say' - wherever"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 English of another line",
+   "quote": "he wishes to conclude with a confession, he may conclude - this is what I have heard,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "אנו ומה חיינו. אומר ואינו מתפלל"
+   },
+   "problem": "This is the English of Rashi line 36. Line 30 explains Shmuel: he says these words and does not pray.",
+   "fix": "are we, what is our life' - he says this and does not pray."
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 English of another line",
+   "quote": "are we, what is our life - he says this and does not pray.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "רצה לחתום בוידוי חותם כך שמעתי"
+   },
+   "problem": "This is the English of Rashi line 30. Line 36 says that if he wishes to conclude with confession he may, 'so I have heard'.",
+   "fix": "he wishes to conclude with a confession, he may conclude - this is what I have heard,"
+  },
+  {
+   "id": "F16",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-087b-l27].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 bold word not in the Hebrew",
+   "quote": "I have committed before You, erase",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "ומה שחטאתי מרוק ברחמיך"
+   },
+   "problem": "The bold (translated) words include 'before You', which this clause of the Hebrew does not have. The meaning is not changed.",
+   "fix": "Take 'before You' out of the bold text."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 56,
+  "rashiLinesChecked": 57,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna, and the wording of the Tosefta, Yerushalmi and Bavli passages Rashi cites, which are not in the packet."
+ ]
+}

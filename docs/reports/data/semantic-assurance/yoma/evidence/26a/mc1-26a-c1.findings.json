@@ -1,0 +1,290 @@
+{
+ "reviewId": "mc1-26a-c1",
+ "daf": "26a",
+ "pageReading": "Lines 1 to 3: Gemara (continuing from 25b's ואידך פדר אחרינא) asks למאי אתא and answers with a baraita: the fat is placed over the place of slaughter and brought up, the respectful way (Rashi 1 to 7). Lines 3 to 6: Mishnah, third lottery for the incense only for new priests, fourth for new with old to bring limbs from ramp to altar. Lines 6 to 7: תנא no man ever repeated the incense; R. Chanina: it enriches. Lines 7 to 11: Rav Pappa to Abaye, why not the burnt offering (Deut 33:10 to 11); Abaye: frequent vs infrequent. Lines 11 to 18: Rava, a scholar who rules comes only from Levi or Issachar; Judah raised; answered as bringing a teaching out according to halakha. Lines 18 to 31: R. Yochanan, no lottery for afternoon tamid; three baraitot raised (lines 20, 22, 24): incense, read lah, Shabbat per Rav Shmuel bar Rav Yitzchak (watches renew); then objection that the initial assumption yields too many lotteries, answered all came in the morning. Lines 31 to 37: Mishnah not like R. Eliezer ben Yaakov (same priest ramp and altar); dispute king's glory vs not proper conduct; Rava: R. Eliezer ben Yaakov and R. Yehuda do not share views or too few lotteries (Rashi: R. Yehuda no fire-pan lottery, REBY fire-pan lottery instead of ramp-to-altar); line 37 a tanna who teaches five, cut off; line 38 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "four baraitot",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     26
+    ],
+    "quote": "מיתיבי כשם שמפייסין"
+   },
+   "problem": "Three baraitot are raised against R. Yochanan (line 20 מיתיבי, line 22 והתניא, line 24 והתניא), and the topic's own display.whats and visualizableElements say three. Several fields say four.",
+   "fix": "three baraitot (and 'all three', 'three baraitot, three answers')"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.title",
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].learning.memoryAnchor",
+    "sugyot[3].argumentFlow[2].label",
+    "sugyot[3].argumentFlow[2].text",
+    "sugyot[3].misconceptions[1].misconception",
+    "sugyot[3].misconceptions[1].correction",
+    "sugyot[3].visualizableElements[1].item",
+    "sugyot[3].quizSeeds[2].question",
+    "sugyot[3].quizSeeds[2].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged)",
+   "quote": "R. Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "אמר רבא לא רבי אליעזר בן יעקב אית ליה דרבי יהודה"
+   },
+   "problem": "Rava is the speaker (line 35 אמר רבא), and the view he says R. Eliezer ben Yaakov does not share is R. Yehuda's (no fire-pan lottery, Rashi 39 to 40). The topic exchanges Rava and R. Yehuda throughout: R. Yehuda is made the speaker and Rava the holder of the fire-pan view.",
+   "fix": "Rava: R. Eliezer ben Yaakov does not hold R. Yehuda's view, nor R. Yehuda his, or the lotteries would be too few (Rashi: R. Yehuda has no lottery for the fire-pan)"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "reading each Mishnah differently",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     24
+    ],
+    "quote": "והתניא כשם שמפייסין"
+   },
+   "problem": "The three sources answered are baraitot (תניא, מיתיבי), not mishnayot; the topic's finalRuling itself says 'each baraita'.",
+   "fix": "reading each baraita differently"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "הכא בשבת עסקינן"
+   },
+   "problem": "The topic is analytical (reconciling baraitot with R. Yochanan); no line states a halachic ruling, so the field presents the write-up's own conclusion as halacha.",
+   "fix": "(empty)"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice added)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "וזה הוא דרך כבוד של מעלה"
+   },
+   "problem": "Nothing on the page or in Rashi mentions the Rambam or any later ruling; the sentence adds a claim from outside the page.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[3].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The baraita says the fourth was for new together with old.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "והרביעי חדשים עם ישנים"
+   },
+   "problem": "The fourth lottery 'new with old' is stated in the Mishnah (מתני' line 3), not in a baraita.",
+   "fix": "The Mishnah says the fourth was for new together with old."
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line (exchanged with another line), P7",
+   "quote": "It is not proper conduct - to appear like one",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "בשחיטת חולין (דף כז.) דאיצטריך"
+   },
+   "problem": "The helper English of Rashi 2 translates a different Rashi line; it says nothing of what line 2 says.",
+   "fix": "in tractate Chullin (27a), that it was needed since it is said 'and he shall flay' [and] 'and they shall arrange'; I would have"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line (exchanged with another line), P7",
+   "quote": "in tractate Chullin (27a), that it was needed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "לאו אורח ארעא. למיתחזי כמאן"
+   },
+   "problem": "The helper English of Rashi 37 translates a different Rashi line; it says nothing of what line 37 says.",
+   "fix": "It is not proper conduct - to appear like one"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line (exchanged with another line), P7",
+   "quote": "for whom the matter is a burden. Not Rabbi Eliezer ben Yaakov",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "פדר בכלל המופשטים הוא ולמאי"
+   },
+   "problem": "The helper English of Rashi 5 translates a different Rashi line; it says nothing of what line 5 says.",
+   "fix": "the fat is already included among the flayed parts, so for what purpose"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line (exchanged with another line), P7",
+   "quote": "the fat is already included among the flayed parts, so for what purpose",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "דטריח ליה מילתא: לא ר\"א בן יעקב"
+   },
+   "problem": "The helper English of Rashi 38 translates a different Rashi line; it says nothing of what line 38 says.",
+   "fix": "for whom the matter is a burden. Not Rabbi Eliezer ben Yaakov"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line (exchanged with another line), P7",
+   "quote": "for who shall merit the morning one and who the",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "דהילכתא. להורות כדת וכהלכה:"
+   },
+   "problem": "The helper English of Rashi 18 translates a different Rashi line; it says nothing of what line 18 says.",
+   "fix": "with the law - to rule according to the statute and the law."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line (exchanged with another line), P7",
+   "quote": "with the law - to rule according to the statute and the law.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "מי יזכה לשל שחרית ומי לשל בין"
+   },
+   "problem": "The helper English of Rashi 27 translates a different Rashi line; it says nothing of what line 27 says.",
+   "fix": "for who shall merit the morning one and who the"
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-026a-l35].en"
+   ],
+   "severity": "S2",
+   "doubt": true,
+   "rule": "segmentEn added gloss contradicting Rashi",
+   "quote": "there must have been a lottery for carrying the limbs up to the ramp",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "תחת פייס מן הכבש ולמזבח"
+   },
+   "problem": "Sefaria's added gloss says R. Yehuda needs a lottery for carrying the limbs up to the ramp; the Mishnah's fourth lottery and Rashi are about bringing them from the ramp to the altar.",
+   "fix": "there must have been a lottery for carrying the limbs up from the ramp to the altar"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 160,
+  "rashiLinesChecked": 42,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Segment yoma-026a-l28 pointed text has מַיְיתֵי (Vilna line 29 פייסותמייתי); I cannot judge this reading from the page alone, so not filed.",
+  "sugyot[1].finalRuling states the Mishnah's rule on lotteries; I judged it allowed under P3 (named as the Mishnah's rule, stated on lines 3 to 6) and did not file it."
+ ]
+}

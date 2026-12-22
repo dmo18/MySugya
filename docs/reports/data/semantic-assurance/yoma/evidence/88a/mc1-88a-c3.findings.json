@@ -1,0 +1,375 @@
+{
+ "reviewId": "mc1-88a-c3",
+ "daf": "88a",
+ "pageReading": "Lines 1-2: end of a reason begun on 87b (he must say havdala in Chonen HaDaat); the Gemara answers that it is a dispute of tannaim (Rashi: whether ne'ila exempts the evening prayer). Lines 2-5: first baraita: those obligated in immersion immerse on Yom Kippur, niddah and yoledet on its night, a ba'al keri until mincha; Rabbi Yosei says the whole day. Lines 5-10: contradiction from a second baraita: ba'al keri the whole day; Rabbi Yosei says not from mincha onward. Lines 10-11: one is where he prayed ne'ila, one where he did not. Lines 12-13: if he prayed, the Rabbis' reason is that timely immersion is a mitzva. Lines 13-19: so Rabbi Yosei holds it is not; but the baraita of the Name on the flesh, where we hold that they dispute this very point, has Rabbi Yosei immersing without a reed. Lines 19-22: that one is Rabbi Yosei bar Yehuda, who says one immersion at the end is enough. Lines 22-25: baraita on immersing and rubbing in the evening, corrected to the evening before. No ruling is stated. Lines 25-28: a tanna before Rav Nachman: his sins are forgiven; a baraita says arranged; answer: arranged to be forgiven. Lines 28-30: school of Rabbi Yishmael: worry all year, and if it passes he is assured of the World to Come. Lines 31-32: Rav Nachman bar Yitzchak: know it, the world is hungry and he is satiated. Lines 32-33: Rav Dimi: life lengthened, he increases and causes increase. Lines 34-35: close of chapter and tractate.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "the Name. 'he wraps a reed around it' - to protect it from",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "קרי מן המנחה ולמעלה אין מותר"
+   },
+   "problem": "The English belongs to Rashi line 45. This line says that one who saw an emission from mincha onward is not permitted (to immerse).",
+   "fix": "a seminal emission from Mincha onward, he is not permitted"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "a seminal emission from Mincha onward, he is not permitted",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "כורך עליו גמי. להגין עליו"
+   },
+   "problem": "The English belongs to Rashi line 8. This line is about wrapping the reed over the Name to protect it.",
+   "fix": "the Name. 'he wraps a reed around it' - to protect it from"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term; P7",
+   "quote": "according to him it does not obligated the",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "ולדידיה אינה פוטרת את של"
+   },
+   "problem": "The Hebrew says that ne'ila does not exempt (einah poteret) the evening prayer. 'Obligated' is the opposite term and not grammatical.",
+   "fix": "at night, and according to him it does not exempt the"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "by his own will that he was satiated, and nevertheless the year passed for him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53
+    ],
+    "quote": "שיצתה מלאה ובאת ריקנית והביאה לפנינו שלשה שבועים"
+   },
+   "problem": "The English belongs to Rashi line 66. This line describes a woman who left full (pregnant) and came back empty.",
+   "fix": "who left full and came back empty, and brought before us three weeks"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[66].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "who left full and came back empty, and brought before us three weeks",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     66
+    ],
+    "quote": "מדעתו השביעוהו ואעפ\"כ עלתה לו שנה"
+   },
+   "problem": "The English belongs to Rashi line 53. This line says he was satiated not by his will, the year still passed, and he is completely righteous.",
+   "fix": "by his own will that he was satiated, and nevertheless the year passed for him - one must know that he is a completely righteous person. 'prolongs life' - this refers to the one who saw a seminal emission on Yom Kippur. 'he increases and causes increase' -"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].visualizableElements[0].item",
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three baraitot",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "ותרתי פלוגתא נינהו"
+   },
+   "problem": "Two baraitot on the ba'al keri are set against each other (lines 2 to 5 and 5 to 10), not three. The fields themselves then list only a first and a second.",
+   "fix": "two baraitot"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "there are three disputes",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "ותרתי פלוגתא נינהו"
+   },
+   "problem": "Rashi says they are two disputes (tartei pelugta), and the sentence lists only two.",
+   "fix": "there are two disputes"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Gemara separates three cases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "הא דצלי תפלת נעילה הא דלא צלי"
+   },
+   "problem": "The Gemara separates two cases: he prayed ne'ila, or he did not.",
+   "fix": "The Gemara separates two cases"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "one pure through a corpse",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "וטמא מת טובלין כדרכן"
+   },
+   "problem": "The Hebrew is teme met, one impure through a corpse.",
+   "fix": "one impure through a corpse"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita: first view and Rabbi Yosei",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "וקי\"ל דבטבילה בזמנה מצוה פליגי"
+   },
+   "problem": "'And we hold that they disagree' is the Gemara's own statement about the baraita, not words of the baraita or of Rabbi Yosei.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "ההיא רבי יוסי בר יהודה היא"
+   },
+   "problem": "No line states a ruling for practice. The topic's own resolution says the Gemara does not say which view is followed, so the bottom line must be empty.",
+   "fix": "(empty)"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].quizSeeds[2].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P8",
+   "quote": "Rav Dimi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "אמר רב נחמן בר יצחק תדע שכל העולם כולו רעב והוא שבע"
+   },
+   "problem": "'Know that it is so, for the whole world is hungry and he is satiated' is said by Rav Nachman bar Yitzchak, not Rav Dimi.",
+   "fix": "Rav Nachman bar Yitzchak"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].argumentFlow[5].speaker",
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].misconceptions[2].misconception",
+    "sugyot[1].misconceptions[2].correction",
+    "sugyot[1].quizSeeds[3].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P8",
+   "quote": "Rav Nachman bar Yitzchak",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "כי אתא רב דימי אמר מפיש חיי סגי ומסגי"
+   },
+   "problem": "The one who came and said that his life is lengthened and he increases is Rav Dimi. The page summary names him correctly, so the screen also contradicts itself.",
+   "fix": "Rav Dimi"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "a Mishnah that says 'his sins are arranged'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "והתניא עונותיו סדורין"
+   },
+   "problem": "The source is introduced by vehatanya, so it is a baraita, not a Mishnah. The argument step says baraita.",
+   "fix": "a baraita that says 'his sins are arranged'"
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "ואם עלתה לו שנה מובטח לו"
+   },
+   "problem": "Nothing on the page mentions the Rambam or a later ruling, and the page gives several statements, not one view.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F16",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-088a-l28].en"
+   ],
+   "severity": "S3",
+   "rule": "S3; bold words the Hebrew does not have",
+   "quote": "from Eretz Yisrael",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-088a-l28",
+    "quote": "כִּי אֲתָא רַב דִּימִי"
+   },
+   "problem": "The Hebrew says only 'when Rav Dimi came'. 'From Eretz Yisrael' is a clarification but is printed in bold as if translated.",
+   "fix": "<b>When Rav Dimi came</b> from Eretz Yisrael to Babylonia <b>he said:</b>"
+  },
+  {
+   "id": "F17",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-088a-l01].en"
+   ],
+   "severity": "S3",
+   "rule": "S3; bold word the Hebrew does not have",
+   "quote": "washing.",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-088a-l01",
+    "quote": "כְּדַרְכָּן בְּיוֹם הַכִּפּוּרִים"
+   },
+   "problem": "'Washing' is part of the added explanation, but it is in bold as if it translated a Hebrew word.",
+   "fix": "as this act does not violate the prohibition against washing. <b>A menstruating woman and a new mother,</b>"
+  },
+  {
+   "id": "F18",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-088a-l19b].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 loose gloss",
+   "quote": "if a menstruating woman is uncertain on which day to immerse",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52,
+     53
+    ],
+    "quote": "האשה שיצתה מלאה ובאת ריקנית"
+   },
+   "problem": "Rashi gives the case as a woman who left pregnant and came back empty, a doubt that includes childbirth, not simply a menstruating woman. The point about repeated immersion is unaffected.",
+   "fix": "if a woman who left pregnant and returned no longer pregnant is uncertain on which day to immerse",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 345,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Rashi's citations of Shabbat, Niddah 29b and Bava Kamma 82a, and the readings of the Tosefta: outside the packet",
+  "Hebrew letters against a printed Vilna: no scan in the packet",
+  "Segment yoma-088a-l34 (closing formula) has no English shown to check"
+ ]
+}

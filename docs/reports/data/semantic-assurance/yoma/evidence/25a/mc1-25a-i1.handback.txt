@@ -1,0 +1,7 @@
+Rulings are written to /tmp/adj/25a/rulings.json: 61 findings (16 confirmed, 45 rejected) and 2 ledger defects.
+Each rejection describes only a planted change (I checked the clean text of packet-v1.json and packet-v2.json, and none of the 45 findings is true of it). I confirmed 16 findings:
+- S1: d2 F20 (Rashi 3-4 English turns "garments" into "breeches").
+- S2: d1 F18, d1 F22, d2 F17, d2 F18 (the d1 F18 resolution type, glossary and Sanhedrin additions beyond the page, and the summary presenting the garments dispute as decided).
+- S3: the rest. No finding was ruled SPILLOVER and none is an ownerLayer ruling.
+Both ledger defects are S3: the l17 "objection" step type (P4) and the prerequisiteKnowledge[1] pointer to lines outside the topic's range.
+mc1-25a-i1: CONFIRMED=16 REJECTED=45 SPILLOVER=0 LEDGER S1=0 S2=0 S3=2 NONE=0

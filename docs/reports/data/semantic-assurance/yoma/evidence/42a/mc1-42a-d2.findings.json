@@ -1,0 +1,674 @@
+{
+ "reviewId": "mc1-42a-d2",
+ "daf": "42a",
+ "pageReading": "Lines 1-3: end of R. Yonatan's explanation from 41b: strip weights, heifer 10 zuz, scapegoat 2 sela, leper a shekel. 3-6: R. Yochanan: R. Shimon b. Chalafta and Rabbis dispute about the heifer (10 or a shekel), mnemonic. 6-10: R. Yirmeya of Difti to Ravina: they dispute the scapegoat's strip; Ravya bar Kisi mnemonic. 10-13: R. Yitzchak: two slaughters, heifer and bull, one valid by non-priest, unknown which. 13-16: Rav and Shmuel dispute. 16-19: it is Rav who invalidates the heifer (R. Zeira; Elazar and statute). 19-21: bull has Aaron and statute, but slaughter is not a service. 21-22: heifer differs, Temple maintenance sanctity. 22-25: a fortiori answered by R. Sheisha from nega appearances. 25-29: for Shmuel, 'before him' lets a non-priest slaughter while Elazar watches. 29-31: Rav reads it as heedfulness; Shmuel derives that from burning verse. 31-36: Rav: both needed, slaughter and burning. 36-37: what is excluded, perhaps gathering ash and filling water; continues on 42b.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1 content not on the page",
+   "quote": "digresses on the customs of the people of Jericho, and concludes with the ish iti's impurity from carrying the Azazel goat",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "למעוטי אסיפת אפרה ומילוי מים"
+   },
+   "problem": "The page has no Jericho customs and nothing about the man who sends the goat; it ends on what heedfulness in the heifer rite excludes. It also does not resolve the slaughter dispute (only attributes a side to Rav), and omits the High Priest's bull.",
+   "fix": "The Gemara discusses the weights of the crimson strips of the heifer, the scapegoat and the leper, then the Rav-Shmuel dispute whether slaughter of the red heifer or of the High Priest's bull by a non-priest is invalid, and the verses on keeping one's attention on the heifer."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 content not on the page",
+   "quote": "when does the ish iti become impure? This is the source of the general rule that a doubt is always treated stringently",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "אחת של פרה ואחת של פרו"
+   },
+   "problem": "Neither the sender's impurity nor any rule about treating doubt stringently appears on the page.",
+   "fix": "How much did the crimson strips weigh, and may a non-priest slaughter the red heifer or the High Priest's bull?"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker and content",
+   "quote": "R. Yochanan boldly contradicts his own teacher on the latter",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     16
+    ],
+    "quote": "רב ושמואל חד אמר"
+   },
+   "problem": "The slaughter dispute is between Rav and Shmuel; R. Yochanan contradicts no teacher on this page.",
+   "fix": "Replace with a question about which slaughter by a non-priest is invalid, the heifer's or the bull's (Rav and Shmuel)."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 fabricated event",
+   "quote": "R. Yochanan publicly contradicts his own teacher because he is convinced that non-priest slaughter is always invalid",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "שחיטת פרה בזר פסולה"
+   },
+   "problem": "No such contradiction or blanket view is on the page.",
+   "fix": "Rav and Shmuel disagree which of the two slaughters is invalid when done by a non-priest."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 fabricated event",
+   "quote": "R. Yochanan tells a tanna to 'go teach that outside' when the tanna claims otherwise",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "אמר ר' יוחנן פליגי בה"
+   },
+   "problem": "No tanna and no 'go teach outside' appear on the page.",
+   "fix": "Crimson strip: 10 zuz for the heifer, 2 sela for the scapegoat, a shekel for the leper."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 fabricated content; wrong layer",
+   "quote": "with R. Yochanan breaking from his own teacher's ruling that such slaughter is invalid",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     16
+    ],
+    "quote": "רב ושמואל חד אמר"
+   },
+   "problem": "R. Yochanan takes no position on non-priest slaughter here; the dispute is Rav and Shmuel's. The weights are also not presented as a baraita (they continue R. Yonatan's explanation from 41b).",
+   "fix": "The strips have different weights, and Rav and Shmuel dispute whether a non-priest's slaughter is invalid for the heifer or for the High Priest's bull."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 fabricated content",
+   "quote": "R. Yochanan rejects the baraita's claim and the position of his own teacher R. Shimon ben Yehotzadak, ruling that non-priest slaughter of the parah has never been found invalid",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     19
+    ],
+    "quote": "שחיטת פרה בזר פסולה ואמר רב"
+   },
+   "problem": "None of this is on the page: no R. Shimon ben Yehotzadak, no such ruling, no Jericho or sender's impurity.",
+   "fix": "The Gemara attributes to Rav the view that the heifer is invalid and gives each view's verses."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three sela for the Yom Kippur goat",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "המשתלח משקל שני סלעים"
+   },
+   "problem": "The scapegoat's strip weighs two sela, not three.",
+   "fix": "two sela for the Yom Kippur goat"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling and speaker",
+   "quote": "R. Yochanan rules that non-priest slaughter of the parah is valid, even overruling his own teacher on the matter",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "שחיטת פרה בזר פסולה"
+   },
+   "problem": "The page states no such ruling; Rabbi Zeira says the heifer's slaughter by a non-priest is invalid, and Rav and Shmuel dispute it.",
+   "fix": "Rav and Shmuel dispute whether the heifer's or the bull's slaughter by a non-priest is invalid."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 false statement",
+   "quote": "the slaughter debate is specifically about parah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     16
+    ],
+    "quote": "שחיטת פרה ופרו רב ושמואל"
+   },
+   "problem": "The debate is about both the red heifer and the High Priest's bull.",
+   "fix": "the slaughter debate is about the heifer and the High Priest's bull, not about the goat"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 false statement",
+   "quote": "The non-priest slaughter dispute is specifically about the parah adumah (red heifer)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     16
+    ],
+    "quote": "שחיטת פרה ופרו רב ושמואל"
+   },
+   "problem": "The dispute covers the High Priest's bull as well as the heifer.",
+   "fix": "The non-priest slaughter dispute concerns the red heifer and the High Priest's bull, not the scapegoat."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P15",
+   "quote": "Tanna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "משקל שקל אמר ר' יוחנן"
+   },
+   "problem": "Line 1 continues R. Yonatan's explanation reported by Ravin at the foot of 41b; it is not a Tanna.",
+   "fix": "R. Yonatan (continued from 41b)"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].argumentFlow[1].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong names",
+   "quote": "R. Akiva and Rabbis dispute",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "פליגי בה ר\"ש בן חלפתא ורבנן בפרה"
+   },
+   "problem": "The disputants are R. Shimon ben Chalafta and the Rabbis, not R. Akiva.",
+   "fix": "R. Shimon ben Chalafta and the Rabbis dispute the weight of the heifer's strip: ten or a shekel."
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].argumentFlow[2].label",
+    "sugyot[0].argumentFlow[2].speaker",
+    "sugyot[0].argumentFlow[2].type"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker and content",
+   "quote": "Verse 'Elazar the priest shall slaughter it' - implies priest required for parah.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     8
+    ],
+    "quote": "אמר ליה ר' ירמיה מדיפתי לרבינא"
+   },
+   "problem": "Lines 6-10 are R. Yirmeya of Difti telling Ravina the dispute is about the scapegoat's strip, plus the Ravya bar Kisi mnemonic; there is no verse.",
+   "fix": "Speaker R. Yirmeya of Difti: the dispute concerns the scapegoat's strip, not the heifer's."
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].argumentFlow[3].label",
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker and content",
+   "quote": "R. Ami: non-priest parah slaughter valid. Rav: invalid.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     12
+    ],
+    "quote": "ר' יצחק שתי שחיטות שמעתי"
+   },
+   "problem": "Lines 10-13 are R. Yitzchak's report that one of two slaughters (heifer, bull) is valid by a non-priest and he does not know which; R. Ami is on 42b.",
+   "fix": "R. Yitzchak: I heard of two slaughters, heifer and bull, one valid and one invalid by a non-priest, and I do not know which."
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].text",
+    "sugyot[0].argumentFlow[4].label",
+    "sugyot[0].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker and content",
+   "quote": "We have not found slaughter by non-priest to be invalid - accepts the baraita.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     16
+    ],
+    "quote": "שחיטת פרה ופרו רב ושמואל"
+   },
+   "problem": "Lines 13-16 state the Rav-Shmuel dispute; R. Yochanan does not speak.",
+   "fix": "Rav and Shmuel: one says the heifer is invalid and the bull valid, the other the reverse."
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].text",
+    "sugyot[0].argumentFlow[5].label",
+    "sugyot[0].argumentFlow[5].speaker",
+    "sugyot[0].argumentFlow[5].type"
+   ],
+   "severity": "S1",
+   "rule": "S1 content not on the page",
+   "quote": "People of Jericho: three permitted customs, three forbidden ones.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "פרו נמי הא כתיב אהרן וחוקה"
+   },
+   "problem": "These lines ask why, on Rav's view, the bull differs although Aaron and statute are written; there is nothing about Jericho.",
+   "fix": "Gemara: on Rav's view, the bull also has Aaron and statute written; answer: slaughter is not a service."
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].text",
+    "sugyot[0].argumentFlow[6].label",
+    "sugyot[0].argumentFlow[6].type"
+   ],
+   "severity": "S1",
+   "rule": "S1 content not on the page",
+   "quote": "The ish iti who sends the goat becomes impure by carrying it.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     27
+    ],
+    "quote": "ולשמואל דאמר פרו פסולה"
+   },
+   "problem": "These lines analyze Shmuel's view about the heifer; nothing about the sender.",
+   "fix": "Gemara: for Shmuel, the heifer differs because 'he shall slaughter it before him' allows a non-priest to slaughter while Elazar watches."
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].text",
+    "sugyot[0].argumentFlow[7].label",
+    "sugyot[0].argumentFlow[7].speaker",
+    "sugyot[0].argumentFlow[7].type"
+   ],
+   "severity": "S1",
+   "rule": "S1 content not on the page",
+   "quote": "R. Shimon ben Chalafta: impurity from moment of sending. Sages: from when goat reaches wilderness.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     34
+    ],
+    "quote": "דאי כתב רחמנא בשחיטה"
+   },
+   "problem": "Lines 32-37 explain why heedfulness is needed for both slaughter and burning, then ask what is excluded; no impurity dispute.",
+   "fix": "Gemara: both verses are needed, for slaughter and for burning; then asks what stage they exclude."
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "P3; S1 content not on the page",
+   "quote": "The ish iti becomes impure by carrying the goat; he must immerse and wait until nightfall.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     38
+    ],
+    "quote": "למעוטי אסיפת אפרה ומילוי מים"
+   },
+   "problem": "The page states no such ruling.",
+   "fix": "(empty)"
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[1].question",
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 fabricated event",
+   "quote": "Why did R. Yochanan tell the tanna to 'go teach outside'?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     16
+    ],
+    "quote": "רב ושמואל חד אמר"
+   },
+   "problem": "No such exchange is on the page.",
+   "fix": "Ask about R. Yitzchak's two slaughters or Rav's Elazar and statute."
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 fabricated event",
+   "quote": "R. Yochanan contradicting his teacher",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     16
+    ],
+    "quote": "רב ושמואל חד אמר"
+   },
+   "problem": "No such event is on the page.",
+   "fix": "Rav and Shmuel disputing the heifer and bull"
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].topicTags"
+   ],
+   "severity": "S2",
+   "rule": "P4; beyond the page",
+   "quote": "people of Jericho",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     38
+    ],
+    "quote": "למעוטי אסיפת אפרה ומילוי מים"
+   },
+   "problem": "Tags 'ish iti' and 'people of Jericho' name subjects absent from the page.",
+   "fix": "Remove them; add the High Priest's bull and heedfulness."
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "glossary[0].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The designated man who escorts and sends the Azazel goat to the wilderness cliff on Yom Kippur.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "ושל שעיר המשתלח משקל שני"
+   },
+   "problem": "The term ish iti does not appear on the page and nothing about the escort is discussed.",
+   "fix": "Remove the entry."
+  },
+  {
+   "id": "F25",
+   "layer": "writeup",
+   "paths": [
+    "glossary[2].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "One who has immersed in a mikveh but not yet waited until nightfall",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     38
+    ],
+    "quote": "למעוטי אסיפת אפרה ומילוי מים"
+   },
+   "problem": "The page never mentions a tevul yom.",
+   "fix": "Remove the entry.",
+   "doubt": true
+  },
+  {
+   "id": "F26",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "its services are equal. 'And is this not a fortiori",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "משקל שני סלעים ודייה בכך"
+   },
+   "problem": "The English does not translate this line (it appears to belong to line 35).",
+   "fix": "the weight is two selas, and that suffices for it. Of the leper, since neither this nor that applies, it suffices"
+  },
+  {
+   "id": "F27",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "the weight is two selas, and that suffices for it. Of the leper, since neither this consideration nor that one applies, it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35,
+     35
+    ],
+    "quote": "העבודות שוות בה"
+   },
+   "problem": "The English does not translate this line (it appears to belong to line 2).",
+   "fix": "services are equal for it. 'And is this not a fortiori"
+  },
+  {
+   "id": "F28",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "only regarding the terminology used for the heifer",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12,
+     12
+    ],
+    "quote": "בלשון של פרה"
+   },
+   "problem": "לשון here is the crimson strip, not terminology, and the added 'only' implies they dispute about the heifer, the reverse of the Gemara.",
+   "fix": "regarding the strip of the heifer. 'And that day' - when they disputed,"
+  },
+  {
+   "id": "F29",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "and 'before him' means that he should not divert his attention from guarding it.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24,
+     24
+    ],
+    "quote": "והקריב אהרן את"
+   },
+   "problem": "The line cites Leviticus 16, 'and Aaron shall offer'; the English belongs to line 45.",
+   "fix": "as it is written (Leviticus 16), 'and Aaron shall bring"
+  },
+  {
+   "id": "F30",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "as it is written (Leviticus 16), 'and Aaron shall bring",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45,
+     45
+    ],
+    "quote": "שלא יסיח דעתו משמירתה"
+   },
+   "problem": "The line explains 'before him' as not diverting attention; the English belongs to line 24.",
+   "fix": "and what is 'before him'? That he should not divert his attention from guarding it."
+  },
+  {
+   "id": "F31",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "'and a impure man shall gather,'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49,
+     49
+    ],
+    "quote": "ואסף איש טהור"
+   },
+   "problem": "טהור means pure, not impure.",
+   "fix": "'and a pure man shall gather,'"
+  },
+  {
+   "id": "F32",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 unbracketed addition",
+   "quote": "fulfill their obligation,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7,
+     7
+    ],
+    "quote": "ובלבד שיכוין לבו לשמים"
+   },
+   "problem": "The line has no words for 'fulfill their obligation'.",
+   "fix": "[are equal], provided he directs his heart to Heaven; by this sign",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 50,
+  "rashiLinesChecked": 52,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Printed Vilna accuracy of the Hebrew; verse citations were checked from memory, not looked up outside the packet"
+ ]
+}

@@ -1,0 +1,388 @@
+{
+ "reviewId": "mc1-26b-c6",
+ "daf": "26b",
+ "pageReading": "L1-2: end of a statement: that one follows neither R. Eliezer ben Yaakov nor R. Yehuda. L2-10 Mishnah: tamid by 9, 10, 11 or 12 priests (festival water, afternoon logs, Shabbat frankincense). L10-15 R. Abba (or Rami bar Hama, or R. Yochanan): water only with morning tamid, proved from the Mishnah. L15-18 Rav Ashi supports from the pourer pelted with etrogim. L18-23 R. Shimon ben Yochai: afternoon needs two logs by two priests. L24-29 objection both verses are morning, rejected from the two verbs. L30-32 R. Chiyya 13-16 priests; baraita of 17 is R. Yehuda. L32-40 Mishnah: ram 11 (flesh 5, others 2 each), bull 24 (head 1, leg 2, tail 2, leg 2, breast 1, neck 3, forelegs 2, flanks 2, others 3 each); communal vs individual; flaying and cutting equal. L40-42 Gemara: valid by non-priest; Chizkiya's source. L43 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "wrong number",
+   "quote": "the fine flour and the wine by three each",
+   "problem": "For a ram the innards, fine flour and wine are taken by two each, not three. The step also says Rashi gives three tenths and three priests; Rashi says two tenths and two priests.",
+   "fix": "the innards, the fine flour and the wine by two each (Rashi: two tenths, two priests)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "והסולת והיין בשנים שנים"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "wrong number",
+   "quote": "the head by one and the leg by three",
+   "problem": "The bull's right leg, the tail and the other leg are each taken by two, not three.",
+   "fix": "the head by one and the leg by two; the tail by two and the leg by two",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "והרגל בשנים העוקץ והרגל"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "wrong number",
+   "quote": "three forelegs",
+   "problem": "There are two forelegs and two flanks, each pair taken by two. The write-up says three forelegs and three flanks (and in the steps by three).",
+   "fix": "the two forelegs by two and the two flanks by two",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38
+    ],
+    "quote": "שתי ידים בשנים ושתי דפנות בשנים"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "reversing word (communal / individual)",
+   "quote": "with an communal's offering, if he wishes to offer, he offers",
+   "problem": "The freedom to offer applies to an individual's offering, not a communal one.",
+   "fix": "with an individual's offering, if he wishes to offer, he offers",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "אבל בקרבן יחיד אם רצה להקריב"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "wrong number",
+   "quote": "The line names three tannaim",
+   "problem": "Line 1 names two tannaim, R. Eliezer ben Yaakov and R. Yehuda.",
+   "fix": "The line names two tannaim and says that one agrees with neither of them.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "ודלא כר' יהודה"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "wrong number",
+   "quote": "differ from three tannaim at once",
+   "problem": "The view differs from two tannaim, not three.",
+   "fix": "differ from two tannaim at once",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "דלא כרבי אליעזר בן יעקב ודלא"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "beyond the page: added rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "problem": "Nothing on the page speaks of doubt or a rule of stringency.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "ההוא דלא כרבי"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The line only says which opinions a view does not follow; no halachic ruling is stated.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "ההוא דלא כרבי"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[2].label",
+    "sugyot[1].finalRuling",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "wrong speaker",
+   "quote": "Rav Ashi",
+   "problem": "The statement that water is poured only with the morning tamid is R. Abba's (some say Rami bar Hama, some say R. Yochanan), not Rav Ashi's. The same swap is in resolution, takeaway, learningBlocker, misconceptions[0] and quizSeeds[0].",
+   "fix": "R. Abba (some say Rami bar Hama, some say R. Yochanan)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "אמר ר' אבא ואיתימא רמי בר"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].argumentFlow[3].label",
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "wrong speaker",
+   "quote": "R. Abba",
+   "problem": "The support from the pourer pelted with etrogim is Rav Ashi's, not R. Abba's.",
+   "fix": "Rav Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "אמר רב אשי אף אנן"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer",
+   "quote": "what the baraita does not say",
+   "problem": "The proof comes from the Mishnah's count, not from a baraita.",
+   "fix": "what the Mishnah does not say",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "ממאי מדקתני ובשבת"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English says something else than the line",
+   "quote": "two logs, and one with a flask of water in his hand.",
+   "problem": "The English belongs to another line (the two logs and the flask).",
+   "fix": "follow Rabbi Yehuda, and a lottery for the one from the ramp to the altar, which does not follow Rabbi Eliezer ben Yaakov.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "ופייס דמן הכבש"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English says something else than the line",
+   "quote": "follow Rabbi Yehuda, and a lottery for the one from the ramp to the altar",
+   "problem": "The English belongs to another line.",
+   "fix": "two logs, and one with a flask of water in his hand.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "שני גזירין ואחד"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English says something else than the line",
+   "quote": "alone - all of it, and without a lottery.",
+   "problem": "The line says he was a Sadducee who did not accept the water libation; the English is of another line.",
+   "fix": "he was a Sadducee and did not accept the water libation.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "שהיה צדוקי ואינו"
+   }
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English says something else than the line",
+   "quote": "he was a Sadducee and did not accept the water libation.",
+   "problem": "The English is of another line.",
+   "fix": "alone - all of it, and without a lottery. Their flaying and dismemberment: of communal and individual offerings are equal, valid by a non-priest, and so it is explained in the Gemara.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60
+    ],
+    "quote": "את הכל ובלא פייס"
+   }
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English says something else than the line",
+   "quote": "follow Rabbi Eliezer ben Yaakov but Rabbi Yehuda,",
+   "problem": "The English is of another line.",
+   "fix": "of water. Sometimes fifteen - on Shabbat.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "פעמים ט\"ו. בשבת"
+   }
+  },
+  {
+   "id": "F17",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English says something else than the line",
+   "quote": "of water. Sometimes fifteen - on Shabbat.",
+   "problem": "The English is of another line.",
+   "fix": "follow Rabbi Eliezer ben Yaakov but Rabbi Yehuda,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53
+    ],
+    "quote": "בן יעקב אלא כרבי"
+   }
+  },
+  {
+   "id": "F18",
+   "layer": "rashiLink",
+   "paths": [
+    "rashi[36].links"
+   ],
+   "severity": "S3",
+   "rule": "Rashi placement",
+   "quote": "yoma-026b-l24",
+   "problem": "The comment's words דנעביד חד ... ונעביד תרי stand in segment l26 (lines 26 to 27), but lines 36 to 40 show only under l24.",
+   "fix": "Link to l26 as well as l24.",
+   "doubt": true
+  },
+  {
+   "id": "F19",
+   "layer": "rashiLink",
+   "paths": [
+    "rashi[18].links"
+   ],
+   "severity": "S3",
+   "rule": "Rashi placement",
+   "quote": "yoma-026b-l10",
+   "problem": "Rashi line 18 opens with the last word (עשר) of the Mishnah comment begun on line 17 but is linked only to l10.",
+   "fix": "Add yoma-026b-l05.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 61,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Verse chapter and verse numbers checked from memory only (Leviticus 1:6, 1:7, 6:5).",
+  "Segment kind labels (l05 and l39 are Mishnah text) not judged."
+ ]
+}

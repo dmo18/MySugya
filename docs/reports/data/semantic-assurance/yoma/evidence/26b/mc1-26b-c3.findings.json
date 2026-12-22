@@ -1,0 +1,249 @@
+{
+ "reviewId": "mc1-26b-c3",
+ "daf": "26b",
+ "pageReading": "L1 to 2a: end of Rava's statement from 26a: the tanna who teaches five lotteries is neither R. Eliezer ben Yaakov nor R. Yehuda (Rashi: fire-pan lottery is against R. Yehuda, ramp-to-altar lottery against R. Eliezer ben Yaakov). L2 to 10 Mishnah: tamid by 9, 10, 11 or 12; itself 9; festival plus one with flask of water (10); afternoon plus two with two logs (11); Shabbat plus two with two bowls of frankincense of the showbread (11); Shabbat in the festival plus one with water (12). L10 to 15 Gemara: R. Abba / Rami bar Hama / R. Yochanan: water poured on the festival only with the morning tamid, proven from the Mishnah (else weekday afternoon would already reach 12). L15 to 18 Rav Ashi supports from the pourer pelted with etrogim; shma minah. L18 to 23 baraita of R. Shimon ben Yochai: afternoon tamid needs two logs by two priests from 've-archu etzim', since 'u-vier ... ba-boker' covers the morning. L24 to 29: objection both morning, do and do again; answer then say u-vier twice; counter: one yes two no, so one then two; reply: then u-vier/u-viaru or ve-arach/ve-archu; the two different verbs prove the baraita. L30 to 32: R. Chiyya: lottery 13, 14, 15, 16; a baraita says 17, which follows R. Yehuda not R. Eliezer ben Yaakov. L32 to 40 Mishnah: ram by 11 (flesh 5, innards, flour, wine 2 each); bull by 24 (head 1 leg 2; tail 2 leg 2; breast 1 neck 3; forelegs 2; flanks 2; innards, flour, wine 3 each); only communal offerings, individual if he wishes; flaying and cutting equal. L40 to 42 Gemara: taught equal by a non-priest (valid); Chizkiya derives from 'the sons of Aaron the priest shall put fire': fire needs priesthood, flaying and cutting do not. L43 catchword האי.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[4].label",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].argumentFlow[6].label",
+    "sugyot[1].argumentFlow[6].text",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].misconceptions[2].correction",
+    "sugyot[1].visualizableElements[1].item",
+    "sugyot[1].quizSeeds[0].answer",
+    "sugyot[1].quizSeeds[1].question",
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "in the afternoon three more hold three logs of wood",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "ושנים בידם שני גזירי עצים"
+   },
+   "problem": "Throughout topic 1 the number two is changed to three: the afternoon adds two priests with two logs (and on Shabbat two with two bowls), Rashi says two libations on the festival, R. Shimon ben Yochai derives two logs by two priests, the Gemara's 'one then two' (חד ותרי), and the two different verbs ובער/וערכו in two verses. The write-up says three logs, three priests, three bowls, three libations, three verbs, three verses.",
+   "fix": "Replace every 'three' with 'two' in these places: two more hold two logs, two bowls of frankincense, two libations, two logs by two priests, one priest then two, the two different verbs, the two verses."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice added)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "ההוא דלא כרבי אליעזר בן יעקב"
+   },
+   "problem": "Nothing on the page says anything about later practice; the sentence is added beyond the page in both topics.",
+   "fix": "Delete the sentence 'This became the accepted practice in later generations.' from both fields."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "ההוא דלא כרבי אליעזר בן יעקב ודלא כר'"
+   },
+   "problem": "Line 1 is an analytical attribution of a baraita (whose view it follows), not a ruling; a bottom line is filled in that the lines do not state.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (valid/invalid)",
+   "quote": "they are equal in being invalid by a non-priest",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "הפשיטן וניתוחן שוין בזר"
+   },
+   "problem": "The teaching is that flaying and cutting are valid by a non-priest (Chizkiya: they do not require priesthood); 'invalid' reverses it and contradicts the rest of the screen.",
+   "fix": "they are equal in being valid by a non-priest"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "If so, let the Mishnah say",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "א\"כ נימא קרא ובער ובערו"
+   },
+   "problem": "נימא קרא means 'let the verse say': the Gemara is speaking of the Torah verses, not the Mishnah.",
+   "fix": "If so, let the verse say"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[2].question"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Which view does the Mishnah that counts seventeen follow?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "והתניא י\"ז ההיא דלא כר\"א"
+   },
+   "problem": "The source that counts seventeen is a baraita (והתניא), not the Mishnah.",
+   "fix": "Which view does the baraita that counts seventeen follow?"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en",
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, Rashi English exchanged",
+   "quote": "with the service of the daily-offering, as we learned in our mishnah,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "בן יעקב היא דלית ליה חד להעלות"
+   },
+   "problem": "The English of Rashi 6 and Rashi 43 is exchanged. Rashi 6 says 'ben Yaakov, who does not hold there is one to bring up'; Rashi 43 (בעבודת התמיד כדתנן במתני') says 'in the service of the tamid, as we learned in our Mishnah'.",
+   "fix": "rashi[6].en: 'ben Yaakov, who does not hold there is one extra for bringing up'; rashi[43].en: 'in the service of the daily-offering, as we learned in our mishnah,'"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en",
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, Rashi English exchanged",
+   "quote": "two logs, and one with a flask of water in his hand.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "אחד דכתיב ובער עליה הכהן"
+   },
+   "problem": "The English of Rashi 16 and Rashi 24 is exchanged. Rashi 16 says '[one] priest, as it is written and the priest shall burn on it'; Rashi 24 (שני גזירין ואחד בידו צלוחית של מים) says 'two logs, and one with a flask of water in his hand'.",
+   "fix": "rashi[16].en: 'priest, as it is written, and the priest shall burn on it.'; rashi[24].en: 'two logs, and one with a flask of water in his hand.'"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, Rashi English says the opposite",
+   "quote": "being invalid by a non-priest",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60
+    ],
+    "quote": "שוין להיות כשירין בזר"
+   },
+   "problem": "Rashi says flaying and cutting are equal in being valid (כשירין) by a non-priest; the English says invalid.",
+   "fix": "being valid by a non-priest"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiLink",
+   "paths": [
+    "rashi[36].links",
+    "rashi[37].links",
+    "rashi[38].links",
+    "rashi[39].links",
+    "rashi[40].links"
+   ],
+   "severity": "S3",
+   "doubt": true,
+   "rule": "rashiLink, lemma on the next segment",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "[ואימא] דנעביד [חד]"
+   },
+   "problem": "The lemma דנעביד חד and the explanation (one priest, then two) stand in segment yoma-026b-l26 (דנעביד חד ונעביד תרי, line 27), but these lines show only under yoma-026b-l24. The bracketed ואימא ties it to the objection in l24, so it is defensible; at least l26 should be added.",
+   "fix": "Link Rashi 36 to 40 to yoma-026b-l26 as well (or instead)."
+  },
+  {
+   "id": "F11",
+   "layer": "layout",
+   "paths": [
+    "segments[yoma-026b-l05].layout",
+    "segments[yoma-026b-l39].layout"
+   ],
+   "severity": "S3",
+   "doubt": true,
+   "rule": "S3 layout",
+   "problem": "Segments l05 (lines 5 to 10) and l39 (lines 39 to 40) are Mishnah text but are marked kind gemara; if the app labels by kind, the Mishnah continuation is shown as Gemara.",
+   "fix": "Mark both segments as mishna."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 61,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Rendering of the app itself (only the packet's data was read).",
+  "Segment English glosses beyond the Hebrew (for example 'in the Tosefta' on l40) were read but not judged as errors since they do not contradict the page."
+ ]
+}

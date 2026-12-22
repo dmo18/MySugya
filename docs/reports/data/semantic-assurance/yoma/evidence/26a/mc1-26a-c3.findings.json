@@ -1,0 +1,246 @@
+{
+ "reviewId": "mc1-26a-c3",
+ "daf": "26a",
+ "pageReading": "L1-3: the Gemara asks 'for what does it come' (the other mention of pedar, begun at the foot of 25b) and answers with a baraita: the fat is placed over the place of slaughter and brought up so, the respectful way on high (Rashi: the cut is soiled with blood). L3-6 Mishnah: third lottery, new ones to the incense; fourth, new with old, who brings the limbs from the ramp to the altar. L6-7: tanna, no one ever did it twice; R. Chanina: because it enriches. L7-10: Rav Pappa asks Abaye: if from 'they shall put incense' followed by 'bless his substance', then the burnt offering too ('and whole on Your altar', Rashi: same verse). L11: Abaye: this is frequent, that is not. L11-18: Rava: a young scholar who rules comes only from Levi or Issachar (verses); and Judah? 'I meant bringing a teaching out according to halakha'. L18-22: R. Yochanan: no lottery for the afternoon tamid; the morning winner wins it in the evening; objection from a baraita, answered: incense. L22-23: second baraita (lo), read lah. L24-26: third baraita (lo and lah); L26-28 Rav Shmuel bar Rav Yitzchak: Shabbat, watches renew. L28-31: on the first assumption too many lotteries; answer: all came in the morning and drew for both. L31-34: Mishnah not like R. Eliezer ben Yaakov (the one who brings limbs to the ramp brings them to the altar). L34-35: grounds: multitude is king's glory vs not proper conduct. L35-37: Rava: R. Eliezer ben Yaakov and R. Yehuda do not hold each other's view or lotteries too few (Rashi: R. Yehuda no fire-pan lottery; REbY fire-pan lottery instead of ramp-altar). L37: 'and if you find a tanna who teaches five' cut off; L38 catchword ההוא.",
+ "findings": [
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[1].label",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[3].label",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].misconceptions[1].misconception",
+    "sugyot[1].misconceptions[1].correction",
+    "sugyot[1].visualizableElements[0].item",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8): two sages exchanged through the topic",
+   "quote": "Abaye gives the reason: because it enriches",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "א\"ר חנינא מפני שמעשרת א\"ל רב פפא"
+   },
+   "problem": "On line 7 R. Chanina gives the reason 'because it enriches'; Rav Pappa then asks Abaye (lines 7-8), and Abaye answers 'this is frequent and that is not' (line 11). Throughout topic 1 the write-up swaps them: Abaye gives the reason, Rav Pappa asks R. Chanina, R. Chanina answers frequent/infrequent.",
+   "fix": "R. Chanina: because it enriches. Rav Pappa asks Abaye ... Abaye: this one is frequent and that one is not (in every listed field).",
+   "id": "F1"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "four baraitot",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     24
+    ],
+    "quote": "והתניא כשם שמפייסין"
+   },
+   "problem": "Three baraitot are raised against R. Yochanan (מיתיבי line 20, והתניא line 22, והתניא line 24), as the topic's own whats and visualizable element say. These fields say four.",
+   "fix": "three baraitot (three baraitot, three answers)",
+   "id": "F2"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line: ruling derived by the write-up; topic is analytical",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "הכא בשבת עסקינן"
+   },
+   "problem": "No line of the topic states a halachic ruling 'the halacha follows'; the Gemara only answers baraitot against R. Yochanan. The bottom line is the write-up's own derivation.",
+   "fix": "Leave finalRuling empty.",
+   "id": "F3"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: claim about later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "וזה הוא דרך כבוד של מעלה"
+   },
+   "problem": "Nothing on the page speaks of later generations' practice; the baraita only describes how the fat was brought up.",
+   "fix": "Delete the sentence.",
+   "id": "F4"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: claim about later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "הואיל ומשמרות מתחדשות"
+   },
+   "problem": "Nothing on the page speaks of later practice; the Shabbat answer explains a baraita in the Temple setting.",
+   "fix": "Delete the sentence.",
+   "id": "F5"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[1].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Mishnah calls it the respectful way toward on high",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "לכדתניא כיצד היה עושה"
+   },
+   "problem": "The respectful-way statement is in a baraita introduced by לכדתניא, not the Mishnah; the topic's other fields say baraita.",
+   "fix": "The baraita calls it the respectful way toward on high",
+   "id": "F6"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "by their rulings the baraita, which gives the task to another priest, fits the first",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "מתניתין דלא כרבי אליעזר"
+   },
+   "problem": "The view opposed to R. Eliezer ben Yaakov is our Mishnah (מתניתין, line 32), not a baraita.",
+   "fix": "by their rulings the Mishnah, which gives the task to another priest, fits the first",
+   "id": "F7"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en",
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English exchanged between lines",
+   "quote": "Catchword: 'That not' - printed at the foot of the page to show how the next amud begins; it is not a comment of its own.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "בשחיטת חולין"
+   },
+   "problem": "Rashi 2 cites Chullin 27a and 'and he shall flay ... and arrange'; its English is the catchword note. Rashi 42 (the catchword דלא) carries the Chullin English. The two were exchanged.",
+   "fix": "rashi[2]: in tractate Chullin (27a), that it was needed since it is said 'and he shall flay' [and] 'and they shall arrange'; I would have. rashi[42]: the catchword note.",
+   "id": "F8"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en",
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English exchanged between lines",
+   "quote": "in place of the lottery from the ramp to the altar.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "שמורה הוראות בישראל"
+   },
+   "problem": "Rashi 17 says 'who issues rulings in Israel. In accordance'; Rashi 41 says 'in place of the lottery from the ramp to the altar'. Their English is exchanged.",
+   "fix": "rashi[17]: who issues rulings in Israel. In accordance; rashi[41]: in place of the lottery from the ramp to the altar.",
+   "id": "F9"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en",
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English exchanged between lines",
+   "quote": "afternoon one. He brings it up to the altar -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "ולמאי דסליק אדעתין"
+   },
+   "problem": "Rashi 24 is 'And according to what first occurred to us - that they would cast the lottery'; Rashi 28 is 'afternoon one. He brings it up to the altar'. Exchanged.",
+   "fix": "rashi[24]: And according to what first occurred to us - that they would cast the lottery; rashi[28]: afternoon one. He brings it up to the altar -",
+   "id": "F10"
+  },
+  {
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-026a-l06].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 added gloss",
+   "quote": "A Sage taught in the Tosefta",
+   "problem": "The Hebrew says only תנא; naming the Tosefta is an added source attribution not shown on the page.",
+   "fix": "A Sage taught (in a baraita)",
+   "doubt": true,
+   "id": "F11"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 42,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Verse numbering checked from memory of the Hebrew Bible text, not from a text on the page.",
+  "s1 finalRuling for topic 1 (Mishnah rule) judged acceptable under P3, not filed."
+ ]
+}

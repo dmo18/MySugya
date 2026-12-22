@@ -1,13 +1,13 @@
 {
  "canonicalRef": "Yoma 86b",
- "summary": "Tractate Yoma daf 86b covers: Rabbi Yochanan teaches that repentance overrides even an explicit Torah prohibition; Rabbi Yitzchak contrasts God's readiness to forgive with a human being's reluctance, and Rabbi Meir teaches that one person's repentance can bring merit to the entire world; Rav Yehuda's test for complete repentance and his ruling on publicizing a sin; Rabbi Yosei bar Yehuda on being forgiven three times but not a fourth; a baraita on confession rules, the debate over detailing a sin, and the contrast between Moses and David on disclosing versus concealing wrongdoing.",
+ "summary": "The amud opens with sayings that begin 'Great is repentance'. R. Yochanan: it overrides a prohibition of the Torah. R. Yonatan: it brings the redemption near. Reish Lakish: deliberate sins become like unwitting ones, and in another saying like merits, which the Gemara settles as 'here from love, here from fear'. R. Shmuel bar Nachmani in the name of R. Yonatan: it lengthens a person's years. R. Yitzchak reports, in the name of Rabba bar Mari, that a person provoked with words may or may not be appeased, while God is appeased by words for a sin done in secret. R. Meir: because of one individual who repented the whole world is forgiven. Rav Yehuda describes a penitent, and reports Rav's contradiction between two verses about covering sin; one answer is publicized or not publicized, and Rav Nachman's is against a fellow or against God. R. Yosei bar Yehuda: a person is forgiven three times and not the fourth, and a second verse shows that this is said of an individual too. A baraita says that sins confessed on one Yom Kippur are not confessed on another unless he repeated them, and R. Eliezer ben Yaakov calls one who confesses again praiseworthy. R. Yehuda ben Bava requires detailing the sin, and R. Akiva brings 'whose sin is covered'. Moses asked that his wrongdoing be written and David asked that his not be written, with a parable of two women who were lashed. Sayings follow on exposing hypocrites, on the repentance of the utterly wicked, on the ease of the wicked and on authority. Rav's words on going out to judge are given, and Rava's are cut off at the foot of the amud.",
  "sugyot": [
   {
    "sugyaNumber": 1,
    "id": "yoma-086b-s01",
    "lineRange": {
     "startVilnaLine": 1,
-    "endVilnaLine": 17
+    "endVilnaLine": 20
    },
    "lines": [
     {
@@ -34,120 +34,276 @@
     "Yoma.86b.4"
    ],
    "display": {
-    "whats": "R. Yochanan: teshuva is so great it overrides a divine decree",
-    "hint": "R. Yochanan declares that teshuva is so powerful it can override even a divine decree of punishment - repentance changes the outcome of divine judgment.",
-    "title": "Teshuva Overrides a Divine Decree"
+    "title": "Great is repentance: what R. Yochanan, R. Yonatan and Reish Lakish say it does",
+    "whats": "A run of sayings, each opening 'Great is repentance' and each with a verse. R. Yochanan: it overrides a prohibition of the Torah. R. Yonatan: it brings the redemption near. Reish Lakish: deliberate sins become for him like unwitting ones. He is also quoted as saying they become like merits, and the two are reconciled: here from love, here from fear. R. Shmuel bar Nachmani in the name of R. Yonatan: it lengthens a person's years.",
+    "hint": "If Reish Lakish says that deliberate sins become like unwitting ones, how can he also say that they become like merits?"
    },
    "learning": {
-    "ahaMoment": "If God's decree responds to your current state, and your current state genuinely changes through teshuva, then the decree can change. Divine justice is not a machine - it is a relationship.",
-    "memoryAnchor": "R. Yochanan: teshuva is so great it overrides a divine decree. Genuine change in you produces genuine change in God's response.",
-    "learnerQuestion": "Can repentance actually change a divine decree of punishment that has already been pronounced?",
-    "coreTension": "Between the apparent finality of a divine decree (God has decided) and the possibility that human repentance can alter what God has already determined.",
-    "coreMove": "R. Yochanan declares that teshuva is so powerful it can override a divine decree. This is not a philosophical contradiction but a theological claim about the nature of divine judgment: God's decrees respond to human reality, and genuine change in the human produces genuine change in the divine response.",
+    "learnerQuestion": "What does each of these sayings claim that repentance does, and which verse does it bring?",
+    "coreTension": "Two sayings are quoted from Reish Lakish. In one, repentance makes deliberate sins like unwitting ones; in the other, it makes them like merits.",
+    "coreMove": "The Gemara objects 'Is that so?' and sets Reish Lakish's second saying against his first. It answers 'It is not difficult: here from love, here from fear', so the two sayings speak of two kinds of repentance.",
+    "resolution": "The contradiction in Reish Lakish is answered: one saying is about repentance from love, the other about repentance from fear. The words do not spell out which is which; a natural inference, not stated on the page, pairs love with merits and fear with unwitting sins.",
     "takeaway": {
      "type": "conceptual",
-     "text": "R. Yochanan's teaching that teshuva overrides divine decrees reflects the Talmudic theology that divine judgment is relational and responsive - it tracks the human's actual moral state rather than operating as an independent mechanism."
+     "text": "In these sayings repentance overrides a prohibition of the Torah, brings the redemption near, changes how deliberate sins are counted, and lengthens a person's years."
     },
-    "learningBlocker": "Students may see divine decrees as unchangeable; R. Yochanan's teaching requires understanding divine justice as relational rather than mechanical."
+    "ahaMoment": "In 'you have stumbled in your iniquity' the verse calls a deliberate sin a stumbling. Rashi: your iniquity is counted as a stumbling, which is an unwitting act.",
+    "learningBlocker": "Learners may take 'overrides a prohibition of the Torah' as a rule for people. The verse R. Yochanan brings speaks of a return to God after straying: 'and you have strayed with many companions, and return to Me, says the Lord'.",
+    "memoryAnchor": "Great is repentance: it overrides, it brings near, it changes how sins are counted, it lengthens the years."
    },
    "argumentFlow": [
     {
-     "id": "step-01",
-     "type": "proof",
-     "label": "R. Yochanan: repentance overrides a Torah prohibition",
-     "speaker": "R. Yochanan",
-     "text": "Rabbi Yochanan: great is repentance, for it overrides even a Torah prohibition. A divorced, remarried woman may not return to her first husband (Deuteronomy 24:4); yet 'would you return to Me?' (Jeremiah 3:1) invites Israel, the metaphorical wayward wife, back to God. Repentance overrides the analogous bar.",
+     "id": "yoma-086b-l01",
+     "type": "claim",
+     "label": "R. Yochanan: it overrides a prohibition of the Torah",
+     "text": "Great is repentance, for it overrides a prohibition of the Torah. The verse asks: if a man sends away his wife and she goes from him and becomes another man's, may he return to her again? Yet it goes on: 'and you have strayed with many companions, and return to Me, says the Lord'. Rashi names the prohibition: 'her first husband may not'.",
      "sourceRefs": [
       {
        "sourceType": "gemara",
        "lineId": "yoma-086b-l01",
        "vilnaLine": 1
-      }
-     ]
-    },
-    {
-     "id": "step-02",
-     "type": "proof",
-     "label": "R. Yonatan: repentance hastens redemption",
-     "speaker": "R. Yonatan",
-     "text": "Rabbi Yonatan: great is repentance, for it brings the redemption closer - 'a redeemer will come to Zion, and to those who repent from transgression in Jacob' (Isaiah 59:20). The redeemer comes BECAUSE there are penitents in Jacob.",
-     "sourceRefs": [
+      },
       {
        "sourceType": "gemara",
-       "lineId": "yoma-086b-l06",
+       "lineId": "yoma-086b-l01",
+       "vilnaLine": 2
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-086b-l01",
+       "vilnaLine": 5
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-086b-l01",
        "vilnaLine": 6
       }
      ]
     },
     {
-     "id": "step-03",
-     "type": "analysis",
-     "label": "Reish Lakish: sins become errors, or merits",
-     "speaker": "Reish Lakish",
-     "text": "Reish Lakish: repentance turns intentional sins into unwitting ones - 'you have stumbled in your iniquity' (Hosea 14:2) calls deliberate sin mere stumbling. But he also said repentance turns sins into actual merits ('the wicked who turns... shall live by them'). Resolution: repentance from love turns sins into merits; repentance from fear turns them into unwitting errors.",
+     "id": "yoma-086b-l06",
+     "type": "claim",
+     "label": "R. Yonatan: it brings the redemption near",
+     "text": "Great is repentance, for it brings the redemption near, as it is stated: 'A redeemer will come to Zion, and to those who turn from transgression in Jacob'. Why will a redeemer come to Zion? Because of those who turn from transgression in Jacob.",
      "sourceRefs": [
       {
        "sourceType": "gemara",
-       "lineId": "yoma-086b-l09",
+       "lineId": "yoma-086b-l06",
+       "vilnaLine": 6
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-086b-l06",
+       "vilnaLine": 7
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-086b-l06",
+       "vilnaLine": 8
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-086b-l06",
        "vilnaLine": 9
       }
      ]
     },
     {
-     "id": "step-04",
-     "type": "resolution",
-     "label": "R. Shmuel bar Nachmani: repentance lengthens life",
-     "speaker": "R. Shmuel bar Nachmani",
-     "text": "Rabbi Shmuel bar Nachmani in Rabbi Yonatan's name: great is repentance, for it lengthens a person's life - 'when the wicked turns from his wickedness... he shall preserve his life' (Ezekiel 18:27).",
+     "id": "yoma-086b-l09",
+     "type": "claim",
+     "label": "Reish Lakish: deliberate sins become like unwitting ones",
+     "text": "Great is repentance, for deliberate sins become for him like unwitting ones, as it is stated: 'Return, Israel, to the Lord your God, for you have stumbled in your iniquity'. 'Iniquity' is deliberate, and yet the verse calls it a stumbling.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-086b-l09",
+       "vilnaLine": 10
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-086b-l09",
+       "vilnaLine": 11
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-086b-l09",
+       "vilnaLine": 12
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-086b-l09",
+       "vilnaLine": 13
+      }
+     ]
+    },
+    {
+     "id": "yoma-086b-l13",
+     "type": "objection",
+     "label": "But Reish Lakish said: like merits",
+     "text": "Is that so? Did Reish Lakish not say: great is repentance, for deliberate sins become for him like merits, as it is stated: 'When the wicked man turns from his wickedness and does justice and righteousness, by them he shall live'? Rashi on 'by them': for everything he did, even for the transgressions.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-086b-l09",
+       "vilnaLine": 13
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-086b-l09",
+       "vilnaLine": 14
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-086b-l09",
+       "vilnaLine": 15
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-086b-l09",
+       "vilnaLine": 16
+      }
+     ]
+    },
+    {
+     "id": "yoma-086b-l16",
+     "type": "answer",
+     "label": "Here from love, here from fear",
+     "text": "It is not difficult: here it is repentance from love, here it is repentance from fear.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-086b-l09",
+       "vilnaLine": 16
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-086b-l09",
+       "vilnaLine": 17
+      }
+     ]
+    },
+    {
+     "id": "yoma-086b-l17",
+     "type": "claim",
+     "label": "R. Shmuel bar Nachmani: it lengthens a person's years",
+     "text": "R. Shmuel bar Nachmani said in the name of R. Yonatan: great is repentance, for it lengthens a person's years, as it is stated: 'When the wicked man turns from his wickedness, he shall surely live'.",
      "sourceRefs": [
       {
        "sourceType": "gemara",
        "lineId": "yoma-086b-l17",
-       "vilnaLine": 17
+       "vilnaLine": 18
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-086b-l17",
+       "vilnaLine": 19
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-086b-l17",
+       "vilnaLine": 20
       }
      ]
     }
    ],
    "topicTags": [
-    "R. Yochanan",
-    "teshuva",
-    "divine decree",
-    "repentance power"
+    "repentance",
+    "torah-prohibition",
+    "redemption",
+    "reish-lakish",
+    "love-and-fear",
+    "length-of-years"
    ],
    "conceptRefs": [],
    "requiresUnderstanding": [],
    "misconceptions": [
     {
-     "misconception": "Repentance always converts a person's sins into merits.",
-     "correction": "Only repentance from love turns sins into merits. Repentance from fear downgrades intentional sins to unwitting errors but does not convert them into merits.",
-     "correctedByStepId": "step-03"
+     "misconception": "Reish Lakish's two sayings are left as a contradiction.",
+     "correction": "The Gemara answers that they are not in conflict: here from love, here from fear."
+    },
+    {
+     "misconception": "R. Yochanan says that repentance cancels a decree of punishment.",
+     "correction": "His words are that it overrides a prohibition of the Torah, and his verse is about a man returning to a wife who has been another man's."
     }
    ],
    "relatedSugyot": [],
    "visualizableElements": [
     {
-     "type": "action",
-     "item": "R. Yochanan: teshuva is so great it overrides a di"
+     "item": "Each 'Great is repentance' saying with its speaker: overrides a prohibition of the Torah (R. Yochanan); brings the redemption near (R. Yonatan); deliberate sins like unwitting ones, or like merits (Reish Lakish); lengthens a person's years (R. Shmuel bar Nachmani in the name of R. Yonatan)",
+     "type": "table"
+    },
+    {
+     "item": "The two sayings of Reish Lakish, like unwitting sins and like merits, with the answer 'here from love, here from fear'",
+     "type": "contrast"
     }
    ],
    "quizSeeds": [
     {
-     "question": "How does Reish Lakish reconcile his two statements that repentance turns sins into unwitting errors and into merits?",
-     "answer": "Repentance from love transforms intentional sins into merits; repentance from fear transforms them into unwitting errors. The motivation determines how fully the past is reframed."
+     "question": "How does the Gemara reconcile the two sayings of Reish Lakish?",
+     "answer": "They speak of two kinds of repentance: here from love, here from fear.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-086b-l09",
+       "vilnaLine": 16
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-086b-l09",
+       "vilnaLine": 17
+      }
+     ]
     },
     {
-     "question": "What prohibition does Rabbi Yochanan say repentance overrides, and from which verse?",
-     "answer": "The bar on a remarried divorcee returning to her first husband (Deuteronomy 24:4). Yet Jeremiah 3:1 invites Israel, the metaphorical wayward wife, back to God, showing repentance overrides the analogous prohibition."
+     "question": "What does R. Yochanan say that repentance overrides, and what case does his verse describe?",
+     "answer": "A prohibition of the Torah. The verse describes a man who sends away his wife, and she becomes another man's; it asks whether he may return to her again.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-086b-l01",
+       "vilnaLine": 1
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-086b-l01",
+       "vilnaLine": 2
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-086b-l01",
+       "vilnaLine": 3
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-086b-l01",
+       "vilnaLine": 4
+      }
+     ]
+    },
+    {
+     "question": "According to R. Yonatan, why will a redeemer come to Zion?",
+     "answer": "Because of those who turn from transgression in Jacob.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-086b-l06",
+       "vilnaLine": 8
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-086b-l06",
+       "vilnaLine": 9
+      }
+     ]
     }
    ],
-   "finalRuling": "Rabbi Yochanan teaches that repentance is so powerful it overrides even an explicit Torah prohibition, the law barring a divorced and remarried woman from returning to her first husband, since God nonetheless invites Israel, likened to that woman, to return to Him.",
+   "finalRuling": "",
    "difficulty": "intermediate",
    "alternateAngles": [],
    "glossary": [],
    "review": "draft",
    "prerequisiteKnowledge": [
-    "Background knowledge of R. Yochanan context",
-    "Understanding of Yom Kippur halachic framework"
+    "Background from 86a: that amud already brings sayings that open 'Great is repentance', among them R. Levi's, that it reaches the Throne of Glory. The sayings here carry that series on."
    ]
   },
   {
@@ -155,7 +311,7 @@
    "id": "yoma-086b-s02",
    "lineRange": {
     "startVilnaLine": 20,
-    "endVilnaLine": 26
+    "endVilnaLine": 28
    },
    "lines": [
     {
@@ -177,100 +333,184 @@
     "Yoma.86b.7"
    ],
    "display": {
-    "whats": "Rabbi Yitzchak, in the name of Rabba bar Mari, contrasts God's readiness to forgive with a human being's reluctance, and Rabbi Meir teaches that one person's repentance can bring merit to the entire world",
-    "hint": "How does Rabbi Yitzchak show that God's standard for accepting repentance is more lenient than a human being's, and what does Rabbi Meir say happens when just one person truly repents?",
-    "title": "God's Forgiveness Exceeds Human Forgiveness"
+    "title": "Appeasing a person and appeasing God; R. Meir on one who repents",
+    "whats": "R. Yitzchak reports what they say in the West in the name of Rabba bar Mari: God's way is not like the way of flesh and blood. When one person provokes another with words, it is doubtful whether the other will be appeased, and doubtful whether words will do it. When a person sins in secret, God is appeased by words, counts it as a favor, and the verse counts it as if he had offered bulls. A baraita brings R. Meir: because of one individual who repented, the whole world is forgiven.",
+    "hint": "When someone has been provoked with words, what is in doubt, and what does the verse 'Take with you words' say about God?"
    },
    "learning": {
-    "ahaMoment": "Divine forgiveness isn't merely generous, it operates on an entirely different standard than human forgiveness: a person may withhold forgiveness even after being appeased, but God is appeased by words alone and even credits the act as a sacrifice.",
-    "memoryAnchor": "Rabbi Yitzchak: a human, once wronged, may stay unappeased even after words and gifts; God is appeased by words alone, and Scripture counts them as though bulls were offered.",
-    "learnerQuestion": "What does R. Yitzchak mean by advising people to 'cancel their evil decree' before the New Year?",
-    "coreTension": "Between how a human being who has been wronged typically responds to an apology, which may or may not restore the relationship, and how God responds to sincere repentance for a private sin.",
-    "coreMove": "Rabbi Yitzchak, citing Rabba bar Mari, builds an escalating contrast: a human may remain unappeased even after being offered much more than words; God, by contrast, is appeased by words alone for a sin committed in private, treats the return as a favor done to Him, and Scripture credits it as though the penitent had offered sacrifices. Rabbi Meir then extends the stakes further: because of one individual's repentance, the whole world is forgiven.",
+    "learnerQuestion": "How is God's way of being appeased unlike the way of flesh and blood?",
+    "coreTension": "With flesh and blood there are two doubts: whether he will be appeased at all, and, if he will, whether by words. With God, for a sin done in secret, the verse says 'Take with you words and return to the Lord'.",
+    "coreMove": "The saying about God climbs in steps, each with a verse. He is appeased by words. Not only that, He counts it as a favor. Not only that, the verse counts it as if he had offered bulls. And lest you say these are obligatory bulls, the verse says 'I will love them freely'.",
+    "resolution": "The saying ends with the word 'freely', which rules out obligatory bulls. R. Meir's baraita then uses the same verse, reading 'from him' as the one individual who repented.",
     "takeaway": {
      "type": "conceptual",
-     "text": "Sincere repentance functions on a scale beyond ordinary human relationships: God accepts mere words as full atonement, and the merit of a single person's repentance is described as reaching the entire world."
+     "text": "Rabba bar Mari's contrast: with flesh and blood it is doubtful whether words will appease, while for a sin done in secret God is appeased by words. R. Meir: for one individual who repented, the whole world is forgiven."
     },
-    "learningBlocker": "Students may assume repentance before God works the same way as making amends with a person, requiring proportional restitution; Rabbi Yitzchak's contrast shows God's standard is categorically more forgiving, accepting words alone even for what a human would need far more to forgive."
+    "ahaMoment": "'I will heal their backsliding, I will love them freely' serves both teachings here. The first reads the word 'freely', and R. Meir reads the end of the verse, 'from him' and not 'from them'.",
+    "learningBlocker": "Learners may hear that people are never appeased by words. The saying puts it as a doubt: perhaps he is appeased by words, perhaps he is not.",
+    "memoryAnchor": "Flesh and blood: doubt upon doubt. God: words, a favor, bulls, freely."
    },
    "argumentFlow": [
     {
-     "id": "step-01",
-     "type": "case",
-     "label": "God is unlike a human you have wronged",
-     "speaker": "R. Yitzchak",
-     "text": "Rabbi Yitzchak, citing the West in the name of Rabba bar Mari: a human you insult may or may not be appeased, and even if appeased, perhaps not by words alone - you may need much more. God's measure is different.",
+     "id": "yoma-086b-l20",
+     "type": "claim",
+     "label": "Flesh and blood: perhaps appeased, perhaps not",
+     "text": "R. Yitzchak: they say in the West in the name of Rabba bar Mari, come and see that the way of the Holy One, Blessed be He, is not like the way of flesh and blood. With flesh and blood, if one provokes his fellow with words, it is doubtful whether the fellow will be appeased; and if you say he will be, it is doubtful whether he will be appeased by words.",
      "sourceRefs": [
       {
        "sourceType": "gemara",
        "lineId": "yoma-086b-l20",
        "vilnaLine": 20
-      }
-     ]
-    },
-    {
-     "id": "step-02",
-     "type": "analysis",
-     "label": "God is appeased by words alone",
-     "speaker": "Gemara",
-     "text": "For a private transgression against God, He is appeased by mere words - 'take with you words and return to God' (Hosea 14:3). More: He treats it as a favor done to Him ('accept that which is good'), credits it as if one offered bulls ('the offering of our lips'), and lest you think only obligatory bulls, 'I will love them freely' - it is reckoned as a freewill offering.",
-     "sourceRefs": [
+      },
       {
        "sourceType": "gemara",
-       "lineId": "yoma-086b-l23",
+       "lineId": "yoma-086b-l20",
+       "vilnaLine": 21
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-086b-l20",
+       "vilnaLine": 22
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-086b-l20",
        "vilnaLine": 23
       }
      ]
     },
     {
-     "id": "step-03",
-     "type": "resolution",
-     "label": "One penitent can save the world",
-     "speaker": "R. Meir",
-     "text": "Rabbi Meir: great is repentance, for the whole world is forgiven on account of one individual who repents - 'I will love them freely, for My anger has turned away from him' (Hosea 14:5). It says 'from him,' not 'from them': because that one repented, everyone is healed.",
+     "id": "yoma-086b-l23",
+     "type": "claim",
+     "label": "God is appeased by words, and more",
+     "text": "The same saying goes on: with the Holy One, Blessed be He, when a person commits a transgression in secret, He is appeased by words, as it is stated: 'Take with you words and return to the Lord'. Not only that, He counts it as a favor, as it is stated: 'and take good'. Not only that, the verse counts it as if he had offered bulls, as it is stated: 'and let us pay for bulls with our lips'.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-086b-l23",
+       "vilnaLine": 24
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-086b-l23",
+       "vilnaLine": 25
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-086b-l23",
+       "vilnaLine": 26
+      }
+     ]
+    },
+    {
+     "id": "yoma-086b-l26a",
+     "type": "answer",
+     "label": "Not obligatory bulls",
+     "text": "Lest you say obligatory bulls, the verse states: 'I will heal their backsliding, I will love them freely'. Rashi: a freewill offering is accepted with more favor than an obligatory one.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-086b-l23",
+       "vilnaLine": 26
+      }
+     ]
+    },
+    {
+     "id": "yoma-086b-l26b",
+     "type": "claim",
+     "label": "R. Meir: the whole world is forgiven for one",
+     "text": "A baraita: R. Meir would say, great is repentance, for because of one individual who repented the whole world is forgiven, as it is stated: 'I will heal their backsliding, I will love them freely, for My anger has turned back from him'. It does not say 'from them' but 'from him'.",
      "sourceRefs": [
       {
        "sourceType": "gemara",
        "lineId": "yoma-086b-l26",
        "vilnaLine": 26
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-086b-l26",
+       "vilnaLine": 27
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-086b-l26",
+       "vilnaLine": 28
       }
      ]
     }
    ],
    "topicTags": [
-    "divine-forgiveness",
-    "rabbi-yitzchak",
-    "rabbi-meir",
-    "teshuva",
-    "one-penitent"
+    "repentance",
+    "appeasement",
+    "flesh-and-blood",
+    "words",
+    "freewill-offering",
+    "rabbi-meir"
    ],
    "conceptRefs": [],
    "requiresUnderstanding": [],
    "misconceptions": [
     {
-     "misconception": "Appeasing God for a private sin requires the same effort as appeasing an offended person.",
-     "correction": "Unlike a human, who may refuse or demand more than words, God is appeased for a private sin by words alone, and even credits the repentance as a freewill offering.",
-     "correctedByStepId": "step-02"
+     "misconception": "The verse counts words of return as the obligatory bulls a person owes.",
+     "correction": "The saying rules this out: 'lest you say obligatory bulls, the verse states: I will love them freely'."
+    },
+    {
+     "misconception": "R. Meir says that only the one who repented is forgiven.",
+     "correction": "He says the whole world is forgiven because of the one individual who repented."
     }
    ],
    "relatedSugyot": [],
    "visualizableElements": [
     {
-     "type": "action",
-     "item": "Rabbi Yitzchak's contrast between human and divine forgiveness, and Rabbi Meir's one-penitent teaching"
+     "item": "One who provokes his fellow with words: doubtful whether he will be appeased, and doubtful whether by words. One who sins in secret: God is appeased by words",
+     "type": "contrast"
+    },
+    {
+     "item": "The steps about God: appeased by words, counts it as a favor, as if he had offered bulls, and not obligatory bulls ('I will love them freely')",
+     "type": "sequence"
     }
    ],
    "quizSeeds": [
     {
-     "question": "What is the central contrast Rabbi Yitzchak draws between God and a human you have wronged?",
-     "answer": "A wronged human may refuse to be appeased, or may demand more than words. God, for a private sin against Him, is appeased by words alone and even treats the repentance as a favor and a freewill offering."
+     "question": "What two doubts are raised about a person who was provoked with words?",
+     "answer": "Whether he will be appeased at all, and, if he will be, whether he will be appeased by words.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-086b-l20",
+       "vilnaLine": 22
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-086b-l20",
+       "vilnaLine": 23
+      }
+     ]
     },
     {
-     "question": "What does Rabbi Meir derive from 'My anger has turned away from him' (singular)?",
-     "answer": "That the entire world can be forgiven because of one individual who repents. The verse says 'from him,' not 'from them,' teaching that one person's repentance brings healing to all."
+     "question": "Why does the saying bring 'I will love them freely' after 'let us pay for bulls with our lips'?",
+     "answer": "So that you do not say that it counts as obligatory bulls.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-086b-l23",
+       "vilnaLine": 26
+      }
+     ]
+    },
+    {
+     "question": "Which word does R. Meir's teaching rest on?",
+     "answer": "'From him': the verse does not say 'from them', so the forgiveness of the whole world comes because of one individual.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-086b-l26",
+       "vilnaLine": 28
+      }
+     ]
     }
    ],
-   "finalRuling": "For a private sin against God, mere words of repentance suffice as full atonement, more readily than a human being would forgive an offense even after receiving much more than words; and the merit of a single individual's genuine repentance is described as bringing forgiveness to the whole world.",
+   "finalRuling": "",
    "difficulty": "intermediate",
    "alternateAngles": [],
    "glossary": [],
@@ -282,7 +522,7 @@
    "id": "yoma-086b-s03",
    "lineRange": {
     "startVilnaLine": 28,
-    "endVilnaLine": 29
+    "endVilnaLine": 32
    },
    "lines": [
     {
@@ -299,29 +539,29 @@
     "Yoma.86b.9"
    ],
    "display": {
-    "whats": "Rav Yehuda defines complete repentance as resisting the identical temptation a second time, and rules on when a sin should be publicized versus kept private",
-    "hint": "What test does Rav Yehuda propose to prove that a person's repentance is genuine, and how does he resolve the apparent contradiction between hiding a sin and confessing it openly?",
-    "title": "The Proof of Complete Repentance"
+    "title": "Who is a penitent, and may a sin stay covered?",
+    "whats": "What is a penitent (baal teshuva) like? Rav Yehuda: for instance, one to whose hand a matter of transgression came a first time and a second time, and he was saved from it. He pointed to the same woman, the same time, the same place. Rav Yehuda then reports a contradiction that Rav raised between 'Fortunate is he whose sin is covered' and 'He who covers his transgressions will not succeed'. One answer: a publicized sin and a sin that is not publicized. Rav Zutra bar Toviya in the name of Rav Nachman gives another: sins between a person and his fellow, and sins between a person and God.",
+    "hint": "One verse praises the person whose sin is covered, and another says that one who covers his transgressions will not succeed. How can both stand?"
    },
    "learning": {
-    "ahaMoment": "Repentance isn't proven by regret or resolution alone, it is proven only when the identical opportunity to sin recurs and is refused; until that moment recurs, the repentance remains untested.",
-    "memoryAnchor": "Rav Yehuda's test: same woman, same time, same place, and this time he resists. That is what proves teshuva is complete.",
-    "learnerQuestion": "What specific behaviors constitute chilul Hashem for a Torah scholar?",
-    "coreTension": "Between two verses that seem to contradict: 'fortunate is he whose sin is hidden' favors concealment, while 'he who conceals his transgressions shall not prosper' favors disclosure.",
-    "coreMove": "Rav Yehuda first defines proof of complete repentance as resisting the exact same temptation under the exact same conditions that led to the original sin. He then resolves the apparent contradiction about publicizing sin: a sin that is already publicly known should have its repentance publicized too, while a private sin should stay private; Rav Nachman adds that sins against another person should be made public so the community can press the offender's victim to forgive, while sins against God alone need not be publicized.",
+    "learnerQuestion": "What is a penitent like, and when is it good for a sin to stay covered?",
+    "coreTension": "'Fortunate is he whose transgression is forgiven, whose sin is covered' stands against 'He who covers his transgressions will not succeed'.",
+    "coreMove": "Each answer gives the two verses two different cases. In Rav's contradiction the answer is whether the sin is publicized. Rav Nachman's answer is whether the sin is against a fellow person or against God.",
+    "resolution": "The contradiction is answered in two ways, and the Gemara does not decide between them.",
     "takeaway": {
-     "type": "legal_principle",
-     "text": "Whether a confessed sin should be publicized depends on whether the sin itself was already public and on whom it wronged, not on a single blanket rule."
+     "type": "conceptual",
+     "text": "The two verses about covering a sin are given different cases: publicized or not publicized, or, for Rav Nachman, between a person and his fellow or between a person and God."
     },
-    "learningBlocker": "Students may see 'fortunate is he whose sin is hidden' and 'he who conceals shall not prosper' as flatly contradictory; Rav Yehuda's resolution shows both verses apply, each to a different case, already-public sins versus private ones."
+    "ahaMoment": "Rashi explains each side. For a publicized sin it is better that he admit it and be ashamed and not deny it. For a sin that is not publicized he should not reveal it, because a sin done in public lessens the honor of Heaven.",
+    "learningBlocker": "Learners may join the two answers into one rule. Rav Nachman's 'here ... here' is a second way to settle the same two verses.",
+    "memoryAnchor": "Same woman, same time, same place, and he was saved."
    },
    "argumentFlow": [
     {
-     "id": "step-01",
+     "id": "yoma-086b-l28a",
      "type": "question",
-     "label": "What proves repentance is complete?",
-     "speaker": "Rav Yehuda",
-     "text": "What demonstrates complete repentance? Rav Yehuda: when the same temptation comes to a person's hand a first and second time and he resists. He illustrated: the same woman, same time, same place as the original sin, everything aligned - and this time he overcomes his urge. That proves the repentance is real.",
+     "label": "What is a penitent like?",
+     "text": "The Gemara asks: what is a penitent like (היכי דמי בעל תשובה)?",
      "sourceRefs": [
       {
        "sourceType": "gemara",
@@ -331,54 +571,160 @@
      ]
     },
     {
-     "id": "step-02",
-     "type": "analysis",
-     "label": "When to publicize a sin",
-     "speaker": "Rav / Rav Nachman",
-     "text": "Rav Yehuda cited a contradiction: 'fortunate is he whose sin is hidden' (Psalms 32:1) versus 'he who conceals his transgressions shall not prosper' (Proverbs 28:13). Resolution: a publicized sin should have its repentance publicized too; a private sin should not be publicized. Rav Zutra (Rav Nachman): sins against another person should be made public so people can press the victim to forgive; sins against God need not be publicized.",
+     "id": "yoma-086b-l28b",
+     "type": "answer",
+     "label": "Rav Yehuda: it came to his hand and he was saved",
+     "text": "Rav Yehuda: for instance, a matter of transgression came to his hand a first time and a second time, and he was saved from it. Rashi: he had already stumbled in it. Rav Yehuda pointed: with the same woman, at the same time, in the same place.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-086b-l28",
+       "vilnaLine": 28
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-086b-l28",
+       "vilnaLine": 29
+      }
+     ]
+    },
+    {
+     "id": "yoma-086b-l29",
+     "type": "objection",
+     "label": "Rav sets two verses against each other",
+     "text": "Rav Yehuda said that Rav raised a contradiction. It is written: 'Fortunate is he whose transgression is forgiven, whose sin is covered', and it is written: 'He who covers his transgressions will not succeed'.",
      "sourceRefs": [
       {
        "sourceType": "gemara",
        "lineId": "yoma-086b-l29",
        "vilnaLine": 29
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-086b-l29",
+       "vilnaLine": 30
+      }
+     ]
+    },
+    {
+     "id": "yoma-086b-l30",
+     "type": "answer",
+     "label": "Publicized or not publicized",
+     "text": "It is not difficult: this is a publicized sin, and that is a sin that is not publicized. Rashi: with a publicized sin it is better that he admit it and be ashamed and not deny it; with one that is not publicized, he should not reveal his sin.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-086b-l29",
+       "vilnaLine": 30
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-086b-l29",
+       "vilnaLine": 31
+      }
+     ]
+    },
+    {
+     "id": "yoma-086b-l31",
+     "type": "answer",
+     "label": "Rav Nachman: against a fellow, or against God",
+     "text": "Rav Zutra bar Toviya said in the name of Rav Nachman: here it is transgressions between a person and his fellow, here it is transgressions between a person and God. Rashi on the first: he should reveal it to many, so that they will ask of the other to forgive him.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-086b-l29",
+       "vilnaLine": 31
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-086b-l29",
+       "vilnaLine": 32
       }
      ]
     }
    ],
    "topicTags": [
-    "proof-of-repentance",
+    "baal-teshuva",
     "rav-yehuda",
-    "publicizing-sin",
-    "confession",
-    "teshuva"
+    "publicized-sin",
+    "covered-sin",
+    "sins-against-a-fellow",
+    "sins-against-god"
    ],
    "conceptRefs": [],
    "requiresUnderstanding": [],
    "misconceptions": [
     {
-     "misconception": "All sins should be confessed publicly, or all kept private.",
-     "correction": "The Gemara distinguishes: a public sin or one against another person warrants public repentance, while a private sin against God should be kept hidden.",
-     "correctedByStepId": "step-02"
+     "misconception": "'Fortunate is he whose sin is covered' means that every sin should be hidden.",
+     "correction": "Another verse says 'He who covers his transgressions will not succeed', and the answers here give each verse its own case."
+    },
+    {
+     "misconception": "The answer about publicized sins is Rav Nachman's.",
+     "correction": "It is the answer to the contradiction that Rav raised, as Rav Yehuda reports. Rav Nachman's distinction is between sins against a fellow and sins against God."
     }
    ],
-   "relatedSugyot": [],
+   "relatedSugyot": [
+    {
+     "daf": "86b",
+     "sugyaId": "yoma-086b-s05"
+    }
+   ],
    "visualizableElements": [
     {
-     "type": "action",
-     "item": "Rav Yehuda's test for complete repentance and his ruling on publicizing a sin"
+     "item": "The two verses and the two answers: publicized or not publicized (on Rav's contradiction), and between a person and his fellow or between a person and God (Rav Nachman)",
+     "type": "table"
+    },
+    {
+     "item": "Rav Yehuda's example: the same woman, the same time and the same place, and he was saved from the transgression",
+     "type": "diagram"
     }
    ],
    "quizSeeds": [
     {
-     "question": "By Rav Yehuda's standard, what proves a person's repentance is complete?",
-     "answer": "Facing the very same temptation - same person, same time, same place as the original sin - and resisting it. Overcoming the identical situation proves the repentance is genuine."
+     "question": "What does Rav Yehuda's example of a penitent describe?",
+     "answer": "A matter of transgression came to his hand a first time and a second time and he was saved from it: with the same woman, at the same time, in the same place.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-086b-l28",
+       "vilnaLine": 28
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-086b-l28",
+       "vilnaLine": 29
+      }
+     ]
     },
     {
-     "question": "When should one publicize a sin, and when keep it private?",
-     "answer": "A sin already public, or one committed against another person, should have its repentance publicized (so people can urge the victim to forgive). A private sin against God should not be publicized, per 'fortunate is he whose sin is hidden.'"
+     "question": "How does Rav Nachman settle the two verses?",
+     "answer": "One is about transgressions between a person and his fellow, and the other about transgressions between a person and God.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-086b-l29",
+       "vilnaLine": 31
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-086b-l29",
+       "vilnaLine": 32
+      }
+     ]
+    },
+    {
+     "question": "According to Rashi, why should one reveal a sin against a fellow person to many?",
+     "answer": "So that they will ask the other person to forgive him.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-086b-l29",
+       "vilnaLine": 31
+      }
+     ]
     }
    ],
-   "finalRuling": "A person's repentance is proven complete only when the same temptation, under the same conditions as the original sin, recurs and is resisted; and whether a confessed sin should be publicized depends on whether it was already publicly known and on whom it wronged, not on a single blanket rule.",
+   "finalRuling": "",
    "difficulty": "intermediate",
    "alternateAngles": [],
    "glossary": [],
@@ -390,7 +736,7 @@
    "id": "yoma-086b-s04",
    "lineRange": {
     "startVilnaLine": 32,
-    "endVilnaLine": 34
+    "endVilnaLine": 36
    },
    "lines": [
     {
@@ -407,43 +753,52 @@
     "Yoma.86b.11"
    ],
    "display": {
-    "whats": "R. Yosei bar Yehuda: baalei teshuva and their elevated standing",
-    "hint": "R. Yosei bar Yehuda teaches that baalei teshuva (penitents) have an especially elevated standing - in some ways they stand higher than the completely righteous.",
-    "title": "Baalei Teshuva: Elevated Beyond the Righteous"
+    "title": "Forgiven three times and not the fourth",
+    "whats": "A baraita of R. Yosei bar Yehuda: a person commits a transgression a first time and is forgiven, a second time and is forgiven, a third time and is forgiven; the fourth time he is not forgiven. He brings 'For three transgressions of Israel, and for four I will not turn it back', and 'God does all these things twice, three times, with a man'. The Gemara asks why the second verse is needed: so that you do not say this holds for a community but not for an individual.",
+    "hint": "If the verse about the transgressions of Israel already speaks of three and four, why is a second verse brought?"
    },
    "learning": {
-    "ahaMoment": "The elevation comes from the return, not the sin. The baal teshuva knows from experience what it cost them to return, and that knowledge is a form of intimacy with God unavailable to those who never had to fight their way back.",
-    "memoryAnchor": "Baal teshuva stands where the perfectly righteous cannot reach: the depth of return exceeds the depth of constancy.",
-    "learnerQuestion": "In what sense do penitents (baalei teshuva) have higher standing than those who were never sinful?",
-    "coreTension": "Between the intuition that those who never sinned are 'more righteous' and R. Yosei bar Yehuda's teaching that baalei teshuva actually stand higher in some respect.",
-    "coreMove": "R. Yosei bar Yehuda teaches that baalei teshuva reach a place that even the entirely righteous cannot attain, because the depth of the return process - the shattering and rebuilding - produces a relationship to God that the never-tested cannot access. The difficulty of return is itself the elevation.",
+    "learnerQuestion": "How many times is a person forgiven for a transgression, and why are two verses brought?",
+    "coreTension": "The first verse speaks of 'the transgressions of Israel', so one might say that the teaching holds for a community and not for an individual.",
+    "coreMove": "The Gemara asks 'What is \"and it says\"?', that is, why add a verse. It answers that the second verse, 'twice, three times, with a man', shows that it holds for an individual too.",
+    "resolution": "The question about the second verse is answered. The closing words repeat that from here on he is not forgiven, with the verse 'and for four I will not turn it back'.",
     "takeaway": {
-     "type": "conceptual",
-     "text": "Baalei teshuva reach a level inaccessible to those who never sinned because the depth of the return process - having fallen and chosen to rise - creates a quality of relationship with God that comes only through the experience of genuine return."
+     "type": "derivation_principle",
+     "text": "R. Yosei bar Yehuda teaches that a person is forgiven the first, second and third time and not the fourth, and the verse 'with a man' shows that this is said of an individual as well as a community."
     },
-    "learningBlocker": "Students may find this counterintuitive - why should sinners have an advantage? The key is that it is not the sin but the return that produces the elevation."
+    "ahaMoment": "The second verse is brought for its last words, 'with a man': they answer the thought that only a community is meant.",
+    "learningBlocker": "Learners may think the second verse is where the limit of the fourth time comes from. That limit is in 'and for four I will not turn it back'; the second verse adds that an individual is included.",
+    "memoryAnchor": "First, second, third: forgiven. Fourth: not forgiven. 'With a man': an individual too."
    },
    "argumentFlow": [
     {
-     "id": "step-01",
-     "type": "case",
-     "label": "Forgiven three times, not the fourth",
-     "speaker": "R. Yosei bar Yehuda",
-     "text": "Rabbi Yosei bar Yehuda: a person who transgresses is forgiven a first, second, and third time, but not the fourth - 'for three transgressions of Israel, but for four I will not reverse it' (Amos 2:6). Repeated, unrepented sin eventually exhausts forgiveness.",
+     "id": "yoma-086b-l32",
+     "type": "claim",
+     "label": "R. Yosei bar Yehuda: three times, not the fourth",
+     "text": "A baraita: R. Yosei bar Yehuda says, a person commits a transgression a first time, he is forgiven; a second time, he is forgiven; a third time, he is forgiven; a fourth time, he is not forgiven. As it is stated: 'Thus said the Lord: for three transgressions of Israel, and for four I will not turn it back', and it is stated: 'God does all these things twice, three times, with a man'.",
      "sourceRefs": [
       {
        "sourceType": "gemara",
        "lineId": "yoma-086b-l32",
        "vilnaLine": 32
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-086b-l32",
+       "vilnaLine": 33
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-086b-l32",
+       "vilnaLine": 34
       }
      ]
     },
     {
-     "id": "step-02",
-     "type": "analysis",
-     "label": "Why the second proof-verse?",
-     "speaker": "Gemara",
-     "text": "The Gemara asks why a second verse ('all these things God does twice or three times with a man,' Job 33:29) was needed. Answer: lest you think God's patience for three offenses applies only to a community and not to an individual, the Job verse extends it to the individual too. After that, forgiveness ceases.",
+     "id": "yoma-086b-l34a",
+     "type": "question",
+     "label": "Why the second verse?",
+     "text": "The Gemara asks: what is 'and it says'?",
      "sourceRefs": [
       {
        "sourceType": "gemara",
@@ -451,49 +806,100 @@
        "vilnaLine": 34
       }
      ]
+    },
+    {
+     "id": "yoma-086b-l34b",
+     "type": "answer",
+     "label": "So that you do not say: a community, not an individual",
+     "text": "Lest you say that this holds for a community but not for an individual, come and hear: 'God does all these things twice, three times, with a man'. From here on he is not forgiven, as it is stated: 'For three transgressions of Israel, and for four I will not turn it back'.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-086b-l34",
+       "vilnaLine": 34
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-086b-l34",
+       "vilnaLine": 35
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-086b-l34",
+       "vilnaLine": 36
+      }
+     ]
     }
    ],
    "topicTags": [
-    "baalei teshuva",
-    "R. Yosei bar Yehuda",
-    "penitents",
-    "elevation"
+    "forgiveness",
+    "three-times",
+    "rabbi-yosei-bar-yehuda",
+    "community-and-individual"
    ],
    "conceptRefs": [],
    "requiresUnderstanding": [],
    "misconceptions": [
     {
-     "misconception": "God's threefold patience applies only to the nation as a whole.",
-     "correction": "The Job verse ('twice or three times with a man') extends the same threefold patience to an individual, after which forgiveness for the unrepented sin ceases.",
-     "correctedByStepId": "step-02"
+     "misconception": "The teaching applies only to a community, because the verse says 'the transgressions of Israel'.",
+     "correction": "The Gemara rejects this with the second verse: 'twice, three times, with a man'."
+    },
+    {
+     "misconception": "A person is not forgiven once he commits a transgression a third time.",
+     "correction": "R. Yosei bar Yehuda says that the third time he is forgiven; it is the fourth time that he is not forgiven."
     }
    ],
    "relatedSugyot": [],
    "visualizableElements": [
     {
-     "type": "action",
-     "item": "R. Yosei bar Yehuda: baalei teshuva and their elev"
+     "item": "First time forgiven, second time forgiven, third time forgiven, fourth time not forgiven",
+     "type": "sequence"
+    },
+    {
+     "item": "The two verses: 'three transgressions of Israel' (a community) and 'twice, three times, with a man' (an individual)",
+     "type": "comparison"
     }
    ],
    "quizSeeds": [
     {
-     "question": "How many times is a repeat transgressor forgiven according to Rabbi Yosei bar Yehuda, and what is the source?",
-     "answer": "Three times; not the fourth. From 'for three transgressions of Israel, but for four I will not reverse it' (Amos 2:6)."
+     "question": "According to R. Yosei bar Yehuda, which time is a person not forgiven?",
+     "answer": "The fourth. The first, second and third time he is forgiven.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-086b-l32",
+       "vilnaLine": 32
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-086b-l32",
+       "vilnaLine": 33
+      }
+     ]
     },
     {
-     "question": "Why does the Gemara cite the second verse from Job (33:29)?",
-     "answer": "To extend the three-chances principle from a community to an individual. Without it, one might think only a community gets three forgivenesses; Job's 'with a man' shows the same applies to an individual."
+     "question": "What would one have said without the verse 'twice, three times, with a man'?",
+     "answer": "That the teaching holds for a community but not for an individual.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-086b-l34",
+       "vilnaLine": 34
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-086b-l34",
+       "vilnaLine": 35
+      }
+     ]
     }
    ],
-   "finalRuling": "Rabbi Yosei bar Yehuda teaches that a person who repeats the same sin is forgiven the first, second, and third time, but not the fourth, and the Gemara extends this pattern of limited forgiveness to an individual, not only to the community.",
+   "finalRuling": "",
    "difficulty": "intermediate",
    "alternateAngles": [],
    "glossary": [],
    "review": "draft",
-   "prerequisiteKnowledge": [
-    "Background knowledge of baalei teshuva context",
-    "Understanding of Yom Kippur halachic framework"
-   ]
+   "prerequisiteKnowledge": []
   },
   {
    "sugyaNumber": 5,
@@ -547,127 +953,252 @@
     "Yoma.86b.19"
    ],
    "display": {
-    "whats": "A baraita on not re-confessing already-forgiven sins, the debate over whether to specify the sin in confession, and the contrasting examples of Moses and David on disclosing versus concealing wrongdoing",
-    "hint": "Why does the baraita say a forgiven sin should not be confessed again the next Yom Kippur unless it was repeated, and how do Moses and David model two different approaches to disclosing one's own wrongdoing?",
-    "title": "Rules of Confession: Re-Confessing, Detailing Sin, and Moses vs. David"
+    "title": "Confessing again, naming the sin, Moses and David, and sayings on hypocrites and authority",
+    "whats": "A baraita: sins confessed on this Yom Kippur are not confessed on another, unless he repeated them. R. Eliezer ben Yaakov calls one who confesses them again all the more praiseworthy. R. Yehuda ben Bava says one must detail the sin; R. Akiva answers with 'whose sin is covered'. Two good leaders arose for Israel: Moses asked that his wrongdoing be written, and David asked that his not be written, with a parable of two women who were lashed. Then come sayings on exposing hypocrites, on the repentance of the utterly wicked, on the ease of the wicked and on authority, and what Rav would say when he went out to judge. Rava's words are cut off at the foot of the amud.",
+    "hint": "Is one who confesses again a sin he has confessed and not repeated like a dog that returns to its vomit, or is he praiseworthy?"
    },
    "learning": {
-    "ahaMoment": "Confession has its own internal logic distinct from the sin itself: whether to repeat a confession, whether to name the sin, and whether to conceal or disclose it all depend on factors like recurrence and audience, not on the severity of the sin alone.",
-    "memoryAnchor": "Baraita: don't re-confess a forgiven sin unless repeated; Rabbi Yehuda ben Bava says detail it, like Moses; Rabbi Akiva says don't, like David; the two women's parable explains why Moses chose disclosure.",
-    "learnerQuestion": "What does the Tosefta teach about transgressions against teachers and communal forms of chilul Hashem?",
-    "coreTension": "Between Moses, who asked that his sin be recorded explicitly, and David, who asked that his be concealed, both drawing on real values, transparency versus a preference for hidden sin.",
-    "coreMove": "The baraita first rules that a sin already forgiven need not be re-confessed unless repeated. It then debates whether confession must specify the sin, contrasting Moses, who named his, with the general preference for concealment. The parable of the two flogged women resolves the contrast: the one convicted of a lesser-looking offense asks for publicity so onlookers don't assume the worse, and Moses similarly wanted his actual, lesser sin publicized so people would not suspect him of the community's graver sins, the golden calf or the spies.",
+    "learnerQuestion": "Should a sin already confessed be confessed again, and must a confession name the sin?",
+    "coreTension": "Two disputes about confession. The baraita applies 'as a dog that returns to its vomit' to one who confesses again without having repeated the sin, and R. Eliezer ben Yaakov calls him praiseworthy. R. Yehuda ben Bava requires detailing the sin, and R. Akiva brings 'Fortunate is he whose sin is covered'.",
+    "coreMove": "In each dispute the second view must explain the first view's verse. R. Eliezer ben Yaakov's side reads the dog verse in line with Rav Huna: once a person commits a transgression and repeats it, it becomes to him as if permitted. R. Akiva's side reads Moses' words 'they made themselves a god of gold' in line with R. Yannai: the silver and gold that God gave Israel in abundance caused it.",
+    "resolution": "Neither dispute about confession is decided here. The amud ends in the middle of what Rava would say when he went out to judge.",
     "takeaway": {
-     "type": "legal_principle",
-     "text": "Disclosure of a sin is not a fixed rule but a case-by-case judgment: publicizing it can protect a person's reputation from worse suspicion, just as concealing it can spare an already-forgiven sin from redundant confession."
+     "type": "conceptual",
+     "text": "The amud records two undecided disputes: whether to confess again a sin that was confessed and not repeated, and whether a confession must detail the sin."
     },
-    "learningBlocker": "Students may assume 'fortunate is he whose sin is hidden' is a universal instruction to conceal all wrongdoing; the Moses/David contrast and the parable of the two women show that public disclosure can itself be the more protective, praiseworthy choice in the right circumstance."
+    "ahaMoment": "Moses' words 'they made themselves a god of gold' are read in two ways. For R. Yehuda ben Bava they show that a sin must be detailed. In line with R. Yannai, Moses is saying that the abundance of silver and gold caused it; Rashi: he mentioned the sin only to lessen it.",
+    "learningBlocker": "Learners may run together the two places where Moses appears. In the dispute about detailing, the sin he names is the people's, the god of gold. In the passage about the two leaders, he asks that his own wrongdoing be written.",
+    "memoryAnchor": "Moses: let it be written. David: let it not be written."
    },
    "argumentFlow": [
     {
-     "id": "step-01",
-     "type": "case",
-     "label": "Do not re-confess a forgiven sin",
-     "speaker": "Baraita",
-     "text": "The Sages taught: a sin confessed one Yom Kippur is not re-confessed the next, since it is already forgiven. But if he repeated the sin during the year, he confesses it again. And if he did not repeat it yet confesses it anyway, of him it says 'as a dog returns to its vomit, so a fool repeats his folly' (Proverbs 26:11).",
+     "id": "yoma-086b-l36",
+     "type": "ruling",
+     "label": "Baraita: do not confess them again on another Yom Kippur",
+     "text": "The Sages taught: sins that he confessed on this Yom Kippur he shall not confess on another Yom Kippur. If he repeated them, he must confess on another Yom Kippur. If he did not repeat them and confessed them again, of him the verse says: 'As a dog that returns to its vomit, a fool repeats his folly'.",
      "sourceRefs": [
       {
        "sourceType": "gemara",
        "lineId": "yoma-086b-l36",
        "vilnaLine": 36
-      }
-     ]
-    },
-    {
-     "id": "step-02",
-     "type": "analysis",
-     "label": "R. Eliezer ben Yaakov: re-confessing is praiseworthy",
-     "speaker": "R. Eliezer ben Yaakov",
-     "text": "Rabbi Eliezer ben Yaakov: one who re-confesses earlier sins is all the more praiseworthy, recalling them with humility - 'my sin is ever before me' (Psalms 51:5). So how does he read 'a dog returns to its vomit'? Per Rav Huna: once a person repeats a sin it becomes 'as if permitted' to him - that is the fool's folly, not the act of re-confessing.",
-     "sourceRefs": [
+      },
       {
        "sourceType": "gemara",
-       "lineId": "yoma-086b-l38",
+       "lineId": "yoma-086b-l36",
+       "vilnaLine": 37
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-086b-l36",
        "vilnaLine": 38
       }
      ]
     },
     {
-     "id": "step-03",
-     "type": "analysis",
-     "label": "Detail the sin, or not?",
-     "speaker": "R. Yehuda ben Bava / R. Akiva",
-     "text": "Must one specify the sin in confession? Rabbi Yehuda ben Bava: yes - Moses said 'they made themselves a god of gold' (Exodus 32:31), detailing it. Rabbi Akiva: no - 'fortunate is he whose sin is hidden' (Psalms 32:1). And Moses' words, per Rabbi Yannai, were really a defense: it was the abundance of gold You gave Israel that led to the calf.",
+     "id": "yoma-086b-l38",
+     "type": "dispute",
+     "label": "R. Eliezer ben Yaakov: all the more praiseworthy",
+     "text": "R. Eliezer ben Yaakov says: all the more so is he praiseworthy, as it is stated: 'For I know my transgressions, and my sin is always before me'. Rashi: I do not think that You have atoned for me, and it is as though the sin always stands before me.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-086b-l38",
+       "vilnaLine": 38
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-086b-l38",
+       "vilnaLine": 39
+      }
+     ]
+    },
+    {
+     "id": "yoma-086b-l39",
+     "type": "answer",
+     "label": "The dog verse is read with Rav Huna",
+     "text": "Then how do I uphold 'As a dog that returns to its vomit'? In line with Rav Huna, who said: once a person commits a transgression and repeats it, it is permitted to him. Can it enter your mind that it is permitted to him? Rather say: it becomes to him as if permitted.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-086b-l38",
+       "vilnaLine": 39
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-086b-l38",
+       "vilnaLine": 40
+      }
+     ]
+    },
+    {
+     "id": "yoma-086b-l41",
+     "type": "ruling",
+     "label": "R. Yehuda ben Bava: he must detail the sin",
+     "text": "He must detail the sin, as it is stated: 'Please, this people has sinned a great sin, and they made themselves a god of gold'. These are the words of R. Yehuda ben Bava. Rashi: when he confesses he says, 'I sinned such and such a sin'.",
      "sourceRefs": [
       {
        "sourceType": "gemara",
        "lineId": "yoma-086b-l41",
        "vilnaLine": 41
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-086b-l41",
+       "vilnaLine": 42
       }
      ]
     },
     {
-     "id": "step-04",
-     "type": "case",
-     "label": "Moses vs. David on recording disgrace",
-     "speaker": "Gemara",
-     "text": "Two great leaders: Moses asked that his sin be written explicitly ('because you did not believe in Me,' Numbers 20:12); David asked that his not be written ('fortunate is he whose sin is hidden').",
+     "id": "yoma-086b-l42",
+     "type": "dispute",
+     "label": "R. Akiva: 'whose sin is covered'",
+     "text": "R. Akiva says: 'Fortunate is he whose transgression is forgiven, whose sin is covered'. Then what of Moses' words 'they made themselves a god of gold'? They are read in line with R. Yannai: Moses said before the Holy One, Blessed be He, 'Master of the universe, the silver and gold that You gave Israel in abundance, until they said enough, caused them to make a god of gold'.",
      "sourceRefs": [
       {
        "sourceType": "gemara",
-       "lineId": "yoma-086b-l44",
+       "lineId": "yoma-086b-l41",
+       "vilnaLine": 42
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-086b-l41",
+       "vilnaLine": 43
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-086b-l41",
        "vilnaLine": 44
       }
      ]
     },
     {
-     "id": "step-05",
-     "type": "analysis",
-     "label": "The parable of the two flogged women",
-     "speaker": "Gemara",
-     "text": "A parable: two women flogged in court, one for forbidden relations, one for eating Sabbatical-year unripe figs. The fig-eater asked the court to publicize her lighter offense so people would not assume she sinned as gravely as the other. So Moses had his sin publicized so people would not think he committed the graver sins of his generation - the calf or the spies.",
+     "id": "yoma-086b-l44",
+     "type": "claim",
+     "label": "Two good leaders: Moses and David",
+     "text": "Two good leaders arose for Israel, Moses and David. Moses said: let my wrongdoing be written, as it is stated: 'Because you did not believe in Me, to sanctify Me'. David said: let my wrongdoing not be written, as it is stated: 'Fortunate is he whose transgression is forgiven, whose sin is covered'.",
      "sourceRefs": [
       {
        "sourceType": "gemara",
-       "lineId": "yoma-086b-l46",
+       "lineId": "yoma-086b-l44",
+       "vilnaLine": 44
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-086b-l44",
+       "vilnaLine": 45
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-086b-l44",
        "vilnaLine": 46
       }
      ]
     },
     {
-     "id": "step-06",
-     "type": "case",
-     "label": "Exposing hypocrites",
-     "speaker": "Gemara",
-     "text": "One exposes hypocrites because of the chilul Hashem - so people do not mistake them for the righteous and imitate them, 'when a righteous man turns and commits iniquity, I will lay a stumbling block before him' (Ezekiel 3:20). A hidden wicked person leads others astray; revealing him prevents that desecration.",
+     "id": "yoma-086b-l46",
+     "type": "claim",
+     "label": "A parable: two women who were lashed",
+     "text": "To what may it be compared? To two women who were lashed in court. One went wrong (Rashi: forbidden relations), and one ate unripe figs of the Sabbatical Year. The second asked them to make known what she was lashed for, so that people would not say she was lashed for what the other was. They hung such figs on her neck and announced before her that she was lashed over the Sabbatical Year. Rashi applies it to Moses: he did not want it said that he too went wrong like the generation of the wilderness, who believed the spies.",
      "sourceRefs": [
       {
        "sourceType": "gemara",
-       "lineId": "yoma-086b-l49",
+       "lineId": "yoma-086b-l46",
+       "vilnaLine": 46
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-086b-l46",
+       "vilnaLine": 47
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-086b-l46",
+       "vilnaLine": 48
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-086b-l46",
        "vilnaLine": 49
       }
      ]
     },
     {
-     "id": "step-07",
-     "type": "analysis",
-     "label": "The danger of authority and ease",
-     "speaker": "Gemara",
-     "text": "The tranquility of the wicked leads to their ruin, as in their ease they dwell on forbidden things. Authority buries the one who holds it: naked he entered power and naked he leaves - if only his exit were as clean as his entrance, without added sin.",
+     "id": "yoma-086b-l49",
+     "type": "claim",
+     "label": "Hypocrites are exposed because of the desecration of the Name",
+     "text": "Hypocrites are exposed because of the desecration of the Name, as it is stated: 'When a righteous man turns from his righteousness and does wrong, I will place a stumbling block before him'. Rashi: hypocrites are wicked people who present themselves as righteous, and people learn from their deeds. On the verse Rashi says: I bring to his hand a sin visible to all, and they will know his deeds.",
      "sourceRefs": [
       {
        "sourceType": "gemara",
-       "lineId": "yoma-086b-l51",
+       "lineId": "yoma-086b-l49",
+       "vilnaLine": 49
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-086b-l49",
+       "vilnaLine": 50
+      }
+     ]
+    },
+    {
+     "id": "yoma-086b-l50",
+     "type": "claim",
+     "label": "The repentance of the utterly wicked holds back punishment",
+     "text": "The repentance of the utterly wicked (Rashi's reading of המוחלטין) holds back punishment, even though a decree of punishment was sealed against them.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-086b-l49",
+       "vilnaLine": 50
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-086b-l49",
        "vilnaLine": 51
       }
      ]
     },
     {
-     "id": "step-08",
-     "type": "case",
-     "label": "Rav and Rava's words before judging",
-     "speaker": "Rav / Rava",
-     "text": "When Rav went to judge he would say of himself: of his own will he goes to die (a judge who errs is liable to Heaven), he does not do his household's will, and he returns empty-handed - if only his entrance were like his exit, free of sin. Rava, going to judge, would say his own version (continued on 87a).",
+     "id": "yoma-086b-l51",
+     "type": "claim",
+     "label": "The ease of the wicked, and authority",
+     "text": "The ease of the wicked ends in a stumbling. Rashi: in their ease they sit and think of transgressions. And authority buries those who hold it: naked one enters it and naked one leaves it, and would that the leaving be like the entering. Rashi: leaving it without sin.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-086b-l51",
+       "vilnaLine": 51
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-086b-l51",
+       "vilnaLine": 52
+      }
+     ]
+    },
+    {
+     "id": "yoma-086b-l52",
+     "type": "claim",
+     "label": "What Rav would say when he went out to judge",
+     "text": "When Rav went out to judge a case he would say this: by his own will he goes out to death, the will of his household he does not do, and empty he goes to his house; and would that the coming in be like the going out.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-086b-l51",
+       "vilnaLine": 52
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-086b-l51",
+       "vilnaLine": 53
+      }
+     ]
+    },
+    {
+     "id": "yoma-086b-l53",
+     "type": "claim",
+     "label": "Rava's words begin",
+     "text": "When Rava went out to judge he would say this. His words are cut off at the foot of the amud and continue on the next.",
      "sourceRefs": [
       {
        "sourceType": "gemara",
@@ -679,50 +1210,178 @@
    ],
    "topicTags": [
     "confession",
-    "re-confession",
+    "yom-kippur",
+    "detailing-the-sin",
     "moses-and-david",
-    "detailing-sin",
-    "chilul-hashem"
+    "sabbatical-year-figs",
+    "hypocrites",
+    "desecration-of-the-name",
+    "authority"
    ],
    "conceptRefs": [],
    "requiresUnderstanding": [],
    "misconceptions": [
     {
-     "misconception": "Re-confessing a past sin is always wrong, 'like a dog returning to its vomit.'",
-     "correction": "Rabbi Eliezer ben Yaakov holds re-confessing is praiseworthy humility. The 'dog' verse is reinterpreted to describe a sin one has repeated until it feels permitted - not the act of recalling a forgiven sin.",
-     "correctedByStepId": "step-02"
+     "misconception": "Everyone on this amud agrees that confessing a past sin again is like a dog returning to its vomit.",
+     "correction": "The baraita's first view says so of one who did not repeat the sin. R. Eliezer ben Yaakov says he is all the more praiseworthy, and reads the dog verse in line with Rav Huna."
+    },
+    {
+     "misconception": "Rav Huna says that a sin becomes permitted once it has been repeated.",
+     "correction": "The Gemara asks 'Can it enter your mind?' and corrects the wording: it becomes to him as if permitted."
+    },
+    {
+     "misconception": "David, like Moses, asked that his wrongdoing be written.",
+     "correction": "David said 'let my wrongdoing not be written', and the verse is 'Fortunate is he whose sin is covered'."
     }
    ],
-   "relatedSugyot": [],
+   "relatedSugyot": [
+    {
+     "daf": "86b",
+     "sugyaId": "yoma-086b-s03"
+    }
+   ],
    "visualizableElements": [
     {
-     "type": "action",
-     "item": "Baraita on confession rules, the detail-the-sin debate, and the Moses/David contrast"
+     "item": "The two disputes on confession: confessing again (the baraita's first view and R. Eliezer ben Yaakov) and detailing the sin (R. Yehuda ben Bava and R. Akiva), each with its verse",
+     "type": "table"
+    },
+    {
+     "item": "Moses: 'let my wrongdoing be written'. David: 'let my wrongdoing not be written'",
+     "type": "contrast"
+    },
+    {
+     "item": "The parable: the woman who ate Sabbatical Year figs, with the figs hung on her neck and the announcement made before her",
+     "type": "diagram"
     }
    ],
    "quizSeeds": [
     {
-     "question": "Should one re-confess on Yom Kippur a sin already confessed the previous year? Whose views differ?",
-     "answer": "The baraita says no - it is already forgiven, and re-confessing is 'like a dog returning to its vomit.' Rabbi Eliezer ben Yaakov says re-confessing is praiseworthy as an act of humility, reading the 'dog' verse instead per Rav Huna's idea that a repeated sin feels 'as if permitted.'"
+     "question": "When does the baraita require a person to confess again on another Yom Kippur?",
+     "answer": "When he repeated the sins.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-086b-l36",
+       "vilnaLine": 37
+      }
+     ]
     },
     {
-     "question": "What does the parable of the two flogged women teach about Moses?",
-     "answer": "The woman flogged for the lighter sin wanted it publicized so people would not assume she committed the graver one. Likewise Moses had his sin written explicitly so people would not think he was guilty of the calf or the spies."
+     "question": "How is 'As a dog that returns to its vomit' upheld for R. Eliezer ben Yaakov?",
+     "answer": "In line with Rav Huna: once a person commits a transgression and repeats it, it becomes to him as if permitted.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-086b-l38",
+       "vilnaLine": 39
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-086b-l38",
+       "vilnaLine": 40
+      }
+     ]
     },
     {
-     "question": "Why does one expose hypocrites, according to the sugya?",
-     "answer": "Because of the chilul Hashem they cause: if people mistake a secretly wicked person for righteous and imitate him, they are led astray. Exposing him prevents that desecration of God's name."
+     "question": "In the parable, why does the woman who ate Sabbatical Year figs want her offense made known?",
+     "answer": "So that people will not say that she was lashed for the same thing as the other woman.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-086b-l46",
+       "vilnaLine": 47
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-086b-l46",
+       "vilnaLine": 48
+      }
+     ]
+    },
+    {
+     "question": "For what reason are hypocrites exposed?",
+     "answer": "Because of the desecration of the Name.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-086b-l49",
+       "vilnaLine": 49
+      }
+     ]
     }
    ],
-   "finalRuling": "A sin already forgiven need not be confessed again unless repeated; whether to name a sin in confession is disputed, but the parable of the two flogged women shows that publicizing one's own lesser wrongdoing can protect against being suspected of worse, which is why Moses, unlike David, asked that his sin be recorded explicitly.",
+   "finalRuling": "",
    "difficulty": "intermediate",
    "alternateAngles": [],
    "glossary": [],
    "review": "draft",
-   "prerequisiteKnowledge": []
+   "prerequisiteKnowledge": [
+    "Unripe figs of the Sabbatical Year: Rashi here explains that they are figs that have not fully ripened, and that the verse gives the land's Sabbath produce 'to eat', and not to waste."
+   ]
   }
  ],
- "glossary": [],
+ "glossary": [
+  {
+   "he": "תְּשׁוּבָה",
+   "translit": "teshuva",
+   "en": "Repentance, literally return; the sayings that open the amud begin 'Great is repentance'."
+  },
+  {
+   "he": "זְדוֹנוֹת",
+   "translit": "zedonot",
+   "en": "Deliberate sins; Reish Lakish says that through repentance they become like unwitting ones, and in another saying like merits."
+  },
+  {
+   "he": "שְׁגָגוֹת",
+   "translit": "shegagot",
+   "en": "Unwitting sins."
+  },
+  {
+   "he": "זְכִיּוֹת",
+   "translit": "zechuyot",
+   "en": "Merits."
+  },
+  {
+   "he": "בַּעַל תְּשׁוּבָה",
+   "translit": "baal teshuva",
+   "en": "A penitent; Rav Yehuda's example is one to whose hand a transgression came a first and a second time and who was saved from it."
+  },
+  {
+   "he": "חֵטְא מְפוּרְסָם",
+   "translit": "chet mefursam",
+   "en": "A publicized sin; Rashi says it is better that he admit it and not deny it."
+  },
+  {
+   "he": "לִפְרוֹט אֶת הַחֵטְא",
+   "translit": "lifrot et hachet",
+   "en": "To detail the sin; R. Yehuda ben Bava requires it. Rashi: he says 'I sinned such and such a sin'."
+  },
+  {
+   "he": "סוּרְחָנִי",
+   "translit": "surchani",
+   "en": "My wrongdoing; Moses asked that his be written and David that his not be written."
+  },
+  {
+   "he": "פַּגֵּי שְׁבִיעִית",
+   "translit": "pagei shevi'it",
+   "en": "Unripe figs of the Sabbatical Year; Rashi: figs that have not fully ripened."
+  },
+  {
+   "he": "חֲנֵפִין",
+   "translit": "chanefin",
+   "en": "Hypocrites; Rashi: wicked people who present themselves as righteous."
+  },
+  {
+   "he": "הַמּוּחְלָטִין",
+   "translit": "hamuchlatin",
+   "en": "Rashi: the utterly wicked; their repentance holds back punishment."
+  },
+  {
+   "he": "רְשׁוּת",
+   "translit": "reshut",
+   "en": "Authority; Rashi: holding office. It 'buries those who hold it'."
+  }
+ ],
  "rashiTranslations": [
   {
    "vilnaLine": 1,

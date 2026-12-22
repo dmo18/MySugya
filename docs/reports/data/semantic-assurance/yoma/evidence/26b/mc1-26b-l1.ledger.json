@@ -1,0 +1,5453 @@
+{
+ "module": "yoma",
+ "daf": "26b",
+ "candidateFingerprint": "afcab203d7f2ecb9c2570554ef67eee4b83597fab2ce6933b05834d4a5242724",
+ "topics": [
+  {
+   "sugyaId": "yoma-026b-s01",
+   "lineRange": {
+    "startVilnaLine": 1,
+    "endVilnaLine": 2
+   },
+   "dafEndState": "COMPLETE",
+   "continuity": {
+    "continuesFromPreviousAmud": true,
+    "previousAmud": "26a",
+    "startVilnaLine": 33,
+    "endVilnaLine": 38,
+    "justification": "Line 1 completes Rava's sentence that begins at the foot of 26a (lines 35 to 38: if you find a tanna who teaches five, that one ...), so the topic's background and speaker rest on 26a lines 33 to 38."
+   },
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Read every authored field of s01 against its lines and found no original error left."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Checked each named speaker or source against the Hebrew attribution formulas."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Compared label, text and learning fields for one speaker; none disagree."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Compared the takeaway, resolution, finalRuling and memory anchor with the step conclusions."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "Checked that no field presents an open point as closed."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Looked at lines 1 to 2 and the prerequisite item; the prior-amud background is marked and nothing from 27a appears."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Every claim of the ledger carries a quote found on its line."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Read each quiz question and answer against the lines they cite."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "finalRuling is empty and the topic holds no ruling."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "Compared the page summary and display.whats with the lines of the topic."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Read each learning field against the same lines."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Checked each misconception and correction against the Hebrew quoted in it."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "Reviewed the related-sugyot entries; they only name daf and ids."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Compared visualizable items with the counts and verses on the lines."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Checked each source line named by steps and quiz answers."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "Steps and quizzes cite line 1 only; the prerequisite quotes 26a by its own line numbers."
+    }
+   ],
+   "entries": [
+    {
+     "path": "dafLevel.glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "The lottery by which priests won their tasks; R. Chiyya teaches that it was sometimes for thirteen, fourteen, fifteen or sixteen.",
+     "claims": [
+      {
+       "claim": "payis is the lottery of priests' tasks",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "תני ר' חייא פייס פעמים"
+       }
+      },
+      {
+       "claim": "R. Chiyya: sometimes thirteen to sixteen",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "תני ר' חייא פייס פעמים י\"ג פעמים י\"ד פעמים ט\"ו פעמים ט\"ז"
+       }
+      },
+      {
+       "claim": "priests win through it",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         42,
+         44
+        ],
+        "quote": "כהנים עסוקין בעבודת התמיד כדתנן במתני' בפייס שני י\"ג כהנים זוכין בו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "פַּיִיס",
+     "claims": [
+      {
+       "claim": "term פייס stands in R. Chiyya's teaching",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "חייא פייס פעמים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "payis",
+     "claims": [
+      {
+       "claim": "payis renders פייס",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "חייא פייס פעמים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].en",
+     "class": "SEMANTIC",
+     "value": "A flask of water; on the festival one more priest holds it, for the water libation.",
+     "claims": [
+      {
+       "claim": "a flask of water",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "צלוחית של מים"
+       }
+      },
+      {
+       "claim": "on the festival one more priest holds it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "בחג ביד אחד צלוחית"
+       }
+      },
+      {
+       "claim": "for the water libation",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "שצריך שני נסכין אחד של יין ואחד של מים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].he",
+     "class": "SEMANTIC",
+     "value": "צְלוֹחִית שֶׁל מַיִם",
+     "claims": [
+      {
+       "claim": "phrase appears in the Mishnah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "צלוחית של מים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].translit",
+     "class": "SEMANTIC",
+     "value": "tzelochit shel mayim",
+     "claims": [
+      {
+       "claim": "tzelochit shel mayim renders the phrase",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "צלוחית של מים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].en",
+     "class": "SEMANTIC",
+     "value": "Logs of wood; in the afternoon two priests carry two logs. Rashi: to add to the wood of the arrangement.",
+     "claims": [
+      {
+       "claim": "logs of wood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "שני גזירי עצים"
+       }
+      },
+      {
+       "claim": "in the afternoon two priests carry them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         7
+        ],
+        "quote": "בין הערבים באחד עשר הוא עצמו בתשעה ושנים בידם שני גזירי עצים"
+       }
+      },
+      {
+       "claim": "Rashi: added to the wood of the arrangement",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "להוסיף על עצי המערכה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].he",
+     "class": "SEMANTIC",
+     "value": "גְּזִירֵי עֵצִים",
+     "claims": [
+      {
+       "claim": "phrase appears in the Mishnah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "גזירי עצים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].translit",
+     "class": "SEMANTIC",
+     "value": "gezirei etzim",
+     "claims": [
+      {
+       "claim": "gezirei etzim renders the phrase",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "גזירי עצים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].en",
+     "class": "SEMANTIC",
+     "value": "Bowls of frankincense of the showbread; on Shabbat two more priests carry them.",
+     "claims": [
+      {
+       "claim": "bowls of frankincense of the showbread",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "בזיכי לבונה של לחם הפנים"
+       }
+      },
+      {
+       "claim": "on Shabbat two more priests carry them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "בשבת באחד עשר הוא עצמו בתשעה ושנים בידם שני בזיכי לבונה של לחם הפנים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].he",
+     "class": "SEMANTIC",
+     "value": "בָּזִיכֵי לְבוֹנָה",
+     "claims": [
+      {
+       "claim": "phrase appears in the Mishnah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "בזיכי לבונה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].translit",
+     "class": "SEMANTIC",
+     "value": "bazichei levonah",
+     "claims": [
+      {
+       "claim": "bazichei levonah renders the phrase",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "בזיכי לבונה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].en",
+     "class": "SEMANTIC",
+     "value": "Citron; once all the people pelted with their etrogim a pourer who poured the water on his feet. Rashi: the mention teaches that the water libation is only at the time of taking the lulav.",
+     "claims": [
+      {
+       "claim": "etrogim: all the people pelted the pourer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "ורגמוהו כל העם באתרוגיהן"
+       }
+      },
+      {
+       "claim": "he poured on his feet",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "נסך על גבי רגליו"
+       }
+      },
+      {
+       "claim": "Rashi: mention teaches libation only at lulav time",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         33,
+         35
+        ],
+        "quote": "למה לי למיתני באתרוגיהן אם לא בא ללמדנו שניסוך המים אינו אלא בשעת נטילת לולב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].he",
+     "class": "SEMANTIC",
+     "value": "אֶתְרוֹג",
+     "claims": [
+      {
+       "claim": "word appears as באתרוגיהן",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "ורגמוהו כל העם באתרוגיהן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].translit",
+     "class": "SEMANTIC",
+     "value": "etrog",
+     "claims": [
+      {
+       "claim": "etrog renders the stem of באתרוגיהן",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "ורגמוהו כל העם באתרוגיהן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[5].en",
+     "class": "SEMANTIC",
+     "value": "A non-priest; the Gemara teaches that flaying and cutting are valid by a non-priest.",
+     "claims": [
+      {
+       "claim": "זר is the non-priest of the teaching",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "שוין בזר"
+       }
+      },
+      {
+       "claim": "flaying and cutting valid by a non-priest",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         60,
+         60
+        ],
+        "quote": "של ציבור ושל יחיד שוין להיות כשירין בזר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[5].he",
+     "class": "SEMANTIC",
+     "value": "זָר",
+     "claims": [
+      {
+       "claim": "word appears in the teaching",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "וניתוחן שוין בזר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[5].translit",
+     "class": "SEMANTIC",
+     "value": "zar",
+     "claims": [
+      {
+       "claim": "zar renders בזר",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "וניתוחן שוין בזר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[6].en",
+     "class": "SEMANTIC",
+     "value": "Flaying and cutting an offering into its parts; Chizkiya: they do not require priesthood.",
+     "claims": [
+      {
+       "claim": "flaying and cutting named as a pair",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "מניין להפשט וניתוח"
+       }
+      },
+      {
+       "claim": "Chizkiya: they do not require priesthood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "הפשט וניתוח לא בעיא כהונה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[6].he",
+     "class": "SEMANTIC",
+     "value": "הֶפְשֵׁט וְנִיתּוּחַ",
+     "claims": [
+      {
+       "claim": "phrase appears in Chizkiya's statement",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "הפשט וניתוח לא בעיא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[6].translit",
+     "class": "SEMANTIC",
+     "value": "hefshet venituach",
+     "claims": [
+      {
+       "claim": "hefshet venituach renders the phrase",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "הפשט וניתוח לא בעיא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.summary",
+     "class": "SEMANTIC",
+     "value": "Line 1 completes a statement: that one follows neither R. Eliezer ben Yaakov nor R. Yehuda (Rashi: he counts a lottery for the fire-pan, which does not follow R. Yehuda, and one for bringing the limbs from the ramp to the altar, which does not follow R. Eliezer ben Yaakov). The Mishnah counts the priests who bring the tamid: nine, ten, eleven or twelve, no fewer and no more. The tamid itself takes nine; on the festival one more holds a flask of water, making ten; in the afternoon two more hold two logs of wood, eleven; on Shabbat two more hold two bowls of frankincense of the showbread, eleven; and on Shabbat within the festival one more holds a flask of water. R. Abba (some say Rami bar Hama, some say R. Yochanan) says that on the festival water is poured only with the morning tamid, since otherwise twelve would be found on a weekday too; Rav Ashi supports it from the teaching that the pourer is told 'raise your hands' because once one poured on his feet and all the people pelted him with their etrogim. A baraita of R. Shimon ben Yochai derives that the afternoon tamid needs two logs carried by two priests from 'and they shall lay out wood', since 'and the priest shall burn wood on it every morning' already covers the morning. The Gemara asks whether both verses could speak of the morning and concludes from the two different verbs (u-vier, ve-archu) that it is as stated. R. Chiyya teaches that the lottery is sometimes for thirteen, fourteen, fifteen or sixteen; a baraita that says seventeen follows R. Yehuda, not R. Eliezer ben Yaakov. A second Mishnah: a ram is offered by eleven priests and a bull by twenty-four, with the count for each part; this is said of communal offerings, while with an individual offering, if he wishes to offer, he offers; the flaying and cutting of both are equal. The Gemara cites a teaching that they are equal in being valid by a non-priest, and Chizkiya derives this from 'and the sons of Aaron the priest shall put fire on the altar': placing fire requires priesthood, flaying and cutting do not.",
+     "claims": [
+      {
+       "claim": "line 1 completes: not like REBY nor R. Yehuda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "ההוא דלא כרבי אליעזר בן יעקב ודלא כר' יהודה"
+       }
+      },
+      {
+       "claim": "Rashi: fire-pan lottery against R. Yehuda",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "פייס למחתה דלא כרבי יהודה"
+       }
+      },
+      {
+       "claim": "Rashi: ramp-to-altar lottery against REBY",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "פייס דמן הכבש למזבח דלא כר\"א בן יעקב"
+       }
+      },
+      {
+       "claim": "Mishnah counts nine to twelve",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "תמיד קרב בתשעה בעשרה באחד עשר בשנים עשר לא פחות ולא יותר"
+       }
+      },
+      {
+       "claim": "tamid itself nine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "הוא עצמו בתשעה"
+       }
+      },
+      {
+       "claim": "festival: one flask, ten",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "בחג ביד אחד צלוחית של מים הרי כאן עשרה"
+       }
+      },
+      {
+       "claim": "afternoon: two logs, eleven",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         7
+        ],
+        "quote": "בין הערבים באחד עשר הוא עצמו בתשעה ושנים בידם שני גזירי עצים"
+       }
+      },
+      {
+       "claim": "Shabbat: two bowls, eleven",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "בשבת באחד עשר הוא עצמו בתשעה ושנים בידם שני בזיכי לבונה של לחם הפנים"
+       }
+      },
+      {
+       "claim": "Shabbat within festival: one flask",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "ובשבת שבתוך החג ביד אחד צלוחית של מים"
+       }
+      },
+      {
+       "claim": "R. Abba/Rami/R. Yochanan: water only in the morning",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         12
+        ],
+        "quote": "אמר ר' אבא ואיתימא רמי בר חמא ואיתימא ר' יוחנן אין מנסכין מים בחג אלא בתמיד של שחר"
+       }
+      },
+      {
+       "claim": "otherwise twelve on a weekday too",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         15
+        ],
+        "quote": "ואי סלקא דעתך בתמיד של בין הערבים מנסכין בחול נמי משכחת לה"
+       }
+      },
+      {
+       "claim": "Rav Ashi: raise your hands, feet, etrogim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "שפעם אחד נסך על גבי רגליו ורגמוהו כל העם באתרוגיהן"
+       }
+      },
+      {
+       "claim": "R. Shimon ben Yochai derives two logs from וערכו",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "מניין לתמיד של בין הערבים שטעון שני גזירי עצים בשני כהנים"
+       }
+      },
+      {
+       "claim": "verse for the morning already covers the morning",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         23
+        ],
+        "quote": "אם אינו ענין לתמיד של שחר דכתיב ובער עליה הכהן עצים בבקר בבקר וערך עליה תניהו ענין לתמיד של בין הערבים"
+       }
+      },
+      {
+       "claim": "Gemara asks both verses may be the morning",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "ואימא אידי ואידי בתמיד של שחר ואמר רחמנא עביד והדר עביד"
+       }
+      },
+      {
+       "claim": "concludes from the two verbs as stated",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "מאי ובער וערכו שמע מינה כדקא אמרינן"
+       }
+      },
+      {
+       "claim": "R. Chiyya: thirteen to sixteen",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "תני ר' חייא פייס פעמים י\"ג פעמים י\"ד פעמים ט\"ו פעמים ט\"ז"
+       }
+      },
+      {
+       "claim": "baraita of seventeen follows R. Yehuda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "ההיא דלא כר\"א בן יעקב אלא כרבי יהודה"
+       }
+      },
+      {
+       "claim": "ram by eleven",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         33
+        ],
+        "quote": "איל קרב באחד עשר"
+       }
+      },
+      {
+       "claim": "bull by twenty-four",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "פר קרב בעשרים וארבעה"
+       }
+      },
+      {
+       "claim": "a count for each part of the bull",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "הראש והרגל הראש באחד והרגל בשנים"
+       }
+      },
+      {
+       "claim": "communal vs individual",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "אבל בקרבן יחיד אם רצה להקריב מקריב"
+       }
+      },
+      {
+       "claim": "flaying and cutting of both equal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "הפשיטן וניתוחן של אלו ואלו שוין"
+       }
+      },
+      {
+       "claim": "teaching: valid by a non-priest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "תנא הפשיטן וניתוחן שוין בזר"
+       }
+      },
+      {
+       "claim": "Chizkiya derives from sons of Aaron putting fire",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         42
+        ],
+        "quote": "שנאמר ונתנו בני אהרן הכהן אש על המזבח"
+       }
+      },
+      {
+       "claim": "fire requires priesthood, flaying and cutting do not",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "נתינת אש בעיא כהונה הפשט וניתוח לא בעיא כהונה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-026b-l01].label",
+     "class": "SEMANTIC",
+     "value": "Rava (continued from 26a): that one follows neither",
+     "claims": [
+      {
+       "claim": "Rava named as speaker, continued from 26a",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         35,
+         37
+        ],
+        "quote": "אמר רבא לא רבי אליעזר בן יעקב אית ליה דרבי יהודה ולא רבי יהודה אית ליה דרבי אליעזר בן יעקב דא\"כ בצרו להו פייסות"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "that one follows neither",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "ההוא דלא כרבי אליעזר בן יעקב ודלא כר' יהודה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "",
+     "defect": "S3: the label names Rava only from 26a lines 35 to 38 (marked 'continued from 26a' as P15 asks), but the page's own lines never name him and the ledger permits the previous amud only in background fields.",
+     "leadRuling": {
+      "severity": "NONE",
+      "ruling": "The l01 label names Rava with the mark '(continued from 26a)', the form P15 requires for the speaker of a statement begun on the previous amud; the background item says the same (P9). Not a defect."
+     }
+    },
+    {
+     "path": "argumentFlow[yoma-026b-l01].text",
+     "class": "SEMANTIC",
+     "value": "That one is not according to R. Eliezer ben Yaakov and not according to R. Yehuda. Rashi: it counts a lottery for the fire-pan, which does not follow R. Yehuda, and a lottery for the one from the ramp to the altar, which does not follow R. Eliezer ben Yaakov.",
+     "claims": [
+      {
+       "claim": "statement: neither REBY nor R. Yehuda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "ההוא דלא כרבי אליעזר בן יעקב ודלא כר' יהודה"
+       }
+      },
+      {
+       "claim": "Rashi: fire-pan lottery against R. Yehuda",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "פייס למחתה דלא כרבי יהודה"
+       }
+      },
+      {
+       "claim": "Rashi: ramp lottery against REBY",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "פייס דמן הכבש למזבח דלא כר\"א בן יעקב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-026b-l01].type",
+     "class": "METADATA",
+     "value": "claim",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "A claim step fits, because line 1 only asserts whose view that one follows and the next line starts the Mishnah."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intro",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Intro fits two lines that complete one sentence with Rashi's reason for each name."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "Which lottery of that one conflicts with R. Yehuda, and which with R. Eliezer ben Yaakov?",
+     "claims": [
+      {
+       "claim": "conflict with R. Yehuda is the fire-pan lottery",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "פייס למחתה דלא כרבי יהודה"
+       }
+      },
+      {
+       "claim": "conflict with REBY is the ramp lottery",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "פייס דמן הכבש למזבח דלא כר\"א בן יעקב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "That one follows neither R. Eliezer ben Yaakov nor R. Yehuda",
+     "claims": [
+      {
+       "claim": "neither REBY nor R. Yehuda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "ההוא דלא כרבי אליעזר בן יעקב ודלא כר' יהודה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "Line 1 completes a statement: 'that one is not according to R. Eliezer ben Yaakov and not according to R. Yehuda.' Rashi explains: that one counts a lottery for the fire-pan, which does not follow R. Yehuda, and a lottery for the one who brings the limbs from the ramp to the altar, which does not follow R. Eliezer ben Yaakov.",
+     "claims": [
+      {
+       "claim": "line 1 completes the quoted statement",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "ההוא דלא כרבי אליעזר בן יעקב ודלא כר' יהודה"
+       }
+      },
+      {
+       "claim": "Rashi: fire-pan lottery not R. Yehuda",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "פייס למחתה דלא כרבי יהודה"
+       }
+      },
+      {
+       "claim": "Rashi: ramp lottery not REBY",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "פייס דמן הכבש למזבח דלא כר\"א בן יעקב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "One view can differ from two tannaim at once, each on a different lottery: the fire-pan (against R. Yehuda) and the ramp to the altar (against R. Eliezer ben Yaakov), as Rashi explains.",
+     "claims": [
+      {
+       "claim": "one view differs from two tannaim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "ההוא דלא כרבי אליעזר בן יעקב ודלא כר' יהודה"
+       }
+      },
+      {
+       "claim": "fire-pan against R. Yehuda",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "פייס למחתה דלא כרבי יהודה"
+       }
+      },
+      {
+       "claim": "ramp to altar against REBY",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "פייס דמן הכבש למזבח דלא כר\"א בן יעקב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "Rashi gives the reason for each: counting a lottery for the fire-pan does not follow R. Yehuda, and counting a lottery for the one who brings the limbs from the ramp to the altar does not follow R. Eliezer ben Yaakov. So that one follows neither.",
+     "claims": [
+      {
+       "claim": "Rashi: fire-pan lottery against R. Yehuda",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "פייס למחתה דלא כרבי יהודה"
+       }
+      },
+      {
+       "claim": "Rashi: ramp lottery against REBY",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "פייס דמן הכבש למזבח דלא כר\"א בן יעקב"
+       }
+      },
+      {
+       "claim": "so that one follows neither",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "ההוא דלא כרבי אליעזר בן יעקב ודלא כר' יהודה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "The line names two tannaim and says that one agrees with neither of them.",
+     "claims": [
+      {
+       "claim": "two tannaim named",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "דלא כרבי אליעזר בן יעקב ודלא כר' יהודה"
+       }
+      },
+      {
+       "claim": "that one agrees with neither",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "ההוא דלא כרבי אליעזר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "Whose view does 'that one' follow?",
+     "claims": [
+      {
+       "claim": "question about whose view that one follows",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "ההוא דלא כרבי אליעזר בן יעקב ודלא כר' יהודה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "Learners read 'not according to R. Eliezer ben Yaakov and not according to R. Yehuda' as one disagreement. Rashi ties each name to a different lottery.",
+     "claims": [
+      {
+       "claim": "the line names both tannaim with דלא כ",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "דלא כרבי אליעזר בן יעקב ודלא כר' יהודה"
+       }
+      },
+      {
+       "claim": "Rashi ties each name to a different lottery",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "למחתה דלא כרבי יהודה ופייס דמן הכבש למזבח דלא כר\"א"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "Fire-pan lottery: not R. Yehuda. Ramp-to-altar lottery: not R. Eliezer ben Yaakov.",
+     "claims": [
+      {
+       "claim": "fire-pan lottery not R. Yehuda",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "פייס למחתה דלא כרבי יהודה"
+       }
+      },
+      {
+       "claim": "ramp-to-altar not REBY",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "פייס דמן הכבש למזבח דלא כר\"א בן יעקב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "The statement is complete on line 1; the Mishnah on the number of priests begins on line 2.",
+     "claims": [
+      {
+       "claim": "the statement is complete at the start of the page",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "ההוא דלא כרבי אליעזר בן יעקב ודלא כר' יהודה"
+       }
+      },
+      {
+       "claim": "the Mishnah on the priests begins on line 2",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "מתני' תמיד קרב בתשעה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "That one follows neither R. Eliezer ben Yaakov nor R. Yehuda: Rashi says his fire-pan lottery is against R. Yehuda and his ramp-to-altar lottery is against R. Eliezer ben Yaakov.",
+     "claims": [
+      {
+       "claim": "follows neither",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "ההוא דלא כרבי אליעזר בן יעקב ודלא כר' יהודה"
+       }
+      },
+      {
+       "claim": "Rashi: fire-pan against R. Yehuda",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "פייס למחתה דלא כרבי יהודה"
+       }
+      },
+      {
+       "claim": "Rashi: ramp against REBY",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "פייס דמן הכבש למזבח דלא כר\"א בן יעקב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "conceptual",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Conceptual fits because the lines set out whose view the statement matches rather than a ruling or a procedure."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "Line 1 says he follows neither (דלא כרבי אליעזר בן יעקב ודלא כרבי יהודה). Rashi: his fire-pan lottery is not R. Yehuda's view and his ramp-to-altar lottery is not R. Eliezer ben Yaakov's.",
+     "claims": [
+      {
+       "claim": "line 1 says he follows neither",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "דלא כרבי אליעזר בן יעקב ודלא כר' יהודה"
+       }
+      },
+      {
+       "claim": "Rashi: fire-pan lottery is not R. Yehuda's",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "פייס למחתה דלא כרבי יהודה"
+       }
+      },
+      {
+       "claim": "Rashi: ramp lottery is not REBY's",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "פייס דמן הכבש למזבח דלא כר\"א בן יעקב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "That one follows R. Yehuda against R. Eliezer ben Yaakov.",
+     "claims": [
+      {
+       "claim": "the opposite reading is refuted by דלא כ twice",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "ההוא דלא כרבי אליעזר בן יעקב ודלא כר' יהודה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[0]",
+     "class": "SEMANTIC",
+     "value": "Background from 26a: R. Eliezer ben Yaakov says that the one who brings the limbs up to the ramp brings them up to the altar. Rava says that R. Eliezer ben Yaakov does not hold R. Yehuda's view and R. Yehuda does not hold R. Eliezer ben Yaakov's, for then the lotteries would be too few, and that if you find a tanna who teaches five, that one is the subject of line 1.",
+     "claims": [
+      {
+       "claim": "REBY: the one who brings limbs to the ramp brings them to the altar",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         33,
+         34
+        ],
+        "quote": "דתנן רבי אליעזר בן יעקב אומר המעלה איברים לכבש הוא מעלה אותן למזבח"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "Rava: neither holds the other's view, lotteries would be too few",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         35,
+         37
+        ],
+        "quote": "אמר רבא לא רבי אליעזר בן יעקב אית ליה דרבי יהודה ולא רבי יהודה אית ליה דרבי אליעזר בן יעקב דא\"כ בצרו להו פייסות"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "a tanna who teaches five is the subject",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "ואי משכחת תנא דתני חמש ההוא"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "line 1 continues with that one",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "ההוא דלא כרבי אליעזר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "The lottery for the fire-pan does not follow R. Yehuda; the lottery for the one from the ramp to the altar does not follow R. Eliezer ben Yaakov.",
+     "claims": [
+      {
+       "claim": "fire-pan lottery against R. Yehuda",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "פייס למחתה דלא כרבי יהודה"
+       }
+      },
+      {
+       "claim": "ramp lottery against REBY",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "פייס דמן הכבש למזבח דלא כר\"א בן יעקב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "According to Rashi, which lottery makes that one differ from R. Yehuda, and which from R. Eliezer ben Yaakov?",
+     "claims": [
+      {
+       "claim": "asks which lottery against which tanna",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "ההוא דלא כרבי אליעזר בן יעקב ודלא כר' יהודה"
+       }
+      },
+      {
+       "claim": "Rashi supplies the lotteries",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "דחשיב פייס למחתה דלא כרבי יהודה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "Two lotteries of that one, each against a different tanna: the fire-pan (not R. Yehuda) and ramp to altar (not R. Eliezer ben Yaakov), per Rashi",
+     "claims": [
+      {
+       "claim": "two lotteries, each against a different tanna",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "ההוא דלא כרבי אליעזר בן יעקב ודלא כר' יהודה"
+       }
+      },
+      {
+       "claim": "fire-pan not R. Yehuda",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "פייס למחתה דלא כרבי יהודה"
+       }
+      },
+      {
+       "claim": "ramp to altar not REBY",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "פייס דמן הכבש למזבח דלא כר\"א בן יעקב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Contrast fits since the item sets two lotteries against two different tannaim."
+    }
+   ]
+  },
+  {
+   "sugyaId": "yoma-026b-s02",
+   "lineRange": {
+    "startVilnaLine": 2,
+    "endVilnaLine": 32
+   },
+   "dafEndState": "COMPLETE",
+   "continuity": null,
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Read every authored field of s02 against its lines and found no original error left."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Checked each named speaker or source against the Hebrew attribution formulas."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Compared label, text and learning fields for one speaker; none disagree."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Compared the takeaway, resolution, finalRuling and memory anchor with the step conclusions."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "Checked that no field presents an open point as closed."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Looked for facts that only 27a shows; none are stated."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Every claim of the ledger carries a quote found on its line."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Read each quiz question and answer against the lines they cite."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "Read finalRuling against the P3 rule; it names its source."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "Compared the page summary and display.whats with the lines of the topic."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Read each learning field against the same lines."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Checked each misconception and correction against the Hebrew quoted in it."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "Related sugyot name 25a and 26a ids only with no description text."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Compared visualizable items with the counts and verses on the lines."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Checked each source line named by steps and quiz answers."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "Checked that quotes and refs stay inside the line range, apart from the P9 background item."
+    }
+   ],
+   "entries": [
+    {
+     "path": "argumentFlow[yoma-026b-l02].label",
+     "class": "SEMANTIC",
+     "value": "Mishnah: nine to twelve priests",
+     "claims": [
+      {
+       "claim": "Mishnah count nine to twelve",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "תמיד קרב בתשעה בעשרה באחד עשר בשנים עשר לא פחות ולא יותר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-026b-l02].text",
+     "class": "SEMANTIC",
+     "value": "The tamid is offered by nine, ten, eleven or twelve priests, no fewer and no more. Itself by nine; on the festival one more holds a flask of water: here are ten. Rashi: the count runs from carrying the limbs onward; nine are five for the limbs, one for the innards, one for the fine flour, one for the chavitin and one for the wine, following R. Eliezer ben Yaakov; on the festival there are two libations, of wine and of water.",
+     "claims": [
+      {
+       "claim": "nine to twelve, no fewer no more",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "תמיד קרב בתשעה בעשרה באחד עשר בשנים עשר לא פחות ולא יותר"
+       }
+      },
+      {
+       "claim": "itself by nine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "הוא עצמו בתשעה"
+       }
+      },
+      {
+       "claim": "festival: flask makes ten",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "בחג ביד אחד צלוחית של מים הרי כאן עשרה"
+       }
+      },
+      {
+       "claim": "Rashi: count runs from carrying limbs onward",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "משעת הולכת איברים ואילך קא חשיב"
+       }
+      },
+      {
+       "claim": "Rashi: the nine are five, one, one, one, one",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "בכל יום בתשעה חמשה לאיברים ואחד לקרבים ואחד לסולת ואחד לחביתין ואחד ליין"
+       }
+      },
+      {
+       "claim": "Rashi: following REBY",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "והא כר\"א בן יעקב היא דלית ליה חד להעלות"
+       }
+      },
+      {
+       "claim": "Rashi: two libations on the festival",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "שצריך שני נסכין אחד של יין ואחד של מים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-026b-l02].type",
+     "class": "METADATA",
+     "value": "ruling",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Ruling fits because the lines state the Mishnah's fixed counts as a rule."
+    },
+    {
+     "path": "argumentFlow[yoma-026b-l05].label",
+     "class": "SEMANTIC",
+     "value": "Mishnah: afternoon, Shabbat, Shabbat within the festival",
+     "claims": [
+      {
+       "claim": "afternoon is eleven",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         7
+        ],
+        "quote": "בין הערבים באחד עשר הוא עצמו בתשעה ושנים בידם שני גזירי עצים"
+       }
+      },
+      {
+       "claim": "Shabbat within the festival is added",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "ובשבת שבתוך החג ביד אחד צלוחית של מים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-026b-l05].text",
+     "class": "SEMANTIC",
+     "value": "In the afternoon by eleven: itself by nine, and two hold two logs of wood. On Shabbat by eleven: itself by nine, and two hold two bowls of frankincense of the showbread. And on Shabbat within the festival one more holds a flask of water. Rashi: the two logs are added every day to the wood of the arrangement, and on Shabbat within the festival there are twelve.",
+     "claims": [
+      {
+       "claim": "afternoon: nine and two with two logs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         7
+        ],
+        "quote": "בין הערבים באחד עשר הוא עצמו בתשעה ושנים בידם שני גזירי עצים"
+       }
+      },
+      {
+       "claim": "Shabbat: nine and two with bowls",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "בשבת באחד עשר הוא עצמו בתשעה ושנים בידם שני בזיכי לבונה של לחם הפנים"
+       }
+      },
+      {
+       "claim": "Shabbat within festival: one flask",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "ובשבת שבתוך החג ביד אחד צלוחית של מים"
+       }
+      },
+      {
+       "claim": "Rashi: logs added every day to the arrangement",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         10,
+         12
+        ],
+        "quote": "שבכל יום שנים בידם שני גזירי עצים להוסיף על עצי המערכה"
+       }
+      },
+      {
+       "claim": "Rashi: twelve on Shabbat within the festival",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "הרי שנים עשר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-026b-l05].type",
+     "class": "METADATA",
+     "value": "ruling",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Ruling fits because the step lists the Mishnah's counts for afternoon, Shabbat and Shabbat in the festival."
+    },
+    {
+     "path": "argumentFlow[yoma-026b-l10].label",
+     "class": "SEMANTIC",
+     "value": "R. Abba: water only with the morning tamid",
+     "claims": [
+      {
+       "claim": "R. Abba: water only in the morning",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         12
+        ],
+        "quote": "אמר ר' אבא ואיתימא רמי בר חמא ואיתימא ר' יוחנן אין מנסכין מים בחג אלא בתמיד של שחר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-026b-l10].text",
+     "class": "SEMANTIC",
+     "value": "R. Abba, some say Rami bar Hama, some say R. Yochanan: on the festival water is poured only with the morning tamid. From where? From the Mishnah's 'and on Shabbat within the festival, one holds a flask of water'. If water were poured with the afternoon tamid, you would find it on a weekday too. Rashi: twelve in the afternoon of a weekday of the festival, nine, two with logs and one with the flask.",
+     "claims": [
+      {
+       "claim": "attribution to three names",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         12
+        ],
+        "quote": "אמר ר' אבא ואיתימא רמי בר חמא ואיתימא ר' יוחנן אין מנסכין מים בחג אלא בתמיד של שחר"
+       }
+      },
+      {
+       "claim": "proof from the Mishnah's Shabbat clause",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "ממאי מדקתני ובשבת שבתוך החג ביד אחד צלוחית של מים"
+       }
+      },
+      {
+       "claim": "else a weekday would show it too",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         15
+        ],
+        "quote": "ואי סלקא דעתך בתמיד של בין הערבים מנסכין בחול נמי משכחת לה"
+       }
+      },
+      {
+       "claim": "Rashi: twelve in a weekday afternoon",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         22,
+         24
+        ],
+        "quote": "משכחת לה י\"ב בין הערבים עצמו בתשעה ושנים בידן שני גזירין ואחד בידו צלוחית של מים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-026b-l10].type",
+     "class": "METADATA",
+     "value": "claim",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Claim fits because R. Abba states a position and the Gemara then asks for its source."
+    },
+    {
+     "path": "argumentFlow[yoma-026b-l15].label",
+     "class": "SEMANTIC",
+     "value": "Rav Ashi: the pourer pelted with etrogim",
+     "claims": [
+      {
+       "claim": "Rav Ashi and the etrogim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "אמר רב אשי אף אנן נמי תנינא ולמנסך אומר לו הגבה ידיך"
+       }
+      },
+      {
+       "claim": "pelted with etrogim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "שפעם אחד נסך על גבי רגליו ורגמוהו כל העם באתרוגיהן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-026b-l15].text",
+     "class": "SEMANTIC",
+     "value": "Rav Ashi: we too have learned it: to the one who pours, one says 'raise your hands', for once one poured on his feet and all the people pelted him with their etrogim. Learn from it. Rashi: he poured the water on his feet because he was a Sadducee who did not accept the water libation, and mentioning the etrogim teaches that the water libation is only at the time of taking the lulav.",
+     "claims": [
+      {
+       "claim": "Rav Ashi: we too learned, raise your hands",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "אמר רב אשי אף אנן נמי תנינא ולמנסך אומר לו הגבה ידיך"
+       }
+      },
+      {
+       "claim": "poured on his feet, pelted with etrogim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "שפעם אחד נסך על גבי רגליו ורגמוהו כל העם באתרוגיהן"
+       }
+      },
+      {
+       "claim": "learn from it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "שמע מינה"
+       }
+      },
+      {
+       "claim": "Rashi: he was a Sadducee",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         30,
+         32
+        ],
+        "quote": "נסך על רגליו. לא עירה הצלוחית לתוך הספל ושפך המים על רגליו לפי שהיה צדוקי ואינו מודה בניסוך המים"
+       }
+      },
+      {
+       "claim": "Rashi: etrogim teach libation only at lulav time",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         33,
+         35
+        ],
+        "quote": "למה לי למיתני באתרוגיהן אם לא בא ללמדנו שניסוך המים אינו אלא בשעת נטילת לולב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-026b-l15].type",
+     "class": "METADATA",
+     "value": "proof",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Proof fits because Rav Ashi cites a teaching from the Mishnah to support R. Abba."
+    },
+    {
+     "path": "argumentFlow[yoma-026b-l18].label",
+     "class": "SEMANTIC",
+     "value": "R. Shimon ben Yochai: two logs by two priests in the afternoon",
+     "claims": [
+      {
+       "claim": "R. Shimon ben Yochai, two logs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "מניין לתמיד של בין הערבים שטעון שני גזירי עצים בשני כהנים"
+       }
+      },
+      {
+       "claim": "baraita of R. Shimon",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "תניא רשב\"י אומר מניין לתמיד של בין הערבים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-026b-l18].text",
+     "class": "SEMANTIC",
+     "value": "A baraita: R. Shimon ben Yochai says, from where that the afternoon tamid requires two logs of wood by two priests? It says 'and they shall lay out wood'. If it is not needed for the morning tamid, as it is written 'and the priest shall burn wood on it every morning and lay out on it', apply it to the afternoon tamid.",
+     "claims": [
+      {
+       "claim": "baraita and the question",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "תניא רשב\"י אומר מניין לתמיד של בין הערבים"
+       }
+      },
+      {
+       "claim": "two logs by two priests",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "מניין לתמיד של בין הערבים שטעון שני גזירי עצים בשני כהנים"
+       }
+      },
+      {
+       "claim": "verse וערכו עצים",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "שנאמר וערכו עצים"
+       }
+      },
+      {
+       "claim": "morning verse covers the morning, apply to afternoon",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         23
+        ],
+        "quote": "אם אינו ענין לתמיד של שחר דכתיב ובער עליה הכהן עצים בבקר בבקר וערך עליה תניהו ענין לתמיד של בין הערבים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-026b-l18].type",
+     "class": "METADATA",
+     "value": "proof",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Proof fits because the baraita brings a verse as the source of a requirement."
+    },
+    {
+     "path": "argumentFlow[yoma-026b-l24].label",
+     "class": "SEMANTIC",
+     "value": "Perhaps both verses are the morning",
+     "claims": [
+      {
+       "claim": "both verses may be the morning",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "ואימא אידי ואידי בתמיד של שחר ואמר רחמנא עביד והדר עביד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-026b-l24].text",
+     "class": "SEMANTIC",
+     "value": "Say both verses speak of the morning tamid, and the Merciful One says: do, and do again. The Gemara answers: if so, let the verse say 'and he shall burn', 'and he shall burn'.",
+     "claims": [
+      {
+       "claim": "both verses the morning, do and do again",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "ואימא אידי ואידי בתמיד של שחר ואמר רחמנא עביד והדר עביד"
+       }
+      },
+      {
+       "claim": "if so say ובער twice",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "א\"כ נימא קרא ובער ובער"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-026b-l24].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Objection fits because ואימא opens a challenge to the derivation just given."
+    },
+    {
+     "path": "argumentFlow[yoma-026b-l26].label",
+     "class": "SEMANTIC",
+     "value": "One priest, then two",
+     "claims": [
+      {
+       "claim": "one priest then two",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         27
+        ],
+        "quote": "אי כתב רחמנא ובער הוה אמינא חד אין תרי לא קמ\"ל דנעביד חד ונעביד תרי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-026b-l26].text",
+     "class": "SEMANTIC",
+     "value": "Had the Merciful One written 'and he shall burn' both times, I would say one priest yes, two no; it teaches us that we do it with one and we do it with two. Rashi: one priest arranges two logs in the morning ('and the priest shall burn on it'), then two priests again bring their two logs in the morning ('and they shall lay out').",
+     "claims": [
+      {
+       "claim": "ובער twice would suggest one not two",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         27
+        ],
+        "quote": "אי כתב רחמנא ובער הוה אמינא חד אין תרי לא"
+       }
+      },
+      {
+       "claim": "it teaches one then two",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "קמ\"ל דנעביד חד ונעביד תרי"
+       }
+      },
+      {
+       "claim": "Rashi: one priest arranges in the morning",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         36,
+         38
+        ],
+        "quote": "כהן אחד יסדר שני גזירין בבקר דכתיב ובער עליה הכהן"
+       }
+      },
+      {
+       "claim": "Rashi: two priests bring their logs again",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         38,
+         40
+        ],
+        "quote": "שוב יביאו שני כהנים לעשות שני גזיריהן עוד בבקר כדכתיב וערכו שנים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-026b-l26].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Objection fits because the lines answer the previous rejection with a reason the change of verb is needed."
+    },
+    {
+     "path": "argumentFlow[yoma-026b-l28].label",
+     "class": "SEMANTIC",
+     "value": "Two different verbs: learn as we said",
+     "claims": [
+      {
+       "claim": "two different verbs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "א\"כ נימא קרא ובער ובערו א\"נ וערך וערכו"
+       }
+      },
+      {
+       "claim": "learn as we said",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "מאי ובער וערכו שמע מינה כדקא אמרינן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-026b-l28].text",
+     "class": "SEMANTIC",
+     "value": "If so, let the verse say 'and he shall burn', 'and they shall burn', or 'and he shall lay out', 'and they shall lay out'. Why 'and he shall burn' and 'and they shall lay out'? Learn from it as we said.",
+     "claims": [
+      {
+       "claim": "the verse could use one verb in singular and plural",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "א\"כ נימא קרא ובער ובערו א\"נ וערך וערכו"
+       }
+      },
+      {
+       "claim": "why ובער and וערכו, learn as we said",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "מאי ובער וערכו שמע מינה כדקא אמרינן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-026b-l28].type",
+     "class": "METADATA",
+     "value": "resolution",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Resolution fits because שמע מינה closes the exchange and upholds the derivation."
+    },
+    {
+     "path": "argumentFlow[yoma-026b-l30].label",
+     "class": "SEMANTIC",
+     "value": "R. Chiyya: thirteen to sixteen",
+     "claims": [
+      {
+       "claim": "R. Chiyya teaches thirteen to sixteen",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "תני ר' חייא פייס פעמים י\"ג פעמים י\"ד פעמים ט\"ו פעמים ט\"ז"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-026b-l30].text",
+     "class": "SEMANTIC",
+     "value": "R. Chiyya taught: the lottery is sometimes for thirteen, sometimes fourteen, sometimes fifteen, sometimes sixteen. Rashi: thirteen priests win in the second lottery, as in the mishna; fourteen on the festival, with the flask of water; fifteen on Shabbat; sixteen on Shabbat within the festival.",
+     "claims": [
+      {
+       "claim": "R. Chiyya: thirteen to sixteen",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "תני ר' חייא פייס פעמים י\"ג פעמים י\"ד פעמים ט\"ו פעמים ט\"ז"
+       }
+      },
+      {
+       "claim": "Rashi: thirteen win in the second lottery",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         42,
+         44
+        ],
+        "quote": "כהנים עסוקין בעבודת התמיד כדתנן במתני' בפייס שני י\"ג כהנים זוכין בו"
+       }
+      },
+      {
+       "claim": "Rashi: fourteen on the festival",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         45,
+         46
+        ],
+        "quote": "פעמים י\"ד. בחג ביד אחד צלוחית של מים"
+       }
+      },
+      {
+       "claim": "Rashi: fifteen on Shabbat",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         46,
+         46
+        ],
+        "quote": "פעמים ט\"ו. בשבת"
+       }
+      },
+      {
+       "claim": "Rashi: sixteen on Shabbat within the festival",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         47,
+         48
+        ],
+        "quote": "פעמים ששה עשר. בשבת שבתוך החג"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-026b-l30].type",
+     "class": "METADATA",
+     "value": "teaching",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Teaching fits because תני introduces a taught list of counts."
+    },
+    {
+     "path": "argumentFlow[yoma-026b-l31].label",
+     "class": "SEMANTIC",
+     "value": "A baraita of seventeen follows R. Yehuda",
+     "claims": [
+      {
+       "claim": "baraita of seventeen",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "והתניא י\"ז"
+       }
+      },
+      {
+       "claim": "follows R. Yehuda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "ההיא דלא כר\"א בן יעקב אלא כרבי יהודה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-026b-l31].text",
+     "class": "SEMANTIC",
+     "value": "But it was taught seventeen! That one is not according to R. Eliezer ben Yaakov but according to R. Yehuda. Rashi: that tanna has one more priest who brings the limbs from the ramp to the altar, making seventeen, which is not R. Eliezer ben Yaakov's view; it is R. Yehuda's, who says there was no lottery for the fire-pan.",
+     "claims": [
+      {
+       "claim": "but it was taught seventeen",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "והתניא י\"ז"
+       }
+      },
+      {
+       "claim": "not REBY but R. Yehuda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "ההיא דלא כר\"א בן יעקב אלא כרבי יהודה"
+       }
+      },
+      {
+       "claim": "Rashi: one more priest from ramp to altar makes seventeen",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         50,
+         53
+        ],
+        "quote": "ההוא תנא אית ליה עוד כהן אחד המעלה איברים מן הכבש למזבח והרי כאן י\"ז דלא כר\"א בן יעקב אלא כרבי יהודה"
+       }
+      },
+      {
+       "claim": "Rashi: R. Yehuda says no fire-pan lottery",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         53,
+         54
+        ],
+        "quote": "כרבי יהודה דאמר לא היה פייס למחתה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-026b-l31].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Answer fits because the step records the reply that assigns the seventeen to R. Yehuda."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intermediate",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Intermediate fits a topic with a Mishnah count, a derivation from verses and a challenge chain over thirty lines."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "If water were poured with the afternoon tamid too, why would the Mishnah not need Shabbat within the festival to reach twelve priests?",
+     "claims": [
+      {
+       "claim": "water in the afternoon would give twelve on a weekday",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         15
+        ],
+        "quote": "ואי סלקא דעתך בתמיד של בין הערבים מנסכין בחול נמי משכחת לה"
+       }
+      },
+      {
+       "claim": "the Mishnah mentions Shabbat within the festival",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "ובשבת שבתוך החג ביד אחד צלוחית של מים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "Nine to twelve priests for the tamid; water only in the morning; two logs for the afternoon",
+     "claims": [
+      {
+       "claim": "nine to twelve priests",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "תמיד קרב בתשעה בעשרה באחד עשר בשנים עשר לא פחות ולא יותר"
+       }
+      },
+      {
+       "claim": "water only in the morning",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         12
+        ],
+        "quote": "אמר ר' אבא ואיתימא רמי בר חמא ואיתימא ר' יוחנן אין מנסכין מים בחג אלא בתמיד של שחר"
+       }
+      },
+      {
+       "claim": "two logs for the afternoon",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "מניין לתמיד של בין הערבים שטעון שני גזירי עצים בשני כהנים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "The Mishnah: the tamid is offered by nine, ten, eleven or twelve priests, no fewer and no more. Itself by nine; on the festival one more holds a flask of water, ten; in the afternoon two more hold two logs of wood, eleven; on Shabbat two more hold two bowls of frankincense of the showbread, eleven; on Shabbat within the festival one more holds a flask of water (Rashi: twelve). R. Abba (some say Rami bar Hama, some say R. Yochanan): on the festival water is poured only with the morning tamid, for if it were poured in the afternoon, twelve would be found on a weekday too. Rav Ashi supports it from the pourer pelted with etrogim. R. Shimon ben Yochai derives the afternoon's two logs by two priests from 'and they shall lay out wood'; the Gemara tests and upholds the derivation from the two different verbs. R. Chiyya: the lottery is sometimes for thirteen to sixteen; a baraita of seventeen follows R. Yehuda.",
+     "claims": [
+      {
+       "claim": "nine, ten, eleven or twelve",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "תמיד קרב בתשעה בעשרה באחד עשר בשנים עשר לא פחות ולא יותר"
+       }
+      },
+      {
+       "claim": "itself by nine and festival flask",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "בחג ביד אחד צלוחית של מים הרי כאן עשרה"
+       }
+      },
+      {
+       "claim": "afternoon two logs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         7
+        ],
+        "quote": "בין הערבים באחד עשר הוא עצמו בתשעה ושנים בידם שני גזירי עצים"
+       }
+      },
+      {
+       "claim": "Shabbat two bowls",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "בשבת באחד עשר הוא עצמו בתשעה ושנים בידם שני בזיכי לבונה של לחם הפנים"
+       }
+      },
+      {
+       "claim": "Shabbat within festival flask",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "ובשבת שבתוך החג ביד אחד צלוחית של מים"
+       }
+      },
+      {
+       "claim": "Rashi: twelve",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "הרי שנים עשר"
+       }
+      },
+      {
+       "claim": "R. Abba and the weekday argument",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         15
+        ],
+        "quote": "ואי סלקא דעתך בתמיד של בין הערבים מנסכין בחול נמי משכחת לה"
+       }
+      },
+      {
+       "claim": "Rav Ashi and the etrogim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "שפעם אחד נסך על גבי רגליו ורגמוהו כל העם באתרוגיהן"
+       }
+      },
+      {
+       "claim": "R. Shimon ben Yochai derives two logs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "מניין לתמיד של בין הערבים שטעון שני גזירי עצים בשני כהנים"
+       }
+      },
+      {
+       "claim": "the Gemara tests the derivation by the two verbs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "מאי ובער וערכו שמע מינה כדקא אמרינן"
+       }
+      },
+      {
+       "claim": "R. Chiyya thirteen to sixteen",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "תני ר' חייא פייס פעמים י\"ג פעמים י\"ד פעמים ט\"ו פעמים ט\"ז"
+       }
+      },
+      {
+       "claim": "baraita of seventeen follows R. Yehuda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "ההיא דלא כר\"א בן יעקב אלא כרבי יהודה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "finalRuling",
+     "class": "SEMANTIC",
+     "value": "Mishnah: the tamid is offered by nine, ten, eleven or twelve priests, no fewer and no more. R. Abba (some say Rami bar Hama, some say R. Yochanan): on the festival water is poured only with the morning tamid.",
+     "claims": [
+      {
+       "claim": "Mishnah: nine to twelve, no fewer no more",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "תמיד קרב בתשעה בעשרה באחד עשר בשנים עשר לא פחות ולא יותר"
+       }
+      },
+      {
+       "claim": "R. Abba: water only with the morning tamid",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         12
+        ],
+        "quote": "אמר ר' אבא ואיתימא רמי בר חמא ואיתימא ר' יוחנן אין מנסכין מים בחג אלא בתמיד של שחר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "The proof that water is not poured in the afternoon comes from what the Mishnah does not say: it reaches twelve only on Shabbat within the festival, which would be needless if a weekday afternoon of the festival already had twelve.",
+     "claims": [
+      {
+       "claim": "Mishnah reaches twelve only on Shabbat within the festival",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "ובשבת שבתוך החג ביד אחד צלוחית של מים"
+       }
+      },
+      {
+       "claim": "Rashi: other days of the festival do not reach twelve",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "מכלל דשאר ימות החג לא מצא שיטעון שנים עשר"
+       }
+      },
+      {
+       "claim": "a weekday afternoon would already have twelve",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         15
+        ],
+        "quote": "ואי סלקא דעתך בתמיד של בין הערבים מנסכין בחול נמי משכחת לה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "R. Abba (some say Rami bar Hama, some say R. Yochanan) reads the Mishnah this way: water is poured only with the morning tamid. Rav Ashi adds a teaching: the pourer is told 'raise your hands', since once one poured on his feet and all the people pelted him with their etrogim; Rashi: the etrogim show the water libation is only at the time of taking the lulav. Then a baraita of R. Shimon ben Yochai: the afternoon tamid needs two logs by two priests, from 'and they shall lay out wood', since 'and the priest shall burn wood on it every morning' covers the morning. The Gemara asks: say both verses are the morning, do and do again; had the Torah wanted that, it would say u-vier twice; but u-vier twice would suggest one priest and not two, so the change teaches one then two. The Gemara answers that it would then say u-vier, u-viaru or ve-arach, ve-archu; the two different verbs u-vier and ve-archu show it is as stated.",
+     "claims": [
+      {
+       "claim": "R. Abba: water only with the morning tamid",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         12
+        ],
+        "quote": "אמר ר' אבא ואיתימא רמי בר חמא ואיתימא ר' יוחנן אין מנסכין מים בחג אלא בתמיד של שחר"
+       }
+      },
+      {
+       "claim": "Rav Ashi: raise your hands",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "אמר רב אשי אף אנן נמי תנינא ולמנסך אומר לו הגבה ידיך"
+       }
+      },
+      {
+       "claim": "poured on his feet, pelted with etrogim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "שפעם אחד נסך על גבי רגליו ורגמוהו כל העם באתרוגיהן"
+       }
+      },
+      {
+       "claim": "Rashi: etrogim show lulav time",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         33,
+         35
+        ],
+        "quote": "למה לי למיתני באתרוגיהן אם לא בא ללמדנו שניסוך המים אינו אלא בשעת נטילת לולב"
+       }
+      },
+      {
+       "claim": "baraita of R. Shimon: two logs, two priests",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "מניין לתמיד של בין הערבים שטעון שני גזירי עצים בשני כהנים"
+       }
+      },
+      {
+       "claim": "morning verse covers the morning",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         23
+        ],
+        "quote": "אם אינו ענין לתמיד של שחר דכתיב ובער עליה הכהן עצים בבקר בבקר וערך עליה תניהו ענין לתמיד של בין הערבים"
+       }
+      },
+      {
+       "claim": "say both verses are the morning",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "ואימא אידי ואידי בתמיד של שחר ואמר רחמנא עביד והדר עביד"
+       }
+      },
+      {
+       "claim": "had the Torah wanted that it would say ובער twice",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "א\"כ נימא קרא ובער ובער"
+       }
+      },
+      {
+       "claim": "ובער twice would suggest one not two",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         27
+        ],
+        "quote": "אי כתב רחמנא ובער הוה אמינא חד אין תרי לא קמ\"ל דנעביד חד ונעביד תרי"
+       }
+      },
+      {
+       "claim": "it would say ובער ובערו or וערך וערכו",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "א\"כ נימא קרא ובער ובערו א\"נ וערך וערכו"
+       }
+      },
+      {
+       "claim": "two different verbs show it is as stated",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "מאי ובער וערכו שמע מינה כדקא אמרינן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "The Mishnah reaches twelve only through Shabbat within the festival. If water were also poured with the afternoon tamid, a weekday afternoon of the festival would already have twelve (Rashi: nine, two with logs, one with the flask).",
+     "claims": [
+      {
+       "claim": "reaches twelve only through Shabbat within the festival",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "ובשבת שבתוך החג ביד אחד צלוחית של מים"
+       }
+      },
+      {
+       "claim": "water in the afternoon would give twelve on a weekday",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         15
+        ],
+        "quote": "ואי סלקא דעתך בתמיד של בין הערבים מנסכין בחול נמי משכחת לה"
+       }
+      },
+      {
+       "claim": "Rashi: nine, two with logs, one with the flask",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         22,
+         24
+        ],
+        "quote": "משכחת לה י\"ב בין הערבים עצמו בתשעה ושנים בידן שני גזירין ואחד בידו צלוחית של מים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "How does the Mishnah's count of priests show that on the festival water is poured only with the morning tamid, and what is the source for the afternoon's two logs?",
+     "claims": [
+      {
+       "claim": "how the count shows water only in the morning",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "ממאי מדקתני ובשבת שבתוך החג ביד אחד צלוחית של מים"
+       }
+      },
+      {
+       "claim": "source for the afternoon's two logs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "מניין לתמיד של בין הערבים שטעון שני גזירי עצים בשני כהנים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "Learners think the afternoon's two extra priests come from the libations. The Mishnah names the two logs of wood as the afternoon addition, and R. Abba says the water is poured only in the morning.",
+     "claims": [
+      {
+       "claim": "Mishnah names two logs as the afternoon addition",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         7
+        ],
+        "quote": "בין הערבים באחד עשר הוא עצמו בתשעה ושנים בידם שני גזירי עצים"
+       }
+      },
+      {
+       "claim": "R. Abba: water only in the morning",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         12
+        ],
+        "quote": "אמר ר' אבא ואיתימא רמי בר חמא ואיתימא ר' יוחנן אין מנסכין מים בחג אלא בתמיד של שחר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "Nine always; plus water on the festival, plus two logs in the afternoon, plus two bowls of frankincense on Shabbat. Water only in the morning: otherwise twelve on a weekday.",
+     "claims": [
+      {
+       "claim": "nine always, festival water",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "בחג ביד אחד צלוחית של מים הרי כאן עשרה"
+       }
+      },
+      {
+       "claim": "two logs in the afternoon",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         7
+        ],
+        "quote": "בין הערבים באחד עשר הוא עצמו בתשעה ושנים בידם שני גזירי עצים"
+       }
+      },
+      {
+       "claim": "two bowls on Shabbat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "בשבת באחד עשר הוא עצמו בתשעה ושנים בידם שני בזיכי לבונה של לחם הפנים"
+       }
+      },
+      {
+       "claim": "otherwise twelve on a weekday",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         15
+        ],
+        "quote": "ואי סלקא דעתך בתמיד של בין הערבים מנסכין בחול נמי משכחת לה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "R. Abba's statement stands, supported by Rav Ashi ('learn from it'). The challenge to R. Shimon ben Yochai is rejected: the two different verbs show the plural verse is not the morning. The seventeen of the baraita is assigned to R. Yehuda, not R. Eliezer ben Yaakov.",
+     "claims": [
+      {
+       "claim": "Rav Ashi: learn from it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "שמע מינה"
+       }
+      },
+      {
+       "claim": "two different verbs show the plural verse is not the morning",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "מאי ובער וערכו שמע מינה כדקא אמרינן"
+       }
+      },
+      {
+       "claim": "seventeen assigned to R. Yehuda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "ההיא דלא כר\"א בן יעקב אלא כרבי יהודה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "The Mishnah counts nine, ten, eleven or twelve priests for the tamid. R. Abba infers from that count that on the festival water is poured only with the morning tamid, and R. Shimon ben Yochai derives the afternoon's two logs by two priests from 'and they shall lay out wood'.",
+     "claims": [
+      {
+       "claim": "Mishnah counts nine to twelve",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "תמיד קרב בתשעה בעשרה באחד עשר בשנים עשר לא פחות ולא יותר"
+       }
+      },
+      {
+       "claim": "R. Abba infers water only in the morning",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         12
+        ],
+        "quote": "אמר ר' אבא ואיתימא רמי בר חמא ואיתימא ר' יוחנן אין מנסכין מים בחג אלא בתמיד של שחר"
+       }
+      },
+      {
+       "claim": "R. Shimon ben Yochai derives two logs from וערכו",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "מניין לתמיד של בין הערבים שטעון שני גזירי עצים בשני כהנים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "legal_principle",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Legal principle fits because the lines yield rules on how many priests serve and when water is poured."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "The Mishnah says the afternoon's two extra priests hold two logs of wood (ושנים בידם שני גזירי עצים, lines 6 to 7), and R. Abba says the festival water is poured only with the morning tamid.",
+     "claims": [
+      {
+       "claim": "afternoon extra priests hold two logs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "ושנים בידם שני גזירי עצים"
+       }
+      },
+      {
+       "claim": "water only with the morning tamid",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         12
+        ],
+        "quote": "אמר ר' אבא ואיתימא רמי בר חמא ואיתימא ר' יוחנן אין מנסכין מים בחג אלא בתמיד של שחר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "The afternoon tamid has two more priests because of the libations.",
+     "claims": [
+      {
+       "claim": "the libation is not the afternoon addition",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         7
+        ],
+        "quote": "בין הערבים באחד עשר הוא עצמו בתשעה ושנים בידם שני גזירי עצים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].correction",
+     "class": "SEMANTIC",
+     "value": "They are alternative attributions of one statement (ואיתימא, 'and some say'), lines 10 to 11.",
+     "claims": [
+      {
+       "claim": "ואיתימא marks alternative attributions",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "ואיתימא רמי בר חמא ואיתימא ר' יוחנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].misconception",
+     "class": "SEMANTIC",
+     "value": "Rabbi Abba, Rami bar Hama and R. Yochanan disagree about the water libation.",
+     "claims": [
+      {
+       "claim": "three names for one statement",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         12
+        ],
+        "quote": "אמר ר' אבא ואיתימא רמי בר חמא ואיתימא ר' יוחנן אין מנסכין מים בחג אלא בתמיד של שחר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[2].correction",
+     "class": "SEMANTIC",
+     "value": "He asks from where the afternoon tamid requires two logs of wood by two priests (שטעון שני גזירי עצים בשני כהנים), lines 19 to 20, and answers from 'and they shall lay out wood'.",
+     "claims": [
+      {
+       "claim": "he asks about two logs by two priests",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "מניין לתמיד של בין הערבים שטעון שני גזירי עצים בשני כהנים"
+       }
+      },
+      {
+       "claim": "answers from וערכו עצים",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "שנאמר וערכו עצים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[2].misconception",
+     "class": "SEMANTIC",
+     "value": "R. Shimon ben Yochai derives that there is an afternoon tamid.",
+     "claims": [
+      {
+       "claim": "his question concerns the logs not the existence of the tamid",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "מניין לתמיד של בין הערבים שטעון שני גזירי עצים בשני כהנים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[3].correction",
+     "class": "SEMANTIC",
+     "value": "The Gemara says it does not follow R. Eliezer ben Yaakov but R. Yehuda (דלא כר״א בן יעקב אלא כרבי יהודה), lines 31 to 32.",
+     "claims": [
+      {
+       "claim": "not REBY but R. Yehuda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "ההיא דלא כר\"א בן יעקב אלא כרבי יהודה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[3].misconception",
+     "class": "SEMANTIC",
+     "value": "The baraita that counts seventeen follows R. Eliezer ben Yaakov.",
+     "claims": [
+      {
+       "claim": "the seventeen baraita does not follow REBY",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "ההיא דלא כר\"א בן יעקב אלא כרבי יהודה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[0]",
+     "class": "SEMANTIC",
+     "value": "The tamid is the daily offering brought in the morning and in the afternoon.",
+     "claims": [
+      {
+       "claim": "tamid in the morning and afternoon",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "בתמיד של שחר"
+       }
+      },
+      {
+       "claim": "afternoon tamid named",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "בתמיד של בין הערבים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[1]",
+     "class": "SEMANTIC",
+     "value": "Priests won their tasks in the Temple by lottery.",
+     "claims": [
+      {
+       "claim": "lotteries assigned tasks",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "פייס פעמים"
+       }
+      },
+      {
+       "claim": "priests win through the lottery",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         42,
+         44
+        ],
+        "quote": "כהנים עסוקין בעבודת התמיד כדתנן במתני' בפייס שני י\"ג כהנים זוכין בו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "The Mishnah reaches twelve only on Shabbat within the festival. If water were poured with the afternoon tamid, twelve would be found on a weekday too (Rashi: nine, two with logs, one with the flask).",
+     "claims": [
+      {
+       "claim": "Mishnah reaches twelve on Shabbat within the festival",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "ובשבת שבתוך החג ביד אחד צלוחית של מים"
+       }
+      },
+      {
+       "claim": "else twelve on a weekday",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         15
+        ],
+        "quote": "ואי סלקא דעתך בתמיד של בין הערבים מנסכין בחול נמי משכחת לה"
+       }
+      },
+      {
+       "claim": "Rashi: nine, two with logs, one with flask",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         22,
+         24
+        ],
+        "quote": "משכחת לה י\"ב בין הערבים עצמו בתשעה ושנים בידן שני גזירין ואחד בידו צלוחית של מים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "How does R. Abba prove from the Mishnah that on the festival water is poured only with the morning tamid?",
+     "claims": [
+      {
+       "claim": "R. Abba's proof from the Mishnah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "ממאי מדקתני ובשבת שבתוך החג ביד אחד צלוחית של מים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "Then the Torah would use one verb for both, 'and he shall burn', 'and they shall burn', or 'and he shall lay out', 'and they shall lay out'. It uses two different verbs, 'and he shall burn' and 'and they shall lay out', so learn from it as R. Shimon ben Yochai said.",
+     "claims": [
+      {
+       "claim": "one verb for both would be said",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "א\"כ נימא קרא ובער ובערו א\"נ וערך וערכו"
+       }
+      },
+      {
+       "claim": "two different verbs ובער and וערכו",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "מאי ובער וערכו שמע מינה כדקא אמרינן"
+       }
+      },
+      {
+       "claim": "learn as R. Shimon said",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "שנאמר וערכו עצים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "Why does the Gemara reject the idea that both verses speak of the morning, with one priest and then two?",
+     "claims": [
+      {
+       "claim": "rejecting both verses being the morning",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "ואימא אידי ואידי בתמיד של שחר ואמר רחמנא עביד והדר עביד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[2].answer",
+     "class": "SEMANTIC",
+     "value": "R. Yehuda's, not R. Eliezer ben Yaakov's. Rashi: it adds a priest who brings the limbs from the ramp to the altar.",
+     "claims": [
+      {
+       "claim": "R. Yehuda not REBY",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "ההיא דלא כר\"א בן יעקב אלא כרבי יהודה"
+       }
+      },
+      {
+       "claim": "Rashi: adds a priest from ramp to altar",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         50,
+         52
+        ],
+        "quote": "ההוא תנא אית ליה עוד כהן אחד המעלה איברים מן הכבש למזבח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[2].question",
+     "class": "SEMANTIC",
+     "value": "Which view does the baraita that counts seventeen follow?",
+     "claims": [
+      {
+       "claim": "baraita counting seventeen",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "והתניא י\"ז"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "Priest count: tamid itself 9; plus 1 with water on the festival (10); plus 2 with logs in the afternoon (11); plus 2 with bowls of frankincense on Shabbat (11); Shabbat within the festival plus 1 with water (12, Rashi)",
+     "claims": [
+      {
+       "claim": "tamid itself nine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "הוא עצמו בתשעה"
+       }
+      },
+      {
+       "claim": "festival flask makes ten",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "בחג ביד אחד צלוחית של מים הרי כאן עשרה"
+       }
+      },
+      {
+       "claim": "afternoon two logs eleven",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         7
+        ],
+        "quote": "בין הערבים באחד עשר הוא עצמו בתשעה ושנים בידם שני גזירי עצים"
+       }
+      },
+      {
+       "claim": "Shabbat two bowls eleven",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "בשבת באחד עשר הוא עצמו בתשעה ושנים בידם שני בזיכי לבונה של לחם הפנים"
+       }
+      },
+      {
+       "claim": "Shabbat in festival flask",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "ובשבת שבתוך החג ביד אחד צלוחית של מים"
+       }
+      },
+      {
+       "claim": "Rashi: twelve",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "הרי שנים עשר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "The two verses: 'and the priest shall burn wood on it every morning' (morning) and 'and they shall lay out wood' (afternoon, two logs by two priests)",
+     "claims": [
+      {
+       "claim": "morning verse ובער",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "דכתיב ובער עליה הכהן עצים בבקר בבקר"
+       }
+      },
+      {
+       "claim": "afternoon verse וערכו עצים",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "שנאמר וערכו עצים"
+       }
+      },
+      {
+       "claim": "two logs by two priests",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "מניין לתמיד של בין הערבים שטעון שני גזירי עצים בשני כהנים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Contrast fits because the item sets the morning verse against the afternoon verse."
+    }
+   ]
+  },
+  {
+   "sugyaId": "yoma-026b-s03",
+   "lineRange": {
+    "startVilnaLine": 32,
+    "endVilnaLine": 42
+   },
+   "dafEndState": "COMPLETE",
+   "continuity": null,
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Read every authored field of s03 against its lines and found no original error left."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Checked each named speaker or source against the Hebrew attribution formulas."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Compared label, text and learning fields for one speaker; none disagree."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Compared the takeaway, resolution, finalRuling and memory anchor with the step conclusions."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "Checked that no field presents an open point as closed."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Looked at the resolution and catchword sentence; only the catchword is mentioned, no content of 27a."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Every claim of the ledger carries a quote found on its line."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Read each quiz question and answer against the lines they cite."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "finalRuling names the Mishnah and the Gemara teaching as sources, nothing derived."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "Compared the page summary and display.whats with the lines of the topic."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Read each learning field against the same lines."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Checked each misconception and correction against the Hebrew quoted in it."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "Reviewed the related-sugyot entries; they only name daf and ids."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Compared visualizable items with the counts and verses on the lines."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Checked each source line named by steps and quiz answers."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "Checked that quotes and refs stay inside the line range, apart from the P9 background item."
+    }
+   ],
+   "entries": [
+    {
+     "path": "argumentFlow[yoma-026b-l32].label",
+     "class": "SEMANTIC",
+     "value": "Mishnah: a ram by eleven",
+     "claims": [
+      {
+       "claim": "ram by eleven",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         33
+        ],
+        "quote": "איל קרב באחד עשר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-026b-l32].text",
+     "class": "SEMANTIC",
+     "value": "A ram is offered by eleven: the flesh by five; the innards, the fine flour and the wine by two each. Rashi: the flesh by five as with the lamb of the tamid; the fine flour was two tenths, so two priests.",
+     "claims": [
+      {
+       "claim": "ram by eleven",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         33
+        ],
+        "quote": "איל קרב באחד עשר"
+       }
+      },
+      {
+       "claim": "flesh by five, innards flour wine by two each",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         34
+        ],
+        "quote": "הבשר בחמשה הקרביים והסולת והיין בשנים שנים"
+       }
+      },
+      {
+       "claim": "Rashi: flesh by five like the tamid lamb",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         58,
+         58
+        ],
+        "quote": "הבשר בחמשה. ככבש התמיד"
+       }
+      },
+      {
+       "claim": "Rashi: flour two tenths, two priests",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         59,
+         59
+        ],
+        "quote": "שני עשרונים היה ושני כהנים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-026b-l32].type",
+     "class": "METADATA",
+     "value": "ruling",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Ruling fits because the Mishnah fixes the count of priests for a ram."
+    },
+    {
+     "path": "argumentFlow[yoma-026b-l34].label",
+     "class": "SEMANTIC",
+     "value": "Mishnah: a bull by twenty-four",
+     "claims": [
+      {
+       "claim": "bull by twenty-four",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "פר קרב בעשרים וארבעה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-026b-l34].text",
+     "class": "SEMANTIC",
+     "value": "A bull is offered by twenty-four: the head by one and the leg by two; the tail by two and the leg by two; the breast by one and the neck by three; the two forelegs by two, the two flanks by two; the innards, the fine flour and the wine by three each.",
+     "claims": [
+      {
+       "claim": "bull by twenty-four",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "פר קרב בעשרים וארבעה"
+       }
+      },
+      {
+       "claim": "head by one, leg by two",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "הראש והרגל הראש באחד והרגל בשנים"
+       }
+      },
+      {
+       "claim": "tail by two, leg by two",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "העוקץ והרגל העוקץ בשנים והרגל בשנים"
+       }
+      },
+      {
+       "claim": "breast by one, neck by three",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "החזה והגרה החזה באחד והגרה בשלשה"
+       }
+      },
+      {
+       "claim": "forelegs and flanks by two each",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "שתי ידים בשנים ושתי דפנות בשנים"
+       }
+      },
+      {
+       "claim": "innards flour wine by three each",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "הקרביים והסולת והיין בשלשה שלשה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-026b-l34].type",
+     "class": "METADATA",
+     "value": "ruling",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Ruling fits because the Mishnah fixes the count of priests for each part of the bull."
+    },
+    {
+     "path": "argumentFlow[yoma-026b-l39].label",
+     "class": "SEMANTIC",
+     "value": "Mishnah: communal and individual offerings",
+     "claims": [
+      {
+       "claim": "communal and individual",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "בקרבנות ציבור אבל בקרבן יחיד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-026b-l39].text",
+     "class": "SEMANTIC",
+     "value": "When is this said? With communal offerings. But with an individual offering, if he wishes to offer, he offers. The flaying and cutting of these and those are equal. Rashi: for communal offerings all these priests are needed for each animal, with a lottery; with an individual offering one priest may offer all of it, without a lottery.",
+     "claims": [
+      {
+       "claim": "said of communal offerings",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "בד\"א בקרבנות ציבור"
+       }
+      },
+      {
+       "claim": "individual may offer if he wishes",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "אבל בקרבן יחיד אם רצה להקריב מקריב"
+       }
+      },
+      {
+       "claim": "flaying and cutting equal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "הפשיטן וניתוחן של אלו ואלו שוין"
+       }
+      },
+      {
+       "claim": "Rashi: communal needs all priests and a lottery",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         59,
+         59
+        ],
+        "quote": "דבעינן כל הני כהנים לכל בהמה ובעינן פייס"
+       }
+      },
+      {
+       "claim": "Rashi: individual by one priest without lottery",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         60,
+         60
+        ],
+        "quote": "יחיד את הכל ובלא פייס"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-026b-l39].type",
+     "class": "METADATA",
+     "value": "distinction",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Distinction fits because the lines set communal offerings against an individual one."
+    },
+    {
+     "path": "argumentFlow[yoma-026b-l40].label",
+     "class": "SEMANTIC",
+     "value": "Equal: valid by a non-priest",
+     "claims": [
+      {
+       "claim": "equal by a non-priest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "תנא הפשיטן וניתוחן שוין בזר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-026b-l40].text",
+     "class": "SEMANTIC",
+     "value": "It was taught: their flaying and cutting are equal, by a non-priest.",
+     "claims": [
+      {
+       "claim": "taught: flaying and cutting equal by a non-priest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "תנא הפשיטן וניתוחן שוין בזר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-026b-l40].type",
+     "class": "METADATA",
+     "value": "teaching",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Teaching fits because תנא introduces a taught statement with no argument yet."
+    },
+    {
+     "path": "argumentFlow[yoma-026b-l41].label",
+     "class": "SEMANTIC",
+     "value": "Chizkiya: fire requires priesthood, flaying and cutting do not",
+     "claims": [
+      {
+       "claim": "Chizkiya",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "אמר חזקיה מניין להפשט וניתוח ששוה בזר"
+       }
+      },
+      {
+       "claim": "fire requires priesthood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "נתינת אש בעיא כהונה הפשט וניתוח לא בעיא כהונה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-026b-l41].text",
+     "class": "SEMANTIC",
+     "value": "Chizkiya: from where that flaying and cutting are equally valid by a non-priest? It says 'and the sons of Aaron the priest shall put fire on the altar': putting fire requires priesthood; flaying and cutting do not require priesthood.",
+     "claims": [
+      {
+       "claim": "Chizkiya asks from where",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "אמר חזקיה מניין להפשט וניתוח ששוה בזר"
+       }
+      },
+      {
+       "claim": "verse about sons of Aaron putting fire",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         42
+        ],
+        "quote": "שנאמר ונתנו בני אהרן הכהן אש על המזבח"
+       }
+      },
+      {
+       "claim": "fire requires priesthood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "נתינת אש בעיא כהונה"
+       }
+      },
+      {
+       "claim": "flaying and cutting do not",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "הפשט וניתוח לא בעיא כהונה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-026b-l41].type",
+     "class": "METADATA",
+     "value": "proof",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Proof fits because Chizkiya derives the teaching from a verse."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intro",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Intro fits eleven lines of a counted Mishnah and one short derivation."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "Why does the verse about putting fire on the altar show that flaying and cutting may be done by a non-priest?",
+     "claims": [
+      {
+       "claim": "verse about putting fire",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         42
+        ],
+        "quote": "שנאמר ונתנו בני אהרן הכהן אש על המזבח"
+       }
+      },
+      {
+       "claim": "flaying and cutting do not require priesthood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "הפשט וניתוח לא בעיא כהונה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "Eleven priests for a ram, twenty-four for a bull; flaying and cutting by a non-priest",
+     "claims": [
+      {
+       "claim": "ram eleven",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         33
+        ],
+        "quote": "איל קרב באחד עשר"
+       }
+      },
+      {
+       "claim": "bull twenty-four",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "פר קרב בעשרים וארבעה"
+       }
+      },
+      {
+       "claim": "non-priest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "תנא הפשיטן וניתוחן שוין בזר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "The Mishnah: a ram is offered by eleven priests: the flesh by five, the innards, the fine flour and the wine by two each. A bull by twenty-four: the head by one and the leg by two; the tail by two and the leg by two; the breast by one and the neck by three; the two forelegs by two and the two flanks by two; the innards, the fine flour and the wine by three each. This is said of communal offerings; with an individual offering, if he wishes to offer, he offers (Rashi: one priest alone, all of it, without a lottery). The flaying and cutting of both are equal. The Gemara cites a teaching: they are equal in being valid by a non-priest. Chizkiya derives it from 'and the sons of Aaron the priest shall put fire on the altar': placing fire requires priesthood; flaying and cutting do not.",
+     "claims": [
+      {
+       "claim": "ram by eleven, parts",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         34
+        ],
+        "quote": "הבשר בחמשה הקרביים והסולת והיין בשנים שנים"
+       }
+      },
+      {
+       "claim": "bull by twenty-four",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "פר קרב בעשרים וארבעה"
+       }
+      },
+      {
+       "claim": "head and leg",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "הראש והרגל הראש באחד והרגל בשנים"
+       }
+      },
+      {
+       "claim": "tail and leg",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "העוקץ והרגל העוקץ בשנים והרגל בשנים"
+       }
+      },
+      {
+       "claim": "breast and neck",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "החזה והגרה החזה באחד והגרה בשלשה"
+       }
+      },
+      {
+       "claim": "forelegs flanks",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "שתי ידים בשנים ושתי דפנות בשנים"
+       }
+      },
+      {
+       "claim": "innards flour wine by three",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "הקרביים והסולת והיין בשלשה שלשה"
+       }
+      },
+      {
+       "claim": "communal and individual",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "בד\"א בקרבנות ציבור"
+       }
+      },
+      {
+       "claim": "individual offers if he wishes",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "אבל בקרבן יחיד אם רצה להקריב מקריב"
+       }
+      },
+      {
+       "claim": "Rashi: one priest alone without lottery",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         60,
+         60
+        ],
+        "quote": "יחיד את הכל ובלא פייס"
+       }
+      },
+      {
+       "claim": "flaying and cutting equal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "הפשיטן וניתוחן של אלו ואלו שוין"
+       }
+      },
+      {
+       "claim": "teaching: valid by a non-priest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "תנא הפשיטן וניתוחן שוין בזר"
+       }
+      },
+      {
+       "claim": "Chizkiya derives from the verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         42
+        ],
+        "quote": "שנאמר ונתנו בני אהרן הכהן אש על המזבח"
+       }
+      },
+      {
+       "claim": "fire requires priesthood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "נתינת אש בעיא כהונה הפשט וניתוח לא בעיא כהונה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "finalRuling",
+     "class": "SEMANTIC",
+     "value": "Mishnah: a ram is offered by eleven priests and a bull by twenty-four; this is said of communal offerings, and with an individual offering, if he wishes to offer, he offers; the flaying and cutting of both are equal. The Gemara's teaching: they are equal in being valid by a non-priest.",
+     "claims": [
+      {
+       "claim": "ram eleven",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         33
+        ],
+        "quote": "איל קרב באחד עשר"
+       }
+      },
+      {
+       "claim": "bull twenty-four",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "פר קרב בעשרים וארבעה"
+       }
+      },
+      {
+       "claim": "communal count, individual if he wishes",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "אבל בקרבן יחיד אם רצה להקריב מקריב"
+       }
+      },
+      {
+       "claim": "flaying and cutting equal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "הפשיטן וניתוחן של אלו ואלו שוין"
+       }
+      },
+      {
+       "claim": "valid by a non-priest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "תנא הפשיטן וניתוחן שוין בזר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "Chizkiya contrasts two acts: the verse names the sons of Aaron the priest for putting fire on the altar, so putting fire requires priesthood, while flaying and cutting do not.",
+     "claims": [
+      {
+       "claim": "verse names the sons of Aaron for putting fire",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         42
+        ],
+        "quote": "שנאמר ונתנו בני אהרן הכהן אש על המזבח"
+       }
+      },
+      {
+       "claim": "fire requires priesthood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "נתינת אש בעיא כהונה"
+       }
+      },
+      {
+       "claim": "flaying and cutting do not",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "הפשט וניתוח לא בעיא כהונה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "The fixed counts apply to communal offerings; with an individual offering, if he wishes to offer, he offers (Rashi: a single priest may offer all of it without a lottery). The flaying and cutting of both are equal; the Gemara's teaching says equal in being valid by a non-priest. Chizkiya gives the source: 'and the sons of Aaron the priest shall put fire on the altar', so placing fire requires priesthood, while flaying and cutting do not.",
+     "claims": [
+      {
+       "claim": "counts apply to communal offerings",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "בד\"א בקרבנות ציבור"
+       }
+      },
+      {
+       "claim": "individual offers if he wishes",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "אבל בקרבן יחיד אם רצה להקריב מקריב"
+       }
+      },
+      {
+       "claim": "Rashi: a single priest all of it, no lottery",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         60,
+         60
+        ],
+        "quote": "יחיד את הכל ובלא פייס"
+       }
+      },
+      {
+       "claim": "flaying and cutting equal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "הפשיטן וניתוחן של אלו ואלו שוין"
+       }
+      },
+      {
+       "claim": "teaching: non-priest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "תנא הפשיטן וניתוחן שוין בזר"
+       }
+      },
+      {
+       "claim": "Chizkiya: verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         42
+        ],
+        "quote": "שנאמר ונתנו בני אהרן הכהן אש על המזבח"
+       }
+      },
+      {
+       "claim": "fire requires priesthood, flaying not",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "נתינת אש בעיא כהונה הפשט וניתוח לא בעיא כהונה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "The Mishnah sets a fixed number of priests for a ram and a bull, yet says an individual who wishes to offer may offer; it then says flaying and cutting are equal for both.",
+     "claims": [
+      {
+       "claim": "fixed numbers for ram and bull",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         35
+        ],
+        "quote": "איל קרב באחד עשר הבשר בחמשה הקרביים והסולת והיין בשנים שנים פר קרב בעשרים וארבעה"
+       }
+      },
+      {
+       "claim": "individual who wishes may offer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "אבל בקרבן יחיד אם רצה להקריב מקריב"
+       }
+      },
+      {
+       "claim": "flaying and cutting equal for both",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "הפשיטן וניתוחן של אלו ואלו שוין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "In what are communal and individual offerings different, and in what are they the same?",
+     "claims": [
+      {
+       "claim": "communal vs individual",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "בקרבנות ציבור אבל בקרבן יחיד"
+       }
+      },
+      {
+       "claim": "what is the same",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "הפשיטן וניתוחן של אלו ואלו שוין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "Learners take 'equal' in the Mishnah to mean equal in the number of priests. The Gemara's teaching says they are equal in being valid by a non-priest, and the Mishnah itself says the counts are for communal offerings.",
+     "claims": [
+      {
+       "claim": "equal in the Mishnah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "הפשיטן וניתוחן של אלו ואלו שוין"
+       }
+      },
+      {
+       "claim": "teaching: valid by a non-priest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "תנא הפשיטן וניתוחן שוין בזר"
+       }
+      },
+      {
+       "claim": "counts are for communal offerings",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "בד\"א בקרבנות ציבור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "Ram 11, bull 24. Communal: the full count. Individual: if he wishes. Flaying and cutting: even a non-priest.",
+     "claims": [
+      {
+       "claim": "ram eleven",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         33
+        ],
+        "quote": "איל קרב באחד עשר"
+       }
+      },
+      {
+       "claim": "bull twenty-four",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "פר קרב בעשרים וארבעה"
+       }
+      },
+      {
+       "claim": "individual if he wishes",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "אבל בקרבן יחיד אם רצה להקריב מקריב"
+       }
+      },
+      {
+       "claim": "flaying and cutting even by a non-priest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "תנא הפשיטן וניתוחן שוין בזר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "Chizkiya's statement is complete on line 42; the amud ends there, with the catchword of the next amud.",
+     "claims": [
+      {
+       "claim": "Chizkiya's statement complete on line 42",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "נתינת אש בעיא כהונה הפשט וניתוח לא בעיא כהונה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The closing catchword (האי, line 43) is one three-letter word outside the topic range, so it cannot carry a quote; it is a P1 catchword and no claim rests on it."
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "The Mishnah's counts of priests apply to communal offerings; an individual may offer as he wishes; flaying and cutting of both are valid by a non-priest, which Chizkiya derives from the verse that names the sons of Aaron for putting fire on the altar.",
+     "claims": [
+      {
+       "claim": "counts for communal offerings",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "בד\"א בקרבנות ציבור"
+       }
+      },
+      {
+       "claim": "individual as he wishes",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "אבל בקרבן יחיד אם רצה להקריב מקריב"
+       }
+      },
+      {
+       "claim": "flaying and cutting by a non-priest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "תנא הפשיטן וניתוחן שוין בזר"
+       }
+      },
+      {
+       "claim": "Chizkiya from sons of Aaron",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         42
+        ],
+        "quote": "שנאמר ונתנו בני אהרן הכהן אש על המזבח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "legal_principle",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Legal principle fits because the lines state which offerings need the counts and who may flay and cut."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "The Mishnah gives eleven for a ram (איל קרב באחד עשר) and twenty-four for a bull (פר קרב בעשרים וארבעה), lines 32 to 35.",
+     "claims": [
+      {
+       "claim": "ram eleven",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         33
+        ],
+        "quote": "איל קרב באחד עשר"
+       }
+      },
+      {
+       "claim": "bull twenty-four",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "פר קרב בעשרים וארבעה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "A ram is offered by twenty-four priests.",
+     "claims": [
+      {
+       "claim": "twenty-four belongs to the bull",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "פר קרב בעשרים וארבעה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].correction",
+     "class": "SEMANTIC",
+     "value": "The Mishnah says it is said of communal offerings; with an individual offering, if he wishes to offer, he offers (אם רצה להקריב מקריב), line 39.",
+     "claims": [
+      {
+       "claim": "said of communal offerings",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "בד\"א בקרבנות ציבור"
+       }
+      },
+      {
+       "claim": "individual if he wishes",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "אבל בקרבן יחיד אם רצה להקריב מקריב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].misconception",
+     "class": "SEMANTIC",
+     "value": "The Mishnah's count of priests applies to individual offerings too.",
+     "claims": [
+      {
+       "claim": "counts are for communal offerings only",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "בד\"א בקרבנות ציבור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[2].correction",
+     "class": "SEMANTIC",
+     "value": "He derives the opposite: putting fire requires priesthood, flaying and cutting do not (הפשט וניתוח לא בעיא כהונה), line 42.",
+     "claims": [
+      {
+       "claim": "fire requires priesthood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "נתינת אש בעיא כהונה"
+       }
+      },
+      {
+       "claim": "flaying and cutting do not",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "הפשט וניתוח לא בעיא כהונה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[2].misconception",
+     "class": "SEMANTIC",
+     "value": "Chizkiya derives that flaying and cutting require a priest.",
+     "claims": [
+      {
+       "claim": "Chizkiya's conclusion is the opposite",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "הפשט וניתוח לא בעיא כהונה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[0]",
+     "class": "SEMANTIC",
+     "value": "A ram or a bull offering is divided into parts, each brought by priests.",
+     "claims": [
+      {
+       "claim": "ram and bull divided into parts",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         38
+        ],
+        "quote": "הראש והרגל הראש באחד והרגל בשנים העוקץ והרגל העוקץ בשנים והרגל בשנים החזה והגרה החזה באחד והגרה בשלשה"
+       }
+      },
+      {
+       "claim": "each brought by priests",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         34
+        ],
+        "quote": "הבשר בחמשה הקרביים והסולת והיין בשנים שנים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[1]",
+     "class": "SEMANTIC",
+     "value": "A zar is a non-priest.",
+     "claims": [
+      {
+       "claim": "זר the non-priest of the teaching",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "תנא הפשיטן וניתוחן שוין בזר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "The neck by three; the head by one.",
+     "claims": [
+      {
+       "claim": "neck by three",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "החזה והגרה החזה באחד והגרה בשלשה"
+       }
+      },
+      {
+       "claim": "head by one",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "הראש באחד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "How many priests carry the bull's neck, and how many carry its head?",
+     "claims": [
+      {
+       "claim": "neck and head of the bull",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "החזה והגרה החזה באחד והגרה בשלשה"
+       }
+      },
+      {
+       "claim": "head count",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "הראש באחד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "Putting fire requires priesthood; flaying and cutting do not require priesthood, so they are valid by a non-priest.",
+     "claims": [
+      {
+       "claim": "fire requires priesthood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "נתינת אש בעיא כהונה"
+       }
+      },
+      {
+       "claim": "flaying and cutting do not",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "הפשט וניתוח לא בעיא כהונה"
+       }
+      },
+      {
+       "claim": "valid by a non-priest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "תנא הפשיטן וניתוחן שוין בזר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "What does Chizkiya learn from 'and the sons of Aaron the priest shall put fire on the altar'?",
+     "claims": [
+      {
+       "claim": "the verse Chizkiya uses",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         42
+        ],
+        "quote": "שנאמר ונתנו בני אהרן הכהן אש על המזבח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "Ram, 11 priests: flesh 5; innards 2; fine flour 2; wine 2",
+     "claims": [
+      {
+       "claim": "ram by eleven",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         33
+        ],
+        "quote": "איל קרב באחד עשר"
+       }
+      },
+      {
+       "claim": "flesh five, innards flour wine two each",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         34
+        ],
+        "quote": "הבשר בחמשה הקרביים והסולת והיין בשנים שנים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "Bull, 24 priests: head 1, leg 2; tail 2, leg 2; breast 1, neck 3; two forelegs 2; two flanks 2; innards 3; fine flour 3; wine 3",
+     "claims": [
+      {
+       "claim": "head one leg two",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "הראש והרגל הראש באחד והרגל בשנים"
+       }
+      },
+      {
+       "claim": "tail two leg two",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "העוקץ והרגל העוקץ בשנים והרגל בשנים"
+       }
+      },
+      {
+       "claim": "breast one neck three",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "החזה והגרה החזה באחד והגרה בשלשה"
+       }
+      },
+      {
+       "claim": "forelegs and flanks two each",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "שתי ידים בשנים ושתי דפנות בשנים"
+       }
+      },
+      {
+       "claim": "innards flour wine three",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "הקרביים והסולת והיין בשלשה שלשה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    }
+   ]
+  }
+ ]
+}

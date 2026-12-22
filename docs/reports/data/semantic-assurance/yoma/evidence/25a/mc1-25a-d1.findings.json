@@ -1,0 +1,603 @@
+{
+ "reviewId": "mc1-25a-d1",
+ "daf": "25a",
+ "pageReading": "Lines 1-3: the Gemara asks whether the Mishnah cited on 24b (stripping, leaving only trousers) speaks of the lottery winners; Rav Huna bar Yehuda citing Rav Sheshet: no, of those who did not win. Lines 3-7: support (it stands to reason): winners left only in trousers would contradict the baraita that nothing precedes the trousers (Lev 16:4). Lines 7-10: the other (Rav Nachman) answers: sacred trousers were put on while still in non-sacred clothes. Lines 10-17: Rav Sheshet proves from a baraita: Chamber of Hewn Stone like a basilica, lottery in its east, elder sitting in its west, priests in a circle, the appointee takes the mitre off one's head; a mitre in non-sacred clothes? Lines 17-19: yes, as Rav Yehuda (or Rav Shmuel bar Yehuda) taught: a tunic made by a priest's mother may be used for individual service. Dispute left open. Lines 19-35: Abaye infers half sacred half non-sacred (no sitting in the courtyard except Davidic kings; lottery needs House of God, Ps 55:15) and two doorways (Mishnah on chambers built in one area and opening to the other). Lines 35-42: Mishnah: second lottery: slaughter, sprinkling, inner altar ash, menorah, limbs to the ramp in nine carriers, 13 priests; Ben Azzai before Rabbi Akiva in Rabbi Yehoshua's name: it was offered in the way it walks. Lines 42-48: Gemara dilemma: one lottery for one service or for each service; proof from four lotteries; Rav Nachman bar Yitzchak: four gatherings, each with many lotteries. Line 49: catchword תא.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice added)",
+   "quote": "This became the accepted practice in later generations.",
+   "problem": "The page states no later practice; Abaye only infers the chamber's layout from the baraita.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "אמר אביי שמע מינה"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice added)",
+   "quote": "This became the accepted practice in later generations.",
+   "problem": "Nothing on the page speaks of later practice.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "לשכת הגזית חציה בקדש"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice added)",
+   "quote": "This became the accepted practice in later generations.",
+   "problem": "The Mishnah lists tasks and Ben Azzai's tradition; nothing about later practice.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "אמר בן עזאי לפני ר' עקיבא"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice added)",
+   "quote": "This became the accepted practice in later generations.",
+   "problem": "Added claim about later practice that the page does not make.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "אמר בן עזאי לפני ר' עקיבא"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later authority's ruling added)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "No later codifier is on the page; this is an added ruling.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "לשכת הגזית חציה בקדש"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (general rule added)",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "problem": "The page says nothing about doubts being treated stringently; invented rule and source claim.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "איבעיא להו כשהן מפייסין"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (baraita credited as Mishnah)",
+   "quote": "a Mishnah mentions the mitznefet",
+   "problem": "Rav Sheshet's proof is a baraita (דתניא), not a Mishnah; the step's own label says Baraita.",
+   "fix": "a baraita mentions the mitznefet",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "מנא אמינא לה דתניא"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page / misstated question",
+   "quote": "or were some tasks, like the incense, assigned separately?",
+   "problem": "The Gemara's dilemma is whether they cast lots for one service (the others following in order) or a separate lottery for each service; incense is not mentioned on this amud. The flow also omits the four-lotteries proof and Rav Nachman bar Yitzchak's answer (lines 44-48).",
+   "fix": "did they cast lots only for one service, with the rest following in order, or a separate lottery for each service? Proof from 'four lotteries' is answered by Rav Nachman bar Yitzchak: four gatherings, each with many lotteries.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "לעבודה אחת מפייסין או דילמא"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[3].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page / misstated question",
+   "quote": "or was incense a separate lottery?",
+   "problem": "The question is one lottery for one service versus a lottery for each and every service; incense does not appear on this amud.",
+   "fix": "did they cast lots for one service only, or for each and every service?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "לכל עבודה ועבודה הן מפייסין"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution",
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3; S2 undecided presented as decided",
+   "quote": "The mishna's sequence is",
+   "problem": "The page does not say the Mishnah's order is the operative practice against Ben Azzai; this is a ruling derived by the write-up. finalRuling also says the debate continues on 25b, which only the next amud could show.",
+   "fix": "Resolution: the Mishnah's list and Ben Azzai's tradition stand side by side; this amud does not decide. finalRuling: empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     42
+    ],
+    "quote": "דרך הלוכו היה קרב"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.memoryAnchor"
+   ],
+   "severity": "S2",
+   "rule": "S2 undecided presented as decided",
+   "quote": "mishna's order operative",
+   "problem": "Same unsupported claim that the Mishnah's order is the operative practice.",
+   "fix": "Thirteen lottery tasks; Ben Azzai (in Rabbi Yehoshua's name): offered in the way it walks.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     42
+    ],
+    "quote": "דרך הלוכו היה קרב"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "P1/P16 analogue: states what the next amud does",
+   "quote": "it carries the question forward into the next daf",
+   "problem": "Nothing on this amud says the Ben Azzai question continues on the next daf; the next amud's opening lines in context concern the incense pan lottery, not Ben Azzai.",
+   "fix": "The sugya does not decide this on this amud.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "אמר בן עזאי לפני"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The practical question of whether failures to follow garment protocol invalidate service remains unresolved.",
+   "problem": "The topic is analytical (an inference about the chamber); finalRuling must be empty. The invalidation question is not raised on the page at all.",
+   "fix": "empty",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "אלא לאו ש\"מ שני פתחים"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S2",
+   "rule": "S2 undecided dispute presented as decided",
+   "quote": "resolving that non-lottery-winners shed their sacred garments",
+   "problem": "Rav Sheshet's reading is answered by Rav Nachman (lines 7-10) and Rav Sheshet's mitre proof is rejected (lines 17-19); the garments dispute is left undecided.",
+   "fix": "the Gemara debates whether ... ; each side reads the Mishnah its own way and Rav Sheshet's proof from the mitre is deflected, leaving the dispute open.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "ואידך הא ל\"ק הכי קתני"
+   }
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint",
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason / wrong basis of Abaye's proof",
+   "quote": "Sacred precincts require sacred garments; if the chamber where the lottery convened touches that precinct, the priests' attire while inside it needs explaining.",
+   "problem": "Abaye's proof rests on the elder sitting in the west (no sitting in the courtyard), the lottery in the east (House of God), and the Mishnah on chambers' doorways; it does not rest on the priests' garments. The hint likewise says the garments reveal the layout.",
+   "fix": "Abaye reasons from the baraita's elder sitting in the west and lottery in the east, which require one half outside and one half inside the sacred area, and two doorways.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "זקן יושב במערבה והאמר מר"
+   }
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason",
+   "quote": "because in a Temple where dress is governed by zone, pinning down the zone pins down the dress requirement too",
+   "problem": "Invented reason; the page derives the layout from sitting and the lottery's location, not from dress rules.",
+   "fix": "because the elder's seat and the lottery's place each need a different kind of ground.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "פייס במזרחה והא בעינן"
+   }
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong basis of proof",
+   "quote": "proven from a dispute about priestly headdresses",
+   "problem": "Abaye's proof is from the elder sitting and the lottery's place in the baraita, not from the mitre/garment dispute; learningBlocker also says 'using the garments dispute as its evidence'.",
+   "fix": "proven from where the elder sat and where the lottery stood.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "אין ישיבה בעזרה אלא למלכי"
+   }
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].type"
+   ],
+   "severity": "S3",
+   "rule": "P4",
+   "quote": "resolution",
+   "problem": "Rav Sheshet's answer is challenged by Rav Nachman's reply (lines 7-10); 'resolution' fits loosely. The flow also skips the supporting argument and Rav Nachman's reply.",
+   "fix": "answer",
+   "doubt": true
+  },
+  {
+   "id": "F19",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[0].argumentFlow[1].sourceRefs"
+   ],
+   "severity": "S3",
+   "rule": "P2",
+   "quote": "Yoma.25a.2",
+   "problem": "Rav Sheshet's answer stands in Yoma.25a.1 (lines 1-3); 25a.2 begins on line 3.",
+   "fix": "Yoma.25a.1"
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint",
+    "sugyot[1].display.hint"
+   ],
+   "severity": "S3",
+   "rule": "contract: hint is a question",
+   "quote": "The second lottery assigned 13 tasks covering the entire tamid service from slaughter through limb-carrying.",
+   "problem": "display.hint must be a question; both hints are statements. The second also overstates 'entire tamid service'.",
+   "fix": "What did the second lottery cover?"
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].topicTags",
+    "sugyot[1].topicTags"
+   ],
+   "severity": "S3",
+   "rule": "contract: slugs",
+   "quote": "priestly garments",
+   "problem": "topicTags are display labels, not lowercase hyphen slugs.",
+   "fix": "priestly-garments, etc."
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "glossary[2].en",
+    "glossary[1].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 background not on page",
+   "quote": "the eastern precinct of the Temple where daily service began at dawn",
+   "problem": "On this page מזרחה is the east side of the Chamber of Hewn Stone where the lottery stood; dawn service and the Sanhedrin are not on this page.",
+   "fix": "East; the eastern side of the Chamber of Hewn Stone, where the lottery was held.",
+   "doubt": true
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S3",
+   "rule": "S3 secondary detail left out",
+   "quote": "The page then presents the Mishna listing the thirteen tasks",
+   "problem": "The Gemara's dilemma and Rav Nachman bar Yitzchak's answer (lines 42-48) are absent from summary and flow.",
+   "fix": "Add the dilemma and Rav Nachman bar Yitzchak's answer."
+  },
+  {
+   "id": "F24",
+   "layer": "lineRange",
+   "paths": [
+    "sugyot[0].lineRange",
+    "sugyot[1].lineRange"
+   ],
+   "severity": "S3",
+   "rule": "P11",
+   "quote": "",
+   "problem": "Ranges end at the lines their last segments begin on (28 and 42), so lines 29-34 and 43-48 are covered only through the segments. Logged as coordinate point.",
+   "fix": "endVilnaLine 35 and 48",
+   "doubt": true
+  },
+  {
+   "id": "F25",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "an communal service in it",
+   "problem": "עבודת יחיד is an individual service, not communal.",
+   "fix": "an individual service in it.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "בה עבודת יחיד"
+   }
+  },
+  {
+   "id": "F26",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English not of its line",
+   "quote": "and the heart, and the breast and the gerah go to a fourth priest.",
+   "problem": "Line 24 reads 'those who stand there before the Lord. Except for the kings of'; its English belongs to line 38.",
+   "fix": "those who stand there before the Lord.' Except for the kings of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "העומדים שם לפני"
+   }
+  },
+  {
+   "id": "F27",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English not of its line",
+   "quote": "those who stand there before the Lord.' Except for the kings of",
+   "problem": "Line 38 reads 'and the heart, and the breast and the gerah to a fourth priest'.",
+   "fix": "and the heart; and the breast and the gerah to a fourth priest.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "והלב והחזה והגרה"
+   }
+  },
+  {
+   "id": "F28",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English not of its line",
+   "quote": "Catchword: 'No' - printed at the foot of the page to show how the next amud begins; it is not a comment of its own.",
+   "problem": "Line 44 is the verse 'half of it in the morning and half of it in the evening', not the catchword.",
+   "fix": "'half of it in the morning and half of it in the evening,'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "מחציתה בבקר ומחציתה בערב"
+   }
+  },
+  {
+   "id": "F29",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English not of its line",
+   "quote": "'half of it in the morning and half of it in the evening,'",
+   "problem": "Line 61 is only the Rashi catchword לא.",
+   "fix": "Catchword: 'No' - printed at the foot of the page to show how the next amud begins; it is not a comment of its own.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60,
+     61
+    ],
+    "quote": "והזוכה זוכה: לא"
+   }
+  },
+  {
+   "id": "F30",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S2",
+   "rule": "P7 mistranslation",
+   "quote": "while alive it would draw near",
+   "problem": "Rashi says the tamid was offered according to the way it walked in its life; 'while alive it would draw near' makes the live animal approach, changing the sense.",
+   "fix": "In the manner of its walking - in its life, the daily offering was offered [in that order]",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50,
+     51
+    ],
+    "quote": "בחייו היה קרב התמיד"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F31",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S2",
+   "rule": "P7 direction of the argument",
+   "quote": "and so it was taught, etc.",
+   "problem": "והתניא introduces an objection (but it was taught that nothing precedes the trousers), not support.",
+   "fix": "but it was taught, etc.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "והתניא כו'"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F32",
+   "layer": "layout",
+   "paths": [
+    "segments[yoma-025a-l37].layout",
+    "segments[yoma-025a-l40].layout"
+   ],
+   "severity": "S3",
+   "rule": "layout",
+   "quote": "",
+   "problem": "Segments l37 and l40 are Mishnah text (before גמ' on line 42) but are marked kind gemara.",
+   "fix": "kind mishna",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 70,
+  "rashiLinesChecked": 61,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "relatedSugyot targets (23a, 24a, 22b, 25b) not in packet",
+  "verse wording of Deut 18 and II Sam 7 checked from memory of the verses only"
+ ]
+}

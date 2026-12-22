@@ -1,0 +1,227 @@
+{
+ "reviewId": "mc1-87b-c1",
+ "daf": "87b",
+ "pageReading": "Lines 1-5: continuing from 87a (Rav reciting a portion before Rabbi), R. Chiyya came and Rav went back to the start, so too for bar Kappara and R. Shimon son of Rabbi; for R. Chanina bar Chama he did not, R. Chanina was offended, and Rav went to him 13 Yom Kippur eves without his being appeased. 6-8: how could Rav, given R. Yosei bar Chanina's limit of three requests? Rav is different. 8-10: how could R. Chanina, given Rava on forgoing one's due? 10-14: he dreamed Rav was hung on a palm, a sign of headship, and was not appeased so that Rav would go and teach or study Torah in Bavel.\n15-22: baraita: confession on the eve with nightfall; Sages: before the meal (confusion), after it (mishap), and again at each prayer through ne'ila. 22-23: individual after his prayer, leader in the middle. 24-35: wordings of Rav, Shmuel, Levi, R. Yochanan, R. Yehuda, Rav Hamnuna; the last is Rava's all year and Rav Hamnuna Zuta's on Yom Kippur. 35-41: Mar Zutra: 'But we have sinned' suffices; bar Hamdudei's report of Shmuel standing.\n41-45: mishnah on the priests' blessing four times in the day. 45-47: ne'ilat she'arim: Rav an added prayer, Shmuel 'What are we'. 47-51: objection from a teaching with seven at ne'ila; R. Meir and the Sages on ending with confession; Shmuel refuted. 51-52: Ulla bar Rav before Rava; Rav Huna son of Rav Natan. 52-54: Rav: ne'ila exempts from arvit, following his own view; the evening prayer is optional per Rav, so he spoke for the one who says obligatory. 54-56: objection from a teaching listing ne'ila and arvit; R. Chanina ben Gamliel: full eighteen; cut off, with the catchword on 57.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].visualizableElements[0].item",
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong person",
+   "quote": "When R. Chiyya came he said, 'Shall we go back so much?' and did not go back.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     4
+    ],
+    "quote": "אתא ר' חנינא (בר) חמא אמר כולי האי נהדר וניזיל לא הדר איקפיד ר' חנינא"
+   },
+   "problem": "R. Chiyya and R. Chanina bar Chama are exchanged through the topic. Rav went back for R. Chiyya (line 1); he did not go back for R. Chanina bar Chama, who was offended and not appeased (lines 3 to 5). The topic also contradicts itself, the summary and the shown English.",
+   "fix": "Exchange the names back in every listed field: Rav goes back for R. Chiyya, bar Kappara and R. Shimon son of Rabbi; he does not go back for R. Chanina bar Chama, who is offended and is the one Rav asks. Title: 'Rav, R. Chanina, and thirteen Yom Kippur eves'. misconceptions[0]: the misconception is that R. Chiyya was the one offended."
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "he was lenient with himself",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "מחמיר היה לעצמו"
+   },
+   "problem": "The Hebrew says stringent, not lenient; the write-up also quotes Rashi as stringent.",
+   "fix": "he was stringent with himself"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en",
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "he wishes to conclude with confession he may conclude - and regarding Ne'ila",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6,
+     6
+    ],
+    "quote": "חלום זה על רב דאג למות"
+   },
+   "problem": "The English of Rashi lines 6 and 39 is exchanged. Line 6 is about the dream and R. Chanina's fear of dying; line 39 is about ending with confession and Ne'ila.",
+   "fix": "rashi[6]: 'this dream about Rav, he worried he would die, since'. rashi[39]: 'he wishes to conclude with confession he may conclude - and regarding Ne'ila'."
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en",
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "in a day. 'an additional prayer' - he prays the Amidah of seven blessings",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19,
+     19
+    ],
+    "quote": "וקורין במעשה בראשית כדאמרינן"
+   },
+   "problem": "The English of Rashi lines 19 and 28 is exchanged. Line 19 is reading the account of Creation; line 28 is 'in a day' and the added prayer of seven blessings.",
+   "fix": "rashi[19]: 'and read the account of Creation, as we say'. rashi[28]: 'in a day. 'an additional prayer' - he prays the Amidah of seven blessings'."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page, single case made a general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     19
+    ],
+    "quote": "שמא תטרף דעתו בסעודה"
+   },
+   "problem": "Nothing on the page makes this the source of any general rule about doubts; the baraita only gives reasons for confessing before and after the meal.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three confessions around the meal have three different reasons.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     19
+    ],
+    "quote": "יתודה קודם שיאכל וישתה שמא תטרף דעתו בסעודה"
+   },
+   "problem": "The baraita gives two confessions around the meal, before and after, with two reasons, and the field itself then lists only two.",
+   "fix": "The two confessions around the meal have two different reasons."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Mishnah says that though he confessed",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     15
+    ],
+    "quote": "ת\"ר מצות וידוי"
+   },
+   "problem": "The passage opens with 'the Rabbis taught', so it is a baraita, not a Mishnah, as the rest of the topic says.",
+   "fix": "The baraita says that though he confessed"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[2].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "An communal says it after his prayer",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "יחיד אחר תפלתו ושליח צבור אומרו באמצע"
+   },
+   "problem": "The Hebrew says an individual (yachid) says it after his prayer; 'communal' reverses the contrast with the prayer leader.",
+   "fix": "An individual says it after his prayer"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     54,
+     56
+    ],
+    "quote": "מיתיבי אור יום הכפורים"
+   },
+   "problem": "The page says nothing about later practice, and the topic ends with an open objection.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: Shmuel's view of ne'ila is refuted",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50,
+     51
+    ],
+    "quote": "תיובתא דשמואל תיובתא"
+   },
+   "problem": "The lines state a refutation, not a halachic ruling, and the topic's resolution says its last objection is unanswered and cut off on this amud, so the bottom line must be empty.",
+   "fix": "Empty string."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 256,
+  "rashiLinesChecked": 57,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Whether the Hebrew letters match a printed Vilna",
+  "Rashi's cited parallels (Ketubot 103b, Taanit 26a, Tosefta, Yerushalmi Berakhot), which are not in the packet"
+ ]
+}

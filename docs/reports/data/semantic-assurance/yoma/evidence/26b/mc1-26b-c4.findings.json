@@ -1,0 +1,284 @@
+{
+ "reviewId": "mc1-26b-c4",
+ "daf": "26b",
+ "pageReading": "Line 1-2: end of Rava's statement from 26a: that tanna follows neither R. Eliezer ben Yaakov nor R. Yehuda. 2-10 Mishnah: tamid by 9 to 12; +1 water on the festival (10); afternoon 11 with two logs; Shabbat 11 with two bowls of frankincense; Shabbat of the festival +1 water. 10-15 R. Abba (or Rami bar Hama, or R. Yochanan): water only with the morning tamid, proved from the Mishnah. 15-18 Rav Ashi's support from the pourer pelted with etrogim. 18-23 R. Shimon ben Yochai: afternoon tamid needs two logs by two priests. 24-29 objection that both verses are the morning, defended then refuted by the two different verbs. 30-32 R. Chiyya: lottery of 13 to 16; baraita of 17 follows R. Yehuda. 32-40 Mishnah: ram 11, bull 24; communal versus individual; flaying and cutting equal. 40 baraita: equal in a non-priest. 41-42 Chizkiya's source. 43 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[4].label",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].argumentFlow[6].label",
+    "sugyot[1].argumentFlow[6].text",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].misconceptions[2].correction",
+    "sugyot[1].visualizableElements[1].item",
+    "sugyot[1].quizSeeds[0].answer",
+    "sugyot[1].quizSeeds[1].question",
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three logs for the afternoon",
+   "problem": "Throughout topic 2 the number two is given as three: logs, the priests carrying them, the frankincense bowls, the priests of the baraita, the libations Rashi counts, and the two verbs (u-vier, ve-archu).",
+   "fix": "Two priests with two logs, two with two bowls of frankincense, two libations, two different verbs, one priest then two.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     8
+    ],
+    "quote": "ושנים בידם שני גזירי עצים"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "names three tannaim",
+   "problem": "The line names two tannaim, R. Eliezer ben Yaakov and R. Yehuda, and the unnamed 'that one' follows neither; it does not differ from three tannaim.",
+   "fix": "The line names two tannaim and says that one agrees with neither.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "דלא כרבי אליעזר בן יעקב ודלא כר' יהודה"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "the baraita on the number of priests begins on line 2",
+   "problem": "What begins on line 2 is the Mishnah, not a baraita. (The statement's last word, Yehuda, also stands on line 2, not line 1.)",
+   "fix": "The statement ends on line 2, where the Mishnah on the number of priests begins.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "מתני' תמיד קרב"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "Nothing on the page or in Rashi mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "ההוא דלא כרבי אליעזר בן יעקב"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The topic is an analytical attribution; no line states any halacha.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "ההוא דלא כרבי אליעזר בן יעקב"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "problem": "The page states no rule about doubt.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "אין מנסכין מים בחג אלא בתמיד של שחר"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "says an communal who wishes to offer may offer",
+   "problem": "The Mishnah says this of an individual offering; communal offerings are the ones with the fixed counts.",
+   "fix": "yet says that with an individual offering, if he wishes to offer, he offers",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     39
+    ],
+    "quote": "אבל בקרבן יחיד אם רצה להקריב מקריב"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en",
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English (exchanged lines)",
+   "quote": "And to the one pouring the water he says, raise",
+   "problem": "The English of Rashi lines 5 and 25 is exchanged.",
+   "fix": "5: one for the griddle-cakes, and one for the wine; and this follows Rabbi Eliezer. 25: And to the one pouring the water he says, raise.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "ואחד לחביתין ואחד ליין"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en",
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English (exchanged lines)",
+   "quote": "the ramp to the altar, and so here there are seventeen",
+   "problem": "The English of Rashi lines 37 and 52 is exchanged.",
+   "fix": "37: shall arrange two logs in the morning, as it is written, 'and shall burn. 52: the ramp to the altar, and so here there are seventeen, which does not.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37,
+     37
+    ],
+    "quote": "יסדר שני גזירין בבקר"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "being invalid by a non-priest",
+   "problem": "Rashi says they are valid by a non-priest.",
+   "fix": "being valid by a non-priest",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60,
+     60
+    ],
+    "quote": "להיות כשירין בזר"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiLink",
+   "paths": [
+    "rashi[36].links",
+    "rashi[37].links",
+    "rashi[38].links",
+    "rashi[39].links",
+    "rashi[40].links"
+   ],
+   "severity": "S3",
+   "rule": "S3 placement",
+   "quote": "l24",
+   "problem": "This comment's lemma words (we should do one, and we should do two) stand on line 27 in segment l26, but the lines show only under l24.",
+   "fix": "Link to l26 as well.",
+   "doubt": true
+  },
+  {
+   "id": "F12",
+   "layer": "rashiLink",
+   "paths": [
+    "rashi[18].links"
+   ],
+   "severity": "S3",
+   "rule": "S3 placement",
+   "quote": "l10",
+   "problem": "Rashi 18 opens with the last word of the comment on the Mishnah (twelve), but is not shown under l05.",
+   "fix": "Add l05 to the links.",
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "an individual may offer as he wishes",
+   "problem": "The Mishnah speaks of an individual's offering, which (Rashi) a single priest may offer alone; the wording suggests the owner may offer it.",
+   "fix": "with an individual offering, a priest who wishes may offer it alone",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 151,
+  "rashiLinesChecked": 61,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "relatedSugyot targets on other amudim",
+  "background claims about 26a beyond the context lines in the packet"
+ ]
+}

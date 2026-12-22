@@ -1,0 +1,5 @@
+Adjudication by mc1-26b-i4 is written to /tmp/adj7/26b4/rulings.json, covering all 30 findings and the one ledger defect from the clean 26b packet.
+Confirmed, all S3: c5 F11 (two Mishnah segments marked gemara), c6 F18 (Rashi 36 lacks an added link to l26), c6 F19 (Rashi 18 lacks an added link to l05).
+Rejected: the other 27, each because it describes only a planted change that the clean text does not contain.
+Ledger: yoma-026b-s01 prerequisiteKnowledge[0] is S3, since "תנא דתני חמש" follows "בצרו להו פייסות", so the wording is only less clear than it could be.
+mc1-26b-i4: CONFIRMED=3 REJECTED=27 SPILLOVER=0 LEDGER S1=0 S2=0 S3=1 NONE=0

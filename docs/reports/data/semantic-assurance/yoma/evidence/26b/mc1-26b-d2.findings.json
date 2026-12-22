@@ -1,0 +1,894 @@
+{
+ "reviewId": "mc1-26b-d2",
+ "daf": "26b",
+ "pageReading": "L1: end of 26a sentence: that tanna (five lotteries) accords with neither R. Eliezer ben Yaakov nor R. Yehuda. L2-9: Mishna tamid offered by 9,10,11,12 (water jug on Sukkot, two logs in the afternoon, two frankincense bowls on Shabbat). L10-15: Rabbi Abba/Rami bar Hama/R. Yohanan: water libation on Sukkot only with the morning tamid, proved from Shabbat clause; Rav Ashi from the pourer's raise-your-hand/etrogim. L18-29: R. Shimon ben Yohai: two logs by two priests in the afternoon from 'and they shall lay out wood'; Gemara objections and answer from the two verbs. L30-31: R. Hiyya 13-16 lotteries; baraita 17 is like R. Yehuda. L32-41: Mishna ram 11, bull 24, individual may offer alone; flaying and cutting equal; Gemara: by a non-priest; Hizkiya derives from the sons of Aaron placing fire. Ends with catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "The Gemara discusses when wine libations were offered, citing a dispute about whether water libations were used only on Sukkot.",
+   "problem": "The Gemara speaks of the water libation on Sukkot, poured only with the morning tamid; there is no wine question and no dispute (Rabbi Abba, with alternate names, states it and Rav Ashi proves it).",
+   "fix": "The Gemara teaches that on Sukkot the water libation is poured only with the morning tamid, and proves it from the mishna.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "אין מנסכין מים בחג אלא בתמיד של שחר"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "The Gemara asks when wine libations were offered",
+   "problem": "Same error: the Gemara is about water libations, and the derivation from 'and lay out wood' concerns two logs for the afternoon tamid, not the offering's existence.",
+   "fix": "The Gemara states the water libation is only in the morning tamid, and derives two logs by two priests for the afternoon tamid.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "אין מנסכין מים בחג אלא בתמיד של שחר"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong reason",
+   "quote": "libations and wood-carrying require extra hands after midday",
+   "problem": "The afternoon extras are two priests carrying two logs; the water libation is not poured in the afternoon (lines 10-14), so libations are not a reason.",
+   "fix": "The afternoon tamid has two more priests, who carry two logs.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "שטעון שני גזירי עצים בשני כהנים"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learnerQuestion"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three more priests than the morning tamid",
+   "problem": "Nine versus eleven is two more, not three.",
+   "fix": "two more priests",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "בתשעה בעשרה באחד עשר"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learnerQuestion"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong derivation",
+   "quote": "establish that an afternoon offering is required at all",
+   "problem": "The baraita asks from where the afternoon tamid requires two logs brought by two priests; the existence of the afternoon offering is not in question.",
+   "fix": "why the Torah needs the verse to establish two logs by two priests for the afternoon tamid",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "שטעון שני גזירי עצים בשני כהנים"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong derivation",
+   "quote": "R. Shimon ben Yochai locates the afternoon tamid's requirement in the doubled phrase",
+   "problem": "Rabbi Shimon ben Yohai derives the two logs for the afternoon tamid from the plural 'and they shall lay out wood' (Lev 1:7), applying 'and the priest shall burn wood in the morning' to the morning. The doubled 'morning' is not the source and the afternoon offering itself is not derived.",
+   "fix": "R. Shimon ben Yochai derives the two logs by two priests for the afternoon from 'and they shall lay out wood'.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "שנאמר וערכו"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 invented content",
+   "quote": "additional lamp-related work",
+   "problem": "The extra two priests of the afternoon carry two logs; nothing on the page mentions lamps. Also the 'extra three' is wrong (two).",
+   "fix": "The extra two priests carry two logs.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "שני גזירי עצים בשני כהנים"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong derivation",
+   "quote": "The Torah's explicit doubling is necessary precisely because the afternoon offering's existence is not derivable",
+   "problem": "The Gemara concludes that the two different verbs in the two verses (ובער / וערכו) point to two different times, morning and afternoon, for the logs; it does not derive the existence of the afternoon offering from doubling.",
+   "fix": "The two different verbs teach that one verse is about the morning and the other about the afternoon tamid, which needs two logs by two priests.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     29
+    ],
+    "quote": "שמע מינה כדקא אמרינן"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "No ruling of the Rambam appears on the page.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     23
+    ],
+    "quote": "וערכו עצים"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 invented content",
+   "quote": "clearing additional lamps",
+   "problem": "Page says two logs, not lamps.",
+   "fix": "The extra two priests in the afternoon carry two logs.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "שני גזירי עצים בשני כהנים"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 invented content",
+   "quote": "certain lamp clearings",
+   "problem": "Page says two logs, not lamps.",
+   "fix": "The extra priests carry two logs.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "שני גזירי עצים בשני כהנים"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three more than morning due to additional tasks",
+   "problem": "Eleven minus nine is two; the extras are two priests with two logs.",
+   "fix": "two more than morning, carrying two logs",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     7
+    ],
+    "quote": "באחד עשר הוא עצמו בתשעה ושנים"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "the Mishna implies that wine libations were added on festival days, confirming water libations were unique to Sukkot",
+   "problem": "Rabbi Abba says the water libation on the festival is poured only with the morning tamid, proved from the Shabbat-in-the-festival clause. Wine is not mentioned.",
+   "fix": "R. Abba: the water libation on the festival is poured only with the morning tamid, as the mishna lists the water-jug priest only on Shabbat within the festival.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "אין מנסכין מים בחג אלא בתמיד של שחר"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "R. Abba: wine libations on festivals only",
+   "problem": "Same error in the label.",
+   "fix": "R. Abba: water libation only in the morning tamid",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "אין מנסכין מים בחג אלא בתמיד של שחר"
+   }
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "R. Abba's teaching implies they were added only on festival days",
+   "problem": "R. Abba does not speak of wine libations being added on festivals.",
+   "fix": "Remove or rewrite about the water libation being only in the morning tamid.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "אין מנסכין מים בחג אלא בתמיד של שחר"
+   }
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong derivation",
+   "quote": "derives the obligation to offer the afternoon tamid from the doubled expression 'in the morning, in the morning' in Leviticus",
+   "problem": "He derives that the afternoon tamid requires two logs by two priests, from 'and they shall lay out wood'.",
+   "fix": "R. Shimon ben Yochai derives two logs by two priests for the afternoon tamid from 'and they shall lay out wood'.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     20
+    ],
+    "quote": "שטעון שני גזירי עצים בשני כהנים שנאמר וערכו"
+   }
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer and content",
+   "quote": "both references to 'morning' in the Mishnah",
+   "problem": "The objection is the Gemara's, that both verses (the baraita's two verses) might be about the morning tamid, the Merciful One saying do it and do it again. It is not about the Mishnah.",
+   "fix": "Gemara objection: perhaps both verses are about the morning tamid, to arrange the wood twice.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "ואימא אידי ואידי בתמיד של שחר"
+   }
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "The doubled 'in the morning' teaches that an afternoon service is also required.",
+   "problem": "The Gemara answers that the use of two different verbs, ובער and וערכו, shows two separate times.",
+   "fix": "The change of verb (and he shall burn / and they shall lay out) shows the verses refer to two times, morning and afternoon.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "מאי ובער וערכו שמע מינה"
+   }
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "for tasks involving the wine libation (the extra three beyond the standard eleven)",
+   "problem": "R. Hiyya says the second lottery assigned sometimes 13, 14, 15 or 16 priests (14 with the water libation, 15 on Shabbat, 16 on Shabbat in the festival). Nothing about wine or an extra three beyond eleven.",
+   "fix": "R. Chiyya: the lottery involved sometimes thirteen, fourteen, fifteen, sixteen priests.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "תני ר' חייא פייס פעמים י\"ג"
+   }
+  },
+  {
+   "id": "F20",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].argumentFlow[6].sourceRefs[0]"
+   ],
+   "severity": "S3",
+   "rule": "P2",
+   "quote": "Yoma.26b.11",
+   "problem": "R. Hiyya's statement is segment Yoma.26b.10; 26b.11 is the following question.",
+   "fix": "Yoma.26b.10",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "תני ר' חייא פייס פעמים"
+   }
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer and number",
+   "quote": "The contradictory Mishnah saying fourteen priests follows a different tanna, not R. Eliezer ben Yaakov.",
+   "problem": "The contradicting source is a baraita saying seventeen, and it follows Rabbi Yehuda; R. Hiyya's sixteen follows R. Eliezer ben Yaakov.",
+   "fix": "The baraita saying seventeen is not like R. Eliezer ben Yaakov but like R. Yehuda.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "ההיא דלא כר\"א בן יעקב אלא כרבי יהודה"
+   }
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong derivation",
+   "quote": "the repetition teaches that both morning and afternoon services are required",
+   "problem": "Wrong source and content as above.",
+   "fix": "The plural 'and they shall lay out wood' teaches two logs by two priests for the afternoon tamid.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     20
+    ],
+    "quote": "שטעון שני גזירי עצים בשני כהנים"
+   }
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong; P3",
+   "quote": "The afternoon service is biblically mandated from the doubled morning phrase.",
+   "problem": "The page does not derive the afternoon service from a doubled phrase.",
+   "fix": "Delete the second sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     20
+    ],
+    "quote": "שטעון שני גזירי עצים בשני כהנים"
+   }
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[1].item"
+   ],
+   "severity": "S2",
+   "rule": "repeats wrong derivation",
+   "quote": "Leviticus 6's 'in the morning, in the morning' as source for the afternoon tamid",
+   "problem": "The verse is applied to the morning tamid; the afternoon source is 'and they shall lay out wood'.",
+   "fix": "Leviticus 1:7 'and they shall lay out wood' as source for two logs in the afternoon tamid",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     23
+    ],
+    "quote": "ובער עליה הכהן עצים בבקר בבקר"
+   }
+  },
+  {
+   "id": "F25",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Transitional.",
+   "problem": "Narrative/transition topic must have empty finalRuling.",
+   "fix": "Leave empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "ההוא דלא כרבי אליעזר בן יעקב ודלא כר'"
+   }
+  },
+  {
+   "id": "F26",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "problem": "Nothing on the page says this.",
+   "fix": "Delete.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "ההוא דלא כרבי אליעזר בן יעקב ודלא כר'"
+   }
+  },
+  {
+   "id": "F27",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S3",
+   "rule": "wording",
+   "quote": "It would be a mistake to look for a substantive teaching in this line",
+   "problem": "The line states that that tanna accords with neither R. Eliezer ben Yaakov nor R. Yehuda; calling it contentless is loose.",
+   "fix": "Say what the line states.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "ההוא דלא כרבי אליעזר בן יעקב ודלא כר'"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F28",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S3",
+   "rule": "P16",
+   "quote": "from the previous page",
+   "problem": "Only places the text; does not state the line's own content.",
+   "fix": "State that that tanna follows neither R. Eliezer ben Yaakov nor R. Yehuda.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "ההוא דלא כרבי אליעזר בן יעקב ודלא כר'"
+   }
+  },
+  {
+   "id": "F29",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learnerQuestion"
+   ],
+   "severity": "S2",
+   "rule": "beyond the page",
+   "quote": "communal offerings have special rules for slaughter and blood-sprinkling",
+   "problem": "Slaughter and blood-sprinkling rules are not on the page.",
+   "fix": "Refer to the page: communal offerings are carried by many priests, an individual may offer alone.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "אבל בקרבן יחיד אם רצה להקריב מקריב"
+   }
+  },
+  {
+   "id": "F30",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "beyond the page",
+   "quote": "slaughter-adjacent and sprinkling-adjacent tasks",
+   "problem": "The mishna's distribution is of carrying limbs, flour and wine; slaughter and sprinkling are not mentioned.",
+   "fix": "Refer to carrying the limbs, flour and wine.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "אבל בקרבן יחיד אם רצה להקריב מקריב"
+   }
+  },
+  {
+   "id": "F31",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "beyond the page",
+   "quote": "possibly slaughter/sprinkling rules",
+   "problem": "Not on the page.",
+   "fix": "Delete.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "אבל בקרבן יחיד אם רצה להקריב מקריב"
+   }
+  },
+  {
+   "id": "F32",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "beyond the page",
+   "quote": "different rules for slaughter and sprinkling",
+   "problem": "Not on the page.",
+   "fix": "Delete.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "אבל בקרבן יחיד אם רצה להקריב מקריב"
+   }
+  },
+  {
+   "id": "F33",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.memoryAnchor"
+   ],
+   "severity": "S2",
+   "rule": "beyond the page",
+   "quote": "Slaughter and blood-sprinkling = potentially different by offering type.",
+   "problem": "Not on the page.",
+   "fix": "Delete.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "אבל בקרבן יחיד אם רצה להקריב מקריב"
+   }
+  },
+  {
+   "id": "F34",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "beyond the page",
+   "quote": "Only slaughter and blood-sprinkling differ",
+   "problem": "Not on the page; what differs on the page is the priest distribution (an individual may offer alone).",
+   "fix": "Say that the priest distribution differs while flaying and cutting are equal.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "אבל בקרבן יחיד אם רצה להקריב מקריב"
+   }
+  },
+  {
+   "id": "F35",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].visualizableElements[0].item"
+   ],
+   "severity": "S2",
+   "rule": "beyond the page",
+   "quote": "slaughter and sprinkling: potentially different",
+   "problem": "Not on the page.",
+   "fix": "Delete.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "אבל בקרבן יחיד אם רצה להקריב מקריב"
+   }
+  },
+  {
+   "id": "F36",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[2].argumentFlow[1].sourceRefs[0]"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong line",
+   "quote": "Yoma.26b.14",
+   "problem": "The step is about the ram's distribution (lines 33-34, segment 26b.13), but the ref names the segment starting at line 39 on communal versus individual.",
+   "fix": "Yoma.26b.13",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "הבשר בחמשה הקרביים"
+   }
+  },
+  {
+   "id": "F37",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].text"
+   ],
+   "severity": "S3",
+   "rule": "P4",
+   "quote": "verse-to-verse comparison",
+   "problem": "Hizkiya reasons from the verse naming the sons of Aaron only for placing fire; not an analogy between verses, and flaying only (not cutting) is mentioned.",
+   "fix": "Hizkiya infers from 'the sons of Aaron shall place fire' that fire needs priesthood but flaying and cutting do not.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     41
+    ],
+    "quote": "נתינת אש בעיא כהונה"
+   }
+  },
+  {
+   "id": "F38",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "he says: the priest who merited the incense says to the one standing beside him, 'merit with me in the fire-pan'; but from Rabbi Eliezer ben Yaakov we heard that he said there was no priest",
+   "problem": "English belongs to another line (Rashi 57); the line says 'one, as it is written: and the priest shall burn on it'.",
+   "fix": "one, as it is written: 'and the priest shall burn on it.'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "אחד דכתיב ובער עליה הכהן"
+   }
+  },
+  {
+   "id": "F39",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "priest, as it is written, 'and the priest shall kindle it.'",
+   "problem": "English belongs to Rashi 16; this line says the priest who merited the incense says to his neighbour 'merit with me in the fire-pan', and that R. Eliezer ben Yaakov said there was no priest.",
+   "fix": "he says: the priest who merited the incense says ... we heard that he said there was no priest",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57
+    ],
+    "quote": "כהן שזכה בקטורת אומר לזה"
+   }
+  },
+  {
+   "id": "F40",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "into the bowl but poured the water on his feet, since",
+   "problem": "English belongs to Rashi 31; this line is 'your hand; and it should be seen that he pours the flask into'.",
+   "fix": "your hand - so that it is seen that he pours the flask into",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "ונראה שתערה הצלוחית לתוך"
+   }
+  },
+  {
+   "id": "F41",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "your hand - so that it is visible that he pours the flask into",
+   "problem": "English belongs to Rashi 26; this line says 'the bowl and poured the water on his feet because'.",
+   "fix": "the bowl and poured the water on his feet, since",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "ושפך המים על רגליו"
+   }
+  },
+  {
+   "id": "F42",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "being invalid by a non-priest",
+   "problem": "כשירין means valid; English says invalid, reversing the ruling (cf. Gemara line 40, equal in a non-priest).",
+   "fix": "being valid when done by a non-priest",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60
+    ],
+    "quote": "כשירין בזר"
+   }
+  },
+  {
+   "id": "F43",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S2",
+   "rule": "P7",
+   "quote": "like the daily-offering's ramp-carrying count",
+   "problem": "ככבש means like the lamb of the tamid (five for the limbs); English reads כבש as ramp and adds 'carrying count'.",
+   "fix": "like the lamb of the daily offering",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "ככבש התמיד"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F44",
+   "layer": "rashiLink",
+   "paths": [
+    "rashi[36].links",
+    "rashi[37].links"
+   ],
+   "severity": "S2",
+   "rule": "wrong segment",
+   "quote": "yoma-026b-l24",
+   "problem": "Rashi's lemma 'ואימא דנעביד חד' and its explanation (one priest, then two) comment on segment l26 (the words dne'evid chad), not l24 (same may hold for 38-40).",
+   "fix": "link to yoma-026b-l26",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     27
+    ],
+    "quote": "קמ\"ל דנעביד חד ונעביד תרי"
+   },
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 61,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Layout and Vilna line placement; unpointed Vilna line breaks.",
+  "Rashi 38-40 link placement judged only by lemma in 36-37."
+ ]
+}

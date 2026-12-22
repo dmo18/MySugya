@@ -1,0 +1,322 @@
+{
+ "reviewId": "mc1-86b-c2",
+ "daf": "86b",
+ "pageReading": "L1-6 R. Yohanan: repentance overrides a Torah prohibition (Jer 3:1). L6-9 R. Yonatan: brings redemption. L9-17 Reish Lakish: deliberate sins become unwitting, objection from his saying that they become merits, answered love vs fear. L17-20 R. Shmuel bar Nahmani in R. Yonatan's name: lengthens years. L20-26 R. Yitzhak in the name (said in the West) of Rabba bar Mari: a person may or may not be appeased, and by words or not; God is appeased by words, counts it a favor, as bulls, not obligatory. L26-28 baraita R. Meir: world forgiven for one. L28-29 penitent (Rav Yehuda). L29-32 Rav's two verses: publicized or not; R. Nahman: fellow or God. L32-36 baraita R. Yosei bar Yehuda: three forgiven, not fourth; individual too. L36-40 baraita on confessing again; R. Eliezer b. Yaakov; Rav Huna. L41-44 detailing the sin: R. Yehuda b. Bava vs R. Akiva; R. Yannai. L44-49 Moses and David, parable. L49-52 hypocrites, repentance of the utterly wicked, ease of the wicked, authority. L52-53 Rav's words; Rava's words cut off; L54 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P8",
+   "quote": "Rabba reports what they say in the West in the name of R. Yitzchak bar Mari",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "משמיה דרבה בר מרי"
+   },
+   "problem": "The speaker is R. Yitzchak, who reports what they say in the West in the name of Rabba bar Mari. The two names are exchanged.",
+   "fix": "R. Yitzchak reports what they say in the West in the name of Rabba bar Mari"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P8",
+   "quote": "R. Yitzchak bar Mari's contrast",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "משמיה דרבה בר מרי"
+   },
+   "problem": "The contrast is in the name of Rabba bar Mari (reported by R. Yitzchak). There is no R. Yitzchak bar Mari on the page.",
+   "fix": "Rabba bar Mari's contrast, as R. Yitzchak reports it"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P8",
+   "quote": "Rabba: they say in the West in the name of R. Yitzchak bar Mari",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "משמיה דרבה בר מרי"
+   },
+   "problem": "The names are exchanged: R. Yitzchak says it, in the name of Rabba bar Mari.",
+   "fix": "R. Yitzchak: they say in the West in the name of Rabba bar Mari"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "there are three doubts",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "ספק מתפייס בדברים ספק אין מתפייס בדברים"
+   },
+   "problem": "The Gemara raises two doubts: whether he will be appeased, and if so whether by words.",
+   "fix": "there are two doubts"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "What three doubts",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "ספק מתפייס בדברים ספק אין מתפייס בדברים"
+   },
+   "problem": "There are two doubts, and the answer itself lists only two.",
+   "fix": "What two doubts are raised about a person who was provoked with words?"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[2].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "the Mishnah does not say 'from them'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "תניא היה ר\"מ אומר"
+   },
+   "problem": "This is a baraita of R. Meir reading a verse in Hosea, not a Mishnah.",
+   "fix": "the verse does not say 'from them'"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "מכאן ואילך אין מוחלין לו"
+   },
+   "problem": "Nothing on the page says anything about later generations or an accepted practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "וצריך לפרוט את החטא"
+   },
+   "problem": "The amud states no rule about doubts and no line on it deals with stringency in doubt.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "דברי ר' יהודה בן בבא"
+   },
+   "problem": "The page states no halachic ruling; both disputes are left open, so the bottom line must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "(Rashi: permitted relations)",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "אחת קלקלה. זנתה"
+   },
+   "problem": "Rashi says she committed adultery or harlotry and was warned for lashes, which is forbidden relations.",
+   "fix": "(Rashi: forbidden relations)"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "in the wilderness, on account of saying listen now, you rebels - he said,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "לא תעשה שבתורה. לא יוכל בעלה הראשון"
+   },
+   "problem": "The English belongs to another line (Rashi 34) and does not translate this one.",
+   "fix": "'a prohibition in the Torah' - 'her first husband may not,' etc. 'for you stumbled in your sin' -"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "'a prohibition in the Torah' - 'her first husband may not,' etc.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "במדבר על שמעו נא המורים"
+   },
+   "problem": "The English belongs to Rashi 1; this line says Moses died in the wilderness over 'listen now, you rebels'.",
+   "fix": "in the wilderness, on account of saying 'listen now, you rebels'; he said,"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term; P7",
+   "quote": "he rejects placations from him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "מקבל הימנו פיוסים"
+   },
+   "problem": "Rashi says he accepts appeasements from him, the opposite.",
+   "fix": "he accepts placations from him"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "avail him? 'as it says, when a righteous man turns from his righteousness' -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "סורחני שנאמר יען לא האמנתם בי"
+   },
+   "problem": "The English belongs to Rashi 46 and does not translate this line.",
+   "fix": "my wrongdoing, as it says, 'because you did not believe in Me.' In every place where his death is written, there"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "my wrongdoing, as it says, because you did not believe in Me.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "זכותו: שנאמר ובשוב צדיק מצדקו"
+   },
+   "problem": "The English belongs to Rashi 30 and does not translate this line.",
+   "fix": "his merit avail him? 'as it says, when a righteous man turns from his righteousness' -"
+  },
+  {
+   "id": "F16",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-086b-l17].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 verse citation",
+   "quote": "(Ezekiel 18:27)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "מרשעתו (חיו) יחיה"
+   },
+   "problem": "The words 'hayo yihyeh' quoted by the Gemara do not stand in Ezekiel 18:27; they are in the following verse, so the cited number covers only the opening words.",
+   "fix": "(Ezekiel 18:27-28)",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 190,
+  "rashiLinesChecked": 57,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "Verse wording and numbering checked from memory only; no outside text was opened.",
+  "The write-up field count is approximate."
+ ]
+}

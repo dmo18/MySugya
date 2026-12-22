@@ -1,0 +1,506 @@
+{
+ "reviewId": "mc1-87b-d2",
+ "daf": "87b",
+ "pageReading": "Lines 1-5: Rav restarts his reading for R. Chiyya, bar Kappara and R. Shimon b. Rabbi but not for R. Chanina bar Chama, who is offended and for thirteen Yom Kippur eves will not be appeased. 6-14: objections (three-request limit: Rav is different; forgoing one's honor) and answer: R. Chanina's dream of Rav on a palm, so he refused that Rav go to Bavel. 15-23: baraita on confession at nightfall, before and after the meal, at each prayer, and where it is said. 24-34: amoraim on its wording; Rava's and Rav Hamnuna Zuta's usage. 35-41: Mar Zutra and bar Hamdudei: 'aval anachnu chatanu' is the essence. 41-45: Mishnah in Ta'anit, three occasions with four blessings. 45-51: Rav and Shmuel on ne'ila; baraitot; Shmuel refuted. 51-52: Ulla bar Rav before Rava; individual says it after his prayer. 52-54: Rav: ne'ila exempts Arvit, per the view it is obligatory. 54-57: objection from a baraita with R. Chanina b. Gamliel, cut off; open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].argumentFlow[0].label",
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].argumentFlow[2].label",
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].visualizableElements[0].item",
+    "sugyot[0].quizSeeds[0].question",
+    "sugyot[0].quizSeeds[1].question",
+    "sugyot[0].quizSeeds[1].answer",
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong person (P8)",
+   "quote": "Rabbi Chiyya's Hidden Reason for Refusing Forgiveness",
+   "problem": "Chiyya and Chanina are exchanged through the topic. Rav restarted for R. Chiyya, and the one not restarted for, offended, refusing and dreaming is R. Chanina bar Chama (learnerQuestion also calls the refuser Rav's uncle R. Hiyya).",
+   "fix": "Rav restarted for Rabbi Chiyya, bar Kappara and Rabbi Shimon son of Rabbi; Rabbi Chanina bar Chama was offended, refused, and had the dream.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     5
+    ],
+    "quote": "איקפיד ר' חנינא אזל רב"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 direction reversed",
+   "quote": "The three-time limit is a floor of obligation, not a ceiling on devotion.",
+   "problem": "The Hebrew says one should not ask more than three times, so it is a ceiling; the page's answer is only that Rav is different.",
+   "fix": "Rav is different: he went beyond what is required of him.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     8
+    ],
+    "quote": "אל יבקש ממנו יותר משלש פעמים"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason, contradicts motive given",
+   "quote": "an act of care in disguise",
+   "problem": "Presents the refusal as care for Rav and says letting him stay would cost Rav and Babylonia the leadership. The page gives a dream about headship (Rashi: the refuser feared he would die), not concern for Rav or the community.",
+   "fix": "He refused so that Rav, destined to head, would go to Babylonia and two leaderships would not collide.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "בעי למעבד רשותא ולא איפייס"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "P16 content from previous amud",
+   "quote": "As Rav read before Rabbi",
+   "problem": "That Rav was reciting before Rabbi stands only at the foot of 87a; this amud does not say it.",
+   "fix": "While Rav was reciting a portion, he returned to its start each time a sage arrived.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אתא ר' חייא הדר לרישא"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 narrative topic must have empty bottom line",
+   "quote": "Rabbi Chiyya deliberately withheld forgiveness from Rav for thirteen years",
+   "problem": "The topic is narrative; no ruling is stated on these lines, yet a bottom line is filled with a story summary.",
+   "fix": "(empty)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "לגביה תליסר מעלי יומי דכפורי ולא איפייס"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Mishnah establishes the core mitzva of confession at nightfall",
+   "problem": "The source is a baraita (ת\"ר), not a Mishnah.",
+   "fix": "A baraita establishes the core mitzva of confession at nightfall.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "ת\"ר מצות וידוי ערב יוה\"כ עם חשכה"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason",
+   "quote": "to cover sins committed at each stage",
+   "problem": "The page gives reasons only for the confessions around the meal; no reason is given for repeating at each prayer (ahaMoment likewise says 'precisely because so many things could still go wrong').",
+   "fix": "Drop the reason for the repetitions at each prayer.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     21
+    ],
+    "quote": "שמא אירע דבר קלקלה בסעודה"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S3",
+   "rule": "S3 layer label loose",
+   "quote": "Gemara / Amoraim",
+   "problem": "The step opens with where the confession is said, which reads as the end of the baraita, not the Gemara or amoraim.",
+   "fix": "Baraita / Amoraim",
+   "doubt": true
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "four times a year the priests bless four times in one day",
+   "problem": "The Mishnah says three occasions a year, not four.",
+   "fix": "On three occasions a year the priests bless four times in one day.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "תנן התם בשלשה פרקים בשנה"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "an communal says the confession after his Amida",
+   "problem": "It is the individual, not the community, who says it after his prayer.",
+   "fix": "an individual says the confession after his Amida",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     52,
+     52
+    ],
+    "quote": "ויחיד אומרה אחר תפלתו"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav / Shmuel",
+   "problem": "The step is an objection the Gemara raises from a baraita (with R. Chanina ben Gamliel); neither Rav nor Shmuel speaks.",
+   "fix": "Gemara, citing a baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     54,
+     55
+    ],
+    "quote": "מיתיבי אור יום הכפורים"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong time",
+   "quote": "after Yom Kippur one prays the seven blessings of each service",
+   "problem": "The baraita's list starts with the night of Yom Kippur (Rashi on line 47: the eve) and runs through the day's services; only the final Arvit is after Yom Kippur.",
+   "fix": "on the night of Yom Kippur and at each service of the day one prays seven and confesses, and at the Arvit that follows an abridged eighteen",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     54,
+     55
+    ],
+    "quote": "אור יום הכפורים מתפלל שבע ומתודה"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[6].text"
+   ],
+   "severity": "S2",
+   "rule": "P1 says what the continuation is",
+   "quote": "the discussion continuing on 88a regarding havdala",
+   "problem": "That the continuation concerns havdala is visible only on 88a.",
+   "fix": "the sentence is cut off at the end of the amud",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     56,
+     57
+    ],
+    "quote": "מתפלל שמונה עשרה שלימות"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "everyone disagrees it is a complete Amida",
+   "problem": "Reverses the point: the baraita is taken to show that all agree ne'ila is a prayer of seven blessings.",
+   "fix": "everyone agrees it is a complete Amida",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50,
+     51
+    ],
+    "quote": "תיובתא דשמואל תיובתא"
+   }
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "A later authority's ruling is added; nothing on the page or its Rashi says this.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     52,
+     53
+    ],
+    "quote": "אמר רב תפלת נעילה פוטרת את של ערבית"
+   }
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 derived or unresolved bottom line",
+   "quote": "Ne'ila is a full seven-blessing Amida, not merely a confession, since all tannaim agree it is a complete prayer",
+   "problem": "A bottom line derived by the write-up, on a topic it calls unresolved and cut off on this amud.",
+   "fix": "(empty)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     53,
+     54
+    ],
+    "quote": "לדברי האומר חובה קאמר מיתיבי"
+   }
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].quizSeeds[0].answer"
+   ],
+   "severity": "S3",
+   "rule": "S3 loose framing of the tannaitic dispute",
+   "quote": "whether one must confess at ne'ila",
+   "problem": "R. Meir and the Rabbis differ on whether the prayer is concluded (sealed) with the confession, not on whether one confesses (Rashi on line 50).",
+   "fix": "whether one must conclude the prayer with the confession",
+   "doubt": true
+  },
+  {
+   "id": "F18",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed (P7)",
+   "quote": "he was lenient with himself",
+   "problem": "מחמיר means he was stringent with himself.",
+   "fix": "he was stringent with himself",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "מחמיר היה לעצמו"
+   }
+  },
+  {
+   "id": "F19",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English belongs to another line",
+   "quote": "conclude with 'who sanctifies Israel,' but rather 'the God'",
+   "problem": "The English is that of Rashi 33.",
+   "fix": "that Chanina bar Chama should sit at the head; and when he saw",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "חנינא בר חמא ישב בראש וכשראה"
+   }
+  },
+  {
+   "id": "F20",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English belongs to another line",
+   "quote": "that Chanina bar Chama should sit at the head; and when he saw",
+   "problem": "The English is that of Rashi 5.",
+   "fix": "conclude with 'who sanctifies Israel,' but rather 'the God'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33,
+     33
+    ],
+    "quote": "חותם מקדש ישראל אלא האל"
+   }
+  },
+  {
+   "id": "F21",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English belongs to another line",
+   "quote": "view, indeed a refutation. 'he came down before Rava' - at Ne'ila,",
+   "problem": "The English is that of Rashi 42.",
+   "fix": "even at Mincha, since these three occasions",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24,
+     24
+    ],
+    "quote": "ואפי' במנחה לפי ששלשה פרקים הללו"
+   }
+  },
+  {
+   "id": "F22",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English belongs to another line",
+   "quote": "even at Mincha, since these three occasions",
+   "problem": "The English is that of Rashi 24.",
+   "fix": "view, indeed a refutation. 'he came down before Rava' - at Ne'ila,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42,
+     42
+    ],
+    "quote": "תיובתא: נחית קמיה דרבא"
+   }
+  },
+  {
+   "id": "F23",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 wording",
+   "quote": "so that there he will become",
+   "problem": "מפני ושם is 'from before me, and there': 'from me' is dropped and 'so that' added.",
+   "fix": "and he will flee to Bavel from me, and there he will be",
+   "doubt": true
+  },
+  {
+   "id": "F24",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-087b-l54].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong time",
+   "quote": "evening after Yom Kippur",
+   "problem": "אור יום הכפורים is the night that begins Yom Kippur (as the same English renders it on line 47, and Rashi: ליל יום הכפורים); the Arvit after the fast is listed separately at the end.",
+   "fix": "During the night of Yom Kippur",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-087b-l54",
+    "quote": "אוֹר יוֹם הַכִּפּוּרִים"
+   }
+  },
+  {
+   "id": "F25",
+   "layer": "layout",
+   "paths": [
+    "segments[yoma-087b-l26].layout"
+   ],
+   "severity": "S3",
+   "rule": "layout line break",
+   "quote": "Rabbi Yehuda (line break between the two words)",
+   "problem": "The shown segment breaks a line between רבי and יהודה, but both stand on printed line 27.",
+   "fix": "Move the break.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 80,
+  "rashiLinesChecked": 57,
+  "segmentsChecked": 10
+ },
+ "notChecked": [
+  "Whether the second baraita reading in Rashi matches other editions; only the page was used."
+ ]
+}

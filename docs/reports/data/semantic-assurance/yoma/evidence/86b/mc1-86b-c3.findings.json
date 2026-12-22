@@ -1,0 +1,370 @@
+{
+ "reviewId": "mc1-86b-c3",
+ "daf": "86b",
+ "pageReading": "Lines 1-20: sayings opening 'Great is repentance'. 1-6 R. Yochanan: it overrides a Torah prohibition (Jer 3:1). 6-9 R. Yonatan: it brings the redemption near. 9-13 Reish Lakish: deliberate sins become like unwitting ones; 13-16 objection from Reish Lakish's own other saying, like merits; 16-17 answer: here from love, here from fear. 17-20 R. Shmuel bar Nachmani in the name of R. Yonatan: it lengthens a person's years.\n20-26 R. Yitzchak, from the West in the name of Rabba bar Mari: a person provoked with words may or may not be appeased, by words or not; God is appeased by words for a sin done in secret, counts it as a favor, and it is as if he offered bulls, freewill and not obligatory. 26-28 baraita, R. Meir: for one individual who repented the whole world is forgiven ('from him').\n28-29 what is a penitent: Rav Yehuda, the sin came to hand twice and he was saved; same woman, time, place. 29-31 Rav Yehuda reports Rav's contradiction, answered by publicized and not publicized; 31-32 Rav Zutra bar Toviya in the name of Rav Nachman: against a fellow, against God.\n32-34 baraita, R. Yosei bar Yehuda: forgiven three times and not the fourth, two verses; 34-36 the second verse includes the individual.\n36-38 baraita: do not confess again next Yom Kippur unless repeated; 38-40 R. Eliezer ben Yaakov: all the more praiseworthy, dog verse as Rav Huna. 41-42 R. Yehuda ben Bava: detail the sin; 42-44 R. Akiva: covered, with R. Yannai on Moses' words. 44-46 two leaders, Moses (write it) and David (do not). 46-49 parable of two women lashed. 49-50 expose hypocrites; 50-51 repentance of the utterly wicked holds back punishment; 51-52 ease of the wicked, authority; 52-53 Rav's words going out to judge; 53-54 Rava's words begin and are cut off at the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].display.hint",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].argumentFlow[1].label",
+    "sugyot[0].argumentFlow[2].label",
+    "sugyot[0].argumentFlow[3].label",
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].argumentFlow[5].text",
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].visualizableElements[0].item",
+    "sugyot[0].visualizableElements[1].item",
+    "sugyot[0].quizSeeds[0].question",
+    "sugyot[0].quizSeeds[2].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P8",
+   "quote": "Reish Lakish: it brings the redemption near",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     10
+    ],
+    "quote": "א\"ר יונתן גדולה תשובה (שמקרבת) את הגאולה"
+   },
+   "problem": "The two sages are exchanged through the whole topic. R. Yonatan says repentance brings the redemption near (lines 6-9) and is the one R. Shmuel bar Nachmani quotes on long life (lines 17-18). Reish Lakish says both that deliberate sins become like unwitting ones and like merits (lines 9-14), and the contradiction is within Reish Lakish. The summary and glossary have it right, so the screen also contradicts itself.",
+   "fix": "Exchange the names back everywhere in this topic: 'R. Yonatan: it brings the redemption near'; 'Reish Lakish: deliberate sins become like unwitting ones / like merits'; 'R. Shmuel bar Nachmani in the name of R. Yonatan'."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     13
+    ],
+    "quote": "הא עון מזיד הוא וקא קרי ליה מכשול"
+   },
+   "problem": "Neither the Gemara nor Rashi here mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "the one communal who repented",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     28
+    ],
+    "quote": "שבשביל יחיד שעשה תשובה"
+   },
+   "problem": "R. Meir speaks of one individual (yachid), the opposite of communal.",
+   "fix": "'the one individual who repented'"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     24
+    ],
+    "quote": "בא וראה שלא כמדת הקדוש ברוך הוא מדת בשר ודם"
+   },
+   "problem": "The lines are aggadic sayings about appeasement and about repentance. No halacha is stated and nothing says the halacha follows them.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "for a community but not for an communal",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "בציבור אבל ביחיד לא"
+   },
+   "problem": "The Gemara contrasts a community with an individual; the text puts communal where the Hebrew has individual.",
+   "fix": "'for a community but not for an individual'"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].argumentFlow[6].label",
+    "sugyot[4].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three women who were lashed",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "לשתי נשים שלקו בבית דין"
+   },
+   "problem": "The parable has two women, one who went wrong and one who ate unripe Sabbatical Year figs.",
+   "fix": "'two women who were lashed'"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.takeaway.text",
+    "sugyot[4].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three undecided disputes",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     42
+    ],
+    "quote": "רבי אליעזר בן יעקב אומר כ\"ש שהוא משובח"
+   },
+   "problem": "The lines hold two disputes on confession: confessing again and detailing the sin. The same fields list only two, and learning.coreTension says two.",
+   "fix": "'two undecided disputes'; 'The two disputes on confession'"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.ahaMoment",
+    "sugyot[4].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three leaders",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "שני פרנסים טובים עמדו להם לישראל משה ודוד"
+   },
+   "problem": "The Gemara names two leaders, Moses and David. Moses' words about the god of gold are likewise read in two ways (R. Yehuda ben Bava, and R. Yannai's reading for R. Akiva), and the field describes two places where Moses appears, not three.",
+   "fix": "'are read in two ways'; 'the two places where Moses appears'; 'the two leaders'"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 / S2 wrong layer credited",
+   "quote": "that the Mishnah gives the land's Sabbath produce 'to eat'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37,
+     39
+    ],
+    "quote": "ורחמנא אמר והיתה שבת הארץ לכם לאכלה"
+   },
+   "problem": "Rashi quotes the Torah (Leviticus 25), introduced by 'the Merciful One said', not a Mishnah.",
+   "fix": "'and that the Torah gives the land's Sabbath produce to eat, and not to waste'"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "as though it stands before me. 'and he must specify'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     13
+    ],
+    "quote": "חטאה שלא נתגלה עונו בחטא"
+   },
+   "problem": "This is the English of Rashi line 22. Line 13 explains whose sin is covered: his iniquity was not revealed.",
+   "fix": "of sin' [one whose sin is covered] - whose iniquity was not revealed. 'regarding a'"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "whose iniquity was not revealed. 'regarding a'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22,
+     22
+    ],
+    "quote": "כאילו הוא נגדי עומד וצריך לפרט"
+   },
+   "problem": "This is the English of Rashi line 13. Line 22 says the sin is as though it stands before me, then opens the comment on specifying.",
+   "fix": "as though it stands before me. 'and he must specify'"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "let my wrongdoing be written, so that they should not say that I too",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20,
+     20
+    ],
+    "quote": "שימחול לו וחטאתי נגדי תמיד"
+   },
+   "problem": "This is the English of Rashi line 35 (Moses). Line 20 ends the comment on asking the fellow to forgive and opens David's verse.",
+   "fix": "that he forgive him. 'and my sin is always before me' -"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "that he forgive him. 'and my sin is always before me'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35,
+     35
+    ],
+    "quote": "יכתב סורחני שלא יאמרו אף אני"
+   },
+   "problem": "This is the English of Rashi line 20. Line 35 is Moses' request that his wrongdoing be written.",
+   "fix": "let my wrongdoing be written, so that they should not say that I too"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "she had permitted relations",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32,
+     32
+    ],
+    "quote": "זנתה והתרו בה למלקות"
+   },
+   "problem": "Rashi says she committed harlotry and was warned of lashes; the relations were forbidden, not permitted.",
+   "fix": "she had forbidden relations, and they had warned her regarding lashes"
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "strayed with many companions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "ואת זנית רעים רבים"
+   },
+   "problem": "The verb means played the harlot. 'Strayed' softens the point of the comparison with the wife who has been another man's.",
+   "fix": "'you have played the harlot with many companions'"
+  },
+  {
+   "id": "F16",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-086b-l17].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "he will preserve his life",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-086b-l17",
+    "quote": "(חָיוֹ) יִחְיֶה"
+   },
+   "problem": "The Hebrew shown here says 'he shall surely live'. The bold English gives the ending of Ezekiel 18:27 instead of the words printed, which match the form in 18:28.",
+   "fix": "'he shall surely live', noting that the quoted ending differs from 18:27",
+   "doubt": true
+  },
+  {
+   "id": "F17",
+   "layer": "layout",
+   "paths": [
+    "segments[yoma-086b-l36].layout"
+   ],
+   "severity": "S3",
+   "rule": "S3 punctuation",
+   "quote": "",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-086b-l36",
+    "quote": "וְחָזַר וְהִתְוַדָּה — עֲלֵיהֶן עָלָיו הַכָּתוּב"
+   },
+   "problem": "The dash stands before 'aleihen', which belongs to 'and confessed them again'; it should stand after it.",
+   "fix": "Move the dash after aleihen."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 622,
+  "rashiLinesChecked": 57,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "Verse citations were checked from memory, since only the folder could be opened.",
+  "The printed Hebrew was not compared with any outside edition."
+ ]
+}

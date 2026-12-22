@@ -1,0 +1,242 @@
+{
+ "reviewId": "mc1-88a-c4",
+ "daf": "88a",
+ "pageReading": "L1 end of R. Chanina ben Gamliel's reason from 87b (havdala in Chonen HaDaat). L2-5 Gemara: tannaim; baraita: all immerse as usual, niddah and yoledet at night, baal keri until mincha, R. Yosei all day. L5-10 contradiction from second baraita: zav etc. and temei met immerse, baal keri all day, R. Yosei not from mincha. L10-11 answer: prayed neila or not. L12-13 if prayed, Rabbis hold timely immersion is a mitzva. L13-19 so R. Yosei holds not? baraita of Name on flesh; we hold they dispute whether timely immersion is a mitzva. L19-22 that one is R. Yosei b. R. Yehuda (enough to immerse at the end). L22-25 rubbing from the evening before. L25-28 tanna before R. Nachman: sins forgiven; arranged to be forgiven. L28-33 school of R. Yishmael worry/assurance, R. Nachman b. Yitzchak, Rav Dimi long life. L34-35 hadran.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].visualizableElements[0].item",
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three baraitot",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "ותרתי פלוגתא נינהו"
+   },
+   "problem": "The topic says three baraitot about the ba'al keri, three cases and three disputes. There are two baraitot that contradict each other, two cases (prayed or not prayed) and, per Rashi, two disputes.",
+   "fix": "two baraitot; two cases; two disputes"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     24
+    ],
+    "quote": "אלא אימא מבערב ישפשף"
+   },
+   "problem": "Nothing in the Gemara or Rashi on this amud states or derives a general rule about treating doubts stringently.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     11
+    ],
+    "quote": "קשיא הא דצלי תפלת נעילה"
+   },
+   "problem": "No ruling is stated on these lines; the Gemara only reconciles baraitot, and the topic's own resolution says it does not say which view is followed.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "one pure through a corpse",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     7
+    ],
+    "quote": "וטמא מת טובלין כדרכן"
+   },
+   "problem": "The Hebrew says impure through a corpse, not pure.",
+   "fix": "one impure through a corpse"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "and one pure through a corpse",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20,
+     20
+    ],
+    "quote": "וטמא מת טובלין כדרכן"
+   },
+   "problem": "The Hebrew says impure through a corpse.",
+   "fix": "and one impure through a corpse, immerse in their usual way on Yom Kippur;"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en",
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "that we cite in Tractate Niddah, in the Gemara of HaMapelet (29b): a woman",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8,
+     8
+    ],
+    "quote": "מן המנחה ולמעלה אין מותר"
+   },
+   "problem": "The English of Rashi 8 and Rashi 52 is exchanged: each shows the other line's translation.",
+   "fix": "rashi[8]: 'a seminal emission from Mincha onward, he is not permitted'; rashi[52]: 'that we cite in Tractate Niddah, in the Gemara of HaMapelet (29b): a woman'"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en",
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "is a mitzvah. 'he shall not wash' - so that he does not erase",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33,
+     33
+    ],
+    "quote": "קא סברי טבילה בזמנה"
+   },
+   "problem": "The English of Rashi 33 and Rashi 44 is exchanged: each shows the other line's translation.",
+   "fix": "rashi[33]: \"all day. 'the Rabbis hold that immersion at its proper time'\"; rashi[44]: \"is a mitzvah. 'he shall not wash' - so that he does not erase\""
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Dimi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "תני תנא קמיה דרב נחמן"
+   },
+   "problem": "This statement was recited by a tanna before Rav Nachman, not said by Rav Dimi.",
+   "fix": "A tanna, reciting before Rav Nachman"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[2].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "the Mishnah in Isaiah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     67,
+     67
+    ],
+    "quote": "יראה זרע יאריך ימים"
+   },
+   "problem": "Isaiah 53 is a biblical verse, not a Mishnah.",
+   "fix": "the verse in Isaiah"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S3",
+   "rule": "S3 loose attribution of layer",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "רבי יוסי אומר כל היום כולו"
+   },
+   "problem": "This step is the continuation of the baraita (its own text says so), but the speaker is labelled only Gemara.",
+   "fix": "Gemara, citing a baraita"
+  },
+  {
+   "id": "F11",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-088a-l19b].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 gloss differs from Rashi",
+   "quote": "if a menstruating woman is uncertain on which day to immerse",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52,
+     53
+    ],
+    "quote": "האשה שיצתה מלאה"
+   },
+   "problem": "Rashi's case is a woman who left pregnant and returned not pregnant, not simply a menstruating woman unsure of her day.",
+   "fix": "a woman whose status after a possible birth is uncertain",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 100,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Cross-references to other tractates (Bava Kamma 82a, Niddah 29b, Shabbat) and the Isaiah verse numbering beyond what the page shows."
+ ]
+}
