@@ -17,14 +17,8 @@ import { test, expect } from '@playwright/test';
 //   SCHEMA_FIELDS_DAF=all npx playwright test schema-fields   (all daf)
 //   SCHEMA_FIELDS_DAF=2a,45b npx playwright test schema-fields
 const MODULE_ID = process.env.SCHEMA_FIELDS_MODULE || 'yoma';
-// The module's own page range, for example 2a to 88a.
-const { first: FIRST, last: LAST } = JSON.parse(readFileSync(`modules/${MODULE_ID}/module.json`, 'utf8')).dafRange;
-
-function allDaf() {
-  const out = [];
-  for (let n = parseInt(FIRST, 10); n <= parseInt(LAST, 10); n += 1) out.push(`${n}a`, `${n}b`);
-  return out.slice(out.indexOf(FIRST), out.indexOf(LAST) + 1);
-}
+// The pages the module really has: a partial tractate can have gaps.
+const allDaf = () => JSON.parse(readFileSync(`modules/${MODULE_ID}/coverage.json`, 'utf8')).enrichedDaf;
 
 // Outside Yoma the default is every page: the other modules are small.
 const SAMPLE = MODULE_ID === 'yoma' ? ['2a', '3b', '5a', '12b', '20a', '45b', '72b', '88a'] : allDaf();
@@ -373,7 +367,7 @@ test.describe('Schema fields are shown on the rendered page', () => {
   test('a source link jumps to its Gemara line', async ({ page }) => {
     const errors = collectPageErrors(page);
     await page.setViewportSize({ width: 1280, height: 900 });
-    await page.goto(`/index.html?module=${MODULE_ID}&daf=${FIRST}&data=full`);
+    await page.goto(`/index.html?module=${MODULE_ID}&daf=${allDaf()[0]}&data=full`);
     await expect(page.locator('.sugya').first()).toBeVisible();
     await page.locator('.sugya').first().getByRole('button', { name: /argument/i }).click();
     const link = page.locator('.arg-step .src-ref-link[data-ref-line-id]').first();

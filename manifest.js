@@ -17,6 +17,7 @@ const MYSUGYA_MANIFEST = [
     dafRange: { first: "42a", last: "44b" },
     totalDaf: 6,
     partial: true,
+    runs: [["42a", "44b"]],
     dataScript: "modules/kiddushin/learning_data.js",
     dataVersion: "1.0"
   }

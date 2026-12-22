@@ -2,7 +2,7 @@
 
 MySugya is a universal React Talmud study app. Tractates are loaded as self-contained modules. Yoma is the first module. Its source and Rashi layers have extensive validation history, but its learning enrichment is under full source-first semantic recertification and must not be treated as semantically frozen until the strict semantic gate passes 492/492. The current platform version is in `VERSION`.
 
-The second module is Kiddushin, 42a to 44b only (six pages, 17 sugyot; measured certification under the same standard as Yoma from 2026-12-22, live state: `npm run measured:status:kiddushin`): see `modules/kiddushin/MODULE.md`. It is a partial tractate (`partial: true` in `manifest.js`); do not add pages without a new owner request. Its gates are `npm run validate:offline:kiddushin` and `npm run test:browser:kiddushin`. The published site is built with `npm run build:site`, which names the published modules one by one; a module missing from that script is never deployed.
+The second module is Kiddushin. It is published page by page (`partial: true` in `manifest.js`): 42a to 44b since 2026-12-22, and the owner asked for the rest of the tractate the same day ("All of kiddushin"). The printed text of all 162 pages is stored; a page is in the reader only when it has a file in `modules/kiddushin/assets/pages/`, and it gets one only in a pull request that brings it finished and `MEASURED` (task type `module-page-addition`, `scripts/check_module_pages.py`). See `modules/kiddushin/MODULE.md`; live state: `npm run measured:status:kiddushin`. Its gates are `npm run validate:offline:kiddushin` and `npm run test:browser:kiddushin`. The published site is built with `npm run build:site`, which names the published modules one by one; a module missing from that script is never deployed.
 
 Yoma scope: 173 daf, 492 sugyot. The `en_lit:` layer stores literal translation data for Yoma.
 
@@ -77,6 +77,7 @@ MySugya/
     test_measured_batch.py      Proves a measured batch is as strict as its pages landed one by one
     test_ci_workflow.py         Proves the required build check runs every gate and waits for its background suites
     content_lints.py            Regression lints for defect classes found on certified pages
+    check_module_pages.py       Scope gate of the two pull request types that grow a partial tractate page by page
     terminology_lint.py         Common-terminology check of our own text, every module (list: scripts/terminology.json)
     sefaria_en_audit.py         Candidate finder for errors in Sefaria's Gemara English (docs/sefaria-english-corrections.md)
     vilna_break_audit.py        Word-level check of printed-line breaks against the cached Vilna lines; --apply moves breaks only

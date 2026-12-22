@@ -5,7 +5,7 @@
    Source line layer: source_store.js (verbatim he/en, Vilna-aligned).
    Learning layer:    assets/learning/kiddushin/<daf>.learning.json
    ============================================ */
-// Tractate Kiddushin, partial module: 42a-44b only, all in chapter 2 (HaIsh Mekadesh)
+// Tractate Kiddushin, partial module: 42a-44b
 const DATA_VERSION = "1.0";        // module data-layer version, independent from platform VERSION
 const DATA_SCHEMA_VERSION = "1.0";   // sugya/line object shape version
 const LEARNING_DATA_VERSION = DATA_VERSION;
@@ -44,7 +44,7 @@ TRACTATE_META.enCorrections = {
   }
 };  // owner-approved, see assets/en_corrections.json
 const PERAKIM = [
-  { n: 2, name_he: "הָאִישׁ מְקַדֵּשׁ", name_en: "HaIsh Mekadesh", topic: "Betrothal and divorce through an agent, and who may accept them", start: "42a", end: "44b" },
+  { n: 2, name_he: "הָאִישׁ מְקַדֵּשׁ", name_en: "HaIsh Mekadesh", topic: "Betrothal and divorce through an agent, and who may accept them", start: "41a", end: "58b" },
 ];
 
 const DAF_INDEX = [

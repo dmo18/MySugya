@@ -15,7 +15,14 @@ Method, per daf, on the shipped learning_data.js read through Node:
   4. Words are compared letters only, without vowels and without the letters
      vav and yod (the print and the vocalized text spell them differently).
      Words with an abbreviation mark are skipped.
-  5. A single last word linked to the last Gemara line is the page-end
+     A plural ending written in the Gemara and not in Rashi's quotation is the
+     same word (Kiddushin 12a: "la havu" for "la havyan").
+  5. The print sometimes leaves out the ':' before a new comment (Kiddushin
+     20a, "mai chazit"). A printed line whose first two words stand in its own
+     linked Gemara, and not in the Gemara linked by the comment before it, opens
+     a comment of its own; the lines after it continue that one.
+     A line that closes a chapter is a comment of its own.
+  6. A single last word linked to the last Gemara line is the page-end
      catchword (standard P1, P14), not a comment, and is not checked.
 
 Result for each comment:
@@ -60,6 +67,7 @@ for (const [daf, d] of Object.entries(ctx.__o)) {
 process.stdout.write(JSON.stringify(out));
 """
 
+CHAPTER_CLOSE = " הדרנ עלכ "  # "hadran alach", as norm_text writes it
 HEADINGS = {"מתני", "גמ", "מתניתין", "גמרא"}
 NIKUD = re.compile(r"[֑-ׇ]")
 
@@ -75,7 +83,11 @@ def norm_word(w: str) -> str:
     w = NIKUD.sub("", unicodedata.normalize("NFD", w))
     w = re.sub(r"[^א-ת]", "", w)
     w = w.replace("ך", "כ").replace("ם", "מ").replace("ן", "נ").replace("ף", "פ").replace("ץ", "צ")
-    return w.replace("ו", "").replace("י", "")
+    w = w.replace("ו", "").replace("י", "")
+    # "this", masculine or feminine: the print and the vocalized text swap them
+    # (Kiddushin 8a: "bemaneh zo" quoted for "bemaneh zeh").
+    # "They", hem or hen, swap in the same way (Kiddushin 75b: "hen" quoted for "hem").
+    return {"זה": "ז", "המ": "הנ"}.get(w, w)
 
 
 def norm_text(s: str) -> str:
@@ -90,8 +102,12 @@ def comments(rashi: list) -> list:
         for w in (r["he"] or "").split():
             words.append((i, w))
     out, start = [], 0
+    # The line that closes a chapter ("hadran alach") is printed without ':' and
+    # stands alone: the next printed line opens the new chapter's comments.
+    closing = {i for i, r in enumerate(rashi) if norm_text(r["he"]).startswith(CHAPTER_CLOSE)}
     for k in range(len(words) + 1):
-        if k == len(words) or words[k][1].endswith(":"):
+        if k == len(words) or words[k][1].endswith(":") or \
+                (words[k][0] in closing and (k + 1 == len(words) or words[k + 1][0] != words[k][0])):
             seg = words[start:k + 1] if k < len(words) else words[start:k]
             if seg:
                 out.append(seg)
@@ -118,6 +134,51 @@ def comments(rashi: list) -> list:
     return res
 
 
+def quotation(rashi: list, entry: int, lemma: list) -> list:
+    """All the words Rashi quotes at the head of a comment, up to the '.' that ends the quotation."""
+    words = [w for r in rashi[entry:entry + 2] for w in (r["he"] or "").split()]
+    for k in range(len(words)):
+        out = []
+        for w in words[k:k + 10]:
+            if "'" in w or '"' in w or w.endswith(":"):
+                break
+            if norm_word(w):
+                out.append(norm_word(w))
+            if w.endswith("."):
+                if out[:len(lemma)] == lemma:
+                    return out
+                break
+    return []
+
+
+def skips_one_word(quoted: list, text: str) -> bool:
+    """True when the quoted words stand in the text in order with exactly one word left out inside them."""
+    words = text.split()
+    for k in range(len(words) - len(quoted)):
+        run = words[k:k + len(quoted) + 1]
+        if any(run[:j] + run[j + 1:] == quoted for j in range(1, len(quoted))):
+            return True
+    return False
+
+
+def is_catchword(rashi: list, entry: int, last_line_id: str) -> bool:
+    """The page-end catchword (standard P1, P14), under the last Gemara line."""
+    he = rashi[entry]["he"]
+    return entry == len(rashi) - 1 and len(he.split()) == 1 and ":" not in he and last_line_id in rashi[entry]["links"]
+
+
+def opens_unmarked_comment(entry: dict, base: set, pos: dict, text: list) -> bool:
+    """True when a printed line opens a new comment that the print did not mark with ':'."""
+    first = (entry["he"] or "").split()[:2]
+    phrase = norm_text(" ".join(first))
+    if len(first) < 2 or any(w[-1] in ".:'\"" or "'" in w or '"' in w for w in first) or len(phrase.split()) < 2:
+        return False
+    if len(phrase.replace(" ", "")) < 5:
+        return False  # too short to say where the words come from
+    own = any(phrase in text[pos[x]] for x in entry["links"] if x in pos)
+    return own and not any(phrase in text[pos[x]] for x in base if x in pos)
+
+
 def check(module: str, days: list) -> tuple[list, dict]:
     findings, stats = [], {"continuations": 0, "comments": 0, "linked": 0, "elsewhere": 0, "unmatched": 0, "nolink": 0}
     for day in days:
@@ -131,15 +192,25 @@ def check(module: str, days: list) -> tuple[list, dict]:
         # starts on (a moved continuation line was invisible to every gate).
         for e0, _, e1 in cms:
             base = set(rashi[e0]["links"])
+            declared = sorted(base)
             for e in range(e0 + 1, e1 + 1):
                 if e in starts or not base or not rashi[e]["links"]:
+                    continue
+                if is_catchword(rashi, e, lines[-1]["id"]):
+                    continue
+                if not base & set(rashi[e]["links"]) and opens_unmarked_comment(rashi[e], base, pos, text):
+                    base = set(rashi[e]["links"])
                     continue
                 stats["continuations"] += 1
                 if not base & set(rashi[e]["links"]):
                     findings.append(("continuation-link", rashi[e]["id"],
                                      f"{rashi[e]['id']} continues the comment that starts in {rashi[e0]['id']} "
-                                     f"(linked {sorted(base)}) but is linked to {rashi[e]['links']}"))
-        for n, (entry, lemma, _end) in enumerate(cms):
+                                     f"(linked {declared}) but is linked to {rashi[e]['links']}"))
+        n = -1
+        for entry, lemma, _end in cms:
+            # A chapter's closing line takes no number, so the comments after it
+            # keep the numbers under which findings are listed.
+            n += 0 if norm_text(rashi[entry]["he"]).startswith(CHAPTER_CLOSE) else 1
             if not lemma:
                 continue
             stats["comments"] += 1
@@ -151,8 +222,7 @@ def check(module: str, days: list) -> tuple[list, dict]:
             if len(phrase.replace(" ", "")) < 3:
                 stats["unmatched"] += 1
                 continue
-            if entry == len(rashi) - 1 and len(rashi[entry]["he"].split()) == 1 \
-                    and ":" not in rashi[entry]["he"] and lines[-1]["id"] in links:
+            if is_catchword(rashi, entry, lines[-1]["id"]):
                 # The page-end catchword (standard P1, P14): the next amud's first
                 # word, not a comment. It belongs under the last Gemara line, so
                 # the same word standing elsewhere on the daf is no finding
@@ -169,7 +239,23 @@ def check(module: str, days: list) -> tuple[list, dict]:
             # The Gemara often attaches a one-letter prefix to the words Rashi quotes
             # without it (42b in Kiddushin: "de'ein shaliach", quoted "ein shaliach").
             prefixed = len(lemma) > 1 and any(f" {p}{phrase[1:]}" in linked_text for p in "דהשכלבמ")
-            if phrase in linked_text or spans_edge or prefixed:
+            plural = len(lemma) > 1 and f"{phrase[:-1]}נ " in linked_text
+            # The same letters with the space elsewhere (Kiddushin 72a: "veha'amar"
+            # for "veha amar"); six letters or more, so chance does not decide.
+            joined = phrase.replace(" ", "")
+            respaced = len(joined) >= 6 and joined in linked_text.replace(" ", "")
+            # One quoted word of four letters or more under a prefix of one or two letters
+            # (Kiddushin 51b: "shebaketanot", quoted "ketanot"; "kshehukeru", quoted "shehukeru").
+            # Three letters are enough under the one letter dalet, "that" (81b: "dechazyeih", quoted "chazyeih").
+            single = len(lemma) == 1 and (
+                (len(lemma[0]) >= 4 and re.search(rf" [דהשכלבמ]{{1,2}}{lemma[0]} ", linked_text) is not None) or
+                (len(lemma[0]) == 3 and f" ד{lemma[0]} " in linked_text))
+            # Rashi leaves out one word of a quotation of four words or more (Kiddushin 51a:
+            # "shani ma'aser [behemah] de'itei beta'ut"), and no other line has the whole quotation.
+            full = quotation(rashi, entry, lemma)
+            skipped = len(full) >= 4 and skips_one_word(full, linked_text) and \
+                not any(" " + " ".join(full) + " " in t for t in text)
+            if phrase in linked_text or spans_edge or prefixed or plural or respaced or single or skipped:
                 stats["linked"] += 1
                 continue
             window = set(idx)

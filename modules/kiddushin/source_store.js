@@ -7,10 +7,10 @@
 const DATA_VERSION = "1.0";
 const DATA_SCHEMA_VERSION = "1.0";
 const PERAKIM = [
-  { n: 2, name_he: "הָאִישׁ מְקַדֵּשׁ", name_en: "HaIsh Mekadesh", topic: "Betrothal and divorce through an agent, and who may accept them", start: "42a", end: "44b" },
+  { n: 2, name_he: "הָאִישׁ מְקַדֵּשׁ", name_en: "HaIsh Mekadesh", topic: "Betrothal and divorce through an agent, and who may accept them", start: "41a", end: "58b" },
 ];
 
-// Only the daf in scope. The chapter itself runs from 41a to 50b.
+// The pages of assets/pages, nothing else.
 const DAF_INDEX = [
   { id: "42a", perek: 2, status: "rich", topic: "Agency for offerings derived from the Paschal lamb; the tribal princes and acting for minors; orphans dividing an estate" },
   { id: "42b", perek: 2, status: "rich", topic: "Protesting over location; brothers who divide are like purchasers; no agency for a transgression, and the exceptions" },

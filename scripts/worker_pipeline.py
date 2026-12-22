@@ -898,11 +898,15 @@ def _daf_sort_key(d):
 def all_daf_ids():
     """The EXACT full daf set for the currently active module, derived from
     its talmuddev source directory -- the descriptor's ground truth for
-    which daf exist. Never hardcoded, never guessed, always module-scoped
+    which daf exist. A module that is still being added page by page stores
+    the printed text of the whole tractate and lists the pages it holds in
+    assets/pages, so there that folder is the ground truth. Never hardcoded, never guessed, always module-scoped
     (YROOT is rebound per invocation by set_active_module). Used both by
     expand_range's open-ended ranges and by the corpus-wide
     legacy-concepts-purge manifest's target derivation."""
-    td = YROOT / "assets" / "talmuddev"
+    td = YROOT / "assets" / "pages"
+    if not td.is_dir():
+        td = YROOT / "assets" / "talmuddev"
     return sorted((p.name.replace(".json", "") for p in td.glob("*.json")), key=_daf_sort_key)
 
 
@@ -1911,7 +1915,8 @@ def chapter_table_scope_errors(mb, source_store):
 DAF_TOPIC_TYPE = "daf-topic-lines"
 # These types carry their own proof over the whole source store file (masked
 # comparison), so the per-daf target guard in ci-check does not apply to them.
-WHOLE_STORE_PROOF_TYPES = ("chapter-table-correction", DAF_TOPIC_TYPE)
+WHOLE_STORE_PROOF_TYPES = ("chapter-table-correction", DAF_TOPIC_TYPE,
+                           "module-page-addition", "module-source-extension")
 
 
 def mask_daf_topics(text):
@@ -1940,6 +1945,9 @@ def daf_topic_scope_errors(mb, source_store):
 
 
 ONBOARDING_TYPE = "tractate-onboarding"
+# Growing a partial tractate; scripts/check_module_pages.py proves the content.
+PAGE_ADDITION_TYPE = "module-page-addition"
+MODULE_PAGE_TYPES = (PAGE_ADDITION_TYPE, "module-source-extension")
 
 
 def module_on_base(mb, module):
@@ -2003,6 +2011,11 @@ def cmd_scope(opts):
                     "--base", base, "--module", m["module"]])
             if r.returncode != 0:
                 errors.append("check_print_correction failed:\n" + (r.stdout + r.stderr)[-2500:])
+        if m["type"] in MODULE_PAGE_TYPES:
+            r = sh([sys.executable, "scripts/check_module_pages.py", "--type", m["type"], "--base", base,
+                    "--module", m["module"], "--targets", ",".join(m["targets"])])
+            if r.returncode != 0:
+                errors.append("check_module_pages failed:\n" + (r.stdout + r.stderr)[-3000:])
         if m["type"] == "chapter-table-correction":
             errors.extend(chapter_table_scope_errors(mb, paths.get("sourceStore")))
         if m["type"] == DAF_TOPIC_TYPE:
@@ -3365,7 +3378,7 @@ def cmd_report(opts):
 # ownerApprovedKnownFindings authorization (re-review 2026-12-11: adding an
 # exception let a flipped ruling pass every gate).
 KNOWN_FINDING_FILES = ("source_exceptions.json", "structure_exceptions.json", "rashi_lemma_exceptions.json",
-                       "rashi_differences.json", "tosafot_differences.json")
+                       "rashi_differences.json", "tosafot_differences.json", "approved_page_findings.json")
 KNOWN_FINDINGS_AUTH = "ownerApprovedKnownFindings"
 
 
@@ -3404,8 +3417,50 @@ def known_findings_growth(mb, changed):
             continue
         new = sorted(head_rows - base_rows)
         if new:
-            grown[path] = new
+            # The printed text of a page may be stored before the page itself.
+            # Its recorded differences are facts the witness gate recomputes,
+            # and no reader sees the page yet.
+            if path.endswith("_differences.json"):
+                new = [r for r in new if not unpublished_page_row(mb, path.split("/")[1], json.loads(r))
+                       and not same_difference_elsewhere(json.loads(r), base_rows - head_rows)]
+            if new:
+                grown[path] = new
     return grown
+
+
+def same_difference_elsewhere(row, gone):
+    """True when a recorded difference is one the base had, the same words at
+    the same place on our page, and only `sefariaAt` moved. That field says
+    where the gap falls in Sefaria's text; it moves when the outside text of
+    the next page is stored (Kiddushin 44b once 45a was stored)."""
+    key = {k: v for k, v in row.items() if k != "sefariaAt"}
+    return any({k: v for k, v in json.loads(g).items() if k != "sefariaAt"} == key for g in gone)
+
+
+def approved_for_new_pages(mb, grown):
+    """Drop from a growth the rows the owner approved for the pages a
+    module-page-addition pull request adds. The approved list is read from
+    the merge-base, so no pull request approves its own rows."""
+    from check_module_pages import APPROVED_LIST, unapproved_growth
+    try:
+        m = json.loads(MANIFEST_DEFAULT.read_text())
+    except ValueError:
+        return grown
+    if m.get("type") != PAGE_ADDITION_TYPE:
+        return grown
+    r = sh(["git", "show", f"{mb}:verification/{m.get('module')}/{APPROVED_LIST}"])
+    return unapproved_growth(grown, m.get("module"), set(m.get("targets") or []), r.stdout if r.returncode == 0 else None)
+
+
+def unpublished_page_row(mb, module, row):
+    """True for a recorded difference on a page the module lists neither at
+    the merge-base nor now. Only a module with a page list has such pages."""
+    folder = REPO / "modules" / module / "assets" / "pages"
+    daf = str(row.get("at", "")).split(":")[0]
+    if not folder.is_dir() or not re.fullmatch(r"[0-9]+[ab]", daf) or (folder / f"{daf}.json").exists():
+        return False
+    learning = f"modules/{module}/assets/learning/{module}/{daf}.learning.json"
+    return sh(["git", "cat-file", "-e", f"{mb}:{learning}"]).returncode != 0
 
 
 STORE_HEADER = "(before the first page)"
@@ -3478,7 +3533,9 @@ def cmd_ci_check(opts):
                 auths = json.loads(MANIFEST_DEFAULT.read_text()).get("authorizations") or []
             except ValueError:
                 auths = []
-        if KNOWN_FINDINGS_AUTH not in auths:
+        if manifest_present and KNOWN_FINDINGS_AUTH not in auths:
+            grown = approved_for_new_pages(mb, grown)
+        if grown and KNOWN_FINDINGS_AUTH not in auths:
             print("CI MANIFEST CHECK FAILED:\n")
             for path, rows in grown.items():
                 print(f"  ERROR  {path}: {len(rows)} entr(ies) added or changed; a known-finding list may only shrink")
@@ -3487,8 +3544,9 @@ def cmd_ci_check(opts):
             print(f"  Fix the finding instead. Listing a new one needs the owner's {KNOWN_FINDINGS_AUTH} authorization")
             print("  on the PR's manifest (operator-issued, --authorize).")
             sys.exit(1)
-        print(f"NOTE: known-finding lists grew under {KNOWN_FINDINGS_AUTH}: "
-              + ", ".join(f"{p} +{len(r)}" for p, r in grown.items()))
+        if grown:
+            print(f"NOTE: known-finding lists grew under {KNOWN_FINDINGS_AUTH}: "
+                  + ", ".join(f"{p} +{len(r)}" for p, r in grown.items()))
 
     if not content_changed and not workflow_changed and not guarded_changed:
         print("OK: no module content, code, witness or workflow changes; manifest not required.")
@@ -3526,7 +3584,7 @@ def cmd_ci_check(opts):
             if off and m["type"] != "docs-tooling" and m["type"] not in WHOLE_STORE_PROOF_TYPES:
                 print(f"CI MANIFEST CHECK FAILED: {p} changes daf {off} outside the manifest targets {m.get('targets')}.")
                 sys.exit(1)
-    if workflow_changed and m["type"] not in ("docs-tooling", ONBOARDING_TYPE):
+    if workflow_changed and m["type"] not in ("docs-tooling", ONBOARDING_TYPE, "module-source-extension"):
         print(f"CI MANIFEST CHECK FAILED: workflow files changed but manifest type is {m['type']!r}, not docs-tooling.")
         sys.exit(1)
     # Registry/inventory consistency is part of every manifest-bearing PR.

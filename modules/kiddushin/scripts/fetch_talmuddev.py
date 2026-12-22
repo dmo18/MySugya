@@ -25,6 +25,9 @@ import time
 import urllib.request
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from pages import TRACTATE as TRACTATE_PAGES  # noqa: E402
+
 TRACTATE = "Kiddushin"
 BASE_URL = "https://www.talmud.dev/api/daf"
 OUT_DIR = Path("assets/talmuddev")
@@ -41,7 +44,8 @@ def strip_html(s: str) -> str:
 def split_lines(raw: str) -> list[str]:
     lines = []
     for ln in raw.split("\r\n"):
-        ln = strip_html(ln).strip()
+        # 9b's first Rashi line comes with a tag that lost its opening bracket.
+        ln = re.sub(r'^\w+ class="[^"]*">', "", strip_html(ln).strip())
         if ln:
             lines.append(ln)
     return lines
@@ -60,12 +64,12 @@ def fetch_daf(daf_id: str) -> dict:
 def main():
     ap = argparse.ArgumentParser(description="Fetch talmud.dev Vilna-layout text")
     ap.add_argument("dafs", nargs="*", help="Daf IDs (e.g. 2a 2b 3a)")
-    ap.add_argument("--all", action="store_true", help="Fetch all Kiddushin daf (42a-44b)")
+    ap.add_argument("--all", action="store_true", help="Fetch the whole tractate")
     ap.add_argument("--skip-existing", action="store_true", help="Skip daf with existing JSON")
     args = ap.parse_args()
 
     if args.all:
-        dafs = ["42a", "42b", "43a", "43b", "44a", "44b"]
+        dafs = list(TRACTATE_PAGES)
     elif args.dafs:
         dafs = args.dafs
     else:

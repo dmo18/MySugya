@@ -37,7 +37,8 @@ HEADERS    = {
     "Accept":     "application/json",
 }
 
-ALL_DAF = ["42a", "42b", "43a", "43b", "44a", "44b"]
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from pages import TRACTATE as ALL_DAF  # noqa: E402
 
 
 def daf_index(daf_id: str) -> int:
@@ -74,20 +75,13 @@ def fetch_daf(daf_id: str) -> list[dict]:
 
     raw_lines = data.get("text", [])
     versionTitle = data.get("versionTitle", "")
-    sectionRef  = data.get("sectionRef", ref)
 
-    results = []
-    for i, raw in enumerate(raw_lines):
-        text = raw if isinstance(raw, str) else ""
-        en_lit = extract_literal(text)
-        sefaria_ref = f"{TRACTATE}.{daf_id}.{i + 1}"
-        results.append({
-            "sefaria_ref": sefaria_ref,
-            "en_lit":      en_lit,
-            "source":      versionTitle,
-        })
+    return lines_of(daf_id, raw_lines, versionTitle)
 
-    return results
+
+def lines_of(daf_id: str, raw_lines: list, version_title: str) -> list[dict]:
+    return [{"sefaria_ref": f"{TRACTATE}.{daf_id}.{i}", "en_lit": extract_literal(t if isinstance(t, str) else ""),
+             "source": version_title} for i, t in enumerate(raw_lines, 1)]
 
 
 def load_progress() -> dict:
@@ -160,6 +154,8 @@ def main():
     parser.add_argument("--all", action="store_true", help="Fetch every daf in the module's scope")
     parser.add_argument("--range", nargs=2, metavar=("START", "END"), help="Daf range inclusive")
     parser.add_argument("--skip-existing", action="store_true", help="Skip daf that already have output files")
+    parser.add_argument("--from-snapshots", action="store_true",
+                        help="build the files from the stored Sefaria witness instead of the network")
     parser.add_argument("--status", action="store_true", help="Print progress summary and exit")
     args = parser.parse_args()
 
@@ -174,6 +170,15 @@ def main():
         print(f"Progress: {done}/{total} complete, {fail} failed, {pend} pending")
         if prog.get("failed"):
             print("Failed:", " ".join(prog["failed"]))
+        return
+
+    if args.from_snapshots:
+        snaps = Path("../../verification/kiddushin/sefaria")
+        for daf_id in args.daf or ALL_DAF:
+            doc = json.loads((snaps / f"{daf_id}.json").read_text(encoding="utf-8"))
+            lines = lines_of(daf_id, doc["en"], doc["enVersionTitle"])
+            (OUT_DIR / f"{daf_id}.json").write_text(json.dumps({"daf": daf_id, "lines": lines}, indent=2, ensure_ascii=False))
+        save_progress({"completed": sorted((p.stem for p in OUT_DIR.glob("*[ab].json")), key=daf_index), "failed": [], "pending": []})
         return
 
     if args.all:

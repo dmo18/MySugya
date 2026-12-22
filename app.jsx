@@ -119,7 +119,7 @@ async function loadPickerIndex(mod) {
       sugyot: Object.fromEntries(Object.entries(DAF_CONTENT).map(([daf, c]) => [daf, (c.sugyot || []).map(s => [s.id, (s.display && s.display.title) || ""])])),
     };
   }
-  return { dafIndex: genAmudim(mod.dafRange.first, mod.dafRange.last).map(id => ({ id, perek: 1, topic: "" })), perakim: [], sugyot: {} };
+  return { dafIndex: modulePages(mod).map(id => ({ id, perek: 1, topic: "" })), perakim: [], sugyot: {} };
 }
 
 function DafPicker(props) {
@@ -3275,6 +3275,27 @@ function deriveFeatured(g) {
   return { dafId, daf, heroSugya, flowSugya, meta: g.meta, sugyaCount, rashiCount, enrichedCount: g.enrichedCount || enriched.length };
 }
 
+// The unbroken stretches of pages a module has, [[first, last], ...]. A partial
+// module lists them as `runs` in manifest.js (written by its build), because the
+// pages between its first and last may not be there yet.
+function moduleRuns(mod) {
+  return Array.isArray(mod.runs) && mod.runs.length ? mod.runs : [[mod.dafRange.first, mod.dafRange.last]];
+}
+function joinWords(items) {
+  return items.length < 2 ? items.join("") : items.slice(0, -1).join(", ") + " and " + items[items.length - 1];
+}
+function modulePages(mod) {
+  return moduleRuns(mod).reduce((all, [first, last]) => all.concat(genAmudim(first, last)), []);
+}
+// "Kiddushin 2a to 11b and 42a to 44b"
+function partialModulesText() {
+  return joinWords(MYSUGYA_MANIFEST.filter(mod => mod.partial).map(mod =>
+    mod.title + " " + joinWords(moduleRuns(mod).map(([first, last]) => first === last ? first : first + " to " + last))));
+}
+function wholeModulesText() {
+  return joinWords(MYSUGYA_MANIFEST.filter(mod => !mod.partial).map(mod => mod.title));
+}
+
 // ----- Daf of the Day -----------------------------------------------------
 function DafOfDay({ featured }) {
   if (!featured) {
@@ -3322,7 +3343,7 @@ const SHAS = [
   { seder: "Taharot",  he: "טָהֳרוֹת",  masechtot: [["Niddah","niddah"]] },
 ];
 function dafSpan(mod) {
-  return mod.dafRange.first + "-" + mod.dafRange.last;
+  return moduleRuns(mod).map(([first, last]) => first === last ? first : first + "-" + last).join(", ");
 }
 function ShasMap() {
   const liveById = useMemo(() => {
@@ -3330,7 +3351,7 @@ function ShasMap() {
     MYSUGYA_MANIFEST.forEach(mod => { m[mod.id] = mod; });
     return m;
   }, []);
-  // A module marked `partial` in manifest.js holds only its dafRange, so it is
+  // A module marked `partial` in manifest.js holds only its listed pages, so it is
   // counted apart from the masechtot that are here in full.
   const partialCount = MYSUGYA_MANIFEST.filter(mod => mod.partial).length;
   const liveCount = MYSUGYA_MANIFEST.length - partialCount;
@@ -3417,9 +3438,10 @@ function HelpOverlay({ open, onClose }) {
         </div>
         <span className="help-beta-pill">Open beta · work in progress</span>
         <p className="help-lead">
-          A free Talmud study companion, in active development. All of Yoma is live,
-          its learning notes are being re-checked against the Hebrew source, and
-          Kiddushin 42a to 44b is here too. More is being added over time.
+          A free Talmud study companion, in active development. All of {wholeModulesText()} is
+          live, its learning notes are being re-checked against the Hebrew source
+          {partialModulesText() ? ", and " + partialModulesText() + " is here too. " : ". "}
+          More is being added over time.
         </p>
         <ul className="help-list">
           <li><strong>Pick a masechta</strong> from the home page, or press <kbd>/</kbd> to find any daf, topic or word.</li>
@@ -3483,7 +3505,7 @@ function TractateCard({ mod }) {
         <span className="tc-title-en">{mod.title}</span>
         <span className="tc-title-he" lang="he" translate="no" dir="rtl">{mod.title_he}</span>
       </span>
-      <span className="tc-range">{dafSpan(mod).replace("-", " to ")}{mod.partial ? " · In part" : ""}</span>
+      <span className="tc-range">{dafSpan(mod).replaceAll("-", " to ")}{mod.partial ? " · In part" : ""}</span>
       <span className="tc-bar" aria-hidden="true"><span style={{ width: (total ? Math.min(100, done / total * 100) : 0) + "%" }}/></span>
       <span className="tc-done">{done ? done + " of " + total + " amudim done" : total + " amudim"}</span>
     </a>
@@ -3539,8 +3561,8 @@ function LandingPage() {
   const betaNote = (
       <p className="landing-beta-note">
         <span className="lbn-pill">Beta</span>
-        All of Yoma is live. Its learning notes are being re-checked against the
-        Hebrew source, page by page. Kiddushin 42a to 44b is here too, and more is
+        All of {wholeModulesText()} is live. Its learning notes are being re-checked against the
+        Hebrew source, page by page. {partialModulesText() ? partialModulesText() + " is here too, and more" : "More"} is
         on the way. A section that is not yet checked says so. This is an early,
         evolving release.
         <button type="button" className="lbn-link" onClick={() => setHelpOpen(true)}>

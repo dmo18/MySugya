@@ -1,6 +1,6 @@
 {
- "type": "docs-tooling",
- "module": "yoma",
+ "type": "module-source-extension",
+ "module": "kiddushin",
  "targets": [],
  "workerRole": "bounded-implementation-worker",
  "paused": false,
@@ -15,10 +15,6 @@
   "docs/*",
   "scripts/*",
   "shared/*",
-  "modules/*/module.json",
-  "modules/<module>/scripts/*.py",
-  "modules/<module>/scripts/allowlists/*",
-  "modules/<module>/MODULE.md",
   ".github/workflows/*",
   "githooks/*",
   "package.json",
@@ -38,18 +34,28 @@
   "index.html",
   "styles.css",
   "manifest.js",
-  "modules/<module>/scripts/*"
+  "modules/<module>/assets/talmuddev/*",
+  "modules/<module>/assets/tosafot/*",
+  "modules/<module>/assets/daftexts/*",
+  "modules/<module>/assets/literal_en/*",
+  "modules/<module>/assets/pages/*",
+  "modules/<module>/assets/print_placements.json",
+  "modules/<module>/scripts/*",
+  "modules/<module>/module.json",
+  "modules/<module>/MODULE.md",
+  "modules/<module>/source_store.js",
+  "modules/<module>/learning_data.js",
+  "modules/<module>/coverage.json"
  ],
  "allowedJsonPaths": [],
  "forbiddenFiles": [
-  "modules/yoma/assets/learning/*",
-  "modules/yoma/assets/talmuddev/*",
-  "modules/yoma/assets/daftexts/*",
-  "modules/yoma/source_store.js"
+  "modules/<module>/assets/learning/*",
+  "modules/<any other module>/*"
  ],
  "allowlistPolicy": "restructure-with-env",
  "structurePolicy": "not-applicable",
  "requiredValidators": [
+  "validate:offline:<module>",
   "validate:offline:yoma"
  ],
  "generationCommands": [],
@@ -61,12 +67,13 @@
  ],
  "escalationTriggers": [
   "any existing gate would be weakened",
-  "workflow permission changes would be needed"
+  "a source line cannot be placed on its printed line",
+  "a known-finding exception would be needed"
  ],
  "allowlistDrain": null,
  "scaffoldDebt": null,
  "repetitionDrain": null,
  "auditRecordIds": [],
  "migrationKinds": [],
- "purpose": "Reader: one daf at a time, one search, side by side, dark theme, and a home page for returning learners"
+ "purpose": "Kiddushin 2a to 82b: printed text, outside witnesses and shared tooling for all pages; the reader still shows 42a to 44b"
 }

@@ -2291,12 +2291,17 @@ def history_problems(module: str, base: str) -> List[str]:
     root = assurance_dir(module).relative_to(REPO).as_posix()
     try:
         base_files = [x for x in _git("ls-tree", "-r", "--name-only", base, "--", root).splitlines() if x]
+        # An evidence file equal to the base's has nothing to compare; reading
+        # each of several thousand from git took minutes.
+        differs = set(_git("diff", "--name-only", "--no-renames", base, "--", root).splitlines())
     except subprocess.CalledProcessError as e:
         return [f"cannot read {base}: {e.stderr.strip()}"]
     for bf in base_files:
         hp = REPO / bf
         if not hp.exists():
             probs.append(f"{bf}: deleted (measured history only grows; withdraw a record instead)")
+            continue
+        if "/evidence/" in bf and bf not in differs:
             continue
         name = Path(bf).name
         old_text = "" if bf.endswith(".gz") else _git("show", f"{base}:{bf}")

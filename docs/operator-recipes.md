@@ -37,6 +37,8 @@ which also lists the defects that are still open.
 | Printed line break (raw Vilna layout) | `gemara-layout-repair`. It changes the source fingerprint, so the same PR must carry fresh certificates for the affected sugyot. Only for a fix that keeps the line count and every lineRange. | One PR per daf |
 | Chapter table (chapter names, chapter of each daf) | `chapter-table-correction`. The scope check proves nothing but the PERAKIM block and `perek:` numbers changed in the source store. Name the outside witnesses in the PR. | One PR |
 | Daf topic line (`topic:` in `DAF_INDEX`, shown in the page list, in search and on the continue card) | `daf-topic-lines`, no `--range`. Write and check the line as `docs/daf-topic-lines.md` says, then `python3 scripts/validate_daf_topics.py --module <m> --record <check.json> --check <name>`. The scope check proves that only topic lines changed and that each one is the line a blind checker rated OK. No fingerprint or certificate moves. | Whole tractate in one PR |
+| A finished new page in a partial tractate (`partial: true`) | `module-page-addition`: see "Adding pages to a partial tractate" below. | Many pages in one PR |
+| Printed text, outside witnesses or shared tooling for pages the reader does not list yet | `module-source-extension`. The check proves the reader shows the same pages with the same values. | One PR |
 | Rashi helper English | `rashi-translation-review`. Also update `docs/reports/data/rashi-translation-quality-inventory.json` by hand for the changed lines (do not rerun its generator). | One PR per amud |
 | Split, merge or remove a topic (sugya) on one daf | Semantic repair PR for that daf. Record the first pass (`REPAIR_REQUIRED`) on the page as found. Then regroup the same segments under the new topic headers in `source_store.js` (no segment may change, move or be renumbered), edit the learning file to the new topic set (`sugyaNumber` 1..n, ranges in order and inside the page, new ids follow `<daf prefix>-sNN`), run `npm run build:yoma`, and only then write the manifest: `make_semantic_repair_manifest.py --all-sugyot --structure-change --add-sugya ID --remove-sugya ID --authorize sugyaStructureChange --reason "<why, from the source>"`. Retire each removed id's record with `semantic_review_state.py retire --sugya ID`. A new topic gets `first --verdict VERIFIED` on its new text, then the normal second pass and final audit; every topic on the daf must end CERTIFIED in the same PR. When merging, keep the id that other pages or `ruling_holds.json` point to; a removed id that is still referenced anywhere under `modules/<module>/assets/` fails the scope check. No owner approval per page is required (decision recorded in the PR that added this path, 2026-12-10): the check proves the text is unchanged and the reason is printed in CI. | Full certification of that page |
 | A line fix that changes the line count; a Sefaria line that already has a correction and then changes upstream | No legal path yet. Stop and flag it. Do not improvise. | Open defect |
@@ -222,6 +224,28 @@ A page removes only its own daf's known findings. A copied
 where several pages were repaired, so `measured_pr.py` keeps main's list and
 takes from the copy only the removals about the page's own daf (20a carried
 20b's lineRange entry on 2026-12-18).
+
+## Adding pages to a partial tractate (Kiddushin, 2026-12-22)
+
+A new page has nothing live to protect, so it lands whole in one pull request: page file, write-up,
+Rashi English and links, corrections to Sefaria's English, topic line, certificates and record.
+
+- Work folder: the files of any measured page, with `plan.json` naming the reviews of the last
+  version as `firstPass` and `secondPass`, on two different models. Add `page.json` (the page's
+  file from `assets/pages/`) and `rows.json`:
+  `{"dafTopic": {...}, "enCorrections": [...], "approvedFindings": [...]}`. New reports of the page
+  go under `files/docs/reports/`.
+- `measured_pr.py batch` builds it. One batch holds only new pages or only existing ones.
+- **A page may name only topics that are in the reader or in the same batch** (`relatedSugyot`,
+  `requiresUnderstanding`). A name that does not resolve fails the enrichment contract gate, so
+  drop it, or land the two pages together. A link to a later page is added when that page is measured
+  for another reason.
+- A Rashi link the opening-words gate wrongly doubts needs the owner's approval, as every new known
+  finding does. The approved rows go into `verification/<module>/approved_page_findings.json` in an
+  earlier docs-tooling pull request; `rows.json` then repeats the exact row. A pull request
+  cannot approve its own rows.
+- The packet of a page shows lines of its neighbours. A change to stored printed text therefore makes
+  the records of the pages beside it stale.
 
 ## Lessons from measuring 31a to 40b (2026-12-22)
 

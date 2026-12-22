@@ -13,7 +13,9 @@ function applyPrintedLineKinds(content, running, apply = true) {
     for (const line of (sugya.lines || [])) {
       if (!line) continue;
       const opening = String(line.he || "").replace(/<[^>]+>/g, "").replace(/[\u0591-\u05C7]/g, "").trim();
-      if (/^מתני[׳'’]/.test(opening)) running = "mishna";
+      // A chapter opens its Mishnah in large type with no heading; the English says so.
+      const english = String(line.en || "").replace(/<[^>]+>/g, "").trim();
+      if (/^מתני[׳'’]/.test(opening) || /^MISHNA:/.test(english)) running = "mishna";
       else if (/^גמ[׳'’]/.test(opening)) running = "gemara";
       if (apply && running && (line.kind === "mishna" || line.kind === "gemara")) line.kind = running;
     }

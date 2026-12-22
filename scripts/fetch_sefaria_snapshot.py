@@ -24,8 +24,8 @@ import urllib.request
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
-# module: (Sefaria title, first daf number, last amud in the module's scope)
-TRACTATE = {"yoma": ("Yoma", 2, "88a"), "kiddushin": ("Kiddushin", 42, "44b")}
+# module: (Sefaria title, first daf number, last amud of the tractate)
+TRACTATE = {"yoma": ("Yoma", 2, "88a"), "kiddushin": ("Kiddushin", 2, "82b")}
 
 
 def daf_list(module: str) -> list[str]:
@@ -39,6 +39,17 @@ def daf_list(module: str) -> list[str]:
             if d == last:
                 return out
         n += 1
+
+
+def published_list(module: str) -> list[str]:
+    """The pages the module carries now. A module whose pages arrive in groups
+    lists them one file each in assets/pages/; the others carry them all."""
+    pages = REPO / "modules" / module / "assets" / "pages"
+    full = daf_list(module)
+    if not pages.is_dir():
+        return full
+    have = {p.stem for p in pages.glob("*.json")}
+    return [d for d in full if d in have] + sorted(have - set(full))
 
 
 def fetch(title: str, daf: str) -> dict:
