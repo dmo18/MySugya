@@ -3679,6 +3679,11 @@ function LandingPage() {
             <a className="lcta lcta-primary" href={startUrl}>
               Begin with {startName} <span aria-hidden="true">→</span>
             </a>
+            {MYSUGYA_MANIFEST.slice(1).map(mod => (
+              <a className="lcta lcta-outline" key={mod.id} href={"?module=" + mod.id}>
+                {mod.partial ? mod.title + " " + dafSpan(mod) : mod.title} <span aria-hidden="true">→</span>
+              </a>
+            ))}
             <a className="lcta lcta-ghost" href="#how">See how it works <span aria-hidden="true">→</span></a>
           </div>
           <button type="button" className="cmd-trigger" onClick={() => setCmdOpen(true)}>
@@ -3756,7 +3761,7 @@ function LandingPage() {
                 <span className="tc-seder-badge">The whole Shas</span>
               </div>
               <div className="tc-body tc-more-body">
-                <span className="tc-more-num">{shasTotal - liveCount}</span>
+                <span className="tc-more-num">{shasTotal - MYSUGYA_MANIFEST.length}</span>
                 <span className="tc-more-label">more masechtot in preparation</span>
               </div>
               <div className="tc-footer">

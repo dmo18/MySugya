@@ -61,7 +61,19 @@ test('the pages before 42a and after 44b are not offered', async ({ page }) => {
 
 test('the home page says that Kiddushin is here in part', async ({ page }) => {
   await page.goto('/index.html');
+  const button = page.locator('.landing-cta-row a[href="?module=kiddushin"]');
+  await expect(button).toContainText('Kiddushin 42a-44b');
+  await expect(button).toBeInViewport();
   const cell = page.locator('.shas-cell-live[href="?module=kiddushin"]');
   await expect(cell).toContainText('42a-44b');
   await expect(page.locator('.tractate-card[href="?module=kiddushin"]')).toContainText('In part');
+});
+
+test('the Kiddushin button at the top of the home page opens 42a, on a phone too', async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto('/index.html');
+  const button = page.locator('.landing-cta-row a[href="?module=kiddushin"]');
+  await expect(button).toBeInViewport();
+  await button.click();
+  await expect(page.locator('.sugya')).toHaveCount(PAGES['42a']);
 });
