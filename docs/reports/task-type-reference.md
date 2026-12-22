@@ -61,6 +61,24 @@ Correct the chapter (perek) table of a module: the PERAKIM block (chapter names,
   - any learning JSON, certificate, or source file would need to change
   - any file outside the allowed set would need to change
 
+## daf-topic-lines
+
+Correct the one-line topic of study pages in DAF_INDEX (modules/<module>/source_store.js), the line the app shows in the page list, in search and on the continue card, plus the regenerated learning_data.js and the record of the check in verification/<module>/daf_topics.json. Project-authored navigation text, not Gemara text; it is in no semantic or source fingerprint, so no certificate moves. The scope check proves that nothing else in source_store.js changed (with every topic line masked the file must be byte-identical to the base) and runs scripts/validate_daf_topics.py, which requires every line to equal the one a blind checker rated OK against the printed Hebrew. May cover the whole tractate in one PR.
+
+- worker role: bounded-implementation-worker
+- escalation role: project-lead
+- review policy: none
+- lifecycle: pr  (one VERSION patch bump, one PR)
+- mechanical tier: no
+- max batch: n/a
+- allowed files: modules/<module>/source_store.js, modules/<module>/learning_data.js, modules/<module>/coverage.json, VERSION, docs/rashi-audit-backlog.md, package.json, package-lock.json, .worker-manifest.json, verification/<module>/daf_topics.json, docs/reports/daf-topic-lines-*.md, docs/reports/data/daf-topic-lines-*/*
+- allowlist policy: forbidden; structure policy: forbidden
+- required validators: validate:daf-topics, validate:offline:yoma
+- stop conditions:
+  - a checker rates a line WRONG or MINOR and the correction was not checked again by a different blind checker
+  - any character other than a daf topic line would need to change in source_store.js
+  - any file outside the allowed set would need to change
+
 ## deployment-verify
 
 Verify main deploy workflows and live site after a merge. Read-only: no file changes permitted at all.

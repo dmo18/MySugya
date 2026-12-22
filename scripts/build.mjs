@@ -183,6 +183,8 @@ if (searchRootAbs) {
 }
 await mkdir(join(dist, 'shared'), { recursive: true });
 await cp(join(root, 'shared/rashi_association.js'), join(dist, 'shared/rashi_association.js'));
+// Field descriptions for the raw data view (?view=data), fetched only there.
+await cp(join(root, 'shared/schema_map.js'), join(dist, 'shared/schema_map.js'));
 if (selected.length) {
   for (const { key, physicalDir } of selected) {
     await cp(physicalDir, join(dist, 'modules', key), { recursive: true });
@@ -278,6 +280,7 @@ html = html
   .replace(/\n\s*<script src="https:\/\/unpkg\.com\/@babel[^\n]+<\/script>/g, '')
   .replace(/shared\/rashi_association\.js(?:\?v=[^"]*)?/g, `shared/rashi_association.js?v=${version}`)
   .replace(/\n\s*<script type="text\/babel" src="tweaks-panel\.jsx(?:\?v=[^"]+)?"><\/script>/g, '')
+  .replace(/\n\s*<script type="text\/babel" src="shared\/raw_data_view\.jsx(?:\?v=[^"]+)?"><\/script>/g, '')
   .replace(/\n\s*<script type="text\/babel" src="app\.jsx(?:\?v=[^"]+)?"><\/script>/g, `\n  <script src="${bundleName}"></script>`);
 
 await writeFile(join(dist, 'index.html'), html);

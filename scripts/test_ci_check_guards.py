@@ -110,6 +110,19 @@ check(not any(wp.file_allowed(p, onboarding, [], "newmod") for p in
                "modules/yoma/assets/learning/yoma/2a.learning.json", "modules/yoma/scripts/validate_rashi.py")),
       "tractate-onboarding may not touch another module")
 
+row = '  { id: "%s",  perek: 1, status: "rich", topic: "%s" },\n'
+store = ('const PERAKIM = [\n  { n: 1, topic: "The week before", start: "2a", end: "2b" },\n];\nconst DAF_INDEX = [\n'
+         + row % ("2a", "old line") + row % ("2b", "other line") + '];\n// YOMA 2a\n  he: "\u05d0", topic: "x"\n')
+topic_ok = wp.mask_daf_topics(store)
+check(wp.mask_daf_topics(store.replace("old line", 'a \\"new\\" line')) == topic_ok,
+      "daf-topic-lines: a topic line may change")
+for name, old, new in (("the chapter table", "The week before", "Another week"), ("a page id", 'id: "2b"', 'id: "3b"'),
+                       ("a chapter number", 'id: "2a",  perek: 1', 'id: "2a",  perek: 2'),
+                       ("Gemara text", "\u05d0", "\u05d1"), ("a topic field outside DAF_INDEX", 'topic: "x"', 'topic: "y"'),
+                       ("a removed page", row % ("2b", "other line"), "")):
+    check(old in store and wp.mask_daf_topics(store.replace(old, new)) != topic_ok,
+          f"daf-topic-lines: {name} may not change")
+
 gen = [sys.executable, str(Path(__file__).resolve().parent / "worker_pipeline.py"), "manifest",
        "--type", "docs-tooling", "--module", "yoma"]
 plain = subprocess.run(gen, capture_output=True, text=True)

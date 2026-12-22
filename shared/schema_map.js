@@ -8,8 +8,8 @@
    search, semantic navigation, learning paths, audio, future API, and
    future masechtot.
 
-   This file is a plain script - no import/export - and is NOT loaded by the
-   browser. It is the human and agent reference for what belongs in the
+   This file is a plain script - no import/export. The reader app never loads
+   it; only the raw data view (?view=data) does, for field descriptions. It is the human and agent reference for what belongs in the
    schema and what does not. Validation is enforced by scripts/validate_*.py.
 
    FIELD STATUS MARKERS

@@ -47,7 +47,7 @@ from semantic_certification import (
     daf_sort_key,
     enumerate_semantic_paths,
     corpus_status,
-    load_corpus,
+    learning_dir,
     load_registry,
     raw_dir,
 )
@@ -742,8 +742,13 @@ def wilson_lower(k: int, n: int, z: float = 1.645) -> float:
 # ------------------------------------------------------------------- ledger
 
 def _topic_rows(module: str, daf: str):
-    corpus = load_corpus(module)
-    rows = [(sid, doc, sugya) for sid, (d, doc, sugya) in corpus.items() if d == daf]
+    # Only this page's file: reading the whole tractate here made every check of
+    # many pages slower with each page. Ids are checked across the tractate by
+    # load_corpus, which corpus_status runs once per command.
+    if not (learning_dir(module) / f"{daf}.learning.json").exists():
+        return []
+    doc = learning_doc(module, daf)
+    rows = [(sugya["id"], doc, sugya) for sugya in doc.get("sugyot", [])]
     rows.sort(key=lambda x: x[2].get("sugyaNumber", 0))
     return rows
 
@@ -2452,7 +2457,7 @@ def main() -> int:
         measured = set()
         for path in (sorted(d.glob("*.json")) if d.exists() else []):
             rec = json.loads(path.read_text(encoding="utf-8"))
-            state, _ = validate_record(args.module, rec)
+            state, _ = validate_record(args.module, rec, details=details)
             if state == "MEASURED" and path.stem == rec.get("daf"):
                 measured.add(path.stem)
         ids = sorted(sid for sid, x in details.items() if x["state"] == "CERTIFIED" and x["daf"] in measured)

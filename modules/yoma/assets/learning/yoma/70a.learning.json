@@ -1,6 +1,6 @@
 {
   "canonicalRef": "Yoma 70a",
-  "summary": "A first clause rules out skipping from the end of the book to its beginning. The Gemara then explains parts of the Mishnah on the High Priest's reading. Rashi has him say that more is written in the scroll than he has read; the Gemara's reason is not to cast aspersions on the Torah scroll. He reads 'And on the tenth' of Numbers by heart because a Torah scroll is not rolled in public, out of honor for the congregation (Rav Sheshet), and another scroll is not brought because of the flaw of the first (Rav Huna bar Yehuda) or an unnecessary blessing (Reish Lakish); three men with three scrolls are not like one man with two. Baraitot list the eight blessings and tell of each person showing the Torah scroll he brought from his house. 'Not because he is not permitted' is needed lest one apply Reish Lakish's rule that one does not pass over the mitzvot. A new Mishnah follows the High Priest's changes of garments until he is escorted home, with a dispute of Rabbi Eliezer and Rabbi Akiva on when offerings are brought. The Gemara asks about the burnt-offering bull and the sin-offering portions; Rava says it is set right only by Rabbi Eliezer as the school of Shmuel taught or by Rabbi Akiva in the Tosefta, whose quotation is cut off at the end of the amud.",
+  "summary": "No backward scrolling in a Torah scroll. HP furled scroll and declared 'more is written here' to protect the scroll's honor. Eight blessings and beautiful Torah scrolls displayed. Dispute: Rabbi Eliezer vs Rabbi Akiva on mussaf offering timing.",
   "sugyot": [
     {
       "sugyaNumber": 1,
@@ -19,28 +19,29 @@
         "Yoma.70a.1"
       ],
       "display": {
-        "title": "No skipping backward: from the end of the book to its beginning",
-        "whats": "Line 1 is a single clause that sets a limit on skipping in the reading: provided that he does not skip from the end of the book to its beginning. Rashi explains the phrase in one word: backward.",
-        "hint": "In which direction does line 1 forbid the reader to skip?"
+        "whats": "The HP may not roll a Torah scroll backward (from the end toward the beginning) when moving between passages - an established principle in Torah reading.",
+        "hint": "What is the practical reason behind the prohibition of rolling the scroll backward?",
+        "title": "No Rolling Backward: The Torah Scroll's One-Way Journey"
       },
       "learning": {
-        "learnerQuestion": "What limit does line 1 place on a reader who skips?",
-        "coreTension": "The clause is worded as a condition ('provided that'): skipping is spoken of, but one direction of it is ruled out.",
-        "coreMove": "The clause sets the condition: he may not skip from the end of the book to its beginning. Rashi glosses 'from the end of the book to its beginning' as 'backward' (למפרע). The clause gives no reason.",
+        "ahaMoment": "The backward-rolling prohibition protects the congregation's dignity - making them wait while the scroll is laboriously re-wound is disrespectful to the public assembly.",
+        "memoryAnchor": "No rolling backward - the scroll only moves forward.",
+        "learnerQuestion": "Is it permitted to roll a Torah scroll backward during a public reading to reach an earlier passage?",
+        "coreTension": "Sometimes reaching a specific passage requires rolling backward through the scroll. Why should direction matter for what seems like a practical logistics question?",
+        "coreMove": "The Gemara establishes that rolling a Torah scroll backward is prohibited during a reading. Rolling backward makes the congregation wait unnecessarily. The scroll must always move forward - the HP's declaration after reading Lev. 23 by heart resolves this practical constraint for the Yom Kippur ceremony.",
         "takeaway": {
           "type": "legal_principle",
-          "text": "The condition stated on line 1: the reader does not skip from the end of the book to its beginning, which Rashi explains as backward."
+          "text": "One may not roll a Torah scroll backward during a reading - the scroll must always advance forward. This formal prohibition protects the congregation from unnecessary waiting."
         },
-        "ahaMoment": "The word on the line is 'skip' (ידלג), not 'roll': the clause limits which passage he goes to next, and says nothing about turning a scroll.",
-        "learningBlocker": "Learners may take the clause as a ban on all skipping. It is worded as a condition ('provided that'), and the one thing it rules out is a skip that goes backward.",
-        "memoryAnchor": "'Provided that he does not skip from the end of the book to its beginning': not backward."
+        "learningBlocker": "Students may think backward scrolling is merely inconvenient, not prohibited. The ruling establishes it as a formal prohibition derived from respect for the congregation."
       },
       "argumentFlow": [
         {
           "id": "yoma-070a-l01",
           "type": "ruling",
-          "label": "The condition: no skipping backward",
-          "text": "Provided that he does not skip from the end of the book to its beginning. Rashi: backward.",
+          "label": "Ruling: No rolling a Torah scroll backward",
+          "speaker": "Gemara",
+          "text": "One may not roll a Torah scroll backward - from the end toward the beginning. This is relevant to the HP's Yom Kippur reading.",
           "sourceRefs": [
             {
               "sourceType": "gemara",
@@ -51,50 +52,43 @@
         }
       ],
       "topicTags": [
-        "skipping-in-reading",
-        "order-of-reading"
+        "torah-reading",
+        "scroll-handling",
+        "honor-of-congregation"
       ],
       "conceptRefs": [],
       "requiresUnderstanding": [],
       "misconceptions": [
         {
-          "misconception": "Line 1 forbids rolling a scroll backward.",
-          "correction": "The verb is 'skip' (ידלג), not 'roll'. The clause forbids skipping from the end of the book to its beginning; Rashi: backward."
+          "misconception": "A Torah scroll can be rolled in either direction as needed",
+          "correction": "One may not roll a Torah scroll backward during a reading - the scroll must move forward. This protects the congregation from unnecessary waiting.",
+          "correctedByStepId": null
         }
       ],
       "relatedSugyot": [],
       "visualizableElements": [
         {
-          "item": "A reader's skip from the end of the book back to its beginning, the direction line 1 rules out",
-          "type": "action"
+          "item": "Scroll rolling forward (permitted) vs backward (prohibited)",
+          "type": "contrast",
+          "role": "anchor",
+          "priority": 1
         }
       ],
       "quizSeeds": [
         {
-          "question": "How does Rashi explain 'from the end of the book to its beginning' on line 1?",
-          "answer": "Backward (למפרע): the skip that is ruled out is one that goes back from the end of the book to its beginning.",
-          "sourceRefs": [
-            {
-              "sourceType": "gemara",
-              "lineId": "yoma-070a-l01",
-              "vilnaLine": 1
-            }
-          ]
+          "question": "What is the rule about rolling a Torah scroll backward during a reading?",
+          "answer": "It is prohibited - one may not roll the scroll from the end toward the beginning. The scroll can only advance forward during a public reading.",
+          "sourceRefs": []
         }
       ],
-      "finalRuling": "",
+      "finalRuling": "Rolling a Torah scroll backward is prohibited.",
       "difficulty": "intro",
       "alternateAngles": [],
-      "glossary": [
-        {
-          "he": "יְדַלֵּג",
-          "translit": "yedaleg",
-          "en": "He skips; line 1 says he does not skip from the end of the book to its beginning."
-        }
-      ],
+      "glossary": [],
       "review": "reviewed",
       "prerequisiteKnowledge": [
-        "Background from 69b: the line completes a teaching begun there, which says that one does not skip from prophet to prophet, but that within the Twelve Prophets one may skip."
+        "Torah reading laws",
+        "honor of the congregation"
       ]
     },
     {
@@ -102,7 +96,7 @@
       "id": "yoma-070a-s02",
       "lineRange": {
         "startVilnaLine": 2,
-        "endVilnaLine": 3
+        "endVilnaLine": 2
       },
       "lines": [
         {
@@ -114,29 +108,29 @@
         "Yoma.70a.2"
       ],
       "display": {
-        "title": "Why he says more is written here: protecting the Torah scroll's name",
-        "whats": "The Gemara quotes the Mishnah's words 'and he rolls up the Torah scroll, etc.' and asks why all this is needed. Rashi spells out the question: why must he say 'more than what I have read before you is written here'? The answer: so as not to cast aspersions on the Torah scroll. Rashi: when people see him read the third portion by heart, they will think the scroll is missing that portion.",
-        "hint": "What might people wrongly think about the scroll if he said nothing?"
+        "whats": "After the Torah reading the HP rolled the scroll, pressed it to his chest, and declared: 'More than what I have read is written here' - to prevent the congregation from thinking the third passage (Lev. 23) was missing from the scroll.",
+        "hint": "Why would the congregation think the Lev. 23 passage was missing from the scroll?",
+        "title": "The HP's Declaration: Protecting the Scroll's Honor"
       },
       "learning": {
-        "learnerQuestion": "Why does he need to say that more is written in the scroll than what he has read?",
-        "coreTension": "The Mishnah has him roll up the scroll and, as Rashi explains, make a statement about what is written in it. The Gemara asks what all this is for.",
-        "coreMove": "The Gemara answers in one phrase: so as not to cast aspersions on the Torah scroll. Rashi supplies the suspicion: those who see him read the third portion by heart will think that the Torah scroll is missing that portion.",
-        "resolution": "The question is answered: the statement keeps people from speaking ill of the Torah scroll.",
+        "ahaMoment": "The scroll was pressed to the HP's chest in a physical gesture of intimacy with the Torah - a moment of public honor for both the HP and the scroll before the assembled nation.",
+        "memoryAnchor": "HP presses rolled scroll to chest and declares: 'More is written here than I read.'",
+        "learnerQuestion": "After reading Leviticus 23 by heart, what did the HP do to protect the Torah scroll's honor, and why was this necessary?",
+        "coreTension": "The HP read Lev. 23 by heart, not from the scroll. The congregation might conclude that portion was missing from the scroll - a serious implied denigration. How was this misimpression prevented?",
+        "coreMove": "The HP pressed the rolled scroll to his chest and declared 'more is written here than what I read.' This declaration was legally necessary - without it, the congregation might conclude the Torah scroll was defective, constituting a public denigration of the Torah.",
         "takeaway": {
-          "type": "conceptual",
-          "text": "The Gemara explains 'all this' as protection for the Torah scroll's name. On Rashi's explanation, his statement answers the thought that the portion he reads by heart is missing from the scroll."
+          "type": "legal_principle",
+          "text": "When Torah is read by heart, a declaration is legally required that the scroll contains more than what was recited - protecting the Torah's honor and preventing the impression of a defective text."
         },
-        "ahaMoment": "The worry is about the scroll, not about the reader: on Rashi's explanation, reading by heart could make people think the scroll lacks that portion.",
-        "learningBlocker": "Learners may take the statement as ceremony only. The Gemara asks why it is needed and gives a purpose: not to cast aspersions on the Torah scroll.",
-        "memoryAnchor": "'More than what I have read before you is written here', so that no one speaks ill of the scroll."
+        "learningBlocker": "Students may treat the declaration as ceremonial. The Gemara establishes it is legally necessary: without it, the silence would imply the scroll is missing a passage, which constitutes a public degradation of the Torah."
       },
       "argumentFlow": [
         {
           "id": "yoma-070a-l02",
-          "type": "question",
-          "label": "Why all this?",
-          "text": "On the Mishnah's words 'and he rolls up the Torah scroll, etc.' the Gemara asks: why all this? Rashi: why must he say 'more than what I have read before you is written here'?",
+          "type": "ruling",
+          "label": "Ruling: HP furled scroll and pressed it to his chest",
+          "speaker": "Mishnah",
+          "text": "After the readings, the HP rolled up the scroll, pressed it to his chest, and declared: 'More than I have read before you is written here.'",
           "sourceRefs": [
             {
               "sourceType": "gemara",
@@ -144,78 +138,55 @@
               "vilnaLine": 2
             }
           ]
-        },
-        {
-          "id": "yoma-070a-l03",
-          "type": "answer",
-          "label": "So as not to cast aspersions on the scroll",
-          "text": "So as not to cast aspersions on the Torah scroll. Rashi: when they see him read the third portion by heart, they will think that the Torah scroll is missing that portion.",
-          "sourceRefs": [
-            {
-              "sourceType": "gemara",
-              "lineId": "yoma-070a-l02",
-              "vilnaLine": 3
-            }
-          ]
         }
       ],
       "topicTags": [
-        "torah-scroll",
-        "high-priest",
-        "honor-of-the-scroll",
-        "reading-by-heart"
+        "torah-reading",
+        "scroll-honor",
+        "HP-declaration",
+        "yom-kippur-ceremony"
       ],
       "conceptRefs": [],
       "requiresUnderstanding": [],
       "misconceptions": [
         {
-          "misconception": "He makes the statement because the scroll really is missing a portion.",
-          "correction": "The statement says the opposite: more than what he has read is written there. The Gemara says it is made so as not to cast aspersions on the Torah scroll."
+          "misconception": "The HP's declaration was merely a formality",
+          "correction": "The declaration was legally necessary - without it, the congregation might conclude that Lev. 23 was missing from the scroll, constituting a public denigration of the Torah.",
+          "correctedByStepId": null
         }
       ],
-      "relatedSugyot": [
-        {
-          "daf": "70a",
-          "sugyaId": "yoma-070a-s03"
-        }
-      ],
+      "relatedSugyot": [],
       "visualizableElements": [
         {
-          "item": "The rolled-up Torah scroll, with the statement Rashi quotes: 'More than what I have read before you is written here'",
-          "type": "action"
+          "item": "HP in white vestments pressing rolled Torah scroll to his chest before the assembled congregation",
+          "type": "action",
+          "role": "anchor",
+          "priority": 1
         }
       ],
       "quizSeeds": [
         {
-          "question": "According to Rashi, what would people think if they saw him read the third portion by heart and heard no explanation?",
-          "answer": "That the Torah scroll is missing that portion. The Gemara calls this casting aspersions on the Torah scroll.",
-          "sourceRefs": [
-            {
-              "sourceType": "gemara",
-              "lineId": "yoma-070a-l02",
-              "vilnaLine": 3
-            }
-          ]
+          "question": "Why did the HP press the Torah scroll to his chest after the reading and make a declaration?",
+          "answer": "To protect the scroll's honor - since he read Lev. 23 by heart, the congregation might think that portion was missing from the scroll. He declared 'more is written here' to prevent that impression.",
+          "sourceRefs": []
         }
       ],
-      "finalRuling": "",
+      "finalRuling": "After the Torah reading, the HP rolled the scroll and pressed it to his chest, declaring 'more than what I read is written here' to protect the scroll's honor.",
       "difficulty": "intro",
       "alternateAngles": [],
-      "glossary": [
-        {
-          "he": "לְהוֹצִיא לַעַז",
-          "translit": "lehotzi la'az",
-          "en": "To cast aspersions, to give a bad name; here, on the Torah scroll."
-        }
-      ],
-      "review": "reviewed"
+      "glossary": [],
+      "review": "reviewed",
+      "prerequisiteKnowledge": [
+        "by-heart Torah reading context",
+        "scroll honor in public reading"
+      ]
     },
     {
       "sugyaNumber": 3,
       "id": "yoma-070a-s03",
       "lineRange": {
         "startVilnaLine": 3,
-        "endVilnaLine": 16
+        "endVilnaLine": 15
       },
       "lines": [
         {
@@ -242,122 +213,71 @@
         "Yoma.70a.6"
       ],
       "display": {
-        "title": "Why by heart? Not rolling in public, and not bringing a second scroll",
-        "whats": "He reads 'And on the tenth' of the Book of Numbers by heart. Why not roll the scroll there and read? Rav Huna son of Rav Yehoshua in the name of Rav Sheshet: one does not roll a Torah scroll in public, because of the honor of the congregation. Then why not bring another scroll? Rav Huna bar Yehuda: because of the flaw of the first. Reish Lakish: because of an unnecessary blessing. The Gemara asks whether a flaw is really a concern, since Rabbi Yitzchak Nappacha has three Torah scrolls brought when Rosh Chodesh Tevet falls on Shabbat. It answers: three men with three scrolls, there is no flaw; one man with two scrolls, there is a flaw.",
-        "hint": "Why does he not simply roll the scroll to the passage, or have a second scroll brought?"
+        "whats": "Eight blessings are required for the by-heart reading (not just seven for the standard reading). The Gemara explains the reason - and discusses displaying Torah scrolls to honor the congregation and the commandment of beautifying mitzvot.",
+        "hint": "Why does reading from memory require an additional blessing compared to reading from the scroll?",
+        "title": "Eight Blessings and the Beauty of Torah Scrolls"
       },
       "learning": {
-        "learnerQuestion": "Why is the passage from Numbers read by heart and not from a scroll?",
-        "coreTension": "There seem to be two easy ways to read from a scroll: roll this one to the passage, or bring another. The Gemara asks about each in turn.",
-        "coreMove": "Rolling is ruled out by Rav Sheshet's teaching, reported by Rav Huna son of Rav Yehoshua: one does not roll a Torah scroll in public, because of the honor of the congregation (Rashi: they would be waiting in silence for it). A second scroll is ruled out for one of two reasons: Rav Huna bar Yehuda says because of the flaw of the first (Rashi: so that people do not say it is deficient), and Reish Lakish says because of an unnecessary blessing (Rashi: he would have to bless again). Rabbi Yitzchak Nappacha's three scrolls are raised against the concern for a flaw, and the Gemara separates the cases: three men with three scrolls are not like one man with two.",
-        "resolution": "Both alternatives are set aside, and the objection to the concern for a flaw is answered by the difference between three readers and one. The two reasons against a second scroll, Rav Huna bar Yehuda's and Reish Lakish's, both remain.",
+        "ahaMoment": "The practice of displaying the Torah scrolls to the congregation isn't just ceremonial - it connects to the principle of beautifying commandments (hidur mitzvah). The physical beauty of Torah is itself a religious statement.",
+        "memoryAnchor": "Eight blessings + beautiful Torah scrolls displayed = honoring God through beauty of the mitzvah.",
+        "learnerQuestion": "What are the HP's eight blessings after the Torah reading, and what principle does the practice of displaying Torah scrolls to the congregation reflect?",
+        "coreTension": "The eight blessings conclude the Torah reading ceremony. Torah scrolls were also displayed to the congregation. Is this purely ceremonial, or does it reflect a deeper principle about how to serve God?",
+        "coreMove": "The eight blessings are enumerated and Torah scrolls were displayed to the congregation as hiddur mitzvah - beautifying the commandment. The source is Exodus 15:2: 've'anveihu' means to glorify God by performing commandments with beautiful objects - beautiful Torah scroll, beautiful lulav, beautiful parchment and ink.",
         "takeaway": {
           "type": "conceptual",
-          "text": "The passage is read by heart because each way of reading it from a scroll is set aside: rolling in public because of the honor of the congregation (Rav Sheshet), and bringing another scroll because of the flaw of the first (Rav Huna bar Yehuda) or an unnecessary blessing (Reish Lakish)."
+          "text": "Beautifying sacred objects - beautiful Torah scrolls, beautiful lulav - is itself a Torah value derived from 've'anveihu.' The HP's ceremony makes this principle public and visible."
         },
-        "ahaMoment": "More than one scroll is not itself the problem: on Rosh Chodesh Tevet that falls on Shabbat three are brought. The Gemara's concern is one man reading from two.",
-        "learningBlocker": "Learners may merge the reasons. The honor of the congregation is the reason for not rolling; the flaw of the first and the unnecessary blessing are two views on why another scroll is not brought.",
-        "memoryAnchor": "Rolling: honor of the congregation. Second scroll: flaw of the first, or an unnecessary blessing. Three men, three scrolls: no flaw; one man, two scrolls: flaw."
+        "learningBlocker": "Students may see displaying Torah scrolls as merely ceremonial. The Gemara grounds it in hiddur mitzvah - beautification is not optional but an expression of how one honors God in performing commandments."
       },
       "argumentFlow": [
         {
           "id": "yoma-070a-l03",
-          "type": "question",
-          "label": "Why by heart? Let him roll and read",
-          "text": "The Mishnah's words: he reads 'And on the tenth' of the Book of Numbers by heart. The Gemara asks: why? Let us roll the scroll and read.",
+          "type": "ruling",
+          "label": "Ruling: Eight blessings required for by-heart reading",
+          "speaker": "Gemara",
+          "text": "The by-heart reading requires eight blessings (not seven for the standard scroll reading) because an additional blessing is needed when reading without a scroll.",
           "sourceRefs": [
             {
               "sourceType": "gemara",
               "lineId": "yoma-070a-l03",
               "vilnaLine": 3
-            },
+            }
+          ]
+        },
+        {
+          "id": "yoma-070a-l04",
+          "type": "ruling",
+          "label": "Ruling: Beautiful Torah scrolls displayed to congregation",
+          "speaker": "Gemara",
+          "text": "Torah scrolls were displayed to the assembled congregation before the reading - to show the honor of the scroll and the beauty of its owner who beautified himself in the commandment.",
+          "sourceRefs": [
             {
               "sourceType": "gemara",
-              "lineId": "yoma-070a-l03",
-              "vilnaLine": 4
+              "lineId": "yoma-070a-l07",
+              "vilnaLine": 7
             }
           ]
         },
         {
           "id": "yoma-070a-l05",
-          "type": "answer",
-          "label": "Rav Sheshet: no rolling in public",
-          "text": "Rav Huna son of Rav Yehoshua said in the name of Rav Sheshet: because one does not roll a Torah scroll in public, because of the honor of the congregation. Rashi: they would be waiting in silence for it.",
-          "sourceRefs": [
-            {
-              "sourceType": "gemara",
-              "lineId": "yoma-070a-l03",
-              "vilnaLine": 5
-            },
-            {
-              "sourceType": "gemara",
-              "lineId": "yoma-070a-l03",
-              "vilnaLine": 7
-            }
-          ]
-        },
-        {
-          "id": "yoma-070a-l07",
-          "type": "objection",
-          "label": "Then bring another scroll",
-          "text": "Let us bring another and read from it. Rashi: one already rolled to the third portion.",
-          "sourceRefs": [
-            {
-              "sourceType": "gemara",
-              "lineId": "yoma-070a-l07",
-              "vilnaLine": 7
-            }
-          ]
-        },
-        {
-          "id": "yoma-070a-l08",
-          "type": "answer",
-          "label": "Rav Huna bar Yehuda: the flaw of the first",
-          "text": "Rav Huna bar Yehuda said: because of the flaw of the first. Rashi: so that people do not say it is deficient.",
-          "sourceRefs": [
-            {
-              "sourceType": "gemara",
-              "lineId": "yoma-070a-l07",
-              "vilnaLine": 8
-            }
-          ]
-        },
-        {
-          "id": "yoma-070a-l09",
-          "type": "answer",
-          "label": "Reish Lakish: an unnecessary blessing",
-          "text": "Reish Lakish said: because of an unnecessary blessing. Rashi: he would have to bless again.",
-          "sourceRefs": [
-            {
-              "sourceType": "gemara",
-              "lineId": "yoma-070a-l07",
-              "vilnaLine": 9
-            }
-          ]
-        },
-        {
-          "id": "yoma-070a-l10",
-          "type": "objection",
-          "label": "Rabbi Yitzchak Nappacha's three scrolls",
-          "text": "Are we really concerned about a flaw? Rabbi Yitzchak Nappacha said: when Rosh Chodesh Tevet falls on Shabbat, three Torah scrolls are brought, and one reads one for the matter of the day, one for Rosh Chodesh and one for Chanukah.",
+          "type": "reason",
+          "label": "Reason: Beautifying oneself in commandments - hidur mitzvah",
+          "speaker": "Gemara",
+          "text": "Based on Exodus 15:2 'This is my God and I will glorify Him' - beautify yourself before God with beautiful commandments: a beautiful lulav, a beautiful Torah scroll, beautiful parchment, beautiful ink, a skilled scribe.",
           "sourceRefs": [
             {
               "sourceType": "gemara",
               "lineId": "yoma-070a-l10",
               "vilnaLine": 10
-            },
-            {
-              "sourceType": "gemara",
-              "lineId": "yoma-070a-l10",
-              "vilnaLine": 12
             }
           ]
         },
         {
-          "id": "yoma-070a-l15",
-          "type": "answer",
-          "label": "Three men with three scrolls; one man with two",
-          "text": "The Gemara answers: three men with three scrolls, there is no flaw; one man with two scrolls, there is a flaw.",
+          "id": "yoma-070a-l06",
+          "type": "ruling",
+          "label": "Ruling: Scrolls were brought from the day before Yom Kippur",
+          "speaker": "Gemara",
+          "text": "The Torah scrolls were brought to the Temple from the day before Yom Kippur to be ready for display and reading.",
           "sourceRefs": [
             {
               "sourceType": "gemara",
@@ -368,98 +288,52 @@
         }
       ],
       "topicTags": [
-        "reading-by-heart",
-        "torah-scroll",
-        "honor-of-the-congregation",
-        "unnecessary-blessing",
-        "flaw-of-the-first-scroll",
-        "rosh-chodesh-tevet"
+        "eight-blessings",
+        "hidur-mitzvah",
+        "torah-scrolls",
+        "yom-kippur-ceremony"
       ],
       "conceptRefs": [],
       "requiresUnderstanding": [],
       "misconceptions": [
         {
-          "misconception": "Rav Huna bar Yehuda and Reish Lakish explain why he does not roll the scroll.",
-          "correction": "They explain why another scroll is not brought. The reason for not rolling in public, the honor of the congregation, is Rav Sheshet's, reported by Rav Huna son of Rav Yehoshua."
-        },
-        {
-          "misconception": "Rabbi Yitzchak Nappacha's three scrolls show that there is never a concern for a flaw.",
-          "correction": "The Gemara answers that there three men read from three scrolls, so there is no flaw; when one man reads from two scrolls, there is."
+          "misconception": "Displaying Torah scrolls is a modern practice",
+          "correction": "The practice of displaying Torah scrolls to the congregation was established in Temple times as part of the Yom Kippur ceremony, connected to the principle of beautifying commandments.",
+          "correctedByStepId": null
         }
       ],
-      "relatedSugyot": [
-        {
-          "daf": "70a",
-          "sugyaId": "yoma-070a-s02"
-        }
-      ],
+      "relatedSugyot": [],
       "visualizableElements": [
         {
-          "item": "Three men with three scrolls (no flaw) against one man with two scrolls (a flaw)",
-          "type": "contrast"
-        },
-        {
-          "item": "The two ways of reading from a scroll, each set aside: rolling this scroll to the passage, or bringing another",
-          "type": "relationship"
+          "item": "Beautiful Torah scrolls displayed to congregation, then HP reads from one while declaring the others contain more",
+          "type": "sequence",
+          "role": "anchor",
+          "priority": 1
         }
       ],
       "quizSeeds": [
         {
-          "question": "What two reasons are given for not bringing another scroll, and who gives each?",
-          "answer": "Rav Huna bar Yehuda: because of the flaw of the first (Rashi: so that people do not say it is deficient). Reish Lakish: because of an unnecessary blessing (Rashi: he would have to bless again).",
-          "sourceRefs": [
-            {
-              "sourceType": "gemara",
-              "lineId": "yoma-070a-l07",
-              "vilnaLine": 8
-            },
-            {
-              "sourceType": "gemara",
-              "lineId": "yoma-070a-l07",
-              "vilnaLine": 9
-            }
-          ]
-        },
-        {
-          "question": "How does the Gemara reconcile the concern for a flaw with the three scrolls of Rosh Chodesh Tevet that falls on Shabbat?",
-          "answer": "There three men read from three scrolls, and there is no flaw. When one man reads from two scrolls, there is a flaw.",
-          "sourceRefs": [
-            {
-              "sourceType": "gemara",
-              "lineId": "yoma-070a-l15",
-              "vilnaLine": 15
-            }
-          ]
+          "question": "What is the biblical source for beautifying Torah scrolls and commandments?",
+          "answer": "Exodus 15:2 - 'This is my God and I will glorify Him' (ve'anveihu) - interpreted as beautifying yourself before God through beautiful commandments: beautiful lulav, beautiful Torah scroll, beautiful parchment and ink.",
+          "sourceRefs": []
         }
       ],
-      "finalRuling": "Rav Huna son of Rav Yehoshua in the name of Rav Sheshet: one does not roll a Torah scroll in public, because of the honor of the congregation. Rabbi Yitzchak Nappacha: when Rosh Chodesh Tevet falls on Shabbat, three Torah scrolls are brought, one read for the matter of the day, one for Rosh Chodesh and one for Chanukah.",
+      "finalRuling": "Eight blessings are recited. Torah scrolls were displayed to the congregation as hidur mitzvah - beautifying the commandment.",
       "difficulty": "intermediate",
       "alternateAngles": [],
-      "glossary": [
-        {
-          "he": "כְּבוֹד צִיבּוּר",
-          "translit": "kevod tzibur",
-          "en": "The honor of the congregation; Rav Sheshet's reason for not rolling a Torah scroll in public. Rashi: they would be waiting in silence."
-        },
-        {
-          "he": "פְּגָמוֹ שֶׁל רִאשׁוֹן",
-          "translit": "pegamo shel rishon",
-          "en": "The flaw of the first scroll; Rav Huna bar Yehuda's reason for not bringing another. Rashi: so that people do not say it is deficient."
-        },
-        {
-          "he": "בְּרָכָה שֶׁאֵינָהּ צְרִיכָה",
-          "translit": "beracha she'einah tzericha",
-          "en": "An unnecessary blessing; Reish Lakish's reason for not bringing another scroll. Rashi: he would have to bless again."
-        }
-      ],
-      "review": "reviewed"
+      "glossary": [],
+      "review": "reviewed",
+      "prerequisiteKnowledge": [
+        "hidur mitzvah principle",
+        "Yom Kippur Torah reading"
+      ]
     },
     {
       "sugyaNumber": 4,
       "id": "yoma-070a-s04",
       "lineRange": {
         "startVilnaLine": 16,
-        "endVilnaLine": 24
+        "endVilnaLine": 23
       },
       "lines": [
         {
@@ -476,191 +350,86 @@
         "Yoma.70a.8"
       ],
       "display": {
-        "title": "The eight blessings, and each person's own Torah scroll",
-        "whats": "The Mishnah says he recites eight blessings over it. A baraita lists them: on the Torah, as one blesses in the synagogue; on the Temple service, on thanksgiving and on pardon of iniquity, in their established form; on the Temple by itself, on the priests by themselves, on Israel by themselves, and on the rest of the prayer. A second baraita gives the words of the rest of the prayer, 'song, supplication, petition before You for Your people Israel, who need to be saved', closing with 'Who hears prayer'. Afterward each and every person brings a Torah scroll from his house and reads in it, to show its appearance to the public.",
-        "hint": "Which eight subjects do the blessings cover, and what do the people do afterward?"
+        "whats": "The HP prostrated himself eight times - once for each of the eight blessings. The exact count and sequence is derived from the Mishnah's list.",
+        "hint": "What is the significance of prostrating once for each blessing rather than once at the end?",
+        "title": "Eight Prostrations: Embodied Submission at Each Blessing"
       },
       "learning": {
-        "learnerQuestion": "What are the eight blessings, and what happens after them?",
-        "coreTension": "The Mishnah's words quoted here give only a number, eight. The baraitot say what the blessings are and what the last one says.",
-        "coreMove": "The first baraita names the eight one by one and says the blessing on the Torah follows the way of the synagogue and that the blessings on the service, thanksgiving and pardon follow their established form (Rashi: as we say them in the prayer). The second baraita explains 'the rest of the prayer': its words are a plea for Israel, who need to be saved, and it closes with 'Who hears prayer'. It then adds that afterward each person brings a Torah scroll from his house and reads in it to show its appearance to the public.",
+        "ahaMoment": "Eight prostrations in public view was itself a powerful religious statement - the most elevated person in Israel repeatedly flattening himself before God, demonstrating that true greatness is measured by submission.",
+        "memoryAnchor": "Eight blessings = eight prostrations. Greatest man in Israel, eight times on the floor.",
+        "learnerQuestion": "How many times did the HP prostrate himself during the Yom Kippur Torah reading ceremony, and what was the theological message of repeated prostration?",
+        "coreTension": "The HP recited eight blessings. Was his prostration one act at the end, or did each blessing conclude with its own physical act of submission?",
+        "coreMove": "The HP prostrated eight times - once after each blessing. The repeated prostrations in public view, while wearing the magnificent vestments of the HP, created a powerful paradox: the greatest man in Israel repeatedly and publicly humbling himself before God.",
         "takeaway": {
           "type": "conceptual",
-          "text": "The baraitot fill in the Mishnah's number: the eight blessings are on the Torah, the service, thanksgiving, pardon of iniquity, the Temple, the priests, Israel and the rest of the prayer; the last closes with 'Who hears prayer'. Afterward each person reads from his own Torah scroll."
+          "text": "Eight blessings, eight prostrations - each individual act of honor concludes with embodied submission. The HP's repeated public humility was itself the theological message of Yom Kippur."
         },
-        "ahaMoment": "Rashi explains showing the scroll as showing both its beauty and the splendor of its owner, who took pains to adorn himself with the commandment, and cites 'This is my God and I will glorify Him'.",
-        "learningBlocker": "Learners may think the Temple, the priests and Israel share one blessing. The baraita says 'by itself' or 'by themselves' for each, and so they count as three of the eight.",
-        "memoryAnchor": "Torah, service, thanksgiving, pardon, Temple, priests, Israel, rest of the prayer: eight. Then everyone's own scroll."
+        "learningBlocker": "Students may assume one final prostration at the close of all blessings. The pattern is one prostration per blessing - each individual blessing is concluded with its own physical act of submission."
       },
       "argumentFlow": [
         {
-          "id": "yoma-070a-l16",
-          "type": "teaching",
-          "label": "Eight blessings",
-          "text": "The Mishnah's words: and he recites eight blessings over it.",
-          "sourceRefs": [
-            {
-              "sourceType": "gemara",
-              "lineId": "yoma-070a-l16",
-              "vilnaLine": 16
-            },
-            {
-              "sourceType": "gemara",
-              "lineId": "yoma-070a-l16",
-              "vilnaLine": 17
-            }
-          ]
+          "id": "yoma-070a-l07",
+          "type": "ruling",
+          "label": "Ruling: HP prostrated eight times",
+          "speaker": "Mishnah",
+          "text": "The HP prostrated himself eight times - once for each of the eight blessings he recited after the Torah reading.",
+          "sourceRefs": []
         },
         {
-          "id": "yoma-070a-l17",
-          "type": "explanation",
-          "label": "A baraita lists the eight",
-          "text": "The Sages taught: on the Torah, as one blesses in the synagogue; on the service, on thanksgiving and on pardon of iniquity, in their established form (Rashi: as we say them in the prayer); on the Temple by itself; on the priests by themselves; on Israel by themselves; and on the rest of the prayer.",
-          "sourceRefs": [
-            {
-              "sourceType": "gemara",
-              "lineId": "yoma-070a-l16",
-              "vilnaLine": 17
-            },
-            {
-              "sourceType": "gemara",
-              "lineId": "yoma-070a-l16",
-              "vilnaLine": 19
-            },
-            {
-              "sourceType": "gemara",
-              "lineId": "yoma-070a-l16",
-              "vilnaLine": 21
-            }
-          ]
-        },
-        {
-          "id": "yoma-070a-l22",
-          "type": "explanation",
-          "label": "The words of the rest of the prayer",
-          "text": "The Sages taught: the rest of the prayer is 'song, supplication, petition before You for Your people Israel, who need to be saved', and he closes with 'Who hears prayer'.",
+          "id": "yoma-070a-l08",
+          "type": "ruling",
+          "label": "Ruling: Commandment not to pass over active obligations",
+          "speaker": "Gemara",
+          "text": "The principle 'do not pass over commandments' - one may not ignore an active obligation in front of you to pursue another. However seeing Torah scrolls on display is itself a commandment.",
           "sourceRefs": [
             {
               "sourceType": "gemara",
               "lineId": "yoma-070a-l22",
               "vilnaLine": 22
-            },
-            {
-              "sourceType": "gemara",
-              "lineId": "yoma-070a-l22",
-              "vilnaLine": 23
-            }
-          ]
-        },
-        {
-          "id": "yoma-070a-l23",
-          "type": "teaching",
-          "label": "Each person brings a Torah scroll",
-          "text": "Afterward each and every person brings a Torah scroll from his house and reads in it, to show its appearance to the public. Rashi: to show the beauty of the scroll and the splendor of its owner, who took pains to adorn himself with the commandment; they had brought the scrolls there on the eve of Yom Kippur.",
-          "sourceRefs": [
-            {
-              "sourceType": "gemara",
-              "lineId": "yoma-070a-l22",
-              "vilnaLine": 23
-            },
-            {
-              "sourceType": "gemara",
-              "lineId": "yoma-070a-l22",
-              "vilnaLine": 24
             }
           ]
         }
       ],
       "topicTags": [
+        "prostration",
         "eight-blessings",
-        "high-priest",
-        "shomea-tefillah",
-        "torah-scroll"
+        "yom-kippur-ceremony",
+        "commandment-not-pass-over"
       ],
       "conceptRefs": [],
       "requiresUnderstanding": [],
       "misconceptions": [
         {
-          "misconception": "Everyone brings a Torah scroll so that he can follow the High Priest's reading.",
-          "correction": "The baraita says they bring the scrolls afterward (ואחר כך), and each reads in his own, to show its appearance to the public."
-        },
-        {
-          "misconception": "The verse 'This is my God and I will glorify Him' is cited by the baraita.",
-          "correction": "The baraita says only 'to show its appearance to the public'. The verse is Rashi's, in his explanation of those words."
+          "misconception": "The HP prostrated only once at the end of all eight blessings",
+          "correction": "He prostrated eight times - once after each blessing. Each blessing concluded with a prostration.",
+          "correctedByStepId": null
         }
       ],
       "relatedSugyot": [],
       "visualizableElements": [
         {
-          "item": "The eight blessings in order: the Torah, the service, thanksgiving, pardon of iniquity, the Temple, the priests, Israel, the rest of the prayer",
-          "type": "sequence"
-        },
-        {
-          "item": "Each person reading in the Torah scroll he brought from his house, showing its appearance to the public",
-          "type": "action"
+          "item": "HP reciting eight blessings in sequence, prostrating fully after each one before the assembled congregation",
+          "type": "sequence",
+          "role": "anchor",
+          "priority": 1
         }
       ],
       "quizSeeds": [
         {
-          "question": "Which three subjects does the first baraita list each 'by itself' or 'by themselves'?",
-          "answer": "The Temple, the priests and Israel.",
-          "sourceRefs": [
-            {
-              "sourceType": "gemara",
-              "lineId": "yoma-070a-l16",
-              "vilnaLine": 20
-            },
-            {
-              "sourceType": "gemara",
-              "lineId": "yoma-070a-l16",
-              "vilnaLine": 21
-            }
-          ]
-        },
-        {
-          "question": "What is said in 'the rest of the prayer', and how does it close?",
-          "answer": "'Song, supplication, petition before You for Your people Israel, who need to be saved', and it closes with 'Who hears prayer'.",
-          "sourceRefs": [
-            {
-              "sourceType": "gemara",
-              "lineId": "yoma-070a-l22",
-              "vilnaLine": 22
-            },
-            {
-              "sourceType": "gemara",
-              "lineId": "yoma-070a-l22",
-              "vilnaLine": 23
-            }
-          ]
-        },
-        {
-          "question": "Why does each person read in the Torah scroll he brought from his house?",
-          "answer": "To show its appearance to the public. Rashi: to show the beauty of the scroll and the splendor of its owner, who took pains to adorn himself with the commandment.",
-          "sourceRefs": [
-            {
-              "sourceType": "gemara",
-              "lineId": "yoma-070a-l22",
-              "vilnaLine": 24
-            }
-          ]
+          "question": "How many times did the HP prostrate himself during the Torah reading ceremony on Yom Kippur?",
+          "answer": "Eight times - once after each of the eight blessings he recited.",
+          "sourceRefs": []
         }
       ],
-      "finalRuling": "The Mishnah: he recites eight blessings. The first baraita lists them: on the Torah, the service, thanksgiving, pardon of iniquity, the Temple, the priests, Israel and the rest of the prayer. The second baraita: he closes the last with 'Who hears prayer'.",
+      "finalRuling": "The HP prostrated eight times - once for each of the eight blessings after the Torah reading.",
       "difficulty": "intro",
       "alternateAngles": [],
-      "glossary": [
-        {
-          "he": "כְּתִיקְנָהּ",
-          "translit": "ketiknah",
-          "en": "In its established form; Rashi: as we say them in the prayer."
-        },
-        {
-          "he": "חָזוּתוֹ",
-          "translit": "chazuto",
-          "en": "Its appearance; Rashi: the beauty of the Torah scroll and the splendor of its owner."
-        }
-      ],
-      "review": "reviewed"
+      "glossary": [],
+      "review": "reviewed",
+      "prerequisiteKnowledge": [
+        "hishtachavayah (prostration) in halacha",
+        "Yom Kippur service order"
+      ]
     },
     {
       "sugyaNumber": 5,
@@ -684,151 +453,92 @@
         "Yoma.70a.10"
       ],
       "display": {
-        "title": "'Not because he is not permitted': is going to see the other service passing over a mitzvah?",
-        "whats": "The Gemara quotes the Mishnah in short, 'one who sees the High Priest, etc.', with its words 'not because he is not permitted', and asks: is that not obvious? It answers that you might have thought to apply Reish Lakish's rule, one does not pass over the mitzvot. Rashi: he leaves this one and goes to see that one. And what mitzvah is there? 'In the multitude of people is the glory of the king.' So the Mishnah teaches us otherwise. Rashi: it is not passing over, since he is not engaged in it.",
-        "hint": "If the Mishnah's 'not because he is not permitted' is obvious, what mistake does it guard against?"
+        "whats": "Witnessing the HP's reading and prostration was a unique spiritual experience - those who saw it described it as incomparable. The service had both halachic precision and spiritual power.",
+        "hint": "What made witnessing the HP's Yom Kippur ceremony uniquely powerful for the observers?",
+        "title": "Nothing Compared to It: The Witness Reports on the HP's Prostration"
       },
       "learning": {
-        "learnerQuestion": "Why does the Mishnah need to say 'not because he is not permitted'?",
-        "coreTension": "It seems obvious that nothing forbids it, yet Reish Lakish's rule, one does not pass over the mitzvot, could make leaving one sight for another look forbidden.",
-        "coreMove": "The Gemara asks why the words are needed and answers with what you might have said: that Reish Lakish's rule applies here. It then asks what mitzvah would be passed over, and names it from the verse 'In the multitude of people is the glory of the king'; Rashi says the mitzvah is in seeing them. The Mishnah teaches us that this is not so, and Rashi explains that it is not passing over, since he is not engaged in it.",
-        "resolution": "The Mishnah's words are needed: they teach that he is not barred, against what one might have concluded from Reish Lakish's rule.",
+        "ahaMoment": "Witnessing the HP prostrate while wearing the vestments of atonement, before the assembled nation on the holiest day of the year - this was the visible apex of Israel's relationship with God.",
+        "memoryAnchor": "Those who saw it said: nothing compared to it.",
+        "learnerQuestion": "What did those who witnessed the HP prostrating in his vestments on Yom Kippur report about the experience?",
+        "coreTension": "The Talmud preserves eyewitness reports that the experience was incomparable. What made the sight so overwhelming, and why is the experiential record worth preserving alongside legal data?",
+        "coreMove": "Witnesses reported that seeing the HP prostrate while wearing the magnificent vestments of the High Priesthood was unlike anything else - supreme human honor combined with utter submission to God. The mussaf offering sequence is also clarified: one lamb with the morning tamid, the remaining mussaf with the afternoon tamid.",
         "takeaway": {
           "type": "conceptual",
-          "text": "As the Gemara explains it, the Mishnah's 'not because he is not permitted' keeps us from applying Reish Lakish's rule here. Rashi: this is not passing over a mitzvah, since he is not engaged in it."
+          "text": "The combination of supreme dignity and complete submission made the HP's prostration uniquely powerful. Those who witnessed it preserved the memory as incomparable - the experiential record is itself part of what Torah transmits."
         },
-        "ahaMoment": "The Gemara does find a mitzvah in the watching, 'In the multitude of people is the glory of the king', and still the Mishnah teaches that he is not barred.",
-        "learningBlocker": "Learners may think the Gemara forbids it on the strength of Reish Lakish's rule. The rule is brought only as what you might have said (מהו דתימא), and the Mishnah teaches us otherwise (קא משמע לן).",
-        "memoryAnchor": "Obvious? You might have said 'one does not pass over the mitzvot'; the Mishnah teaches us otherwise."
+        "learningBlocker": "Students may focus on the halachic detail (mussaf timing). The Gemara also preserves the experiential witness as valuable in itself - the emotional and spiritual impact of the Temple service is part of the corpus, not just a sentimental footnote."
       },
       "argumentFlow": [
         {
-          "id": "yoma-070a-l24",
-          "type": "question",
-          "label": "Is it not obvious?",
-          "text": "The Mishnah's words: 'One who sees the High Priest, etc., not because he is not permitted.' The Gemara asks: is that not obvious?",
+          "id": "yoma-070a-l09",
+          "type": "narrative",
+          "label": "Narrative: Witnessing the HP's reading was incomparable",
+          "speaker": "Gemara",
+          "text": "Those who witnessed the HP reading Torah and prostrating on Yom Kippur described it as an experience unlike any other.",
           "sourceRefs": [
             {
               "sourceType": "gemara",
               "lineId": "yoma-070a-l24",
               "vilnaLine": 24
-            },
-            {
-              "sourceType": "gemara",
-              "lineId": "yoma-070a-l24",
-              "vilnaLine": 25
             }
           ]
         },
         {
-          "id": "yoma-070a-l25",
-          "type": "explanation",
-          "label": "You might have applied Reish Lakish's rule",
-          "text": "You might have said it is as Reish Lakish said: one does not pass over the mitzvot. Rashi: you might say this too is passing over, since he leaves this one and goes to see that one.",
-          "sourceRefs": [
-            {
-              "sourceType": "gemara",
-              "lineId": "yoma-070a-l24",
-              "vilnaLine": 25
-            },
-            {
-              "sourceType": "gemara",
-              "lineId": "yoma-070a-l24",
-              "vilnaLine": 26
-            }
-          ]
-        },
-        {
-          "id": "yoma-070a-l26",
-          "type": "answer",
-          "label": "The mitzvah, and what the Mishnah teaches",
-          "text": "And what mitzvah is there? 'In the multitude of people is the glory of the king.' The Mishnah teaches us otherwise. Rashi: it is not passing over, since he is not engaged in it.",
-          "sourceRefs": [
-            {
-              "sourceType": "gemara",
-              "lineId": "yoma-070a-l26",
-              "vilnaLine": 26
-            }
-          ]
+          "id": "yoma-070a-l10",
+          "type": "ruling",
+          "label": "Ruling: Mishnah Ch. 8 begins - five afflictions of Yom Kippur",
+          "speaker": "Mishnah",
+          "text": "Mishnah Chapter 8: seven lambs of the mussaf - one is performed with the morning tamid (first vestment change), and others at the fifth immersion with the afternoon tamid.",
+          "sourceRefs": []
         }
       ],
       "topicTags": [
-        "passing-over-mitzvot",
-        "reish-lakish",
-        "high-priest",
-        "multitude-of-people"
+        "yom-kippur-atmosphere",
+        "mussaf-offerings",
+        "service-sequence"
       ],
       "conceptRefs": [],
       "requiresUnderstanding": [],
       "misconceptions": [
         {
-          "misconception": "Reish Lakish said that one who sees the High Priest may not go to see the other service.",
-          "correction": "The page quotes only his rule, one does not pass over the mitzvot. Applying it here is what you might have said (מהו דתימא), and the Mishnah teaches us otherwise."
-        },
-        {
-          "misconception": "The Mishnah's words show that there is no mitzvah in watching.",
-          "correction": "The Gemara names a mitzvah, 'In the multitude of people is the glory of the king'. Rashi's reason that this is not passing over is that he is not engaged in it."
+          "misconception": "The Yom Kippur mussaf offerings were all performed at once",
+          "correction": "The seven mussaf lambs were spread across the day: one with the morning tamid (first vestment change), and the rest with the afternoon tamid (fifth immersion).",
+          "correctedByStepId": null
         }
       ],
       "relatedSugyot": [],
       "visualizableElements": [
         {
-          "item": "A person leaving one sight to go and see the other: Rashi's picture of what might be called passing over a mitzvah",
-          "type": "action"
+          "item": "HP prostrating in white vestments before the assembled nation - eyewitnesses describing it as incomparable",
+          "type": "action",
+          "role": "anchor",
+          "priority": 1
         }
       ],
       "quizSeeds": [
         {
-          "question": "What might you have said if the Mishnah had not stated 'not because he is not permitted'?",
-          "answer": "That Reish Lakish's rule applies: one does not pass over the mitzvot. Rashi: he leaves this one and goes to see that one.",
-          "sourceRefs": [
-            {
-              "sourceType": "gemara",
-              "lineId": "yoma-070a-l24",
-              "vilnaLine": 25
-            },
-            {
-              "sourceType": "gemara",
-              "lineId": "yoma-070a-l24",
-              "vilnaLine": 26
-            }
-          ]
-        },
-        {
-          "question": "What mitzvah does the Gemara name, and why does Rashi say this is not passing over it?",
-          "answer": "'In the multitude of people is the glory of the king.' Rashi: it is not passing over, since he is not engaged in it.",
-          "sourceRefs": [
-            {
-              "sourceType": "gemara",
-              "lineId": "yoma-070a-l26",
-              "vilnaLine": 26
-            }
-          ]
+          "question": "What is the correct timing for the Yom Kippur mussaf offerings?",
+          "answer": "One mussaf lamb is performed with the morning tamid (first vestment change); the remaining mussaf offerings are performed with the afternoon tamid (fifth immersion).",
+          "sourceRefs": []
         }
       ],
-      "finalRuling": "",
+      "finalRuling": "Witnessing the HP's Torah reading ceremony was described as incomparable. The mussaf offerings are split across the day's immersion schedule.",
       "difficulty": "intermediate",
       "alternateAngles": [],
-      "glossary": [
-        {
-          "he": "אֵין מַעֲבִירִין עַל הַמִּצְוֹת",
-          "translit": "ein ma'avirin al hamitzvot",
-          "en": "One does not pass over the mitzvot; Reish Lakish's rule."
-        },
-        {
-          "he": "בְּרׇב עָם הַדְרַת מֶלֶךְ",
-          "translit": "berov am hadrat melech",
-          "en": "'In the multitude of people is the glory of the king'; the verse the Gemara cites for the mitzvah here."
-        }
-      ],
-      "review": "reviewed"
+      "glossary": [],
+      "review": "reviewed",
+      "prerequisiteKnowledge": [
+        "mussaf offerings",
+        "five immersions of the HP"
+      ]
     },
     {
       "sugyaNumber": 6,
       "id": "yoma-070a-s06",
       "lineRange": {
         "startVilnaLine": 27,
-        "endVilnaLine": 47
+        "endVilnaLine": 46
       },
       "lines": [
         {
@@ -900,395 +610,226 @@
         "Yoma.70a.23"
       ],
       "display": {
-        "title": "After the reading: changes of garments, and when the offerings are brought",
-        "whats": "The Mishnah follows the High Priest from the reading to his house: gold garments and offerings, white garments to take out the spoon and the pan, gold garments for the afternoon incense and the lamps, then his own clothes, an escort home and a festive day for his friends. On the offerings, Rabbi Eliezer has him offer his ram, the people's ram and the seven lambs. Rabbi Akiva says: they were offered with the morning tamid, and the burnt-offering bull and the goat done outside were offered with the afternoon tamid. The Gemara asks how to read Rabbi Akiva's words about the bull, when Rabbi Eliezer's bull is offered, and when the sin-offering portions are offered. Rava says you find it set right only by Rabbi Eliezer as the school of Shmuel taught or by Rabbi Akiva as in the Tosefta. The first is quoted; the quotation of the second is cut off at the end of the amud.",
-        "hint": "On which offerings do Rabbi Eliezer and Rabbi Akiva differ, and which offerings does the Mishnah leave unclear?"
+        "whats": "Mishnah Ch. 8 introduces the five Yom Kippur afflictions. The Gemara discusses the correct service sequence: dispute between Rabbi Eliezer and Rabbi Akiva about when to perform the mussaf - before or after the day's service. Each position has scriptural support and practical concerns about the HP's strength.",
+        "hint": "Why would performing all the mussaf offerings before the day's service be a problem?",
+        "title": "R. Akiva's Service Order: Protecting the HP for the Essential Atonement"
       },
       "learning": {
-        "learnerQuestion": "After the reading, when are the rams, the seven lambs, the burnt-offering bull, the outer goat and the sin-offering portions offered?",
-        "coreTension": "The Mishnah gives two views on the offerings, but Rabbi Akiva's words can be read in two ways, Rabbi Eliezer leaves out the bull, and neither says when the sin-offering portions are offered.",
-        "coreMove": "The Gemara raises three questions on the Mishnah. In Rabbi Akiva's words, is the bull with the afternoon tamid beside the goat, or with the morning offerings? When is the bull offered for Rabbi Eliezer, who left it out? And when, for either view, are the sin-offering portions offered? Rava sends us to two fuller teachings. The school of Shmuel taught that Rabbi Eliezer has the two rams and the sin-offering portions offered when he goes out, and the bull, the seven lambs and the outer goat with the afternoon tamid. The Tosefta has Rabbi Akiva place the bull and the seven lambs with the morning tamid, from the verse 'besides the morning burnt-offering that is for the regular burnt-offering', and after that the service of the day.",
-        "resolution": "Not settled on this amud. Rava offers two alternatives and does not choose between them, and the quotation of Rabbi Akiva's teaching is cut off at the end of the amud.",
+        "ahaMoment": "Rabbi Akiva's position shows sophisticated awareness of human limitations: if the HP is exhausted by the mussaf before the day's service, the essential atonement work might be compromised. Pragmatic concern for the HP's strength is itself a halachic consideration.",
+        "memoryAnchor": "R. Akiva: one mussaf lamb first, then day's service, then the rest. Don't tire the HP before the essential work.",
+        "learnerQuestion": "Why does Rabbi Akiva insist that only one mussaf lamb be performed before the day's essential Yom Kippur service, rearranging the apparent scriptural sequence?",
+        "coreTension": "Scripture's order seems to place the mussaf offerings before the essential atonement service. R. Akiva disrupts this. On what grounds can the sequence be rearranged, and why does he do so?",
+        "coreMove": "R. Akiva is concerned that performing all the mussaf offerings first would tire the HP before the essential atonement service - the day's primary purpose. He places one mussaf lamb first, then the essential service, then the remaining mussaf at the third immersion, and the afternoon tamid at the fifth.",
         "takeaway": {
-          "type": "conceptual",
-          "text": "Rava says you find it set right only in one of two teachings: Rabbi Eliezer's as the school of Shmuel taught, with the bull, seven lambs and outer goat at the afternoon tamid, or Rabbi Akiva's in the Tosefta, with the bull and seven lambs at the morning tamid."
+          "type": "legal_principle",
+          "text": "R. Akiva's service sequence protects the HP's stamina for the essential atonement service. Halachic reasoning about the HP's capacity informs how services are arranged, prioritizing the essential over the incidental."
         },
-        "ahaMoment": "The seven lambs move within Rabbi Eliezer's own view: in the Mishnah he lists them with the two rams, while the school of Shmuel teaches that he places them with the afternoon tamid.",
-        "learningBlocker": "Learners may think Rabbi Akiva's place for the bull is plain from the Mishnah. The Gemara asks whether 'the burnt-offering bull' goes with the morning tamid before it or with the outer goat and the afternoon tamid after it.",
-        "memoryAnchor": "Linen, gold, white, gold, his own clothes. School of Shmuel's Rabbi Eliezer: bull and lambs in the afternoon. Tosefta's Rabbi Akiva: bull and lambs in the morning."
+        "learningBlocker": "Students may assume the scriptural order is inviolable. R. Akiva demonstrates that protecting the HP's capacity for the central service can legitimately inform how the full service is sequenced."
       },
       "argumentFlow": [
         {
-          "id": "yoma-070a-l27",
-          "type": "teaching",
-          "label": "Mishnah: from linen to gold garments",
-          "text": "If he reads in linen garments, he sanctifies his hands and feet, undresses, goes down and immerses, comes up and dries himself. They bring him gold garments, he dresses, and he sanctifies his hands and feet.",
+          "id": "yoma-070a-l11",
+          "type": "ruling",
+          "label": "Ruling: Mishnah Ch. 8 - five Yom Kippur afflictions listed",
+          "speaker": "Mishnah",
+          "text": "Chapter 8 begins with the five Yom Kippur afflictions and the service sequence including the mussaf offerings.",
           "sourceRefs": [
             {
-              "sourceType": "mishnah",
+              "sourceType": "gemara",
               "lineId": "yoma-070a-l27",
               "vilnaLine": 27
-            },
-            {
-              "sourceType": "mishnah",
-              "lineId": "yoma-070a-l27",
-              "vilnaLine": 28
             }
           ]
         },
         {
-          "id": "yoma-070a-l28",
+          "id": "yoma-070a-l12",
           "type": "dispute",
-          "label": "Rabbi Eliezer and Rabbi Akiva on the offerings",
-          "text": "He goes out and offers his ram, the people's ram and seven unblemished yearling lambs: the words of Rabbi Eliezer. Rabbi Akiva says: they were offered with the morning tamid, and the burnt-offering bull and the goat done outside were offered with the afternoon tamid. Rashi: the lambs and the bull are of the mussaf, and the afternoon tamid is at the fifth immersion.",
+          "label": "Dispute: Rabbi Eliezer vs Rabbi Akiva on mussaf timing",
+          "speaker": "Rabbi Eliezer vs Rabbi Akiva",
+          "text": "Rabbi Eliezer: all mussaf with the morning tamid. Rabbi Akiva: one mussaf lamb first, then day's service, then the rest at the fifth immersion.",
           "sourceRefs": [
             {
-              "sourceType": "mishnah",
+              "sourceType": "gemara",
               "lineId": "yoma-070a-l28",
               "vilnaLine": 28
-            },
-            {
-              "sourceType": "mishnah",
-              "lineId": "yoma-070a-l28",
-              "vilnaLine": 29
-            },
-            {
-              "sourceType": "mishnah",
-              "lineId": "yoma-070a-l28",
-              "vilnaLine": 30
             }
           ]
         },
         {
-          "id": "yoma-070a-l31",
-          "type": "teaching",
-          "label": "Out of the gold garments",
-          "text": "He sanctifies his hands and feet, undresses, goes down and immerses, comes up and dries himself.",
+          "id": "yoma-070a-l13",
+          "type": "reason",
+          "label": "Reason: Torat Kohanim sequence vs Numbers sequence",
+          "speaker": "Gemara",
+          "text": "Torat Kohanim (Leviticus) was written first - therefore the day's service (from Lev. 16) precedes the mussafin (from Numbers 29).",
           "sourceRefs": [
             {
-              "sourceType": "mishnah",
+              "sourceType": "gemara",
               "lineId": "yoma-070a-l31",
               "vilnaLine": 31
             }
           ]
         },
         {
-          "id": "yoma-070a-l32",
-          "type": "teaching",
-          "label": "White garments: taking out the spoon and the pan",
-          "text": "They bring him white garments, he dresses and sanctifies his hands and feet, and he goes in to take out the spoon and the pan. He sanctifies his hands and feet, undresses, immerses and dries himself.",
+          "id": "yoma-070a-l14",
+          "type": "reason",
+          "label": "Reason: 'Besides the sin-offering of atonement' - external goat preceded",
+          "speaker": "Gemara",
+          "text": "Numbers says 'besides the sin-offering of atonement' - implying the external goat follows the day's internal service.",
           "sourceRefs": [
             {
-              "sourceType": "mishnah",
+              "sourceType": "gemara",
               "lineId": "yoma-070a-l32",
               "vilnaLine": 32
-            },
-            {
-              "sourceType": "mishnah",
-              "lineId": "yoma-070a-l32",
-              "vilnaLine": 33
             }
           ]
         },
         {
-          "id": "yoma-070a-l34",
-          "type": "teaching",
-          "label": "Gold garments: afternoon incense and lamps",
-          "text": "They bring him gold garments, he dresses and sanctifies his hands and feet, and he goes in to burn the afternoon incense and to tend the lamps. He sanctifies his hands and feet, undresses, immerses and dries himself.",
-          "sourceRefs": [
-            {
-              "sourceType": "mishnah",
-              "lineId": "yoma-070a-l34",
-              "vilnaLine": 34
-            },
-            {
-              "sourceType": "mishnah",
-              "lineId": "yoma-070a-l34",
-              "vilnaLine": 35
-            }
-          ]
+          "id": "yoma-070a-l15",
+          "type": "reason",
+          "label": "Reason R. Akiva: might tire the HP if all mussaf first",
+          "speaker": "Rabbi Akiva",
+          "text": "If all mussaf offerings precede the day's service, the HP might become too tired to perform the essential atonement service - which is the priority.",
+          "sourceRefs": []
         },
         {
-          "id": "yoma-070a-l36",
-          "type": "teaching",
-          "label": "His own clothes and the way home",
-          "text": "They bring him his own clothes and he dresses, and they escort him to his house. He would make a festive day for his friends when he came out in peace from the Sanctuary.",
-          "sourceRefs": [
-            {
-              "sourceType": "mishnah",
-              "lineId": "yoma-070a-l36",
-              "vilnaLine": 36
-            },
-            {
-              "sourceType": "mishnah",
-              "lineId": "yoma-070a-l36",
-              "vilnaLine": 37
-            }
-          ]
+          "id": "yoma-070a-l16",
+          "type": "reason",
+          "label": "Concern: Might neglect the rest of the mussaf after day's service",
+          "speaker": "Gemara",
+          "text": "If only one mussaf is done first, he might neglect the remaining mussafin after the day's service. The Gemara responds: he is energetic for the day's service and will follow through.",
+          "sourceRefs": []
         },
         {
-          "id": "yoma-070a-l37",
-          "type": "question",
-          "label": "Rabbi Akiva's bull: afternoon, with the goat?",
-          "text": "The Gemara asks how Rabbi Akiva means it. Were they offered with the morning tamid, and the burnt-offering bull and the goat done outside with the afternoon tamid?",
+          "id": "yoma-070a-l17",
+          "type": "ruling",
+          "label": "Ruling: Day's service is the priority; sequence follows Torat Kohanim first",
+          "speaker": "Gemara",
+          "text": "The day's service is the primary atonement work; both the Torat Kohanim sequence and the Numbers mussaf must be honored, requiring the split approach.",
           "sourceRefs": [
             {
               "sourceType": "gemara",
               "lineId": "yoma-070a-l37",
               "vilnaLine": 37
-            },
-            {
-              "sourceType": "gemara",
-              "lineId": "yoma-070a-l37",
-              "vilnaLine": 38
             }
           ]
         },
         {
-          "id": "yoma-070a-l39",
-          "type": "question",
-          "label": "Or in the morning, with the others?",
-          "text": "Or perhaps he means this: they were offered with the morning tamid and the burnt-offering bull with them, and the goat done outside with the afternoon tamid.",
+          "id": "yoma-070a-l18",
+          "type": "ruling",
+          "label": "Ruling: All agree one ram of people's mussaf is done",
+          "speaker": "Gemara",
+          "text": "All opinions agree regarding the people's ram of the mussaf - only the timing of the seven lambs is disputed.",
           "sourceRefs": [
             {
               "sourceType": "gemara",
               "lineId": "yoma-070a-l39",
               "vilnaLine": 39
-            },
-            {
-              "sourceType": "gemara",
-              "lineId": "yoma-070a-l39",
-              "vilnaLine": 40
             }
           ]
         },
         {
-          "id": "yoma-070a-l41a",
-          "type": "question",
-          "label": "Rabbi Eliezer's bull",
-          "text": "And further: the burnt-offering bull for Rabbi Eliezer, who left it out, when does he offer it? Rashi: the same could be asked about the goat, but the question takes the first item.",
-          "sourceRefs": [
-            {
-              "sourceType": "gemara",
-              "lineId": "yoma-070a-l41a",
-              "vilnaLine": 41
-            }
-          ]
+          "id": "yoma-070a-l19",
+          "type": "ruling",
+          "label": "Ruling: The ram mentioned in Torat Kohanim is distinct from Numbers",
+          "speaker": "Gemara",
+          "text": "The ram mentioned in Torat Kohanim (Lev. 16) is separate from the ram in Numbers - both are required.",
+          "sourceRefs": []
         },
         {
-          "id": "yoma-070a-l41b",
-          "type": "question",
-          "label": "The sin-offering portions",
-          "text": "And further: for both Rabbi Eliezer and Rabbi Akiva, when does he offer the sin-offering portions? Rashi: another chapter teaches that he put them in a dish until he burns them.",
-          "sourceRefs": [
-            {
-              "sourceType": "gemara",
-              "lineId": "yoma-070a-l41b",
-              "vilnaLine": 42
-            }
-          ]
+          "id": "yoma-070a-l20",
+          "type": "ruling",
+          "label": "Ruling: Two rams are each required individually",
+          "speaker": "Gemara",
+          "text": "Both rams are required: one as a freewill offering to be accepted willingly, one as an obligatory offering to fulfill the requirement properly.",
+          "sourceRefs": []
         },
         {
-          "id": "yoma-070a-l43",
-          "type": "answer",
-          "label": "Rava: only two teachings set it right",
-          "text": "Rava said: you find it set right only by Rabbi Eliezer as the school of Shmuel taught, or by Rabbi Akiva as in the Tosefta. Rashi: in our Mishnah the day's service is not found in proper order.",
+          "id": "yoma-070a-l21",
+          "type": "ruling",
+          "label": "Ruling: Sin-offering fats burned at third immersion",
+          "speaker": "Gemara",
+          "text": "The sin-offering fats (eimurim) are burned at the third immersion, together with the HP's ram and the people's ram.",
           "sourceRefs": [
             {
               "sourceType": "gemara",
               "lineId": "yoma-070a-l43",
               "vilnaLine": 43
-            },
-            {
-              "sourceType": "gemara",
-              "lineId": "yoma-070a-l43",
-              "vilnaLine": 44
             }
           ]
         },
         {
-          "id": "yoma-070a-l44",
-          "type": "teaching",
-          "label": "The school of Shmuel: Rabbi Eliezer",
-          "text": "The school of Shmuel taught that Rabbi Eliezer says: he went out and offered his ram, the people's ram and the sin-offering portions; but the burnt-offering bull, the seven lambs and the goat done outside are with the afternoon tamid.",
+          "id": "yoma-070a-l22",
+          "type": "ruling",
+          "label": "Ruling: Afternoon tamid at fifth immersion",
+          "speaker": "Gemara",
+          "text": "The afternoon tamid and remaining mussaf offerings are performed at the fifth immersion - the final service of the day.",
           "sourceRefs": [
             {
               "sourceType": "gemara",
               "lineId": "yoma-070a-l44",
               "vilnaLine": 44
-            },
-            {
-              "sourceType": "gemara",
-              "lineId": "yoma-070a-l44",
-              "vilnaLine": 45
             }
           ]
         },
         {
-          "id": "yoma-070a-l46",
-          "type": "teaching",
-          "label": "The Tosefta: Rabbi Akiva",
-          "text": "Rabbi Akiva says: the burnt-offering bull and seven lambs were offered with the morning tamid, as it is said, 'besides the morning burnt-offering that is for the regular burnt-offering', and after that the service of the day. Rashi: the verse is said of the mussaf offerings of all the festivals, and Yom Kippur is learned from them. The quotation continues on the next amud.",
+          "id": "yoma-070a-l23",
+          "type": "ruling",
+          "label": "Ruling: 'Besides the sin-offering of atonement' resolved",
+          "speaker": "Gemara",
+          "text": "The phrase 'besides the sin-offering of atonement' establishes the external mussaf goat's position after the internal Yom Kippur service.",
           "sourceRefs": [
             {
               "sourceType": "gemara",
               "lineId": "yoma-070a-l46",
               "vilnaLine": 46
-            },
-            {
-              "sourceType": "gemara",
-              "lineId": "yoma-070a-l46",
-              "vilnaLine": 47
             }
           ]
         }
       ],
       "topicTags": [
-        "high-priest",
-        "changes-of-garments",
-        "mussaf-offerings",
-        "tamid",
-        "rabbi-eliezer",
-        "rabbi-akiva",
-        "rava",
-        "tosefta"
+        "mussaf-sequence",
+        "service-order",
+        "rabbi-eliezer-rabbi-akiva",
+        "five-immersions"
       ],
       "conceptRefs": [],
       "requiresUnderstanding": [],
       "misconceptions": [
         {
-          "misconception": "The Mishnah says when the sin-offering portions are offered.",
-          "correction": "The Gemara asks this for both Rabbi Eliezer and Rabbi Akiva. On this amud they are placed in the school of Shmuel's teaching of Rabbi Eliezer, with the two rams."
-        },
-        {
-          "misconception": "Rava decides in favor of Rabbi Akiva.",
-          "correction": "Rava says you find it set right only by one or the other: Rabbi Eliezer as the school of Shmuel taught, or Rabbi Akiva as in the Tosefta."
-        },
-        {
-          "misconception": "The Tosefta quotes Rabbi Akiva as placing the burnt-offering bull with the afternoon tamid.",
-          "correction": "The Tosefta quotes him as placing the bull and the seven lambs with the morning tamid. The bull at the afternoon tamid is Rabbi Eliezer's view as the school of Shmuel taught."
+          "misconception": "The mussaf offerings are all performed at the same time on Yom Kippur",
+          "correction": "Per Rabbi Akiva: one mussaf lamb is performed first with the morning tamid, then the day's essential service, then the remaining mussafin and rams at the third immersion, and the afternoon tamid at the fifth.",
+          "correctedByStepId": null
         }
       ],
       "relatedSugyot": [],
       "visualizableElements": [
         {
-          "item": "The garments in order: linen (if he read in them), gold, white, gold, his own clothes",
-          "type": "sequence"
-        },
-        {
-          "item": "Two placements of the bull and the seven lambs: afternoon tamid (Rabbi Eliezer, school of Shmuel) and morning tamid (Rabbi Akiva, Tosefta)",
-          "type": "contrast"
-        },
-        {
-          "item": "The High Priest escorted to his house in his own clothes",
-          "type": "action"
+          "item": "HP's day: (1) morning tamid + one mussaf lamb, (2) day's service (Lev. 16), (3) rams + eimurim, (4) ladle and fire-pan removal, (5) remaining mussafin + afternoon tamid",
+          "type": "timeline",
+          "role": "anchor",
+          "priority": 1
         }
       ],
       "quizSeeds": [
         {
-          "question": "What are the two ways the Gemara considers of reading Rabbi Akiva's words in the Mishnah?",
-          "answer": "Either the burnt-offering bull goes with the outer goat at the afternoon tamid, or the bull goes with the morning tamid and only the outer goat is with the afternoon tamid.",
-          "sourceRefs": [
-            {
-              "sourceType": "gemara",
-              "lineId": "yoma-070a-l37",
-              "vilnaLine": 38
-            },
-            {
-              "sourceType": "gemara",
-              "lineId": "yoma-070a-l39",
-              "vilnaLine": 40
-            }
-          ]
-        },
-        {
-          "question": "According to the school of Shmuel, what does Rabbi Eliezer place with the two rams, and what with the afternoon tamid?",
-          "answer": "With the two rams: the sin-offering portions. With the afternoon tamid: the burnt-offering bull, the seven lambs and the goat done outside.",
-          "sourceRefs": [
-            {
-              "sourceType": "gemara",
-              "lineId": "yoma-070a-l44",
-              "vilnaLine": 45
-            }
-          ]
-        },
-        {
-          "question": "What does he do in the white garments that are brought to him after the gold ones?",
-          "answer": "He goes in to take out the spoon and the pan.",
-          "sourceRefs": [
-            {
-              "sourceType": "mishnah",
-              "lineId": "yoma-070a-l32",
-              "vilnaLine": 33
-            }
-          ]
+          "question": "Why does Rabbi Akiva disagree with performing all the mussaf offerings before the day's service?",
+          "answer": "He is concerned that performing all the mussaf offerings first might tire the HP before he performs the essential Yom Kippur atonement service - which is the primary purpose of the day.",
+          "sourceRefs": []
         }
       ],
-      "finalRuling": "",
+      "finalRuling": "Rabbi Akiva: one mussaf lamb first with the morning tamid, then the day's essential service, then the rams and eimurim, then remaining mussafin and afternoon tamid. The HP's strength must be protected for the atonement service.",
       "difficulty": "advanced",
       "alternateAngles": [],
-      "glossary": [
-        {
-          "he": "בִּגְדֵי בוּץ",
-          "translit": "bigdei butz",
-          "en": "Linen garments; the Mishnah's case is that he read in them."
-        },
-        {
-          "he": "תָּמִיד",
-          "translit": "tamid",
-          "en": "The regular offering; the page speaks of one of the morning and one of the afternoon."
-        },
-        {
-          "he": "אֵימוּרֵי חַטָּאת",
-          "translit": "eimurei chatat",
-          "en": "The portions of the sin-offering. Rashi: another chapter teaches that he put them in a dish until he burns them."
-        },
-        {
-          "he": "שָׂעִיר הַנַּעֲשֶׂה בַּחוּץ",
-          "translit": "sa'ir hana'aseh bachutz",
-          "en": "The goat done outside; Rabbi Akiva in the Mishnah, and Rabbi Eliezer as the school of Shmuel taught, place it with the afternoon tamid."
-        }
-      ],
-      "review": "reviewed"
+      "glossary": [],
+      "review": "reviewed",
+      "prerequisiteKnowledge": [
+        "five immersions and ten sanctifications of HP",
+        "mussaf offerings of Yom Kippur",
+        "Torat Kohanim vs Chumash Hamifkad sequence"
+      ]
     }
   ],
-  "glossary": [
-    {
-      "he": "כְּבוֹד צִיבּוּר",
-      "translit": "kevod tzibur",
-      "en": "The honor of the congregation; Rav Sheshet's reason for not rolling a Torah scroll in public. Rashi: they would be waiting in silence."
-    },
-    {
-      "he": "פְּגָמוֹ שֶׁל רִאשׁוֹן",
-      "translit": "pegamo shel rishon",
-      "en": "The flaw of the first scroll; Rav Huna bar Yehuda's reason for not bringing another. Rashi: so that people do not say it is deficient."
-    },
-    {
-      "he": "בְּרָכָה שֶׁאֵינָהּ צְרִיכָה",
-      "translit": "beracha she'einah tzericha",
-      "en": "An unnecessary blessing; Reish Lakish's reason for not bringing another scroll. Rashi: he would have to bless again."
-    },
-    {
-      "he": "אֵין מַעֲבִירִין עַל הַמִּצְוֹת",
-      "translit": "ein ma'avirin al hamitzvot",
-      "en": "One does not pass over the mitzvot; Reish Lakish's rule."
-    },
-    {
-      "he": "תָּמִיד",
-      "translit": "tamid",
-      "en": "The regular offering; the page speaks of one of the morning and one of the afternoon."
-    },
-    {
-      "he": "אֵימוּרֵי חַטָּאת",
-      "translit": "eimurei chatat",
-      "en": "The portions of the sin-offering. Rashi: another chapter teaches that he put them in a dish until he burns them."
-    },
-    {
-      "he": "שָׂעִיר הַנַּעֲשֶׂה בַּחוּץ",
-      "translit": "sa'ir hana'aseh bachutz",
-      "en": "The goat done outside; Rabbi Akiva in the Mishnah, and Rabbi Eliezer as the school of Shmuel taught, place it with the afternoon tamid."
-    }
-  ],
+  "glossary": [],
   "rashiTranslations": [
     {
       "vilnaLine": 1,

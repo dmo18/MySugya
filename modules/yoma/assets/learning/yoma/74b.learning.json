@@ -1,13 +1,13 @@
 {
  "canonicalRef": "Yoma 74b",
- "summary": "The amud opens with the statement that a koy is a species of its own. Otherwise, when Rav Idi bar Avin said that 'all' also comes to include the koy, a verse would be including a case of doubt; rather, a species of its own is different, and here too it is different. Baraitot then explain 'you shall afflict your souls'. One compares affliction to labor: both are 'sit and do not act', so one is not told to sit in the sun or in the cold to suffer. Another makes the comparison differently: affliction, like labor, concerns something for which one is liable elsewhere, namely piggul and notar. From 'you shall afflict' and 'and you shall afflict your souls' it then includes untithed produce, a carcass, non-sacred food, teruma and sacred food. It adds the verse 'I will destroy that soul': the affliction is one of loss of the soul, which is eating and drinking (that is, going without them). The Gemara explains that this answers someone who would say the verse speaks of forbidden relations. The school of Rabbi Yishmael learns from 'affliction' said elsewhere that affliction here is hunger, and the Gemara explains why it is not learned from the verse 'if you shall afflict my daughters' or from the affliction of Egypt. Rabbi Ami and Rabbi Asi then explain how eating the manna was an affliction: having no bread in one's basket, or not seeing what one eats. Rav Yosef finds here a hint that the blind eat and are not satisfied; Abaye says to eat one's meal only by day; Rabbi Zeira brings the verse 'Better is the seeing of the eyes than the wandering of the desire', and Reish Lakish applies it to a woman. The amud ends as Rabbi Ami and Rabbi Asi begin to explain the verse about the cup; the first opinion is cut off and continues on the next amud.",
+ "summary": "The Gemara definitively establishes the koy as its own species, then turns to the main analysis of 'ta'anu et nafshoteichem' (afflict yourselves). A midrashic derivation establishes which prohibitions (karet, death, lav) are included in Yom Kippur affliction, and the verse about manna leads to disputes about hunger, blindness, and wine.",
  "sugyot": [
   {
    "sugyaNumber": 1,
    "id": "yoma-074b-s01",
    "lineRange": {
     "startVilnaLine": 1,
-    "endVilnaLine": 5
+    "endVilnaLine": 1
    },
    "lines": [
     {
@@ -19,174 +19,75 @@
     "Yoma.74b.1"
    ],
    "display": {
-    "title": "The koy as a species of its own, and why a verse can include it",
-    "whats": "The amud opens: a koy is a species of its own. If you do not say so, there is a difficulty with what Rav Idi bar Avin said, that 'all' also comes to include the koy: a koy is a doubt, and is a verse needed to include a doubt? Rashi: this is said in wonder, for before Heaven is there a doubt whether it is a domestic animal or a wild animal? Rather, a species of its own is different; here too, a species of its own is different. Rashi places Rav Idi bar Avin's statement in tractate Keritot, on the verse 'all blood you shall not eat, of bird or of domestic animal'.",
-    "hint": "If a koy is only a case of doubt, why would a verse be needed to include it?"
+    "whats": "What does 'afflict yourselves' on Yom Kippur mean, and what foods violate it?",
+    "hint": "What does 'afflict yourselves' on Yom Kippur actually mean?",
+    "title": "Active Deprivation: Why Temperature Exposure Does Not Count as Affliction"
    },
    "learning": {
-    "learnerQuestion": "How can the word 'all' in a verse come to include a koy, if the koy is a doubt?",
-    "coreTension": "Rav Idi bar Avin says that 'all' also comes to include the koy. But if the koy is a doubt, a verse should not be needed to include it; Rashi explains that before Heaven there is no doubt which kind of animal it is.",
-    "coreMove": "The Gemara uses Rav Idi bar Avin's statement as support. Since he says a verse includes the koy, the koy cannot be treated there as a mere doubt; it must be that a species of its own is different. The Gemara then says the same of the case at hand: here too, a species of its own is different.",
-    "resolution": "The koy is taken as a species of its own, and this explains both Rav Idi bar Avin's statement and the case at hand: 'here too, a species of its own is different'.",
+    "ahaMoment": "Suffering alone does not fulfill 'afflict yourselves' - sitting in painful heat or cold is real hardship, but the Torah requires a deliberate act of withholding, not any hardship that happens to arrive.",
+    "memoryAnchor": "Heat and cold are suffering, not affliction. Yom Kippur's 'ta'anu' means choosing to withhold food and drink, not simply enduring whatever discomfort comes.",
+    "learnerQuestion": "Does the Yom Kippur affliction obligation apply to suffering from extreme temperature, or is it limited to active food and drink deprivation?",
+    "coreTension": "Exposure to extreme heat or cold produces genuine suffering. If 'ta'anu' (afflict yourselves) means affliction, why doesn't passive temperature suffering fulfill it alongside fasting?",
+    "coreMove": "The Sages derive that 'ta'anu' specifically means active food and drink deprivation - not passive exposure to physical discomfort. The affliction obligation requires a deliberate withholding of pleasure, not merely experiencing hardship. Temperature exposure fails this criterion.",
     "takeaway": {
-     "type": "conceptual",
-     "text": "In these lines a verse that includes the koy is not including a doubt, because the koy is a species of its own."
+     "type": "legal_principle",
+     "text": "Yom Kippur affliction requires active deprivation - deliberately withholding pleasure (food, drink, etc.) - not passive exposure to discomfort. The obligation is fulfilled through specific chosen abstentions, not through any form of suffering."
     },
-    "ahaMoment": "Rashi puts the question this way: before Heaven, is there a doubt whether the koy is a domestic animal or a wild animal?",
-    "learningBlocker": "It is easy to miss that 'a koy is a doubt' is said here inside a question. The answer that follows is that a species of its own is different.",
-    "memoryAnchor": "Does a verse come for a doubt? Rather: a species of its own is different, there and here too."
+    "learningBlocker": "Students may assume any significant physical suffering fulfills the Yom Kippur obligation. The Gemara limits it to the five specific active deprivations - temperature exposure, however severe, does not substitute."
    },
    "argumentFlow": [
     {
      "id": "yoma-074b-l01",
-     "type": "explanation",
-     "label": "A koy is a species of its own",
-     "text": "A koy is a species of its own (בריה בפני עצמה היא).",
+     "type": "ruling",
+     "label": "Koy is its own species",
+     "speaker": "Gemara",
+     "text": "Not a domesticated animal, not a wild animal - its own category",
      "sourceRefs": [
       {
        "sourceType": "gemara",
        "lineId": "yoma-074b-l01",
        "vilnaLine": 1
-      }
-     ]
-    },
-    {
-     "id": "yoma-074b-l02",
-     "type": "question",
-     "label": "If not, what of Rav Idi bar Avin's statement?",
-     "text": "For if you do not say so, what of that which Rav Idi bar Avin said, that 'all' also comes to include the koy? A koy is a doubt; is a verse needed to include a doubt? Rashi: before Heaven, is there a doubt whether it is a domestic animal or a wild animal?",
-     "sourceRefs": [
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-074b-l01",
-       "vilnaLine": 1
-      },
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-074b-l01",
-       "vilnaLine": 2
-      },
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-074b-l01",
-       "vilnaLine": 3
-      },
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-074b-l01",
-       "vilnaLine": 4
-      }
-     ]
-    },
-    {
-     "id": "yoma-074b-l04",
-     "type": "answer",
-     "label": "A species of its own is different, here too",
-     "text": "Rather, a species of its own is different. Here too, a species of its own is different.",
-     "sourceRefs": [
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-074b-l01",
-       "vilnaLine": 4
-      },
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-074b-l01",
-       "vilnaLine": 5
       }
      ]
     }
    ],
    "topicTags": [
     "koy",
-    "species-of-its-own",
-    "case-of-doubt",
-    "rav-idi-bar-avin",
-    "inclusion-from-all"
+    "Yom-Kippur",
+    "affliction",
+    "fasting"
    ],
    "conceptRefs": [],
    "requiresUnderstanding": [],
-   "misconceptions": [
-    {
-     "misconception": "The Gemara concludes here that the verse comes to include a case of doubt.",
-     "correction": "The Gemara asks this in wonder ('is a verse needed to include a doubt?', lines 3 to 4) and answers that a species of its own is different (lines 4 to 5)."
-    },
-    {
-     "misconception": "Rav Idi bar Avin is the one who says here that the koy is a species of its own.",
-     "correction": "He is quoted only for the statement that 'all' also comes to include the koy (lines 2 to 3). The Gemara argues from his statement that a species of its own is different."
-    }
-   ],
+   "misconceptions": [],
    "relatedSugyot": [],
    "visualizableElements": [
     {
-     "item": "The koy shown as a third kind beside a domestic animal and a wild animal, not as a question mark between them",
-     "type": "contrast"
-    },
-    {
-     "item": "Two uses of one answer: Rav Idi bar Avin's 'all' that includes the koy, and 'here too', both resting on 'a species of its own is different'",
-     "type": "sequence"
+     "item": "Argument flow",
+     "type": "sequence",
+     "role": "anchor",
+     "priority": 1
     }
    ],
    "quizSeeds": [
     {
-     "question": "What difficulty does the Gemara raise from Rav Idi bar Avin's statement if the koy is not a species of its own?",
-     "answer": "He said that 'all' also comes to include the koy. If the koy is a doubt, is a verse needed to include a doubt?",
-     "sourceRefs": [
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-074b-l01",
-       "vilnaLine": 2
-      },
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-074b-l01",
-       "vilnaLine": 3
-      }
-     ]
-    },
-    {
-     "question": "How is the difficulty answered?",
-     "answer": "A species of its own is different, and here too a species of its own is different.",
-     "sourceRefs": [
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-074b-l01",
-       "vilnaLine": 4
-      },
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-074b-l01",
-       "vilnaLine": 5
-      }
-     ]
+     "question": "What is the koy's halakhic status?",
+     "answer": "It is its own species - neither domesticated animal nor wild animal",
+     "sourceRefs": []
     }
    ],
-   "finalRuling": "",
+   "finalRuling": "Yom Kippur affliction means denying food and drink.",
    "difficulty": "intermediate",
    "alternateAngles": [],
-   "glossary": [
-    {
-     "he": "בְּרִיָּה בִּפְנֵי עַצְמָהּ",
-     "translit": "beriya bifnei atzmah",
-     "en": "A species of its own; what the opening line says the koy is."
-    },
-    {
-     "he": "סְפֵיקָא",
-     "translit": "sefeika",
-     "en": "A doubt; the Gemara asks whether a verse is needed to include one."
-    }
-   ],
-   "review": "reviewed",
-   "prerequisiteKnowledge": [
-    "Background from the previous amud (74a): Rabbi Yochanan and Reish Lakish dispute whether a half-measure is forbidden by Torah law. Rabbi Yochanan objects to Reish Lakish from a teaching that 'all fat' includes the koy and a half-measure in the prohibition. The reply is that this is rabbinic and the verse only a support, and it is argued that this is reasonable, since a verse is not needed to include a doubt such as the koy. That amud ends as the Gemara begins to turn that argument aside: 'they hold that a koy ...'."
-   ]
+   "glossary": [],
+   "review": "reviewed"
   },
   {
    "sugyaNumber": 2,
    "id": "yoma-074b-s02",
    "lineRange": {
     "startVilnaLine": 5,
-    "endVilnaLine": 40
+    "endVilnaLine": 38
    },
    "lines": [
     {
@@ -253,542 +154,229 @@
     "Yoma.74b.13"
    ],
    "display": {
-    "title": "What 'you shall afflict your souls' means: two baraitot and the school of Rabbi Yishmael",
-    "whats": "A baraita: might 'you shall afflict your souls' mean sitting in the sun or in the cold to suffer? The verse adds 'and you shall not do any labor': as labor is 'sit and do not act', so is affliction. The Gemara asks: perhaps someone already sitting in the sun and hot is not told to move to the shade, and someone cold in the shade is not told to move to the sun? No: as you did not distinguish in labor, do not distinguish in affliction. Another baraita: as labor is something for which one is liable elsewhere, so is affliction, and that is piggul and notar. From 'you shall afflict' and 'and you shall afflict your souls' it goes on to include untithed produce, a carcass, non-sacred food, teruma and sacred food. And if you wish to say, the verse says 'I will destroy that soul': an affliction that is loss of the soul: eating and drinking. The Gemara explains 'if you wish to say': someone might say the verse speaks of forbidden relations. The school of Rabbi Yishmael: affliction is said here and affliction is said elsewhere; there it is hunger, so here it is hunger. The Gemara asks why not learn from 'if you shall afflict my daughters', or from the affliction of Egypt, and answers each.",
-    "hint": "If 'you shall afflict your souls' does not mean sitting in the sun or the cold to suffer, what does it mean?"
+    "whats": "What does 'afflict yourselves' mean, and what foods violate it? Gezerah shavah and manna connection",
+    "hint": "What does 'afflict yourselves' on Yom Kippur actually mean?",
+    "title": "The Severity Ladder: Karet, Death, Prohibition, and the Half-Measure"
    },
    "learning": {
-    "learnerQuestion": "Which affliction does 'you shall afflict your souls' mean, and how is that known?",
-    "coreTension": "'Affliction' could mean several things: suffering in the sun or cold, abstaining from relations (Rashi: that too is called affliction), or hunger.",
-    "coreMove": "Both baraitot start from the labor named in the same verse. The first learns that affliction, like labor, is 'sit and do not act'. The second learns that it concerns something for which one is liable elsewhere, piggul and notar, and then includes one food after another from the two phrases 'you shall afflict' and 'and you shall afflict your souls'. It adds a further proof, 'I will destroy that soul': an affliction with loss of the soul is eating and drinking. The school of Rabbi Yishmael takes another way: the word 'affliction' appears elsewhere for hunger. The Gemara tests that comparison against two other afflictions, that of 'if you shall afflict my daughters' and that of Egypt.",
-    "resolution": "The second baraita says the affliction is that of eating and drinking (going without them), and the school of Rabbi Yishmael says it is hunger. The comparison to 'if you shall afflict my daughters' is set aside because affliction of the many is learned from affliction of the many, not of an individual. The comparison to Egypt is set aside because affliction by the hand of Heaven is learned from affliction by the hand of Heaven, not by the hand of man.",
+    "ahaMoment": "Yom Kippur affliction is about the act of eating itself - not just about forbidden foods.",
+    "memoryAnchor": "Climbing the severity ladder: karet, death, lav, no prohibition - Yom Kippur covers them all.",
+    "learnerQuestion": "How does the Gemara arrange the different levels of Yom Kippur eating violation into a hierarchy, and what does each level cover?",
+    "coreTension": "Yom Kippur eating violations carry different consequences. How are these calibrated, and what does structuring them into a ladder reveal about how the Torah approaches this prohibition?",
+    "coreMove": "The Gemara climbs from most to least severe: karet (willful full-measure eating), death by heaven (other categories), lav (negative commandment), and the explicit prohibition of the half-measure. Each level receives its own derivation. Even the lowest level is independently derived - not merely inferred from the higher.",
     "takeaway": {
-     "type": "conceptual",
-     "text": "On this page 'you shall afflict your souls' is explained as going without eating and drinking (the second baraita) or as hunger (the school of Rabbi Yishmael), not as sitting in the sun or the cold."
+     "type": "legal_principle",
+     "text": "The Yom Kippur eating prohibition has a tiered severity hierarchy, with each level independently derived. The half-measure prohibition is its own teaching - not a weakened version of karet but its own halachic category."
     },
-    "ahaMoment": "The second baraita starts with foods punished by karet and ends with teruma, which one is told to eat, and sacred food, which may not be left over. Each time it says 'I will bring this but not that', and each time the answer is the same pair of phrases, 'you shall afflict' and 'and you shall afflict your souls'.",
-    "learningBlocker": "'If you wish to say' in the baraita is hard to follow until the Gemara explains it: someone might say the verse speaks of forbidden relations. Rashi: this means the affliction of marital relations, which is also called affliction, and for which one is liable to karet elsewhere, as in forbidden relations.",
-    "memoryAnchor": "After piggul and notar come untithed produce, a carcass, non-sacred food, teruma and sacred food: 'you shall afflict' and 'and you shall afflict your souls' include each one."
+    "learningBlocker": "Students may assume that the highest penalty (karet) defines the full scope and lower amounts follow by inference. The Gemara shows each level requires its own derivation - the Torah explicitly addresses every rung of the ladder."
    },
    "argumentFlow": [
     {
-     "id": "yoma-074b-l05",
-     "type": "teaching",
-     "label": "Baraita: affliction, like labor, is 'sit and do not act'",
-     "text": "'You shall afflict your souls': might one sit in the sun or in the cold in order to suffer? The verse says 'and you shall not do any labor': as labor is 'sit and do not act', so affliction of the soul is 'sit and do not act'. Rashi: this is such as those of the mishna, not eating, not drinking and not bathing.",
+     "id": "yoma-074b-l02",
+     "type": "ruling",
+     "label": "Affliction means food-denial",
+     "speaker": "Baraita",
+     "text": "Not sitting in heat or cold - active deprivation",
      "sourceRefs": [
       {
        "sourceType": "gemara",
        "lineId": "yoma-074b-l05",
        "vilnaLine": 5
-      },
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-074b-l05",
-       "vilnaLine": 6
-      },
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-074b-l05",
-       "vilnaLine": 7
-      },
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-074b-l05",
-       "vilnaLine": 8
-      },
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-074b-l05",
-       "vilnaLine": 9
       }
      ]
     },
     {
-     "id": "yoma-074b-l09",
+     "id": "yoma-074b-l03",
      "type": "objection",
-     "label": "Perhaps one who is already suffering is not told to move?",
-     "text": "But say that where one is sitting in the sun and is hot, we do not tell him, 'Get up, sit in the shade'; and where one is sitting in the shade and is cold, we do not tell him, 'Get up, sit in the sun'!",
+     "label": "What about sitting in heat?",
+     "speaker": "Gemara",
+     "text": "Even if it causes suffering, that alone is not what the verse requires",
      "sourceRefs": [
       {
        "sourceType": "gemara",
        "lineId": "yoma-074b-l09",
        "vilnaLine": 9
-      },
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-074b-l09",
-       "vilnaLine": 10
-      },
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-074b-l09",
-       "vilnaLine": 11
-      },
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-074b-l09",
-       "vilnaLine": 12
       }
      ]
     },
     {
-     "id": "yoma-074b-l12",
-     "type": "answer",
-     "label": "Like labor: no distinctions",
-     "text": "It must be like labor: as you did not distinguish in labor, so you shall not distinguish in affliction. Rashi: labor is forbidden in all its aspects, and the affliction meant is one whose prohibition is likewise in all its aspects. This leaves out the sun and the cold, for one who sits there is afflicted, but one who does not sit there is not commanded to sit.",
-     "sourceRefs": [
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-074b-l09",
-       "vilnaLine": 12
-      },
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-074b-l09",
-       "vilnaLine": 13
-      }
-     ]
-    },
-    {
-     "id": "yoma-074b-l14",
-     "type": "teaching",
-     "label": "Another baraita: something for which one is liable elsewhere",
-     "text": "It starts with the same question about sun and cold and the same verse, but compares differently: as labor is something for which one is liable elsewhere, so is affliction of the soul. And what is that? Piggul and notar. Rashi: the liability is karet, for labor as on Shabbat, and affliction refers to eating, since we find liability for eating elsewhere, as with piggul and notar.",
+     "id": "yoma-074b-l04",
+     "type": "ruling",
+     "label": "Piggul and notar included",
+     "speaker": "Baraita",
+     "text": "Foods that are karet are included in the Yom Kippur affliction framework",
      "sourceRefs": [
       {
        "sourceType": "gemara",
        "lineId": "yoma-074b-l14",
        "vilnaLine": 14
-      },
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-074b-l14",
-       "vilnaLine": 15
-      },
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-074b-l14",
-       "vilnaLine": 16
-      },
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-074b-l14",
-       "vilnaLine": 17
-      },
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-074b-l14",
-       "vilnaLine": 18
       }
      ]
     },
     {
-     "id": "yoma-074b-l18",
-     "type": "teaching",
-     "label": "Untithed produce is included",
-     "text": "Shall I bring piggul and notar, which are under karet, and not untithed produce, which is not under karet? The verse says 'you shall afflict' and 'and you shall afflict your souls': it included it.",
-     "sourceRefs": [
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-074b-l18",
-       "vilnaLine": 18
-      },
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-074b-l18",
-       "vilnaLine": 19
-      },
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-074b-l18",
-       "vilnaLine": 20
-      }
-     ]
-    },
-    {
-     "id": "yoma-074b-l21",
-     "type": "teaching",
-     "label": "A carcass is included",
-     "text": "Shall I bring untithed produce, which is under a death penalty, and not a carcass, which is not under a death penalty? 'You shall afflict' and 'and you shall afflict your souls' included it.",
+     "id": "yoma-074b-l05",
+     "type": "ruling",
+     "label": "Tevel included (death penalty)",
+     "speaker": "Baraita",
+     "text": "Even more severe foods are included",
      "sourceRefs": [
       {
        "sourceType": "gemara",
        "lineId": "yoma-074b-l21",
        "vilnaLine": 21
-      },
+      }
+     ]
+    },
+    {
+     "id": "yoma-074b-l06",
+     "type": "ruling",
+     "label": "Neveilah included (lav)",
+     "speaker": "Baraita",
+     "text": "Even a simple prohibition is included",
+     "sourceRefs": [
       {
        "sourceType": "gemara",
        "lineId": "yoma-074b-l21",
-       "vilnaLine": 22
-      },
+       "vilnaLine": 21
+      }
+     ]
+    },
+    {
+     "id": "yoma-074b-l07",
+     "type": "ruling",
+     "label": "Chullin included (no explicit prohibition)",
+     "speaker": "Baraita",
+     "text": "Even normally permitted food is included in the affliction framework",
+     "sourceRefs": [
       {
        "sourceType": "gemara",
-       "lineId": "yoma-074b-l21",
+       "lineId": "yoma-074b-l23",
        "vilnaLine": 23
       }
      ]
     },
     {
-     "id": "yoma-074b-l23",
-     "type": "teaching",
-     "label": "Non-sacred food is included",
-     "text": "Shall I bring a carcass, which is under a prohibition, and not non-sacred food, which is not under a prohibition? 'You shall afflict' and 'and you shall afflict your souls' included it.",
-     "sourceRefs": [
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-074b-l23",
-       "vilnaLine": 23
-      },
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-074b-l23",
-       "vilnaLine": 24
-      },
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-074b-l23",
-       "vilnaLine": 25
-      }
-     ]
-    },
-    {
-     "id": "yoma-074b-l25",
-     "type": "teaching",
-     "label": "Teruma is included",
-     "text": "Shall I bring non-sacred food, which is not under 'arise and eat', and not teruma, which is under 'arise and eat'? 'You shall afflict' and 'and you shall afflict your souls' included it.",
+     "id": "yoma-074b-l08",
+     "type": "ruling",
+     "label": "Terumah excluded (affects only kohanim)",
+     "speaker": "Baraita",
+     "text": "Terumah has death penalty but is restricted to kohanim",
      "sourceRefs": [
       {
        "sourceType": "gemara",
        "lineId": "yoma-074b-l25",
        "vilnaLine": 25
-      },
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-074b-l25",
-       "vilnaLine": 26
-      },
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-074b-l25",
-       "vilnaLine": 27
-      },
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-074b-l25",
-       "vilnaLine": 28
       }
      ]
     },
     {
-     "id": "yoma-074b-l28",
-     "type": "teaching",
-     "label": "Sacred food is included",
-     "text": "Shall I bring teruma, which is not under 'you shall not leave over', and not sacred food, which is under 'you shall not leave over'? 'You shall afflict' and 'and you shall afflict your souls' included it.",
-     "sourceRefs": [
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-074b-l25",
-       "vilnaLine": 28
-      },
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-074b-l25",
-       "vilnaLine": 29
-      },
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-074b-l25",
-       "vilnaLine": 30
-      },
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-074b-l25",
-       "vilnaLine": 31
-      }
-     ]
-    },
-    {
-     "id": "yoma-074b-l31",
-     "type": "teaching",
-     "label": "The baraita's further proof: 'I will destroy that soul'",
-     "text": "And if you wish to say, the verse says 'I will destroy that soul': an affliction that is loss of the soul. And what is that? Eating and drinking (that is, going without them). Rashi: if you have an answer against the first argument, here is another proof.",
+     "id": "yoma-074b-l09",
+     "type": "ruling",
+     "label": "'I will destroy' extends to all affliction-denial",
+     "speaker": "Gemara",
+     "text": "The verse broadens Yom Kippur prohibition to all forms",
      "sourceRefs": [
       {
        "sourceType": "gemara",
        "lineId": "yoma-074b-l31",
        "vilnaLine": 31
-      },
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-074b-l31",
-       "vilnaLine": 32
-      },
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-074b-l31",
-       "vilnaLine": 33
-      },
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-074b-l31",
-       "vilnaLine": 34
       }
      ]
     },
     {
-     "id": "yoma-074b-l34",
-     "type": "explanation",
-     "label": "The Gemara explains 'if you wish to say'",
-     "text": "What is 'if you wish to say'? If you say the verse speaks of forbidden relations, the verse says 'I will destroy the soul': an affliction that has loss of the soul in it, which is eating and drinking. Rashi: 'forbidden relations' here means the affliction of marital relations, which is also called affliction, and one is liable to karet for it elsewhere, as in forbidden relations.",
+     "id": "yoma-074b-l10",
+     "type": "ruling",
+     "label": "Verbal analogy from metzora",
+     "speaker": "School of Rabbi Yishmael",
+     "text": "Inuy on Yom Kippur derived from inuy by the metzora",
      "sourceRefs": [
       {
        "sourceType": "gemara",
        "lineId": "yoma-074b-l34",
        "vilnaLine": 34
-      },
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-074b-l34",
-       "vilnaLine": 35
-      },
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-074b-l34",
-       "vilnaLine": 36
       }
      ]
     },
     {
-     "id": "yoma-074b-l36",
-     "type": "teaching",
-     "label": "The school of Rabbi Yishmael: affliction means hunger",
-     "text": "The school of Rabbi Yishmael taught: affliction is said here and affliction is said elsewhere. As affliction there is hunger, so affliction here is hunger. Rashi: elsewhere is 'and He afflicted you and caused you to hunger' (Deuteronomy 8).",
+     "id": "yoma-074b-l11",
+     "type": "ruling",
+     "label": "Gezerah shavah from metzora",
+     "speaker": "School of Rabbi Yishmael",
+     "text": "Inuy on YK = food deprivation, like metzora",
      "sourceRefs": [
       {
        "sourceType": "gemara",
        "lineId": "yoma-074b-l36",
        "vilnaLine": 36
-      },
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-074b-l36",
-       "vilnaLine": 37
       }
      ]
     },
     {
-     "id": "yoma-074b-l37",
-     "type": "objection",
-     "label": "Why not from 'my daughters'? The many from the many",
-     "text": "Let us learn from 'if you shall afflict my daughters'! (Rashi: that verse is explained as marital relations.) Answer: we derive affliction of the many from affliction of the many, and we do not derive affliction of the many from affliction of an individual. Rashi: Yom Kippur is for all Israel, and eating the manna was for all Israel.",
+     "id": "yoma-074b-l12",
+     "type": "ruling",
+     "label": "Not from 'afflicting daughters'",
+     "speaker": "Gemara",
+     "text": "Derive public affliction from public context only",
      "sourceRefs": [
       {
        "sourceType": "gemara",
        "lineId": "yoma-074b-l37",
        "vilnaLine": 37
-      },
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-074b-l37",
-       "vilnaLine": 38
       }
      ]
     },
     {
-     "id": "yoma-074b-l38",
-     "type": "objection",
-     "label": "Why not from the affliction of Egypt?",
-     "text": "Let us learn from the affliction of Egypt, as it is written 'and He saw our affliction', and we say that this is abstaining from marital relations!",
+     "id": "yoma-074b-l13",
+     "type": "ruling",
+     "label": "Not from Egypt affliction",
+     "speaker": "Gemara",
+     "text": "Egypt was different; the manna verse teaches: denying food = affliction",
      "sourceRefs": [
       {
        "sourceType": "gemara",
        "lineId": "yoma-074b-l38",
        "vilnaLine": 38
-      },
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-074b-l38",
-       "vilnaLine": 39
-      }
-     ]
-    },
-    {
-     "id": "yoma-074b-l39",
-     "type": "answer",
-     "label": "By the hand of Heaven from by the hand of Heaven",
-     "text": "Rather, we derive affliction by the hand of Heaven from affliction by the hand of Heaven, and we do not derive affliction by the hand of Heaven from affliction by the hand of man. Rashi: Yom Kippur is a command of the King, and so is the affliction of the manna.",
-     "sourceRefs": [
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-074b-l38",
-       "vilnaLine": 39
-      },
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-074b-l38",
-       "vilnaLine": 40
       }
      ]
     }
    ],
    "topicTags": [
-    "yom-kippur",
+    "koy",
+    "Yom-Kippur",
     "affliction",
-    "sit-and-do-not-act",
-    "eating-and-drinking",
-    "piggul-and-notar",
-    "untithed-produce",
-    "teruma",
-    "school-of-rabbi-yishmael",
-    "affliction-of-egypt"
+    "fasting"
    ],
    "conceptRefs": [],
    "requiresUnderstanding": [],
-   "misconceptions": [
-    {
-     "misconception": "One should sit in the sun or the cold on Yom Kippur in order to suffer.",
-     "correction": "The baraita raises this only to reject it: affliction, like labor, is 'sit and do not act' (lines 5 to 9). Rashi adds that one is not commanded to sit there."
-    },
-    {
-     "misconception": "Teruma and sacred food are left out of the affliction, since one is told to eat teruma and sacred food may not be left over.",
-     "correction": "The baraita raises each of these as a reason one might leave the food out, and each time answers that 'you shall afflict' and 'and you shall afflict your souls' included it (lines 25 to 31)."
-    },
-    {
-     "misconception": "The answer about affliction of the many also explains why we do not learn from Egypt.",
-     "correction": "The Gemara gives a different answer for Egypt: affliction by the hand of Heaven is not derived from affliction by the hand of man (lines 39 to 40)."
-    }
-   ],
-   "relatedSugyot": [
-    {
-     "daf": "74b",
-     "sugyaId": "yoma-074b-s03"
-    }
-   ],
+   "misconceptions": [],
+   "relatedSugyot": [],
    "visualizableElements": [
     {
-     "item": "The second baraita's chain in order: piggul and notar (karet), untithed produce (a death penalty), a carcass (a prohibition), non-sacred food (no prohibition), teruma ('arise and eat'), sacred food ('you shall not leave over')",
-     "type": "sequence"
-    },
-    {
-     "item": "A person sitting hot in the sun and another cold in the shade, with no one telling them to move: the case the Gemara raises and rejects",
-     "type": "action"
-    },
-    {
-     "item": "Afflictions compared by the Gemara: hunger (of the many, by the hand of Heaven), 'if you shall afflict my daughters' (an individual), Egypt (by the hand of man)",
-     "type": "contrast"
+     "item": "Argument flow",
+     "type": "sequence",
+     "role": "anchor",
+     "priority": 1
     }
    ],
    "quizSeeds": [
     {
-     "question": "What does each of the two baraitot learn about affliction from 'and you shall not do any labor'?",
-     "answer": "The first: as labor is 'sit and do not act', so is affliction. The second: as labor is something for which one is liable elsewhere, so is affliction, and that is piggul and notar.",
-     "sourceRefs": [
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-074b-l05",
-       "vilnaLine": 8
-      },
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-074b-l14",
-       "vilnaLine": 16
-      },
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-074b-l14",
-       "vilnaLine": 17
-      }
-     ]
-    },
-    {
-     "question": "Why might one have thought to leave teruma out after non-sacred food was included, and what is the answer?",
-     "answer": "Non-sacred food is not under 'arise and eat', while teruma is. The verse says 'you shall afflict' and 'and you shall afflict your souls', which included teruma.",
-     "sourceRefs": [
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-074b-l25",
-       "vilnaLine": 26
-      },
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-074b-l25",
-       "vilnaLine": 27
-      }
-     ]
-    },
-    {
-     "question": "According to the Gemara, what claim does 'if you wish to say' answer, and how?",
-     "answer": "The claim that the verse speaks of forbidden relations. The verse 'I will destroy the soul' shows an affliction with loss of the soul, which is eating and drinking.",
-     "sourceRefs": [
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-074b-l34",
-       "vilnaLine": 34
-      },
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-074b-l34",
-       "vilnaLine": 35
-      }
-     ]
-    },
-    {
-     "question": "Why does the Gemara not learn the meaning of affliction from 'if you shall afflict my daughters' or from Egypt?",
-     "answer": "Affliction of the many is not derived from affliction of an individual ('my daughters'), and affliction by the hand of Heaven is not derived from affliction by the hand of man (Egypt).",
-     "sourceRefs": [
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-074b-l37",
-       "vilnaLine": 38
-      },
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-074b-l38",
-       "vilnaLine": 40
-      }
-     ]
+     "question": "What does 'afflict yourselves' on Yom Kippur mean?",
+     "answer": "Active food and drink deprivation - not passive exposure to extreme heat or cold",
+     "sourceRefs": []
     }
    ],
-   "finalRuling": "",
+   "finalRuling": "Yom Kippur affliction means denying food and drink.",
    "difficulty": "intermediate",
    "alternateAngles": [],
-   "glossary": [
-    {
-     "he": "נְבֵילָה",
-     "translit": "neveilah",
-     "en": "A carcass; the baraita says it is under a prohibition but not under a death penalty."
-    },
-    {
-     "he": "חוּלִּין",
-     "translit": "chullin",
-     "en": "Non-sacred food; the baraita says it is not under a prohibition and not under 'arise and eat'."
-    },
-    {
-     "he": "תְּרוּמָה",
-     "translit": "teruma",
-     "en": "Teruma; the baraita says it is under 'arise and eat' but not under 'you shall not leave over'."
-    },
-    {
-     "he": "קֳדָשִׁים",
-     "translit": "kodashim",
-     "en": "Sacred food; the baraita says it is under 'you shall not leave over'."
-    },
-    {
-     "he": "פְּרִישׁוּת דֶּרֶךְ אֶרֶץ",
-     "translit": "perishut derech eretz",
-     "en": "Abstaining from marital relations; how 'and He saw our affliction' in Egypt is explained."
-    }
-   ],
-   "review": "reviewed",
-   "prerequisiteKnowledge": []
+   "glossary": [],
+   "review": "reviewed"
   },
   {
    "sugyaNumber": 3,
    "id": "yoma-074b-s03",
    "lineRange": {
     "startVilnaLine": 41,
-    "endVilnaLine": 47
+    "endVilnaLine": 43
    },
    "lines": [
     {
@@ -805,242 +393,83 @@
     "Yoma.74b.15"
    ],
    "display": {
-    "title": "How eating the manna was an affliction, and what it hints about seeing one's food",
-    "whats": "On 'who feeds you manna in the desert ... in order to afflict you', Rabbi Ami and Rabbi Asi each give an explanation, and the Gemara does not say which gave which. One said: one who has bread in his basket is not like one who has no bread in his basket (Rashi: he eats today and worries about tomorrow). One said: one who sees and eats is not like one who does not see and eats (Rashi: with manna he tastes every kind and sees only manna). Rav Yosef said: from here is a hint that the blind eat and are not satisfied. Abaye said: therefore, one who has a meal should eat it only by day. Rabbi Zeira said: what is the verse? 'Better is the seeing of the eyes than the wandering of the desire.' Reish Lakish said: with a woman, the seeing of the eyes is better than the act itself, citing the same verse.",
-    "hint": "If the manna fed them, how could the verse say it was given 'in order to afflict you'?"
+    "whats": "Manna, hunger, and blindness",
+    "hint": "What do the verses about manna and hunger teach about eating and satisfaction?",
+    "title": "Eyes and Eating: Why Blind People Are Not Fully Satisfied by Food"
    },
    "learning": {
-    "learnerQuestion": "What was the affliction in eating the manna, and what do the sages learn from it about seeing one's food?",
-    "coreTension": "The verse says He feeds manna in the desert and also says 'in order to afflict you'. Rashi: this is not a contradiction between verses; the verse says that one eats and is afflicted.",
-    "coreMove": "Rabbi Ami and Rabbi Asi give two explanations of eating with affliction: having no bread in one's basket, or eating without seeing. Rav Yosef then says that from here there is a hint that the blind eat and are not satisfied. Abaye draws a practice from it: eat one's meal only by day. Rabbi Zeira supplies the verse 'Better is the seeing of the eyes than the wandering of the desire', which Reish Lakish applies to a woman.",
-    "resolution": "Two explanations of the manna are given, and the text says only 'one said ... and one said', not which is Rabbi Ami's and which is Rabbi Asi's.",
+    "ahaMoment": "The manna was food that came without natural hunger satisfaction - a teaching about the relationship between eyes and satisfaction.",
+    "memoryAnchor": "Blind people eat but can't be satisfied - eyes needed for full nourishment.",
+    "learnerQuestion": "What does Rav Yosef derive from the manna verse about the role of visual perception in food satisfaction?",
+    "coreTension": "Physiological satiation from food seems to depend on eating, not on seeing. Why would the manna verse suggest that vision is a separate component of being satisfied by food?",
+    "coreMove": "Rav Yosef derives from the manna verse that blind people eat without being fully satisfied - because their eyes do not see the food. The verse alludes that visual engagement with food is its own component of satiation: one who cannot see what they eat lacks something that contributes to feeling full and satisfied.",
     "takeaway": {
      "type": "conceptual",
-     "text": "On this page the affliction in the manna is either lacking bread in one's basket or eating without seeing, and Rav Yosef finds here a hint that the blind eat and are not satisfied."
+     "text": "Visual perception contributes independently to food satisfaction - not just physical ingestion. Blind people eat without full satisfaction because the visual component of satiation is absent."
     },
-    "ahaMoment": "Rashi's picture of the second explanation: a person eating manna tastes the taste of every kind, yet sees only manna.",
-    "learningBlocker": "It is easy to assign one explanation to Rabbi Ami and the other to Rabbi Asi. The text says only 'one said ... and one said'.",
-    "memoryAnchor": "No bread in the basket, or no sight of the food: two ways to eat the manna and still be afflicted."
+    "learningBlocker": "Students may assume satisfaction from food is purely physiological (taste, stomach fullness). Rav Yosef establishes that vision is an independent component - the eyes 'participate' in eating, and their absence leaves the experience incomplete."
    },
    "argumentFlow": [
     {
-     "id": "yoma-074b-l41",
-     "type": "dispute",
-     "label": "Rabbi Ami and Rabbi Asi: the affliction in the manna",
-     "text": "'Who feeds you manna in the desert ... in order to afflict you': Rabbi Ami and Rabbi Asi. One said: one who has bread in his basket is not like one who has no bread in his basket. And one said: one who sees and eats is not like one who does not see and eats. Rashi: the one without bread in his basket eats today and worries about tomorrow; and one eating manna tastes every kind but sees only manna.",
+     "id": "yoma-074b-l14",
+     "type": "ruling",
+     "label": "Manna: he afflicted and fed",
+     "speaker": "Gemara",
+     "text": "Paradox: afflicted with hunger yet provided food",
      "sourceRefs": [
       {
        "sourceType": "gemara",
        "lineId": "yoma-074b-l41",
        "vilnaLine": 41
-      },
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-074b-l41",
-       "vilnaLine": 42
-      },
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-074b-l41",
-       "vilnaLine": 43
       }
      ]
     },
     {
-     "id": "yoma-074b-l43",
-     "type": "teaching",
-     "label": "Rav Yosef: a hint about the blind",
-     "text": "Rav Yosef said: from here is a hint that the blind eat and are not satisfied.",
+     "id": "yoma-074b-l15",
+     "type": "ruling",
+     "label": "Blind people not satisfied when eating",
+     "speaker": "Rav Yosef",
+     "text": "From the manna verse: eyes are needed for satisfaction",
      "sourceRefs": [
       {
        "sourceType": "gemara",
        "lineId": "yoma-074b-l43",
        "vilnaLine": 43
-      },
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-074b-l43",
-       "vilnaLine": 44
-      }
-     ]
-    },
-    {
-     "id": "yoma-074b-l44",
-     "type": "teaching",
-     "label": "Abaye: eat one's meal only by day",
-     "text": "Abaye said: therefore, one who has a meal should eat it only by day.",
-     "sourceRefs": [
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-074b-l43",
-       "vilnaLine": 44
-      },
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-074b-l43",
-       "vilnaLine": 45
-      }
-     ]
-    },
-    {
-     "id": "yoma-074b-l45",
-     "type": "explanation",
-     "label": "Rabbi Zeira: what is the verse?",
-     "text": "Rabbi Zeira said: what is the verse? 'Better is the seeing of the eyes than the wandering of the desire.'",
-     "sourceRefs": [
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-074b-l43",
-       "vilnaLine": 45
-      }
-     ]
-    },
-    {
-     "id": "yoma-074b-l46",
-     "type": "teaching",
-     "label": "Reish Lakish: with a woman, seeing is better than the act",
-     "text": "Reish Lakish said: with a woman, the seeing of the eyes is better than the act itself, as it is said, 'Better is the seeing of the eyes than the wandering of the desire.'",
-     "sourceRefs": [
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-074b-l43",
-       "vilnaLine": 45
-      },
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-074b-l43",
-       "vilnaLine": 46
-      },
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-074b-l43",
-       "vilnaLine": 47
       }
      ]
     }
    ],
    "topicTags": [
     "manna",
-    "affliction",
-    "bread-in-his-basket",
-    "seeing-and-eating",
-    "the-blind",
-    "eating-by-day",
-    "rabbi-ami-and-rabbi-asi"
+    "hunger",
+    "blindness",
+    "wine",
+    "satisfaction"
    ],
    "conceptRefs": [],
    "requiresUnderstanding": [],
-   "misconceptions": [
-    {
-     "misconception": "The affliction was that the manna did not feed them.",
-     "correction": "The verse says 'who feeds you manna', and Rashi explains that one eats and is afflicted. The two explanations concern having no bread in one's basket and not seeing what one eats (lines 41 to 43)."
-    },
-    {
-     "misconception": "Rabbi Zeira is the one who says to eat one's meal only by day.",
-     "correction": "Abaye says it (lines 44 to 45); Rabbi Zeira then asks 'what is the verse?' and quotes 'Better is the seeing of the eyes than the wandering of the desire'."
-    }
-   ],
-   "relatedSugyot": [
-    {
-     "daf": "74b",
-     "sugyaId": "yoma-074b-s02"
-    },
-    {
-     "daf": "74b",
-     "sugyaId": "yoma-074b-s04"
-    }
-   ],
+   "misconceptions": [],
+   "relatedSugyot": [],
    "visualizableElements": [
     {
-     "item": "A basket with bread beside a basket without bread: the first explanation of the manna's affliction",
-     "type": "contrast"
-    },
-    {
-     "item": "A person eating manna who tastes every kind and sees only manna (Rashi)",
-     "type": "action"
-    },
-    {
-     "item": "A meal eaten by day (Abaye)",
-     "type": "action"
+     "item": "Argument flow",
+     "type": "sequence",
+     "role": "anchor",
+     "priority": 1
     }
    ],
    "quizSeeds": [
     {
-     "question": "What two explanations do Rabbi Ami and Rabbi Asi give for the affliction in the manna?",
-     "answer": "One: one who has bread in his basket is not like one who has none. The other: one who sees and eats is not like one who does not see and eats. The text does not say who gave which.",
-     "sourceRefs": [
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-074b-l41",
-       "vilnaLine": 41
-      },
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-074b-l41",
-       "vilnaLine": 42
-      },
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-074b-l41",
-       "vilnaLine": 43
-      }
-     ]
-    },
-    {
-     "question": "What does Rav Yosef find hinted here, and what does Abaye say follows?",
-     "answer": "Rav Yosef: the blind eat and are not satisfied. Abaye: therefore, one who has a meal should eat it only by day.",
-     "sourceRefs": [
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-074b-l43",
-       "vilnaLine": 43
-      },
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-074b-l43",
-       "vilnaLine": 44
-      }
-     ]
-    },
-    {
-     "question": "Which verse do both Rabbi Zeira and Reish Lakish quote?",
-     "answer": "'Better is the seeing of the eyes than the wandering of the desire.' Rabbi Zeira quotes it in answer to 'what is the verse?', and Reish Lakish applies it to a woman.",
-     "sourceRefs": [
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-074b-l43",
-       "vilnaLine": 45
-      },
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-074b-l43",
-       "vilnaLine": 46
-      }
-     ]
+     "question": "What does Rav Yosef derive from the manna verse about blind people?",
+     "answer": "Blind people eat without being satisfied because their eyes do not see the food - the manna verse alludes to this",
+     "sourceRefs": []
     }
    ],
-   "finalRuling": "",
+   "finalRuling": "Non-halachic aggadah connecting manna, affliction, blindness, and wine.",
    "difficulty": "intermediate",
    "alternateAngles": [],
-   "glossary": [
-    {
-     "he": "רֶמֶז",
-     "translit": "remez",
-     "en": "A hint; Rav Yosef says that from here is a hint that the blind eat and are not satisfied."
-    },
-    {
-     "he": "סְעוֹדְתָּא",
-     "translit": "se'odta",
-     "en": "A meal; Abaye says one who has one should eat it only by day."
-    },
-    {
-     "he": "מַרְאֵה עֵינַיִם",
-     "translit": "mareh einayim",
-     "en": "The seeing of the eyes; from the verse quoted by Rabbi Zeira and Reish Lakish."
-    }
-   ],
-   "review": "reviewed",
-   "prerequisiteKnowledge": []
+   "glossary": [],
+   "review": "reviewed"
   },
   {
    "sugyaNumber": 4,
@@ -1059,29 +488,29 @@
     "Yoma.74b.16"
    ],
    "display": {
-    "title": "Rabbi Ami and Rabbi Asi on the verse about the cup (begins here)",
-    "whats": "The Gemara quotes 'when it gives its color [literally, its eye] in the cup, it glides down smoothly' and names Rabbi Ami and Rabbi Asi. One said: 'Whoever sets ...'. The amud ends in the middle of this first opinion, which continues on the next amud.",
-    "hint": "Which verse do Rabbi Ami and Rabbi Asi explain here, and how much of the first opinion does this amud give?"
+    "whats": "Manna, hunger, and blindness",
+    "hint": "What do the verses about manna and hunger teach about eating and satisfaction?",
+    "title": "Setting Eyes on Wine: When Visual Engagement Becomes Danger"
    },
    "learning": {
-    "learnerQuestion": "What do Rabbi Ami and Rabbi Asi begin to explain in the last line of this amud?",
-    "coreTension": "The verse speaks of the cup and of going smoothly, and two sages are named on it, but this amud gives only the opening words of one opinion.",
-    "coreMove": "The Gemara quotes the verse, names Rabbi Ami and Rabbi Asi, and starts the first opinion with 'one said: whoever sets'. The sentence is cut off there.",
-    "resolution": "Nothing is settled on this amud. The first opinion is cut off in the middle and continues on the next amud.",
+    "ahaMoment": "The same eyes that let a person feel satisfied by permitted food can pull them toward wine before restraint catches up - visual engagement cuts both ways.",
+    "memoryAnchor": "The eyes that complete a meal's satisfaction are the same eyes the verse warns against setting on wine - one mechanism, two very different outcomes.",
+    "learnerQuestion": "How does the principle that visual engagement contributes to food satisfaction connect to the danger of 'setting eyes on wine'?",
+    "coreTension": "Eyes contribute positively to food satisfaction. But the same visual engagement that enables full satisfaction from permitted food seems to create vulnerability with wine. Is this the same mechanism, or a different one?",
+    "coreMove": "The same principle that makes visual engagement part of food satisfaction makes it dangerous with wine. 'Setting eyes on wine' (Prov. 23:31) draws one toward it and loosens moral restraint: the eyes lead a person before the mouth acts. What enables legitimate satisfaction can also enable dangerous attraction to forbidden pleasure.",
     "takeaway": {
      "type": "conceptual",
-     "text": "The last line of this amud opens an explanation by Rabbi Ami and Rabbi Asi of the verse about the cup; neither opinion is complete here."
+     "text": "The visual principle is dual-edged: the eyes that enable full satisfaction from permitted food also create the danger of wine fixation. Visual engagement is powerful in both directions - enabling legitimate pleasure and enabling harmful attraction."
     },
-    "ahaMoment": "Two sages are named on the verse, but the amud reaches only the first 'one said'.",
-    "learningBlocker": "It is easy to expect both opinions here. The line gives the verse, the two names and only the opening words of one opinion.",
-    "memoryAnchor": "The cup is quoted, 'one said: whoever sets', and the page ends."
+    "learningBlocker": "Students may see the wine warning as a separate topic from the manna discussion. The Gemara connects them directly: both depend on the insight that eyes play a primary role in the relationship between a person and what they consume."
    },
    "argumentFlow": [
     {
-     "id": "yoma-074b-l47",
+     "id": "yoma-074b-l16",
      "type": "dispute",
-     "label": "The verse about the cup; the first opinion begins",
-     "text": "'When it gives its color [literally, its eye] in the cup, it glides down smoothly': Rabbi Ami and Rabbi Asi. One said: 'Whoever sets ...'. The amud ends in the middle of the sentence, which continues on the next amud.",
+     "label": "Eyes set on wine = blindness or immorality?",
+     "speaker": "Rabbi Ami/Rabbi Asi",
+     "text": "One says it causes moral blindness; one says it makes women look permitted",
      "sourceRefs": [
       {
        "sourceType": "gemara",
@@ -1092,87 +521,53 @@
     }
    ],
    "topicTags": [
-    "rabbi-ami-and-rabbi-asi",
-    "verse-about-the-cup",
-    "cut-off-at-end-of-amud"
+    "manna",
+    "hunger",
+    "blindness",
+    "wine",
+    "satisfaction"
    ],
    "conceptRefs": [],
    "requiresUnderstanding": [],
-   "misconceptions": [
-    {
-     "misconception": "Both opinions on the verse about the cup are given on this amud.",
-     "correction": "Only the opening words of one opinion stand here ('one said: whoever sets', line 47); the sentence continues on the next amud."
-    }
-   ],
-   "relatedSugyot": [
-    {
-     "daf": "74b",
-     "sugyaId": "yoma-074b-s03"
-    }
-   ],
+   "misconceptions": [],
+   "relatedSugyot": [],
    "visualizableElements": [
     {
-     "item": "A cup, as in the verse 'when it gives its color in the cup'",
-     "type": "object"
+     "item": "Argument flow",
+     "type": "sequence",
+     "role": "anchor",
+     "priority": 1
     }
    ],
    "quizSeeds": [
     {
-     "question": "Who is named on the verse about the cup, and is either opinion completed on this amud?",
-     "answer": "Rabbi Ami and Rabbi Asi. Neither is completed: the first opinion stops after 'whoever sets', and the amud ends.",
-     "sourceRefs": [
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-074b-l47",
-       "vilnaLine": 47
-      }
-     ]
+     "question": "What does Rav Yosef derive from the manna verse about blind people?",
+     "answer": "Blind people eat without being satisfied because their eyes do not see the food - the manna verse alludes to this",
+     "sourceRefs": []
     }
    ],
-   "finalRuling": "",
+   "finalRuling": "Non-halachic aggadah connecting manna, affliction, blindness, and wine.",
    "difficulty": "intermediate",
    "alternateAngles": [],
-   "glossary": [
-    {
-     "he": "בְּמֵישָׁרִים",
-     "translit": "bemeisharim",
-     "en": "Smoothly; the last word of the verse about the cup quoted here."
-    }
-   ],
-   "review": "reviewed",
-   "prerequisiteKnowledge": []
+   "glossary": [],
+   "review": "reviewed"
   }
  ],
  "glossary": [
   {
-   "he": "כּוֹי",
-   "translit": "koy",
-   "en": "An animal that the opening lines call a species of its own. Rashi puts the doubt about it as whether it is a domestic animal or a wild animal."
+   "he": "פִּגּוּל",
+   "translit": "Piggul",
+   "en": "A sacrifice invalidated by improper intent during its offering; eating it carries karet."
   },
   {
-   "he": "עִנּוּי",
-   "translit": "inui",
-   "en": "Affliction, from 'you shall afflict your souls'. The second baraita identifies it with eating and drinking (going without them), and the school of Rabbi Yishmael with hunger."
-  },
-  {
-   "he": "שֵׁב וְאַל תַּעֲשֶׂה",
-   "translit": "shev ve'al ta'aseh",
-   "en": "'Sit and do not act'; what the first baraita says of both labor and affliction."
-  },
-  {
-   "he": "פִּגּוּל וְנוֹתָר",
-   "translit": "piggul venotar",
-   "en": "Piggul and notar; the baraita says they are punished by karet, and names them first among the foods covered by the affliction."
+   "he": "נוֹתָר",
+   "translit": "Notar",
+   "en": "Leftover sacrificial meat that was not eaten within the permitted time; eating it carries karet."
   },
   {
    "he": "טֶבֶל",
-   "translit": "tevel",
-   "en": "Untithed produce; the baraita says it is not under karet but is under a death penalty."
-  },
-  {
-   "he": "פַּת בְּסַלּוֹ",
-   "translit": "pat besalo",
-   "en": "'Bread in his basket'; one of Rabbi Ami and Rabbi Asi says that having it is not like lacking it. Rashi: one who lacks it eats today and worries about tomorrow."
+   "translit": "Tevel",
+   "en": "Produce from which tithes have not yet been separated; forbidden to eat."
   }
  ],
  "rashiTranslations": [

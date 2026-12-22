@@ -14,7 +14,8 @@ export default defineConfig({
     // checkout's build, and the run would pass or fail on the wrong code.
     // If the port is taken the run stops with a clear error instead.
     reuseExistingServer: false,
-    timeout: 60_000,
+    // The build validates every page record (list-checked), beside other suites on CI.
+    timeout: 180_000,
   },
   use: {
     baseURL: 'http://127.0.0.1:4173',

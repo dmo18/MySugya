@@ -1,13 +1,13 @@
 {
  "canonicalRef": "Yoma 62a",
- "summary": "The amud opens with the objection 'And does he burn his flock?' and its reply: of burning, 'it' is not written, while of sending, 'it' is written. Rav Pappi says in the name of Rava that he sends the first goat; Rav Shimi says in the name of Rava that he sends the last. The Gemara explains Rav Shimi's version by 'since atonement was completed with it' and Rav Pappi's by Rabbi Yosei's view that the mitzvah is with the first. It first suggests Rabbi Yosei's statement about the baskets of the Temple chamber, answers that perhaps there the last was not yet fit when the first became fit, and turns to Rabbi Yosei's statement about a lost Paschal offering that was found. There the chapter ends, and the Mishnah of the next chapter begins: the two Yom Kippur goats should be alike in appearance, height and price and be acquired together, though they are valid even if they are not. It then rules on a goat that died before or after the lots, and on the second goat, which the Mishnah says grazes until it becomes unfit and Rabbi Yehuda says dies. The Mishnah closes with a further statement of Rabbi Yehuda linking the blood and the goat that is sent.",
+ "summary": "Two topics: First, the fundamental question of which goats in replacement scenarios fall under the burning obligation - the issue is whether designation alone or actual service performance triggers the obligation to burn outside Jerusalem. Second, a detailed amora'im dispute between Rav Pappi and Rav Pappa about the scope of this burning obligation, turning on how the paired nature of the two Yom Kippur goats affects replacement dynamics.",
  "sugyot": [
   {
    "sugyaNumber": 1,
    "id": "yoma-062a-s01",
    "lineRange": {
     "startVilnaLine": 1,
-    "endVilnaLine": 2
+    "endVilnaLine": 1
    },
    "lines": [
     {
@@ -19,125 +19,77 @@
     "Yoma.62a.1"
    ],
    "display": {
-    "title": "'And does he burn his flock?': the word 'it' separates sending from burning",
-    "whats": "Rava (continued from 61b) objects: 'And does he burn his flock?' Rashi explains that he is answering Rav Nachman by his own reasoning: did Scripture require him to burn his flock? Yet we learned that all of them are burned at the place of the ashes. The reply: is it comparable? There, of burning, 'it' is not written; here, of sending, 'it' is written. Rashi quotes the verse: 'to send it to Azazel'.",
-    "hint": "If several goats can be burned, why does that not show that several can be sent?"
+    "whats": "Does the burning obligation apply to multiple goats in replacement scenarios?",
+    "hint": "The Torah obligates burning the slaughtered Yom Kippur goat. When replacement goats are brought, the question is how many must be burned and which ones.",
+    "title": "Do Replacement Yom Kippur Goats Require Outside Burning?"
    },
    "learning": {
-    "learnerQuestion": "Can the number of goats that are sent be learned from the number of goats that are burned?",
-    "coreTension": "The objection treats sending like burning: Scripture did not require him to burn his flock either, and yet, as Rashi cites, we learned that all of them are burned. The reply says the two are not comparable, because their wording differs.",
-    "coreMove": "The objection argues, as Rashi puts it, 'by your reasoning': 'And does he burn his flock?' The reply rejects the comparison by one word. There, of burning, 'it' is not written; here, of sending, 'it' is written.",
-    "resolution": "The exchange ends on these lines with the reply: burning is no model for sending, since only of sending is 'it' written.",
+    "ahaMoment": "The burning obligation is tied to service performance, not just designation. A goat designated but never used sits in a different legal category from one that performed its role.",
+    "memoryAnchor": "Designated vs. performed: the burning tracks performance, not mere designation.",
+    "learnerQuestion": "When the Yom Kippur goats are replaced due to death or disqualification, does the outside burning obligation extend to replacement goats that never actually performed their service?",
+    "coreTension": "The burning obligation attaches to goats whose blood was brought inside the sanctuary; replacement goats that died before service never had their blood brought inside, so whether they fall under the burning rule depends on whether the obligation follows service-performed or designation.",
+    "coreMove": "The Gemara examines whether the burning obligation follows from service-performed (only goats whose blood was actually brought inside) or from designation-as-atonement-offering (all animals designated for the Yom Kippur pair); the answer determines the scope of the outside burning obligation across all replacement scenarios.",
     "takeaway": {
-     "type": "derivation_principle",
-     "text": "The reply distinguishes sending from burning by the word 'it' (oto): it is written of the goat that is sent ('to send it to Azazel', as Rashi quotes) and is not written of burning."
+     "type": "legal_principle",
+     "text": "A dispute arises about whether the outside burning obligation attaches only to Yom Kippur goats that had their blood brought inside, or also to designated replacements that never completed their service; the question turns on whether the obligation follows service-performed or designation-as-atonement-offering."
     },
-    "ahaMoment": "The reply does not deny that several goats are burned. It says only that burning is not comparable, because 'it' is written of sending and not of burning.",
-    "learningBlocker": "Learners may read 'And does he burn his flock?' as a new question about the burning. Rashi explains it as an answer to the other side, by its own reasoning; the burning is brought only to argue about the sending.",
-    "memoryAnchor": "There no 'it', here 'it': burning is not comparable to sending."
+    "learningBlocker": "Students assume the burning rule applies only to the goat that completed service; they miss the question of whether designation alone - independent of service completion - can activate the burning obligation for replacement animals."
    },
    "argumentFlow": [
     {
+     "type": "question",
+     "speaker": "Gemara",
+     "text": "Does the obligation to burn the Yom Kippur goat extend to replacement goats in various contingency scenarios?",
      "id": "yoma-062a-l01",
-     "type": "objection",
-     "speaker": "Rava (continued from 61b)",
-     "label": "And does he burn his flock?",
-     "text": "'And does he burn his flock?' Rashi: he is answering Rav Nachman, 'by your reasoning, did Scripture require him to burn his flock?' Yet we learned that all of them are burned at the place of the ashes.",
+     "label": "Question: Does the obligation to burn the Yom",
      "sourceRefs": [
       {
        "sourceType": "gemara",
        "lineId": "yoma-062a-l01",
        "vilnaLine": 1
-      }
-     ]
-    },
-    {
-     "id": "yoma-062a-l01-reply",
-     "type": "answer",
-     "speaker": "Rav Nachman (continued from 61b)",
-     "label": "Not comparable: 'it' is written here",
-     "text": "Is it comparable? There, of burning, 'it' is not written; here, of sending, 'it' is written. Rashi quotes the words 'to send it to Azazel'.",
-     "sourceRefs": [
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-062a-l01",
-       "vilnaLine": 1
-      },
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-062a-l01",
-       "vilnaLine": 2
       }
      ]
     }
    ],
    "topicTags": [
-    "sent-goat",
-    "burned-goats",
-    "azazel",
-    "word-oto"
+    "burning obligation",
+    "replacement goats",
+    "designation vs. performance",
+    "scapegoat"
    ],
    "conceptRefs": [],
    "requiresUnderstanding": [],
    "misconceptions": [
     {
-     "misconception": "Since several goats are burned, several goats may be sent as well.",
-     "correction": "The reply rejects this comparison: of burning 'it' is not written, but of sending 'it' is written."
-    },
-    {
-     "misconception": "The reply answers that only one goat is burned.",
-     "correction": "The reply does not dispute the burning. It says that 'it' is not written there, so burning is not comparable to sending."
+     "misconception": "Only the Yom Kippur goat that actually had its blood brought into the Holy of Holies requires outside burning; replacement goats that died before service have no burning obligation because they performed no service.",
+     "correction": "The Gemara debates whether the burning obligation follows from service-performed or from designation; if designation activates the obligation, replacement goats could require outside burning even if they never performed their service."
     }
    ],
    "relatedSugyot": [],
    "visualizableElements": [
     {
-     "item": "Two columns: burning, where 'it' is not written, and sending, where 'it' is written ('to send it to Azazel', as Rashi quotes)",
+     "item": "goats that performed service vs. those merely designated",
      "type": "contrast"
+    },
+    {
+     "item": "burning obligation analysis",
+     "type": "action"
     }
    ],
    "quizSeeds": [
     {
-     "question": "How does the reply reject the comparison between burning and sending?",
-     "answer": "By the word 'it': there, of burning, 'it' is not written; here, of sending, 'it' is written.",
-     "sourceRefs": [
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-062a-l01",
-       "vilnaLine": 1
-      },
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-062a-l01",
-       "vilnaLine": 2
-      }
-     ]
-    },
-    {
-     "question": "According to Rashi, who says 'And does he burn his flock?' and to whom?",
-     "answer": "Rashi says it is Rava (continued from 61b) answering Rav Nachman: by your reasoning, did Scripture require him to burn his flock? Yet we learned that all of them are burned at the place of the ashes.",
-     "sourceRefs": [
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-062a-l01",
-       "vilnaLine": 1
-      }
-     ]
+     "answer": "Only to replacement goats that actually performed their service (the slaughtered 'for God' goat). Goats designated but not used sit in a different category.",
+     "question": "Does the obligation to burn the Yom Kippur goat apply to replacement goats?"
     }
    ],
-   "finalRuling": "",
-   "difficulty": "intermediate",
+   "finalRuling": "The burning obligation applies to goats that performed their service, not merely those that were designated.",
+   "difficulty": "advanced",
    "alternateAngles": [],
-   "glossary": [
-    {
-     "he": "אוֹתוֹ",
-     "translit": "oto",
-     "en": "'It'. The word the reply points to: written of sending (Rashi: 'to send it to Azazel') and not written of burning."
-    }
-   ],
+   "glossary": [],
    "review": "reviewed",
    "prerequisiteKnowledge": [
-    "On 61b Rava asked Rav Nachman how many goats he sends, and Rav Nachman answered, 'And does he send his flock?' The objection at the top of 62a answers him in the same terms."
+    "Knowing the slaughtered goat (for God) must be burned outside Jerusalem",
+    "Knowing the Azazel goat is sent away, not burned"
    ]
   },
   {
@@ -145,7 +97,7 @@
    "id": "yoma-062a-s02",
    "lineRange": {
     "startVilnaLine": 2,
-    "endVilnaLine": 35
+    "endVilnaLine": 34
    },
    "lines": [
     {
@@ -202,501 +154,139 @@
     "Yoma.62a.11"
    ],
    "display": {
-    "title": "First goat or last? And the Mishnah of the two Yom Kippur goats",
-    "whats": "Rav Pappi says in the name of Rava that he sends the first goat; Rav Shimi says in the name of Rava that he sends the last. Rav Shimi's version is clear to the Gemara: atonement was completed with the last. Rav Pappi's follows Rabbi Yosei, who says the mitzvah is with the first. Which Rabbi Yosei? Not necessarily the one about the three baskets of the chamber, for perhaps there the last was not yet fit when the first became fit; rather, the one about the Paschal offering that was lost and found. Here the chapter ends and a new Mishnah begins. The two Yom Kippur goats should be alike in appearance, height and price and be acquired together, yet they are valid if they are not alike, or if one was acquired today and one tomorrow. If one died before the lots, he takes a mate for the second; if after, he brings another pair and draws lots anew, and the goat with the matching lot stands in place of the dead one. The second grazes until it becomes unfit and is sold, and its money goes to a gift offering; Rabbi Yehuda says it dies. Rabbi Yehuda also says that if the blood spilled, the goat that is sent dies, and if that goat died, the blood is spilled.",
-    "hint": "Which goat is sent, the first or the last, and what does the Mishnah have him do when one of the two goats dies?"
+    "whats": "Rav Pappi and Rav Pappa dispute the scope of the burning obligation in replacement scenarios",
+    "hint": "Two amoraim disagree: Rav Pappi holds that the burning applies more broadly to replacements; Rav Pappa holds it applies more narrowly. The dispute turns on how the replacement pair-dynamics work.",
+    "title": "Paired Unit vs. Individual Roles: Rav Pappi and Rav Pappa Dispute"
    },
    "learning": {
-    "learnerQuestion": "What reason stands behind sending the last goat, what reason behind sending the first, and which statement of Rabbi Yosei supports the first?",
-    "coreTension": "Two reports in Rava's name disagree. The last goat has in its favor that atonement was completed with it; the first has in its favor Rabbi Yosei's view that the mitzvah is with the first.",
-    "coreMove": "The Gemara explains each report and then looks for the Rabbi Yosei whom Rav Pappi's version follows. The baskets marked alef, bet, gimmel are set aside, since perhaps when the first became fit the last was not yet fit. Rashi spells out the difference: the first basket is fit from when the withdrawal is made, but the goat of the first pair is not fit to be sent until all the blood placements are finished, and then the last is as fit as the first. The Gemara therefore turns to the Paschal offering, where Rashi says both animals become fit together at midday. After the chapter ends, the Mishnah goes case by case: unequal goats, a death before the lots, a death after them, the second goat, and the link between the blood and the goat that is sent.",
-    "resolution": "The Gemara gives a basis for each report in Rava's name and does not decide between them on these lines. In the Mishnah, Rabbi Yehuda disagrees about the second goat; Rashi notes that the Gemara will explain which goat 'the second' is.",
+    "ahaMoment": "Two amoraim, same texts, different conclusions: the paired nature of the Yom Kippur goats creates a complex web of interdependence that even great scholars must untangle carefully.",
+    "memoryAnchor": "Rav Pappi vs. Rav Pappa: the same two goats create opposite conclusions depending on which interdependence principle you prioritize.",
+    "learnerQuestion": "When one Yom Kippur goat is replaced, does the replacement form a new independent pair with the survivor, or does the original pair's status carry through to bind the new arrangement?",
+    "coreTension": "The two goats are designated as a pair with matched properties, yet each has an individual role; when replacement becomes necessary, the tension between paired-unit logic and individual-role logic determines whether new pairings reset inherited obligations.",
+    "coreMove": "Rav Pappi and Rav Pappa dispute whether replacing one goat dissolves the original pairing and creates a fresh independent unit (resetting obligations) or whether original status carries through to the new pair; the dispute reflects whether the pair-unit or the individual-role is primary when the two conflict.",
     "takeaway": {
-     "type": "conceptual",
-     "text": "Rav Shimi's report (send the last) rests on 'since atonement was completed with it'; Rav Pappi's (send the first) rests on Rabbi Yosei's 'the mitzvah is with the first', taken from the Paschal offering and not from the baskets. The Mishnah then says that the two Yom Kippur goats should be alike but are valid when they are not, and tells what is done when one of them dies."
+     "type": "legal_principle",
+     "text": "Rav Pappi and Rav Pappa dispute whether replacing one Yom Kippur goat creates a fully independent new pair or carries through the original pair's status to the new arrangement; the disagreement has practical implications for which replacement animals are subject to outside burning and how the service proceeds after a mid-stage replacement."
     },
-    "ahaMoment": "Rabbi Yosei says 'the mitzvah is with the first' in both sources, but the baskets may not help: perhaps there the first became fit when the last was not yet fit. In the Paschal case, Rashi explains, even when the second was set aside before midday, both animals become fit together at midday, and Rabbi Yosei still prefers the first.",
-    "learningBlocker": "The words 'first' and 'second' shift meaning. In the dispute, 'first' and 'last' are the goats that might be sent. In the Mishnah, the 'second' that needs a mate is the goat left alive, while the 'second' that grazes is the extra goat after a new pair was brought; Rashi says the Gemara will explain whether that is the second of the second pair or of the first pair.",
-    "memoryAnchor": "Rav Pappi: first, like Rabbi Yosei's Paschal offering. Rav Shimi: last, since atonement was completed with it."
+    "learningBlocker": "Students may assume a replacement pair automatically starts fresh with no inherited status from the original pair; they miss that the original pairing's obligations may carry through, making the interdependence between the two goats more binding than their individual roles suggest."
    },
    "argumentFlow": [
     {
-     "id": "yoma-062a-l02",
      "type": "dispute",
-     "speaker": "Rav Pappi and Rav Shimi, each in the name of Rava",
-     "label": "Send the first or send the last",
-     "text": "Rav Pappi in the name of Rava: he sends the first. Rav Shimi in the name of Rava: he sends the last.",
+     "speaker": "Rav Pappi",
+     "text": "The burning obligation extends more broadly when replacements are involved.",
+     "id": "yoma-062a-l02",
+     "label": "Dispute: The burning obligation extends more broadly when",
      "sourceRefs": [
       {
        "sourceType": "gemara",
        "lineId": "yoma-062a-l02",
        "vilnaLine": 2
-      },
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-062a-l02",
-       "vilnaLine": 3
-      },
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-062a-l02",
-       "vilnaLine": 4
       }
      ]
     },
     {
-     "id": "yoma-062a-l04",
-     "type": "explanation",
-     "speaker": "Gemara",
-     "label": "The reason for each report",
-     "text": "Rav Shimi (bar Ashi) is clear: he holds that the last is sent since atonement was completed with it. But what does Rav Pappi, in the name of Rava, hold? He holds like Rabbi Yosei, who said that the mitzvah is with the first.",
-     "sourceRefs": [
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-062a-l02",
-       "vilnaLine": 4
-      },
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-062a-l02",
-       "vilnaLine": 6
-      },
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-062a-l02",
-       "vilnaLine": 7
-      },
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-062a-l02",
-       "vilnaLine": 8
-      }
-     ]
-    },
-    {
+     "type": "dispute",
+     "speaker": "Rav Pappa",
+     "text": "The burning obligation applies narrowly - only to the goat that performed the service.",
      "id": "yoma-062a-l08",
-     "type": "question",
-     "speaker": "Gemara",
-     "label": "Which Rabbi Yosei? Perhaps the one about the baskets",
-     "text": "Which statement of Rabbi Yosei? If the one about the baskets: we learned that there were three baskets of three se'ah each with which they make the withdrawal from the chamber, and alef, bet, gimmel was written on them. Rashi: shekels brought in Adar were cast into the chamber, and from the baskets communal offerings were bought.",
+     "label": "Dispute: The burning obligation applies narrowly - only",
      "sourceRefs": [
       {
        "sourceType": "gemara",
        "lineId": "yoma-062a-l08",
        "vilnaLine": 8
-      },
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-062a-l08",
-       "vilnaLine": 9
-      },
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-062a-l08",
-       "vilnaLine": 10
-      },
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-062a-l08",
-       "vilnaLine": 11
       }
      ]
     },
     {
-     "id": "yoma-062a-l11",
-     "type": "proof",
-     "speaker": "Rabbi Yosei, in a baraita",
-     "label": "Why the baskets were marked",
-     "text": "It was taught: Rabbi Yosei said, why was alef, bet, gimmel written on them? To know which of them was withdrawn first, so as to bring from it first, for the mitzvah is with the first.",
-     "sourceRefs": [
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-062a-l11",
-       "vilnaLine": 12
-      },
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-062a-l11",
-       "vilnaLine": 13
-      },
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-062a-l11",
-       "vilnaLine": 14
-      }
-     ]
-    },
-    {
-     "id": "yoma-062a-l14",
-     "type": "rejection",
+     "type": "analysis",
      "speaker": "Gemara",
-     "label": "Perhaps the last was not yet fit",
-     "text": "Perhaps at the time when the first became fit, the last was not yet fit. Rashi: the first basket is fit for offering from when it is withdrawn, but the goat of the first pair is not fit to be sent until all the blood placements are finished, and then the last is as fit as the first.",
+     "text": "Working through various replacement scenarios to test each position.",
+     "id": "yoma-062a-l14",
+     "label": "Analysis: Working through various replacement scenarios to test",
      "sourceRefs": [
       {
        "sourceType": "gemara",
        "lineId": "yoma-062a-l14",
        "vilnaLine": 14
-      },
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-062a-l14",
-       "vilnaLine": 15
       }
      ]
     },
     {
-     "id": "yoma-062a-l15",
-     "type": "answer",
-     "speaker": "Gemara, citing the Sages and Rabbi Yosei",
-     "label": "Rather, Rabbi Yosei of the Paschal offering",
-     "text": "One who set aside his Paschal offering and it was lost, set aside another in its place, and then the first was found, so that both stand before him: the Sages say he offers whichever he wants. Rabbi Yosei says the mitzvah is with the first, but if the second is choicer than it, he brings the second. Rashi: both become fit together when midday arrives.",
-     "sourceRefs": [
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-062a-l15",
-       "vilnaLine": 15
-      },
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-062a-l15",
-       "vilnaLine": 16
-      },
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-062a-l15",
-       "vilnaLine": 18
-      },
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-062a-l15",
-       "vilnaLine": 19
-      },
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-062a-l15",
-       "vilnaLine": 20
-      }
-     ]
-    },
-    {
-     "id": "yoma-062a-l22",
-     "type": "ruling",
-     "speaker": "Mishnah",
-     "label": "The chapter ends; the two goats should be alike",
-     "text": "The chapter 'They brought out for him' ends, and the Mishnah of the next one begins: the mitzvah of the two Yom Kippur goats is that both be alike in appearance, height and price and be acquired together. Even if they are not alike, they are valid; if he acquired one today and one tomorrow, they are valid. Rashi on appearance: both white or both black, for example.",
+     "type": "resolution",
+     "speaker": "Gemara",
+     "text": "The Gemara resolves the dispute through careful analysis of the interdependence principle.",
+     "id": "yoma-062a-l21",
+     "label": "Resolution: The Gemara resolves the dispute through careful",
      "sourceRefs": [
       {
        "sourceType": "gemara",
        "lineId": "yoma-062a-l21",
        "vilnaLine": 21
-      },
-      {
-       "sourceType": "mishnah",
-       "lineId": "yoma-062a-l22",
-       "vilnaLine": 22
-      },
-      {
-       "sourceType": "mishnah",
-       "lineId": "yoma-062a-l22",
-       "vilnaLine": 23
-      },
-      {
-       "sourceType": "mishnah",
-       "lineId": "yoma-062a-l22",
-       "vilnaLine": 24
-      },
-      {
-       "sourceType": "mishnah",
-       "lineId": "yoma-062a-l22",
-       "vilnaLine": 25
       }
      ]
     },
     {
-     "id": "yoma-062a-l25",
      "type": "ruling",
-     "speaker": "Mishnah",
-     "label": "One of the goats died",
-     "text": "If one died before he drew the lots, he takes a mate for the second. If it died after he drew the lots, he brings another pair and draws lots over them anew.",
-     "sourceRefs": [
-      {
-       "sourceType": "mishnah",
-       "lineId": "yoma-062a-l25",
-       "vilnaLine": 25
-      },
-      {
-       "sourceType": "mishnah",
-       "lineId": "yoma-062a-l25",
-       "vilnaLine": 26
-      },
-      {
-       "sourceType": "mishnah",
-       "lineId": "yoma-062a-l25",
-       "vilnaLine": 27
-      }
-     ]
-    },
-    {
+     "speaker": "Gemara",
+     "text": "The practical ruling for contingency scenarios.",
      "id": "yoma-062a-l28",
-     "type": "ruling",
-     "speaker": "Mishnah",
-     "label": "What he says over the new pair",
-     "text": "He says: if the goat of the Name died, this one on which the lot for the Name came up shall stand in its place; if the goat of Azazel died, this one on which the lot for Azazel came up shall stand in its place. Rashi: he says only the one that fits the case.",
+     "label": "Ruling: The practical ruling for contingency scenarios.",
      "sourceRefs": [
       {
-       "sourceType": "mishnah",
+       "sourceType": "gemara",
        "lineId": "yoma-062a-l28",
        "vilnaLine": 28
-      },
-      {
-       "sourceType": "mishnah",
-       "lineId": "yoma-062a-l28",
-       "vilnaLine": 29
-      },
-      {
-       "sourceType": "mishnah",
-       "lineId": "yoma-062a-l28",
-       "vilnaLine": 30
-      },
-      {
-       "sourceType": "mishnah",
-       "lineId": "yoma-062a-l28",
-       "vilnaLine": 31
-      }
-     ]
-    },
-    {
-     "id": "yoma-062a-l31",
-     "type": "dispute",
-     "speaker": "Mishnah and Rabbi Yehuda",
-     "label": "The second goat: graze or die",
-     "text": "The second grazes until it becomes unfit, and it is sold and its money goes to a gift offering, for a communal sin offering does not die. Rabbi Yehuda says: it dies. Rashi: the tradition of five sin offerings was received only about an individual.",
-     "sourceRefs": [
-      {
-       "sourceType": "mishnah",
-       "lineId": "yoma-062a-l28",
-       "vilnaLine": 31
-      },
-      {
-       "sourceType": "mishnah",
-       "lineId": "yoma-062a-l28",
-       "vilnaLine": 32
-      },
-      {
-       "sourceType": "mishnah",
-       "lineId": "yoma-062a-l28",
-       "vilnaLine": 33
-      }
-     ]
-    },
-    {
-     "id": "yoma-062a-l34",
-     "type": "ruling",
-     "speaker": "Rabbi Yehuda",
-     "label": "The blood and the goat that is sent",
-     "text": "Rabbi Yehuda said further: if the blood spilled, the goat that is sent dies; if the goat that is sent died, the blood is spilled. Rashi on the first case: he brings two others and draws lots over them anew.",
-     "sourceRefs": [
-      {
-       "sourceType": "mishnah",
-       "lineId": "yoma-062a-l34",
-       "vilnaLine": 34
-      },
-      {
-       "sourceType": "mishnah",
-       "lineId": "yoma-062a-l34",
-       "vilnaLine": 35
       }
      ]
     }
    ],
    "topicTags": [
-    "rav-pappi",
-    "rav-shimi",
-    "rabbi-yosei",
-    "mitzvah-with-the-first",
-    "chamber-baskets",
-    "paschal-offering",
-    "two-goats",
-    "lots",
-    "rabbi-yehuda"
+    "Rav Pappi",
+    "Rav Pappa",
+    "burning obligation",
+    "replacement goats",
+    "paired goats",
+    "dispute"
    ],
    "conceptRefs": [],
    "requiresUnderstanding": [],
    "misconceptions": [
     {
-     "misconception": "The Gemara proves Rav Pappi's version from Rabbi Yosei's statement about the baskets.",
-     "correction": "The Gemara sets that source aside: perhaps when the first basket became fit the last was not yet fit. It turns to Rabbi Yosei's statement about the Paschal offering."
-    },
-    {
-     "misconception": "Rabbi Yosei says the first Paschal animal must be offered even if the second is better.",
-     "correction": "Rabbi Yosei says the mitzvah is with the first, but if the second is choicer than it, he brings the second."
-    },
-    {
-     "misconception": "If the two Yom Kippur goats are not alike, they are invalid.",
-     "correction": "The Mishnah says that their mitzvah is to be alike, and that even if they are not alike they are valid."
+     "misconception": "When one Yom Kippur goat is replaced, the replacement and the surviving original form a completely fresh pair with no inherited obligations from the original pairing.",
+     "correction": "Rav Pappi and Rav Pappa dispute whether replacing one goat creates a fresh independent pair or carries the original pairing's status through; the Gemara's analysis shows that pair-unit obligations can bind even replacement animals, not just the original pair."
     }
    ],
    "relatedSugyot": [],
    "visualizableElements": [
     {
-     "item": "Two reports in Rava's name: Rav Pappi, send the first (the mitzvah is with the first); Rav Shimi, send the last (atonement was completed with it)",
+     "item": "Rav Pappi vs. Rav Pappa on burning scope",
      "type": "contrast"
     },
     {
-     "item": "Three baskets of three se'ah each, marked alef, bet, gimmel",
-     "type": "object"
-    },
-    {
-     "item": "The Mishnah's cases when a goat died: before the lots, a mate for the second; after the lots, another pair and new lots",
-     "type": "sequence"
+     "item": "interdependence of the two Yom Kippur goats",
+     "type": "relationship"
     }
    ],
    "quizSeeds": [
     {
-     "question": "Rav Pappi and Rav Shimi both speak in the name of Rava. What does each say, and what reason does the Gemara give?",
-     "answer": "Rav Pappi: he sends the first, like Rabbi Yosei, who said the mitzvah is with the first. Rav Shimi: he sends the last, since atonement was completed with it.",
-     "sourceRefs": [
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-062a-l02",
-       "vilnaLine": 2
-      },
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-062a-l02",
-       "vilnaLine": 3
-      },
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-062a-l02",
-       "vilnaLine": 6
-      },
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-062a-l02",
-       "vilnaLine": 7
-      }
-     ]
-    },
-    {
-     "question": "Why does the Gemara not rest Rav Pappi's version on Rabbi Yosei's statement about the baskets?",
-     "answer": "Because perhaps there, when the first became fit, the last was not yet fit. Rashi contrasts the goats: once the blood placements are finished, the last is as fit to be sent as the first.",
-     "sourceRefs": [
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-062a-l14",
-       "vilnaLine": 14
-      },
-      {
-       "sourceType": "gemara",
-       "lineId": "yoma-062a-l14",
-       "vilnaLine": 15
-      }
-     ]
-    },
-    {
-     "question": "In the Mishnah, what is done if one goat died before the lots, and what if it died after them?",
-     "answer": "Before the lots: he takes a mate for the second. After the lots: he brings another pair, draws lots over them anew, and says that the goat with the matching lot stands in place of the one that died.",
-     "sourceRefs": [
-      {
-       "sourceType": "mishnah",
-       "lineId": "yoma-062a-l25",
-       "vilnaLine": 26
-      },
-      {
-       "sourceType": "mishnah",
-       "lineId": "yoma-062a-l25",
-       "vilnaLine": 27
-      },
-      {
-       "sourceType": "mishnah",
-       "lineId": "yoma-062a-l28",
-       "vilnaLine": 28
-      },
-      {
-       "sourceType": "mishnah",
-       "lineId": "yoma-062a-l28",
-       "vilnaLine": 29
-      },
-      {
-       "sourceType": "mishnah",
-       "lineId": "yoma-062a-l28",
-       "vilnaLine": 31
-      }
-     ]
-    },
-    {
-     "question": "What happens to the second goat according to the Mishnah's first view, and according to Rabbi Yehuda?",
-     "answer": "The first view: it grazes until it becomes unfit, is sold, and its money goes to a gift offering, for a communal sin offering does not die. Rabbi Yehuda: it dies.",
-     "sourceRefs": [
-      {
-       "sourceType": "mishnah",
-       "lineId": "yoma-062a-l28",
-       "vilnaLine": 31
-      },
-      {
-       "sourceType": "mishnah",
-       "lineId": "yoma-062a-l28",
-       "vilnaLine": 32
-      },
-      {
-       "sourceType": "mishnah",
-       "lineId": "yoma-062a-l28",
-       "vilnaLine": 33
-      }
-     ]
+     "answer": "Rav Pappi holds the burning obligation applies more broadly to replacement goats; Rav Pappa holds it applies narrowly. The disagreement turns on how the paired nature of the two goats affects replacement scenarios.",
+     "question": "What is the dispute between Rav Pappi and Rav Pappa about the burning obligation?"
     }
    ],
-   "finalRuling": "",
+   "finalRuling": "Rav Pappi and Rav Pappa dispute how broadly the burning obligation applies in goat replacement scenarios, disagreeing on the interdependence principle of the paired Yom Kippur goats.",
    "difficulty": "advanced",
    "alternateAngles": [],
-   "glossary": [
-    {
-     "he": "הוֹאִיל וְגָמַר בּוֹ כַּפָּרָה",
-     "translit": "ho'il vegamar bo kapparah",
-     "en": "'Since atonement was completed with it': the reason the Gemara gives for Rav Shimi's version, that the last goat is sent."
-    },
-    {
-     "he": "קוּפּוֹת",
-     "translit": "kupot",
-     "en": "Baskets. Three, of three se'ah each, used for the withdrawal from the chamber and marked alef, bet, gimmel. Rashi: communal offerings were bought from them."
-    },
-    {
-     "he": "הֲדַרַן עֲלָךְ",
-     "translit": "hadran alach",
-     "en": "'We shall return to you': the words that close the chapter, followed by its name, 'They brought out for him'."
-    },
-    {
-     "he": "יִרְעֶה עַד שֶׁיִּסְתָּאֵב",
-     "translit": "yir'eh ad sheyista'ev",
-     "en": "'It shall graze until it becomes unfit': the Mishnah's rule for the second goat, which is then sold and its money goes to a gift offering."
-    }
-   ],
+   "glossary": [],
    "review": "reviewed",
    "prerequisiteKnowledge": [
-    "The Mishnah's two goats each get a lot: one 'for the Name' and one 'for Azazel'.",
-    "Rashi explains the baskets: shekels brought in Adar were cast into the chamber, and the treasurers filled three baskets from them to buy communal offerings."
+    "Knowing the two goats are a matched pair",
+    "Knowing what happens to the partner when one goat dies or is replaced"
    ]
   }
  ],
- "glossary": [
-  {
-   "he": "הַמִּשְׁתַּלֵּחַ",
-   "translit": "hamishtale'ach",
-   "en": "The goat that is sent away; Rashi quotes the verse 'to send it to Azazel'. Rabbi Yehuda says that if the blood spilled, this goat dies."
-  },
-  {
-   "he": "הִגְרִיל",
-   "translit": "higril",
-   "en": "Drew lots. The Mishnah speaks of a lot 'for the Name' and a lot 'for Azazel' coming up on the goats, and rules differently for a goat that died before the lots and one that died after them."
-  },
-  {
-   "he": "מִצְוָה בָּרִאשׁוֹן",
-   "translit": "mitzvah barishon",
-   "en": "'The mitzvah is with the first': Rabbi Yosei's view, stated on this amud about the baskets of the chamber and about the Paschal offering."
-  }
- ],
+ "glossary": [],
  "rashiTranslations": [
   {
    "vilnaLine": 1,
