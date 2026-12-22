@@ -1,0 +1,276 @@
+{
+ "reviewId": "mc1-44a-c2",
+ "daf": "44a",
+ "pageReading": "L1-3: tannaitic source on ma'amar (continued from 43b): minor from betrothal only with father's consent; na'arah with hers or father's, unlike kiddushin. L4-7: Rabbi Yosei b. R. Chanina restated as R. Yochanan's reason. L7-11: Gemara objects from ma'amar; answers it is against her will, following Rabbi (baraita Rabbi vs Sages). L11-17: their sources. L17-19: support for R. Yochanan. L19-22: Reish Lakish: it is R. Yehuda (two hands). L22-25: should have said divorce; conceded. L25-28: she is already bound, which also answers for R. Yochanan. L28-31: mishna raised against Reish Lakish; answered R. Yehuda. L31-35: clause identified by Rabba as R. Shimon. L35-39: baraita on oaths (Meir, Yehuda, Eliezer, Shimon). L39-40: all R. Shimon, agency like R. Yehuda. L40-44: R. Asi, R. Zeira, R. Avin's report. L44-46: R. Nachman b. Yitzchak on the name. L46: Rava asks R. Nachman; L47 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Tannaitic source (continued from 43b)",
+   "problem": "This step is the Gemara's question and the answer given for Reish Lakish on this amud, not a continued tannaitic source.",
+   "fix": "Gemara, answering for Reish Lakish",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "אמר לך ר\"ל הא מני"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three hands do not acquire as one",
+   "problem": "The Hebrew says two hands, not three.",
+   "fix": "two hands do not acquire as one",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "אין שתי ידים זוכות"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion: An act that needs consent and an act that can be done without it need not follow the same rule",
+   "problem": "The page states no halachic ruling; this is the write-up's own takeaway presented as halacha.",
+   "fix": "Leave empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "שאני מאמר הואיל וזקוקה ועומדת"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "Nothing on the page or in its Rashi mentions Rambam or any later ruling.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "כולה ר' שמעון היא ובשליחות"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice)",
+   "quote": "This became the accepted practice in later generations.",
+   "problem": "Nothing on the page says anything about later practice.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     46
+    ],
+    "quote": "למאי נפקא מינה למירמא דידיה אדידיה"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states it: there was no time in between to forget",
+   "problem": "The Gemara gives only the image; the explanation about no time to forget and telling it on leaving the study hall is Rashi's.",
+   "fix": "Rashi explains it: there was no time in between to forget, because Rabbi Avin told him as soon as he left the study hall.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     44
+    ],
+    "quote": "אין כמין ימא לטיגני הוא"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "\"And it is Rabbi\" - who says that ma'amar",
+   "problem": "The English belongs to line 8; line 5 says 'to him; but divorce, which can be against her will'.",
+   "fix": "to him; but divorce, which can be against her will",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "לו אבל גירושין שישנה בעל כרחה"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "to him; but divorce, which can be against her will",
+   "problem": "The English belongs to line 5; line 8 says 'it is. \"And it is Rabbi\" - who says that ma'amar'.",
+   "fix": "it is. \"And it is Rabbi\" - who says that ma'amar",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8,
+     8
+    ],
+    "quote": "ורבי היא דאמר מאמר"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "her own consent, which is not so in betrothal\". \"This one",
+   "problem": "The English belongs to line 21; line 16 says 'that what it teaches about ma'amar, either she or'.",
+   "fix": "that what it teaches about ma'amar, \"either she or",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16,
+     16
+    ],
+    "quote": "דהא דקתני גבי מאמר"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "that what it teaches about ma'amar, \"either she or",
+   "problem": "The English belongs to line 16; line 21 says 'her own consent, which is not so in betrothal. That one'.",
+   "fix": "her own consent, which is not so in betrothal\". \"That one",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21,
+     21
+    ],
+    "quote": "עצמה מה שאין כן בקידושין"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "Rabbi Yehuda agrees as well",
+   "problem": "Rashi says Rabbi Yehuda disagrees (פליג) in divorce too, not that he agrees.",
+   "fix": "Rabbi Yehuda disagrees as well and says that two hands do not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "פליג ר' יהודה נמי ואמר"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S3",
+   "rule": "S3 emphasis / attribution",
+   "quote": "and that ma'amar is different because she is already bound to the yavam",
+   "problem": "The 'already bound' distinction is the Gemara's own question and answer about Rabbi Yehuda, not stated as Reish Lakish's words.",
+   "fix": "The Gemara adds that for Rabbi Yehuda ma'amar is different because she is already bound.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "ורבי יהודה מאי שנא"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[2].argumentFlow[0].sourceRefs[1].vilnaLine"
+   ],
+   "severity": "S3",
+   "rule": "P2",
+   "quote": "Rabbi Avin was there",
+   "problem": "The words saying Rabbi Avin was there stand on line 42; line 41 has only the opening 'ר''.",
+   "fix": "vilnaLine 42",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     42
+    ],
+    "quote": "אבין הוא דעייל ואמר"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "The mishna cross-reference '(46b)' in the English of kiddushin-044a-l31 cannot be checked from the packet.",
+  "The Deuteronomy verse numbers and the Yevamot 8b reference were not checked against an outside text."
+ ]
+}

@@ -1,0 +1,8 @@
+1. Entries filled: 233 of 233 (s01: 104, s02: 65, s03: 64). That includes the page summary, the glossary, 16 sweep notes per topic, the end states (COMPLETE, COMPLETE, MID_QUESTION) and an s01 continuity declaration to 43b lines 14-28.
+2. Claims quoted: 360, from the Gemara lines, Rashi and, for background, speaker and related-topic entries only, 43b. I judged each entry against the Hebrew.
+3. Defects recorded: S1 0, S2 0, S3 0. Nothing was marked in the sweeps and I wrote no leadRuling. Three points I weighed and did not count as defects, each with a note in the ledger:
+   - s01 `coreMove` says "like divorce". Rashi 23-24 supports this for "against her will" only; line 24 separately says ma'amar resembles betrothal.
+   - s02 `relatedSugyot[1].reason` describes the neighbouring topic. The words on how the group sided (line 42, Rashi 63) stand outside s02's range, so I quoted only line 40 and Rashi 62, which stay in range.
+   - s03 points to 44b for Rava's question without saying what it is, which P1 allows.
+4. Checker result: `ledger check: PASS`. The first run gave 8 problems: 6 for the missing continuity declaration and 2 for quotes outside a topic's range. I fixed all 8. I have no problem to report in the Sefaria English or the layout, which I read but did not audit line by line.
+5. Ledger file: /tmp/mc/44a/mc1-44a-l2/ledger.json. I used a temporary script only to write down my own claims, quotes and notes, and removed it afterwards. mc1-44a-l2

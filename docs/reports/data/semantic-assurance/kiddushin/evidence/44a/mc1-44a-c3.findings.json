@@ -1,0 +1,257 @@
+{
+ "reviewId": "mc1-44a-c3",
+ "daf": "44a",
+ "pageReading": "Lines 1-3: the tannaitic source continued from 43b: ma'amar with a minor only with her father's consent, with a na'arah either way, unlike betrothal. 4-7: the reason of R. Yochanan restated by R. Yosei b. R. Chanina: betrothal is with consent, so father and not she; divorce is against her will, so either. 7-9: objection from ma'amar, which is with consent; answer: ma'amar against her will, following Rabbi. 10-17: baraita of Rabbi and the Sages, derivation from relations with a yevama or from betrothal. 17-22: the closing words support R. Yochanan; Reish Lakish: it is R. Yehuda, two hands do not acquire as one. 22-25: should have said divorce; answer: said betrothal because ma'amar resembles it. 25-28: ma'amar differs because she is already bound, which also answers for R. Yochanan. 28-31: the mishna 'a man betroths his daughter' against Reish Lakish; he says it too is R. Yehuda. 31-35: but the dates clause was identified by Rabba as R. Shimon; perhaps R. Yehuda agrees on that. 35-39: baraita of oaths shows he does not. 39-40: rather it is all R. Shimon, who holds like R. Yehuda about agency. 40-44: R. Asi asks R. Zeira, who reports from R. Avin that the group sided with R. Yochanan and Reish Lakish cried out from the verse; R. Avin is reliable, from sea to frying pan. 44-46: Rav Nachman bar Yitzchak reports it from R. Avin unspecified, to set his statements against each other. 46-47: Rava begins a question to Rav Nachman, left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: later practice credited",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "מאי טעמיה דר' יוחנן אליבא דרבנן"
+   },
+   "problem": "Neither the Gemara nor Rashi on this page mentions the Rambam or any later ruling; the lines only explain Rabbi Yochanan's reason.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Tannaitic source (continued from 43b)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "אמר לך ר\"ל הא מני"
+   },
+   "problem": "The step is the Gemara's question and the answer given for Reish Lakish, not the words of the tannaitic source.",
+   "fix": "Gemara, for Reish Lakish"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three hands do not acquire as one",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "אין שתי ידים זוכות כאחת"
+   },
+   "problem": "The Hebrew says two hands, not three.",
+   "fix": "two hands do not acquire as one"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "about agency he disagrees with Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "ובשליחות סבר לה כרבי יהודה"
+   },
+   "problem": "The Gemara says that about agency Rabbi Shimon holds like Rabbi Yehuda. The field also contradicts the resolution and step 7.",
+   "fix": "about agency he agrees with Rabbi Yehuda"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Mishnah given as baraita)",
+   "quote": "Gemara, citing the baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "תנן האיש מקדש את בתו"
+   },
+   "problem": "The quotation is introduced by tnan and is the Mishnah, as the title and whats of this topic say; it is not a baraita.",
+   "fix": "Gemara, citing the Mishnah"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: To say that a source follows one sage, every clause of it must fit that sage.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "אלא כולה ר' שמעון היא"
+   },
+   "problem": "These lines settle only whose view the mishna is. They state no halachic ruling, and the text is the write-up's own takeaway presented as halacha.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (one name for another)",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "אשכחיה לרבי זירא אמר ליה"
+   },
+   "problem": "Rabbi Asi met and questioned Rabbi Zeira, who had not gone and passed on Rabbi Avin's report. The write-up gives Rava in his place throughout.",
+   "fix": "Rabbi Zeira in each of these places"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].argumentFlow[6].speaker",
+    "sugyot[2].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (one name for another)",
+   "quote": "Rabbi Zeira",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46
+    ],
+    "quote": "בעא מיניה רבא מרב נחמן"
+   },
+   "problem": "It is Rava who asks Rav Nachman the question that begins at the foot of the page, as the step's own source note says.",
+   "fix": "Rava asked Rav Nachman"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "who claim from him, \"give us the deposit that is",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "כי מקבל ליה איהו נמי על כרחיה"
+   },
+   "problem": "The English belongs to Rashi line 52. This line says that when the father receives the divorce, he too receives it against his will.",
+   "fix": "When he receives it, he too receives it against his will."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "When he receives it, he too receives it against his will.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52
+    ],
+    "quote": "תובעין אותו תן לנו פקדון שיש"
+   },
+   "problem": "The English belongs to Rashi line 7. This line describes the five people claiming a deposit.",
+   "fix": "who claim from him, \"give us the deposit that is"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed meaning",
+   "quote": "he agrees about divorce",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "דבגירושין פליג דאיתנייהו בעל"
+   },
+   "problem": "Rashi says Rabbi Yehuda disagrees (palig) about divorce; the English says the opposite.",
+   "fix": "he disagrees about divorce, which can be against"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "he is exempt for only one",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "כלל אינו חייב אלא אחת"
+   },
+   "problem": "The Hebrew says he is liable for only one; exempt reverses it.",
+   "fix": "he is liable for only one"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 457,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna; background claims about 43b beyond the context lines given; the Old French glosses."
+ ]
+}

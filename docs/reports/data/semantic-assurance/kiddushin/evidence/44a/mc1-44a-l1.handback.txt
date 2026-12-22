@@ -1,0 +1,5 @@
+1. Entries filled: 233 of 233, over 3 topics (kiddushin-044a-s01, s02, s03). Every sweep category has a note and `found: false`. `dafEndState` is MID_QUESTION for all three. s01 also has a continuity declaration to 43b lines 15-28.
+2. Claims quoted: 339, each with its own Hebrew quote. Every METADATA entry has a specific note instead.
+3. Defects recorded: S1 0, S2 0, S3 0. Two remarks are left in notes, not filed as defects. s01 `learning.coreTension` leaves "young woman" implicit. The s03 step-01 link "Rabbi Avin was there" gives line 41, but his name begins line 42 of the same segment.
+4. Checker result: PASS. The first run failed on the missing continuity declaration and on two related-topic quotes outside their topic's range. I added the declaration and re-quoted those two from Gemara line 28 with Rashi 41, and from Rashi 62. I saw no problem in the Sefaria English or the Hebrew layout, but I did not audit those layers separately.
+5. Ledger: /tmp/mc/44a/mc1-44a-l1/ledger.json. I wrote no `leadRuling`. mc1-44a-l1

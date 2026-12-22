@@ -1,0 +1,297 @@
+{
+ "reviewId": "mc1-44a-d1",
+ "daf": "44a",
+ "pageReading": "Lines 1-3: end of a tannaitic source begun on 43b: ma'amar with a minor needs her father's consent, with a na'arah hers or her father's, unlike betrothal. 4-7: the reason of Rabbi Yosei son of Rabbi Chanina for Rabbi Yochanan is restated: betrothal needs consent, so the father and not she; divorce can be against her will, so either. 7-8: objection, ma'amar needs consent and yet either will do. 9-11: that is ma'amar against her will, following Rabbi against the Sages. 11-17: Rabbi learns from relations with a yevama, the Sages from betrothal. 17-19: the closing words of the source support Rabbi Yochanan. 19-22: Reish Lakish can assign it to Rabbi Yehuda. 22-25: then it should say divorce; the wording follows ma'amar, which resembles betrothal. 25-28: for Rabbi Yehuda ma'amar differs since she is already bound, and this also answers for Rabbi Yochanan. 28-31: the mishna, he or his agent and not she or hers, is raised against Reish Lakish, who can say it is Rabbi Yehuda. 31-34: but the dates clause was identified by Rabba as Rabbi Shimon's. 34-39: could Rabbi Yehuda agree with him on separate statements? A baraita on oaths (Rabbi Meir, Rabbi Yehuda, Rabbi Eliezer, Rabbi Shimon) shows not. 39-40: so all is Rabbi Shimon, who holds like Rabbi Yehuda on agency. 40-44: Rabbi Asi asks Rabbi Zeira, who passes on Rabbi Avin's report that the group sided with Rabbi Yochanan while Reish Lakish cried out from the verse; Rabbi Avin is reliable, as from sea to pan. 44-46: Rav Nachman bar Yitzchak reports it from Rabbi Avin with no further name, which matters for setting his statements against each other. 46: Rava asks Rav Nachman; the question is on the next amud. 47: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion: An act that needs consent and an act that can be done without it need not follow the same rule",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     28
+    ],
+    "quote": "הואיל וזקוקה ועומדת"
+   },
+   "problem": "No line of this topic states a halachic ruling. The field turns the write-up's own conceptual takeaway into a ruling, and the topic ends with possible answers for both amoraim.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabba",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "תיובתא דר\"ל אמר לך ר\"ל הא נמי רבי יהודה היא"
+   },
+   "problem": "The mishna is raised against Reish Lakish, and it is Reish Lakish who can answer that it is Rabbi Yehuda's. The write-up names Rabba instead.",
+   "fix": "Replace Rabba with Reish Lakish in all these fields."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabba",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     31
+    ],
+    "quote": "תיובתא דר\"ל"
+   },
+   "problem": "The objection from the mishna is raised by the Gemara against Reish Lakish. Rabba does not speak here (nor does Reish Lakish, who is the one objected to).",
+   "fix": "Gemara, citing the Mishnah"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Reish Lakish",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "ואמר רבה ר\"ש היא"
+   },
+   "problem": "The identification of the dates clause as Rabbi Shimon's is said by Rabba, not by Reish Lakish. In display.whats the wrong words are \"was identified by Reish Lakish as Rabbi Shimon's view\".",
+   "fix": "Rabba; and in display.whats \"was identified by Rabba as Rabbi Shimon's view\"."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "he is exempt for only one",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "כלל אינו חייב אלא אחת"
+   },
+   "problem": "The baraita says that one who spoke generally is liable for only one. Exempt reverses it.",
+   "fix": "he is liable for only one"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three dates",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "התקדשי לי בתמרה זו התקדשי לי בזו"
+   },
+   "problem": "The clause quoted has two dates: with this date, and with this one. It does not mention three.",
+   "fix": "A clause about two dates",
+   "doubt": true
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states it: there was no time in between to forget",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     66
+    ],
+    "quote": "לא היתה לו שהות שכחה בנתים"
+   },
+   "problem": "The Gemara gives only the image of the sea and the frying pan. The explanation that there was no time to forget is Rashi's, as step 4 and the quiz of this same topic say.",
+   "fix": "and Rashi explains it: there was no time in between to forget"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "וליכא דאשגח ביה"
+   },
+   "problem": "Nothing on the page speaks of later practice. The page says the group sided with Rabbi Yochanan and no one paid attention to Reish Lakish, so the added sentence also points the wrong way.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "\"And about separate statements he holds like Rabbi Shimon\" - that it does not count",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "בה בכל דהו: השתא דאתית להכי"
+   },
+   "problem": "The English belongs to Rashi line 56 and does not translate this line.",
+   "fix": "of her with anything at all. \"Now that you have come to this\" -"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "to a perutah. \"It is Rabbi Shimon, who says\" - about five",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "דתלית טעמא משום דזקוקה ועומדת"
+   },
+   "problem": "The English belongs to Rashi line 51 and does not translate this line.",
+   "fix": "that you make the reason depend on her being bound and standing,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "that you make the reason depend on her being bound and standing,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "לפרוטה: ר\"ש היא דאמר. גבי חמשה"
+   },
+   "problem": "The English belongs to Rashi line 34 and does not translate this line.",
+   "fix": "to a perutah. \"It is Rabbi Shimon, who says\" - about five"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "of her with anything at all. \"Now that you have come to this\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56
+    ],
+    "quote": "ובפרטי סבר לה כר\"ש. דלא חשיב"
+   },
+   "problem": "The English belongs to Rashi line 33 and does not translate this line.",
+   "fix": "\"And about separate statements he holds like Rabbi Shimon\" - that it does not count"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed statement",
+   "quote": "he is exempt for only one",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54
+    ],
+    "quote": "אינו חייב אלא אחת"
+   },
+   "problem": "Rashi says he is liable for only one. Exempt reverses it.",
+   "fix": "he is liable for only one"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-044a-l17].en"
+   ],
+   "severity": "S3",
+   "rule": "brief step 6, bold words not in the Hebrew",
+   "quote": "<b>a young woman,</b>",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-044a-l17",
+    "quote": "מִדְּקָתָנֵי סֵיפָא: ״מַה שֶּׁאֵין כֵּן בְּקִידּוּשִׁין״"
+   },
+   "problem": "The words are bold, as if translated, but this segment's Hebrew does not have the word for a young woman. The content is right as a gloss.",
+   "fix": "Show \"a young woman,\" without bold.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 440,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "The shown English of segment kiddushin-044a-l31 places the dates mishna on 46b. From memory it stands on 46a, but the packet does not show either page.",
+  "The Old French words in Rashi 63 and 67 were read only as transcribed.",
+  "Whether the related topics on 43b and 44b match their descriptions beyond the context lines given."
+ ]
+}
