@@ -8210,7 +8210,7 @@ const DAF_CONTENT = {
               {
                 sourceType: "gemara",
                 lineId: "kiddushin-044b-l06",
-                vilnaLine: 8,
+                vilnaLine: 9,
                 note: "Asleep or awake"
               }
             ]
