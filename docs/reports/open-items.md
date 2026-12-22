@@ -31,6 +31,14 @@ Classification key:
 
 ---
 
+## Second module: Kiddushin 42a to 44b (added 2026-12-22)
+
+Six pages, 17 sugyot, published and labelled "Not yet checked". DEFERRED-ROADMAP:
+measured certification of the six pages, and the owner's ruling on the Sefaria English
+at 44b l41. Details: `modules/kiddushin/MODULE.md`. The rest of this document is about Yoma.
+
+---
+
 ## Current verified platform state (VERSION 15.357, `main`)
 
 - Corpus: Yoma, 173 daf (2a-88a), 492 sugyot, 8,854 `rashiTranslations` and

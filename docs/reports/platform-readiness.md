@@ -344,6 +344,8 @@ tractate is never deployed by default - promoting it to production
 requires an explicit, separate decision to set `publishable: true` and
 update the deploy workflow's module selection, exactly mirroring how
 Yoma itself is the only module ever selected today.
+(Superseded on 2026-12-22: the owner selected Kiddushin 42a to 44b, and the
+workflow now builds both with `npm run build:site`.)
 
 **No real second tractate was started or selected during this closure
 campaign or Phase 4.** `demotractate` remains the only non-Yoma

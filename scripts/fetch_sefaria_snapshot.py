@@ -24,7 +24,8 @@ import urllib.request
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
-TRACTATE = {"yoma": ("Yoma", 2, "88a")}
+# module: (Sefaria title, first daf number, last amud in the module's scope)
+TRACTATE = {"yoma": ("Yoma", 2, "88a"), "kiddushin": ("Kiddushin", 42, "44b")}
 
 
 def daf_list(module: str) -> list[str]:

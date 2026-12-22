@@ -3443,19 +3443,28 @@ const SHAS = [
   { seder: "Kodashim", he: "קֳדָשִׁים", masechtot: [["Zevachim","zevachim"],["Menachot","menachot"],["Chullin","chullin"],["Bekhorot","bekhorot"],["Arakhin","arakhin"],["Temurah","temurah"],["Keritot","keritot"],["Meilah","meilah"],["Tamid","tamid"]] },
   { seder: "Taharot",  he: "טָהֳרוֹת",  masechtot: [["Niddah","niddah"]] },
 ];
+function dafSpan(mod) {
+  return mod.dafRange.first + "-" + mod.dafRange.last;
+}
 function ShasMap() {
   const liveById = useMemo(() => {
     const m = {};
     MYSUGYA_MANIFEST.forEach(mod => { m[mod.id] = mod; });
     return m;
   }, []);
-  const liveCount = MYSUGYA_MANIFEST.length;
+  // A module marked `partial` in manifest.js holds only its dafRange, so it is
+  // counted apart from the masechtot that are here in full.
+  const partialCount = MYSUGYA_MANIFEST.filter(mod => mod.partial).length;
+  const liveCount = MYSUGYA_MANIFEST.length - partialCount;
   const total = SHAS.reduce((a, s) => a + s.masechtot.length, 0);
   return (
     <div className="shas">
       <div className="shas-legend">
         <span className="shas-legend-item"><span className="shas-swatch shas-swatch-live" />{liveCount} live</span>
-        <span className="shas-legend-item"><span className="shas-swatch" />{total - liveCount} coming</span>
+        {partialCount > 0 && (
+          <span className="shas-legend-item"><span className="shas-swatch shas-swatch-live" />{partialCount} in part</span>
+        )}
+        <span className="shas-legend-item"><span className="shas-swatch" />{total - liveCount - partialCount} coming</span>
       </div>
       <div className="shas-sedarim">
         {SHAS.map(s => (
@@ -3468,9 +3477,9 @@ function ShasMap() {
               {s.masechtot.map(([name, slug]) => {
                 const live = liveById[slug];
                 return live ? (
-                  <a className="shas-cell shas-cell-live" key={slug} href={"?module=" + slug} title={name}>
+                  <a className="shas-cell shas-cell-live" key={slug} href={"?module=" + slug} title={live.partial ? name + " " + dafSpan(live) : name}>
                     <span className="shas-cell-he" lang="he" translate="no" dir="rtl">{live.title_he}</span>
-                    <span className="shas-cell-en">{name}</span>
+                    <span className="shas-cell-en">{live.partial ? name + " " + dafSpan(live) : name}</span>
                   </a>
                 ) : (
                   <span className="shas-cell" key={slug} title={name + " - coming soon"}>
@@ -3501,7 +3510,7 @@ function TractateCard({ mod }) {
           <span lang="he" translate="no" dir="rtl">{seder.he}</span>
           {" · "}{mod.seder}
         </span>
-        <span className="tc-live"><span className="tc-live-dot" aria-hidden="true" />Live</span>
+        <span className="tc-live"><span className="tc-live-dot" aria-hidden="true" />{mod.partial ? "In part" : "Live"}</span>
       </div>
       <div className="tc-body">
         <span className="tc-title-he" lang="he" translate="no" dir="rtl">{mod.title_he}</span>
@@ -3576,8 +3585,8 @@ function HelpOverlay({ open, onClose }) {
         <span className="help-beta-pill">Open beta · work in progress</span>
         <p className="help-lead">
           A free Talmud study companion, in active development. All of Yoma is live,
-          its learning notes are being re-checked against the Hebrew source, and more
-          masechtot are being added over time.
+          its learning notes are being re-checked against the Hebrew source, and
+          Kiddushin 42a to 44b is here too. More is being added over time.
         </p>
         <ul className="help-list">
           <li><strong>Pick a masechta</strong> from the home page, or press <kbd>/</kbd> to jump straight to any daf.</li>
@@ -3600,7 +3609,7 @@ function LandingPage() {
   const startUrl = firstMod ? "?module=" + firstMod.id : "#tractates";
   const startName = firstMod ? firstMod.title : "Yoma";
   const amudimTotal = MYSUGYA_MANIFEST.reduce((a, m) => a + (m.totalDaf || 0), 0);
-  const liveCount = MYSUGYA_MANIFEST.length;
+  const liveCount = MYSUGYA_MANIFEST.filter(m => !m.partial).length;
   const shasTotal = SHAS.reduce((a, s) => a + s.masechtot.length, 0);
 
   const [data, setData] = useState(null);
@@ -3686,8 +3695,8 @@ function LandingPage() {
           <p className="landing-beta-note">
             <span className="lbn-pill">Beta</span>
             All of Yoma is live. Its learning notes are being re-checked against the
-            Hebrew source, page by page, and more masechtot are on the way. This is an
-            early, evolving release.
+            Hebrew source, page by page. Kiddushin 42a to 44b is here too, not yet
+            checked, and more is on the way. This is an early, evolving release.
             <button type="button" className="lbn-link" onClick={() => setHelpOpen(true)}>
               How it works
             </button>

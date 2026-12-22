@@ -56,6 +56,9 @@ jobs:
       - name: Yoma offline validation gates
         run: npm run validate:offline:yoma
 
+      - name: Kiddushin offline validation gates
+        run: npm run validate:offline:kiddushin
+
       - name: Semantic toolchain syntax check
         run: python3 -m py_compile scripts/semantic_certification.py scripts/validate_semantic_certification.py scripts/semantic_self_heal.py scripts/semantic_daf_packet.py scripts/semantic_review_state.py scripts/semantic_repair_scope_v2.py scripts/make_semantic_repair_manifest.py scripts/migrate_certification_schema_v2.py scripts/campaign_packet.py scripts/test_semantic_certification.py scripts/test_semantic_self_heal.py scripts/test_semantic_certification_v2.py scripts/test_campaign_packet.py
 
@@ -124,12 +127,12 @@ jobs:
           python3 scripts/validate_semantic_certification.py --module yoma --ratchet --base "$MB"
 
       - name: Build production site
-        # Explicit module selection (Phase 3 Step 4A): GitHub Pages must
-        # deploy Yoma and nothing else, even after a second module exists
-        # under modules/. This is a code-level guard, not "true by absence
-        # of alternatives" - build.mjs also refuses to build any
+        # Explicit module selection (Phase 3 Step 4A): GitHub Pages deploys
+        # the tractates named in the build:site script (package.json) and
+        # nothing else. This is a code-level guard, not "true by absence of
+        # alternatives" - build.mjs also refuses to build any
         # non-publishable module into dist/ at all (see scripts/build.mjs).
-        run: npm run build -- --module yoma
+        run: npm run build:site
 
       - name: Verify deployable HTML
         run: npm run check:deploy-html
@@ -142,6 +145,10 @@ jobs:
         # can blank a single page (React error 31) while every validator and
         # the sampled run stay green. Costs about 100 seconds.
         run: SCHEMA_FIELDS_DAF=all npm run test:browser
+
+      - name: Run the Kiddushin browser checks
+        # Every authored field and every Rashi association on all six pages.
+        run: npm run test:browser:kiddushin
 
       - name: Run fixture onboarding proof
         # Phase 3 row 34: the fixture-onboarding proof (Step 6) was
@@ -157,14 +164,14 @@ jobs:
         # that the already-committed fixture resolves correctly.
         run: npm run test:module-scaffold
 
-      - name: Rebuild the deployable site (Yoma only)
+      - name: Rebuild the deployable site (published tractates only)
         # npm test, the browser suite and the proofs above rebuild dist/ with
         # their own settings, so rebuild with the explicit module selection
         # right before upload and check it (pipeline review 2026-12-11).
         run: |
-          npm run build -- --module yoma
+          npm run build:site
           npm run check:deploy-html
-          test "$(ls dist/modules)" = "yoma" || { echo "dist/modules holds more than yoma: $(ls dist/modules)"; exit 1; }
+          test "$(ls dist/modules | sort | xargs)" = "kiddushin yoma" || { echo "dist/modules is not exactly the published tractates: $(ls dist/modules)"; exit 1; }
 
       - name: Configure Pages
         if: github.event_name == 'push' && github.ref == 'refs/heads/main'

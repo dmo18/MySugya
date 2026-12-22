@@ -156,7 +156,10 @@ def check(module: str, days: list) -> tuple[list, dict]:
             # wholly inside the next segment belongs to that segment.
             spans_edge = nxt < len(lines) and phrase not in text[nxt] and \
                 phrase in norm_text(lines[idx[-1]]["he"] + " " + lines[nxt]["he"])
-            if phrase in linked_text or spans_edge:
+            # The Gemara often attaches a one-letter prefix to the words Rashi quotes
+            # without it (42b in Kiddushin: "de'ein shaliach", quoted "ein shaliach").
+            prefixed = len(lemma) > 1 and any(f" {p}{phrase[1:]}" in linked_text for p in "דהשכלבמ")
+            if phrase in linked_text or spans_edge or prefixed:
                 stats["linked"] += 1
                 continue
             window = set(idx)

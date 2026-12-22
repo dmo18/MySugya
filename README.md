@@ -3,7 +3,7 @@
 A React-based web application for studying the Talmud with rich enrichment, literal translations, and Vilna edition reference markers.
 
 **Current Version:** see `VERSION`  
-**Status:** Beta. The app shell is production-ready and all 173 daf of Yoma are live. Yoma's learning notes are being re-verified from the Hebrew source, daf by daf; see `docs/STATUS.md` for how far that has reached.
+**Status:** Beta. The app shell is production-ready and all 173 daf of Yoma are live, with six pages of Kiddushin (42a to 44b). Yoma's learning notes are being re-verified from the Hebrew source, daf by daf; see `docs/STATUS.md` for how far that has reached.
 
 ---
 
@@ -124,6 +124,12 @@ MySugya/
 - **Sugyot:** 492
 - **Chapters:** 8
 - **Access:** `?module=yoma`, default module
+
+### Kiddushin (in part)
+
+- **Daf Range:** 42a-44b only, 6 pages, 17 sugyot, all labelled "Not yet checked"
+- **Access:** `?module=kiddushin&daf=42a`
+- **Details and gates:** `modules/kiddushin/MODULE.md`, `npm run validate:offline:kiddushin`
 
 Do not hand-edit these files unless explicitly approved:
 
@@ -339,6 +345,7 @@ selection and no rollback path.
 - **SOURCES.md** - Source attribution and technology stack
 - **docs/vilna-breaks.md** - Vilna edition line reference
 - **modules/yoma/MODULE.md** - Yoma-specific freeze status and validators
+- **modules/kiddushin/MODULE.md** - Kiddushin scope, status and gates
 
 ---
 

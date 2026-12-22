@@ -60,7 +60,10 @@ def step_resolver_isolation():
     sys.path.insert(0, str(REPO / "scripts"))
     import module_resolver as mr
 
-    assert mr.list_modules() == ["yoma"], "default-search list_modules() must only ever see yoma"
+    assert mr.list_modules() == sorted(p.parent.name for p in (REPO / "modules").glob("*/module.json")), \
+        "default-search list_modules() must see exactly the modules under modules/"
+    assert "yoma" in mr.list_modules() and FIXTURE_KEY not in mr.list_modules(), \
+        "default-search list_modules() must never see the fixture"
     try:
         mr.resolve_module(FIXTURE_KEY)
         raise AssertionError("fixture must NOT resolve without an explicit search_root override")
@@ -74,8 +77,11 @@ def step_resolver_isolation():
     const {{ listModules, resolveModule }} = require('{(REPO / 'shared/module_resolver.js').as_posix()}');
     const path = require('path');
     const repoRoot = {json.dumps(str(REPO))};
-    if (JSON.stringify(listModules(repoRoot)) !== JSON.stringify(['yoma'])) {{
-      throw new Error('default-search listModules() must only ever see yoma');
+    if (JSON.stringify([...listModules(repoRoot)].sort()) !== JSON.stringify({json.dumps(mr.list_modules())})) {{
+      throw new Error('default-search listModules() must see exactly the modules under modules/');
+    }}
+    if (listModules(repoRoot).includes({json.dumps(FIXTURE_KEY)})) {{
+      throw new Error('default-search listModules() must never see the fixture');
     }}
     try {{
       resolveModule({json.dumps(FIXTURE_KEY)}, repoRoot);

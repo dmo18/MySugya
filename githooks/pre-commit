@@ -43,8 +43,14 @@ if echo "$CHANGED" | grep -qE '^modules/yoma/(assets/learning/yoma/|assets/liter
   fi
 fi
 
+# The same offline guards for Kiddushin (its whole chain takes a few seconds)
+if echo "$CHANGED" | grep -qE '^(modules|verification)/kiddushin/'; then
+  echo "pre-commit: running offline Kiddushin gates (v$VER)..."
+  npm run --silent validate:offline:kiddushin
+fi
+
 # Run smoke tests if UI files changed
-if echo "$CHANGED" | grep -qE '^(app\.jsx|manifest\.js|modules/yoma/learning_data\.js|styles\.css|index\.html|tweaks-panel\.jsx)$'; then
+if echo "$CHANGED" | grep -qE '^(app\.jsx|manifest\.js|modules/(yoma|kiddushin)/learning_data\.js|styles\.css|index\.html|tweaks-panel\.jsx)$'; then
   echo "pre-commit: running smoke tests (v$VER)..."
   python3 tests/smoke/render_check.py
 fi

@@ -1151,6 +1151,65 @@
         "ownerApprovedRoundLimitWaiver"
       ]
     },
+    "tractate-onboarding": {
+      "description": "Add a tractate module that does not exist on the base branch, with the tooling, CI and docs changes it needs, in one PR: module.json, source store, Rashi, Tosafot and literal layers, learning files, stored Sefaria witnesses and the generated data file. scope check refuses it when modules/<module>/ already exists on the base branch, so it can never be used to edit a module that is live, and no other module's content is in its allowed set. Later changes to the module use the ordinary content task types.",
+      "workerRole": "bounded-implementation-worker",
+      "escalationRole": "project-lead",
+      "lifecycle": "pr",
+      "requiresTarget": true,
+      "paused": false,
+      "allowedFiles": [
+        "docs/*",
+        "scripts/*",
+        "shared/*",
+        ".github/workflows/*",
+        "githooks/*",
+        "package.json",
+        "package-lock.json",
+        "VERSION",
+        "README.md",
+        "CLAUDE.md",
+        "SOURCES.md",
+        "tests/*",
+        "playwright.config.js",
+        ".gitignore",
+        ".worker-manifest.json",
+        ".worker-queue.json",
+        "verification/*",
+        "app.jsx",
+        "tweaks-panel.jsx",
+        "index.html",
+        "styles.css",
+        "manifest.js",
+        "modules/<module>/*"
+      ],
+      "allowedJsonPaths": [],
+      "forbiddenFiles": [
+        "modules/<any module already on the base branch>/*"
+      ],
+      "allowlistPolicy": "restructure-with-env",
+      "structurePolicy": "not-applicable",
+      "mechanicalTier": false,
+      "requiredValidators": [
+        "validate:offline:yoma",
+        "validate:offline:<module>"
+      ],
+      "generationCommands": [],
+      "buildTestCommands": [
+        "npm run build",
+        "npm run check:deploy-html",
+        "npm test",
+        "npm run test:browser"
+      ],
+      "escalationTriggers": [
+        "any existing gate would be weakened",
+        "a source line cannot be placed on its printed line",
+        "a known-finding exception would be needed"
+      ],
+      "optionalAuthorizations": [
+        "ownerApprovedKnownFindings"
+      ]
+    },
     "generated-refresh": {
       "description": "Regenerate learning_data.js/coverage.json from unchanged sources (e.g. after a generator fix merged separately). No source edits.",
       "workerRole": "bounded-implementation-worker",

@@ -83,6 +83,26 @@ def consume(tok, words):
     return None
 
 
+def spelling_match(words, toks):
+    """Match every segment word to a printed word that differs only in spelling.
+
+    Used when the print holds extra words, so counting words cannot place the
+    segment's own (Kiddushin 43a: segment "ועבדי אדני", print "וכל עבדי אדוני").
+    Returns the index in toks of each word, in order, or None unless every word
+    has exactly one such partner.
+    """
+    out, start = [], 0
+    for w in words:
+        hits = [i for i in range(start, len(toks))
+                if not re.search(r'["\']', toks[i])
+                and difflib.SequenceMatcher(None, w, letters(toks[i]), autojunk=False).ratio() >= 0.8]
+        if len(hits) != 1:
+            return None
+        out.append(hits[0])
+        start = hits[0] + 1
+    return out
+
+
 def encode_js(t):
     return t.replace('\\', '\\\\').replace('"', '\\"').replace('\n', '\\n')
 
@@ -148,6 +168,11 @@ def audit_daf(daf, segs, printed, breaks_despite_label=False):
                 amap[j] = Tline[bi]
             ai += k
         if ok and ai == a2:
+            continue
+        near = spelling_match(A[a1:a2], T[b1:b2])
+        if near is not None:
+            for k, i in enumerate(near):
+                amap[a1 + k] = Tline[b1 + i]
             continue
         for k in range(a1, a2):
             if amap[k] is None:

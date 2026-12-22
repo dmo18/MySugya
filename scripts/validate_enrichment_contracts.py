@@ -669,9 +669,18 @@ def load_ref_occurrences(module, compare_ref):
     AT compare_ref, using real git data (`git show <ref>:<path>`), never a
     hand-maintained snapshot. Fails closed: any resolution or parse failure
     exits nonzero with a clear error rather than silently skipping the
-    merge-base ratchet."""
+    merge-base ratchet.
+
+    A module with no files at all at a compare_ref that does resolve is new.
+    It is compared with an empty reference, the strictest one there is: every
+    violation it carries is a regression."""
     learning_data_path = resolve_module(module)
     rel = learning_data_path.relative_to(ROOT).as_posix()
+    tree = subprocess.run(["git", "ls-tree", "--name-only", compare_ref, "modules/%s/" % module],
+                          cwd=ROOT, capture_output=True, text=True)
+    if tree.returncode == 0 and not tree.stdout.strip():
+        print("  %s does not exist at %s: compared with an empty reference" % (module, compare_ref))
+        return {}, {}
     r = subprocess.run(["git", "show", "%s:%s" % (compare_ref, rel)],
                        cwd=ROOT, capture_output=True, text=True)
     if r.returncode != 0:
