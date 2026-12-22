@@ -1,0 +1,120 @@
+{
+  "reviewId": "mc1-23a-c3",
+  "daf": "23a",
+  "pageReading": "L1: end of R. Yochanan's statement in the name of R. Shimon ben Yehotzadak begun at the foot of 22b: a Torah scholar who does not avenge and bear a grudge like a snake is not a Torah scholar. L2-3: objection from Lev 19:18; answer: that verse is about money, as a baraita (L3-10) defines nekima (sickle refused, then axe refused 'as you did not lend me', L4-7) and netira (axe refused, then robe lent with 'I am not like you', L7-10). L11-14: objection: is personal anguish not included? baraita of those insulted who do not insult ... 'those who love Him are like the sun'. L15: answer: he keeps it in his heart. L15-17: objection from Rava: whoever forgoes his reckonings has his sins forgone; answer: when they appease him he is appeased. L17-18: Mishnah 'what do they put out, one or two'. L18-19: if two, is one needed? L19-20: Rav Chisda: healthy vs sick. L20-24: supporting baraita: one not two for the healthy, a sick one even two; solitary ones put out two and are counted as one. L24-28: question 'counted only as one?' from a baraita: third finger and thumb not put out because of cheaters; third is counted, thumb not, and he is lashed by the officer of the pakia. L28: 'counted' means also as one. L29-30: Rav: pakia is madra; Rav Pappa: Arab whip with split head. L30-36: Abaye first took ben Beivai's pakia as wicks (Mishnah on tearing priests' worn trousers and belts for lighting), then from the baraita as lashes (nagda). L36-37: Mishnah heading 'incident where both were equal running up the ramp'. L37-44: baraita: one got into the other's four cubits first, the other stabbed him; R. Tzadok on the steps of the Ulam asks on whom to bring egla arufa, city or courtyards; people weep; the father: he is your atonement, my son still convulses, the knife is not impure; lesson: purity of vessels graver to them than bloodshed; verse of Manasseh (L44-45). L45-49: which incident first? stabbing would not explain lottery over a broken leg; broken leg first would not explain the four cubits after the lottery; conclusion: stabbing first, thought a chance event, lottery once they saw danger even unintentionally. L49-51: R. Tzadok's question again; does Jerusalem bring egla arufa? baraita: ten things said of Jerusalem and this is one of them; L52 catchword, continuation on 23b.",
+  "findings": [
+    {
+      "id": "F1",
+      "layer": "writeup",
+      "paths": ["sugyot[0].display.whats"],
+      "severity": "S2",
+      "rule": "S2 beyond the page (added later practice / ruling)",
+      "quote": "The Rambam rules in accordance with this view.",
+      "hebrew": {"src": "g", "lines": [17], "quote": "דמפייסו ליה ומפייס"},
+      "problem": "The page ends the topic with the Gemara's answer; nothing on the page mentions the Rambam or any later ruling.",
+      "fix": "Delete the sentence."
+    },
+    {
+      "id": "F2",
+      "layer": "writeup",
+      "paths": ["sugyot[0].finalRuling"],
+      "severity": "S2",
+      "rule": "P3",
+      "quote": "The halacha follows this conclusion: On this page the verse against vengeance is read as speaking of money",
+      "hebrew": {"src": "g", "lines": [2, 3], "quote": "ההוא בממון הוא דכתיב"},
+      "problem": "This topic is aggadic/analytical; no line states a halachic ruling, and the write-up derives a 'halacha follows' claim itself.",
+      "fix": "Leave finalRuling empty."
+    },
+    {
+      "id": "F3",
+      "layer": "writeup",
+      "paths": ["sugyot[0].learning.coreTension"],
+      "severity": "S1",
+      "rule": "S1 reversed term (forbids / permits)",
+      "quote": "seems to require what Leviticus permits",
+      "hebrew": {"src": "g", "lines": [2], "quote": "לא תקום ולא תטור"},
+      "problem": "Leviticus forbids vengeance and bearing a grudge; that is the whole objection. 'Permits' reverses it.",
+      "fix": "seems to require what Leviticus forbids"
+    },
+    {
+      "id": "F4",
+      "layer": "writeup",
+      "paths": ["sugyot[0].learning.coreMove"],
+      "severity": "S2",
+      "doubt": true,
+      "rule": "S1/S2 wrong number",
+      "quote": "a baraita whose three examples (sickle and axe, axe and robe) are about lending",
+      "hebrew": {"src": "g", "lines": [3, 4], "quote": "איזו היא נקימה ואיזו היא נטירה"},
+      "problem": "The baraita gives two examples, one of revenge and one of bearing a grudge, as the parenthesis and the ahaMoment ('Both examples') show.",
+      "fix": "a baraita whose two examples (sickle and axe, axe and robe) are about lending"
+    },
+    {
+      "id": "F5",
+      "layer": "writeup",
+      "paths": ["sugyot[1].display.whats"],
+      "severity": "S1",
+      "rule": "S1 wrong direction of argument",
+      "quote": "A baraita disagrees",
+      "hebrew": {"src": "g", "lines": [21, 22], "quote": "במה דברים אמורים בבריא אבל בחולה אפילו"},
+      "problem": "The baraita (introduced by והתניא after Rav Chisda) supports him: one for the healthy, even two for the sick. The summary and coreMove say it supports him.",
+      "fix": "A baraita supports him"
+    },
+    {
+      "id": "F6",
+      "layer": "writeup",
+      "paths": ["sugyot[2].display.hint"],
+      "severity": "S2",
+      "rule": "S2 wrong layer credited",
+      "quote": "what does the Mishnah learn from it?",
+      "hebrew": {"src": "g", "lines": [43, 44], "quote": "ללמדך שקשה עליהם טהרת כלים יותר משפיכות דמים"},
+      "problem": "The lesson about purity of vessels is drawn by the baraita (ת\"ר, line 37), not the Mishnah.",
+      "fix": "what does the baraita learn from it?"
+    },
+    {
+      "id": "F7",
+      "layer": "writeup",
+      "paths": ["sugyot[2].learning.takeaway.text"],
+      "severity": "S2",
+      "rule": "S2 beyond the page (later practice added)",
+      "quote": "This became the accepted practice in later generations.",
+      "hebrew": {"src": "g", "lines": [49], "quote": "תקינו רבנן פייסא"},
+      "problem": "The page says nothing about practice in later generations.",
+      "fix": "Delete the sentence."
+    },
+    {
+      "id": "F8",
+      "layer": "rashiEn",
+      "paths": ["rashi[3].en", "rashi[40].en"],
+      "severity": "S1",
+      "rule": "P7 Rashi English says something other than its line",
+      "quote": "Behold, he is your atonement - his death shall atone",
+      "hebrew": {"src": "r", "lines": [3], "quote": "דנקיט בליביה ואם בא אחר לנקום נקמתו"},
+      "problem": "The English of Rashi 3 and 40 are exchanged. Rashi 3 is on 'he keeps it in his heart'; Rashi 40 is on 'he is your atonement'.",
+      "fix": "rashi[3]: 'That he keeps it in his heart - and if another comes to take his revenge by carrying out the judgment,'; rashi[40]: 'Behold, he is your atonement - his death shall atone'"
+    },
+    {
+      "id": "F9",
+      "layer": "rashiEn",
+      "paths": ["rashi[15].en", "rashi[30].en"],
+      "severity": "S1",
+      "rule": "P7 Rashi English says something other than its line",
+      "quote": "Beivai - the man's name. They would tear -",
+      "hebrew": {"src": "r", "lines": [15], "quote": "אם הוציא גודל אין מונין לו כלל"},
+      "problem": "The English of Rashi 15 and 30 are exchanged. Rashi 15 is about the thumb not being counted; Rashi 30 is about Beivai and 'they would tear'.",
+      "fix": "rashi[15]: 'if he put out the thumb, they do not count for him at all,'; rashi[30]: 'Beivai - the man's name. They would tear -'"
+    },
+    {
+      "id": "F10",
+      "layer": "rashiEn",
+      "paths": ["rashi[32].en", "rashi[37].en"],
+      "severity": "S1",
+      "rule": "P7 Rashi English says something other than its line",
+      "quote": "in the Tosefta. Upon whom shall we bring it - from whose property",
+      "hebrew": {"src": "r", "lines": [32], "quote": "בחג נגדא רצועות מלקות"},
+      "problem": "The English of Rashi 32 and 37 are exchanged. Rashi 32 reads 'during the festival. Nagda - lashing-straps. On'; Rashi 37 reads 'in the Tosefta. Upon whom shall we bring it - from whose property'.",
+      "fix": "rashi[32]: 'during the festival. Nagda - lashing-straps. On'; rashi[37]: 'in the Tosefta. Upon whom shall we bring it - from whose property'"
+    }
+  ],
+  "counts": {"writeupFieldsChecked": 95, "rashiLinesChecked": 45, "segmentsChecked": 16},
+  "notChecked": ["Hebrew letters against a printed Vilna scan (not in packet).", "Contents of related and required sugyot on 22a/22b beyond the context lines given."]
+}
