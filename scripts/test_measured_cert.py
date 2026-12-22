@@ -695,6 +695,78 @@ def test_v12() -> None:
         (mc.assurance_dir, mc.layer_fingerprints, mc.ledger_check, mc.MAX_CANDIDATES, mc.MAX_CONFIRMATIONS_PER_CANDIDATE) = saved
 
 
+def test_neighbour_correction() -> None:
+    """A letter corrected on the next amud changes the packet and not the
+    page's own layers. The page can be measured again, by two new reviews of
+    the new packet, and only then (24b, 2026-12-22)."""
+    import tempfile
+
+    names = ("assurance_dir", "layer_fingerprints", "ledger_check", "build_packet", "registry_problems", "load_built_content")
+    saved = {n: getattr(mc, n) for n in names}
+    try:
+        with tempfile.TemporaryDirectory() as tmp:
+            def add(meta: dict, new: dict, ids: tuple) -> dict:
+                """Two more reviews of the same page, from the packet `new`."""
+                ev = mc.evidence_dir("demo", "2a")
+                mc.store_packet("demo", "2a", new)
+                adj, ind = mc._load(str(ev / "adjudication.json")), mc._load(str(ev / "independent-rulings.json"))
+                meta = copy.deepcopy(meta)
+                at = max(i for i, r in enumerate(meta["reviews"]) if r["role"] == "confirmation") + 1
+                for n, (rid, model) in enumerate(zip(ids, ("opus", "sonnet"))):
+                    old = f"mc1-2a-c{n + 1}"
+                    _, key = mc.seed_packet(new, n + 2)
+                    mc._dump(key, str(ev / f"{rid}.key.json"))
+                    mc._dump(dict(mc._load(str(ev / f"{old}.findings.json")), reviewId=rid), str(ev / f"{rid}.findings.json"))
+                    agent = "a" + "bc"[n] * 16
+                    (ev / f"{rid}.handback.txt").write_text(f"{rid}: {HANDBACK} again", encoding="utf-8")
+                    adj["reviews"][rid] = copy.deepcopy(adj["reviews"][old])
+                    for a in ind["adjudications"]:
+                        if old in a["rulings"]:
+                            a["rulings"][rid] = copy.deepcopy(a["rulings"][old])
+                    row = dict(next(r for r in meta["reviews"] if r["reviewId"] == old), reviewId=rid, agentId=agent, reviewerModel=model)
+                    if "contextId" in row:
+                        row["contextId"] = agent
+                    meta["reviews"].insert(at + n, row)
+                mc._dump(adj, str(ev / "adjudication.json"))
+                mc._dump(ind, str(ev / "independent-rulings.json"))
+                return meta
+
+            def state(meta: dict, live: dict | None = None) -> tuple:
+                rec, probs = mc.build_record("demo", "2a", meta)
+                if probs:
+                    return "INVALID", probs
+                if live is None:
+                    return mc.validate_record("demo", rec, live=False)
+                mc.build_packet = lambda module, daf: live  # type: ignore[assignment]
+                mc.registry_problems = lambda module, daf, details=None: []  # type: ignore[assignment]
+                mc.load_built_content = lambda module: {"dc": {"2a": {}}}  # type: ignore[assignment]
+                return mc.validate_record("demo", rec, live=True)
+
+            new = packet()
+            new["context"] = dict(new.get("context") or {}, nextAmudFirstRashiLines=["a corrected line"])
+            base = evidence_v12(Path(tmp))
+            check(state(base, new)[0] == "INVALID", "a page whose neighbour changed is not measured by its old reviews")
+            meta = add(base, new, ("mc1-2a-c3", "mc1-2a-c4"))
+            check(state(meta) == ("MEASURED", []) and state(meta, new) == ("MEASURED", []),
+                  f"two new reviews of the new packet measure it again {state(meta, new)}")
+            check(state(meta, packet())[0] == "INVALID", "the new reviews must be of the packet the live page builds")
+            one = copy.deepcopy(meta)
+            one["reviews"] = [r for r in one["reviews"] if r["reviewId"] != "mc1-2a-c4"]
+            check(state(one, new)[0] != "MEASURED", "one new review and one old review are not two clean final reviews")
+
+            other = packet()
+            other["writeup"]["summary"] = "a different page"
+            meta = add(evidence_v12(Path(tmp)), other, ("mc1-2a-c3", "mc1-2a-c4"))
+            check(state(meta)[0] == "INVALID", "packets that differ in the page itself still cannot share a version label")
+
+            meta = add(evidence_v12(Path(tmp)), new, ("mc1-2a-c3", "mc1-2a-c4"))
+            mc.packet_path("demo", "2a", mc.digest(packet())).unlink()
+            check(state(meta)[0] == "INVALID", "without both stored packets nothing shows that only the neighbour changed")
+    finally:
+        for n, f in saved.items():
+            setattr(mc, n, f)
+
+
 def test_v12_redteam() -> None:
     """Loopholes a blind red-team on another model found in the first 1.2 code (2026-12-17)."""
     import tempfile
@@ -817,6 +889,37 @@ def test_v12_redteam() -> None:
             (ev / "mc1-2a-x1.handback.txt").write_text(f"mc1-2a-x1: {HANDBACK} escalation", encoding="utf-8")
             r6, _ = mc.build_record("demo", "2a", dict(meta, escalation=dict(esc, agentId="a" + "6" * 16)))
             check(st(r6)[0] == "MEASURED", f"a real escalation on a model no reviewer used lets the page past the limit {st(r6)}")
+            import json as _json
+
+            # The same finding rated S3 by the reviewer and raised to S2 by an
+            # independent adjudicator is open too, and must be ruled on.
+            kept = {n: (ev / n).read_text(encoding="utf-8") if (ev / n).exists() else None
+                     for n in ("mc1-2a-d1.findings.json", "adjudication.json", "independent-rulings.json", "mc1-2a-i77.handback.txt")}
+            low = _json.loads(kept["mc1-2a-d1.findings.json"])
+            low["findings"][0]["severity"] = "S3"
+            mc._dump(low, str(ev / "mc1-2a-d1.findings.json"))
+            adj_low = _json.loads(kept["adjudication.json"])
+            adj_low["reviews"]["mc1-2a-d1"]["R2"]["severity"] = "S3"
+            mc._dump(adj_low, str(ev / "adjudication.json"))
+            ind_doc = _json.loads(kept["independent-rulings.json"]) if kept["independent-rulings.json"] else {"adjudications": []}
+            for sev, want in (("S2", "MEASURED"), ("S3", "INCOMPLETE")):
+                doc9 = copy.deepcopy(ind_doc)
+                doc9["adjudications"].append({"adjudicatorId": "mc1-2a-i77", "adjudicatorModel": "sonnet", "agentId": "a" + "c" * 16, "rulings": {
+                    "mc1-2a-d1": {"R2": {"verdict": "CONFIRMED", "severity": sev, "reason": "Rashi on line 2 says the layer is wrong."}}}})
+                mc._dump(doc9, str(ev / "independent-rulings.json"))
+                (ev / "mc1-2a-i77.handback.txt").write_text(f"mc1-2a-i77: {HANDBACK} raised", encoding="utf-8")
+                r6b, _ = mc.build_record("demo", "2a", dict(meta, escalation=dict(esc, agentId="a" + "6" * 16)))
+                check(st(r6b)[0] == want, f"escalation of a finding an adjudicator put at {sev} {st(r6b)}")
+            mc._dump(dict(esc_doc, rulings=[]), str(ev / "mc1-2a-x1.json"))
+            mc._dump(_json.loads(_json.dumps(doc9).replace('"severity": "S3"', '"severity": "S2"')), str(ev / "independent-rulings.json"))
+            r6c, _ = mc.build_record("demo", "2a", dict(meta, escalation=dict(esc, agentId="a" + "6" * 16)))
+            check(any("unruled" in x for x in st(r6c)[1]), "a raised finding left out of the escalation is named")
+            mc._dump(esc_doc, str(ev / "mc1-2a-x1.json"))
+            for n, text in kept.items():
+                if text is None:
+                    (ev / n).unlink(missing_ok=True)
+                else:
+                    (ev / n).write_text(text, encoding="utf-8")
             r7, _ = mc.build_record("demo", "2a", dict(meta, escalation=dict(esc, agentId="a" + "6" * 16, adjudicatorModel="Sonnet-4")))
             check(st(r7)[0] != "MEASURED", "the reviewers' models come from the reviews, not from a typed list")
             mc._dump(dict(esc_doc, rulings=[dict(esc_doc["rulings"][0], finding="mc1-2a-d1/R99")]), str(ev / "mc1-2a-x1.json"))
@@ -1348,7 +1451,7 @@ def test_related_topic_cross_reference() -> None:
 if __name__ == "__main__":
     for fn in (test_hebrew, test_seeds, test_findings_format, test_record, test_stock_ledger, test_lints, test_live_smoke,
                test_stale_record_fails_validate, test_review_bound_to_page, test_escalation, test_plant_rules,
-               test_selfcheck_paths, test_v12, test_v12_redteam, test_history_check, test_owner_layer, test_planted_needs_independent,
+               test_selfcheck_paths, test_v12, test_v12_redteam, test_neighbour_correction, test_history_check, test_owner_layer, test_planted_needs_independent,
                test_withdraw_pinned, test_s3_needs_independent,
                test_earlier_ledger_binding, test_quote_word_boundary, test_ledger_waiver,
                test_related_topic_cross_reference):

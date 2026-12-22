@@ -119,6 +119,11 @@ met - it is no longer gated on any remaining Phase 3 work.
 
 ## 10. Ongoing discipline
 
+- [ ] write with the common terms of `docs/terminology.md` from the first
+      draft (korban pesach, not "Paschal offering"); `npm run
+      lint:terminology` covers every module by itself and a new module has
+      no allowance in `scripts/baselines/terminology_debt.json`
+
 - [ ] every defect found later: document in the module backlog first,
       allowlist as ratchet baseline second, repair in its own scoped
       pass third; remove entries as the validator reports them stale

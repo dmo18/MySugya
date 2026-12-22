@@ -143,14 +143,17 @@ def test_boundary_authorized_empty_links():
     def entry(en, linked=None):
         return {"en": en, "linkedGemaraLineIds": list(linked or [])}
 
-    # --- real 4b L61 and all nineteen 61a authorized empties ---
+    # --- real 4b L61 and every 61a line the registry authorizes ---
     real_entries = vrba.load_registry_entries()
     real_corpus = vrba.load_corpus()
     vl4b, err4b = vrba.authorized_empty_vilna_lines("4b", real_entries, real_corpus)
     check("4b L61 authorized empty passes", 61 in vl4b and not err4b)
     vl61a, err61a = vrba.authorized_empty_vilna_lines("61a", real_entries, real_corpus)
-    check("all nineteen 61a authorized empties pass",
-          vl61a == set(range(46, 65)) and len(vl61a) == 19 and not err61a)
+    # The registry may only shrink (validate_rashi_boundary_authorizations.py),
+    # and a line that gets its link leaves it, so the count is not fixed here.
+    reg61a = {e["vilnaLine"] for e in real_entries if e["daf"] == "61a"}
+    check("every registered 61a authorized empty passes, and none beyond the original nineteen",
+          vl61a == reg61a and reg61a <= set(range(46, 65)) and not err61a)
 
     # --- an identical empty entry WITHOUT registry authorization ---
     corpus = {("4b", 61): entry("stub"), ("4b", 60): entry("also empty")}

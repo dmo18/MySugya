@@ -87,6 +87,11 @@ Rules of independence:
    name), and take the Hebrew quote from the same segment (`src` "s"). These
    were all real errors in Sefaria's English (Yoma 11a to 15b,
    `docs/sefaria-english-corrections.md`).
+   Wording alone is not a disagreement: our text uses the common term
+   (korban pesach, tefillin, Shabbat, mikveh, karet, niddah) where the shown
+   English may have the stiff one ("Paschal offering", "phylacteries"). That
+   is how it should be (P18). A stiff translation word in OUR text where a
+   common term exists is an S3 under P18.
 7. Give every finding a severity from the standard (S1, S2, S3), using the
    test questions in order and the precedents. When in doubt between two
    levels, pick the lower one and add `"doubt": true`. The lead sets the

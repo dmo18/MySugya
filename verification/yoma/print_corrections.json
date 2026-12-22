@@ -1,0 +1,166 @@
+{
+ "_comment": "Hebrew that differs from the scanned Vilna page, and the owner's approval to correct it. Read by scripts/check_print_correction.py. Evidence: docs/reports/print-correction-2026-12-22.md. A pull request that uses this list may not change it.",
+ "approval": {
+  "ownerDecision": "cmsg_01S9Qp6SdGLURg9CpaL7vX2KPuVFypi48ZeEUjoDojFyE6",
+  "date": "2026-12-22",
+  "answer": "Fix all 12 pages"
+ },
+ "corrections": [
+  {
+   "daf": "5b",
+   "layer": "rashi",
+   "line": 62,
+   "before": "וגמר",
+   "after": "וגו'"
+  },
+  {
+   "daf": "23a",
+   "layer": "rashi",
+   "line": 44,
+   "before": "לה",
+   "after": "להו"
+  },
+  {
+   "daf": "25a",
+   "layer": "rashi",
+   "line": 1,
+   "before": "שהפסיקו",
+   "after": "שהפיסו"
+  },
+  {
+   "daf": "26a",
+   "layer": "lines",
+   "line": 29,
+   "before": "פייסותמייתי",
+   "after": "פייסות' מייתי"
+  },
+  {
+   "daf": "42a",
+   "layer": "rashi",
+   "line": 35,
+   "before": "כן דכן",
+   "after": "כל דכן"
+  },
+  {
+   "daf": "71b",
+   "layer": "rashi",
+   "line": 4,
+   "before": "רורפי",
+   "after": "רודפי"
+  },
+  {
+   "daf": "77b",
+   "layer": "lines",
+   "line": 33,
+   "before": "ויעבריני",
+   "after": "ויעבירני"
+  },
+  {
+   "daf": "78b",
+   "layer": "rashi",
+   "line": 32,
+   "before": "חרם",
+   "after": "חרס"
+  },
+  {
+   "daf": "80b",
+   "layer": "rashi",
+   "line": 24,
+   "before": "פרם",
+   "after": "פרס"
+  },
+  {
+   "daf": "86b",
+   "layer": "rashi",
+   "line": 24,
+   "before": "תטא",
+   "after": "חטא"
+  },
+  {
+   "daf": "87b",
+   "layer": "rashi",
+   "line": 18,
+   "before": "ומחענין",
+   "after": "ומתענין"
+  },
+  {
+   "daf": "88a",
+   "layer": "rashi",
+   "line": 2,
+   "before": "עבילות",
+   "after": "טבילות"
+  },
+  {
+   "daf": "88a",
+   "layer": "rashi",
+   "line": 54,
+   "before": "עהורים",
+   "after": "טהורים"
+  },
+  {
+   "daf": "88a",
+   "layer": "rashi",
+   "line": 64,
+   "before": "כום",
+   "after": "כוס"
+  },
+  {
+   "daf": "88a",
+   "layer": "rashi",
+   "line": 64,
+   "before": "פגיו",
+   "after": "פניו"
+  },
+  {
+   "daf": "88a",
+   "layer": "rashi",
+   "line": 68,
+   "before": "הכפרים",
+   "after": "הכפורים"
+  }
+ ],
+ "follow": [
+  {
+   "daf": "5b",
+   "line": 37,
+   "field": "en",
+   "before": "the Lord commanded' (ibid.). 'Why do I need one of all these' etc. -",
+   "after": "the Lord commanded' (ibid.). And why do I need each one of all these? etc. -",
+   "reason": "Logged S3 (mc1-5b-c8 F12): Rashi's own question, not a quotation."
+  },
+  {
+   "daf": "5b",
+   "line": 62,
+   "field": "en",
+   "before": "in the sequence of dressing the garments etc., 'and he dressed him in all the garments,' and only afterward did he bring his sons near and dress them - so he did not gird Aaron and his sons at the same time. 'Abaye explains their statement'",
+   "after": "in the sequence of dressing the garments etc., and he dressed him in all the garments, and only afterward did he bring his sons near and dress them - so he did not gird Aaron and his sons at the same time. 'Abaye explains their statement'",
+   "reason": "The words after וגו' are Rashi's, not a verse (mc1-5b-c7 F11, mc1-5b-c8 F11)."
+  },
+  {
+   "daf": "23a",
+   "line": 1,
+   "field": "linkedGemaraLineIds",
+   "before": [
+    "yoma-023a-l01"
+   ],
+   "after": [
+    "yoma-023a-l01",
+    "yoma-023a-l07"
+   ],
+   "reason": "Logged S3 (mc1-23a-c4 F16): the line also opens the comment on l07."
+  },
+  {
+   "daf": "23a",
+   "line": 44,
+   "field": "en",
+   "before": "it is enumerated in the chapter Merubah (82b).",
+   "after": "they are enumerated in the chapter Merubah (82b).",
+   "reason": "Follows the corrected להו."
+  }
+ ],
+ "measuredAgain": [
+  "5b",
+  "23a",
+  "24b"
+ ]
+}

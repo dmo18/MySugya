@@ -153,6 +153,18 @@ def git_show(rev, path):
     return r.stdout if r.returncode == 0 else None
 
 
+def print_correction_manifest(changed):
+    """True when this PR's own worker manifest is an authorized print-correction."""
+    if ".worker-manifest.json" not in changed:
+        return False
+    try:
+        m = json.loads(Path(".worker-manifest.json").read_text())
+    except (OSError, json.JSONDecodeError):
+        return False
+    return (m.get("type") == "print-correction" and m.get("module") == "yoma"
+            and "ownerApprovedPrintCorrection" in (m.get("authorizations") or []))
+
+
 def structural_deferral(wm_data, types, fresh):
     """The single daf (as a set) whose rashiTranslations STRUCTURE may
     change under a fresh, explicitly authorized rashi-structural-repair
@@ -302,6 +314,21 @@ def main():
         print(f"OK: no Yoma learning JSON changed vs {base} ({base_rev[:9]}); "
               f"scope gate is a no-op (allowlist ratchet still verified).")
         return
+
+    # A fresh print-correction manifest hands the whole change to
+    # scripts/check_print_correction.py, which is stricter than the rules here:
+    # it rebuilds every page file from the owner's approved list and accepts no
+    # other difference. It is run from here as well, so the hand-off holds even
+    # if the worker scope check does not run. Allowlists may not change at all.
+    if print_correction_manifest(changed):
+        r = run([sys.executable, "scripts/check_print_correction.py", "--base", base_rev, "--module", "yoma"])
+        if r.returncode == 0 and not allowlist_changed and not scaffold_baseline_changed:
+            print(f"OK: print-correction manifest; {r.stdout.strip()}")
+            return
+        print(f"Rashi PR scope check FAILED vs {base} ({base_rev[:9]}):\n\n{r.stdout}{r.stderr}")
+        if allowlist_changed or scaffold_baseline_changed:
+            print("  ERROR  a print-correction PR may not change an allowlist or baseline")
+        sys.exit(1)
 
     # Owner decision 2026-12-10: a fresh semantic repair manifest that carries
     # an authorized catchwordRow may add that one row to source_store.js. The
