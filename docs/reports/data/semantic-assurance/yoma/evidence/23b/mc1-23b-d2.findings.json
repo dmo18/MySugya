@@ -1,0 +1,865 @@
+{
+ "reviewId": "mc1-23b-d2",
+ "daf": "23b",
+ "pageReading": "Lines 1-2: Jerusalem does not bring the egla arufa (Rashi 2: not divided among tribes); also 'not known who smote' is written but it was known; Rabbi Tzadok's invocation was only to increase weeping. 3-6: the boy's father, purity of vessels weighed more than bloodshed. 6-12: dilemma whether bloodshed became trivial or vessels strict; proof from Manasseh: bloodshed trivialized. 12-19: baraita on ופשט ולבש: not like Yom Kippur; juxtaposition means sacred garments; 'other' means lesser; Rabbi Eliezer: blemished priests may carry out the ash. 21-24: Master's lesser garments, school of Rabbi Yishmael (cooking clothes). 24-27 Reish Lakish: dispute extends to lifting; Rabbi Yohanan: lifting is service for all. 27-36: Reish Lakish argues two garments not four; Rabbi Yohanan: four, the Torah named tunic and trousers; why these two (size, nothing before trousers); derivation per Reish Lakish. 36-39: tannaim, Rabbi Yehuda includes mitre and belt for lifting; Rabbi Dosa includes the High Priest's Yom Kippur garments. 41-46: Rabbi's two refutations, cut off at the foot ('What does the verse teach, shall he put on? To include').",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S2",
+   "rule": "P5/invented content",
+   "quote": "whether the ash of the outer altar differs from the ash of the menorah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "ולבש בגדים אחרים והוציא את"
+   },
+   "problem": "The summary describes laws (how much ash, where placed, outer altar vs menorah) that are not on this amud. The page has the baraita on the garments for removing the ash, the Reish Lakish / Rabbi Yohanan dispute and tannaitic derivations.",
+   "fix": "Describe the real content: garments for removing and lifting the ash, blemished priests, the two-garment argument, Rabbi Yehuda vs Rabbi Dosa."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S2",
+   "rule": "invented reason",
+   "quote": "with the underlying principle that the city's sanctity is incompatible with that ritual's presupposition of unsolved crime",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "מי הכהו כתיב והא נודע"
+   },
+   "problem": "The page gives no such principle. Its reasons are: Jerusalem was not divided among the tribes (Rashi 2), and 'not known who smote' is written but here it was known.",
+   "fix": "Remove the sanctity principle; state the two reasons that are on the page."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversal (exempt / obligated)",
+   "quote": "Why Jerusalem is obligated from the unsolved-murder ritual",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "אינה מביאה עגלה ערופה"
+   },
+   "problem": "The Hebrew says Jerusalem does NOT bring the egla arufa (exempt). The title says obligated.",
+   "fix": "Why Jerusalem is exempt from the unsolved-murder ritual."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversal; invented ground",
+   "quote": "Jerusalem is liable from the egla arufa on two independent grounds",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "אינה מביאה עגלה ערופה"
+   },
+   "problem": "Says Jerusalem is liable, the reverse of the Hebrew, and gives a Temple-sanctity ground that is not on the page.",
+   "fix": "Jerusalem does not bring the egla arufa (Rashi: it was not divided among the tribes)."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "invented source",
+   "quote": "the verse 'you shall measure to the cities'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "מי הכהו כתיב והא נודע"
+   },
+   "problem": "The verse quoted on the page is 'it is not known who smote him'; 'you shall measure to the cities' appears nowhere on these lines. The topic's lines 3-11 (father of the boy, vessels vs bloodshed, Manasseh) are not described at all.",
+   "fix": "Quote the verse the Hebrew cites and cover the whole topic."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "invented source",
+   "quote": "The verse refers to measuring the distance to determine which city is closest.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "בא אביו של תינוק ומצאו"
+   },
+   "problem": "Step is linked to the segment about the boy's father (Yoma.23b.2) but states a measuring argument found nowhere on the page.",
+   "fix": "Describe the father's report and the conclusion that purity of vessels weighed on them more than bloodshed."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "invented reason",
+   "quote": "the Temple's presence makes the egla arufa ritual inappropriate",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "דם נקי שפך מנשה"
+   },
+   "problem": "The linked lines (the Manasseh proof) say bloodshed had become trivial and purity of vessels stayed as it was. Nothing about the Temple making the ritual inappropriate.",
+   "fix": "Describe the proof from Manasseh."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "invented reason",
+   "quote": "The Gemara gives two independent grounds for the exemption.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "מי הכהו כתיב והא נודע"
+   },
+   "problem": "The second ground attributed to the Gemara (sanctity of the Temple) is not on the page; the page's 'furthermore' is about the verse 'not known who smote him'.",
+   "fix": "State the real second point."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "its sanctity is incompatible with the ritual",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "אינה מביאה עגלה ערופה"
+   },
+   "problem": "The ruling adds a reason (sanctity) the page does not give.",
+   "fix": "Jerusalem does not bring the egla arufa (Rashi: it was not divided among the tribes)."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "invented rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "מי הכהו כתיב והא נודע"
+   },
+   "problem": "Nothing on the page gives a general rule about doubt.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "later practice added",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "אינה מביאה עגלה ערופה"
+   },
+   "problem": "Claims later practice not on the page.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].answer",
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S2",
+   "rule": "invented reason",
+   "quote": "The Temple's sanctity gives a second, independent reason.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "מי הכהו כתיב והא נודע"
+   },
+   "problem": "Quiz answer teaches an invented second reason.",
+   "fix": "Use the reasons on the page."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "invented content",
+   "quote": "He removes a full fistful of ash from inside the heap and places it beside the altar ramp on the east side.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "ולבש בגדים אחרים והוציא את"
+   },
+   "problem": "Fistful, heap and east of the ramp are nowhere on lines 12-46.",
+   "fix": "Describe the baraita on the garments."
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "invented content",
+   "quote": "The removal is a mitzvah even if the priest uses his left hand.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "ולבש בגדים אחרים והוציא את"
+   },
+   "problem": "Left hand is not on the page.",
+   "fix": "Delete."
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "ולבש בגדים אחרים והוציא את"
+   },
+   "problem": "Rambam is not on the page.",
+   "fix": "Delete."
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "wrong detail",
+   "quote": "smaller, worn-out versions of his regular four garments",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "אחרים פחותין מהן"
+   },
+   "problem": "The page says other garments are lesser (פחותין); nothing says smaller, and Rashi 27 says worn or undyed linen.",
+   "fix": "lesser-quality garments."
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "invented content",
+   "quote": "a minimum fistful taken from the actual ash pile, a fixed placement east of the ramp, and a specific destination for each of the four ash types",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "אחרים פחותין מהן"
+   },
+   "problem": "None of these rules is on the page. The real further content (blemished priests, Reish Lakish vs Rabbi Yohanan, two garments vs four) is left out.",
+   "fix": "Replace with the page's content."
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S2",
+   "rule": "invented content",
+   "quote": "takes a minimum fistful from the altar's ash pile, and routes the ash to one of four distinct destinations depending on its source",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "אחרים פחותין מהן"
+   },
+   "problem": "Invented; no destinations or fistful on the page. Also the page leaves the dispute of Rabbi Yehuda and Rabbi Dosa and Rabbi's refutation open at the foot.",
+   "fix": "Rewrite."
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "invented content",
+   "quote": "ash removal, unlike most Temple services, can be performed with the left hand",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "כמחלוקת בהוצאה כך מחלוקת בהרמה"
+   },
+   "problem": "Left hand is not on the page.",
+   "fix": "Rewrite."
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.memoryAnchor"
+   ],
+   "severity": "S2",
+   "rule": "invented content",
+   "quote": "Fistful minimum, from the actual pile. East of ramp. Left hand acceptable.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "כמחלוקת בהוצאה כך מחלוקת בהרמה"
+   },
+   "problem": "Invented.",
+   "fix": "Rewrite."
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "wrong step content",
+   "quote": "but instead smaller, worn-out versions of the same four",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "שומעני כדרך יום הכפורים"
+   },
+   "problem": "At l12 the baraita states a hypothesis (like Yom Kippur, sacred off and ordinary on) that is then rejected; it is not a ruling of worn garments. 'Smaller' is not on the page.",
+   "fix": "Baraita: one might think he changes from sacred to ordinary garments as on Yom Kippur."
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "wrong step content",
+   "quote": "The priest takes a full fistful of ash from the top of the pile that accumulated on the altar during the night.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "ולבש בגדים אחרים מקיש"
+   },
+   "problem": "Lines 15-17 juxtapose the garments to show they are sacred garments; no fistful.",
+   "fix": "Verse juxtaposes put on and put off: sacred garments."
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "wrong step content",
+   "quote": "The ash is carried down the ramp and placed beside it on the eastern side",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "אחרים פחותין מהן"
+   },
+   "problem": "Lines 18-21 say other means lesser, and Rabbi Eliezer: blemished priests may carry out the ash.",
+   "fix": "Rewrite."
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "wrong step content",
+   "quote": "ash removal is valid even if performed with the left hand",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "כדתנא דבי רבי ישמעאל"
+   },
+   "problem": "Lines 21-24 give the proof of the school of Rabbi Yishmael (cooking clothes), not left hand.",
+   "fix": "Rewrite."
+  },
+  {
+   "id": "F25",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S2",
+   "rule": "wrong step content",
+   "quote": "The ash from the outer (burnt offering) altar is deposited on the east side",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "כמחלוקת בהוצאה כך מחלוקת בהרמה"
+   },
+   "problem": "Lines 24-27: Reish Lakish and Rabbi Yohanan on whether the dispute extends to lifting.",
+   "fix": "Rewrite."
+  },
+  {
+   "id": "F26",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].text"
+   ],
+   "severity": "S2",
+   "rule": "wrong step content",
+   "quote": "The ash from the inner altar (where incense was burned) is placed in a different location",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "אי ס\"ד עבודה היא"
+   },
+   "problem": "Lines 27-29: Reish Lakish's argument about two garments.",
+   "fix": "Rewrite."
+  },
+  {
+   "id": "F27",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].text"
+   ],
+   "severity": "S2",
+   "rule": "wrong step content",
+   "quote": "The ash from cleaning the menorah is taken outside the Temple entirely",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "רחמנא בכתונת ומכנסים"
+   },
+   "problem": "Lines 29-31: Rabbi Yohanan says the Torah named tunic and trousers, same for mitre and belt.",
+   "fix": "Rewrite."
+  },
+  {
+   "id": "F28",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].text"
+   ],
+   "severity": "S2",
+   "rule": "wrong step content",
+   "quote": "Each sacred object's ash must be treated in a manner appropriate to its sanctity.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "מדו בד מדו כמדתו"
+   },
+   "problem": "Lines 31-33: why these two garments are named (size; nothing before the trousers).",
+   "fix": "Rewrite."
+  },
+  {
+   "id": "F29",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[8].text"
+   ],
+   "severity": "S2",
+   "rule": "wrong step content",
+   "quote": "The Gemara further elaborates why worn garments are required",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "וריש לקיש מדו כמדתו מדאפקיה"
+   },
+   "problem": "Lines 34-36 ask how Reish Lakish derives the two rules; the proverb is at lines 21-24.",
+   "fix": "Rewrite."
+  },
+  {
+   "id": "F30",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[9].text"
+   ],
+   "severity": "S2",
+   "rule": "wrong step content",
+   "quote": "The requirement was that the priest not soil his best garments.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38
+    ],
+    "quote": "להביא מצנפת ואבנט להרמה דברי"
+   },
+   "problem": "Lines 36-39 bring a tannaitic dispute (Rabbi Yehuda: mitre and belt for lifting); nothing about soiling.",
+   "fix": "Rewrite."
+  },
+  {
+   "id": "F31",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[10].text"
+   ],
+   "severity": "S2",
+   "rule": "wrong step content",
+   "quote": "The fistful must come from the actual accumulated ash, not from the sides.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "רבי דוסא אומר לרבות בגדי"
+   },
+   "problem": "Lines 39-40: Rabbi Dosa includes the High Priest's Yom Kippur garments.",
+   "fix": "Rewrite."
+  },
+  {
+   "id": "F32",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[11].text"
+   ],
+   "severity": "S2",
+   "rule": "wrong step content",
+   "quote": "Its detailed laws show it is a full priestly service despite being unglamous.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "אמר רבי שתי תשובות בדבר"
+   },
+   "problem": "Lines 41-46 are Rabbi's two refutations of Rabbi Dosa, cut off at the foot; no conclusion.",
+   "fix": "Rewrite."
+  },
+  {
+   "id": "F33",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S2",
+   "rule": "invented content",
+   "quote": "Outer altar ash: east side of the altar ramp inside the courtyard.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "כמחלוקת בהוצאה כך מחלוקת בהרמה"
+   },
+   "problem": "Four ash types and destinations are not on the page (the question itself says four, the answer lists three).",
+   "fix": "Replace."
+  },
+  {
+   "id": "F34",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[2].answer"
+   ],
+   "severity": "S2",
+   "rule": "invented content",
+   "quote": "Yes. Unlike most Temple services that require the right hand, ash removal is valid even with the left hand.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "כמחלוקת בהוצאה כך מחלוקת בהרמה"
+   },
+   "problem": "Left hand not on the page.",
+   "fix": "Replace."
+  },
+  {
+   "id": "F35",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "a full fistful of ash from the altar top, placed east of the ramp. Left hand valid. Different ash types go to different locations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "כמחלוקת בהוצאה כך מחלוקת בהרמה"
+   },
+   "problem": "Invented ruling; the dispute (Reish Lakish/Rabbi Yohanan, Rabbi Yehuda/Rabbi Dosa) is not resolved on the page.",
+   "fix": "Empty."
+  },
+  {
+   "id": "F36",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[1].misconception"
+   ],
+   "severity": "S2",
+   "rule": "invented content",
+   "quote": "Left-hand validity means ash removal is treated as a lesser, less formally sacred mitzvah.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "כמחלוקת בהוצאה כך מחלוקת בהרמה"
+   },
+   "problem": "Left hand not on the page.",
+   "fix": "Replace."
+  },
+  {
+   "id": "F37",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[1].item"
+   ],
+   "severity": "S2",
+   "rule": "invented content",
+   "quote": "The east side of the altar ramp where the daily ash from the outer altar is deposited and absorbed into the ground",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "כמחלוקת בהוצאה כך מחלוקת בהרמה"
+   },
+   "problem": "Not on the page.",
+   "fix": "Replace."
+  },
+  {
+   "id": "F38",
+   "layer": "writeup",
+   "paths": [
+    "glossary[2].en"
+   ],
+   "severity": "S2",
+   "rule": "invented content",
+   "quote": "Full fistful; minimum ash quantity for terumat hadeshen.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "אחרים פחותין מהן"
+   },
+   "problem": "מלא קמצו does not occur on this page.",
+   "fix": "Remove entry."
+  },
+  {
+   "id": "F39",
+   "layer": "writeup",
+   "paths": [
+    "glossary[1].en"
+   ],
+   "severity": "S2",
+   "rule": "term not on the page",
+   "quote": "Worn priestly garments for ash removal; spare the fine garments for main service.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "אחרים פחותין מהן"
+   },
+   "problem": "בגדי שרד is not on this amud; the page speaks of other, lesser garments.",
+   "fix": "Remove or correct."
+  },
+  {
+   "id": "F40",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 exchanged English",
+   "quote": "that it does not require four - he derives",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "וילבש בגדי חול שלו"
+   },
+   "problem": "English belongs to Rashi 58. Hebrew says he takes them off, puts on his own ordinary clothes and takes out the ash.",
+   "fix": "them and put on his own ordinary clothes and take out"
+  },
+  {
+   "id": "F41",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 exchanged English",
+   "quote": "them and put on his own ordinary clothes and take out",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "דאינה צריכה ארבעה"
+   },
+   "problem": "English belongs to Rashi 24; Hebrew says it does not require four garments.",
+   "fix": "that it does not require four - he derives"
+  },
+  {
+   "id": "F42",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 exchanged English",
+   "quote": "valid with his own ordinary clothes, and you learn on your own",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "כך מכשירן להרמה"
+   },
+   "problem": "English belongs to Rashi 45; Hebrew says so he validates them for lifting.",
+   "fix": "so he validates them for the lifting."
+  },
+  {
+   "id": "F43",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 exchanged English",
+   "quote": "for the removal, so he validates them for the lifting.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "כשירה בבגדי חול שלו"
+   },
+   "problem": "English belongs to Rashi 41.",
+   "fix": "valid with his own ordinary clothes, and you learn on your own"
+  },
+  {
+   "id": "F44",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversal valid/invalid",
+   "quote": "which are invalid for an ordinary priest all year",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62
+    ],
+    "quote": "שכשרין להדיוט"
+   },
+   "problem": "Hebrew שכשרין להדיוט means valid for an ordinary priest.",
+   "fix": "which are valid for an ordinary priest all year"
+  },
+  {
+   "id": "F45",
+   "layer": "lineRange",
+   "paths": [
+    "sugyot[1].lineRange"
+   ],
+   "severity": "S3",
+   "rule": "range",
+   "quote": "",
+   "problem": "endVilnaLine 49 is past the last printed line (46).",
+   "fix": "endVilnaLine 46 (or 41 by segments)."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 90,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "requiresUnderstanding id yoma-020a-s02 (not in packet)",
+  "Torat Kohanim and Zevachim citations in Rashi"
+ ]
+}
