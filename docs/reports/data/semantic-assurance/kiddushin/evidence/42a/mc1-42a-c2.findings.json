@@ -1,0 +1,272 @@
+{
+ "reviewId": "mc1-42a-c2",
+ "daf": "42a",
+ "pageReading": "L1-4: continuation: all Israel fulfil with one Pesach (Ex 12:6). L4-6: source for agency in offerings? From that verse; rejected, the slaughterer is a partner. L6-11: from Ex 12:3; partner there too; two verses, so apply to non-partner. L11-13: needed for R. Yitzchak (a man acquires, not a minor); that is from 'ish lefi okhlo'. L13-15: needed for slaughtering for an individual; he holds one does not. L16-20: Rav Giddel/Rav agency from 'one prince'; rejected, minors. L20-26: zakhin for a person in absence; rejected, also disadvantage (hill/valley). L27-32: court appoints steward for orphans, to their disadvantage in order to benefit. L32-37: R. Nachman in Shmuel's name: orphans can protest when grown; R. Nachman himself: cannot, else what power has the court. L37-41: objection from mishna of judges' appraisal and R. Nachman ruling like the Sages. L41-42: not difficult; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].display.hint",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].argumentFlow[0].label",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[1].label",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[2].label",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Shmuel, in the name of Rav Nachman",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     36
+    ],
+    "quote": "אמר שמואל יתומים"
+   },
+   "problem": "Shmuel and Rav Nachman are exchanged throughout the topic. Rav Nachman reports Shmuel's ruling that the orphans can protest; Rav Nachman's own view is that they cannot, and it is Rav Nachman whose reasoning is tested against his ruling (reported by Rav Huna bar Chinnana) that the halakha follows the Sages.",
+   "fix": "Exchange the two names: Rav Nachman in the name of Shmuel (can protest); Rav Nachman's own view (cannot protest); 'Does Rav Nachman accept this reasoning?'; Rav Huna bar Chinnana in the name of Rav Nachman."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[8].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yonatan (continued from 41b)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     13
+    ],
+    "quote": "ההוא מאיש לפי אכלו נפקא"
+   },
+   "problem": "This answer is the Gemara's unnamed reply to its own objection, not a statement of Rabbi Yonatan continued from the previous amud.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states: in any case, one of them slaughters as the agent of the others",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "מקום אחד מהן שוחטו בשליחותם"
+   },
+   "problem": "The Gemara says only 'from it'. The explanation that one of them slaughters as their agent is Rashi's.",
+   "fix": "He learns it from that verse itself. Rashi explains: in any case, one of them slaughters as the agent of the others."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "תניהו ענין להיכא דלא שייך"
+   },
+   "problem": "The topic is analytical and states no ruling; the page never says the halakha follows this exegetical principle.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     32
+    ],
+    "quote": "מנין ליתומים שבאו לחלוק בנכסי אביהן"
+   },
+   "problem": "Nothing on the page or in Rashi says anything about practice in later generations.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "quoted for four different teachings, and all four are reported",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     31
+    ],
+    "quote": "ואלא הא דאמר רב גידל אמר רב"
+   },
+   "problem": "Only three teachings of Rav Giddel use the verse: agency, acting for a person in his absence, and a steward for orphans.",
+   "fix": "quoted for three different teachings, and all three are reported by Rav Giddel in Rav's name"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction",
+   "quote": "It accepts that reading, because the tribe included minors",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "והא קטנים לאו בני שליחות נינהו"
+   },
+   "problem": "The Gemara rejects the agency reading because minors are not capable of agency.",
+   "fix": "It rejects that reading, because the tribe included minors, and minors are not capable of agency."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "that fell to him, even so they do not retract",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18,
+     18
+    ],
+    "quote": "וכי הזוכים להם בתורת שלוחין באו"
+   },
+   "problem": "The English belongs to Rashi line 34; this line asks whether those who acquired for them came as agents.",
+   "fix": "and did those who acquired for them come as agents?"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "and did those who acquired for them come as agents?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34,
+     34
+    ],
+    "quote": "אפ\"ה לא הדרי בהו"
+   },
+   "problem": "The English belongs to Rashi line 18; this line says that even so they do not retract.",
+   "fix": "that fell to him, even so they do not retract. \"To their disadvantage,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "they were absent; and since the inheritance of the land is a benefit",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22,
+     22
+    ],
+    "quote": "דאין הקטן עושה שליח"
+   },
+   "problem": "The English belongs to Rashi line 25; this line says that a minor does not appoint an agent.",
+   "fix": "that a minor does not appoint an agent. \"Rather\" - that [verse]"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "that a minor does not appoint an agent",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25,
+     25
+    ],
+    "quote": "וכיון דנחלת הארץ זכות"
+   },
+   "problem": "The English belongs to Rashi line 22; this line says they are like those absent, and since the inheritance of the land is a benefit.",
+   "fix": "they were absent; and since the inheritance of the land is a benefit"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "their division was a [invalid] division",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26,
+     26
+    ],
+    "quote": "היתה חלוקתם חלוקה"
+   },
+   "problem": "Rashi says their division was a valid division; the bracket reverses it.",
+   "fix": "for them, their division was a [valid] division."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 140,
+  "rashiLinesChecked": 47,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Previous amud (41b) lines are not in the packet, so the attribution of the opening statement to Rabbi Yonatan (step-01 speaker and prerequisiteKnowledge) could not be checked.",
+  "relatedSugyot claim that 42b-s02 returns to the judges' appraisal mishna: not visible in the five context lines."
+ ]
+}
