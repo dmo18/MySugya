@@ -1,0 +1,677 @@
+{
+ "reviewId": "mc1-21a-d1",
+ "daf": "21a",
+ "pageReading": "L1-2: end of the 20b baraita on sounds: some say also Ridya (Rashi: rain/deep angel like a calf; name from plowing); the Sages prayed and the sound of the departing soul was abolished. L3-6: baraita in support of R. Sheila: one who sets out before keriat hagever, his blood is on his head; R. Yoshiya: until it calls twice; some say three times; a medium rooster. L6-14: Rav Yehuda citing Rav: festival pilgrims stand crowded, bow spaced, extend 11 cubits behind the Holy of Holies; Gemara: what does he mean? Even though they extend and stand crowded, when bowing they have room (Rashi: four cubits, so no one hears another's confession); one of the ten miracles. L14-22: Mishnah: ten miracles (no miscarriage from meat smell, meat never putrefied, no fly in slaughterhouse, no emission for High Priest on Yom Kippur, no disqualification in omer, two loaves, shewbread, crowded/spaced, no snake or scorpion harm in Jerusalem, no one said no room to lodge). L22-27: Gemara: opened Temple, closed Jerusalem; answer: two more Temple miracles in a baraita: rain never extinguished the wood fire; winds never moved the smoke. L27-29: objection: R. Shemaya in Kalnevo: shards swallowed; Abaye: crop, feathers, inner altar and menorah ashes swallowed. L29-32: answer: three disqualifications count as one, remove two, add two; then swallowed ones count as one, one missing; R. Yehoshua ben Levi: shewbread hot at removal (I Sam 21:7). L32-34: objection: R. Levi: Ark's place not in measurement; Rabbenai citing Shmuel: cherubs stood by miracle. L34-36: answer: counts outer miracles only; objection shewbread is inner; answer it is outer, Reish Lakish on 'pure table' implies it can be impure (continues 21b). L37 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en",
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says something else than the Hebrew (lines exchanged)",
+   "quote": "because of the demons. His blood is on his own head - the guilt",
+   "hebrew": {
+    "src": "r",
+    "lines": 2,
+    "quote": "ממעל ומן התהום מתחת וקורא להן"
+   },
+   "problem": "Rashi 2 is the continuation of the Ridya comment (above, and from the deep below, and it calls to them, deep calls to deep), but its English is that of Rashi 8; Rashi 8 (מפני המזיקין: דמו בראשו. עון) carries Rashi 2's English. The two lines' English is exchanged.",
+   "fix": "rashi[2].en: 'above and from the deep below, and it calls to them, as it is said, \"deep calls unto deep,\"'; rashi[8].en: 'because of the demons. His blood is on his own head - the guilt'"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en",
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says something else than the Hebrew (lines exchanged)",
+   "quote": "held up the entire space; it follows that the thickness of the body itself is not counted in the measurement",
+   "hebrew": {
+    "src": "r",
+    "lines": 5,
+    "quote": "כוותיה דר' שילא"
+   },
+   "problem": "Rashi 5 is '(Deut. 22). In accordance with Rabbi Sheila', but its English is the cherub, outside-miracles and 'impure' comment of Rashi 61; Rashi 61 carries Rashi 5's English. Exchanged.",
+   "fix": "rashi[5].en: '(Deuteronomy 22). In accordance with Rabbi Sheila -'; rashi[61].en: 'held up the entire space; it follows that the thickness of the body is not counted in the measurement. Outward - outside, in the Courtyard, miracles known to all. By inference that it is impure - that it is susceptible to impurity.'"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (forbidden / permitted)",
+   "quote": "their absorbed taste becomes permitted as notar",
+   "hebrew": {
+    "src": "r",
+    "lines": 50,
+    "quote": "ובליעתן נאסרת משום נותר"
+   },
+   "problem": "Rashi says the absorbed meat becomes forbidden (נאסרת) as notar, which is why the vessels must be broken. 'permitted' reverses it.",
+   "fix": "and what they absorbed becomes forbidden as notar"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en",
+    "rashi[48].en",
+    "rashi[49].en",
+    "rashi[55].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 wording",
+   "quote": "no blemish was found in the omer",
+   "problem": "פסול is a disqualification, not a blemish (מום); the segment English says 'disqualification'. Same sense intended, loose word.",
+   "fix": "no disqualification was found in the omer / if it became disqualified"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 wording",
+   "quote": "meaning pressed together",
+   "problem": "Rashi derives צפופים from צף, 'floating': the crowd pressed so that their feet were lifted off the ground (Rashi 14-15). The English drops the 'floating' sense.",
+   "fix": "a term of 'floating' (tzaf): from the great multitude they were pressed"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 wording",
+   "quote": "'and before the Sanctuary'",
+   "problem": "ולפני הדביר in I Kings 6:20 refers to the inner chamber (devir), the Holy of Holies, which is twenty by twenty; 'the Sanctuary' suggests the heikhal.",
+   "fix": "'and the inner sanctuary (devir)'"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[62].en"
+   ],
+   "severity": "S3",
+   "rule": "P1 catchword",
+   "quote": "Catchword: 'Made to be set down'",
+   "problem": "The printed catchword is only עשוי ('made'); 'to be set down' is the next amud's word.",
+   "fix": "Catchword: 'Made' - printed at the foot of the page to show how the next amud begins"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "fire and rain canceled each other",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "לא כבו גשמים אש"
+   },
+   "problem": "The baraita says rain never extinguished the fire of the wood arrangement; nothing cancels each other.",
+   "fix": "rain never extinguished the altar fire"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].quizSeeds[1].question",
+    "sugyot[0].display.hint",
+    "sugyot[0].argumentFlow[1].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong order / invented question",
+   "quote": "then the Gemara pivots to a cosmic digression: what is Ridya, the angel of rain?",
+   "hebrew": {
+    "src": "g",
+    "lines": 1,
+    "quote": "ויש אומרים אף רידייא"
+   },
+   "problem": "Ridya is not a later digression and nobody asks what it is: line 1 is the end of the baraita of sounds from 20b ('and some say: also Ridya'), which comes before the baraita supporting R. Sheila (line 3). The write-up reverses the order and invents a Gemara question and an associative 'pivot'.",
+   "fix": "The amud opens with the end of the baraita on sounds that travel the world ('some say: also Ridya'; the Sages prayed and the sound of the departing soul was abolished), then cites a baraita supporting R. Sheila."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].quizSeeds[1].answer",
+    "sugyot[0].display.title"
+   ],
+   "severity": "S1",
+   "rule": "S1 fabricated proof-text",
+   "quote": "is cited from Ezra: 'before any rooster crowed.'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "היוצא לדרך קודם"
+   },
+   "problem": "No verse from Ezra is on the page. The support for R. Sheila is a baraita: one who sets out before keriat hagever, his blood is on his head; R. Yoshiya: until it crows twice; some say three times; a medium rooster (lines 3-6).",
+   "fix": "A baraita supports R. Sheila: one who sets out on the road before the rooster's call is responsible for his own death; R. Yoshiya says until it calls twice, some say three times; the rooster meant is a medium one."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Mishnah supporting R. Sheila",
+   "hebrew": {
+    "src": "g",
+    "lines": 3,
+    "quote": "תניא כוותיה דר' שילא"
+   },
+   "problem": "תניא introduces a baraita, not a Mishnah; the step label on the same screen says 'Baraita'.",
+   "fix": "The baraita supporting R. Sheila"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicts Rashi",
+   "quote": "The name Ridya may mean 'she runs' (Aramaic) because rain runs down.",
+   "hebrew": {
+    "src": "r",
+    "lines": 4,
+    "quote": "ולכך נקרא רידייא לשון שור החורש"
+   },
+   "problem": "Rashi derives the name from plowing (Targum renders 'you shall not plow' as לא תרדי), linked to its calf form, not from 'running'.",
+   "fix": "Rashi: it is called Ridya from the Aramaic for plowing, since it resembles a calf."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 fabricated source",
+   "quote": "described in Ezekiel as an entity between the upper and lower waters, splitting them apart",
+   "hebrew": {
+    "src": "r",
+    "lines": 2,
+    "quote": "תהום אל תהום קורא"
+   },
+   "problem": "Nothing cites Ezekiel; Rashi cites 'deep calls to deep' (Psalms). Rashi says the angel calls to the waters above and below; nothing about splitting them.",
+   "fix": "Rashi: an angel appointed over watering the earth from the rain above and the deep below, calling to them ('deep calls to deep')."
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].misconceptions[1].misconception",
+    "sugyot[0].misconceptions[1].correction",
+    "sugyot[0].quizSeeds[0].answer",
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "with a split (open) face",
+   "hebrew": {
+    "src": "r",
+    "lines": 3,
+    "quote": "דדמי לעגלא"
+   },
+   "problem": "Rashi says only that Ridya resembles a calf. A split, open or hollow face, a tube-like channel, and 'standing between' the waters are not on the page or in Rashi.",
+   "fix": "Ridya resembles a calf (Rashi); drop the face details."
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "glossary[0].en",
+    "sugyot[0].glossary[0].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 loose wording",
+   "quote": "a heifer-form being standing between upper and lower cosmic waters",
+   "problem": "Rashi: resembles a calf, and calls to the waters above and below; 'standing between' is not stated.",
+   "fix": "an angel over watering the earth, resembling a calf (Rashi)"
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 later practice added",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "היוצא לדרך קודם"
+   },
+   "problem": "Nothing on the page speaks of later practice.",
+   "fix": "delete the sentence"
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Baraita supports R. Sheila. Ridya is the rain angel between cosmic waters.",
+   "hebrew": {
+    "src": "g",
+    "lines": 1,
+    "quote": "ויש אומרים אף רידייא"
+   },
+   "problem": "Aggadic/analytical material with no ruling stated; P3 requires finalRuling empty.",
+   "fix": "(empty)"
+  },
+  {
+   "id": "F18",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[0].argumentFlow[0].sourceRefs",
+    "sugyot[0].argumentFlow[1].sourceRefs"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong line",
+   "quote": "Yoma.21a.1",
+   "hebrew": {
+    "src": "g",
+    "lines": 3,
+    "quote": "תניא כוותיה דר' שילא"
+   },
+   "problem": "Step 0 (R. Sheila support) links to Yoma.21a.1 (the Ridya segment, line 1) and step 1 (Ridya) links to Yoma.21a.2 (the R. Sheila baraita, line 3). The links are exchanged.",
+   "fix": "step 0 -> Yoma.21a.2; step 1 -> Yoma.21a.1"
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "glossary[1].en",
+    "glossary[2].en",
+    "sugyot[1].display.title",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].argumentFlow[0].label",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].visualizableElements[2].item",
+    "sugyot[1].glossary[0].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Five standing miracles of the Beit HaMikdash",
+   "hebrew": {
+    "src": "g",
+    "lines": 14,
+    "quote": "עשרה נסים נעשו"
+   },
+   "problem": "The Mishnah lists ten miracles (עשרה נסים), and the Gemara goes on to adjust the count to ten and discuss further miracles. Five is wrong; the write-up picks five items and omits the miscarriage, putrefying meat, fly, emission, disqualification miracles.",
+   "fix": "Ten miracles were performed in the Temple (Mishnah), ..."
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker/layer",
+   "quote": "The Mishnah lists five miracles.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "אמר רב יהודה אמר רב"
+   },
+   "problem": "Step l06 is Rav Yehuda quoting Rav (crowded standing, spaced bowing, extending eleven cubits behind the Holy of Holies) and the Gemara's 'what does he mean' and its explanation. No list here.",
+   "fix": "Rav Yehuda in Rav's name: pilgrims stood crowded and bowed spaced, extending eleven cubits behind the Holy of Holies; the Gemara explains that despite this, when bowing they had space - one of the ten miracles."
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong occasion",
+   "quote": "On Yom Kippur, the people stood packed",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "בשעה שישראל עולין לרגל"
+   },
+   "problem": "Rav's statement is about the pilgrimage festivals (לרגל), not Yom Kippur.",
+   "fix": "When Israel came up for the festivals they stood packed"
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond page / contradicts Rashi",
+   "quote": "for the KG's mention of God's name",
+   "hebrew": {
+    "src": "r",
+    "lines": 18,
+    "quote": "שלא ישמע איש וידוי של חבירו"
+   },
+   "problem": "Nothing on the page ties the bowing to the High Priest saying the Name; Rashi explains the space so no one hears his fellow's confession.",
+   "fix": "when they bowed (for confession, so that no one heard another's confession, Rashi)"
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].misconceptions[1].correction",
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "five amot of space",
+   "hebrew": {
+    "src": "r",
+    "lines": 17,
+    "quote": "עד שיש ביניהן ארבע"
+   },
+   "problem": "Rashi: the place widened until there were four cubits between them; the topic's own step 1 says 4 amot. 'Arms spread' is also not on the page.",
+   "fix": "four amot of space (Rashi)"
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 general rule added",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": 14,
+    "quote": "עשרה נסים נעשו"
+   },
+   "problem": "Nothing on the page deals with doubt or stringency.",
+   "fix": "delete"
+  },
+  {
+   "id": "F25",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond page",
+   "quote": "Each miracle is elaborated with its biblical source and Gemara analysis.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "פתח במקדש וסיים בירושלים"
+   },
+   "problem": "The miracles carry no biblical sources; the Gemara's analysis is about the count (opened in Temple, ended in Jerusalem; extra miracles; inner vs outer), not elaboration of each.",
+   "fix": "The Gemara then reconciles the count of ten with further Temple miracles."
+  },
+  {
+   "id": "F26",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.hint",
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].argumentFlow[6].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason",
+   "quote": "The smoke going straight up was also held to signal divine acceptance of the offerings.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "אין מזיזות אותו ממקומו"
+   },
+   "problem": "The baraita only says winds did not move the smoke from its place; divine acceptance is not on the page.",
+   "fix": "delete"
+  },
+  {
+   "id": "F27",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.hint"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond page",
+   "quote": "These five miracles map onto the five senses and the five physical challenges of mass pilgrimage.",
+   "hebrew": {
+    "src": "g",
+    "lines": 14,
+    "quote": "עשרה נסים נעשו"
+   },
+   "problem": "Invented thesis; nothing on the page.",
+   "fix": "delete"
+  },
+  {
+   "id": "F28",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 later ruling added",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "משתחוין רווחים"
+   },
+   "problem": "No later authority or ruling is on the page.",
+   "fix": "delete"
+  },
+  {
+   "id": "F29",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The baraita lists five distinct, ongoing miracles",
+   "hebrew": {
+    "src": "g",
+    "lines": 14,
+    "quote": "דתנן עשרה נסים"
+   },
+   "problem": "The list of miracles is a Mishnah (דתנן); only the two additional Temple miracles come from a baraita (דתניא, line 24).",
+   "fix": "The Mishnah lists ten miracles"
+  },
+  {
+   "id": "F30",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].argumentFlow[2].sourceRefs",
+    "sugyot[1].argumentFlow[3].sourceRefs",
+    "sugyot[1].argumentFlow[4].sourceRefs",
+    "sugyot[1].argumentFlow[5].sourceRefs"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong line",
+   "quote": "Yoma.21a.5",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "ולא הזיק נחש ועקרב"
+   },
+   "problem": "Snake/scorpion and lodging are in Yoma.21a.4 (lines 20-22), rain and smoke in Yoma.21a.5 (lines 24-27); the steps link to 21a.5, 21a.6, 21a.7, 21a.8, which hold other material (Gemara's question, shards, count, Ark and cherubs).",
+   "fix": "steps 2-3 -> Yoma.21a.4; steps 4-5 -> Yoma.21a.5"
+  },
+  {
+   "id": "F31",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 fabricated content",
+   "quote": "The Gemara discusses whether the smoke was horizontal or vertical and the significance of its direction for Temple acceptance.",
+   "hebrew": {
+    "src": "g",
+    "lines": 34,
+    "quote": "ניסי דבראי קא חשיב"
+   },
+   "problem": "Lines 34-36 say the tanna counts outer miracles, not inner ones; the shewbread is an outer miracle, as Reish Lakish expounds 'the pure table'. Nothing about smoke.",
+   "fix": "The Gemara answers that the list counts only miracles visible outside; the shewbread counts as outside, as Reish Lakish derives from 'the pure table' that it could become impure (continues on 21b)."
+  },
+  {
+   "id": "F32",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 omission that misleads",
+   "quote": "A miracle of hospitality and space.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "נבלעין במקומן"
+   },
+   "problem": "The topic's flow omits the whole Gemara on lines 22-36: the objection that the list ends in Jerusalem, the two added Temple miracles, the swallowed shards and ashes (R. Shemaya, Abaye), counting the disqualifications as one, the hot shewbread (R. Yehoshua ben Levi), the Ark and cherubs (R. Levi, Rabbenai citing Shmuel), and inner vs outer miracles. A learner would not know any of this is on the page.",
+   "fix": "Add steps for each of these moves on their own lines."
+  },
+  {
+   "id": "F33",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Five ongoing miracles of the Temple were maintained throughout its existence.",
+   "hebrew": {
+    "src": "g",
+    "lines": 14,
+    "quote": "עשרה נסים נעשו"
+   },
+   "problem": "Narrative/aggadic topic; no ruling stated; finalRuling must be empty (and five is wrong).",
+   "fix": "(empty)"
+  },
+  {
+   "id": "F34",
+   "layer": "lineRange",
+   "paths": [
+    "sugyot[1].lineRange"
+   ],
+   "severity": "S3",
+   "rule": "P11 range edge",
+   "quote": "49",
+   "problem": "endVilnaLine 49, but the amud has 36 Gemara lines plus the catchword on line 37.",
+   "fix": "endVilnaLine 36",
+   "doubt": true
+  },
+  {
+   "id": "F35",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].visualizableElements[0].item"
+   ],
+   "severity": "S3",
+   "rule": "S3 detail not on page",
+   "quote": "hundreds of thousands of pilgrims",
+   "problem": "No numbers of pilgrims are on the page.",
+   "fix": "the crowds of pilgrims"
+  },
+  {
+   "id": "F36",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].type"
+   ],
+   "severity": "S3",
+   "rule": "P4",
+   "quote": "ruling",
+   "problem": "The first step is a statement and its explanation, not a ruling.",
+   "fix": "statement"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 70,
+  "rashiLinesChecked": 62,
+  "segmentsChecked": 9
+ },
+ "notChecked": [
+  "topicTags slug format and hint-as-question contract are not in the standard and were not filed",
+  "segment layout line breaks were checked only by sampling against vilnaLines"
+ ]
+}
