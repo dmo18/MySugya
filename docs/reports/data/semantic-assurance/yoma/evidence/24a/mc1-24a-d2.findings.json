@@ -1,0 +1,355 @@
+{
+ "reviewId": "mc1-24a-d2",
+ "daf": "24a",
+ "pageReading": "Lines 1-3 end of the baraita: shechakim included, vehinicham sham teaches genizah, Rabbi Dosa: fit for a common priest, the verse bars only the High Priest on another Yom Kippur. Lines 4-8 the Gemara asks whether the two tannaim dispute if ash removal is avoda; rejected: all agree it is avoda, they differ whether a verse is needed to include. Lines 8-13 Rabbi Avin asks how much terumat hadeshen (from terumat maaser or Midyan); Rabbi Hiyya's gezera shava vehirim/vehirim: a handful (kometz). Lines 13-16 Rav: a zar is liable for death for four services (zerika, haktara, nisukh hamayim, yayin); Levi adds terumat hadeshen. Lines 16-22 Rav's reason: avodat matana not avodat siluk, avoda tamma. Lines 22-25 Levi from lechol davar hamizbeach; Rav uses it for the seven sprinklings inside and of the leper; Levi derives from davar and kol davar. Lines 26-30 challenge: klal uferat, so avodat siluk not included; cut off at 'amar kra' / catchword ulmibeit.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "The worn garments for ash removal are described in detail",
+   "problem": "The summary describes quarter-size garments, a golden pan overflow rule and R. Elazar vs R. Shimon bar R. Yosi on non-priests carrying wood/ash. None of this is on the page. The page has: baraita on worn garments (Rabbi Dosa, linen garments need storing away), Rabbi Avin's dilemma on the amount of terumat hadeshen, and Rav vs Levi on whether a non-priest is liable for terumat hadeshen.",
+   "fix": "Rewrite from the Hebrew: topic 1 baraita on shaharim and the Rabbi Dosa dispute, topic 2 Rabbi Avin's question answered from Rabbi Hiyya's gezera shava (a handful), topic 3 Rav and Levi on four services a zar is liable for.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "שטעונין גניזה ר' דוסא אומר ראוין הן לכהן"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].display.hint",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].finalRuling",
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 invented content",
+   "quote": "one-quarter the fabric",
+   "problem": "The quarter-fabric size, 'five garments', and that the tradition says they are the KG's prior-year garments appear nowhere in lines 1-7. The Hebrew says: the verse comes to include worn garments (shechakim) for service, and the baraita 'vehinicham sham' teaches that the linen garments require genizah, with Rabbi Dosa saying they are fit for a common priest.",
+   "fix": "Rewrite topic 1 from lines 1-7: shechakim included; whether they are used for ash removal is the Tanna dispute; Rabbi Dosa vs the first tanna on genizah; Gemara suggests the dispute is whether ash removal is a service, then rejects it.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "לרבות את השחקים והניחם שם מלמד"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong source",
+   "quote": "'And he shall put on his linen garments' (Leviticus 6:3)",
+   "problem": "The step cites the verse 'and he shall put on' as establishing the garments; the page's verse is 'vehinicham sham' (Lev 16:23) teaching genizah, and Rabbi Dosa's reading. The step also omits Rabbi Dosa entirely.",
+   "fix": "State: 'vehinicham sham' teaches the garments need genizah; Rabbi Dosa: fit for a common priest, the verse only bars the High Priest on another Yom Kippur.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "ומה תלמוד לומר והניחם שם שלא"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].argumentFlow[3].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 invented content",
+   "quote": "The tradition suggests the KG used his previous year's garments for ash removal",
+   "problem": "l04 is the Gemara's suggestion that the two tannaim dispute whether ash removal is avodah; l06 rejects it: all agree it is avodah and they differ on whether a verse is needed to include (mitzva/avnet). The steps say neither; they invent a 'previous year's garments' tradition and 'smallest acceptable set'.",
+   "fix": "Step l04: Gemara asks whether the dispute is whether ash removal is an avodah. Step l06: Gemara rejects it; all agree it is avodah, they differ on whether a verse is needed to include.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     6
+    ],
+    "quote": "לאו בהא קא מיפלגי דמר סבר עבודה היא"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].finalRuling",
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 invented content",
+   "quote": "golden pan",
+   "problem": "Lines 8-13 are Rabbi Avin's dilemma on how much terumat hadeshen: derive from terumat maaser or terumat Midyan; the answer from Rabbi Hiyya is a gezera shava of 'veherim' to the kometz (a handful). No golden pan, no 'from the top of the pile', no 'does not overflow'. 'Fixed quantity' also presents the dilemma's resolution as ruling beyond the page.",
+   "fix": "State: Rabbi Avin asks which source fixes the amount of terumat hadeshen; Rabbi Hiyya's gezera shava from the kometz is brought as a proof (Gemara text as it stands).",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     12
+    ],
+    "quote": "בעי ר' אבין תרומת הדשן בכמה מתרומת מעשר"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The machta shel zahav was a dedicated Temple vessel specifically manufactured for the ash removal service",
+   "problem": "The golden pan and its manufacture are not on the page at all.",
+   "fix": "Remove.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     13
+    ],
+    "quote": "מה להלן בקומצו אף כאן בקומצו"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.learnerQuestion",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].finalRuling",
+    "sugyot[2].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "R. Elazar says all Israel is valid for these support tasks",
+   "problem": "The topic is Rav (four services for which a zar is liable to death: zerika, haktara, nisukh hamayim, nisukh hayayin) vs Levi (also terumat hadeshen), with the verse derivation of Numbers 18:7 and the klal uferat challenge. No R. Elazar, no R. Shimon, no slaughter by Israelites, no wood or ash carrying to the pit. Also the quiz and finalRuling credit R. Elazar with a ruling.",
+   "fix": "Rewrite topic 3: Rav's four services, Levi adds terumat hadeshen, Rav's reason ('avodat matana', 'avoda tamma'), Levi's reason, klal ufrat challenge left cut off at the end of the page.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     15
+    ],
+    "quote": "אמר רב ארבע עבודות זר חייב עליהן מיתה"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].argumentFlow[0].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker and content",
+   "quote": "The slaughter of the daily offering may be performed by any Israelite, not only priests.",
+   "problem": "Step l13 is Rav's statement that a zar is liable for death on four services (zerika, haktara, water and wine libation) and Levi adding terumat hadeshen; the step says the opposite about slaughter and has no speaker. The label 'invalid by any Israelite' also contradicts its own text.",
+   "fix": "Rewrite: Rav: four services a zar is liable for death; Levi adds terumat hadeshen.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "זריקה והקטרה וניסוך המים"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].argumentFlow[2].label",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 invented content",
+   "quote": "R. Elazar: once the priest has placed the ash beside the ramp",
+   "problem": "l16 is Rav's reason (avodat matana, avoda tamma), l22 Levi includes 'lechol davar hamizbeach' and Rav uses it for the inner sprinklings, l25 derivations from 'davar' and 'kol davar', l26 the klal ufrat challenge. The steps describe wood carrying and R. Elazar, which appear nowhere. l25 and l26 are labelled principle and conclusion while the page cuts off at 'amar kra' on line 26 with the challenge pending.",
+   "fix": "Rewrite each step from its own lines; l26 is a challenge with the answer on the next amud, not a conclusion.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     24
+    ],
+    "quote": "מאי טעמא דרב דכתיב ואתה ובניך אתך"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "lineRange",
+   "paths": [
+    "sugyot[2].lineRange"
+   ],
+   "severity": "S2",
+   "rule": "S2 range off page",
+   "quote": "49",
+   "problem": "The page has only 30 lines; the topic's end line 49 is off the page.",
+   "fix": "endVilnaLine 30.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "אמר קרא ולמבית"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en",
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "is written 'and he shall remove,' the language of 'and you shall remove from it'",
+   "problem": "Rashi 8 Hebrew says 'so that you should not say these specific ones alone, meaning it is not a service'; its English is Rashi 15's translation. Rashi 15 Hebrew is 'vehorem is written, language of vehaRAMtem mimenu'; its English is Rashi 8's. The two English lines are exchanged.",
+   "fix": "Swap the two English lines.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "דלא תימא הני דווקא ולמימרא דלאו"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en",
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "and receiving the blood and carrying it, after which sprinkling still follows; but",
+   "problem": "Rashi 13 Hebrew: 'the verse came to include the Yom Kippur garments'; its English is Rashi 35's continuation. Rashi 35 Hebrew: 'and receiving and carrying after which sprinkling follows; but'; its English is Rashi 13's. Exchanged.",
+   "fix": "Swap the two English lines.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "קרא לרבויי לבגדי יוה\"כ אתא"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S2",
+   "rule": "P7 added wrong detail",
+   "quote": "for an unwitting individual sin",
+   "problem": "The Hebrew has par helem davar (the bull for an unwitting matter of the community), not an individual sin.",
+   "fix": "'the bull of the unwitting matter (of the congregation)'.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "העלם דבר ופר משיח ושל יוה\"כ"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "glossary[2].en",
+    "glossary[3].en",
+    "sugyot[2].glossary[0].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond page",
+   "quote": "may perform some Temple support tasks but not formal avodah",
+   "problem": "The page's zar is a non-priest liable to death for four services; it does not say a zar may perform support tasks or that 'logistical support may be broader'.",
+   "fix": "'Non-priest; liable to death for performing the four services listed by Rav.'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     15
+    ],
+    "quote": "אמר רב ארבע עבודות זר חייב עליהן מיתה"
+   }
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[1].display.whats",
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "P16 / S2 unsupported ruling claim",
+   "quote": "This became the accepted practice in later generations.",
+   "problem": "Statement of later practice is not on the page; each topic's whats ends with it though the Gemara reaches no practice (topic 3 is a dispute left open).",
+   "fix": "Delete.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "שטעונין גניזה ר' דוסא אומר"
+   }
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S3",
+   "rule": "P4",
+   "quote": "A sacred vessel's value signals the dignity of the act being performed, not the value of what it holds.",
+   "problem": "Takeaway about vessel dignity rests on a golden pan not on the page.",
+   "fix": "Replace with the page's question about the source of the amount."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 60,
+  "rashiLinesChecked": 47,
+  "segmentsChecked": 9
+ },
+ "notChecked": [
+  "Rashi 1-7, 9-12, 14, 16-34, 36-41, 43-47 were read and found fine; the Sefaria English was not checked in depth for verse numbers beyond the ones cited"
+ ]
+}

@@ -1,0 +1,271 @@
+{
+ "reviewId": "mc1-24a-c1",
+ "daf": "24a",
+ "pageReading": "l1: Rebbi (continued from 23b) ends: 'he shall wear' includes worn garments (Rashi: valid unless torn). l1-4: 'and he shall leave them there' teaches they need storing away; R. Dosa: fit for an ordinary priest, the verse means not used on another Yom Kippur. l4-6: Gemara suggests R. Yehuda (turban and sash, lifting is a service) and R. Dosa (not a service) dispute whether lifting the ash is a service (Rashi 3-7). l6-8: rejected: all agree it is a service; one (R. Yehuda) needs a verse to include, the other (R. Dosa) learns it from tunic and breeches and uses his verse for Yom Kippur garments (Rashi 7-13). l8-13: R. Avin: amount of terumat hadeshen, from terumat maaser (Rashi: one in ten) or from Midian (one in 500)? Come hear: R. Chiyya taught gezera shava 'vehe-rim'/'veherim', with his handful (Rashi: at least a handful, may add). l13-16: Rav: four services carry death for a non-priest (sprinkling, burning, water and wine libations); Levi adds terumat hadeshen, and so he taught in his baraita collection. l16-22: Rav's reason Num 18:7: service of gift not removal; complete service not followed by another. l22-24: Levi: 'for every matter of the altar' includes it; Rav uses it for seven inner sprinklings and the leper's. l25-26: Levi derives both from 'davar' and 'kol davar'; Rav does not expound that. l26-29: challenge: kelal uferat would exclude removal; 'the verse says' begins the answer, continued on 24b (catchword l30 ולמבית).",
+ "findings": [
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].argumentFlow[1].label",
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].misconceptions[1].correction",
+    "sugyot[0].visualizableElements[1].item",
+    "sugyot[0].quizSeeds[1].question",
+    "sugyot[0].glossary[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged through the topic); P8",
+   "quote": "R. Yehuda says they are fit for an ordinary priest",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "ר' דוסא אומר ראוין הן לכהן הדיוט"
+   },
+   "problem": "Throughout topic 0 R. Yehuda and R. Dosa are exchanged. The page (l2) gives 'fit for an ordinary priest' to R. Dosa, and Rashi 4 to 6 names R. Yehuda as the one who expounds 'he shall wear' for the turban and sash and holds lifting is a service, R. Dosa as holding it is not. The topic gives R. Yehuda the 'fit for an ordinary priest' view, makes R. Dosa the turban-and-sash master (argumentFlow[2], coreMove, whats) and R. Yehuda the one suggested to hold it is not a service (learningBlocker, misconceptions[0], ahaMoment). The summary and top glossary have it right, so the screen also contradicts itself.",
+   "fix": "Exchange the names back in every listed field: R. Dosa says they are fit for an ordinary priest; per Rashi R. Yehuda needs the verse for the turban and sash, R. Dosa learns it from the tunic and breeches and uses his verse for the Yom Kippur garments.",
+   "id": "F1"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[1]"
+   ],
+   "severity": "S2",
+   "rule": "S1/S2 wrong speaker in background; contradicts context lines of 23b (P9)",
+   "quote": "R. Dosa: to bring the turban and sash for the lifting. R. Yehuda: to include the High Priest's Yom Kippur garments, which are fit for an ordinary priest",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "ר' דוסא אומר ראוין הן לכהן הדיוט"
+   },
+   "problem": "The context lines of 23b (l38 to 40) say the turban and sash for lifting is R. Yehuda's view (דברי רבי יהודה) and the Yom Kippur garments fit for an ordinary priest is R. Dosa's (רבי דוסא אומר לרבות בגדי כהן גדול), as 24a l2 also shows. The background item exchanges them.",
+   "fix": "R. Yehuda: to bring the turban and sash for the lifting. R. Dosa: to include the High Priest's Yom Kippur garments, which are fit for an ordinary priest.",
+   "doubt": true,
+   "id": "F2"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "without the Mishnah one might say",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "צריכא קרא לרבויי. דלא תימא הני דווקא"
+   },
+   "problem": "Rashi says a verse (קרא) is needed, lest one say only the named garments are meant. No Mishnah is involved; the line itself is about whether a verse is needed.",
+   "fix": "without the verse one might say",
+   "id": "F3"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line on an analytical topic",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "לא דכולי עלמא עבודה היא"
+   },
+   "problem": "The topic is purely analytical (the Gemara rejects a suggested link between tannaim and redefines their dispute); no ruling is stated on the page, and the write-up presents its own analysis as halacha.",
+   "fix": "Leave finalRuling empty.",
+   "id": "F4"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three of them, terumat maaser and the levy of Midian",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "מתרומת מעשר ילפינן לה או מתרומת מדין"
+   },
+   "problem": "R. Avin weighs two sources, terumat maaser or the levy of Midian (או). The fields say three, and the quiz answer itself lists only two.",
+   "fix": "two of them, terumat maaser and the levy of Midian / What two sources does R. Avin weigh",
+   "id": "F5"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (added general rule / later practice)",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "אמר רב ארבע עבודות זר חייב"
+   },
+   "problem": "Nothing on the page speaks of doubts or a rule of stringency; the topic is about which services make a non-priest liable to death.",
+   "fix": "Delete the sentence.",
+   "id": "F6"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "doubt": true,
+   "quote": "Rav's three limits from Numbers 18:7",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     22
+    ],
+    "quote": "עבודת מתנה ולא עבודת סילוק ועבדתם עבודה תמה"
+   },
+   "problem": "Rav draws two limits from the verse (gift not removal; complete not followed by another), and the item itself lists two.",
+   "fix": "Rav's two limits from Numbers 18:7",
+   "id": "F7"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en",
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English exchanged between two lines (P7)",
+   "quote": "he speaks precisely, for it is not possible to spread",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "דוסא סבר לאו עבודה היא ולא בעי"
+   },
+   "problem": "Rashi 6 says '(R.) Dosa holds it is not a service and does not require'; its English is that of Rashi 23 (דווקא קאמר דהא לא אפשר לפשוט), and Rashi 23 carries Rashi 6's English.",
+   "fix": "rashi[6]: 'Dosa holds it is not a service and does not require'; rashi[23]: 'he speaks precisely, for it is not possible to spread'",
+   "id": "F8"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en",
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English exchanged between two lines (P7)",
+   "quote": "and fats, and likewise the wine libation the whole year, and likewise",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "דעבודה היא ובעיא כולהו וכי אתא"
+   },
+   "problem": "Rashi 12 says 'that it is a service and requires all of them; and when'; its English belongs to Rashi 38 (ופדרים וכן ניסוך היין בכל השנה וכן), and Rashi 38 carries Rashi 12's English.",
+   "fix": "rashi[12]: 'that it is a service and requires all of them; and when'; rashi[38]: 'and fats, and likewise the wine libation the whole year, and likewise'",
+   "id": "F9"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 added wrong word (communal / individual)",
+   "quote": "for an unwitting individual sin",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "העלם דבר ופר משיח"
+   },
+   "problem": "פר העלם דבר is the bull for a matter hidden from the community (the communal unwitting-error bull), whose blood is sprinkled on the curtain; an individual's sin offering is not a bull and is not sprinkled inside. 'individual' reverses it.",
+   "fix": "for an unwitting communal error (the bull of a matter hidden from the community)",
+   "id": "F10"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 communal / individual reversed",
+   "quote": "the bull for an unwitting individual sin",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "מפר העלם דבר"
+   },
+   "problem": "Same error as Rashi 42 repeated in the write-up: Rashi's פר העלם דבר is the communal bull, not an individual's.",
+   "fix": "the bull for an unwitting communal error",
+   "id": "F11"
+  },
+  {
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-024a-l08].en"
+   ],
+   "severity": "S3",
+   "doubt": true,
+   "rule": "Sefaria gloss disagrees with Rashi on the same screen (P10)",
+   "quote": "in which case one hundredth of the total is separated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "והויא באומד אחד מעשרה בדשן המערכה"
+   },
+   "problem": "Sefaria's gloss says learning from terumat maaser would mean one hundredth; Rashi on the page says the derivation from terumat maaser gives an estimated one in ten of the ash, and the write-up says one in ten. The gloss describes the crop, not the ash, so it misleads beside Rashi.",
+   "fix": "in which case one tenth (Rashi) would be separated",
+   "id": "F12"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 47,
+  "segmentsChecked": 10
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna scan (not in packet).",
+  "Whether the leper's oil sprinkling is 'in the Sanctuary' (Rashi 42 says בהיכל; English follows it)."
+ ]
+}
