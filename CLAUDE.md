@@ -74,7 +74,7 @@ MySugya/
     measured_cert.py            Measured certification: packets, planted errors, claim ledger, assurance records
     measured_pr.py              Lands measured pages: `batch` builds one PR from many finished work folders
     test_measured_batch.py      Proves a measured batch is as strict as its pages landed one by one
-    test_ci_workflow.py         Proves the required build check waits for every check job
+    test_ci_workflow.py         Proves the required build check runs every gate and waits for its background suites
     content_lints.py            Regression lints for defect classes found on certified pages
     sefaria_en_audit.py         Candidate finder for errors in Sefaria's Gemara English (docs/sefaria-english-corrections.md)
     vilna_break_audit.py        Word-level check of printed-line breaks against the cached Vilna lines; --apply moves breaks only
@@ -265,7 +265,7 @@ npm run test:browser
 
 `npm run check:deploy-html` fails if `dist/index.html` contains development-only loader tokens such as `text/babel`, `babel.min.js`, `react.development.js`, or `react-dom.development.js`.
 
-GitHub Pages deployment lives at `.github/workflows/deploy-pages.yml`. Its checks run as parallel jobs, and the required `build` check passes only when all of them passed. It runs on pull requests, pushes to `main`, and manual dispatch. On pushes to `main`, it uploads and deploys `dist/` to GitHub Pages after build and tests pass.
+GitHub Pages deployment lives at `.github/workflows/deploy-pages.yml`. Its two slowest suites run in the background beside the other gates (`scripts/ci_background.sh`), and the required `build` check waits for both. It runs on pull requests, pushes to `main`, and manual dispatch. On pushes to `main`, it uploads and deploys `dist/` to GitHub Pages after build and tests pass.
 
 The workflow uses minimal permissions. The top-level `permissions: contents: read` applies to all jobs by default. The deploy job adds only `pages: write`, `id-token: write`, and `deployments: write` for the GitHub Pages OIDC deploy step. The upload artifact step uses `name: github-pages` and the deploy step uses `artifact_name: github-pages` to match the Pages infrastructure requirement.
 

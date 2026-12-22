@@ -1,22 +1,24 @@
 #!/usr/bin/env python3
-"""The required `build` check stands for every check job.
+"""The required `build` job runs every gate, and no slow suite can fail unseen.
 
-The pull request checks run as parallel jobs and branch protection requires
-only `build`. A check job that `build` does not wait for could fail while the
-pull request merges, so this test reads the workflow and fails when a job is
-left out, when `build` could be skipped (a skipped required check counts as
-passed), or when a gate is no longer called at all."""
+Two suites run in the background (scripts/ci_background.sh) beside the other
+steps. This test reads the workflow and fails when a gate is no longer called,
+when a suite is started and never waited for, or when a step may fail without
+failing the job. It also runs the background script itself."""
 from __future__ import annotations
 
 import json
+import os
 import re
+import subprocess
 import sys
+import tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 WORKFLOW = ROOT / ".github" / "workflows" / "deploy-pages.yml"
 
-# Every command the one-job workflow ran before it was split (2026-12-22).
+# Every command the job ran when its suites still ran one after another (2026-12-22).
 REQUIRED = [
     "npm run lint", "npm run validate:offline:yoma", "npm run validate:offline:kiddushin",
     "test_semantic_certification.py", "test_semantic_self_heal.py", "test_semantic_certification_v2.py",
@@ -34,24 +36,51 @@ REQUIRED = [
 
 def problems(text: str) -> list[str]:
     out = []
-    jobs = dict(re.findall(r"(?ms)^  ([a-z][\w-]*):\n(.*?)(?=^  [a-z][\w-]*:\n|\Z)", text.split("\njobs:\n", 1)[1]))
-    build = jobs.get("build", "")
-    needs = re.search(r"^    needs: \[(.*)\]$", build, re.M)
-    listed = {x.strip() for x in needs.group(1).split(",")} if needs else set()
-    checks = set(jobs) - {"build", "deploy"}
-    if listed != checks:
-        out.append(f"build waits for {sorted(listed)} but the check jobs are {sorted(checks)}")
-    if not re.search(r"^    if: always\(\)$", build, re.M):
-        out.append("build must run always(): a skipped required check counts as passed")
-    if "join(needs.*.result, ' ')" not in build or 'test "$result" = "success"' not in build:
-        out.append("build must fail unless every check job succeeded")
-    for name in sorted(checks):
-        if re.search(r"^    (if|continue-on-error):", jobs[name], re.M):
-            out.append(f"{name}: a check job may not be conditional or allowed to fail")
+    build = text.split("\n  build:\n", 1)[1].split("\n  deploy:\n", 1)[0]
+    started = re.findall(r"ci_background\.sh start (\S+)", build)
+    waited = re.findall(r"ci_background\.sh wait (\S+)", build)
+    if sorted(started) != sorted(waited) or len(set(started)) != len(started):
+        out.append(f"background suites started {sorted(started)} but waited for {sorted(waited)}")
     if re.search(r"continue-on-error|\|\| true", text):
         out.append("a step is allowed to fail")
-    body = "\n".join(jobs[n] for n in sorted(checks))
-    out += [f"no check job runs: {cmd}" for cmd in REQUIRED if cmd not in body]
+    if re.search(r"^    if:", build, re.M):
+        out.append("build may not be conditional: a skipped required check counts as passed")
+    for step in re.split(r"(?m)^      - name: ", build)[1:]:
+        name = step.split("\n", 1)[0]
+        if "ci_background.sh" in step and re.search(r"^        if:", step, re.M):
+            out.append(f"{name}: a background suite may not be conditional")
+    return out + [f"build does not run: {cmd}" for cmd in REQUIRED if cmd not in build]
+
+
+def background_problems() -> list[str]:
+    """Run the real script on a tiny repository."""
+    script = str(ROOT / "scripts" / "ci_background.sh")
+    out = []
+    with tempfile.TemporaryDirectory() as tmp:
+        repo = Path(tmp) / "repo"
+        repo.mkdir()
+        subprocess.run(["git", "init", "-q", str(repo)], check=True)
+        env = dict(os.environ, RUNNER_TEMP=tmp)
+
+        def call(*args):
+            return subprocess.run([script, *args], cwd=repo, env=env, capture_output=True, text=True, timeout=60)
+
+        for name, command, want in [("good", "echo fine; touch made", 0), ("bad", "echo broken; exit 3", 3),
+                                    ("early", "false\necho not reached", 1), ("piped", "false | cat", 1)]:
+            if call("start", name, command).returncode:
+                out.append(f"background script could not start {name}")
+            got = call("wait", name)
+            if got.returncode != want:
+                out.append(f"background suite {name}: exit {got.returncode}, expected {want}")
+            if name == "early" and "not reached" in got.stdout.splitlines():
+                out.append("a failed command did not stop its suite")
+        if (repo / "made").exists():
+            out.append("a background suite ran in the shared checkout")
+        if call("wait", "never").returncode == 0:
+            out.append("waiting for a suite that was never started passed")
+        call("start", "killed", "kill -9 $PPID; sleep 5")
+        if call("wait", "killed").returncode == 0:
+            out.append("a killed suite passed")
     return out
 
 
@@ -61,18 +90,20 @@ def main() -> int:
     scripts = json.loads((ROOT / "package.json").read_text(encoding="utf-8"))["scripts"]
     if scripts["test"] != "npm run test:quick && npm run test:worker-pipeline-integration":
         bad.append("npm test must be test:quick plus the integration test, the two parts CI runs side by side")
+    bad += background_problems()
     # The test must notice each way the required check could be hollowed out.
     for label, broken in {
-        "a job missing from needs": text.replace("needs: [gates, unit,", "needs: [gates,"),
-        "a build job that can be skipped": text.replace("    if: always()\n", ""),
-        "a result that is not checked": text.replace('test "$result" = "success"', "true"),
+        "a suite nobody waits for": text.replace("ci_background.sh wait integration", "ci_background.sh wait browser"),
+        "a suite whose wait step was removed": text.replace("scripts/ci_background.sh wait browser", "true"),
+        "a job that can be skipped": text.replace("\n  build:\n", "\n  build:\n    if: github.actor != 'x'\n"),
+        "a step allowed to fail": text.replace("run: npm run test:quick", "run: npm run test:quick || true"),
         "a dropped gate": text.replace("npm run validate:offline:yoma", "true"),
     }.items():
         if broken == text or not problems(broken):
             bad.append(f"self-test: {label} was not caught")
     for b in bad:
         print(f"  FAIL {b}")
-    print("CI workflow test: " + ("FAILED" if bad else "OK, build stands for every check job"))
+    print("CI workflow test: " + ("FAILED" if bad else "OK, build runs every gate and waits for every suite"))
     return 1 if bad else 0
 
 

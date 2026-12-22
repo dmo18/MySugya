@@ -170,13 +170,15 @@ blamed for files that other PRs landed while its CI was running.
 
 ## How the pull request checks run
 
-The checks run as five jobs side by side (`gates`, `unit`, `integration`,
-`browser`, `browser-kiddushin`), and the required check `build` passes only
-when all five passed. They are the same commands that ran one after another
-in a single 16 minute job until 2026-12-22. `npm test` still runs everything
-locally; CI runs its two parts, `test:quick` and
-`test:worker-pipeline-integration`, in two jobs. A new check job must be
-added to `build`'s `needs`; `scripts/test_ci_workflow.py` fails otherwise.
+One job, `build`, runs every check. Its two slowest suites, the worker
+pipeline integration test and the browser tests, start in the background on
+their own copies of the checkout (`scripts/ci_background.sh`), run beside the
+gates, and are waited for before the job ends. They are the same commands
+that ran one after another for 16 minutes until 2026-12-22. They share one
+machine on purpose: separate jobs each wait for a free runner, and that day
+only about two ran at a time. `npm test` still runs everything locally.
+`scripts/test_ci_workflow.py` fails when a gate is dropped or a background
+suite is not waited for.
 
 ## Checks that do not prove what their name suggests
 
