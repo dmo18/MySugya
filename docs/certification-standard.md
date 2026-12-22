@@ -258,9 +258,35 @@ added here in the same pull request, and applies to all later pages.
   Before the app read the headings, the same tag was ruled S3 on 25a and 26b
   and S2 on 58b.
 
+- **P18 Common terminology.** In our own text (write-up, glossary, topic
+  tags, Rashi helper English) the term learners commonly use is the right
+  one, in every tractate: korban pesach, not "Paschal offering"; tefillin,
+  not "phylacteries"; Shabbat, Yom Kippur, mikveh, karet, niddah, terumah,
+  nazir. The list is `docs/terminology.md`. A stiff word from that list, or
+  one stiff in the same way that the list does not have yet, is S3: it is
+  fixed when the page is next opened, and a word not yet listed is added to
+  the list in the same pull request. `npm run lint:terminology` fails any
+  new one on a page that did not already carry it. A stiff word in
+  parentheses straight after the common term is a gloss and not a finding.
+  The common term in our text beside the stiff word in the shown Sefaria
+  English is not a disagreement between the two, and the Sefaria English is
+  never a finding for its wording. A common term that names the wrong thing
+  (Pesach, the festival, where the offering is meant) is judged like any
+  other wrong word (owner decision 2026-12-22, after Kiddushin 42a).
+  The owner's test for any word, listed or not: would a Modern Orthodox
+  reader who is not a learned person clearly understand it? The test cuts
+  both ways. Church or old translation words fail it (Paschal, phylacteries,
+  Sabbath, excision). Plain English that such a reader knows passes and is
+  not swapped for learned Hebrew: High Priest, priest, sin offering, burnt
+  offering, bill of divorce, agent, betrothal, leper and deaf-mute stay, and
+  Kohen Gadol, kohen, get, kiddushin and metzora are just as clear and stay
+  where they are written. A Hebrew term that reader may not know (chatat,
+  olah, shaliach, cheresh) is not a finding, but it takes a short gloss at
+  its first use on the page.
+
 ## The process for one amud
 
-1. **Mechanical checks first.** `npm run lint:content:yoma` and all existing
+1. **Mechanical checks first.** `npm run lint:content:yoma`, `npm run lint:terminology` and all existing
    gates. They cost nothing and catch the defect classes already seen.
 2. **Discovery, two blind reviewers.** Each gets its own packet
    (`measured_cert.py packet` then `seed`): everything the reader sees, the
@@ -324,7 +350,8 @@ added here in the same pull request, and applies to all later pages.
   S2, the page is escalated instead of waiting for the owner: one
   independent blind adjudicator, on a different model than every reviewer
   of the page, gets the packet of that version, this standard and the open
-  S1/S2 findings without the lead's rulings, and rules on each from the
+  S1/S2 findings (a reviewer S3 that an independent adjudicator raised to S1
+  or S2 and that counts against the page is one, 71b, 2026-12-22) without the lead's rulings, and rules on each from the
   Hebrew (CONFIRMED, REJECTED or SPILLOVER, with a reason). Its file is kept
   as `evidence/<daf>/<adjudicatorId>.json` and named in the record's
   `escalation` block (`adjudicatorId` `mc1-<daf>-x<n>`, `adjudicatorModel`,
@@ -584,6 +611,20 @@ answered by outside audits, not by the code.
   audits reduce that risk and do not remove it.
 - It does not certify the pages measured before it. A page is `MEASURED`
   only when it has its own assurance record.
+
+## A correction on the neighbouring amud (from 2026-12-22)
+
+A packet shows some lines of the previous and the next amud. When one of
+those lines is corrected, the packet changes and the page's own layers do
+not, so the version label (the hash of those layers) stays the same. Until
+2026-12-22 `measured_cert.py` refused two packets under one label in every
+case, so such a page could never be measured again (24b, when the first
+Rashi line of 25a was corrected). Now two packets may share a label only
+when both are stored in the evidence and are identical in everything except
+`context`. The reviews of the older packet stay in the record, with their
+findings and their share of every limit, but they never count as clean final
+reviews: the page needs two new clean reviews, on two models, of the exact
+packet the live page builds. Test: `test_neighbour_correction`.
 
 ## Rashi grammar sweep (from 2026-12-17)
 

@@ -245,7 +245,11 @@ def content(work: Path, plan: dict, module: str, base: str, batch_pages: list | 
     tmp = work / "_pr"
     tmp.mkdir(exist_ok=True)
     first, second, led = plan["firstPass"], plan["secondPass"], plan["finalLedger"]
-    others = [r for r in plan["versions"][0]["reviews"] if r != first]
+    # The first pass may belong to a later version when a measured page is
+    # opened again (Kiddushin 42a, 2026-12-22): its partners are the reviews
+    # of that same version, the page as it stood before this repair.
+    found = next((v for v in plan["versions"] if first in v["reviews"]), plan["versions"][0])
+    others = [r for r in found["reviews"] if r != first]
     write_json(tmp / "first.json", {"reviewId": first, "summary": (
         f"First source-first pass under the measured process. Blind reviewer {first} ({agents[first]['model']})"
         + (f" and {', '.join(f'{r} ({agents[r]['model']})' for r in others)}" if others else "")

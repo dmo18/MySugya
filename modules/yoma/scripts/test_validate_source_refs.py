@@ -404,29 +404,29 @@ daf_44b, sugyot_44b = vsr.load_daf(vsr.LEARN_DIR / "44b.learning.json")
 step_44b = next(
     step for sugya in sugyot_44b if sugya["id"] == "yoma-044b-s01"
     for step in sugya["argumentFlow"] if step["id"] == "yoma-044b-l01")
-check("44b compound step carries its two ordered refs, in authored order",
-      step_44b["sourceRefs"] == [
-          {"sourceType": "gemara", "lineId": "yoma-044b-l01a", "vilnaLine": 1},
-          {"sourceType": "gemara", "lineId": "yoma-044b-l01b", "vilnaLine": 1},
-      ], str(step_44b["sourceRefs"]))
+# A measured page may cite more printed lines of the same two segments, so the
+# segments and their order are pinned, not the number of lines.
+check("44b compound step carries its two segments, in authored order",
+      list(dict.fromkeys(r["lineId"] for r in step_44b["sourceRefs"])) ==
+      ["yoma-044b-l01a", "yoma-044b-l01b"], str(step_44b["sourceRefs"]))
 _, findings_44b = vsr.classify_daf(daf_44b, sugyot_44b)
 check("both 44b refs resolve on the same daf with no defect finding",
       not [f for f in findings_44b if f["stepId"] == "yoma-044b-l01"],
       str(findings_44b))
 
 daf_63a, sugyot_63a = vsr.load_daf(vsr.LEARN_DIR / "63a.learning.json")
-step_63a = next(
-    step for sugya in sugyot_63a if sugya["id"] == "yoma-063a-s01"
-    for step in sugya["argumentFlow"] if step["id"] == "yoma-063a-l03a")
-check("63a step's ref now targets the Rav Dimi transmission (yoma-063a-l10), "
-      "matching the step's own speaker field",
-      step_63a.get("speaker") == "Rav Dimi from Eretz Yisrael" and
-      step_63a["sourceRefs"] == [
-          {"sourceType": "gemara", "lineId": "yoma-063a-l10", "vilnaLine": 10},
-      ], str((step_63a.get("speaker"), step_63a["sourceRefs"])))
-_, findings_63a = vsr.classify_daf(daf_63a, sugyot_63a)
-check("the 63a ref resolves on the same daf with no defect finding",
-      not [f for f in findings_63a if f["stepId"] == "yoma-063a-l03a"],
+# The old defect: a step spoken by Rav Dimi cited a line he does not speak in.
+# The step may be rewritten when the page is measured, so the rule is checked on
+# every step that names him, not on the wording of one step.
+dimi_63a = [step for sugya in sugyot_63a for step in sugya["argumentFlow"]
+            if "Rav Dimi" in (step.get("speaker") or "")]
+cited_63a = [r["lineId"] for step in dimi_63a for r in step["sourceRefs"]]
+check("63a: Rav Dimi's steps cite his transmission (yoma-063a-l10) and no line before it",
+      "yoma-063a-l10" in cited_63a and min(cited_63a) == "yoma-063a-l10",
+      str([(step["id"], step["sourceRefs"]) for step in dimi_63a]))
+findings_63a = [f for f in findings if f["daf"] == daf_63a]
+check("the 63a refs resolve on the same daf with no defect finding",
+      not findings_63a,
       str(findings_63a))
 
 print()

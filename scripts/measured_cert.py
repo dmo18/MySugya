@@ -36,7 +36,7 @@ import re
 import subprocess
 import sys
 from pathlib import Path
-from typing import Any, Dict, List, Tuple
+from typing import Any, Dict, Iterable, List, Tuple
 
 from semantic_certification import (
     CONTEXT_CROSS_REFERENCE_PATHS,
@@ -1684,7 +1684,8 @@ def escalation_problems(module: str, daf: str, rec: Dict[str, Any], candidates: 
         if not model:
             probs.append("adjudicatorModel must name one known model family")
         ev = evidence_dir(module, daf)
-        need = set()
+        independent, _ = load_independent(module, daf, _load_adjudication(module, daf)[0])
+        need, lifted = set(), set()
         for r in rec.get("reviews") or []:
             if r.get("candidateFingerprint") != doc.get("candidateFingerprint"):
                 continue
@@ -1696,13 +1697,26 @@ def escalation_problems(module: str, daf: str, rec: Dict[str, Any], candidates: 
             planted = set(score_seeds(json.loads(kp.read_text(encoding="utf-8")), fdoc, quote_required=True)["seedFindingIds"]) if kp.exists() else set()
             need |= {f"{r.get('reviewId')}/{f.get('id')}" for f in fdoc.get("findings") or []
                      if f.get("severity") in BLOCKING and f.get("id") not in planted}
+            # An S3 that an independent adjudicator raised to S1 or S2 and
+            # that counts against the page is as open as one the reviewer
+            # rated so (71b, 2026-12-22).
+            flagged = set((r.get("confirmed") or {}).get("ownerFlaggedIds") or [])
+            raised = independent.get(str(r.get("reviewId"))) or {}
+            lifted |= {f"{r.get('reviewId')}/{f.get('id')}" for f in fdoc.get("findings") or []
+                       if f.get("severity") not in BLOCKING and f.get("id") not in planted | flagged
+                       and (raised.get(f.get("id")) or {}).get("verdict") == "CONFIRMED"
+                       and (raised.get(f.get("id")) or {}).get("severity") in BLOCKING}
         got = {str(r.get("finding")) for r in rulings or [] if isinstance(r, dict)}
+        # Lifted findings may always be ruled on, and must all be when they are
+        # what keeps the version open. (21b was escalated before this rule and
+        # leaves one unruled beside a reviewer S2 that it did rule on.)
+        need = need or lifted
         if not need:
             probs.append("the escalated version has no open S1 or S2 finding to rule on")
         if need - got:
             probs.append(f"escalation leaves findings unruled: {', '.join(sorted(need - got))}")
-        if got - need:
-            probs.append(f"escalation rules on findings that are not open on that version: {', '.join(sorted(got - need))}")
+        if got - (need | lifted):
+            probs.append(f"escalation rules on findings that are not open on that version: {', '.join(sorted(got - (need | lifted)))}")
     return probs
 
 
@@ -1803,6 +1817,41 @@ def waiver_problems(w: Any) -> List[str]:
             and str(w.get("date") or "").strip() and len(str(w.get("reason") or "").strip()) >= 30):
         return ["roundLimitWaiver must be {ownerDecision: <the owner's message id>, date, reason of at least 30 characters}"]
     return []
+
+
+def same_outside_context(module: str, daf: str, digests: Iterable[str]) -> bool:
+    """True when the stored packets with these digests differ in nothing but
+    `context`, the few lines of the neighbouring amudim. A version label is
+    the hash of the page's own layers, so a letter corrected on the
+    neighbour gives a new packet and the same label (24b, 2026-12-22, when
+    the first Rashi line of 25a was corrected)."""
+    seen = set()
+    for dg in digests:
+        packet = load_stored_packet(module, daf, str(dg))
+        if packet is None or digest(packet) != dg:
+            return False
+        seen.add(digest({k: v for k, v in packet.items() if k != "context"}))
+    return len(seen) == 1
+
+
+def old_context_reviews(module: str, daf: str, rec: Dict[str, Any]) -> set:
+    """Reviews of the final page made before a neighbouring amud changed.
+
+    The packet of the last keyed review labelled with the final version is
+    the final packet; `validate_record` requires it to be the one the live
+    page builds. A review of another packet that is the same page outside
+    `context` keeps its place in the record, its findings and its share of
+    the limits, but it is never one of the two clean final reviews."""
+    ev = evidence_dir(module, daf)
+    final = {}
+    for r in rec["reviews"]:
+        kp = ev / f"{r.get('reviewId')}.key.json"
+        if r.get("candidateFingerprint") == rec.get("candidateFingerprint") and kp.exists():
+            final[r["reviewId"]] = str(_load(str(kp)).get("cleanPacketDigest"))
+    if len(set(final.values())) < 2 or not same_outside_context(module, daf, set(final.values())):
+        return set()
+    last = list(final.values())[-1]
+    return {rid for rid, dg in final.items() if dg != last}
 
 
 def provenance_problems(module: str, daf: str, rec: Dict[str, Any], adjudication: Dict[str, Any]) -> List[str]:
@@ -1956,7 +2005,7 @@ def provenance_problems(module: str, daf: str, rec: Dict[str, Any], adjudication
         if len(fps) > 1:
             probs.append(f"reviews of one packet ({dg[:12]}) carry different version labels")
     for fp, dgs in by_fp.items():
-        if len(dgs) > 1:
+        if len(dgs) > 1 and not same_outside_context(module, daf, dgs):
             probs.append(f"version {fp[:12]} is labelled on reviews of different packets")
     return probs
 
@@ -2076,7 +2125,8 @@ def validate_record(module: str, rec: Any, live: bool = True,
             if n > MAX_CONFIRMATIONS_PER_CANDIDATE:
                 incomplete.append(f"{n} reviews of one version (limit {MAX_CONFIRMATIONS_PER_CANDIDATE}); "
                                   "reviewers are not replaced until two come back clean, the page is held for the owner")
-        clean = [r for r in clean if not legacy_review(module, daf, str(r.get("reviewId")))]
+        old_context = old_context_reviews(module, daf, rec)
+        clean = [r for r in clean if not legacy_review(module, daf, str(r.get("reviewId"))) and r.get("reviewId") not in old_context]
         models = {model_family(r.get("reviewerModel")) for r in clean}
         if len(clean) < REQUIRED_CLEAN_REVIEWS:
             incomplete.append("the clean reviews of the final page must be reviews made under standard 1.2")
@@ -2133,6 +2183,8 @@ def validate_record(module: str, rec: Any, live: bool = True,
         for r in reviews:
             if r.get("candidateFingerprint") != rec["candidateFingerprint"] or "key" not in r["evidence"]:
                 continue
+            if is_v12(rec) and r["reviewId"] in old_context:
+                continue
             key = _load(str(evidence_dir(module, daf) / f"{r['reviewId']}.key.json"))
             # A review counts for the final page only if its packet was built
             # from exactly this page. The planted-value check below cannot see a
@@ -2185,7 +2237,8 @@ def measured_numbers(rec: Dict[str, Any], pooled: Tuple[int, int] | None = None)
     pk, pn = pooled if pooled else (caught, planted)
     low = wilson_lower(pk, pn)
     # Only reviews that passed their own planted-error test count here.
-    k = sum(1 for r in final if _valid_clean(rec, r))
+    old = old_context_reviews(rec["module"], rec["daf"], rec) if is_v12(rec) else set()
+    k = sum(1 for r in final if _valid_clean(rec, r) and r.get("reviewId") not in old)
     real = None
     if REAL_ERROR_BENCHMARK.exists():
         b = json.loads(REAL_ERROR_BENCHMARK.read_text(encoding="utf-8"))

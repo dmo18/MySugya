@@ -1966,6 +1966,12 @@ def cmd_scope(opts):
                     "--base", base, "--module", m["module"]])
             if r.returncode != 0:
                 errors.append("check_line_break_only failed:\n" + (r.stdout + r.stderr)[-1500:])
+        if m["type"] == "print-correction":
+            # Many pages, so the check rebuilds every file from the approved list.
+            r = sh([sys.executable, "scripts/check_print_correction.py",
+                    "--base", base, "--module", m["module"]])
+            if r.returncode != 0:
+                errors.append("check_print_correction failed:\n" + (r.stdout + r.stderr)[-2500:])
         if m["type"] == "chapter-table-correction":
             errors.extend(chapter_table_scope_errors(mb, paths.get("sourceStore")))
         if m["type"] == "generated-refresh":

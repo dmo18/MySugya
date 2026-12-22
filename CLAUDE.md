@@ -76,6 +76,7 @@ MySugya/
     test_measured_batch.py      Proves a measured batch is as strict as its pages landed one by one
     test_ci_workflow.py         Proves the required build check runs every gate and waits for its background suites
     content_lints.py            Regression lints for defect classes found on certified pages
+    terminology_lint.py         Common-terminology check of our own text, every module (list: scripts/terminology.json)
     sefaria_en_audit.py         Candidate finder for errors in Sefaria's Gemara English (docs/sefaria-english-corrections.md)
     vilna_break_audit.py        Word-level check of printed-line breaks against the cached Vilna lines; --apply moves breaks only
     check_line_break_only.py    Proves a source_store.js change moved line breaks and nothing else (vilna-line-breaks scope gate)
@@ -469,6 +470,7 @@ Every sugya that is not both `CERTIFIED` in the registry and on a page whose ass
 
 Finalized in `docs/reports/yoma-enrichment-contract-decision.md`; enforced by `scripts/validate_enrichment_contracts.py` (`npm run validate:enrichment-contracts:yoma`).
 
+- **Common terminology, every tractate** (owner decision 2026-12-22): in our own text use the term learners commonly use, not the stiff translation word: korban pesach, not "Paschal offering"; tefillin, not "phylacteries". The test is whether a Modern Orthodox reader who is not a learned person would clearly understand the word, so plain English that such a reader knows (High Priest, sin offering, bill of divorce) is not swapped for learned Hebrew either. The list is `docs/terminology.md` (generated from `scripts/terminology.json`), the rule is precedent P18 of the standard, and `npm run lint:terminology` (`scripts/terminology_lint.py`, in CI for every module under `modules/`) fails a new stiff word. A new module has no allowance. Sefaria's English keeps its own wording. A stiff word the list lacks is added to it in the same pull request. Known places on older pages are in `scripts/baselines/terminology_debt.json`, which may only shrink.
 - `display.hint` is a **question**, not a descriptive paragraph. Complete, normally ending in a question mark, never an ellipsis or a cut word.
 - `finalRuling` is the halachic bottom line and is **independent of `display.hint`**. Never copy or truncate the hint into it. Leave it empty when the sugya is aggadic, narrative, purely analytical, or unresolved.
 - `requiresUnderstanding` holds **sugya ids only**, all of which must resolve. Prose prerequisites belong in the new `prerequisiteKnowledge: string[]`. Never invent an id from prose.

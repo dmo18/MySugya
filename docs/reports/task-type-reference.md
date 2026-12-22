@@ -356,6 +356,27 @@ Replace a documented filler/placeholder block (e.g. 77a-88a) with genuine helper
   - a Rashi comment whose correct target segment cannot be identified from the packet's segment text (never guess, never link positionally)
   - any gate failure not fixable by correcting your own content
 
+## print-correction
+
+Owner-approved correction of Hebrew words that differ from the scanned Vilna page (docs/printed-page-check.md): Rashi or the page-view Gemara in assets/talmuddev, the matching daftexts line, the `he` copy in the learning file and the Rashi inventory, and the listed helper English or links that follow. May cover many pages in one PR, because scripts/check_print_correction.py builds the expected files from the base branch and the approved list verification/<module>/print_corrections.json and fails on any other difference. The list lands first, in its own docs-tooling PR, and may not change in the PR that uses it. Measured pages it touches are named in the list, measured again and carried in the same PR. Requires --authorize ownerApprovedPrintCorrection.
+
+- worker role: bounded-implementation-worker
+- escalation role: project-lead
+- review policy: none
+- lifecycle: pr  (one VERSION patch bump, one PR)
+- mechanical tier: no
+- max batch: 1
+- REQUIRED authorization: ownerApprovedPrintCorrection (operator-issued; preflight fails without it)
+- allowed files: modules/<module>/assets/talmuddev/<daf>.json, modules/<module>/assets/daftexts/<daf>.txt, modules/<module>/assets/learning/<module>/<daf>.learning.json, modules/<module>/learning_data.js, modules/<module>/coverage.json, VERSION, package.json, package-lock.json, docs/rashi-audit-backlog.md, docs/reports/print-correction-*.md, docs/reports/data/rashi-translation-quality-inventory.json, docs/reports/data/semantic-assurance/<module>/*, verification/<module>/rashi_differences.json, verification/<module>/rashi_lemma_exceptions.json, .worker-manifest.json
+- mutable JSON paths: rashi[*], lines[*], rashiTranslations[*].he, rashiTranslations[*].en, rashiTranslations[*].linkedGemaraLineIds
+- allowlist policy: forbidden; structure policy: forbidden
+- required validators: check:print-correction, validate:daftext:yoma, validate:offline:yoma
+- stop conditions:
+  - a word is not on the approved list, or two copies of the printed page disagree about it
+  - the change would alter the number of lines or any lineRange
+  - a page with a MEASURED assurance record would become stale and is not measured again in the same PR
+  - any file outside the allowed set would need to change
+
 ## quiz-edit
 
 quizSeeds and misconceptions text edits. Must test real distinctions per CLAUDE.md; bounded-implementation-worker role only.

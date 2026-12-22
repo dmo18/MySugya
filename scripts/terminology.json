@@ -1,0 +1,19 @@
+{
+ "_comment": "Common terminology for every tractate (owner decision 2026-12-22). In our own text (write-up, glossary, topic tags, Rashi helper English) use the term learners commonly use, not the stiff translation word. Sefaria's English keeps its own wording. 'not' is the stiff wording in plain words, for the docs; 'avoid' entries are the regular expressions the check runs, case ignored; a space also matches a hyphen. A stiff word in parentheses right after the common term is a gloss and is allowed. Checked by scripts/terminology_lint.py. Add a term here whenever a new stiff word is found; the docs list (docs/terminology.md) is generated from this file.",
+ "terms": [
+  {"id": "korban-pesach", "use": "korban pesach", "not": "Paschal offering, Paschal lamb, Paschal sacrifice, Passover offering, Pesach offering", "avoid": ["paschal (?:offering|lamb|sacrifice)s?", "passover (?:offering|sacrifice|lamb)s?", "pesach offerings?"], "note": "The offering. The festival is Pesach."},
+  {"id": "tefillin", "use": "tefillin", "not": "phylacteries", "avoid": ["phylacter(?:y|ies)"]},
+  {"id": "tzitzit", "use": "tzitzit", "not": "ritual fringes", "avoid": ["ritual fringes?"]},
+  {"id": "shabbat", "use": "Shabbat", "not": "Sabbath", "avoid": ["sabbaths?"], "note": "Not the Sabbatical year, which is a different word."},
+  {"id": "yom-kippur", "use": "Yom Kippur", "not": "Day of Atonement", "avoid": ["day of atonement"]},
+  {"id": "sukkot", "use": "Sukkot", "not": "Tabernacles, Festival of Booths", "avoid": ["(?:feast|festival) of (?:tabernacles|booths)", "tabernacles"], "note": "The singular Tabernacle (the Mishkan) is not this term."},
+  {"id": "shavuot", "use": "Shavuot", "not": "Pentecost, Festival of Weeks", "avoid": ["pentecost", "(?:feast|festival) of weeks"]},
+  {"id": "mikveh", "use": "mikveh", "not": "ritual bath, immersion pool", "avoid": ["ritual baths?", "immersion pools?"]},
+  {"id": "terumah", "use": "terumah", "not": "heave-offering", "avoid": ["heave offerings?"]},
+  {"id": "karet", "use": "karet", "not": "excision, extirpation", "accept": ["kareth"], "avoid": ["excision", "extirpation"]},
+  {"id": "niddah", "use": "niddah", "not": "menstruant, menstruating woman", "avoid": ["menstruants?", "menstruating wom[ae]n"]},
+  {"id": "matzah", "use": "matzah", "not": "unleavened bread", "avoid": ["unleavened bread"]},
+  {"id": "chametz", "use": "chametz", "not": "leavened bread", "avoid": ["leavened bread"], "note": "Leaven by itself (se'or) is a different thing and is not checked."},
+  {"id": "nazir", "use": "nazir", "not": "Nazirite", "avoid": ["nazirites?"]}
+ ]
+}
