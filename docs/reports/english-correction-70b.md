@@ -1,0 +1,41 @@
+# English correction, Yoma 70b
+
+Owner-approved correction of Sefaria's English, shown as an overlay marked "Corrected". Sefaria's text stays verbatim in the source layer.
+
+## yoma-070b-l01
+
+- Why: The gloss says the goat comes after the other offerings of the day. The very next words put his ram, the people's ram, the sin-offering's portions and the afternoon offering after this goat. What the verse teaches is that the inner goat, the 'sin-offering of atonement', comes before the outer goat. Steinsaltz's Hebrew has the loose phrase 'after the offerings of the day', but no commentator consulted puts this goat after the rams.
+- Sefaria: <b>And afterward, the goat whose</b> services <b>are performed outside</b> is sacrificed, <b>as it is stated: “One goat for a sin-offering besides the sin-offering of atonement</b> and the daily burnt-offering, and its meal-offering, and their libations” (Numbers 29:11), indicating that the goat sin-offering is sacrificed after the other offerings of the day. <b>And afterward</b> he offers <b>his ram and the ram of the people, and afterward</b> he places upon the altar the <b>portions of the sin-offering</b> to be consumed on the altar, <b>and afterward he sacrifices the daily afternoon offering.</b>
+- Corrected: <b>And afterward, the goat whose</b> services <b>are performed outside</b> is sacrificed, <b>as it is stated: “One goat for a sin-offering besides the sin-offering of atonement</b> and the daily burnt-offering, and its meal-offering, and their libations” (Numbers 29:11), indicating that the goat sin-offering is sacrificed after the sin-offering of atonement, i.e., the goat whose blood is sprinkled inside the Sanctuary. <b>And afterward</b> he offers <b>his ram and the ram of the people, and afterward</b> he places upon the altar the <b>portions of the sin-offering</b> to be consumed on the altar, <b>and afterward he sacrifices the daily afternoon offering.</b>
+- Outside sources (8, compared in docs/reports/sefaria-english-outside-check-61a-70b-2026-12-22.md; two blind outside checkers on different models confirmed the error):
+  - Rashi on 70a (last comment): https://www.sefaria.org/api/v3/texts/Rashi_on_Yoma.70a
+  - Rashi: https://www.sefaria.org/api/v3/texts/Rashi_on_Yoma.70b
+  - Rabbeinu Chananel: https://www.sefaria.org/api/v3/texts/Rabbeinu_Chananel_on_Yoma.70b
+  - Bartenura on Mishnah Yoma 7:3: https://www.sefaria.org/api/v3/texts/Bartenura_on_Mishnah_Yoma.7.3
+  - Soncino English: https://www.halakhah.com/pdf/moed/Yoma.pdf
+  - Meiri on 70a: https://www.sefaria.org/api/v3/texts/Meiri_on_Yoma.70a
+  - Kollel Iyun Hadaf outline: https://www.dafyomi.co.il/yoma/points/yo-ps-070.htm
+  - Steinsaltz Hebrew commentary: https://www.sefaria.org/api/v3/texts/Steinsaltz_on_Yoma.70b
+- Blind outside checker (opus): CONFIRMED. Current gloss contradicts the next clause, where the rams, sin-offering portions and afternoon daily offering follow. Against: Steinsaltz Hebrew has "after the offerings of the day" (the origin of the gloss), and the Vilna Gaon (per the Kollel chart) emends the text to put the goat after the rams, but the text translated here is unemended. Word comparison: nothing else changed.
+- Blind outside checker (sonnet): CONFIRMED. מלבד חטאת הכפורים shows the outer goat follows the INNER goat; rams, emurin and the afternoon tamid come after it, so 'after the other offerings of the day' is false. Steinsaltz's Hebrew says 'after קרבנות היום', which fits only if it means the day's special service; the English 'other' overstates it. Nothing else changed.
+- Approval: Owner (D) approved correcting Sefaria English lines confirmed by 2 blind outside checks, decision card 2026-12-09 15:03 UTC; on 2026-12-17 D asked for five outside sources on flagged lines and handed the decision to Claude (message cmsg_01S9Qp6SdGLURg9CpaL7vX2K6DF78k8g2WnFJw6Pdtzeuv); the 61a to 70b task (2026-12-22) included the same check. Two blind outside checkers (opus, sonnet) confirmed it.
+
+## yoma-070b-l24
+
+- Why: The subject is the people's ram, which is Leviticus 16:5, 'and one ram for a burnt-offering'. Leviticus 16:3, quoted here, is Aaron's own ram and has no word 'one', the word on which the next line rests Rabbi Yehuda HaNasi's view. Steinsaltz's Hebrew carries the same wrong citation, so it is not a copying slip, but it is a plain misquotation, not a reading: every other source gives 16:5, and Rashi on 3a treats 16:3 as Aaron's own.
+- Sefaria: The Gemara notes: Despite their disagreements, <b>everyone</b> agrees, <b>however,</b> that <b>there is</b> only <b>one ram</b> for the people. <b>In accordance with whose</b> opinion is this? It is <b>in accordance with</b> the opinion of <b>Rabbi</b> Yehuda HaNasi. <b>As it was taught</b> in a <i>baraita</i> that <b>Rabbi</b> Yehuda HaNasi <b>says:</b> Only one ram for the people is sacrificed, as <b>the one stated here</b> in Leviticus: “With this shall Aaron come into the Sanctuary: With a young bull for a sin-offering, and a ram for a burnt-offering” (Leviticus 16:3), <b>is the same one</b> that is <b>stated in the Book of Numbers:</b> “And you shall sacrifice a burnt-offering to the Lord of pleasing odor: One young bull, one ram, seven unblemished year-old lambs shall be unto you” (Numbers 29:8). <b>Rabbi Elazar, son of Rabbi Shimon, says: There are two rams</b> for the people: <b>One that is stated here</b> in Leviticus, which is part of the service of the day, <b>and one stated in the Book of Numbers,</b> which is part of the day’s additional offerings.
+- Corrected: The Gemara notes: Despite their disagreements, <b>everyone</b> agrees, <b>however,</b> that <b>there is</b> only <b>one ram</b> for the people. <b>In accordance with whose</b> opinion is this? It is <b>in accordance with</b> the opinion of <b>Rabbi</b> Yehuda HaNasi. <b>As it was taught</b> in a <i>baraita</i> that <b>Rabbi</b> Yehuda HaNasi <b>says:</b> Only one ram for the people is sacrificed, as <b>the one stated here</b> in Leviticus: “And from the congregation of the children of Israel he shall take two goats for a sin-offering, and one ram for a burnt-offering” (Leviticus 16:5), <b>is the same one</b> that is <b>stated in the Book of Numbers:</b> “And you shall sacrifice a burnt-offering to the Lord of pleasing odor: One young bull, one ram, seven unblemished year-old lambs shall be unto you” (Numbers 29:8). <b>Rabbi Elazar, son of Rabbi Shimon, says: There are two rams</b> for the people: <b>One that is stated here</b> in Leviticus, which is part of the service of the day, <b>and one stated in the Book of Numbers,</b> which is part of the day’s additional offerings.
+- Outside sources (8, compared in docs/reports/sefaria-english-outside-check-61a-70b-2026-12-22.md; two blind outside checkers on different models confirmed the error):
+  - Rashi: https://www.sefaria.org/api/v3/texts/Rashi_on_Yoma.70b
+  - Rashi on Yoma 3a: https://www.sefaria.org/api/v3/texts/Rashi_on_Yoma.3a
+  - Leviticus 16:3-5: https://www.sefaria.org/api/v3/texts/Leviticus.16.3-5
+  - Soncino English: https://www.halakhah.com/pdf/moed/Yoma.pdf
+  - Goldschmidt German: https://www.sefaria.org/api/v3/texts/Yoma.70b?version=german
+  - Meiri on 70a: https://www.sefaria.org/api/v3/texts/Meiri_on_Yoma.70a
+  - Kollel Iyun Hadaf outline: https://www.dafyomi.co.il/yoma/points/yo-ps-070.htm
+  - Steinsaltz Hebrew commentary: https://www.sefaria.org/api/v3/texts/Steinsaltz_on_Yoma.70b
+- Blind outside checker (opus): CONFIRMED. Against: Steinsaltz Hebrew also cites 16:3 (the origin of the error), and the same edition repeats it at Yoma 3a. Word comparison: nothing else changed.
+- Blind outside checker (sonnet): CONFIRMED. Lev 16:3's ram is the High Priest's own; the people's ram ואיל אחד לעולה is 16:5. Replacement quotation is accurate. No other change.
+- Approval: Owner (D) approved correcting Sefaria English lines confirmed by 2 blind outside checks, decision card 2026-12-09 15:03 UTC; on 2026-12-17 D asked for five outside sources on flagged lines and handed the decision to Claude (message cmsg_01S9Qp6SdGLURg9CpaL7vX2K6DF78k8g2WnFJw6Pdtzeuv); the 61a to 70b task (2026-12-22) included the same check. Two blind outside checkers (opus, sonnet) confirmed it.
+
+This page's measured assurance record, whose final reviews read this corrected English, follows in a separate pull request.

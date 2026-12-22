@@ -1,0 +1,21 @@
+# English correction, Yoma 43a
+
+Correction of Sefaria's English, shown as an overlay marked "Corrected". Sefaria's text stays verbatim in the source layer.
+
+## yoma-043a-l04
+
+- Why: The gloss says that for Rav both verses limit the rite to a priest. Rashi, Tosafot, Ritva and Steinsaltz's own Hebrew all say the restriction is to Elazar specifically. The logic of the line needs this: a common priest is already included in "only by a priest", so on the English wording the double restriction would add nothing. The next words, that even a common priest may do it, therefore only make sense if the restrictions named Elazar. Steinsaltz's Hebrew reads "by Elazar davka", so the English is a translation slip and not his reading. The nearest support for the English is Rabbeinu Chananel, who words each restriction as "by Elazar and not by a non-priest", and Soncino note 5, which says Rav refers the slaughter "to the priest"; but both still take the restricting word to be Elazar, and neither says the verses limit the rite to priests in general.
+- Sefaria: The Gemara proceeds to expound the next verse: <b>“And Elazar the priest shall take some of its blood with his finger”</b> (Numbers 19:4). What is indicated by specifying Elazar? <b>According to Shmuel,</b> since the phrase “before him” in the previous verse indicates that Elazar himself did not need to slaughter the red heifer but that rather a non-priest could, it is necessary in this stage <b>to return it to Elazar,</b> to indicate that he must himself take the blood with his finger. <b>According to Rav, this is</b> an example of <b>a restrictive expression following a restrictive expression,</b> as both verses indicate that the rite may be performed only by a priest. <b>And</b> there is a hermeneutical principle that <b>a restrictive expression following a restrictive expression</b> comes <b>only to amplify</b> the <i>halakha</i> and include additional cases. In this case, it serves to teach <b>that even a common</b> priest may perform the rite.
+- Corrected: The Gemara proceeds to expound the next verse: <b>“And Elazar the priest shall take some of its blood with his finger”</b> (Numbers 19:4). What is indicated by specifying Elazar? <b>According to Shmuel,</b> since the phrase “before him” in the previous verse indicates that Elazar himself did not need to slaughter the red heifer but that rather a non-priest could, it is necessary in this stage <b>to return it to Elazar,</b> to indicate that he must himself take the blood with his finger. <b>According to Rav, this is</b> an example of <b>a restrictive expression following a restrictive expression,</b> as both verses indicate that the rite may be performed only by Elazar. <b>And</b> there is a hermeneutical principle that <b>a restrictive expression following a restrictive expression</b> comes <b>only to amplify</b> the <i>halakha</i> and include additional cases. In this case, it serves to teach <b>that even a common</b> priest may perform the rite.
+- Outside sources (8, compared in docs/reports/sefaria-english-outside-check-41a-50b-2026-12-22.md; two blind outside checkers on different models confirmed the error):
+  - Rashi on the line: https://www.sefaria.org/Rashi_on_Yoma.43a
+  - Steinsaltz Hebrew: https://www.sefaria.org/api/v3/texts/Steinsaltz_on_Yoma.43a (segment 3)
+  - Tosafot, s.v. leRav: https://www.sefaria.org/Tosafot_on_Yoma.43a
+  - Ritva: https://www.sefaria.org/Ritva_on_Yoma.43a
+  - Rabbeinu Chananel: https://www.sefaria.org/Rabbeinu_Chananel_on_Yoma.43a
+  - Soncino English: https://www.halakhah.com/pdf/moed/Yoma.pdf (43a, notes 4-5)
+  - Goldschmidt German: https://www.sefaria.org/api/v3/texts/Yoma.43a?version=german
+  - Kollel Iyun Hadaf outline: https://www.dafyomi.co.il/yoma/points/yo-ps-043.htm
+- Approval: Owner (D) approved correcting Sefaria English lines confirmed by 2 blind outside checks, decision card 2026-12-09 15:03 UTC; on 2026-12-17 D asked for five outside sources on flagged lines and handed the decision to Claude (message cmsg_01S9Qp6SdGLURg9CpaL7vX2K6DF78k8g2WnFJw6Pdtzeuv); applied under that standing approval in the 41a to 50b audit of 2026-12-22. Two blind outside checkers (opus, sonnet) confirmed it.
+
+This page has no measured assurance record yet; its measurement, which read this corrected English, lands with the page.
