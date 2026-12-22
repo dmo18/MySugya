@@ -1,0 +1,6438 @@
+{
+ "module": "yoma",
+ "daf": "30a",
+ "candidateFingerprint": "55d0de2acace9315ff248506d2927806f6f8c4fb6773ab628941701c513f9f84",
+ "topics": [
+  {
+   "sugyaId": "yoma-030a-s01",
+   "lineRange": {
+    "startVilnaLine": 1,
+    "endVilnaLine": 22
+   },
+   "dafEndState": "COMPLETE",
+   "continuity": {
+    "continuesFromPreviousAmud": true,
+    "previousAmud": "29b",
+    "startVilnaLine": 20,
+    "endVilnaLine": 23,
+    "justification": "Line 1 begins with the end of Rabbi Abba's sentence, whose start is on 29b lines 20-23 (this says a mitzva)."
+   },
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Compared each authored field of the topic against Vilna lines 1-22 and Rashi 1-34; found none carried over from an earlier text."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Checked Rabbi Abba (continued), Rabbi Ami, Rav Pappa, Rav Huna, Rav Chisda, Rav Nachman bar Yitzchak and the baraita against lines 1-22; all match."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Compared the step labels with the text and the learning fields; no field names a different speaker for the same words."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Read resolution, takeaway, ahaMoment, memoryAnchor and finalRuling against lines 7-22; none state a conclusion the lines do not reach."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "The topic ends with Rav Nachman bar Yitzchak (line 22), a complete statement; no field claims more than that or an unfinished point is closed."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Searched the topic fields for content from 30b; none, only the previous amud background in prerequisiteKnowledge[0]."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Matched every claim in the ledger to Vilna lines 1-22 or Rashi 1-34; every claim has a quote."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Read the three quiz questions and answers against lines 2-4, 5-8 and 16-20; all match the Hebrew."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "finalRuling names each ruling to its speaker (Rabbi Ami, Rav Pappa, baraita, Rav Chisda) and each is stated in so many words on lines 2, 5, 14-20."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "Read the page summary and display.whats against lines 1-35; both match."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Read all learning fields against lines 1-22; no stale or removed content."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Read the four misconceptions and corrections against lines 2-4, 5-8, 16-17, 19-20; each correction is on those lines."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "relatedSugyot is empty for this topic, so there is no description to go stale."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Read the three visualizable elements against lines 5-8, 14-20; all match."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Read each argument step and quiz reference line against the words of the step; each points at the line where its words stand (some end one line before the last words, not a finding under the standard)."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "All step and quiz references fall on lines 1-22, inside the topic range 1-22."
+    }
+   ],
+   "entries": [
+    {
+     "path": "dafLevel.glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "One whose member is severed. Rashi: his urine trickles rather than flowing in a stream, and he cannot father children.",
+     "claims": [
+      {
+       "claim": "kerut shofkha as one whose member is severed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "ככרות שפכה"
+       }
+      },
+      {
+       "claim": "Rashi: urine trickles, not a stream",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "מי רגליו מקלחין אלא שותתין"
+       }
+      },
+      {
+       "claim": "Rashi: severed member cannot father children",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "וכרות שפכה אינו מוליד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "כְּרוּת שׇׁפְכָה",
+     "claims": [
+      {
+       "claim": "term kerut shofkha on the line",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "ככרות שפכה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "kerut shofkha",
+     "claims": [
+      {
+       "claim": "transliteration of the term on line 3",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "ככרות שפכה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].en",
+     "class": "SEMANTIC",
+     "value": "The rumor Rabbi Ami fears about the children of a man seen with drops of urine on his legs; Rashi: people would say his children are not his.",
+     "claims": [
+      {
+       "claim": "rumor about his children, mamzerim, that Rabbi Ami fears",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "לעז על בניו שהן ממזרים"
+       }
+      },
+      {
+       "claim": "Rashi: people would say his children are not his",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "ויאמרו על בניו שאינם שלו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].he",
+     "class": "SEMANTIC",
+     "value": "מַמְזֵרִים",
+     "claims": [
+      {
+       "claim": "term mamzerim on the line",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "שהן ממזרים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].translit",
+     "class": "SEMANTIC",
+     "value": "mamzerim",
+     "claims": [
+      {
+       "claim": "transliteration of mamzerim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "שהן ממזרים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].en",
+     "class": "SEMANTIC",
+     "value": "Filth, foulness. In its place it is great, not in its place it is not great; Rashi: in its place it is warm and its smell has not dispersed.",
+     "claims": [
+      {
+       "claim": "in its place the filth is great",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "במקומה נפיש זוהמא"
+       }
+      },
+      {
+       "claim": "not in its place not great",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "לא נפיש זוהמא"
+       }
+      },
+      {
+       "claim": "Rashi: in its place it is warm, not gone out to the air",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "שחמה היא שלא יצאה לאויר"
+       }
+      },
+      {
+       "claim": "Rashi: its smell has not dispersed",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "נתפזר ריחה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].he",
+     "class": "SEMANTIC",
+     "value": "זוּהֲמָא",
+     "claims": [
+      {
+       "claim": "term zuhama on the line",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "נפיש זוהמא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].translit",
+     "class": "SEMANTIC",
+     "value": "zuhama",
+     "claims": [
+      {
+       "claim": "transliteration of zuhama",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "נפיש זוהמא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].en",
+     "class": "SEMANTIC",
+     "value": "Rashi, citing the Tosefta of Berachot: a jug from which water is poured over the hands; it is passed to the guests at the meal.",
+     "claims": [
+      {
+       "claim": "Rashi cites the Tosefta of Berachot",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "לה בתוספתא"
+       }
+      },
+      {
+       "claim": "Rashi: tefiach is a jug",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "טפיח פך"
+       }
+      },
+      {
+       "claim": "water poured over the hands from it",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "שיוצקין ממנו מים על הידים"
+       }
+      },
+      {
+       "claim": "jug returned to the guests at the meal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "ומחזיר הטפיח על האורחין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].he",
+     "class": "SEMANTIC",
+     "value": "טָפִיחַ",
+     "claims": [
+      {
+       "claim": "term tefiach on the line",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "ומחזיר הטפיח על האורחין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].translit",
+     "class": "SEMANTIC",
+     "value": "tefiach",
+     "claims": [
+      {
+       "claim": "transliteration of tefiach",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "ומחזיר הטפיח על האורחין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].en",
+     "class": "SEMANTIC",
+     "value": "He is fastidious. Rav Chisda says it is known of one who comes in to eat; Rav Nachman bar Yitzchak says it of himself.",
+     "claims": [
+      {
+       "claim": "he is fastidious (anina da'atei)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "דאנינא דעתיה"
+       }
+      },
+      {
+       "claim": "Rav Chisda: known of one who comes in to eat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "מבחוץ ונכנס דמידע ידיע דאנינא דעתיה"
+       }
+      },
+      {
+       "claim": "Rav Nachman bar Yitzchak says it of himself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "מידע ידעי דאנינא דעתאי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].he",
+     "class": "SEMANTIC",
+     "value": "אֲנִינָא דַּעְתֵּיהּ",
+     "claims": [
+      {
+       "claim": "term anina da'atei on the line",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "דאנינא דעתיה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].translit",
+     "class": "SEMANTIC",
+     "value": "anina da'atei",
+     "claims": [
+      {
+       "claim": "transliteration of the term",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "דאנינא דעתיה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[5].en",
+     "class": "SEMANTIC",
+     "value": "Immersion. The Mishnah requires it of anyone entering the courtyard for the service, even if pure.",
+     "claims": [
+      {
+       "claim": "Mishnah: no one enters the courtyard for the service even if pure",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "אין אדם נכנס לעזרה לעבודה אפילו טהור"
+       }
+      },
+      {
+       "claim": "until he immerses",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "עד שיטבול"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[5].he",
+     "class": "SEMANTIC",
+     "value": "טְבִילָה",
+     "claims": [
+      {
+       "claim": "term tevila on the line",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "טבילה זו למה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[5].translit",
+     "class": "SEMANTIC",
+     "value": "tevila",
+     "claims": [
+      {
+       "claim": "transliteration of tevila",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "טבילה זו למה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[6].en",
+     "class": "SEMANTIC",
+     "value": "The place of the High Priest's immersions on that day, all but one (Rashi: all but the first); Rashi: on the roof of the chamber of Beit HaParva.",
+     "claims": [
+      {
+       "claim": "Beit HaParva where the immersions take place, all but this one",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "בית הפרוה חוץ מזו בלבד"
+       }
+      },
+      {
+       "claim": "Rashi: all but the first",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "חוץ מזו"
+       }
+      },
+      {
+       "claim": "Rashi: the first",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "הראשונה"
+       }
+      },
+      {
+       "claim": "Rashi: roof of the chamber of Beit HaParva",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "על בית הפרוה"
+       }
+      },
+      {
+       "claim": "Rashi: chamber of Beit HaParva",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "לשכת בית הפרוה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[6].he",
+     "class": "SEMANTIC",
+     "value": "בֵּית הַפַּרְוָה",
+     "claims": [
+      {
+       "claim": "term Beit HaParva on the line",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "בית הפרוה חוץ מזו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[6].translit",
+     "class": "SEMANTIC",
+     "value": "Beit HaParva",
+     "claims": [
+      {
+       "claim": "transliteration of Beit HaParva",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "בית הפרוה חוץ מזו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[7].en",
+     "class": "SEMANTIC",
+     "value": "Rabbi Yehuda's term for the immersion of one who is pure. Rashi: no Torah obligation, but attaching to the name 'immersion', so that he remembers an old impurity and refrains from serving.",
+     "claims": [
+      {
+       "claim": "Rabbi Yehuda calls the immersion serekh tevila",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "סרך טבילה היא זו"
+       }
+      },
+      {
+       "claim": "Rashi: no Torah obligation here",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         50,
+         50
+        ],
+        "quote": "אין כאן חובה מן התורה"
+       }
+      },
+      {
+       "claim": "Rashi: attaching to the name immersion",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         50,
+         50
+        ],
+        "quote": "אלא לסרך ולתפוש"
+       }
+      },
+      {
+       "claim": "Rashi: the name immersion",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         51,
+         51
+        ],
+        "quote": "בשם טבילה"
+       }
+      },
+      {
+       "claim": "Rashi: remembers an old impurity",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         52,
+         52
+        ],
+        "quote": "ויזכור טומאה ישנה שיש עליו"
+       }
+      },
+      {
+       "claim": "Rashi: refrains from serving",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         53,
+         53
+        ],
+        "quote": "ולא יעבוד היום"
+       }
+      },
+      {
+       "claim": "immersion asked about is of one who may be pure",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "אפילו טהור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[7].he",
+     "class": "SEMANTIC",
+     "value": "סֶרֶךְ טְבִילָה",
+     "claims": [
+      {
+       "claim": "term serekh tevila on the line",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "סרך טבילה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[7].translit",
+     "class": "SEMANTIC",
+     "value": "serekh tevila",
+     "claims": [
+      {
+       "claim": "transliteration of the term",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "סרך טבילה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.summary",
+     "class": "SEMANTIC",
+     "value": "The amud opens with the words 'it is a mitzva to rub' (Rashi: to rub away with one's hand the drops of urine on one's legs), which the Gemara says support Rabbi Ami: a man may not go out with drops of urine on his legs, because he looks like a kerut shofkha and brings a rumor on his children that they are mamzerim. Rav Pappa forbids reciting Shema with excrement in its place; the Gemara sets the case as excrement visible when he sits and not when he stands, and distinguishes it from the dispute of Rav Huna and Rav Chisda over excrement on one's flesh: in its place the filth is great. A baraita on a meal: one who went out to urinate washes one hand; if he spoke with his fellow and lingered, both hands, and not outside, because of suspicion, but at his place, returning the jug to the guests. Rav Chisda limits this to one who comes in to drink; one who comes in to eat washes outside, since he is known to be fastidious, and Rav Nachman bar Yitzchak says of himself that this holds even when he drinks. The Mishnah: no one enters the courtyard for the service, even if pure, until he immerses; the High Priest immerses five times and sanctifies ten times on that day, all in the sacred area on the Beit HaParva except this one (Rashi: the first), with a linen sheet spread between him and the people. Asked why this immersion is needed, ben Zoma argues a fortiori from one who moves from sacred to sacred; Rabbi Yehuda calls it a serekh tevila, so that he remembers an old impurity and withdraws. The Gemara asks in what they disagree, and the amud ends with the question.",
+     "claims": [
+      {
+       "claim": "opens with the words it is a mitzva to rub",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "מצוה לשפשף"
+       }
+      },
+      {
+       "claim": "Rashi: rub with the hand drops of urine on his legs",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "ניצוצות של מי רגלים הניתזין על רגליו"
+       }
+      },
+      {
+       "claim": "the Gemara says this supports Rabbi Ami",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "מסייע ליה לרבי אמי"
+       }
+      },
+      {
+       "claim": "a man may not go out with drops on his legs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "אסור לאדם שיצא בניצוצות"
+       }
+      },
+      {
+       "claim": "because he looks like a kerut shofkha",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "מפני שנראה ככרות שפכה"
+       }
+      },
+      {
+       "claim": "rumor on his children that they are mamzerim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "לעז על בניו שהן ממזרים"
+       }
+      },
+      {
+       "claim": "Rav Pappa forbids Shema with excrement in its place",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "אסור לקרות ק\"ש"
+       }
+      },
+      {
+       "claim": "case: visible when he sits, not visible when he stands",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "ונראית עומד ואינה נראית"
+       }
+      },
+      {
+       "claim": "excrement on his flesh, Rav Huna permits",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "רב הונא אמר מותר"
+       }
+      },
+      {
+       "claim": "Rav Chisda forbids",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "ורב חסדא אמר אסור לקרות"
+       }
+      },
+      {
+       "claim": "in its place the filth is great",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "במקומה נפיש זוהמא"
+       }
+      },
+      {
+       "claim": "baraita: one who went out to urinate washes one hand",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "יוצא להשתין מים נוטל ידו אחת ונכנס"
+       }
+      },
+      {
+       "claim": "if he spoke and lingered, both hands",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "והפליג נוטל שתי ידיו ונכנס"
+       }
+      },
+      {
+       "claim": "not outside, because of suspicion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "לא יטול מבחוץ ויכנס מפני"
+       }
+      },
+      {
+       "claim": "but at his place",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "חשד אלא נכנס ויושב במקומו"
+       }
+      },
+      {
+       "claim": "returning the jug to the guests",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "ומחזיר הטפיח על האורחין"
+       }
+      },
+      {
+       "claim": "Rav Chisda limits to drinking",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "לא אמרן אלא לשתות"
+       }
+      },
+      {
+       "claim": "to eat he washes outside since known to be fastidious",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "מבחוץ ונכנס דמידע ידיע דאנינא דעתיה"
+       }
+      },
+      {
+       "claim": "Rav Nachman bar Yitzchak: even to drink, of himself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "אמר רב נחמן בר יצחק ואנא אפילו לשתות"
+       }
+      },
+      {
+       "claim": "Mishnah: no one enters the courtyard for the service even if pure until he immerses",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "אין אדם נכנס לעזרה לעבודה אפילו טהור"
+       }
+      },
+      {
+       "claim": "five immersions and ten sanctifications",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "חמש טבילות ועשרה קדושין"
+       }
+      },
+      {
+       "claim": "all on the Beit HaParva except this one",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "בית הפרוה חוץ מזו בלבד"
+       }
+      },
+      {
+       "claim": "Rashi: this one is the first",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "הראשונה"
+       }
+      },
+      {
+       "claim": "linen sheet between him and the people",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "בוץ בינו לבין העם"
+       }
+      },
+      {
+       "claim": "asked ben Zoma why this immersion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "שאלו את בן זומא טבילה זו למה"
+       }
+      },
+      {
+       "claim": "ben Zoma argues from one who moves from sacred to sacred",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ומה המשנה מקודש לקודש"
+       }
+      },
+      {
+       "claim": "Rabbi Yehuda: serekh tevila so that he remembers old impurity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "סרך טבילה היא זו כדי שיזכור טומאה"
+       }
+      },
+      {
+       "claim": "and withdraws",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "ישנה שבידו ויפרוש"
+       }
+      },
+      {
+       "claim": "Gemara asks in what they disagree; amud ends with the question",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "במאי קא מיפלגי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-030a-l01].label",
+     "class": "SEMANTIC",
+     "value": "Rabbi Abba (continued from 29b): it is a mitzva to rub",
+     "claims": [
+      {
+       "claim": "the statement it is a mitzva to rub",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "מצוה לשפשף"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "",
+     "defect": "S3: the speaker Rabbi Abba (continued from 29b) rests only on 29b line 22 (אמר רבי אבא זאת אומרת); the label is the one P15 requires, but the checker accepts no previous-amud quote on a label, so the lead should rule it NONE under P15.",
+     "leadRuling": {
+      "severity": "NONE",
+      "ruling": "The l01 label names Rabbi Abba with the mark '(continued from 29b)', the form P15 requires for the speaker of a statement begun on the previous amud (29b line 22 ends with his זאת אומרת); the background item says the same (P9). Not a defect."
+     }
+    },
+    {
+     "path": "argumentFlow[yoma-030a-l01].text",
+     "class": "SEMANTIC",
+     "value": "The amud opens with the end of a sentence: 'it is a mitzva to rub' (מצוה לשפשף). Rashi: to rub away with one's hand the drops of urine that splash onto one's legs.",
+     "claims": [
+      {
+       "claim": "amud opens with it is a mitzva to rub",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "מצוה לשפשף"
+       }
+      },
+      {
+       "claim": "Rashi: rub away with his hand the drops that splash onto his legs",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "מצוה לשפשף בידו"
+       }
+      },
+      {
+       "claim": "drops of urine that splash on his feet",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "ניצוצות של מי רגלים הניתזין על רגליו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-030a-l01].type",
+     "class": "METADATA",
+     "value": "teaching",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Line 1 opens with the end of a statement of Rabbi Abba that something is a mitzva to rub, a stated teaching, so teaching fits."
+    },
+    {
+     "path": "argumentFlow[yoma-030a-l02].label",
+     "class": "SEMANTIC",
+     "value": "This supports Rabbi Ami",
+     "claims": [
+      {
+       "claim": "Gemara says this supports Rabbi Ami",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "מסייע ליה לרבי אמי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-030a-l02].text",
+     "class": "SEMANTIC",
+     "value": "The Gemara: this supports Rabbi Ami, who said: a man may not go out with drops (of urine) on his legs, because he looks like a kerut shofkha, and he brings a rumor on his children that they are mamzerim. Rashi: a severed member's urine trickles rather than flowing in a stream, and such a man cannot father children, so people would say his children are not his.",
+     "claims": [
+      {
+       "claim": "this supports Rabbi Ami who said",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "מסייע ליה לרבי אמי דאמר"
+       }
+      },
+      {
+       "claim": "a man may not go out with drops on his legs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "אסור לאדם שיצא בניצוצות"
+       }
+      },
+      {
+       "claim": "because he looks like a kerut shofkha",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "מפני שנראה ככרות שפכה"
+       }
+      },
+      {
+       "claim": "brings a rumor on his children that they are mamzerim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "לעז על בניו שהן ממזרים"
+       }
+      },
+      {
+       "claim": "Rashi: urine of a severed member trickles",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "מי רגליו מקלחין אלא שותתין"
+       }
+      },
+      {
+       "claim": "Rashi: cannot father children",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "וכרות שפכה אינו מוליד"
+       }
+      },
+      {
+       "claim": "Rashi: people would say his children are not his",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "ויאמרו על בניו שאינם שלו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-030a-l02].type",
+     "class": "METADATA",
+     "value": "support",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Line 1 says מסייע ליה, that the Gemara brings Rabbi Abba as support for Rabbi Ami, so support fits."
+    },
+    {
+     "path": "argumentFlow[yoma-030a-l04].label",
+     "class": "SEMANTIC",
+     "value": "Rav Pappa: no Shema with excrement in its place",
+     "claims": [
+      {
+       "claim": "Rav Pappa speaks",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "אמר רב פפא"
+       }
+      },
+      {
+       "claim": "no Shema with excrement in its place",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "אסור לקרות ק\"ש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-030a-l04].text",
+     "class": "SEMANTIC",
+     "value": "Rav Pappa said: with excrement in its place, it is forbidden to recite Shema. Rashi: in its place means at the opening of the anus.",
+     "claims": [
+      {
+       "claim": "Rav Pappa said",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "אמר רב פפא"
+       }
+      },
+      {
+       "claim": "excrement in its place, forbidden to recite Shema",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "אסור לקרות ק\"ש"
+       }
+      },
+      {
+       "claim": "Rashi: in its place at the opening of the anus",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "במקומה. בנקב"
+       }
+      },
+      {
+       "claim": "Rashi: at the opening of the anus",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "פי הטבעת אסור זה לקרות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-030a-l04].type",
+     "class": "METADATA",
+     "value": "ruling",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 4-5 are Rav Pappa stating a prohibition (אסור לקרות), so ruling fits."
+    },
+    {
+     "path": "argumentFlow[yoma-030a-l05].label",
+     "class": "SEMANTIC",
+     "value": "What is the case? Visible sitting, hidden standing",
+     "claims": [
+      {
+       "claim": "asks what is the case",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "היכי דמי"
+       }
+      },
+      {
+       "claim": "visible when sitting, not when standing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "ונראית עומד ואינה נראית"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-030a-l05].text",
+     "class": "SEMANTIC",
+     "value": "The Gemara asks what the case is: if the excrement is visible, the ruling is obvious; if it is not visible, the Torah was not given to the ministering angels. It answers: the ruling is needed where it is visible when he sits and not visible when he stands.",
+     "claims": [
+      {
+       "claim": "the Gemara asks what the case is",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "היכי דמי"
+       }
+      },
+      {
+       "claim": "if visible, obvious",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "אי דנראית פשיטא"
+       }
+      },
+      {
+       "claim": "if not visible, the Torah was not given to the ministering angels",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "ניתנה תורה למלאכי השרת"
+       }
+      },
+      {
+       "claim": "answer: needed where visible when he sits",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "לא צריכא דיושב"
+       }
+      },
+      {
+       "claim": "and not visible when he stands",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "ונראית עומד ואינה נראית"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-030a-l05].type",
+     "class": "METADATA",
+     "value": "question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 5-7 open with היכי דמי, a request for the case, which the Gemara then answers, so question fits."
+    },
+    {
+     "path": "argumentFlow[yoma-030a-l08].label",
+     "class": "SEMANTIC",
+     "value": "How is this different from excrement on his flesh?",
+     "claims": [
+      {
+       "claim": "how is this different from excrement on his flesh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "ומאי שנא מצואה"
+       }
+      },
+      {
+       "claim": "on his flesh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "על בשרו דאיתמר צואה על בשרו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-030a-l08].text",
+     "class": "SEMANTIC",
+     "value": "The Gemara asks how this differs from excrement on his flesh, as it was stated: excrement on his flesh, or his hands were in the bathroom, Rav Huna said one may recite Shema and Rav Chisda said one may not. Rashi: his hands were put through a hole in a partition, with the bathroom on its other side; Rav Chisda's reason is 'all my bones shall say' (Psalms 35), not the foul smell; so Rav Pappa is difficult from both of them.",
+     "claims": [
+      {
+       "claim": "the Gemara asks how it differs from excrement on his flesh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "ומאי שנא מצואה"
+       }
+      },
+      {
+       "claim": "as it was stated: excrement on his flesh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "על בשרו דאיתמר צואה על בשרו"
+       }
+      },
+      {
+       "claim": "or his hands were in the bathroom",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "שהיו ידיו בבית הכסא"
+       }
+      },
+      {
+       "claim": "Rav Huna said permitted",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "רב הונא אמר מותר"
+       }
+      },
+      {
+       "claim": "Rav Chisda said forbidden",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "ורב חסדא אמר אסור לקרות"
+       }
+      },
+      {
+       "claim": "Rashi: hands put through a hole in the partition",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "הכניס ידיו דרך חור שבמחיצה"
+       }
+      },
+      {
+       "claim": "bathroom on the inner side of the partition",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "בית הכסא לפנים מהמחיצה"
+       }
+      },
+      {
+       "claim": "Rashi: Chisda reason all my bones",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "טעמא משום כל עצמותי"
+       }
+      },
+      {
+       "claim": "Rashi: not because of the foul smell",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "זוהמת הריח לא"
+       }
+      },
+      {
+       "claim": "Rashi: difficult for Rav Pappa",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "וקשיא לרב פפא"
+       }
+      },
+      {
+       "claim": "from both of them",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "מתרוייהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-030a-l08].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Line 8 begins ומאי שנא, a challenge to Rav Pappa from the Rav Huna and Rav Chisda dispute, so objection fits."
+    },
+    {
+     "path": "argumentFlow[yoma-030a-l12].label",
+     "class": "SEMANTIC",
+     "value": "In its place the filth is great",
+     "claims": [
+      {
+       "claim": "in its place the filth is great",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "במקומה נפיש זוהמא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-030a-l12].text",
+     "class": "SEMANTIC",
+     "value": "The Gemara answers: in its place the filth is great; not in its place the filth is not great. Rashi: in its place it is warm, has not gone out to the air, and its smell has not dispersed.",
+     "claims": [
+      {
+       "claim": "in its place the filth is great",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "במקומה נפיש זוהמא"
+       }
+      },
+      {
+       "claim": "not in its place not great",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "לא נפיש זוהמא"
+       }
+      },
+      {
+       "claim": "Rashi: warm, has not gone out to the air",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "שחמה היא שלא יצאה לאויר"
+       }
+      },
+      {
+       "claim": "Rashi: its smell has not dispersed",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "נתפזר ריחה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-030a-l12].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 12-13 give the Gemara reply that distinguishes in its place from not in its place, so answer fits."
+    },
+    {
+     "path": "argumentFlow[yoma-030a-l13].label",
+     "class": "SEMANTIC",
+     "value": "Baraita, a halakha at a meal: one hand or both",
+     "claims": [
+      {
+       "claim": "a halakha at a meal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "הלכה בסעודה"
+       }
+      },
+      {
+       "claim": "one hand",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "נוטל ידו אחת ונכנס"
+       }
+      },
+      {
+       "claim": "or both",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "נוטל שתי ידיו ונכנס"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-030a-l13].text",
+     "class": "SEMANTIC",
+     "value": "The Sages taught, a halakha at a meal: a person who goes out to urinate washes one hand and enters; if he spoke with his fellow and lingered, he washes both hands and enters. Rashi: the one hand is the one with which he rubbed away the drops; having lingered, he turned his mind from his meal and did not guard his hands, which are busy.",
+     "claims": [
+      {
+       "claim": "the Sages taught a halakha at a meal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "הלכה בסעודה"
+       }
+      },
+      {
+       "claim": "goes out to urinate, washes one hand and enters",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "יוצא להשתין מים נוטל ידו אחת ונכנס"
+       }
+      },
+      {
+       "claim": "spoke with his fellow and lingered, both hands",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "והפליג נוטל שתי ידיו ונכנס"
+       }
+      },
+      {
+       "claim": "Rashi: the one hand with which he rubbed",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "ידו אחת אותה ששיפשף"
+       }
+      },
+      {
+       "claim": "the drops",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "בה ניצוצות"
+       }
+      },
+      {
+       "claim": "Rashi: having lingered",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "דכיון שהפליג שעה אחת"
+       }
+      },
+      {
+       "claim": "turned his mind from his meal",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "הסיח דעתו מסעודתו ולא"
+       }
+      },
+      {
+       "claim": "did not guard his hands, which are busy",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "נזהר לשמור ידיו והן עסקניות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-030a-l13].type",
+     "class": "METADATA",
+     "value": "teaching",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Line 13 opens תנו רבנן, introducing a baraita that the Gemara cites, a taught statement, so teaching fits."
+    },
+    {
+     "path": "argumentFlow[yoma-030a-l16].label",
+     "class": "SEMANTIC",
+     "value": "Not outside, because of suspicion",
+     "claims": [
+      {
+       "claim": "not wash outside",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "לא יטול מבחוץ ויכנס מפני"
+       }
+      },
+      {
+       "claim": "suspicion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "חשד אלא נכנס ויושב במקומו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-030a-l16].text",
+     "class": "SEMANTIC",
+     "value": "When he washes, he should not wash outside and enter, because of suspicion; rather he enters, sits in his place, washes both hands, and returns the jug (tefiach) to the guests. Rashi: suspicion, so that people do not say he did not wash; the jug is passed to the guests and the attendant asks whether anyone needs to wash, only to make known that this one washed.",
+     "claims": [
+      {
+       "claim": "he should not wash outside and enter because of suspicion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "לא יטול מבחוץ ויכנס מפני"
+       }
+      },
+      {
+       "claim": "rather enters and sits in his place",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "חשד אלא נכנס ויושב במקומו"
+       }
+      },
+      {
+       "claim": "washes both hands",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "ונוטל שתי"
+       }
+      },
+      {
+       "claim": "returns the jug to the guests",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "ומחזיר הטפיח על האורחין"
+       }
+      },
+      {
+       "claim": "Rashi: so that they not say he did not wash",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "שלא יאמרו עליו לא"
+       }
+      },
+      {
+       "claim": "the attendant says is there one who needs to wash",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "ואומר יש בכם הצריך ליטול"
+       }
+      },
+      {
+       "claim": "only to make known that he washed",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "ואין זאת אלא להודיע שנטל זה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-030a-l16].type",
+     "class": "METADATA",
+     "value": "ruling",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 16-18 state what the baraita requires (do not wash outside, wash at his place), so ruling fits."
+    },
+    {
+     "path": "argumentFlow[yoma-030a-l18].label",
+     "class": "SEMANTIC",
+     "value": "Rav Chisda: only to drink; to eat, he washes outside",
+     "claims": [
+      {
+       "claim": "Rav Chisda: only to drink",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "לא אמרן אלא לשתות"
+       }
+      },
+      {
+       "claim": "to eat he washes outside",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "אבל לאכול נוטל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-030a-l18].text",
+     "class": "SEMANTIC",
+     "value": "Rav Chisda said: we said this only for drinking; but to eat, he washes outside and enters, because it is well known that he is fastidious. Rashi: the baraita's case is one who no longer needs to eat but comes in to drink, as they used to prolong their drinking after the meal, and he must still wash lest he put a piece of bread into his mouth; one who comes in to eat is known to be fastidious and is not suspected.",
+     "claims": [
+      {
+       "claim": "Rav Chisda said we said only for drinking",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "לא אמרן אלא לשתות"
+       }
+      },
+      {
+       "claim": "to eat he washes outside and enters",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "מבחוץ ונכנס דמידע ידיע דאנינא דעתיה"
+       }
+      },
+      {
+       "claim": "for it is well known he is fastidious",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "דמידע ידיע דאנינא דעתיה"
+       }
+      },
+      {
+       "claim": "Rashi: case of one who no longer needs to eat",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "אלא שאינו צריך עוד"
+       }
+      },
+      {
+       "claim": "but enters to drink",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "לאכול אלא לשתות הוא נכנס"
+       }
+      },
+      {
+       "claim": "they used to prolong drinking after the meal",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "רגילין להאריך לשתות בשתיה אחר"
+       }
+      },
+      {
+       "claim": "he must still wash lest he put a piece of bread in his mouth",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "המזון ומיהו צריך ליטול שמא יתן"
+       }
+      },
+      {
+       "claim": "piece of bread",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "פרוסה לתוך פיו"
+       }
+      },
+      {
+       "claim": "one who comes to eat is known as fastidious and not suspected",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "ולא חשדי ליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-030a-l18].type",
+     "class": "METADATA",
+     "value": "qualification",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Line 19 narrows the baraita to drinking (אלא לשתות) and exempts eating, a limit on the rule, so qualification fits."
+    },
+    {
+     "path": "argumentFlow[yoma-030a-l21].label",
+     "class": "SEMANTIC",
+     "value": "Rav Nachman bar Yitzchak: even to drink, for me",
+     "claims": [
+      {
+       "claim": "Rav Nachman bar Yitzchak: even to drink",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "אמר רב נחמן בר יצחק ואנא אפילו לשתות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-030a-l21].text",
+     "class": "SEMANTIC",
+     "value": "Rav Nachman bar Yitzchak said: and I, even to drink, they know that I am fastidious.",
+     "claims": [
+      {
+       "claim": "Rav Nachman bar Yitzchak said and I, even to drink",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "אמר רב נחמן בר יצחק ואנא אפילו לשתות"
+       }
+      },
+      {
+       "claim": "they know that I am fastidious",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "נמי מידע ידעי דאנינא דעתאי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-030a-l21].type",
+     "class": "METADATA",
+     "value": "statement",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 21-22 are one amora stating something about himself, a plain statement, so statement fits."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intermediate",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The two topics need the Rashi on kerut shofkha, the in its place distinction and a baraita with an amoraic limit, a medium load, so intermediate fits."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "If visible excrement obviously bars Shema and excrement that cannot be seen cannot bar it, what case does Rav Pappa mean?",
+     "claims": [
+      {
+       "claim": "visible excrement obviously bars Shema",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "אי דנראית פשיטא"
+       }
+      },
+      {
+       "claim": "excrement not visible cannot bar it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "ניתנה תורה למלאכי השרת"
+       }
+      },
+      {
+       "claim": "what case does Rav Pappa mean",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "היכי דמי"
+       }
+      },
+      {
+       "claim": "Rav Pappa",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "אמר רב פפא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "Drops of urine, Shema with excrement in its place, and washing when coming back to a meal",
+     "claims": [
+      {
+       "claim": "drops of urine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "אסור לאדם שיצא בניצוצות"
+       }
+      },
+      {
+       "claim": "Shema with excrement in its place",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "אסור לקרות ק\"ש"
+       }
+      },
+      {
+       "claim": "washing when coming back to a meal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "לא יטול מבחוץ ויכנס מפני"
+       }
+      },
+      {
+       "claim": "washes at a meal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "נוטל ידו אחת ונכנס"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "The words 'it is a mitzva to rub' (Rashi: with one's hand, the drops of urine on one's legs) support Rabbi Ami: a man may not go out with drops of urine on his legs, because he looks like a kerut shofkha and brings a rumor on his children that they are mamzerim. Rav Pappa: with excrement in its place one may not recite Shema. The Gemara finds the case, excrement visible when sitting and not when standing, and sets it apart from excrement on one's flesh, where Rav Huna permits Shema and Rav Chisda forbids: in its place the filth is great. A baraita on a meal: one who went out to urinate washes one hand and enters; if he spoke with his fellow and lingered, he washes both hands, not outside, because of suspicion, but at his place, and returns the jug to the guests. Rav Chisda: only when he comes in to drink; to eat, he washes outside, as it is known that he is fastidious. Rav Nachman bar Yitzchak: and I, even to drink, they know that I am fastidious.",
+     "claims": [
+      {
+       "claim": "words it is a mitzva to rub support Rabbi Ami",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "מצוה לשפשף מסייע ליה לרבי אמי"
+       }
+      },
+      {
+       "claim": "Rashi: drops of urine on his legs",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "ניצוצות של מי רגלים הניתזין על רגליו"
+       }
+      },
+      {
+       "claim": "a man may not go out with drops on his legs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "אסור לאדם שיצא בניצוצות"
+       }
+      },
+      {
+       "claim": "looks like a kerut shofkha",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "מפני שנראה ככרות שפכה"
+       }
+      },
+      {
+       "claim": "rumor that they are mamzerim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "לעז על בניו שהן ממזרים"
+       }
+      },
+      {
+       "claim": "Rav Pappa: no Shema with excrement in its place",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "אסור לקרות ק\"ש"
+       }
+      },
+      {
+       "claim": "case visible when sitting, not standing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "לא צריכא דיושב"
+       }
+      },
+      {
+       "claim": "and not visible when standing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "ונראית עומד ואינה נראית"
+       }
+      },
+      {
+       "claim": "sets apart from excrement on his flesh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "ומאי שנא מצואה"
+       }
+      },
+      {
+       "claim": "Rav Huna permits",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "רב הונא אמר מותר"
+       }
+      },
+      {
+       "claim": "Rav Chisda forbids",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "ורב חסדא אמר אסור לקרות"
+       }
+      },
+      {
+       "claim": "in its place the filth is great",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "במקומה נפיש זוהמא"
+       }
+      },
+      {
+       "claim": "baraita: goes out to urinate, washes one hand and enters",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "יוצא להשתין מים נוטל ידו אחת ונכנס"
+       }
+      },
+      {
+       "claim": "spoke and lingered, both hands",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "והפליג נוטל שתי ידיו ונכנס"
+       }
+      },
+      {
+       "claim": "not outside because of suspicion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "לא יטול מבחוץ ויכנס מפני"
+       }
+      },
+      {
+       "claim": "but at his place",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "חשד אלא נכנס ויושב במקומו"
+       }
+      },
+      {
+       "claim": "returns the jug to the guests",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "ומחזיר הטפיח על האורחין"
+       }
+      },
+      {
+       "claim": "Rav Chisda: only when he comes in to drink",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "לא אמרן אלא לשתות"
+       }
+      },
+      {
+       "claim": "to eat, he washes outside as known to be fastidious",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "מבחוץ ונכנס דמידע ידיע דאנינא דעתיה"
+       }
+      },
+      {
+       "claim": "Rav Nachman bar Yitzchak: and I, even to drink",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "אמר רב נחמן בר יצחק ואנא אפילו לשתות"
+       }
+      },
+      {
+       "claim": "they know that I am fastidious",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "נמי מידע ידעי דאנינא דעתאי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "finalRuling",
+     "class": "SEMANTIC",
+     "value": "Rabbi Ami: a man may not go out with drops of urine on his legs. Rav Pappa, in the case the Gemara gives: with excrement in its place, visible when he sits and not when he stands, one may not recite Shema. The baraita, a halakha at a meal: one who went out to urinate washes one hand and enters; if he spoke with his fellow and lingered, he washes both hands, not outside, because of suspicion, but at his place, and returns the jug to the guests. Rav Chisda: this is only for one who comes in to drink; one who comes in to eat washes outside and enters.",
+     "claims": [
+      {
+       "claim": "Rabbi Ami: a man may not go out with drops on his legs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "אסור לאדם שיצא בניצוצות"
+       }
+      },
+      {
+       "claim": "Rav Pappa: excrement in its place, no Shema",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "אסור לקרות ק\"ש"
+       }
+      },
+      {
+       "claim": "in the case visible when he sits",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "לא צריכא דיושב"
+       }
+      },
+      {
+       "claim": "not when he stands",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "ונראית עומד ואינה נראית"
+       }
+      },
+      {
+       "claim": "baraita: goes out to urinate, one hand",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "יוצא להשתין מים נוטל ידו אחת ונכנס"
+       }
+      },
+      {
+       "claim": "spoke and lingered, both hands",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "והפליג נוטל שתי ידיו ונכנס"
+       }
+      },
+      {
+       "claim": "not outside, because of suspicion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "לא יטול מבחוץ ויכנס מפני"
+       }
+      },
+      {
+       "claim": "at his place",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "חשד אלא נכנס ויושב במקומו"
+       }
+      },
+      {
+       "claim": "returns the jug to the guests",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "ומחזיר הטפיח על האורחין"
+       }
+      },
+      {
+       "claim": "Rav Chisda: only for one who comes in to drink",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "לא אמרן אלא לשתות"
+       }
+      },
+      {
+       "claim": "one who comes to eat washes outside and enters",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "מבחוץ ונכנס דמידע ידיע דאנינא דעתיה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "Posture settles Rav Pappa's case: excrement seen when he sits but not when he stands is neither obvious nor impossible, and that is the case in which he forbids Shema.",
+     "claims": [
+      {
+       "claim": "Rav Pappa forbids Shema in its place",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "אסור לקרות ק\"ש"
+       }
+      },
+      {
+       "claim": "visible when he sits",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "לא צריכא דיושב"
+       }
+      },
+      {
+       "claim": "not visible when he stands",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "ונראית עומד ואינה נראית"
+       }
+      },
+      {
+       "claim": "visible is obvious",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "אי דנראית פשיטא"
+       }
+      },
+      {
+       "claim": "not visible is impossible, the Torah not given to angels",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "ניתנה תורה למלאכי השרת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "The Gemara sets the case as excrement visible when he sits and not visible when he stands, and distinguishes: in its place the filth is great, not in its place it is not great (Rashi: in its place it is warm, has not gone out to the air, and its smell has not dispersed). At the meal, the baraita has the one who lingered wash both hands at his place rather than outside, because of suspicion (Rashi: so that people do not say he did not wash), and Rav Chisda limits this to one who comes in to drink.",
+     "claims": [
+      {
+       "claim": "sets the case as visible when sitting",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "לא צריכא דיושב"
+       }
+      },
+      {
+       "claim": "and not visible when standing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "ונראית עומד ואינה נראית"
+       }
+      },
+      {
+       "claim": "in its place the filth is great",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "במקומה נפיש זוהמא"
+       }
+      },
+      {
+       "claim": "not in its place it is not great",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "לא נפיש זוהמא"
+       }
+      },
+      {
+       "claim": "Rashi: warm, has not gone out to the air",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "שחמה היא שלא יצאה לאויר"
+       }
+      },
+      {
+       "claim": "its smell has not dispersed",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "נתפזר ריחה"
+       }
+      },
+      {
+       "claim": "the one who lingered washes both hands",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "והפליג נוטל שתי ידיו ונכנס"
+       }
+      },
+      {
+       "claim": "at his place rather than outside, because of suspicion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "חשד אלא נכנס ויושב במקומו"
+       }
+      },
+      {
+       "claim": "Rashi: so that people do not say he did not wash",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "שלא יאמרו עליו לא"
+       }
+      },
+      {
+       "claim": "Rav Chisda limits it to one who comes in to drink",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "לא אמרן אלא לשתות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "Rav Pappa's ruling seems to have no case: if the excrement is visible the ruling is obvious, and if it is not visible, the Torah was not given to the ministering angels. Once a case is found, the ruling seems no different from excrement on one's flesh, where Rav Huna permits reciting Shema.",
+     "claims": [
+      {
+       "claim": "if visible the ruling is obvious",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "אי דנראית פשיטא"
+       }
+      },
+      {
+       "claim": "if not visible, the Torah was not given to the ministering angels",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "ניתנה תורה למלאכי השרת"
+       }
+      },
+      {
+       "claim": "seems no different from excrement on his flesh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "ומאי שנא מצואה"
+       }
+      },
+      {
+       "claim": "Rav Huna permits Shema",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "רב הונא אמר מותר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "What case does Rav Pappa mean when he forbids Shema with excrement in its place, and where does one who left a meal to urinate wash his hands when he comes back?",
+     "claims": [
+      {
+       "claim": "what case does Rav Pappa mean",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "היכי דמי"
+       }
+      },
+      {
+       "claim": "forbids Shema with excrement in its place",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "אסור לקרות ק\"ש"
+       }
+      },
+      {
+       "claim": "one who left a meal to urinate",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "יוצא להשתין מים נוטל ידו אחת ונכנס"
+       }
+      },
+      {
+       "claim": "where he washes",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "חשד אלא נכנס ויושב במקומו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "Learners read the meal baraita as a warning against looking overly pious. Its reason is suspicion (מפני חשד): Rashi, so that people do not say he did not wash; and passing the jug to the guests, Rashi says, is only to make known that he washed.",
+     "claims": [
+      {
+       "claim": "the baraita does not wash outside because of suspicion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "לא יטול מבחוץ ויכנס מפני"
+       }
+      },
+      {
+       "claim": "suspicion, enters and sits in his place",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "חשד אלא נכנס ויושב במקומו"
+       }
+      },
+      {
+       "claim": "Rashi: so that people do not say he did not wash",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "שלא יאמרו עליו לא"
+       }
+      },
+      {
+       "claim": "passing the jug only to make known he washed",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "ואין זאת אלא להודיע שנטל זה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "Rub off the drops. Seen sitting, hidden standing: no Shema. Back to drink: wash at your seat. Back to eat: wash outside.",
+     "claims": [
+      {
+       "claim": "rub off the drops",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "מצוה לשפשף"
+       }
+      },
+      {
+       "claim": "seen sitting",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "לא צריכא דיושב"
+       }
+      },
+      {
+       "claim": "hidden standing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "ונראית עומד ואינה נראית"
+       }
+      },
+      {
+       "claim": "no Shema",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "אסור לקרות ק\"ש"
+       }
+      },
+      {
+       "claim": "back to drink, wash at your seat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "חשד אלא נכנס ויושב במקומו"
+       }
+      },
+      {
+       "claim": "back to eat, wash outside",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "מבחוץ ונכנס דמידע ידיע דאנינא דעתיה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "Rav Pappa's ruling stands for excrement visible when he sits, and it is set apart from excrement on one's flesh. The baraita's rule against washing outside holds for one who comes in to drink; one who comes in to eat washes outside (Rav Chisda), and Rav Nachman bar Yitzchak says that he himself may do so even to drink, since it is known that he is fastidious.",
+     "claims": [
+      {
+       "claim": "Rav Pappa applies to visible when he sits",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "לא צריכא דיושב"
+       }
+      },
+      {
+       "claim": "set apart from excrement on his flesh by the in its place distinction",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "במקומה נפיש זוהמא"
+       }
+      },
+      {
+       "claim": "the baraita rule holds for one who comes in to drink",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "לא אמרן אלא לשתות"
+       }
+      },
+      {
+       "claim": "one who comes in to eat washes outside, Rav Chisda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "מבחוץ ונכנס דמידע ידיע דאנינא דעתיה"
+       }
+      },
+      {
+       "claim": "Rav Nachman bar Yitzchak: even to drink for himself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "אמר רב נחמן בר יצחק ואנא אפילו לשתות"
+       }
+      },
+      {
+       "claim": "they know he is fastidious",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "נמי מידע ידעי דאנינא דעתאי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "Rabbi Ami forbids going out with drops of urine on one's legs because of the rumor it brings on one's children. The meal baraita forbids washing outside because of suspicion that one did not wash, and Rav Chisda says this does not apply to one who comes in to eat, since he is known to be fastidious.",
+     "claims": [
+      {
+       "claim": "Rabbi Ami forbids going out with drops on his legs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "אסור לאדם שיצא בניצוצות"
+       }
+      },
+      {
+       "claim": "because of the rumor on his children",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "לעז על בניו שהן ממזרים"
+       }
+      },
+      {
+       "claim": "baraita forbids washing outside because of suspicion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "לא יטול מבחוץ ויכנס מפני"
+       }
+      },
+      {
+       "claim": "suspicion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "חשד אלא נכנס ויושב במקומו"
+       }
+      },
+      {
+       "claim": "Rav Chisda: not for one who comes in to eat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "אבל לאכול נוטל"
+       }
+      },
+      {
+       "claim": "since known to be fastidious",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "דמידע ידיע דאנינא דעתיה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "legal_principle",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The text states two reasons and a limit (rumor, suspicion, fastidious exemption) drawn from rulings, so legal_principle fits loosely and is not a resolution claim."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "Rabbi Ami speaks of any man (אסור לאדם): he may not go out with drops of urine on his legs, because he looks like a kerut shofkha and brings a rumor on his children that they are mamzerim.",
+     "claims": [
+      {
+       "claim": "Rabbi Ami says any man",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "אסור לאדם שיצא בניצוצות"
+       }
+      },
+      {
+       "claim": "looks like a kerut shofkha",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "מפני שנראה ככרות שפכה"
+       }
+      },
+      {
+       "claim": "rumor mamzerim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "לעז על בניו שהן ממזרים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "The rule about rubbing off drops of urine is said here of priests in the Temple.",
+     "claims": [
+      {
+       "claim": "the rule is stated of a man, not of priests in the Temple",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "אסור לאדם שיצא בניצוצות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].correction",
+     "class": "SEMANTIC",
+     "value": "The Gemara rejects that reading, since the Torah was not given to the ministering angels; the case is excrement visible when he sits and not visible when he stands.",
+     "claims": [
+      {
+       "claim": "the Torah was not given to the ministering angels",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "ניתנה תורה למלאכי השרת"
+       }
+      },
+      {
+       "claim": "the case is visible when he sits",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "לא צריכא דיושב"
+       }
+      },
+      {
+       "claim": "not visible when he stands",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "ונראית עומד ואינה נראית"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].misconception",
+     "class": "SEMANTIC",
+     "value": "Rav Pappa forbids Shema whenever there is any excrement in the body.",
+     "claims": [
+      {
+       "claim": "Rav Pappa forbids Shema with excrement in its place",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "אסור לקרות ק\"ש"
+       }
+      },
+      {
+       "claim": "the Gemara limits it to the case",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "ונראית עומד ואינה נראית"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[2].correction",
+     "class": "SEMANTIC",
+     "value": "The reason is suspicion (מפני חשד); Rashi: so that people do not say he did not wash. Passing the jug to the guests makes known that he washed.",
+     "claims": [
+      {
+       "claim": "reason is suspicion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "לא יטול מבחוץ ויכנס מפני"
+       }
+      },
+      {
+       "claim": "suspicion, enters and sits in his place",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "חשד אלא נכנס ויושב במקומו"
+       }
+      },
+      {
+       "claim": "Rashi: so people do not say he did not wash",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "שלא יאמרו עליו לא"
+       }
+      },
+      {
+       "claim": "passing the jug makes known he washed",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "ואין זאת אלא להודיע שנטל זה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[2].misconception",
+     "class": "SEMANTIC",
+     "value": "The baraita tells the diner to wash in view so as not to look more scrupulous than others.",
+     "claims": [
+      {
+       "claim": "baraita rests on suspicion, not a wish to look scrupulous",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "לא יטול מבחוץ ויכנס מפני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[3].correction",
+     "class": "SEMANTIC",
+     "value": "The reverse: Rav Chisda limits the baraita to one who comes in to drink; one who comes in to eat washes outside and enters, since it is known that he is fastidious.",
+     "claims": [
+      {
+       "claim": "Rav Chisda limits to drinking",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "לא אמרן אלא לשתות"
+       }
+      },
+      {
+       "claim": "to eat he washes outside and enters",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "אבל לאכול נוטל"
+       }
+      },
+      {
+       "claim": "known to be fastidious",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "דמידע ידיע דאנינא דעתיה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[3].misconception",
+     "class": "SEMANTIC",
+     "value": "Rav Chisda forbids washing outside even for one who comes in to eat.",
+     "claims": [
+      {
+       "claim": "Rav Chisda says to eat he washes outside, the reverse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "אבל לאכול נוטל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[0]",
+     "class": "SEMANTIC",
+     "value": "Background from 29b: on the Mishnah's words 'this was the rule in the Temple', the Gemara said the feet are understood, because of drops of urine, but asked what the reason is for the hands; Rabbi Abba answered 'this says that it is a mitzva', and the amud opens with the rest of his sentence, 'to rub'.",
+     "claims": [
+      {
+       "claim": "Mishnah words this was the rule in the Temple",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "זה הכלל היה במקדש"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "feet are understood, because of drops of urine",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "בשלמא רגלים משום ניצוצות"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "asked what is the reason for the hands",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "אלא ידים"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "what reason",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "מאי טעמא"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "Rabbi Abba answered this says",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "אמר רבי אבא זאת אומרת"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "that it is a mitzva",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "מצוה"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "amud opens with the rest, to rub",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "מצוה לשפשף"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[1]",
+     "class": "SEMANTIC",
+     "value": "Keriat shema: the recitation of the Shema, the subject of Rav Pappa's ruling and of the dispute of Rav Huna and Rav Chisda.",
+     "claims": [
+      {
+       "claim": "Shema is the subject of Rav Pappa ruling",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "אסור לקרות ק\"ש"
+       }
+      },
+      {
+       "claim": "and of the dispute of Rav Huna and Rav Chisda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "לקרות ק\"ש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "Because he looks like a kerut shofkha and brings a rumor on his children that they are mamzerim. Rashi: such a man's urine trickles and he cannot father children, so people would say his children are not his.",
+     "claims": [
+      {
+       "claim": "looks like a kerut shofkha",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "מפני שנראה ככרות שפכה"
+       }
+      },
+      {
+       "claim": "rumor on children that they are mamzerim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "לעז על בניו שהן ממזרים"
+       }
+      },
+      {
+       "claim": "Rashi: urine trickles",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "מי רגליו מקלחין אלא שותתין"
+       }
+      },
+      {
+       "claim": "cannot father children",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "וכרות שפכה אינו מוליד"
+       }
+      },
+      {
+       "claim": "people would say his children are not his",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "ויאמרו על בניו שאינם שלו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "Why does Rabbi Ami forbid a man to go out with drops of urine on his legs?",
+     "claims": [
+      {
+       "claim": "Rabbi Ami forbids going out with drops on his legs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "אסור לאדם שיצא בניצוצות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "Visible excrement would make the ruling obvious, and excrement that is not visible cannot forbid Shema, since the Torah was not given to the ministering angels. The case is excrement visible when he sits and not visible when he stands.",
+     "claims": [
+      {
+       "claim": "visible makes it obvious",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "אי דנראית פשיטא"
+       }
+      },
+      {
+       "claim": "not visible: Torah not given to the angels",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "ניתנה תורה למלאכי השרת"
+       }
+      },
+      {
+       "claim": "case visible when he sits",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "לא צריכא דיושב"
+       }
+      },
+      {
+       "claim": "not visible when he stands",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "ונראית עומד ואינה נראית"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "Why can Rav Pappa's ruling be neither about excrement that is plainly visible nor about excrement that cannot be seen, and what case does the Gemara give?",
+     "claims": [
+      {
+       "claim": "visible excrement",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "אי דנראית פשיטא"
+       }
+      },
+      {
+       "claim": "not visible excrement",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "ניתנה תורה למלאכי השרת"
+       }
+      },
+      {
+       "claim": "Rav Pappa ruling",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "אסור לקרות ק\"ש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[2].answer",
+     "class": "SEMANTIC",
+     "value": "Because of suspicion (Rashi: that people would say he did not wash). Rav Chisda: only to one who comes in to drink; one who comes in to eat washes outside, since it is known that he is fastidious.",
+     "claims": [
+      {
+       "claim": "because of suspicion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "לא יטול מבחוץ ויכנס מפני"
+       }
+      },
+      {
+       "claim": "Rashi: people would say he did not wash",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "שלא יאמרו עליו לא"
+       }
+      },
+      {
+       "claim": "Rav Chisda: only to drink",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "לא אמרן אלא לשתות"
+       }
+      },
+      {
+       "claim": "to eat he washes outside",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "אבל לאכול נוטל"
+       }
+      },
+      {
+       "claim": "known to be fastidious",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "דמידע ידיע דאנינא דעתיה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[2].question",
+     "class": "SEMANTIC",
+     "value": "Why may the diner who lingered outside not wash his hands outside, and to whom does Rav Chisda limit this?",
+     "claims": [
+      {
+       "claim": "one who lingered, not wash outside",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "והפליג נוטל שתי ידיו ונכנס"
+       }
+      },
+      {
+       "claim": "not outside",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "לא יטול מבחוץ ויכנס מפני"
+       }
+      },
+      {
+       "claim": "Rav Chisda limits",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "לא אמרן אלא לשתות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "Excrement in its place: visible when he sits, not visible when he stands; the case in which Rav Pappa forbids Shema",
+     "claims": [
+      {
+       "claim": "excrement in its place Rav Pappa forbids Shema",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "אסור לקרות ק\"ש"
+       }
+      },
+      {
+       "claim": "visible when he sits",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "לא צריכא דיושב"
+       }
+      },
+      {
+       "claim": "not visible when he stands",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "ונראית עומד ואינה נראית"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The element sets the visible-sitting case against the hidden-standing case, two sides of one distinction, so contrast fits."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "Coming back to the meal: to drink, he washes at his place and returns the jug to the guests; to eat, he washes outside and enters (Rav Chisda)",
+     "claims": [
+      {
+       "claim": "to drink, at his place",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "חשד אלא נכנס ויושב במקומו"
+       }
+      },
+      {
+       "claim": "returns the jug to the guests",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "ומחזיר הטפיח על האורחין"
+       }
+      },
+      {
+       "claim": "to eat, washes outside and enters",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "אבל לאכול נוטל"
+       }
+      },
+      {
+       "claim": "Rav Chisda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "לא אמרן אלא לשתות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The element sets washing at his place for drinking against washing outside for eating, so contrast fits."
+    },
+    {
+     "path": "visualizableElements[2].item",
+     "class": "SEMANTIC",
+     "value": "Went out to urinate: one hand; spoke with his fellow and lingered: both hands",
+     "claims": [
+      {
+       "claim": "went out to urinate, one hand",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "יוצא להשתין מים נוטל ידו אחת ונכנס"
+       }
+      },
+      {
+       "claim": "spoke and lingered, both hands",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "והפליג נוטל שתי ידיו ונכנס"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[2].type",
+     "class": "METADATA",
+     "value": "sequence",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The element orders what he does after going out (one hand, then both if he lingered), so sequence fits loosely."
+    }
+   ]
+  },
+  {
+   "sugyaId": "yoma-030a-s02",
+   "lineRange": {
+    "startVilnaLine": 22,
+    "endVilnaLine": 35
+   },
+   "dafEndState": "MID_QUESTION",
+   "continuity": null,
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Compared each authored field of the topic against Vilna lines 22-35 and Rashi 34-54; found none carried over from an earlier text."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Checked ben Zoma, Rabbi Yehuda and the Mishnah layer against lines 22-35; the Mishnah and Gemara labels match."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Compared step labels with texts and learning fields; ben Zoma and Rabbi Yehuda are each given only their own reason."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Read resolution, takeaway and memoryAnchor against line 35; none state an answer to the closing question."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "Resolution says unresolved on this amud and the question stands at line 35; no field closes it, and finalRuling is empty."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Searched the topic for content that only 30b shows (the answer to what they disagree on); none, the fields only say the discussion continues."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Matched every claim in the ledger to Vilna lines 22-35 or Rashi 34-54; every claim has a quote."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Read the three quiz questions and answers against lines 26-35 and Rashi 39-53; all match."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "finalRuling is empty, and the topic is unresolved, as the standard requires."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "Read display.whats and the page summary against lines 22-35; both match."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Read all learning fields against lines 22-35; none stale."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Read the three misconceptions and corrections against lines 26, 29-35 and Rashi 39-41; each correction is on those lines."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "relatedSugyot names only 30b yoma-030b-s01 with no description, and the next amud begins with the continuation of this dispute."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Read the three visualizable elements against lines 24-35; all match."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Read each argument step and quiz reference line against its words; each is on the line where the words stand."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "All step and quiz references fall on lines 23-35, inside the topic range 22-35."
+    }
+   ],
+   "entries": [
+    {
+     "path": "argumentFlow[yoma-030a-l22].label",
+     "class": "SEMANTIC",
+     "value": "Mishnah: immersion even for one who is pure",
+     "claims": [
+      {
+       "claim": "even if pure",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "אפילו טהור"
+       }
+      },
+      {
+       "claim": "immersion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "עד שיטבול"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-030a-l22].text",
+     "class": "SEMANTIC",
+     "value": "No one enters the courtyard for the service, even if pure, until he immerses. Rashi: 'for the service' is not precise, for a person does not enter the courtyard at all until he immerses, and the reason is explained in the Gemara.",
+     "claims": [
+      {
+       "claim": "no one enters the courtyard for the service even if pure",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "אין אדם נכנס לעזרה לעבודה אפילו טהור"
+       }
+      },
+      {
+       "claim": "until he immerses",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "עד שיטבול"
+       }
+      },
+      {
+       "claim": "Rashi: for the service is not precise, no one enters the courtyard",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "לאו דוקא דאין אדם נכנס"
+       }
+      },
+      {
+       "claim": "until he immerses, reason explained",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "וטעמא מפרש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-030a-l22].type",
+     "class": "METADATA",
+     "value": "ruling",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 23-24 state the Mishnah rule that one may not enter before immersing, so ruling fits."
+    },
+    {
+     "path": "argumentFlow[yoma-030a-l24].label",
+     "class": "SEMANTIC",
+     "value": "Five immersions and ten sanctifications, all on the Beit HaParva except this one",
+     "claims": [
+      {
+       "claim": "five immersions and ten sanctifications",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "חמש טבילות ועשרה קדושין"
+       }
+      },
+      {
+       "claim": "Beit HaParva except this one",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "בית הפרוה חוץ מזו בלבד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-030a-l24].text",
+     "class": "SEMANTIC",
+     "value": "The High Priest immerses five times and sanctifies ten times on that day, all in the sacred area on the Beit HaParva, except this one alone. Rashi: the Gemara derives the five; Beit HaParva means the roof of its chamber; the exception is the first immersion, which is not an obligation of Yom Kippur, since it occurs every day, while of the Yom Kippur immersions it is written 'in a sacred place' in the passage of Acharei Mot.",
+     "claims": [
+      {
+       "claim": "five immersions and ten sanctifications",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "חמש טבילות ועשרה קדושין"
+       }
+      },
+      {
+       "claim": "the High Priest immerses and sanctifies on that day",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "ומקדש בו ביום"
+       }
+      },
+      {
+       "claim": "all in the sacred area",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "וכולן בקדש על"
+       }
+      },
+      {
+       "claim": "on the Beit HaParva except this one alone",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "בית הפרוה חוץ מזו בלבד"
+       }
+      },
+      {
+       "claim": "Rashi: the Gemara derives it",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "יליף"
+       }
+      },
+      {
+       "claim": "derives it in the Gemara",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "לה בגמרא"
+       }
+      },
+      {
+       "claim": "Beit HaParva is the roof of the chamber",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "על בית הפרוה"
+       }
+      },
+      {
+       "claim": "roof of the chamber",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "לשכת בית הפרוה"
+       }
+      },
+      {
+       "claim": "Rashi: except this is the first",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "הראשונה"
+       }
+      },
+      {
+       "claim": "not an obligation of Yom Kippur",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "שאינה באה חובה ליום הכפורים"
+       }
+      },
+      {
+       "claim": "since it occurs every day",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "דהא כל יומא נמי איתא"
+       }
+      },
+      {
+       "claim": "Yom Kippur immersions: in a sacred place",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "במקום קדוש בעניינא דאחרי מות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-030a-l24].type",
+     "class": "METADATA",
+     "value": "ruling",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 24-26 are the Mishnah stating the number of immersions and where they are done, so ruling fits."
+    },
+    {
+     "path": "argumentFlow[yoma-030a-l26].label",
+     "class": "SEMANTIC",
+     "value": "A linen sheet between him and the people",
+     "claims": [
+      {
+       "claim": "sheet of linen between him and the people",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "בוץ בינו לבין העם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-030a-l26].text",
+     "class": "SEMANTIC",
+     "value": "They spread a sheet of linen (butz) between him and the people. The words 'he sanctified his hands and feet' that follow stand in parentheses in the print.",
+     "claims": [
+      {
+       "claim": "they spread a sheet of linen",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "פרסו סדין של"
+       }
+      },
+      {
+       "claim": "between him and the people",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "בוץ בינו לבין העם"
+       }
+      },
+      {
+       "claim": "he sanctified his hands and feet follows in parentheses",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "קידש ידיו ורגליו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-030a-l26].type",
+     "class": "METADATA",
+     "value": "action",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 26-27 describe a physical act performed (spreading the sheet), so action fits."
+    },
+    {
+     "path": "argumentFlow[yoma-030a-l28].label",
+     "class": "SEMANTIC",
+     "value": "They asked ben Zoma: this immersion, why?",
+     "claims": [
+      {
+       "claim": "they asked ben Zoma about this immersion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "שאלו את בן זומא טבילה זו למה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-030a-l28].text",
+     "class": "SEMANTIC",
+     "value": "Gemara: they asked ben Zoma why this immersion is needed. Rashi: the immersion of every morning; why is it needed for one who is pure?",
+     "claims": [
+      {
+       "claim": "they asked ben Zoma why this immersion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "שאלו את בן זומא טבילה זו למה"
+       }
+      },
+      {
+       "claim": "Rashi: the immersion of every morning",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "של כל שחרית למה"
+       }
+      },
+      {
+       "claim": "why for one who is pure",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         45,
+         45
+        ],
+        "quote": "לטהור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-030a-l28].type",
+     "class": "METADATA",
+     "value": "question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Line 28 is the question put to ben Zoma, so question fits."
+    },
+    {
+     "path": "argumentFlow[yoma-030a-l29].label",
+     "class": "SEMANTIC",
+     "value": "Ben Zoma's a fortiori",
+     "claims": [
+      {
+       "claim": "ben Zoma answers with a fortiori",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "אמר להם ומה המשנה מקודש לקודש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-030a-l29].text",
+     "class": "SEMANTIC",
+     "value": "Ben Zoma: if one who moves from sacred to sacred, and from a place punished by karet to a place punished by karet, requires immersion, then one who moves from ordinary to sacred, and from a place not punished by karet to a place punished by karet, is it not right that he requires immersion? Rashi: the first is the High Priest in the five services of Yom Kippur, going from outside to inside and from inside to outside; both places are sacred, one who enters either impure is liable to karet, and he immerses between one service and the next, as derived later in the chapter (32a); the second is one who comes from his home to the courtyard.",
+     "claims": [
+      {
+       "claim": "ben Zoma: one who moves from sacred to sacred",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ומה המשנה מקודש לקודש"
+       }
+      },
+      {
+       "claim": "from a place of karet to a place of karet",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "וממקום שענוש כרת למקום שענוש כרת"
+       }
+      },
+      {
+       "claim": "requires immersion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "טעון טבילה המשנה מחול לקודש"
+       }
+      },
+      {
+       "claim": "one who moves from ordinary to sacred",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "המשנה מחול לקודש"
+       }
+      },
+      {
+       "claim": "from a place not karet to a place of karet",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "שאין ענוש כרת למקום שענוש כרת"
+       }
+      },
+      {
+       "claim": "is it not right that he requires immersion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "אינו דין שטעון טבילה"
+       }
+      },
+      {
+       "claim": "Rashi: the first is the High Priest in the five services",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         46,
+         46
+        ],
+        "quote": "כהן גדול בחמש עבודות"
+       }
+      },
+      {
+       "claim": "going from outside to inside and inside to outside",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         47,
+         47
+        ],
+        "quote": "המשתנות מחוץ לפנים ומפנים לחוץ"
+       }
+      },
+      {
+       "claim": "both places are sacred",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         47,
+         47
+        ],
+        "quote": "ששני המקומות קדש"
+       }
+      },
+      {
+       "claim": "one who enters either impure is liable to karet",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         48,
+         48
+        ],
+        "quote": "ענוש כרת הנכנס בטומאה"
+       }
+      },
+      {
+       "claim": "he immerses between one service and the next",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         48,
+         48
+        ],
+        "quote": "בין עבודה לעבודה כדיליף"
+       }
+      },
+      {
+       "claim": "as derived in the chapter",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         49,
+         49
+        ],
+        "quote": "בפרקין"
+       }
+      },
+      {
+       "claim": "the second is one who comes from his home to the courtyard",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         49,
+         49
+        ],
+        "quote": "וזה הבא מביתו לעזרה שהוא מחול אל הקדש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-030a-l29].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 29-33 are ben Zoma replying to the question with an argument, so answer fits."
+    },
+    {
+     "path": "argumentFlow[yoma-030a-l33].label",
+     "class": "SEMANTIC",
+     "value": "Rabbi Yehuda: a serekh tevila, to recall an old impurity",
+     "claims": [
+      {
+       "claim": "Rabbi Yehuda says",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "רבי יהודה אומר"
+       }
+      },
+      {
+       "claim": "serekh tevila to recall an old impurity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "סרך טבילה היא זו כדי שיזכור טומאה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-030a-l33].text",
+     "class": "SEMANTIC",
+     "value": "Rabbi Yehuda says: it is a serekh tevila, so that he will remember an old impurity that he has and withdraw. Rashi: there is no Torah obligation here, only an attachment to the name 'immersion', so that it comes to his mind that immersion is only for the impure; he remembers an impurity he had forgotten and refrains from coming to the courtyard that day until his sun sets after the immersion, and does not serve that day.",
+     "claims": [
+      {
+       "claim": "Rabbi Yehuda says it is a serekh tevila",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "סרך טבילה היא זו כדי שיזכור טומאה"
+       }
+      },
+      {
+       "claim": "an old impurity that he has, and withdraw",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "ישנה שבידו ויפרוש"
+       }
+      },
+      {
+       "claim": "Rashi: no Torah obligation here",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         50,
+         50
+        ],
+        "quote": "אין כאן חובה מן התורה"
+       }
+      },
+      {
+       "claim": "only an attachment to the name immersion",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         50,
+         50
+        ],
+        "quote": "אלא לסרך ולתפוש"
+       }
+      },
+      {
+       "claim": "so that it comes to his mind that immersion is for the impure",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         51,
+         51
+        ],
+        "quote": "שאין טבילה אלא לטמאין"
+       }
+      },
+      {
+       "claim": "he remembers an impurity he had forgotten",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         52,
+         52
+        ],
+        "quote": "ויזכור טומאה ישנה שיש עליו ושכחה"
+       }
+      },
+      {
+       "claim": "refrains from coming to the courtyard until his sun sets after the immersion",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         53,
+         53
+        ],
+        "quote": "עד שיעריב שמשו אחר הטבילה"
+       }
+      },
+      {
+       "claim": "does not serve that day",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         53,
+         53
+        ],
+        "quote": "ולא יעבוד היום"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-030a-l33].type",
+     "class": "METADATA",
+     "value": "dispute",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 33-35 put Rabbi Yehuda against ben Zoma with a different rationale, and the Gemara then asks what they disagree about, so dispute fits."
+    },
+    {
+     "path": "argumentFlow[yoma-030a-l35].label",
+     "class": "SEMANTIC",
+     "value": "In what do they disagree?",
+     "claims": [
+      {
+       "claim": "in what do they disagree",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "במאי קא מיפלגי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-030a-l35].text",
+     "class": "SEMANTIC",
+     "value": "The Gemara asks: in what do ben Zoma and Rabbi Yehuda disagree? The amud ends with this question, and the next amud's first word is printed below it as the catchword; the discussion continues on the next amud.",
+     "claims": [
+      {
+       "claim": "the Gemara asks in what they disagree",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "במאי קא מיפלגי"
+       }
+      },
+      {
+       "claim": "the next amud first word printed as the catchword",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         54,
+         54
+        ],
+        "quote": "באחולי"
+       }
+      },
+      {
+       "claim": "the question stands unanswered at the foot of the amud, the catchword alone follows",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         54,
+         54
+        ],
+        "quote": "באחולי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-030a-l35].type",
+     "class": "METADATA",
+     "value": "question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Line 35 is a question about what the two views disagree on, so question fits."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intermediate",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The topic needs an a fortiori with karet places and Rashi on the five services, a medium load, so intermediate fits."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "If a person is already pure, why must he immerse before entering the courtyard for the service?",
+     "claims": [
+      {
+       "claim": "if already pure",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "אפילו טהור"
+       }
+      },
+      {
+       "claim": "why must he immerse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "טבילה זו למה"
+       }
+      },
+      {
+       "claim": "before entering the courtyard for the service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "אין אדם נכנס לעזרה לעבודה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "Immersion even for the pure: ben Zoma's a fortiori and Rabbi Yehuda's reminder of old impurity",
+     "claims": [
+      {
+       "claim": "immersion even for the pure",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "אפילו טהור"
+       }
+      },
+      {
+       "claim": "ben Zoma a fortiori",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ומה המשנה מקודש לקודש"
+       }
+      },
+      {
+       "claim": "Rabbi Yehuda reminder of old impurity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "סרך טבילה היא זו כדי שיזכור טומאה"
+       }
+      },
+      {
+       "claim": "old impurity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "ישנה שבידו ויפרוש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "Mishnah: no one enters the courtyard for the service, even if pure, until he immerses. The High Priest immerses five times and sanctifies ten times on that day, all in the sacred area on the Beit HaParva, except this one alone; they spread a linen sheet between him and the people. Gemara: they asked ben Zoma why this immersion is needed. He answered a fortiori: if one who moves from sacred to sacred, from a place punished by karet to a place punished by karet, requires immersion, one who moves from ordinary to sacred, from a place not punished by karet to one that is, surely does. Rabbi Yehuda: it is a serekh tevila, so that he remembers an old impurity he has and withdraws. The Gemara asks in what they disagree, and the amud ends with the question.",
+     "claims": [
+      {
+       "claim": "Mishnah: no one enters the courtyard for the service even if pure",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "אין אדם נכנס לעזרה לעבודה אפילו טהור"
+       }
+      },
+      {
+       "claim": "until he immerses",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "עד שיטבול"
+       }
+      },
+      {
+       "claim": "five immersions, ten sanctifications",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "חמש טבילות ועשרה קדושין"
+       }
+      },
+      {
+       "claim": "on that day",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "ומקדש בו ביום"
+       }
+      },
+      {
+       "claim": "all in the sacred area on the Beit HaParva except this one",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "בית הפרוה חוץ מזו בלבד"
+       }
+      },
+      {
+       "claim": "linen sheet between him and the people",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "בוץ בינו לבין העם"
+       }
+      },
+      {
+       "claim": "asked ben Zoma why this immersion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "שאלו את בן זומא טבילה זו למה"
+       }
+      },
+      {
+       "claim": "from sacred to sacred, karet to karet, requires immersion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "וממקום שענוש כרת למקום שענוש כרת"
+       }
+      },
+      {
+       "claim": "ordinary to sacred, not karet to karet",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "שאין ענוש כרת למקום שענוש כרת"
+       }
+      },
+      {
+       "claim": "surely does",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "אינו דין שטעון טבילה"
+       }
+      },
+      {
+       "claim": "Rabbi Yehuda: serekh tevila, remembers an old impurity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "סרך טבילה היא זו כדי שיזכור טומאה"
+       }
+      },
+      {
+       "claim": "and withdraws",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "ישנה שבידו ויפרוש"
+       }
+      },
+      {
+       "claim": "Gemara asks in what they disagree",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "במאי קא מיפלגי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "On Rabbi Yehuda's reason the immersion works through memory: going down to immerse brings to mind an impurity he had forgotten, and then, Rashi says, he stays out of the courtyard that day until his sun sets after the immersion.",
+     "claims": [
+      {
+       "claim": "Rabbi Yehuda: remember old impurity and withdraw",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "סרך טבילה היא זו כדי שיזכור טומאה"
+       }
+      },
+      {
+       "claim": "withdraw",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "ישנה שבידו ויפרוש"
+       }
+      },
+      {
+       "claim": "Rashi: remembers an impurity he had forgotten",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         52,
+         52
+        ],
+        "quote": "ויזכור טומאה ישנה שיש עליו ושכחה"
+       }
+      },
+      {
+       "claim": "stays out of the courtyard until his sun sets after the immersion",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         53,
+         53
+        ],
+        "quote": "עד שיעריב שמשו אחר הטבילה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "Ben Zoma argues a fortiori: if moving from sacred to sacred, from one place punished by karet to another, requires immersion (Rashi: the High Priest between his five services on Yom Kippur, which go from outside to inside and back), moving from ordinary to sacred, from a place not punished by karet to one that is, surely does. Rabbi Yehuda gives another reason: it is a serekh tevila, so that he remembers an old impurity he has and withdraws (Rashi: there is no Torah obligation here).",
+     "claims": [
+      {
+       "claim": "ben Zoma: sacred to sacred requires immersion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ומה המשנה מקודש לקודש"
+       }
+      },
+      {
+       "claim": "from one karet place to another",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "וממקום שענוש כרת למקום שענוש כרת"
+       }
+      },
+      {
+       "claim": "Rashi: the High Priest between his five services",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         46,
+         46
+        ],
+        "quote": "כהן גדול בחמש עבודות"
+       }
+      },
+      {
+       "claim": "outside to inside and back",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         47,
+         47
+        ],
+        "quote": "המשתנות מחוץ לפנים ומפנים לחוץ"
+       }
+      },
+      {
+       "claim": "from ordinary to sacred",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "המשנה מחול לקודש"
+       }
+      },
+      {
+       "claim": "not karet to karet, surely requires",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "שאין ענוש כרת למקום שענוש כרת"
+       }
+      },
+      {
+       "claim": "Rabbi Yehuda: serekh tevila, remembers old impurity, withdraws",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "סרך טבילה היא זו כדי שיזכור טומאה"
+       }
+      },
+      {
+       "claim": "Rashi: no Torah obligation here",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         50,
+         50
+        ],
+        "quote": "אין כאן חובה מן התורה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "The Mishnah requires immersion before entering the courtyard for the service even of one who is pure, so the immersion is not removing an impurity he is known to have. They asked ben Zoma why this immersion is needed.",
+     "claims": [
+      {
+       "claim": "Mishnah requires immersion even of one who is pure",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "אפילו טהור"
+       }
+      },
+      {
+       "claim": "before entering the courtyard for the service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "אין אדם נכנס לעזרה לעבודה"
+       }
+      },
+      {
+       "claim": "they asked ben Zoma why this immersion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "שאלו את בן זומא טבילה זו למה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "Why must even a pure person immerse before entering the courtyard for the service, and how do ben Zoma and Rabbi Yehuda explain it?",
+     "claims": [
+      {
+       "claim": "even a pure person must immerse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "אפילו טהור"
+       }
+      },
+      {
+       "claim": "before entering the courtyard for the service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "אין אדם נכנס לעזרה לעבודה"
+       }
+      },
+      {
+       "claim": "ben Zoma explains",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "אמר להם ומה המשנה מקודש לקודש"
+       }
+      },
+      {
+       "claim": "Rabbi Yehuda explains",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "סרך טבילה היא זו כדי שיזכור טומאה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "Learners take Rabbi Yehuda to mean that the immersion reminds the priest that he is pure. He says the opposite: it is so that he remembers an old impurity he has (טומאה ישנה שבידו) and withdraws.",
+     "claims": [
+      {
+       "claim": "Rabbi Yehuda: so that he remembers an old impurity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "סרך טבילה היא זו כדי שיזכור טומאה"
+       }
+      },
+      {
+       "claim": "old impurity he has, and withdraws",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "ישנה שבידו ויפרוש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "Ben Zoma: sacred to sacred needs it, so ordinary to sacred surely does. Rabbi Yehuda: immerse, remember, withdraw.",
+     "claims": [
+      {
+       "claim": "sacred to sacred needs it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ומה המשנה מקודש לקודש"
+       }
+      },
+      {
+       "claim": "ordinary to sacred surely does",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "המשנה מחול לקודש"
+       }
+      },
+      {
+       "claim": "Rabbi Yehuda: remember",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "סרך טבילה היא זו כדי שיזכור טומאה"
+       }
+      },
+      {
+       "claim": "withdraw",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "ישנה שבידו ויפרוש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "Not resolved on this amud: the Gemara asks in what ben Zoma and Rabbi Yehuda disagree, and the amud ends with the question; the discussion continues on the next amud.",
+     "claims": [
+      {
+       "claim": "the Gemara asks in what they disagree",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "במאי קא מיפלגי"
+       }
+      },
+      {
+       "claim": "the amud ends with the question, catchword printed after it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "במאי קא מיפלגי"
+       }
+      },
+      {
+       "claim": "catchword of the next amud",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         54,
+         54
+        ],
+        "quote": "באחולי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "The immersion of one who is pure gets two reasons: ben Zoma's a fortiori from the immersion of one who moves from sacred to sacred, and Rabbi Yehuda's serekh tevila, which brings him to remember an old impurity and withdraw.",
+     "claims": [
+      {
+       "claim": "ben Zoma a fortiori from sacred to sacred",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ומה המשנה מקודש לקודש"
+       }
+      },
+      {
+       "claim": "Rabbi Yehuda serekh tevila",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "סרך טבילה היא זו כדי שיזכור טומאה"
+       }
+      },
+      {
+       "claim": "remember an old impurity and withdraw",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "ישנה שבידו ויפרוש"
+       }
+      },
+      {
+       "claim": "the immersion of one who is pure",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "אפילו טהור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "conceptual",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The text sets out two reasons for one immersion (a fortiori and serekh tevila), an idea and not a ruling, so conceptual fits."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "He says it is so that he will remember an old impurity that he has and withdraw (כדי שיזכור טומאה ישנה שבידו ויפרוש).",
+     "claims": [
+      {
+       "claim": "it is so that he will remember an old impurity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "כדי שיזכור טומאה"
+       }
+      },
+      {
+       "claim": "old impurity that he has and withdraw",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "ישנה שבידו ויפרוש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "Rabbi Yehuda says the immersion reminds the priest that he is pure.",
+     "claims": [
+      {
+       "claim": "Rabbi Yehuda gives a reason about remembering impurity, not purity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "כדי שיזכור טומאה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].correction",
+     "class": "SEMANTIC",
+     "value": "Ben Zoma gives an a fortiori argument: if moving from sacred to sacred requires immersion, moving from ordinary to sacred surely does. Rashi identifies the first case as the High Priest between his Yom Kippur services.",
+     "claims": [
+      {
+       "claim": "ben Zoma gives a fortiori",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ומה המשנה מקודש לקודש"
+       }
+      },
+      {
+       "claim": "moving from ordinary to sacred surely requires immersion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "אינו דין שטעון טבילה"
+       }
+      },
+      {
+       "claim": "Rashi: the first case is the High Priest between his services",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         46,
+         46
+        ],
+        "quote": "כהן גדול בחמש עבודות"
+       }
+      },
+      {
+       "claim": "between one service and the next",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         48,
+         48
+        ],
+        "quote": "בין עבודה לעבודה כדיליף"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].misconception",
+     "class": "SEMANTIC",
+     "value": "Ben Zoma derives the immersion from a verse about the High Priest.",
+     "claims": [
+      {
+       "claim": "ben Zoma argues from moving between places, with no verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ומה המשנה מקודש לקודש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[2].correction",
+     "class": "SEMANTIC",
+     "value": "The Mishnah excepts 'this one', which Rashi identifies as the first: it is not an obligation of Yom Kippur, since it occurs every day.",
+     "claims": [
+      {
+       "claim": "the Mishnah excepts this one",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "בית הפרוה חוץ מזו בלבד"
+       }
+      },
+      {
+       "claim": "Rashi: the first",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "הראשונה"
+       }
+      },
+      {
+       "claim": "not an obligation of Yom Kippur",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "שאינה באה חובה ליום הכפורים"
+       }
+      },
+      {
+       "claim": "since it occurs every day",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "דהא כל יומא נמי איתא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[2].misconception",
+     "class": "SEMANTIC",
+     "value": "All five immersions of the High Priest on that day are on the Beit HaParva.",
+     "claims": [
+      {
+       "claim": "all the immersions on the Beit HaParva is contradicted by except this one",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "בית הפרוה חוץ מזו בלבד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[0]",
+     "class": "SEMANTIC",
+     "value": "Karet: the penalty Rashi here names for one who enters the sacred places while impure.",
+     "claims": [
+      {
+       "claim": "Rashi names karet for one who enters impure",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         48,
+         48
+        ],
+        "quote": "ענוש כרת הנכנס בטומאה"
+       }
+      },
+      {
+       "claim": "karet places in the a fortiori",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "וממקום שענוש כרת למקום שענוש כרת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[1]",
+     "class": "SEMANTIC",
+     "value": "On Yom Kippur the High Priest performs the day's services; Rashi here: five services that go from outside to inside and from inside to outside.",
+     "claims": [
+      {
+       "claim": "Rashi: the High Priest in the five services of Yom Kippur",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         46,
+         46
+        ],
+        "quote": "כהן גדול בחמש עבודות"
+       }
+      },
+      {
+       "claim": "services that go from outside to inside and inside to outside",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         47,
+         47
+        ],
+        "quote": "המשתנות מחוץ לפנים ומפנים לחוץ"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "Moving from sacred to sacred, from a place punished by karet to another such place, which requires immersion (Rashi: the High Priest between his Yom Kippur services); and moving from ordinary to sacred, from a place not punished by karet to one that is, which surely does.",
+     "claims": [
+      {
+       "claim": "sacred to sacred, karet place to karet place, requires immersion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "וממקום שענוש כרת למקום שענוש כרת"
+       }
+      },
+      {
+       "claim": "Rashi: the High Priest between his services",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         46,
+         46
+        ],
+        "quote": "כהן גדול בחמש עבודות"
+       }
+      },
+      {
+       "claim": "ordinary to sacred",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "המשנה מחול לקודש"
+       }
+      },
+      {
+       "claim": "not karet to karet",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "שאין ענוש כרת למקום שענוש כרת"
+       }
+      },
+      {
+       "claim": "surely requires",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "אינו דין שטעון טבילה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "What two moves does ben Zoma compare in his a fortiori argument?",
+     "claims": [
+      {
+       "claim": "ben Zoma two moves",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ומה המשנה מקודש לקודש"
+       }
+      },
+      {
+       "claim": "ordinary to sacred",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "המשנה מחול לקודש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "It is a serekh tevila, so that he will remember an old impurity that he has and withdraw. Rashi: there is no Torah obligation here.",
+     "claims": [
+      {
+       "claim": "serekh tevila, remembers old impurity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "סרך טבילה היא זו כדי שיזכור טומאה"
+       }
+      },
+      {
+       "claim": "and withdraws",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "ישנה שבידו ויפרוש"
+       }
+      },
+      {
+       "claim": "Rashi: no Torah obligation here",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         50,
+         50
+        ],
+        "quote": "אין כאן חובה מן התורה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "According to Rabbi Yehuda, what is the immersion of one who is pure for?",
+     "claims": [
+      {
+       "claim": "Rabbi Yehuda on the immersion of one who is pure",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "סרך טבילה היא זו כדי שיזכור טומאה"
+       }
+      },
+      {
+       "claim": "pure",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "אפילו טהור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[2].answer",
+     "class": "SEMANTIC",
+     "value": "The first. Rashi: it is not an obligation of Yom Kippur, since it occurs every day; of the Yom Kippur immersions it is written 'in a sacred place'.",
+     "claims": [
+      {
+       "claim": "except this one, the first",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "בית הפרוה חוץ מזו בלבד"
+       }
+      },
+      {
+       "claim": "Rashi: the first",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "הראשונה"
+       }
+      },
+      {
+       "claim": "not an obligation of Yom Kippur since it occurs every day",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "שאינה באה חובה ליום הכפורים"
+       }
+      },
+      {
+       "claim": "every day",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "דהא כל יומא נמי איתא"
+       }
+      },
+      {
+       "claim": "written in a sacred place",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "במקום קדוש בעניינא דאחרי מות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[2].question",
+     "class": "SEMANTIC",
+     "value": "Which of the High Priest's immersions is not on the Beit HaParva, and why, according to Rashi?",
+     "claims": [
+      {
+       "claim": "not on the Beit HaParva",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "בית הפרוה חוץ מזו בלבד"
+       }
+      },
+      {
+       "claim": "according to Rashi",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "הראשונה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "Ben Zoma's a fortiori: sacred to sacred, karet place to karet place, requires immersion; so ordinary to sacred, non-karet place to karet place, surely does",
+     "claims": [
+      {
+       "claim": "sacred to sacred, karet to karet, requires immersion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "וממקום שענוש כרת למקום שענוש כרת"
+       }
+      },
+      {
+       "claim": "ordinary to sacred",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "המשנה מחול לקודש"
+       }
+      },
+      {
+       "claim": "non-karet to karet",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "שאין ענוש כרת למקום שענוש כרת"
+       }
+      },
+      {
+       "claim": "surely",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "אינו דין שטעון טבילה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "relationship",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The element links the two cases by a fortiori, a relationship between them, so relationship fits."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "Two reasons for the immersion of one who is pure: ben Zoma's a fortiori and Rabbi Yehuda's serekh tevila to recall an old impurity",
+     "claims": [
+      {
+       "claim": "ben Zoma a fortiori",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ומה המשנה מקודש לקודש"
+       }
+      },
+      {
+       "claim": "Rabbi Yehuda serekh tevila",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "סרך טבילה היא זו כדי שיזכור טומאה"
+       }
+      },
+      {
+       "claim": "old impurity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "ישנה שבידו ויפרוש"
+       }
+      },
+      {
+       "claim": "the immersion of one who is pure",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "אפילו טהור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The element sets ben Zoma against Rabbi Yehuda on the same immersion, so contrast fits."
+    },
+    {
+     "path": "visualizableElements[2].item",
+     "class": "SEMANTIC",
+     "value": "The High Priest on that day: five immersions and ten sanctifications on the Beit HaParva, except the first (Rashi); a linen sheet spread between him and the people",
+     "claims": [
+      {
+       "claim": "five immersions and ten sanctifications",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "חמש טבילות ועשרה קדושין"
+       }
+      },
+      {
+       "claim": "on the Beit HaParva except the first (Rashi)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "בית הפרוה חוץ מזו בלבד"
+       }
+      },
+      {
+       "claim": "Rashi: the first",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "הראשונה"
+       }
+      },
+      {
+       "claim": "linen sheet between him and the people",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "בוץ בינו לבין העם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[2].type",
+     "class": "METADATA",
+     "value": "place",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The element describes where the immersions and the sheet are, a setting, so place fits."
+    }
+   ]
+  }
+ ]
+}
