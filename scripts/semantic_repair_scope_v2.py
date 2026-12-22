@@ -650,6 +650,7 @@ def batch_errors(base: str, files: list[str], pages: list[Dict[str, Any]]) -> li
                 errors.append(f"{path}: assurance file of a page this batch does not name")
     for path, rows in known_findings_growth(base, files).items():
         errors.append(f"{path}: {len(rows)} known finding(s) added or changed; in a batch the list may only shrink")
+    _, details = mc.corpus_status(module)
     for page in pages:
         daf = page["daf"]
         on_page = {s.get("id") for s in mc.learning_doc(module, daf).get("sugyot") or []}
@@ -662,7 +663,7 @@ def batch_errors(base: str, files: list[str], pages: list[Dict[str, Any]]) -> li
             continue
         if rel not in files:
             errors.append(f"{daf}: the batch does not write this page's assurance record")
-        state, problems = mc.validate_record(module, json.loads(path.read_text(encoding="utf-8")))
+        state, problems = mc.validate_record(module, json.loads(path.read_text(encoding="utf-8")), details=details)
         if state != "MEASURED":
             errors.append(f"{daf}: assurance record is {state}, not MEASURED: {'; '.join(problems)[:600]}")
         if json.loads(path.read_text(encoding="utf-8")).get("daf") != daf:

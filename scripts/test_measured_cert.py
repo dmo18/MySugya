@@ -354,10 +354,10 @@ def test_stale_record_fails_validate() -> None:
         return
     victim = sorted(d.glob("*.json"))[0].stem
     orig, argv = mc.validate_record, _sys.argv
-    def fake(mod, rec, live=True):
+    def fake(mod, rec, live=True, details=None):
         if rec.get("daf") == victim:
             return "STALE", ["layers changed since measurement: rashiEn"]
-        return orig(mod, rec, live)
+        return orig(mod, rec, live, details)
     try:
         mc.validate_record = fake
         _sys.argv = ["measured_cert.py", "validate", "--module", module]
