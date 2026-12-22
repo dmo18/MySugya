@@ -1,0 +1,729 @@
+{
+ "reviewId": "mc1-23a-d2",
+ "daf": "23a",
+ "pageReading": "Lines 1-17: 'whoever does not avenge and bear a grudge like a snake is not a talmid chacham' (continues from 22b); Lo tikom objection answered: monetary; baraita defines revenge (sickle/ax) and grudge (ax/robe); objection from baraita of the insulted; answer: he keeps it in his heart; Rava on forgoing; answer: when appeased. 17-35: mishna 'one or two' fingers; Rav Chisda: healthy one, sick two; baraita; individuals two counted as one; baraita no third finger or thumb because of cheaters, thumb lashes by the pakia officer; answer counted as one; what is pakia: Rav madra, Rav Pappa whip of Arabs; Abaye first thought wicks, now lashes. 36-52: Tosefta incident of stabbing, R. Tzadok on the steps, eglah arufa, weeping, father, purity of vessels vs bloodshed, Manasseh; Gemara: which incident first (broken leg vs bloodshed), resolved bloodshed first; R. Tzadok again, does Jerusalem bring eglah arufa, ten things said of Jerusalem, cut off; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker/content",
+   "quote": "R. Yochanan and R. Elazar both say: one who does not take vengeance is hated before Heaven",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "אינו תלמיד חכם"
+   },
+   "problem": "The page says one who does not avenge and bear a grudge like a snake is not a Torah scholar; no R. Elazar, no 'hated before Heaven', no God forgiving Israel appears on lines 1-17.",
+   "fix": "Rewrite from lines 1-17: the statement, the Lo tikom objection, the baraita on revenge vs grudge."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "A Torah scholar who does not avenge insults is hated before Heaven, as the Mishnah proves",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "אינו תלמיד חכם"
+   },
+   "problem": "Hebrew says such a person is not a talmid chacham; there is no Mishnah proof and the statement continues from 22b, not R. Yochanan on this page.",
+   "fix": "State the line 1 statement as the opening, then the objection from Lo tikom."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 invented proof",
+   "quote": "God forgave Israel's sins but still required punishment for Midian and others who dishonored Israel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "ואוהביו כצאת השמש בגבורתו"
+   },
+   "problem": "Lines 11-14 are the baraita about those insulted who do not insult, with Judges 5:31; Midian and God's forgiveness appear nowhere.",
+   "fix": "Step on l11: the Gemara asks whether personal anguish is not covered, citing the baraita of the insulted."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond page",
+   "quote": "transitions to the lottery procedure",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     17
+    ],
+    "quote": "דמפייסו ליה ומפייס"
+   },
+   "problem": "Step l15 is the answer that he keeps it in his heart plus Rava's forgoing and the appeasement qualification, not a transition to the lottery.",
+   "fix": "Describe the actual l15 move."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 false claim",
+   "quote": "But if someone demeans the Torah through insulting a scholar, the scholar cannot waive that insult",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     10
+    ],
+    "quote": "זו היא נטירה"
+   },
+   "problem": "Lines 7-10 define bearing a grudge (lend me your robe, here it is, I am not like you). A personal-vs-Torah honor distinction is not stated.",
+   "fix": "Describe the grudge example."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 false claim",
+   "quote": "An insult to Torah delivered through a scholar is not his to forgive, since the honor at stake is the Torah's, not his own.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     17
+    ],
+    "quote": "דנקיט ליה בליביה"
+   },
+   "problem": "The page resolves differently: he may keep it in his heart, and forgoing applies when the other seeks appeasement. No Torah-honor holder rule.",
+   "fix": "Rewrite per lines 15-17."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "A talmid chacham must respond (like a snake: quietly but eventually) to public demeaning of Torah.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "אינו תלמיד חכם"
+   },
+   "problem": "A ruling the page does not state; the Gemara leaves the tension resolved by qualification.",
+   "fix": "Leave empty or cite line 1 as the statement."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 two parts contradict",
+   "quote": "three different holders of the right to forgive",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "אינו תלמיד חכם"
+   },
+   "problem": "Says three holders then lists two; and the claim itself is not on the page.",
+   "fix": "Remove."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 false claim",
+   "quote": "The Gemara proves from God's own conduct that forgiveness and required response are not contradictory",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "לא תקום ולא תטור"
+   },
+   "problem": "Gemara's actual response to Lo tikom is that it refers to monetary matters, per a baraita; there is no proof from God's conduct.",
+   "fix": "Rewrite from lines 2-4."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1 false claim",
+   "quote": "gathering in the Chamber of Hewn Stone, a supervisor loosens his garment (to prevent cheating)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "אמר רב חסדא"
+   },
+   "problem": "Lines 17-35 discuss one or two fingers, a healthy vs sick person, thumb and third finger, and the pakia; no gathering or garment loosening on this page.",
+   "fix": "Rewrite the summary from the page."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 false claim",
+   "quote": "The officer in charge of the lottery loosens his garment so no one can tell if he is hiding something",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     21
+    ],
+    "quote": "כאן בבריא כאן בחולה"
+   },
+   "problem": "Topic 2 lines 17-35 concern the fingers extended (Rav Chisda: healthy one, sick two), the third finger and thumb, and the pakia; none of the described procedure is there.",
+   "fix": "Rewrite from lines 17-35."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 false claim",
+   "quote": "The supervisor in charge of the lottery loosened his garment before conducting the count",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "בבריא כאן בחולה"
+   },
+   "problem": "l19 is Rav Chisda's answer: here healthy, there sick, with a baraita.",
+   "fix": "Describe Rav Chisda's resolution."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "each priest extended one or three fingers as they wished",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "אחת או שתים"
+   },
+   "problem": "The Hebrew says one or two fingers; third finger is a different matter (barred).",
+   "fix": "one or two fingers; the third finger and thumb are not extended."
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 false claim",
+   "quote": "The starting point for counting was determined by a priest extending his robe",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     26
+    ],
+    "quote": "אין מוציאין לא שליש"
+   },
+   "problem": "l24 is the baraita: no third finger or thumb, because of cheaters; lashes by the pakia officer.",
+   "fix": "Describe the baraita."
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 false claim",
+   "quote": "Counting communal people (individuals) was problematic (census taboo); counting fingers was the workaround.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "מאי פקיע אמר רב מדרא"
+   },
+   "problem": "l29 asks what a pakia is: Rav says madra, Rav Pappa says a split whip of the Arabs. No census taboo.",
+   "fix": "Describe the pakia question."
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond page",
+   "quote": "The lottery was a controlled, transparent, anti-cheat procedure that replaced the dangerous racing system.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     32
+    ],
+    "quote": "אמר אביי מריש הוה אמינא"
+   },
+   "problem": "l30 is Abaye's revised understanding of the pakia (wicks to lashes).",
+   "fix": "Describe Abaye."
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 false claim",
+   "quote": "directly counting the Jewish people was itself prohibited",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "מאי מונין לו נמי אחת"
+   },
+   "problem": "The page never gives the census reason; fingers counted as one is the point; finalRuling about Chamber of Hewn Stone is not on page.",
+   "fix": "Rewrite from page."
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[1].correction",
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 false claim",
+   "quote": "It was a deliberate workaround for the prohibition on counting the Jewish people directly.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "מוציאין אחת או שתים"
+   },
+   "problem": "Not on this page.",
+   "fix": "Remove."
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "glossary[1].en",
+    "sugyot[1].glossary[0].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond page",
+   "quote": "Chamber of Hewn Stone; where the morning lottery was conducted.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "ומה הן מוציאין"
+   },
+   "problem": "Chamber of Hewn Stone is not named on lines 1-52.",
+   "fix": "Replace with a term on the page, such as pakia."
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "As the wounded priest lay there, the court was uncertain whether to reassign the service",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "עמד רבי צדוק על מעלות האולם"
+   },
+   "problem": "l39 is R. Tzadok's speech on the steps and the people weeping; no court dilemma.",
+   "fix": "Rewrite with R. Tzadok."
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 false claim",
+   "quote": "One was within four amot of the top when the other pushed him and stabbed him with a knife",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     39
+    ],
+    "quote": "נטל סכין ותקע לו בלבו"
+   },
+   "problem": "The Hebrew says one reached the four cubits of his fellow and stabbed him in the heart; not four amot from the top, no push.",
+   "fix": "One entered the four cubits of his friend and the other stabbed him in the heart."
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 false claim",
+   "quote": "The crowd, hearing the father's halakhic announcement, realized that the priest was indeed still alive.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     44
+    ],
+    "quote": "ללמדך שקשה עליהם"
+   },
+   "problem": "The Tosefta says the incident teaches that purity of vessels was harsher than bloodshed; the crowd was already weeping and the father found him convulsing.",
+   "fix": "Describe the lesson on line 43-44 and Manasseh."
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 false claim",
+   "quote": "They instituted the lottery to prevent future competition and violence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     47
+    ],
+    "quote": "הי מעשה קדים"
+   },
+   "problem": "l47 is the Gemara resolving which incident came first: bloodshed first, they thought it a random event, only after the leg broke did they institute the lottery.",
+   "fix": "Describe l45-l47 sequence."
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 false claim",
+   "quote": "The lottery replaced all racing permanently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49,
+     51
+    ],
+    "quote": "וירושלים בת אתויי עגלה ערופה"
+   },
+   "problem": "l49 is R. Tzadok again and the Gemara asking whether Jerusalem brings an eglah arufa, cut off at the foot.",
+   "fix": "Describe the Jerusalem question, noting the sentence is cut off."
+  },
+  {
+   "id": "F25",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 false claim",
+   "quote": "While the court was examining the question of who should perform the service, the fallen priest's father came forward",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "ועדיין בני מפרפר"
+   },
+   "problem": "No court examining service; the broken-leg priest is the mishna incident, not the stabbed one; the Sages concluding 'accepted practice in later generations' is not on page.",
+   "fix": "Rewrite from lines 36-52."
+  },
+  {
+   "id": "F26",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 false claim",
+   "quote": "The crowd learned the priest was alive only indirectly, through his father's legal statement about the knife.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "ועדיין בני מפרפר"
+   },
+   "problem": "The father said it to atone/comfort and the Tosefta teaches purity of vessels weighs more than bloodshed; no inference by the crowd.",
+   "fix": "Rewrite."
+  },
+  {
+   "id": "F27",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicts Gemara",
+   "quote": "It is the same incident. 22a summarizes it briefly",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "הי מעשה קדים"
+   },
+   "problem": "The Gemara asks which incident came first, treating the broken-leg and stabbing as two separate incidents.",
+   "fix": "They are two incidents; the Gemara orders them."
+  },
+  {
+   "id": "F28",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "P3 S1",
+   "quote": "The stabbing incident led directly to the institution of the lottery system for all Temple service assignments.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     49
+    ],
+    "quote": "דשפיכות דמים קדים"
+   },
+   "problem": "The Gemara concludes bloodshed came first but the lottery came after the broken leg incident; finalRuling not stated as such.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F29",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learnerQuestion",
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "P16",
+   "quote": "This same incident was already mentioned back on 22a.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "שהיו שניהן שוין"
+   },
+   "problem": "States content from another amud (22a), not on this page.",
+   "fix": "Remove."
+  },
+  {
+   "id": "F30",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 false claim",
+   "quote": "his son is lying stabbed on the altar ramp, and his public statement is about knife impurity. Yet this apparent detachment is exactly what informed the crowd that the priest had survived",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "ולא נטמאה סכין"
+   },
+   "problem": "Page says the father found him convulsing and said it as a lesson on vessel purity; no crowd learning.",
+   "fix": "Rewrite."
+  },
+  {
+   "id": "F31",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "did they serve - regarding the running in the case of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "שהדבר שמור בלבו"
+   },
+   "problem": "English belongs to Rashi 42 (מאי עבידתייהו גבי מרוצת שפיכות דמים); Rashi 2 says the matter is kept in his heart.",
+   "fix": "Lend me ... this is bearing a grudge - the matter remains stored in his heart."
+  },
+  {
+   "id": "F32",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "lend it to me - this is bearing a grudge - for the matter remains stored in his heart and he has not put it out of his mind.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "גבי מרוצת שפיכות"
+   },
+   "problem": "English belongs to Rashi 2; Rashi 42 is about the running and bloodshed.",
+   "fix": "what were they doing, regarding the running in the case of bloodshed."
+  },
+  {
+   "id": "F33",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "shall it be taken - from those who dwell in the city, or from",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "אצבעותיו וכשמוציא אחת"
+   },
+   "problem": "English belongs to Rashi 38; Rashi 5 is about the sick priest's fingers.",
+   "fix": "his fingers, and when he puts out one, the other comes out with it."
+  },
+  {
+   "id": "F34",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "his fingers, and when he puts out one, it comes out",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "תלקח מן היושבים בעיר"
+   },
+   "problem": "English belongs to Rashi 5; Rashi 38 is about the heifer taken from city residents.",
+   "fix": "shall it be taken from those who sit in the city or from."
+  },
+  {
+   "id": "F35",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "they would pull out threads' - a term for tearing. As we learned -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "שוט לסוסים"
+   },
+   "problem": "English belongs to Rashi 28; Rashi 22 is the whip for horses, for this reason it is called.",
+   "fix": "a whip for horses. Whose head is split - for that reason."
+  },
+  {
+   "id": "F36",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "into a whip for horses. Whose head is split - for that",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "מפקיעין לשון קריעה"
+   },
+   "problem": "English belongs to Rashi 22; Rashi 28 says mafkiin is a term for tearing, as we learned.",
+   "fix": "they would pull out threads - a term for tearing. As we learned -"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 45,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "requiresUnderstanding and relatedSugyot ids, not resolvable from the packet",
+  "what 22a/22b contain beyond the context lines"
+ ]
+}

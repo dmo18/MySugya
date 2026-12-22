@@ -1,0 +1,119 @@
+{
+  "reviewId": "mc1-23a-c1",
+  "daf": "23a",
+  "pageReading": "L1: end of the statement begun at the foot of 22b (R. Yochanan in the name of R. Shimon ben Yehotzadak): a Torah scholar who does not avenge and bear a grudge like a snake is not a Torah scholar. L2: objection from the verse (והכתיב) 'lo tikom ve-lo titor'; answer: that verse is about money, proven by a baraita (L3-10) with two lending cases: revenge (sickle refused, then axe refused 'as you did not lend me', L4-7) and grudge (axe refused, then robe lent with 'I am not like you', L7-10). L11-14: objection: is personal anguish excluded? baraita on those insulted who do not insult, applying 've-ohavav ke-tzet ha-shemesh'. L15: answer: he keeps it in his heart. L15-17: objection from Rava (whoever forgoes his reckonings is forgiven all his sins); answer: when they appease him he is appeased. L17-18: Mishnah quote 'one or two'; Gemara asks why one is needed. L19-20: Rav Chisda: healthy vs sick. L20-25: supporting baraita: one for healthy, even two for sick; solitary ones put out two and are counted as one. L24-28: objection from a baraita: neither the third finger nor the thumb because of cheaters; third counted, thumb not, and he is lashed by the officer of the pakia. L28: answer: counted also as one. L29-30: pakia = madra (Rav); madra = Arab whip split at its head (Rav Pappa). L30-36: Abaye: at first he took ben Beivai's pakia as wicks (Mishnah: from worn priestly trousers and belts they tore wicks and lit), then from the baraita as lashes (nagda). L36-37: Mishnah quote of the incident on the ramp. L37-44: baraita: two priests running, one got into his fellow's four cubits, the other stabbed him; R. Tzadok on the steps of the Ulam: on whom to bring the egla arufa, city or courtyards; all wept; the father: he is your atonement, my son still convulses and the knife is not impure; lesson: purity of vessels weighed more than bloodshed; verse of Manasseh (L44-45). L45-49: which incident first? if bloodshed, why a lottery only for a broken leg; so broken leg first; but then why four cubits after the lottery; so bloodshed first, thought a chance event, then when they saw danger came even by itself the Sages instituted the lottery. L49-51: R. Tzadok's question requoted; is Jerusalem subject to egla arufa? baraita of ten things said of Jerusalem, 'and this is one of them', cut off; L52 catchword אינה.",
+  "findings": [
+    {
+      "id": "F1",
+      "layer": "writeup",
+      "paths": ["sugyot[0].argumentFlow[1].label"],
+      "severity": "S2",
+      "rule": "S2 wrong layer credited",
+      "quote": "Objection from the Mishnah",
+      "hebrew": {"src": "g", "lines": [2], "quote": "והכתיב לא תקום ולא תטור"},
+      "problem": "The objection is from a Torah verse (והכתיב, Leviticus), not from a Mishnah.",
+      "fix": "Objection from the verse"
+    },
+    {
+      "id": "F2",
+      "layer": "writeup",
+      "paths": ["sugyot[0].learning.coreMove"],
+      "severity": "S1",
+      "rule": "S1 wrong number",
+      "quote": "three examples",
+      "hebrew": {"src": "g", "lines": [3, 4], "quote": "איזו היא נקימה ואיזו היא נטירה"},
+      "problem": "The baraita has two examples (revenge and bearing a grudge), as the parenthesis itself lists and as the ahaMoment says ('Both examples').",
+      "fix": "whose two examples (sickle and axe, axe and robe)"
+    },
+    {
+      "id": "F3",
+      "layer": "writeup",
+      "paths": ["sugyot[1].display.whats", "sugyot[1].learning.coreMove", "sugyot[1].argumentFlow[1].label", "sugyot[1].argumentFlow[1].text", "sugyot[1].argumentFlow[6].label", "sugyot[1].argumentFlow[6].text", "sugyot[1].misconceptions[1].misconception", "sugyot[1].misconceptions[1].correction", "sugyot[1].quizSeeds[0].question", "sugyot[1].glossary[0].en"],
+      "severity": "S1",
+      "rule": "S1 wrong speaker (two sages exchanged)",
+      "quote": "Abaye: healthy and sick",
+      "hebrew": {"src": "g", "lines": [19, 20], "quote": "אמר רב חסדא לא קשיא כאן בבריא כאן בחולה"},
+      "problem": "Throughout topic 2 the two sages are exchanged: Rav Chisda (line 19) gives the healthy/sick answer, and Abaye (lines 30 to 31, אמר אביי מריש הוה אמינא) tells of first reading pakia as wicks. The write-up gives the first to Abaye and the second to Rav Chisda, contradicting the summary and the shown English.",
+      "fix": "Rav Chisda: healthy and sick; Abaye: from wicks to lashes (and likewise in every listed field)"
+    },
+    {
+      "id": "F4",
+      "layer": "writeup",
+      "paths": ["sugyot[1].learning.takeaway.text"],
+      "severity": "S2",
+      "rule": "S2 beyond the page (added general rule)",
+      "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+      "hebrew": {"src": "g", "lines": [25, 26], "quote": "אין מוציאין לא שליש ולא גודל מפני הרמאים"},
+      "problem": "Nothing on the page derives a general rule about doubts; the baraitot only regulate which fingers are put out and how they are counted.",
+      "fix": "Delete the last sentence."
+    },
+    {
+      "id": "F5",
+      "layer": "writeup",
+      "paths": ["sugyot[2].argumentFlow[2].text"],
+      "severity": "S1",
+      "rule": "S1 reversed term (pure/impure)",
+      "quote": "the knife has not become pure",
+      "hebrew": {"src": "g", "lines": [43], "quote": "ולא נטמאה סכין"},
+      "problem": "The father says the knife has not become impure (לא נטמאה), not 'pure'.",
+      "fix": "the knife has not become impure"
+    },
+    {
+      "id": "F6",
+      "layer": "writeup",
+      "paths": ["sugyot[2].learning.ahaMoment"],
+      "severity": "S2",
+      "rule": "S2 beyond the page (later authority added)",
+      "quote": "The Rambam rules in accordance with this view.",
+      "hebrew": {"src": "g", "lines": [43, 44], "quote": "ללמדך שקשה עליהם טהרת כלים יותר משפיכות דמים"},
+      "problem": "No ruling of the Rambam is on the page; the line is a rebuke in a narrative, not a view one rules by.",
+      "fix": "Delete the sentence."
+    },
+    {
+      "id": "F7",
+      "layer": "writeup",
+      "paths": ["sugyot[2].finalRuling"],
+      "severity": "S2",
+      "rule": "P3 bottom line filled for narrative/analytical topic",
+      "quote": "The halacha follows this conclusion:",
+      "hebrew": {"src": "g", "lines": [48, 49], "quote": "לעולם דשפיכות דמים קדים"},
+      "problem": "The topic is narrative and a historical ordering of incidents; no ruling is stated, and its resolution says the last question is cut off. finalRuling must be empty.",
+      "fix": "Leave finalRuling empty."
+    },
+    {
+      "id": "F8",
+      "layer": "rashiEn",
+      "paths": ["rashi[4].en", "rashi[31].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English exchanged between lines (P7)",
+      "quote": "to make wicks for the Rejoicing of the Water-Drawing",
+      "hebrew": {"src": "r", "lines": [4, 31], "quote": "דמפייסו ליה לבקש מחילה"},
+      "problem": "Rashi 4 (ישתוק: דמפייסו ליה. לבקש מחילה: חולה. אינו יכול לכבש) carries the English of Rashi 31 (לעשות פתילות לשמחת בית השואבה), and Rashi 31 carries Rashi 4's English.",
+      "fix": "rashi[4].en: 'he should keep silent. That they appease him - to seek forgiveness. Sick - he cannot suppress'; rashi[31].en: 'to make wicks for the Rejoicing of the Water-Drawing'"
+    },
+    {
+      "id": "F9",
+      "layer": "rashiEn",
+      "paths": ["rashi[11].en", "rashi[29].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English exchanged between lines (P7)",
+      "quote": "in tractate Shekalim (chapter 5, mishnah 1).",
+      "hebrew": {"src": "r", "lines": [11, 29], "quote": "ולא גודל דאין מוציאין שתים"},
+      "problem": "Rashi 11 (ולא גודל דאין מוציאין שתים: ואם) shows the English of Rashi 29 (במסכת שקלים), and Rashi 29 shows Rashi 11's English.",
+      "fix": "rashi[11].en: 'nor the thumb, for they may not put out two. And if'; rashi[29].en: 'in tractate Shekalim (chapter 5, mishnah 1).'"
+    },
+    {
+      "id": "F10",
+      "layer": "rashiEn",
+      "paths": ["rashi[28].en", "rashi[33].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English exchanged between lines (P7)",
+      "quote": "the steps of the portico - on the Temple Mount, Herod built many",
+      "hebrew": {"src": "r", "lines": [28, 33], "quote": "מפקיעין לשון קריעה"},
+      "problem": "Rashi 28 (מפקיעין לשון קריעה: דתנן) shows the English of Rashi 33 (מעלות האולם. בהר הבית אולמות), and Rashi 33 shows Rashi 28's English.",
+      "fix": "rashi[28].en: \"they would tear' - a term for tearing. As we learned -\"; rashi[33].en: 'the steps of the portico - on the Temple Mount, Herod built many'"
+    }
+  ],
+  "counts": {"writeupFieldsChecked": 120, "rashiLinesChecked": 45, "segmentsChecked": 16},
+  "notChecked": ["Rashi's references to Shekalim 5:1, Bava Kamma 82b and the Book of Yosef ben Gurion were not looked up; nothing outside the packet was opened.", "related-topic ids (requiresUnderstanding, relatedSugyot) were checked only for plausibility, since those topics are not in the packet."]
+}

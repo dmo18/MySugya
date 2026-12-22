@@ -1,0 +1,120 @@
+{
+ "reviewId": "mc1-23a-c2",
+ "daf": "23a",
+ "pageReading": "Lines 1-17: end of R. Yochanan's statement (begun 22b) that a scholar who does not avenge and bear a grudge like a snake is no scholar; objection from Lev 19:18; answer: money, with the baraita on revenge (sickle, axe) and grudge (axe, robe) lines 2-10; objection from the baraita on the insulted (11-14); answer: he keeps it in his heart (15); Rava on forgoing reckonings, answer: when they appease him he is appeased (15-17). Lines 17-36: Mishnah 'one or two' fingers, Rav Chisda healthy/sick, baraita incl. solitary sick priests counted as one (19-24), baraita on third finger and thumb with lashes from the officer of the pakia (24-28), answer 'counted' means as one (28), Rav: pakia is madra, Rav Pappa: Arab whip split at its end (29-30), Abaye: first thought wicks, then lashes (30-36). Lines 36-51: baraita of two priests on the ramp, stabbing, R. Tzadok's question, weeping, father and the knife, Manasseh (36-45); which incident came first (45-49); R. Tzadok again, does Jerusalem bring an egla arufa, baraita of ten things, cut off at the foot (49-51).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": ["sugyot[1].display.whats", "sugyot[1].learning.coreMove", "sugyot[1].argumentFlow[5].text", "sugyot[1].argumentFlow[6].label", "sugyot[1].argumentFlow[6].text", "sugyot[1].misconceptions[1].misconception", "sugyot[1].visualizableElements[1].item", "sugyot[1].glossary[0].en"],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; sages exchanged through the topic",
+   "quote": "Rav Pappa",
+   "hebrew": {"src": "g", "lines": [29, 30], "quote": "אמר רב פפא מטרקא דטייעי"},
+   "problem": "Rav Pappa and Abaye are exchanged: the Hebrew has Rav Pappa define the madra as an Arab whip and Abaye say he first took the pakia for wicks. The topic gives the whip to Abaye and the wicks story to Rav Pappa (whats, coreMove, steps 5 and 6, misconception, visual element, glossary).",
+   "fix": "Rav Pappa: an Arab whip whose head is split; Abaye: at first wicks, then lashes."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": ["sugyot[0].learning.coreTension"],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "what Leviticus permits",
+   "hebrew": {"src": "g", "lines": [2], "quote": "לא תקום ולא תטור"},
+   "problem": "The verse 'You shall not take vengeance nor bear a grudge' forbids what the line-1 statement demands; it does not permit it.",
+   "fix": "seems to require what Leviticus forbids"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": ["sugyot[0].finalRuling"],
+   "severity": "S2",
+   "rule": "P3 bottom line filled in on a topic with no stated ruling",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {"src": "g", "lines": [17], "quote": "דמפייסו ליה ומפייס"},
+   "problem": "No line of the topic states a halachic ruling; the topic is an analytical resolution. A ruling is claimed for the page.",
+   "fix": "Empty finalRuling."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": ["sugyot[1].learning.takeaway.text"],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice added)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {"src": "g", "lines": [25, 26], "quote": "אין מוציאין לא שליש"},
+   "problem": "Nothing on the page says the baraitot became accepted practice later.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": ["sugyot[1].learning.ahaMoment"],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states why the third finger is counted though the thumb is not",
+   "hebrew": {"src": "r", "lines": [13], "quote": "שאינו משני בני אדם"},
+   "problem": "The reason (the fingers cannot be spread apart, so it is plainly one person) is Rashi's (entries 12 to 14), not stated by the Gemara.",
+   "fix": "Rashi explains why the third finger is counted though the thumb is not."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": ["sugyot[2].display.whats"],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later authority added)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {"src": "g", "lines": [51], "quote": "וזו אחת מהן"},
+   "problem": "The topic ends with a baraita cut off at the foot of the amud; no ruling or Rambam appears on the page.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": ["rashi[11].en", "rashi[20].en"],
+   "severity": "S1",
+   "rule": "P7 Rashi English exchanged between lines",
+   "quote": "mind that 'they count for him' means as two. The whip",
+   "hebrew": {"src": "r", "lines": [11], "quote": "ולא גודל דאין מוציאין שתים"},
+   "problem": "English of entries 11 and 20 is exchanged: entry 11 (thumb, they do not put out two) shows 'had in mind ... as two. The whip'; entry 20 (דעתיה מונין לו שנים: מטרקא) shows 'nor the thumb, for they may not put out two'.",
+   "fix": "Swap the two English lines."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": ["rashi[15].en", "rashi[28].en"],
+   "severity": "S1",
+   "rule": "P7 Rashi English exchanged between lines",
+   "quote": "they would tear' - a term for tearing. As we learned -",
+   "hebrew": {"src": "r", "lines": [15], "quote": "אין מונין לו כלל"},
+   "problem": "Entry 15 (if he put out a thumb they do not count him at all) shows the English of 'mafkiin, a term for tearing, as we learned', and entry 28 shows the thumb English. They are exchanged.",
+   "fix": "Swap the two English lines."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": ["rashi[30].en", "rashi[36].en"],
+   "severity": "S1",
+   "rule": "P7 Rashi English exchanged between lines",
+   "quote": "of the portico on the Temple Mount, porticoes' is what we read",
+   "hebrew": {"src": "r", "lines": [30], "quote": "ביבאי שם האיש"},
+   "problem": "Entry 30 (Beivai, the man's name; they would tear) shows the English of the portico gloss, and entry 36 (האולם בהר הבית אולמות גרסינן) shows 'Beivai - the man's name. They would tear'. Exchanged.",
+   "fix": "Swap the two English lines."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": ["sugyot[0].learning.coreMove"],
+   "severity": "S2",
+   "doubt": true,
+   "rule": "S1 wrong number, lowered for doubt",
+   "quote": "whose three examples (sickle and axe, axe and robe)",
+   "hebrew": {"src": "g", "lines": [4, 5], "quote": "השאילני מגלך"},
+   "problem": "The baraita has two examples (revenge, grudge), as the parenthesis itself shows, not three.",
+   "fix": "whose two examples (sickle and axe, axe and robe)"
+  }
+ ],
+ "counts": {"writeupFieldsChecked": 95, "rashiLinesChecked": 45, "segmentsChecked": 16},
+ "notChecked": ["relatedSugyot and requiresUnderstanding ids (other pages not in packet)", "source link on step l17 of topic 0 names segment l15 for line 17 (P2, S3, not filed by path)"]
+}

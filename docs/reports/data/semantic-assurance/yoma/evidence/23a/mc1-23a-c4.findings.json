@@ -1,0 +1,353 @@
+{
+ "reviewId": "mc1-23a-c4",
+ "daf": "23a",
+ "pageReading": "Lines 1-17: end of the snake statement begun on 22b (line 1); objection from Leviticus 19:18 answered as money matters, with a baraita on revenge and grudge (2-10); baraita of the insulted who do not answer (11-14); he keeps it in his heart; Rava on forgoing reckonings, answered as when they appease him (15-17). Lines 17-36: Mishnah's one or two fingers; Rav Chisda: healthy and sick, with a baraita, solitary ones counted as one (19-24); baraita forbidding third finger and thumb, third counted (as one), thumb not and lashed (24-28); pakia is Rav's madra, Rav Pappa's split Arab whip (29-30); Abaye first thought wicks, then lashes (30-36). Lines 36-51: Mishnah's two equal priests, baraita of the stabbing (36-39); R. Tzadok on the egla arufa and the weeping (39-42); the father, the knife, Manasseh (42-45); which came first: bloodshed, first thought a chance event, then lottery after the broken leg (45-49); R. Tzadok's question again and whether Jerusalem brings the heifer; baraita of ten things, cut off (49-51); catchword 52.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "as a Mishnah teaches",
+   "problem": "The source on revenge and grudge is a baraita (דתניא), not a Mishnah.",
+   "fix": "as a baraita teaches",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "דתניא איזו היא נקימה"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction",
+   "quote": "If the Torah permits taking vengeance and bearing a grudge",
+   "problem": "The verse forbids vengeance and grudges; the hint says it permits them.",
+   "fix": "If the Torah forbids taking vengeance and bearing a grudge",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "לא תקום ולא תטור"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line derived by the write-up",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The lines state no halachic ruling; the field turns the Gemara's analysis into halacha.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "דמפייסו ליה ומפייס"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].argumentFlow[1].label",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye",
+   "problem": "The healthy/sick answer is Rav Chisda's, not Abaye's; the same field gives the wicks report to Rav Chisda, but it is Abaye's.",
+   "fix": "Rav Chisda answers ... Abaye says he first took",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "אמר רב חסדא לא"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].argumentFlow[6].label",
+    "sugyot[1].argumentFlow[6].text",
+    "sugyot[1].misconceptions[1].misconception",
+    "sugyot[1].misconceptions[1].correction",
+    "sugyot[1].glossary[0].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Chisda",
+   "problem": "The first-I-thought-wicks, then lashes report is Abaye's (אמר אביי), not Rav Chisda's.",
+   "fix": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "אביי מריש הוה אמינא"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added statement about later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "problem": "Nothing on the page says anything about later practice.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "מאי מונין לו נמי אחת"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (permits for forbids)",
+   "quote": "The baraita permits the thumb and the third finger",
+   "problem": "The baraita forbids putting out the third finger or the thumb.",
+   "fix": "The baraita forbids the thumb and the third finger because of cheaters.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "אין מוציאין לא שליש ולא"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three priests",
+   "problem": "Both the Mishnah and the baraita speak of two priests.",
+   "fix": "two priests",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38
+    ],
+    "quote": "שניהן שוין ורצין ועולין"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "problem": "There are two incidents (the stabbing and the broken leg), not three.",
+   "fix": "two incidents / told two ways",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "אנשברה רגלו תקינו אלא דנשברה רגלו קדים"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of a different line",
+   "quote": "he put out the third, they count for him",
+   "problem": "This line is about not lending and bearing a grudge; the English is entry 19's.",
+   "fix": "lent to me - this is bearing a grudge - for the matter is kept in his heart and he has not put it out of his mind.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "זו היא נטירה"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of a different line",
+   "quote": "this is bearing a grudge",
+   "problem": "This line is about the third finger being counted; the English is entry 2's.",
+   "fix": "he put out the third, they count for him - [the questioner] had it in",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "הוציא שלישי מונין לו"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of a different line",
+   "quote": "of the Arabs - straps of the Ishmaelites, made",
+   "problem": "The line says if he put out the third it is counted, since he is no cheat; the English is entry 21's.",
+   "fix": "he put out the third, they count for him - for he is not a cheat,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "הוציא שליש מונין לו"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of a different line",
+   "quote": "he put out the third, they count for him",
+   "problem": "The line explains the Arabs' whip; the English is entry 12's.",
+   "fix": "of the Arabs - straps of the Ishmaelites, made",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "רצועות ישמעאלים העשויה"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of a different line",
+   "quote": "during the festival. Nagda - lashing-straps.",
+   "problem": "The line says 'like other lashing straps, but is split'; the English is entry 32's.",
+   "fix": "like other lashing-straps, but is split at",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "כשאר רצועות מלקות"
+   }
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of a different line",
+   "quote": "like other lashing-straps, but is split at",
+   "problem": "The line says 'at the festival. Nagda: lashing straps. On'; the English is entry 24's.",
+   "fix": "during the festival. Nagda - lashing-straps. On",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "נגדא. רצועות מלקות"
+   }
+  },
+  {
+   "id": "F16",
+   "layer": "rashiLink",
+   "paths": [
+    "rashi[1].links"
+   ],
+   "severity": "S3",
+   "rule": "Link coverage: line also opens a comment on the next segment",
+   "quote": "yoma-023a-l01",
+   "problem": "Entry 1 ends with the opening words of the comment on the grudge case (איני כמותך שלא, segment l07) but is linked only to l01.",
+   "fix": "Add yoma-023a-l07 to the links.",
+   "doubt": true
+  },
+  {
+   "id": "F17",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-023a-l39].en",
+    "segments[yoma-023a-l49].en"
+   ],
+   "severity": "S3",
+   "rule": "Added gloss against Rashi",
+   "quote": "of the Sanctuary",
+   "problem": "Rashi explains these steps as belonging to porticoes on the Temple Mount, not the Sanctuary's Entrance Hall; the gloss is not in the Hebrew.",
+   "fix": "stood up on the steps of the Ulam (drop 'of the Sanctuary')",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "בהר הבית אולמות הרבה בנה שם"
+   },
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 45,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Ids in requiresUnderstanding and relatedSugyot (other amudim not in the packet)",
+  "The external book and tractate references cited by Rashi beyond what the page shows"
+ ]
+}
