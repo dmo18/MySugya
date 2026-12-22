@@ -1,0 +1,704 @@
+{
+ "reviewId": "mc1-28b-d1",
+ "daf": "28b",
+ "pageReading": "Lines 1-7: baraita (tanya) with five versions of the dawn call: R. Yishmael barak barkai; R. Akiva alah barkai; Nachuma ben Apkashyon af barkai beChevron; Matya ben Shmuel (appointed over lotteries) heir penei kol hamizrach ad sheBeChevron; R. Yehuda ben Beteira adds 've'yatzu kol ha'am ish lemelachto'. Lines 7-8: Gemara: if so it is already very light? Answer: going out to hire workers (Rashi: the employer rises early). Lines 8-10: Rav Safra: Abraham's (mincha) prayer from when the walls darken. Line 10: Rav Yosef: shall we learn from Abraham? Lines 11-16: Rava: the tanna learned zerizin makdimin from Abraham (Lev 12:3, Gen 22:3). Lines 16-19: rather Rava: Rav Yosef's difficulty is erev Pesach on Friday, tamid slaughtered 6.5, offered 7.5; why not from when walls darken? Lines 19-23: what difficulty? Temple walls not exactly upright; or Abraham's great astronomy; or Abraham elder in yeshiva. Lines 23-33: R. Chama b. R. Chanina: yeshiva never left the fathers: Egypt, desert, Abraham, Isaac, Jacob, Eliezer; R. Elazar twice on Eliezer (moshel, Dammesek). Lines 34-37: Rav: Abraham kept the whole Torah (Gen 26:5); Rav Shimi bar Chiya: say seven mitzvot; plus milah; Rav: then why mitzvotai vetorotai. Rav (or Rav Ashi): even eruv tavshilin, torotai = written and oral Torah. Lines 37-42: mishna citation Matya ben Shmuel ... vehu omer hen. Who said yes? Roof person would dream and interpret; ground person how does he know? Two unresolved answers (roof says yes; or ground says yes). Lines 42-46: mishna citation velamah hutzrechu; are moon and sun light confused? Rebbi: moon column rises like a staff, sun spreads. School of R. Yishmael: cloudy day, moon spread. Rav Pappa: a cloudy day is all sun; nafka mina hides and Rava's kneading rule. Rav Nachman: zuhama of sun harsher, sign vinegar jar; shavrirei harsher, sign drip. Line 47 catchword הרהורי.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three different formulas",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     6
+    ],
+    "quote": "ר' ישמעאל אומר ברק ברקאי"
+   },
+   "problem": "The baraita on lines 1-7 gives five opinions (R. Yishmael, R. Akiva, Nachuma ben Apkashyon, Matya ben Shmuel, R. Yehuda ben Beteira), not three.",
+   "fix": "A baraita records five versions of the dawn announcement (R. Yishmael, R. Akiva, Nachuma ben Apkashyon, Matya ben Shmuel, R. Yehuda ben Beteira)."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (several opinions collapsed into two)",
+   "quote": "Two dawn formulas",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "עלה ברקאי נחומא בן אפקשיון"
+   },
+   "problem": "The page has five opinions in the baraita, not two formulas; the 'two formulas' frame misstates the dispute.",
+   "fix": "Five versions of the dawn call: barak barkai, alah barkai, af barkai beChevron, heir penei kol hamizrach ad sheBeChevron, and R. Yehuda ben Beteira's addition 'and all the people went out to their work'."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].quizSeeds[0].answer",
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "the morning star",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "עלה ברקאי. האיר יותר מברק"
+   },
+   "problem": "Nothing on the page speaks of a morning star (or Hagever). Barkai is a flash/brightness; Rashi 1 explains alah barkai as 'it shone more than a flash (lightning)'.",
+   "fix": "Replace 'morning star' with the page's terms: the light flashed / the light has risen / the light reached Hebron / the whole east is lit to Hebron."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "S2 fabricated move (Gemara's actual question replaced)",
+   "quote": "The Gemara analyzes which formula is correct based on the subsequent mishna's language about the eastern sky.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "אי הכי נגה ליה טובא לשכור פועלים קאמרינן"
+   },
+   "problem": "The Gemara does not weigh which formula the Mishna intends. Its only move (lines 7-8) questions R. Yehuda ben Beteira: if people already went to work, it is already very light; answer: it means going out to hire workers (Rashi 1-3: the employer rises early).",
+   "fix": "The Gemara asks of R. Yehuda ben Beteira's wording: if people have gone to work it is already well light? It answers: he means employers going out to hire workers, which they do early.",
+   "doubt": true
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "A Mishnah records a dispute",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "גמ' תניא ר' ישמעאל"
+   },
+   "problem": "The dispute is introduced by tanya, a baraita, not a Mishnah.",
+   "fix": "A baraita records a dispute about the wording of the dawn announcement."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "the practical threshold is confirmed dawn before the tamid may be slaughtered",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "ר' ישמעאל אומר ברק ברקאי"
+   },
+   "problem": "No ruling is stated on lines 1-7; the topic is an undecided dispute over wording. finalRuling must be empty.",
+   "fix": "(empty)"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rava challenges: can we derive law from pre-Sinai Patriarchal practice? Rav Yosef clarifies.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "אמר רב יוסף אנן מאברהם ניקום"
+   },
+   "problem": "The objection 'shall we learn from Abraham?' is Rav Yosef's (line 10); Rava answers him (line 11) and then restates Rav Yosef's difficulty (line 16). The speakers are reversed.",
+   "fix": "Rav Yosef objects: shall we derive law from Abraham? Rava answers that the tanna derived zerizin from Abraham, then explains Rav Yosef's real difficulty."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].label",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rava: pre-Sinai practice is not a legal source",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "אמר רב יוסף אנן מאברהם"
+   },
+   "problem": "This step's words (line 10, 'shall we arise and learn from Abraham?') are Rav Yosef's, not Rava's.",
+   "fix": "Rav Yosef: shall we derive law from Abraham?"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].label",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Yosef clarifies: Rava didn't deny that Abraham prayed mincha",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "אלא אמר רבא רב יוסף הא קא קשיא"
+   },
+   "problem": "On line 16 it is Rava who explains what troubled Rav Yosef; the step reverses the two.",
+   "fix": "Rava: rather, Rav Yosef's difficulty was the erev Pesach tamid slaughtered at six and a half hours; why not from when the walls darken?"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].display.title",
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of the argument",
+   "quote": "pre-Sinai conduct cannot by itself function as a binding halachic source",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     19
+    ],
+    "quote": "תנא גמר מאברהם ואנן"
+   },
+   "problem": "The page says the opposite: Rava shows that a tanna did derive law from Abraham (zerizin makdimin, lines 11-16), so the objection about learning from Abraham is withdrawn (ela, line 16). Rav Yosef's real difficulty (erev Pesach tamid at 6.5 hours) is then itself rejected (mai kushya, line 19) by three answers: the Temple walls are not exactly upright, Abraham's great astronomy, Abraham as elder in yeshiva. No 'methodological' conclusion appears.",
+   "fix": "Rava: we do learn from Abraham, as the tanna did. Rav Yosef's difficulty was the erev Pesach tamid timing; the Gemara answers it three ways (Temple walls, Abraham's astronomy, Abraham the elder in yeshiva)."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "P3, S1 contradicts the page",
+   "quote": "His practice cannot be used as a direct halachic source",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "תנא גמר מאברהם ואנן"
+   },
+   "problem": "finalRuling states a ruling the page does not make and that the page contradicts (Rava: the tanna learned from Abraham). Aggadic/analytic topic: must be empty.",
+   "fix": "(empty)"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].misconceptions[1].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason",
+   "quote": "Abraham kept the whole Torah by intuition",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "קיים אברהם אבינו כל התורה"
+   },
+   "problem": "The page says Rav derives it from the verse (Genesis 26:5); nothing says 'intuition', 'spiritual perception' or 'voluntarily'. Added reasons put in the page's mouth.",
+   "fix": "Rav: Abraham kept the entire Torah, from 'because Abraham obeyed My voice...'."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].visualizableElements[1].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong reason",
+   "quote": "The multiple terms ('charge, commandments, statutes, laws') in the verse teach that Abraham observed even rabbinic enactments like eruv tavshilin.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "תורותי אחת תורה שבכתב ואחת תורה"
+   },
+   "problem": "Eruv tavshilin is derived (by Rav, or Rav Ashi) from the plural torotai: one Written Torah and one Oral Torah, not from the list of terms. Rav's reply to Rav Shimi bar Chiya uses 'mitzvotai vetorotai' only to exclude the seven Noahide laws plus milah.",
+   "fix": "Rav (some say Rav Ashi): Abraham kept even eruv tavshilin, since torotai is plural: Written and Oral Torah."
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S3",
+   "rule": "S3 secondary detail left out",
+   "quote": "Rav: Abraham observed the entire Torah",
+   "problem": "The flow omits Rav Shimi bar Chiya's challenge (seven Noahide mitzvot, then plus milah) and Rav's answer 'if so, why mitzvotai vetorotai' (lines 35-36), and omits R. Chama b. R. Chanina's name on the yeshiva tradition (step 3).",
+   "fix": "Add Rav Shimi bar Chiya's challenge and Rav's reply; name R. Chama b. R. Chanina."
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].argumentFlow[1].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 misstated question",
+   "quote": "The Gemara asks who posed this question",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38
+    ],
+    "quote": "מאן אמר הן"
+   },
+   "problem": "The Gemara asks who said 'yes' (man amar hen), i.e. who answered, not who posed the question.",
+   "fix": "The Gemara asks: who said 'yes'? The one on the roof would both dream and interpret; the one on the ground, how would he know?"
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three possible arrangements",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "איבעית אימא הך דקאי אארעא ואיבעית אימא"
+   },
+   "problem": "The Gemara gives two arrangements (ibaeit eima ... ve'ibaeit eima), as the same sentence then says ('either ... or the reverse').",
+   "fix": "two possible arrangements"
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].display.title"
+   ],
+   "severity": "S2",
+   "rule": "S2 undecided presented as decided",
+   "quote": "The Gemara settles on the arrangement where the person on the ground asks the question and the elevated observer answers",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     41
+    ],
+    "quote": "איבעית אימא הך דקאי אארעא"
+   },
+   "problem": "The Gemara leaves both answers open (ibaeit eima twice). In the first, the roof person says 'yes'; in the second, the ground person says 'yes' (Rashi 42-45: the ground person says hen, 'this is what I am asking'). It does not settle on 'ground asks, elevated confirms'.",
+   "fix": "The Gemara offers two readings without deciding: roof states, ground asks 'to Hebron?', roof says yes; or ground asks, roof says 'to Hebron', ground says yes."
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicts the page",
+   "quote": "it rejects a split arrangement, one on the ground and one elevated",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "הך דקאי אארעא עד שבחברון"
+   },
+   "problem": "Both answers the Gemara gives are split arrangements (one on the roof, one on the ground); what it rejects is one person both asking and answering (hu chalim vehu mefasher, line 38).",
+   "fix": "The sugya rejects one person both asking and answering; both its answers use two people, one on the roof and one on the ground."
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added sentence beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38
+    ],
+    "quote": "הוא חלים והוא מפשר"
+   },
+   "problem": "Nothing on lines 37-41 speaks of doubt or stringency; the added rule is not on the page.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The dawn announcement was made from a position that could observe the eastern horizon toward Hebron.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "איבעית אימא הך דקאי"
+   },
+   "problem": "No ruling is stated; the topic is an analytic question left with two answers. finalRuling must be empty.",
+   "fix": "(empty)"
+  },
+  {
+   "id": "F21",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[2].argumentFlow[1].sourceRefs"
+   ],
+   "severity": "S3",
+   "rule": "P2",
+   "quote": "Yoma.28b.12",
+   "problem": "The step is the Gemara's question (man amar hen, line 38), which is in Yoma.28b.11; Yoma.28b.12 holds the answer.",
+   "fix": "Yoma.28b.11",
+   "doubt": true
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].argumentFlow[0].text",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].visualizableElements[0].item"
+   ],
+   "severity": "S2",
+   "rule": "P16, S2 content from previous amud, contradicted there",
+   "quote": "sent out to pasture rather than offered",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42
+    ],
+    "quote": "ולמה הוצרכו לכך"
+   },
+   "problem": "Only the mishna on 28a (cited here by vechulei) tells the incident, and it says the tamid was taken out to the place of burning (vehotziuhu leveit hasereifah), not sent to pasture. The page itself says nothing about the animal's fate.",
+   "fix": "Drop the animal's fate, or say only that the mishna (cited here) recalls a premature slaughter after moonlight was mistaken for dawn."
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].argumentFlow[1].text",
+    "sugyot[3].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 misstated question and answer",
+   "quote": "what is the practical difference between a cloudy day and complete darkness?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "למאי נפקא מינה לשטוחי עורות"
+   },
+   "problem": "The question lemai nafka mina asks the practical result of Rav Pappa's 'a cloudy day is all sun' (line 44); the answers are spreading hides and Rava's kneading rule (line 45). Rav Nachman's statement is separate. 'Not equivalent to ... clear day' contradicts yoma de'eiva kuleih shimsha. The topic also omits Rebbi's baraita (moon column vs sun), the school of R. Yishmael (cloudy day) and Rav Pappa.",
+   "fix": "Gemara: are moon and sun light confused? Rebbi's baraita says they differ. School of R. Yishmael: it was a cloudy day. Rav Pappa: so a cloudy day counts as full sun; practical result: drying hides, and Rava's rule not to knead in the sun. Rav Nachman: hazy sun is harsher than sun."
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "P3, S1 contradicts the page",
+   "quote": "A cloudy day resembles a fully dark night for timing purposes.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44
+    ],
+    "quote": "יומא דעיבא כוליה שמשא"
+   },
+   "problem": "Rav Pappa says a cloudy day is entirely sun, the opposite of 'a fully dark night'. Also no ruling for finalRuling.",
+   "fix": "(empty)"
+  },
+  {
+   "id": "F25",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added later practice",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42
+    ],
+    "quote": "ומי מיחליף והתניא רבי אומר"
+   },
+   "problem": "The Rambam is not on the page; added later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F26",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].text"
+   ],
+   "severity": "S3",
+   "rule": "S3 detail",
+   "quote": "more harmful (to eyesight)",
+   "problem": "Rashi 65 explains zuhama as the heat of a cloudy day; the eyes belong to shavrirei (Rashi 74-75).",
+   "fix": "Rav Nachman: the hazy heat of the sun is harsher than the sun; dazzling sun through gaps is harsher than the sun."
+  },
+  {
+   "id": "F27",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en",
+    "rashi[66].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 English not of this line",
+   "quote": "A jar of vinegar - its mouth sealed well, so that",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "הבאה מן המזרח ונוצצת עליהן"
+   },
+   "problem": "The English of lines 5 and 66 are exchanged. Line 5 says 'coming from the east and glinting upon them'; line 66 says 'A jar of vinegar - its mouth sealed well, so that'.",
+   "fix": "rashi[5]: coming from the east and glinting upon them. rashi[66]: A jar of vinegar - its mouth sealed well, so that"
+  },
+  {
+   "id": "F28",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en",
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 English not of this line",
+   "quote": "was not given to him. Even the joining of cooked foods -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "נשחט התמיד בשש ומחצה"
+   },
+   "problem": "The English of lines 21 and 38 are exchanged. Line 21 is about the tamid at six and a half; line 38 is 'was not given to him. Even eruv tavshilin'.",
+   "fix": "rashi[21]: that the daily-offering is slaughtered at six and a half; but if it is called afternoon from when. rashi[38]: was not given to him. Even the joining of cooked foods -"
+  },
+  {
+   "id": "F29",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en",
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 English not of this line",
+   "quote": "to ask about the constellations. Draws and gives drink -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "זה שעל הגג"
+   },
+   "problem": "The English of lines 35 and 41 are exchanged. Line 35 is 'to ask about the constellations. Draws and gives drink'; line 41 is 'this is the one on the roof. Until Hebron - a question. And if you wish, say'.",
+   "fix": "rashi[35]: to ask about the constellations. Draws and gives drink -. rashi[41]: he - this is the one on the roof. Until it is at Hebron - this is phrased as a question. And if you wish, say"
+  },
+  {
+   "id": "F30",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S3",
+   "rule": "P7",
+   "quote": "his evening prayer",
+   "problem": "Tefillat ha'erev here means the afternoon (mincha) prayer, as Rashi 12-13 explains (shadows of erev, called erev). 'Evening prayer' can be read as maariv and clashes with the Gemara English 'afternoon prayer'.",
+   "fix": "his afternoon ('erev') prayer",
+   "doubt": true
+  },
+  {
+   "id": "F31",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S3",
+   "rule": "P7",
+   "quote": "has it lit up to Hebron?",
+   "problem": "Rashi 44 reads 'and this one says to him: it lit up until Hebron', a statement; Rashi marks only the ground person's words as a question (line 43).",
+   "fix": "answers him: it has lit up as far as Hebron.",
+   "doubt": true
+  },
+  {
+   "id": "F32",
+   "layer": "writeup",
+   "paths": [
+    "glossary[2].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 glossary term not on page",
+   "quote": "title of the first blessing of the Amida",
+   "problem": "The word magen does not occur on this amud.",
+   "fix": "Remove the entry."
+  },
+  {
+   "id": "F33",
+   "layer": "writeup",
+   "paths": [
+    "glossary[1].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "A symbolic food preparation combining dishes",
+   "problem": "Eruv tavshilin is a cooked dish set aside before the festival, not a combining of dishes; it permits cooking on the festival for Shabbat.",
+   "fix": "A cooked dish set aside before a festival that falls on Friday, permitting cooking on the festival for Shabbat."
+  },
+  {
+   "id": "F34",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S3",
+   "rule": "P16, S3",
+   "quote": "a cloudy day was mistaken for dawn",
+   "problem": "On the page, moonlight on a cloudy day spread out and was taken for sunrise (lines 42-44); the premature slaughter itself is told only in the 28a mishna. The summary also omits the roof/ground question and Rav Pappa/Rav Nachman.",
+   "fix": "The Gemara explains how moonlight could be taken for dawn: it was a cloudy day, when moonlight spreads like sunlight."
+  },
+  {
+   "id": "F35",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint",
+    "sugyot[1].display.hint",
+    "sugyot[2].display.hint",
+    "sugyot[3].display.hint"
+   ],
+   "severity": "S3",
+   "rule": "S3 hint not a question",
+   "quote": "The formula mattered practically",
+   "problem": "Each hint is a statement, not a question.",
+   "fix": "Rewrite each hint as a question."
+  },
+  {
+   "id": "F36",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[1].answer"
+   ],
+   "severity": "S3",
+   "rule": "S3 detail added",
+   "quote": "confirm dawn earlier",
+   "problem": "Nothing says the elevated person confirms earlier; the Gemara's point is how the ground person could know.",
+   "fix": "could see the horizon toward Hebron."
+  },
+  {
+   "id": "F37",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-028b-l42].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 gloss",
+   "quote": "statement of Rabbi Yishmael",
+   "problem": "The teaching is from the school of R. Yishmael (tana devei R. Yishmael, line 43), not R. Yishmael himself.",
+   "fix": "statement of the school of Rabbi Yishmael"
+  },
+  {
+   "id": "F38",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-028b-l01].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 speaker form",
+   "quote": "Matya ben Shmuel says that the appointed priest",
+   "problem": "The print brackets (אומר) after Matya ben Shmuel, so he is himself the one appointed over the lotteries; the English makes the appointed priest a second person.",
+   "fix": "Matya ben Shmuel, the one appointed over the lotteries, says",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 79,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Whether the printed (רב) on line 36 should read another name: bracket emendation not resolvable from the packet.",
+  "relatedSugyot target yoma-029a-s02 on sugyot[3]: the next amud's topics are not in the packet.",
+  "topicTags format (display labels not slugs): contract issue, not judged."
+ ]
+}

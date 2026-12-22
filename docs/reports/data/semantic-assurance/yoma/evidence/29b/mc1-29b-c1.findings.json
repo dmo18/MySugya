@@ -1,0 +1,306 @@
+{
+ "reviewId": "mc1-29b-c1",
+ "daf": "29b",
+ "pageReading": "L1-3: continuing 29a (father of R. Avin: handful taken at night is burned), Gemara asks why not return it and take a handful by day; answer: he taught the baraita and he gave its reason, service vessels consecrate even not at their time (Rashi: his own reasoning; once the handful is consecrated it does not revert). L3-8: מיתיבי a baraita: what is offered by day is consecrated by day, at night at night, both both; inference by day yes, at night no; answer: perhaps not consecrated to be offered but consecrated to be disqualified (Rashi: tevul yom, mechusar kippurim, yotzei, lina; dawn makes lina). L8-13: Rabbi Zeira objects from the mishna: bread and bowls arranged after Shabbat and bowls burned on Shabbat, invalid; how should he act, leave it to the next Shabbat, even many days on the table do not matter; why, let it be consecrated and disqualified (Rashi questions the reading פסולה). L13-16: Rava: the objector objects well, and the father of R. Avin also states a baraita; the tanna holds night is not lacking time, a day is. L16: challenge: at twilight (Friday evening) let it be consecrated and disqualified. L17: Ravina: he removed it beforehand. L17-20: Mar Zutra, some say Rav Ashi: even if not, arranged not by its mitzva it is as if a monkey arranged it. L20: Mishnah quote זה הכלל היה במקדש; L21-22: feet due to drops, why hands? R. Abba: זאת אומרת; L23 catchword מצוה, continues on 30a.",
+ "findings": [
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].argumentFlow[4].label",
+    "sugyot[0].argumentFlow[4].text",
+    "sugyot[0].argumentFlow[9].label",
+    "sugyot[0].argumentFlow[9].text",
+    "sugyot[0].misconceptions[2].misconception",
+    "sugyot[0].misconceptions[2].correction",
+    "sugyot[0].visualizableElements[1].item",
+    "sugyot[0].quizSeeds[1].question",
+    "sugyot[0].quizSeeds[2].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P8 names",
+   "quote": "Rav Ashi objects from bread arranged after Shabbat",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "מתיב רבי זירא"
+   },
+   "problem": "Rabbi Zeira and Rav Ashi are exchanged through the topic. The objection from the showbread is Rabbi Zeira's (line 8), and the alternative attribution of the monkey answer is Rav Ashi (lines 17 to 18, מר זוטרא ואיתימא רב אשי). The summary and glossary have it right, so the screen also contradicts itself.",
+   "fix": "Rabbi Zeira objects (and Rabbi Zeira's objection) wherever Rav Ashi is named as objector; 'Mar Zutra, some say Rav Ashi' wherever 'some say Rabbi Zeira' stands.",
+   "id": "F1"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (added general rule)",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "לילה אין מחוסר זמן יום מחוסר זמן"
+   },
+   "problem": "Nothing on the amud says anything about doubts or stringency; the page only distinguishes night (not lacking time) from a day (lacking time).",
+   "fix": "Delete the last sentence.",
+   "id": "F2"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice added)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "אמר רבא מאן דקא מותיב"
+   },
+   "problem": "The page says nothing about later practice; Rava only reconciles the two teachings.",
+   "fix": "Delete the last sentence.",
+   "id": "F3"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "שפיר קא מותיב"
+   },
+   "problem": "No ruling is stated in so many words on these lines; the topic is an analytical reconciliation (Rava's 'perhaps'-style reading of the tanna), and it ends with Rabbi Abba's answer cut off. A halacha claim is the write-up's own derivation.",
+   "fix": "Leave finalRuling empty.",
+   "id": "F4"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says the opposite; P7",
+   "quote": "To be sacrificed - to be invalid",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "ליקרב להיות כשר"
+   },
+   "problem": "כשר means valid/fit; Rashi explains 'not consecrated to be offered' as 'to be fit to be offered'. 'invalid' reverses it.",
+   "fix": "To be sacrificed - to be fit",
+   "id": "F5"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S2",
+   "doubt": true,
+   "rule": "P7; Rashi English exchanged between lines",
+   "quote": "'and their meal-offerings and their libations,' even at night.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "מקדשין שלא בזמנו"
+   },
+   "problem": "The English on Rashi 2 translates Rashi 9, not this printed line; the two lines' English are exchanged, so the learner reads a different comment under these words.",
+   "fix": "consecrate even not at their proper time - the handful requires placement in a vessel, and once the handful was consecrated",
+   "id": "F6"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S2",
+   "doubt": true,
+   "rule": "P7; Rashi English exchanged between lines",
+   "quote": "consecrate even not at their proper time - the handful requires placement in a vessel, and once the handful was consecrated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "ומנחתם ונסכיהם אפילו בלילה"
+   },
+   "problem": "The English on Rashi 9 translates Rashi 2, not this printed line; the two lines' English are exchanged, so the learner reads a different comment under these words.",
+   "fix": "'and their meal-offerings and their libations,' even at night.",
+   "id": "F7"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S2",
+   "doubt": true,
+   "rule": "P7; Rashi English exchanged between lines",
+   "quote": "there its seven days as required, so it is lacking its",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "נתנו בהן בלילה"
+   },
+   "problem": "The English on Rashi 11 translates Rashi 22, not this printed line; the two lines' English are exchanged, so the learner reads a different comment under these words.",
+   "fix": "it was placed in them at night. In any case it teaches: anything",
+   "id": "F8"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S2",
+   "doubt": true,
+   "rule": "P7; Rashi English exchanged between lines",
+   "quote": "it was placed in them at night. In any case it teaches: anything",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "שם שבעת ימים כמשפטם"
+   },
+   "problem": "The English on Rashi 22 translates Rashi 11, not this printed line; the two lines' English are exchanged, so the learner reads a different comment under these words.",
+   "fix": "there its seven days as required, so it is lacking its",
+   "id": "F9"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S2",
+   "doubt": true,
+   "rule": "P7; Rashi English exchanged between lines",
+   "quote": "at night, since it no longer reverts to its untithed state.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "אבל קדוש להיות מוכשר"
+   },
+   "problem": "The English on Rashi 14 translates Rashi 20, not this printed line; the two lines' English are exchanged, so the learner reads a different comment under these words.",
+   "fix": "to be sacrificed, but it is consecrated to become fit with that same",
+   "id": "F10"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S2",
+   "doubt": true,
+   "rule": "P7; Rashi English exchanged between lines",
+   "quote": "to be sacrificed, but it is consecrated to become fit with that same",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "שאין חוזרת עוד לטבלה"
+   },
+   "problem": "The English on Rashi 20 translates Rashi 14, not this printed line; the two lines' English are exchanged, so the learner reads a different comment under these words.",
+   "fix": "at night, since it no longer reverts to its untithed state.",
+   "id": "F11"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S2",
+   "doubt": true,
+   "rule": "P7; Rashi English exchanged between lines",
+   "quote": "and we must reconcile it so that the baraitot do not contradict each other, resolving them thus: he holds,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "הלחם מאחד בשבת"
+   },
+   "problem": "The English on Rashi 37 translates Rashi 40, not this printed line; the two lines' English are exchanged, so the learner reads a different comment under these words.",
+   "fix": "the bread from the first day of the week, disqualifying it through an arrangement not at its proper time. Rava said, this",
+   "id": "F12"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S2",
+   "doubt": true,
+   "rule": "P7; Rashi English exchanged between lines",
+   "quote": "the bread from the first day of the week, disqualifying it through an arrangement not at its proper time. Rava said, this",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "וצריכין אנו ליישב"
+   },
+   "problem": "The English on Rashi 40 translates Rashi 37, not this printed line; the two lines' English are exchanged, so the learner reads a different comment under these words.",
+   "fix": "and we must reconcile it so that the baraitot do not contradict each other, resolving them thus: he holds,",
+   "id": "F13"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S2",
+   "doubt": true,
+   "rule": "P7 (added wrong word)",
+   "quote": "to be a invalid arrangement at all",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "לא חשיב סידור יום ראשון סידור"
+   },
+   "problem": "Rashi says the first day's arrangement is not counted as an arrangement at all. 'invalid' is not in the Hebrew and makes the sentence say it is not an invalid arrangement, the reverse of Rashi's point (it is like a monkey's arrangement).",
+   "fix": "to be an arrangement at all",
+   "id": "F14"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 45,
+  "rashiLinesChecked": 54,
+  "segmentsChecked": 7
+ },
+ "notChecked": [
+  "Whether ר\"ח איש רומי in Rashi 31-32 is correctly identified as Rabbeinu Chananel cannot be shown from the page; not judged.",
+  "Sefaria's explanatory glosses in segment English (for example the closing sentences of yoma-029b-l13 and l16) were read and found consistent with the Hebrew and Rashi; no finding filed."
+ ]
+}

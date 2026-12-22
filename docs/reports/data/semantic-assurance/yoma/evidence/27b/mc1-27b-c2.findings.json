@@ -1,0 +1,227 @@
+{
+ "reviewId": "mc1-27b-c2",
+ "daf": "27b",
+ "pageReading": "Line 1: 'You must say: this is the lamb', answer to Rav Hamnuna's question from 27a (Rashi: the morning tamid and its woodpile). Lines 1-4: R. Asi for R. Yochanan: a non-priest who arranged the woodpile is liable; he dismantles and a priest rearranges. Lines 4-6 R. Zeira: valid at night yet invalid by a non-priest? Limbs and fats are the end of the daytime service (6); removal of ashes the start (7-10), via R. Asi for R. Yochanan on sanctifying hands. Lines 10-13: restated, two logs, a daytime service. Rava: should need a lottery (13); baraita (14-16). Lines 16-23: lottery tests (limbs and fats, ashes by incident, slaughter differs). Lines 23-28 Mar Zutra or Rav Ashi from the mishna; answer: has no remedy vs has a remedy. Lines 28-29 some say R. Zeira asks differently; line 30 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].argumentFlow[6].label",
+    "sugyot[1].argumentFlow[6].text",
+    "sugyot[1].argumentFlow[8].text",
+    "sugyot[1].argumentFlow[12].text",
+    "sugyot[1].argumentFlow[14].text",
+    "sugyot[1].misconceptions[2].misconception",
+    "sugyot[1].misconceptions[2].correction",
+    "sugyot[1].misconceptions[3].misconception",
+    "sugyot[1].misconceptions[3].correction",
+    "sugyot[1].quizSeeds[2].answer",
+    "sugyot[1].quizSeeds[3].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three logs",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "שני גזירי עצים חייב"
+   },
+   "problem": "The Hebrew says two logs (שני גזירי עצים), the shown English and the summary say two; the topic says three throughout.",
+   "fix": "Change 'three logs' to 'two logs' in every listed field."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "exempt to death",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "אברים ופדרים סוף עבודה"
+   },
+   "problem": "Rashi 17 says a non-priest is liable to death for these four services; the step says exempt.",
+   "fix": "Change 'exempt' to 'liable'."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "the verse exempt a new arrangement",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "הוי אומר זה טלה"
+   },
+   "problem": "Rashi 1-2 says the verse obligated a new woodpile every morning; 'exempt' reverses this.",
+   "fix": "'the verse requires a new arrangement of wood for it every morning.'"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "is there a service that is invalid",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "וכי יש לך עבודה שכשירה"
+   },
+   "problem": "Hebrew שכשירה means valid; English says invalid at night yet invalid by a non-priest.",
+   "fix": "'is there a service that is valid'"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en",
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English exchanged between two lines",
+   "quote": "remedy - if it was slaughtered at night. That which has",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "לא הוזקקו לחידוש מערכה והנך עצים"
+   },
+   "problem": "Rashi 5 and 34 English are exchanged: 5 shows the text of 34 (תקנתא, if slaughtered at night) and 34 shows the text of 5 (not bound to a fresh arrangement).",
+   "fix": "Swap the English of rashi[5] and rashi[34]."
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en",
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English exchanged between two lines",
+   "quote": "(28a); but arranging the logs takes place on the floor of the Courtyard once the east has lit up,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "וחוזר וסודרן ביום לכך לא הטריחו"
+   },
+   "problem": "Rashi 36 and 41 English are exchanged: 36 Hebrew says 'rearranges them by day; therefore they did not trouble', 41 Hebrew has the page reference 28a and the Courtyard floor.",
+   "fix": "Swap the English of rashi[36] and rashi[41]."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line filled",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "הוי אומר זה טלה"
+   },
+   "problem": "No ruling is stated in the topic's lines; it is a Rashi reading of a derivation, and the field also copies the takeaway.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "הוי אומר זה טלה"
+   },
+   "problem": "Nothing on the page mentions the Rambam or later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states why the reference is instead",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "הוי אומר זה טלה"
+   },
+   "problem": "The Gemara only says 'You must say: this is the lamb'; the reasoning about the morning woodpile is Rashi's.",
+   "fix": "'Rashi states why the reference is instead...'",
+   "doubt": true
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three apparent counter-cases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "והרי אברים ופדרים"
+   },
+   "problem": "Only two counter-cases are tested (limbs and fats, removal of the ashes).",
+   "fix": "'two apparent counter-cases'",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 44,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "Verse numbers cited by Rashi not looked up beyond the page"
+ ]
+}

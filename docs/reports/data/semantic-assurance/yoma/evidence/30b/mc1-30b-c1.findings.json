@@ -1,0 +1,141 @@
+{
+  "reviewId": "mc1-30b-c1",
+  "daf": "30b",
+  "pageReading": "L1-2: the Gemara answers the 30a question: they disagree on achulei avodah; for ben Zoma he desecrates the service, for R. Yehuda he does not. L2-7: objection for ben Zoma from a baraita: a High Priest who did not immerse and sanctify between garment and garment and between service and service, his service is valid; any priest who did not sanctify hands and feet in the morning, his service is invalid. L7-9: rather they disagree on standing in violation of a positive commandment: ben Zoma yes, R. Yehuda no. L9-12: does R. Yehuda hold this? Baraita: a leper immerses and stands at the Nicanor Gate; R. Yehuda: he needs no immersion, as he already immersed the evening before. L12-13: answer, the reason is stated (Rashi 22-26: for R. Yehuda the morning immersion is only to remember old impurity, and he immersed last night). L13-17: why was it cited? To set against it the Chamber of Lepers teaching, where R. Yehuda says not only lepers but every person (Rashi 34-35: 'only' implies lepers immerse). L17-19: immersed versus not, rejected (needs sunset). L19-23: diverted mind versus not, rejected by R. Dostai bar Matun citing R. Yochanan (sprinkling third and seventh). L23-26: neither diverted; immersed with intent for the Temple versus not. L26-27: or emend to 'not lepers did they say but every person'. L27-30: Ravina: R. Yehuda spoke according to the Rabbis' words: for me a leper needs no immersion; for you, concede at least every person. L30-32: and the Rabbis: a leper is steeped in impurity, others are not. L32-35: Abaye to Rav Yosef: do the Rabbis who disagree with R. Yehuda hold like ben Zoma, and the leper is taught to show R. Yehuda's strength, or is a leper different? L35-36: Rav Yosef: a leper is different, he is steeped in impurity. L36-37: Abaye to Rav Yosef again: for R. Yehuda who said it is an ancillary immersion (parenthetical words), cut off; L38 catchword chotzetz.",
+  "findings": [
+    {
+      "id": "F1",
+      "layer": "writeup",
+      "paths": ["sugyot[0].argumentFlow[11].label", "sugyot[0].argumentFlow[11].text", "sugyot[0].display.whats", "sugyot[0].learning.coreMove", "sugyot[0].quizSeeds[3].question", "sugyot[0].visualizableElements[1].item"],
+      "severity": "S1",
+      "rule": "S1 wrong speaker (P8)",
+      "quote": "Rav Yosef: R. Yehuda argued from the Rabbis' view ... Rav Yosef said: R. Yehuda spoke to the Rabbis according to their own words ... Rav Yosef answers that R. Yehuda spoke according to the Rabbis' view ... According to Rav Yosef, how can R. Yehuda say",
+      "hebrew": {"src": "g", "lines": [27], "quote": "רבינא אמר רבי יהודה לדבריהם"},
+      "problem": "The answer that R. Yehuda spoke according to the Rabbis' words is Ravina's (line 27), not Rav Yosef's. The summary correctly credits Ravina, so the screen also contradicts itself.",
+      "fix": "Replace Rav Yosef with Ravina in each of these fields."
+    },
+    {
+      "id": "F2",
+      "layer": "writeup",
+      "paths": ["sugyot[0].argumentFlow[13].text", "sugyot[0].argumentFlow[14].label", "sugyot[0].argumentFlow[14].text", "sugyot[0].argumentFlow[15].label", "sugyot[0].argumentFlow[15].text", "sugyot[0].display.whats", "sugyot[0].learning.resolution", "sugyot[0].misconceptions[3].correction"],
+      "severity": "S1",
+      "rule": "S1 wrong speaker (P8)",
+      "quote": "Abaye said to Ravina ... Ravina: a leper is different ... Ravina said to him ... Abaye turns to Ravina again ... Abaye addresses Ravina again ... Abaye asks Ravina whether the Rabbis hold like ben Zoma; Ravina answers that a leper is different ... Ravina answers Abaye that a leper is different ... Ravina answers that a leper is different",
+      "hebrew": {"src": "g", "lines": [32], "quote": "א\"ל אביי לרב יוסף נימא רבנן"},
+      "problem": "Abaye addresses Rav Yosef (lines 32 and 36-37), and it is Rav Yosef who answers that a leper is different (line 35). The write-up gives Ravina as the addressee and answerer throughout, against the Hebrew and the summary.",
+      "fix": "Abaye said to Rav Yosef ... Rav Yosef: a leper is different ... Abaye turns to Rav Yosef again."
+    },
+    {
+      "id": "F3",
+      "layer": "writeup",
+      "paths": ["sugyot[0].display.hint"],
+      "severity": "S1",
+      "rule": "S1 reversed term (valid/invalid)",
+      "quote": "If even the High Priest's skipped immersion leaves the service invalid",
+      "hebrew": {"src": "g", "lines": [5], "quote": "עבודתו כשרה אחד כהן גדול"},
+      "problem": "The baraita says the High Priest's service without immersion between garments or services is valid, not invalid; that is the whole point of the objection.",
+      "fix": "If even the High Priest's skipped immersion leaves the service valid, ..."
+    },
+    {
+      "id": "F4",
+      "layer": "writeup",
+      "paths": ["sugyot[0].learning.learningBlocker"],
+      "severity": "S1",
+      "rule": "S1 wrong direction of the argument",
+      "quote": "The Gemara accepts the first proposal and concludes",
+      "hebrew": {"src": "g", "lines": [7], "quote": "עבודתו פסולה אלא למיקם"},
+      "problem": "The Gemara rejects the first proposal (desecration) from the baraita and replaces it with 'rather' (אלא) the positive commandment; it does not accept it.",
+      "fix": "The Gemara rejects the first proposal and concludes"
+    },
+    {
+      "id": "F5",
+      "layer": "writeup",
+      "paths": ["sugyot[0].learning.takeaway.text", "sugyot[0].learning.ahaMoment"],
+      "severity": "S2",
+      "rule": "S2 beyond the page (later practice added)",
+      "quote": "The Rambam rules in accordance with this view.",
+      "hebrew": {"src": "g", "lines": [8], "quote": "בעשה קא מיפלגי"},
+      "problem": "Nothing on the page mentions the Rambam or any later ruling; the sentence adds a codification claim the amud does not make.",
+      "fix": "Delete the sentence from both fields."
+    },
+    {
+      "id": "F6",
+      "layer": "writeup",
+      "paths": ["sugyot[0].finalRuling"],
+      "severity": "S2",
+      "rule": "P3 bottom line",
+      "quote": "The halacha follows this conclusion",
+      "hebrew": {"src": "g", "lines": [8], "quote": "בעשה קא מיפלגי לבן זומא קאי בעשה"},
+      "problem": "The topic is analytical (where the dispute lies) and the page states no halachic ruling; the finalRuling is derived by the write-up and should be empty.",
+      "fix": "Leave finalRuling empty."
+    },
+    {
+      "id": "F7",
+      "layer": "writeup",
+      "paths": ["sugyot[0].quizSeeds[0].answer"],
+      "severity": "S2",
+      "rule": "S2 wrong layer",
+      "quote": "A Mishnah says a High Priest who did not immerse",
+      "hebrew": {"src": "g", "lines": [3], "quote": "מחיל והתניא כהן גדול"},
+      "problem": "The source is a baraita (והתניא), not a Mishnah; the rest of the write-up correctly calls it a baraita.",
+      "fix": "A baraita says a High Priest who did not immerse"
+    },
+    {
+      "id": "F8",
+      "layer": "rashiEn",
+      "paths": ["rashi[10].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English says the opposite (P7)",
+      "quote": "he stands exempt under a positive commandment",
+      "hebrew": {"src": "r", "lines": [10], "quote": "זומא קאי עליה בעשה"},
+      "problem": "קאי עליה בעשה means he stands in violation of a positive commandment, not exempt from it; the next line says the High Priest violates (עובר) a positive commandment.",
+      "fix": "Zoma, he stands in violation of a positive commandment"
+    },
+    {
+      "id": "F9",
+      "layer": "rashiEn",
+      "paths": ["rashi[9].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English does not translate its line (P7)",
+      "quote": "the Rabbis of the mishnah who disagree with him, in the mishnah",
+      "hebrew": {"src": "r", "lines": [9], "quote": "ידים ורגלים מחלל עבודה"},
+      "problem": "The line says 'hands and feet, it desecrates the service. According to Ben'; the English given belongs to Rashi 49.",
+      "fix": "hands and feet, it profanes the service. According to Ben"
+    },
+    {
+      "id": "F10",
+      "layer": "rashiEn",
+      "paths": ["rashi[49].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English does not translate its line (P7)",
+      "quote": "hands and feet, it profanes the service. According to Ben",
+      "hebrew": {"src": "r", "lines": [49], "quote": "רבנן דמתני' דפליגי עליה במשנה"},
+      "problem": "The line says 'the Rabbis of the mishnah who disagree with him in the mishnah'; the English given belongs to Rashi 9.",
+      "fix": "the Rabbis of the mishnah who disagree with him, in the mishnah"
+    },
+    {
+      "id": "F11",
+      "layer": "rashiEn",
+      "paths": ["rashi[18].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English does not translate its line (P7)",
+      "quote": "their thumbs into the courtyard. But rather any person",
+      "hebrew": {"src": "r", "lines": [18], "quote": "חוזר וטובל בשמיני כשמביא"},
+      "problem": "The line says 'etc.; he returns and immerses on the eighth when he brings'; the English given belongs to Rashi 33.",
+      "fix": "etc.; he returns and immerses again on the eighth day, when he brings"
+    },
+    {
+      "id": "F12",
+      "layer": "rashiEn",
+      "paths": ["rashi[33].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English does not translate its line (P7)",
+      "quote": "etc.; he returns and immerses again on the eighth day, when he brings",
+      "hebrew": {"src": "r", "lines": [33], "quote": "בהונותיהן לעזרה: אלא כל אדם"},
+      "problem": "The line says 'their thumbs into the courtyard. But rather every person'; the English given belongs to Rashi 18.",
+      "fix": "their thumbs into the courtyard. But rather any person -"
+    }
+  ],
+  "counts": {"writeupFieldsChecked": 70, "rashiLinesChecked": 51, "segmentsChecked": 12},
+  "notChecked": ["Exact chapter and page of Zevachim 19b in Rashi 7-8 not verifiable from the packet; accepted as printed.", "Whether the segment l09 gloss 'have the priest sprinkle the blood' (rather than place) is Sefaria's own wording; not filed as it does not contradict the Hebrew on the page."]
+}

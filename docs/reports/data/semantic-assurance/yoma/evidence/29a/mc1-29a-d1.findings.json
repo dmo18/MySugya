@@ -1,0 +1,833 @@
+{
+ "reviewId": "mc1-29a-d1",
+ "daf": "29a",
+ "pageReading": "l1-6: series of maxims continuing Rav Nachman's from 28b (no new speaker formula): sinful thoughts worse than sin (mnemonic smell of meat); end of summer harsher than summer (heated oven); winter fever harsher than summer fever (cold oven); relearning old harder than new (clay from clay). l6-8: R. Abbahu gives Rebbi's reason (28b: sunlight branches out) from Ps 22:1 'ayelet hashachar': as a hind's antlers branch, dawn spreads here and there. l9-13: R. Zeira: Esther like a hind, narrow womb, beloved to Ahasuerus each hour as the first. l13-15: R. Asi: Esther like dawn: as dawn ends the night, Esther ends all miracles. l15: challenge Hanukkah; l16 answer: miracles given to be written. l16-18: but for the view Esther was not given to be written? l18-24: he reads the verse as R. Binyamin bar Yefet citing R. Elazar: prayer of the righteous like a hind, the more they pray the more it is heard. l24: Mishnah quote 'they slaughtered the tamid'; Gemara asks when: ordinary days need no High Priest; Yom Kippur has no moonlight near dawn. l27-28: answer: the Mishnah's HP clause is separate: on Yom Kippur when he said barkai they took the HP to immersion. l28-30: father of R. Avin baraita: not only this, also pinching a bird and taking the handful at night, burned. l31: bird, what was done is done; but the handful, let it be returned (cut off, l32 catchword nehadrah; continues 29b).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English exchanged with another line (P7)",
+   "quote": "have You forsaken me?' That works out well according to the one who says - a dispute",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "ריחא דבישרא. המריח בשר צלי"
+   },
+   "problem": "Rashi 2 is the end of the first comment and the comment on the smell of meat; its English belongs to Rashi 29/30 (Esther's psalm and hanicha l'man de'amar).",
+   "fix": "the act itself. The smell of meat - one who smells roasting meat finds the smell very"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English exchanged with another line (P7)",
+   "quote": "the act itself. The smell of meat - one who smells roasting meat finds the smell very",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30,
+     30
+    ],
+    "quote": "עזבתני: הניחא למ\"ד. פלוגתא"
+   },
+   "problem": "Rashi 30 ends Esther's verse and opens the comment on hanicha l'man de'amar; its English is that of Rashi 2.",
+   "fix": "have You forsaken me?' That works out well according to the one who says - a dispute"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English exchanged with another line (P7)",
+   "quote": "its antlers branch; each and every year an additional",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15,
+     15
+    ],
+    "quote": "והגוף צונן והחולי מבעירו"
+   },
+   "problem": "Rashi 15 says the body is cold and the illness heats it, so it is known to be severe; the English is that of Rashi 41.",
+   "fix": "and the body is cold, and the illness burns him regardless, it is known"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English exchanged with another line (P7)",
+   "quote": "and the body is cold, and the illness burns him regardless, it is known",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41,
+     41
+    ],
+    "quote": "קרניה מפצילות בכל שנה ושנה"
+   },
+   "problem": "Rashi 41 says its antlers branch, each year one more branch is added; the English is that of Rashi 15.",
+   "fix": "its antlers branch; each and every year an additional"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says the opposite of the Hebrew",
+   "quote": "who says it does not render the hands pure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33,
+     33
+    ],
+    "quote": "דאינה מטמאה את הידים"
+   },
+   "problem": "The Hebrew says the other view holds Esther does not render the hands impure (metamei); 'pure' reverses it.",
+   "fix": "who says it does not render the hands impure,"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en",
+    "rashi[48].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 misleading Rashi English (P7); rhetorical question rendered as a statement",
+   "quote": "the service of the other",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "לא דיי עבודת שאר ימים דלאו בכהן גדול"
+   },
+   "problem": "Rashi explains the Gemara's rhetorical question: is the service of other days not sufficient without the High Priest? (It is.) The English states as fact that ordinary-day service does not suffice without the High Priest, the reverse of Rashi's point.",
+   "fix": "Is there no alternative to the High Priest? - Does the service of the other days not suffice without the High Priest? [Surely it does.]",
+   "doubt": true
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content / wrong speaker",
+   "quote": "Rabbi Abbahu derives from Psalm 22 that Esther is compared to the morning star - the last miracle before dawn",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     15
+    ],
+    "quote": "א\"ר זירא למה נמשלה אסתר לאילה"
+   },
+   "problem": "Rabbi Abbahu only explains Rebbi's view that dawn light branches out (l6-8). The Esther comparisons are by Rabbi Zeira (hind, l9-13) and Rabbi Asi (dawn, end of the night, l13-15); the page compares Esther to the dawn, not a morning star.",
+   "fix": "Rabbi Abbahu explains Rebbi's view from Psalm 22 (dawn spreads like a hind's antlers). Rabbi Zeira likens Esther to a hind, and Rabbi Asi likens her to the dawn: as dawn ends the night, Esther was the last of the miracles."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1 statement the page contradicts",
+   "quote": "the morning star (netz hachama) is stronger than moonlight",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     8
+    ],
+    "quote": "מה אילה זו קרניה מפצילות"
+   },
+   "problem": "No maxim says the morning star or sunrise is stronger than moonlight. The page gives Rebbi's reason that dawn light branches out to here and there like a hind's antlers.",
+   "fix": "that the light of dawn branches out like a hind's antlers (Rabbi Abbahu's reason for Rebbi)"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (P1, P3)",
+   "quote": "the ruling and a key principle about day-slaughter requirements",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     27
+    ],
+    "quote": "אימת אילימא"
+   },
+   "problem": "The Gemara asks when the incident happened (ordinary day or Yom Kippur), then cites the baraita of Rabbi Avin's father about pinching and the handful at night, and ends with an open challenge about the handful. No principle is stated.",
+   "fix": "the Gemara asks whether the incident was on an ordinary day or on Yom Kippur, cites a baraita that a bird pinched or a handful taken at night is burned, and begins to challenge the case of the handful.",
+   "doubt": true
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "glossary[1].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim not on the page",
+   "quote": "the morning star's light, which the Gemara considers stronger and more dangerous than moonlight",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     8
+    ],
+    "quote": "אף שחר זה מפציע לכאן ולכאן"
+   },
+   "problem": "The page says nothing about sunrise or a morning star being stronger or more dangerous than moonlight; it says dawn light branches out.",
+   "fix": "Remove; or gloss shachar: dawn, whose light branches out to here and there."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "glossary[2].en",
+    "sugyot[0].display.title",
+    "sugyot[0].learning.memoryAnchor"
+   ],
+   "severity": "S2",
+   "rule": "S2 mistranslation of shachar (P6)",
+   "quote": "analogized to Esther as the last miracle",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     15
+    ],
+    "quote": "למה נמשלה אסתר לשחר"
+   },
+   "problem": "Esther is likened to shachar, the dawn (end of the whole night), not to a morning star.",
+   "fix": "Shachar, dawn; Esther is likened to dawn, the end of the whole night, as she was the end of all the miracles."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "glossary[0].he"
+   ],
+   "severity": "S3",
+   "rule": "S3 term not on the page",
+   "quote": "מַחֲשֶׁבֶת עֲבֵרָה",
+   "problem": "The page's term is הרהורי עבירה.",
+   "fix": "הִרְהוּרֵי עֲבֵירָה"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker and wrong count",
+   "quote": "Rabbi Abbahu: Esther = the morning star",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     15
+    ],
+    "quote": "א\"ר אסי למה נמשלה אסתר"
+   },
+   "problem": "Rabbi Asi likens Esther to the dawn; Rabbi Abbahu says nothing about Esther. Also there are four maxims (sinful thoughts, end of summer, winter fever, relearning), not three including a morning star.",
+   "fix": "Four maxims (sinful thoughts, end of summer, winter fever, relearning old material). Rabbi Asi: Esther is likened to the dawn, the end of all the miracles."
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added sentence beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     15
+    ],
+    "quote": "אף אסתר סוף כל הנסים"
+   },
+   "problem": "Nothing on the page concerns doubts or stringency.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].display.hint"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "before the 'dawn' of messianic redemption",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "מה שחר סוף כל הלילה"
+   },
+   "problem": "The page says only that Esther was the end of all miracles as dawn is the end of the night; nothing about messianic redemption.",
+   "fix": "Delete the messianic framing."
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker and wrong content",
+   "quote": "then uses the third maxim to launch R. Abbahu's claim that Psalm 22 was Esther's own words about herself as the 'morning star,' the last miracle performed for the Jewish people",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     8
+    ],
+    "quote": "א\"ר אבהו מ\"ט דרבי"
+   },
+   "problem": "R. Abbahu explains Rebbi's view about sunlight; the Esther comparisons are R. Zeira's and R. Asi's. The list of 'four maxims' gives three and invents a morning-star maxim.",
+   "fix": "The Gemara lists four maxims (sinful thoughts, end of summer, winter fever, relearning); R. Abbahu then explains Rebbi from Psalm 22, and R. Zeira and R. Asi liken Esther to the hind and the dawn. R. Asi's claim that Esther was the last miracle is challenged from Hanukkah."
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 fabricated resolution",
+   "quote": "Purim was the last miracle performed for all Jews everywhere, while Hanukkah, though later, benefited only the Jews living in Eretz Yisrael",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "ניתנה לכתוב קא אמרינן"
+   },
+   "problem": "The Gemara answers that it speaks of miracles given to be written; for the view that Esther was not given to be written, it reads the verse as Rabbi Binyamin bar Yefet citing Rabbi Elazar (prayer of the righteous). No universal/local distinction appears.",
+   "fix": "The Gemara answers that Esther was the last miracle given to be written; for the view that Esther was not given to be written, the verse is read with R. Binyamin bar Yefet citing R. Elazar as about the prayer of the righteous."
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 fabricated resolution",
+   "quote": "Hanukkah, though later, was a local miracle limited to Eretz Yisrael",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "ניתנה לכתוב קא אמרינן"
+   },
+   "problem": "Same as coreMove: the answer is 'given to be written', then R. Binyamin bar Yefet.",
+   "fix": "Esther was the last miracle given to be written; for the one who holds Esther was not given to be written, the verse is about the prayer of the righteous (R. Binyamin bar Yefet citing R. Elazar)."
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 fabricated resolution",
+   "quote": "Hanukkah affected only Jews in Eretz Yisrael",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "ניתנה לכתוב קא אמרינן"
+   },
+   "problem": "The answer on the page is that it means miracles given to be written.",
+   "fix": "Answer: we speak of miracles given to be written. Challenge: for the view that Esther was not given to be written? Answer: he reads it as R. Binyamin bar Yefet citing R. Elazar: the prayer of the righteous is like a hind, the more they pray the more it is heard."
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 fabricated resolution",
+   "quote": "Hanukkah was local (only Eretz Yisrael)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "ניתנה לכתוב קא אמרינן"
+   },
+   "problem": "The page's answer is the 'given to be written' distinction.",
+   "fix": "Purim is the last miracle given to be written in Scripture; Hanukkah was not."
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 fabricated resolution",
+   "quote": "Hanukkah was only for Jews in Eretz Yisrael",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "ניתנה לכתוב קא אמרינן"
+   },
+   "problem": "The page answers with 'given to be written'.",
+   "fix": "Esther was the last miracle given to be written; for the view that Esther was not given to be written, the verse is read as about the prayer of the righteous."
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].display.title"
+   ],
+   "severity": "S2",
+   "rule": "S2 rests on a fabricated resolution",
+   "quote": "it asserts the universal/local distinction to answer the Hanukkah challenge",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "ניתנה לכתוב קא אמרינן"
+   },
+   "problem": "No universal/local distinction is on the page.",
+   "fix": "Rewrite around the 'given to be written' answer and the second answer from R. Binyamin bar Yefet."
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 later authority added beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     15
+    ],
+    "quote": "אף אסתר סוף כל הנסים"
+   },
+   "problem": "No ruling or Rambam on the page; aggada has no ruling here.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 later authority added beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     15
+    ],
+    "quote": "אף אסתר סוף כל הנסים"
+   },
+   "problem": "No ruling or Rambam on the page.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F25",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "the last great redemption before the eventual messianic dawn",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "מה שחר סוף כל הלילה"
+   },
+   "problem": "The page says only that Esther was the end of all miracles; messianic dawn is not on the page.",
+   "fix": "just as the dawn ends the whole night, Esther was the end of all the miracles (of those given to be written)."
+  },
+  {
+   "id": "F26",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].argumentFlow[2].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 statement the page contradicts",
+   "quote": "the netz hachama (morning star's light) is stronger and more intense than moonlight",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     8
+    ],
+    "quote": "אף שחר זה מפציע לכאן ולכאן"
+   },
+   "problem": "R. Abbahu gives the reason for Rebbi's view: dawn light branches out to here and there like a hind's antlers. No comparison of strength.",
+   "fix": "R. Abbahu: Rebbi's reason is Psalm 22, 'on the hind of the dawn': as a hind's antlers branch out, the dawn's light spreads to here and there."
+  },
+  {
+   "id": "F27",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 speakers and content dropped, wrong image",
+   "quote": "She was the 'morning star': the last divine miracle performed for all the Jewish people.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     13
+    ],
+    "quote": "מה אילה רחמה צר וחביבה על בעלה"
+   },
+   "problem": "The segment holds R. Zeira (Esther like a hind: beloved to Ahasuerus each hour as the first) and R. Asi (Esther like the dawn: end of all miracles). Neither sage is named, R. Zeira's teaching is missing, and dawn is turned into a morning star.",
+   "fix": "R. Zeira: Esther is likened to a hind, beloved to Ahasuerus every hour like the first. R. Asi: she is likened to the dawn; as dawn ends the night, Esther ends all the miracles."
+  },
+  {
+   "id": "F28",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line on an aggadic topic",
+   "quote": "Aggadic teachings: sinful thoughts are more spiritually damaging than the act itself; Esther's miracle (Purim) was the last universal miracle for all Jews.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "הרהורי עבירה קשו מעבירה"
+   },
+   "problem": "The topic is aggadic; finalRuling must be empty. It also repeats the fabricated 'universal' claim.",
+   "fix": "(empty)"
+  },
+  {
+   "id": "F29",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "Timeline of miracles: Exodus, Temple, Purim (last universal) - then Hanukkah (local)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "והא איכא חנוכה"
+   },
+   "problem": "The universal/local distinction is not on the page.",
+   "fix": "Purim: last miracle given to be written; Hanukkah: later, not written."
+  },
+  {
+   "id": "F30",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[1].item",
+    "sugyot[0].visualizableElements[1].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "Morning star: more intense, last light before dawn. Moonlight: reflected, gentler",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     8
+    ],
+    "quote": "מה אילה זו קרניה מפצילות"
+   },
+   "problem": "No intensity comparison on the page; the image is light branching like antlers.",
+   "fix": "Dawn light branches out like a hind's antlers."
+  },
+  {
+   "id": "F31",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S3",
+   "rule": "S3 secondary maxims left out",
+   "quote": "Sinful thoughts are more harmful than the sin itself",
+   "problem": "The end-of-summer maxim (l2-3) and the relearning maxim (l4-6) are not covered.",
+   "fix": "Add both maxims."
+  },
+  {
+   "id": "F32",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint",
+    "sugyot[1].display.hint"
+   ],
+   "severity": "S3",
+   "rule": "enrichment contract: hint must be a question; P16",
+   "quote": "apropos the dawn theme of the previous page",
+   "problem": "Hints are statements, not questions; s01 mentions the previous page only as placement.",
+   "fix": "Rewrite as questions."
+  },
+  {
+   "id": "F33",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].topicTags"
+   ],
+   "severity": "S3",
+   "rule": "P4 loose tags",
+   "quote": "morning star",
+   "problem": "Tag rests on the mistranslation; tags are not slugs.",
+   "fix": "dawn"
+  },
+  {
+   "id": "F34",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "a daily offering slaughtered before dawn is valid",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     30
+    ],
+    "quote": "לא זו בלבד אמרו"
+   },
+   "problem": "The baraita adds pinching and the handful at night to the tamid that is burned, so the tamid slaughtered before dawn is invalid.",
+   "fix": "The father of Rabbi Avin teaches: not only the tamid slaughtered at night is burned, but also a bird pinched or a handful taken at night."
+  },
+  {
+   "id": "F35",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer and wrong question",
+   "quote": "The mishna raises the confusion incident again and asks for its ruling",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     26
+    ],
+    "quote": "אימת אילימא בשאר ימות השנה"
+   },
+   "problem": "The Gemara quotes the Mishnah and asks when it happened: on an ordinary day there is no need for the High Priest, and on Yom Kippur there is no moonlight near dawn. It does not ask for a ruling.",
+   "fix": "The Gemara quotes the Mishnah's 'they slaughtered the tamid' and asks when this happened: not on ordinary days, since no High Priest is needed then; not on Yom Kippur, since there is no moonlight near dawn."
+  },
+  {
+   "id": "F36",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong reason",
+   "quote": "since a Yom Kippur context could carry different stakes than an ordinary weekday",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "לא סגיא דלאו כהן גדול"
+   },
+   "problem": "The Gemara's reason: on ordinary days the High Priest is not needed, and on Yom Kippur there is no moonlight at dawn.",
+   "fix": "because the Mishnah seems to mention the High Priest, which fits only Yom Kippur, yet on Yom Kippur there is no moonlight before dawn."
+  },
+  {
+   "id": "F37",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 misreports the baraita",
+   "quote": "The father of Rabbi Avin teaches: a daily offering slaughtered before dawn is invalid",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "מליקת העוף וקמיצת מנחה בלילה תשרף"
+   },
+   "problem": "The baraita's content is that pinching a bird and taking the handful at night also require burning; the write-up omits that and credits him with a general 'absolute daytime' principle.",
+   "fix": "The father of R. Avin teaches a baraita: not only the tamid, but also a bird pinched or a handful taken at night must be burned."
+  },
+  {
+   "id": "F38",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.memoryAnchor"
+   ],
+   "severity": "S2",
+   "rule": "S2 open discussion presented as settled (P1, P3)",
+   "quote": "The halacha is settled: a tamid slaughtered before dawn is invalid, full stop",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     31
+    ],
+    "quote": "בשלמא עולת העוף מאי דהוה הוה אלא קומץ"
+   },
+   "problem": "The amud ends with the Gemara challenging the handful case (why not return it?), cut off at the foot of the page. No step covers it and the resolution calls the matter settled.",
+   "fix": "The baraita rules that night pinching and a night handful are burned; the Gemara accepts the bird ('what was, was') and begins to challenge the handful, continued on the next amud."
+  },
+  {
+   "id": "F39",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added sentence beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     30
+    ],
+    "quote": "לא זו בלבד אמרו"
+   },
+   "problem": "Nothing on the page concerns doubt.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F40",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added sentence beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     30
+    ],
+    "quote": "לא זו בלבד אמרו"
+   },
+   "problem": "Nothing on the page concerns doubt.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F41",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 ruling derived by the write-up",
+   "quote": "The daytime requirement for slaughter is absolute.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "מליקת העוף וקמיצת מנחה בלילה תשרף"
+   },
+   "problem": "The baraita states that night pinching and a night handful are burned; 'absolute daytime requirement' is the write-up's own generalization, and the handful case is challenged at the end of the amud.",
+   "fix": "Baraita (father of R. Avin): a bird pinched or a handful taken at night is burned.",
+   "doubt": true
+  },
+  {
+   "id": "F42",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].type",
+    "sugyot[1].argumentFlow[2].type"
+   ],
+   "severity": "S3",
+   "rule": "P4 loose step type",
+   "quote": "ruling",
+   "problem": "Step 0 is a question, not a ruling.",
+   "fix": "question"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 62,
+  "rashiLinesChecked": 56,
+  "segmentsChecked": 9
+ },
+ "notChecked": [
+  "Whether the 28b maxims and the 29a maxims are all Rav Nachman's is read from context only; no argumentFlow speaker fields exist to check.",
+  "Megillah 15b and 7a references in Rashi checked only as transcribed, not looked up."
+ ]
+}

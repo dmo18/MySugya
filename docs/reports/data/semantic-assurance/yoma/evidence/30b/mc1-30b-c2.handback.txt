@@ -1,0 +1,6 @@
+Review mc1-30b-c2 on Yoma 30b is done. The findings are in /tmp/rv/mc1-30b-c2/findings.json, and reviewer_selfcheck.py reports no form problems.
+Rashi helper English: 4 lines have swapped English (1 and 11, 9 and 26), and Rashi 7 says "valid" where the Hebrew says פסולה (invalid).
+Write-up S1: R. Dostai bar Matun and Abaye are exchanged (Abaye is credited with R. Yochanan's citation, and R. Dostai bar Matun is shown asking Rav Yosef in 8 fields), and display.hint says "obligated a leper" where R. Yehuda exempts him.
+Write-up S2: finalRuling is filled with a ruling the page does not state; takeaway.text adds "The Rambam rules..."; ahaMoment adds a general rule about doubt; visualizableElements[0] says "rejected by the Mishnah" where a baraita rejects it; "three" leper statements where the page has two (doubtful).
+Not checked: the glossary claim that Rashi places the Chamber of Lepers teaching in the mishnah of Middot (it could not be settled from the page). I found no error in the shown Sefaria English or in the line ranges.
+mc1-30b-c2: S1=8 S2=5 S3=0

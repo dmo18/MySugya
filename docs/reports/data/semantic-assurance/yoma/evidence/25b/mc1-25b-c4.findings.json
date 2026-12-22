@@ -1,0 +1,422 @@
+{
+ "reviewId": "mc1-25b-c4",
+ "daf": "25b",
+ "pageReading": "L1-3 R. Yehuda: no lottery for coal pan; incense winner co-opts a neighbour. L3-4 deflected: one service. L4-6 some say: so other services need a lottery. L6-8 coal pan had to be stated (uncommon, enriches). L8-11 R. Chiyya: no lottery per service, twelve follow the tamid winner; settled. L11-15 who receives blood: slaughterer or sprinkler. L15-20 twelve spigots prove sprinkler. L20-22 Rav Acha son of Rava to Rav Ashi: mishna supports. L23-34 baraita: walking, R. Yosei skinning, R. Akiva cutting, R. Yosei HaGelili quality. L34-35 verse challenge, lean animal. L35-38 Rava: quality of meat, limb vs fat. L38-40 leg with head for bones. L40-43 head first from Lev 1:12; other 'peder', question continues (catchword).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title",
+    "sugyot[2].argumentFlow[5].label",
+    "sugyot[2].argumentFlow[5].text",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].misconceptions[1].misconception",
+    "sugyot[2].misconceptions[1].correction",
+    "sugyot[2].visualizableElements[1].item",
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Akiva",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "אמר רבא בין תנא"
+   },
+   "problem": "The statement that our tanna and R. Yosei both follow the quality of the meat is Rava's (line 35), not R. Akiva's.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].label",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[0].answer",
+    "sugyot[2].visualizableElements[0].item",
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "ר\"ע אומר דרך"
+   },
+   "problem": "The cut-up order (lines 28 to 31) is R. Akiva's, not Rava's.",
+   "fix": "R. Akiva"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name",
+   "quote": "Ben Azzai said before Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "לפני רבי עקיבא"
+   },
+   "problem": "Ben Azzai spoke before Rabbi Akiva, not Rava.",
+   "fix": "Ben Azzai said before Rabbi Akiva"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "דרך הפשטו היה קרב"
+   },
+   "problem": "The amud records an undecided dispute over the order of the limbs and states no halacha.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "זורק מקבל שמע מינה"
+   },
+   "problem": "Nothing on the amud or in Rashi says anything about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Side three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "או דילמא זורק מקבל"
+   },
+   "problem": "The question has only two sides; this is the second.",
+   "fix": "Side two: the sprinkler receives"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three sides of the question",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "או דילמא זורק מקבל"
+   },
+   "problem": "The Gemara poses two sides, not three.",
+   "fix": "The two sides of the question"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "since it is invalid by a non-priest",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "שהיא כשירה בזר"
+   },
+   "problem": "Rashi says slaughter is valid by a non-priest.",
+   "fix": "since it is valid by a non-priest"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "invalid by a non-priest",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "כשירה בזר"
+   },
+   "problem": "כשירה means valid; the English says the opposite.",
+   "fix": "valid by a non-priest; and if you say the slaughterer receives the blood,"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "answer the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "והכתיב כל נתח טוב"
+   },
+   "problem": "'Every good piece, the thigh and the shoulder' is a verse (Ezekiel 24:4), not a Mishnah.",
+   "fix": "How does the Gemara answer the challenge from the verse"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "This is the reading: 'how is the manner of its superior order",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39
+    ],
+    "quote": "הקודם קודם"
+   },
+   "problem": "The line reads 'whatever is first comes first: the head and the leg. Of'; the English belongs to entry 56.",
+   "fix": "first, whatever led first. The head and the leg - the"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "first, whatever led first.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56
+    ],
+    "quote": "כיצד דרך עילויו"
+   },
+   "problem": "The line reads 'This is our reading: how is the manner of its quality, the head and the leg'; the English belongs to entry 39.",
+   "fix": "This is the reading: 'how is the manner of its superior order: the head and the leg,"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "forelegs, and the breast and the gerah, and the two flanks,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "וסדר ניתוחו מפורש"
+   },
+   "problem": "The line says 'limb, and the order of its dismemberment is spelled out in tractate'; the English belongs to entry 53.",
+   "fix": "limb, and the order of its dismemberment is spelled out in tractate"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "limb, and the order of its dismemberment is spelled out in tractate",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53
+    ],
+    "quote": "והחזה והגרה ושתי הדפנות"
+   },
+   "problem": "The line lists the forelegs, breast, gerah and flanks; the English belongs to entry 44.",
+   "fix": "forelegs, and the breast and the gerah, and the two flanks,"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 verb mood",
+   "quote": "came for the incense and cast the lottery",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "באו והפיסו"
+   },
+   "problem": "This is the Mishnah's summons (imperative): new priests, come and cast lots; the English makes it a past-tense report.",
+   "fix": "come to the incense and cast lots"
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 added word",
+   "quote": "himself",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "לכוליה דם"
+   },
+   "problem": "'himself' is not in the line and suggests someone else would receive the rest.",
+   "fix": "he would not receive all of the blood",
+   "doubt": true
+  },
+  {
+   "id": "F17",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 wrong subject",
+   "quote": "through which he would pour",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "שהוא יוצק בהן"
+   },
+   "problem": "The pronoun most naturally refers to the laver, through whose spouts water pours; 'he' reads as Ben Katin pouring.",
+   "fix": "through which it pours",
+   "doubt": true
+  },
+  {
+   "id": "F18",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-025b-l18].en"
+   ],
+   "severity": "S3",
+   "rule": "added gloss contradicts Rashi",
+   "quote": "there are sometimes",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "תליסר הוי"
+   },
+   "problem": "Per Rashi (entries 29 to 36) a slaughterer who received would always need to wash, giving thirteen, not only when a non-priest slaughtered.",
+   "fix": "there would be thirteen",
+   "doubt": true
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S3",
+   "rule": "S3 loose explanation",
+   "quote": "in that the coal pan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "דחדא עבודה היא"
+   },
+   "problem": "The Gemara gives 'one service' as the reason there is no separate lottery; the text makes the missing lottery the meaning of 'one service'.",
+   "fix": "Coal pan and incense are one service, so one lottery covers both.",
+   "doubt": true
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S3",
+   "rule": "P1 catchword",
+   "quote": "The first proof's opening word",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "תא שמע"
+   },
+   "problem": "The word at the foot of 25a is only the catchword, the sentence opens on line 1 here, and 25a already had an earlier proof.",
+   "fix": "Delete that sentence.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 62,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "External editions and commentaries not on the page"
+ ]
+}

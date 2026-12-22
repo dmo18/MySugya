@@ -1,0 +1,119 @@
+{
+  "reviewId": "mc1-30a-c1",
+  "daf": "30a",
+  "pageReading": "L1: end of Rabbi Abba's sentence from 29b, 'it is a mitzva to rub' (Rashi: drops of urine on the legs). L1-4: the Gemara says this supports Rabbi Ami: a man may not go out with drops on his legs, since he looks like a kerut shofkha and brings a rumor of mamzerut on his children. L4-8: Rav Pappa: excrement in its place forbids Shema; the Gemara asks what case (visible is obvious, invisible impossible, Torah not given to angels) and answers: visible sitting, not standing. L8-13: the Gemara asks how this differs from excrement on his flesh or hands in the bathroom, where Rav Huna permits Shema and Rav Chisda forbids; answer: in its place the filth is great. L13-18: baraita on a meal: one who goes out to urinate washes one hand; if he spoke and lingered, both hands; not outside, because of suspicion, but at his seat, and returns the tefiach to the guests. L18-21: Rav Chisda: only for drinking; to eat he washes outside, since he is known to be fastidious. L21-22: Rav Nachman bar Yitzchak: for me even to drink. L22-27: Mishnah: no one enters the courtyard for service, even pure, until he immerses; the High Priest five immersions and ten sanctifications on that day, all in the sacred area on the Beit HaParva except this one; a linen sheet between him and the people. L28-33: Gemara: they asked ben Zoma why this immersion; he gives a kal vachomer from sacred-to-sacred and karet-to-karet to ordinary-to-sacred. L33-35: Rabbi Yehuda: serekh tevila, to remember old impurity and withdraw. L35-36: 'in what do they disagree?' with catchword באחולי; unresolved on this amud.",
+  "findings": [
+    {
+      "id": "F1",
+      "layer": "writeup",
+      "paths": ["sugyot[0].display.whats", "sugyot[0].learning.coreTension", "sugyot[0].learning.takeaway.text", "sugyot[0].argumentFlow[1].label", "sugyot[0].argumentFlow[1].text", "sugyot[0].argumentFlow[4].text", "sugyot[0].misconceptions[0].correction", "sugyot[0].quizSeeds[0].question", "sugyot[0].finalRuling", "sugyot[0].prerequisiteKnowledge[1]"],
+      "severity": "S1",
+      "rule": "S1 wrong speaker, P8",
+      "quote": "this supports Rav Huna",
+      "hebrew": {"src": "g", "lines": [1, 2], "quote": "מסייע ליה לרבי אמי דאמר רבי אמי"},
+      "problem": "Rav Huna and Rabbi Ami are exchanged throughout topic 0. The Gemara says the words support Rabbi Ami (L1-2), and it is Rav Huna who permits Shema with excrement on his flesh (L10: רב הונא אמר מותר). The summary and glossary have it right, so the screen also contradicts itself.",
+      "fix": "Supports Rabbi Ami / Rabbi Ami forbids going out with drops; in the dispute over excrement on one's flesh, Rav Huna permits Shema and Rav Chisda forbids; 'the dispute of Rav Huna and Rav Chisda'."
+    },
+    {
+      "id": "F2",
+      "layer": "writeup",
+      "paths": ["sugyot[0].learning.ahaMoment"],
+      "severity": "S1",
+      "rule": "S1 reversed ruling",
+      "quote": "that is the case in which he permits Shema",
+      "hebrew": {"src": "g", "lines": [5], "quote": "צואה במקומה א] אסור לקרות"},
+      "problem": "Rav Pappa forbids reciting Shema in this case; the write-up says he permits it.",
+      "fix": "and that is the case in which he forbids Shema."
+    },
+    {
+      "id": "F3",
+      "layer": "writeup",
+      "paths": ["sugyot[0].misconceptions[3].correction"],
+      "severity": "S2",
+      "rule": "S2 wrong layer credited",
+      "quote": "Rav Chisda limits the Mishnah to one who comes in to drink",
+      "hebrew": {"src": "g", "lines": [13], "quote": "ת\"ר הלכה בסעודה"},
+      "problem": "The rule Rav Chisda limits is a baraita (תנו רבנן), not a Mishnah.",
+      "fix": "Rav Chisda limits the baraita to one who comes in to drink."
+    },
+    {
+      "id": "F4",
+      "layer": "writeup",
+      "paths": ["sugyot[1].display.whats"],
+      "severity": "S2",
+      "rule": "S2 beyond the page (later practice added)",
+      "quote": "This became the accepted practice in later generations.",
+      "hebrew": {"src": "g", "lines": [35], "quote": "במאי קא מיפלגי"},
+      "problem": "Nothing on the page speaks of later practice; the topic ends with an open question.",
+      "fix": "Delete the sentence."
+    },
+    {
+      "id": "F5",
+      "layer": "writeup",
+      "paths": ["sugyot[1].learning.takeaway.text"],
+      "severity": "S2",
+      "rule": "S2 beyond the page",
+      "quote": "The Rambam rules in accordance with this view.",
+      "hebrew": {"src": "g", "lines": [35], "quote": "במאי קא מיפלגי"},
+      "problem": "A Rambam ruling is not on the page; the dispute is left open on this amud.",
+      "fix": "Delete the sentence."
+    },
+    {
+      "id": "F6",
+      "layer": "writeup",
+      "paths": ["sugyot[1].finalRuling"],
+      "severity": "S2",
+      "rule": "P3",
+      "quote": "The halacha follows this conclusion",
+      "hebrew": {"src": "g", "lines": [35], "quote": "במאי קא מיפלגי"},
+      "problem": "The topic's resolution says it is unresolved on this amud and the two reasons are a dispute; a bottom line declaring the halacha follows a conclusion is a ruling the page does not state.",
+      "fix": "Leave finalRuling empty (or give only the Mishnah's rule, named as the Mishnah's)."
+    },
+    {
+      "id": "F7",
+      "layer": "writeup",
+      "paths": ["sugyot[1].argumentFlow[4].text"],
+      "severity": "S1",
+      "rule": "S1 reversed term",
+      "quote": "one who enters either impure is exempt to karet",
+      "hebrew": {"src": "r", "lines": [48], "quote": "ענוש כרת הנכנס בטומאה"},
+      "problem": "Rashi says one who enters either place impure is liable to karet (ענוש כרת), not exempt.",
+      "fix": "one who enters either impure is liable to karet"
+    },
+    {
+      "id": "F8",
+      "layer": "rashiEn",
+      "paths": ["rashi[4].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English says the opposite of the Hebrew, P7",
+      "quote": "this is permitted for reciting the Shema",
+      "hebrew": {"src": "r", "lines": [4], "quote": "אסור זה לקרות"},
+      "problem": "Rashi says this one is forbidden to recite Shema; the English says permitted.",
+      "fix": "the anus, this one is forbidden to recite the Shema."
+    },
+    {
+      "id": "F9",
+      "layer": "rashiEn",
+      "paths": ["rashi[6].en", "rashi[21].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English does not translate its line (exchanged), P7",
+      "quote": "wash outside - so that they not say about him that he did not",
+      "hebrew": {"src": "r", "lines": [6], "quote": "הכניס ידיו דרך חור שבמחיצה"},
+      "problem": "The English of Rashi 6 and Rashi 21 are exchanged: line 6 says he put his hands through a hole in the partition, and line 21 says 'wash outside, so that they not say about him that he did not'.",
+      "fix": "rashi[6].en: 'inserted his hands through a hole in the partition. And Rav'; rashi[21].en: 'wash outside - so that they not say about him that he did not'."
+    },
+    {
+      "id": "F10",
+      "layer": "rashiEn",
+      "paths": ["rashi[26].en", "rashi[41].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English does not translate its line (exchanged), P7",
+      "quote": "since it occurs on every other day too; but the immersions",
+      "hebrew": {"src": "r", "lines": [26], "quote": "עליהן ואומר יש בכם הצריך ליטול"},
+      "problem": "The English of Rashi 26 and Rashi 41 are exchanged: line 26 says the attendant passes it to them and asks whether anyone needs to wash; line 41 says it occurs every day too, but the immersions.",
+      "fix": "rashi[26].en: 'to them and says: is there among you one who needs to wash,'; rashi[41].en: 'since it occurs on every other day too; but the immersions'."
+    }
+  ],
+  "counts": {"writeupFieldsChecked": 120, "rashiLinesChecked": 54, "segmentsChecked": 9},
+  "notChecked": ["Layout (segment line breaks) was checked only against the Vilna lines in the packet, not against a scan.", "Verse number for Rashi 8 (Psalms 35:10) checked from memory of the verse, not from a text on the page."]
+}

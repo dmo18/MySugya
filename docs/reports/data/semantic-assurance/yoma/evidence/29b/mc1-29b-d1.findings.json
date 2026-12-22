@@ -1,0 +1,596 @@
+{
+ "reviewId": "mc1-29b-d1",
+ "daf": "29b",
+ "pageReading": "Lines 1-3: continuing 29a's question on the baraita of Rabbi Avin's father (kometz taken at night is burned): why not return it and take a handful by day? He taught it and he gave its reason: service vessels consecrate even not at their time. Lines 3-8: anonymous objection (meitivei) from a baraita: offered by day, consecrated by day; inference: not at night. Answer: not consecrated to be offered, but consecrated to be disqualified. Lines 8-13: Rabbi Zeira objects from a mishna: showbread and bazichin arranged after Shabbat, bazichin burned on Shabbat, invalid; remedy: leave it to the next Shabbat, days on the table do not matter; why, let it be consecrated and disqualified. Lines 13-16: Rava: the objector objects well, and the father of Rabbi Avin cites a baraita; its tanna holds night is not lack of time, a day is. Line 16: then at twilight of Friday night let it be consecrated and disqualified. Lines 17-20: Ravina: he removed it beforehand; Mar Zutra or Rav Ashi: even if not, arranged not per its mitzva it is as if a monkey arranged it. Line 20: Mishna 'this was the rule in the Temple'. Lines 21-22: feet sanctified due to drops, why hands? Rabbi Abba: this says ... (line 23 catchword 'mitzva', continues on 30a). Nothing on the page says a night kometz is replaced by a new one.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling / direction",
+   "quote": "On hold, not valid: replacing a nighttime kometz",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "כלי שרת מקדשין אפילו שלא בזמנו"
+   },
+   "problem": "The page answers the question with the father of Rabbi Avin's reason: service vessels consecrate even out of their time, so the nighttime handful is consecrated and cannot be returned and replaced (it is burned, per his baraita begun on 29a). Nothing on the page says to leave the kometz and take a new one by day; the 'leave it' instruction (yanichenu, line 11) concerns the showbread left to the next Shabbat in Rabbi Zeira's mishna.",
+   "fix": "The nighttime kometz: consecrated by the service vessel, so it cannot be replaced"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling",
+   "quote": "The practical instruction follows from this: leave the kometz in place without burning it until day breaks, then take a new kometz at the proper time",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "יניחנו לשבת הבאה"
+   },
+   "problem": "The page answers the question with the father of Rabbi Avin's reason: service vessels consecrate even out of their time, so the nighttime handful is consecrated and cannot be returned and replaced (it is burned, per his baraita begun on 29a). Nothing on the page says to leave the kometz and take a new one by day; the 'leave it' instruction (yanichenu, line 11) concerns the showbread left to the next Shabbat in Rabbi Zeira's mishna.",
+   "fix": "Rava keeps the father of Rabbi Avin's view by explaining that his tanna holds night is not a lack of time while a day is; no instruction about the kometz follows."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling",
+   "quote": "The practical ruling is to leave the kometz in place overnight without burning it, and take a new kometz once day breaks - the nighttime kometz is treated as suspended rather than disqualified.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "כלי שרת מקדשין אפילו שלא בזמנו"
+   },
+   "problem": "The page answers the question with the father of Rabbi Avin's reason: service vessels consecrate even out of their time, so the nighttime handful is consecrated and cannot be returned and replaced (it is burned, per his baraita begun on 29a). Nothing on the page says to leave the kometz and take a new one by day; the 'leave it' instruction (yanichenu, line 11) concerns the showbread left to the next Shabbat in Rabbi Zeira's mishna.",
+   "fix": "The nighttime handful cannot be returned, because a service vessel consecrates it even before its time (consecrated to be disqualified); Rava upholds this as a baraita whose tanna holds night is not a lack of time; the showbread challenge is answered by Ravina and Mar Zutra/Rav Ashi."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling",
+   "quote": "the nighttime kometz waits for its moment rather than being thrown out",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "כלי שרת מקדשין אפילו שלא בזמנו"
+   },
+   "problem": "The page answers the question with the father of Rabbi Avin's reason: service vessels consecrate even out of their time, so the nighttime handful is consecrated and cannot be returned and replaced (it is burned, per his baraita begun on 29a). Nothing on the page says to leave the kometz and take a new one by day; the 'leave it' instruction (yanichenu, line 11) concerns the showbread left to the next Shabbat in Rabbi Zeira's mishna.",
+   "fix": "A service vessel consecrates its contents even before their time, enough to be disqualified, though not to be offered."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice)",
+   "quote": "This became the accepted practice in later generations.",
+   "problem": "Nothing on the page speaks of later practice.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "אמר רבא מאן דקא מותיב"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling",
+   "quote": "it is in a waiting state, and this temporal ambiguity drives the entire halachic analysis",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "כלי שרת מקדשין אפילו שלא בזמנו"
+   },
+   "problem": "The page answers the question with the father of Rabbi Avin's reason: service vessels consecrate even out of their time, so the nighttime handful is consecrated and cannot be returned and replaced (it is burned, per his baraita begun on 29a). Nothing on the page says to leave the kometz and take a new one by day; the 'leave it' instruction (yanichenu, line 11) concerns the showbread left to the next Shabbat in Rabbi Zeira's mishna.",
+   "fix": "The kometz is consecrated to be disqualified though not to be offered (line 7-8)."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (outside authority)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "אבל קדוש ליפסל"
+   },
+   "problem": "The Rambam is not on the page; a ruling from a later code is added.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling",
+   "quote": "Nighttime kometz = on hold. Wait for day, then take a fresh handful.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "כלי שרת מקדשין אפילו שלא בזמנו"
+   },
+   "problem": "The page answers the question with the father of Rabbi Avin's reason: service vessels consecrate even out of their time, so the nighttime handful is consecrated and cannot be returned and replaced (it is burned, per his baraita begun on 29a). Nothing on the page says to leave the kometz and take a new one by day; the 'leave it' instruction (yanichenu, line 11) concerns the showbread left to the next Shabbat in Rabbi Zeira's mishna.",
+   "fix": "Nighttime kometz: the vessel already consecrated it, so no fresh handful."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling",
+   "quote": "it settles the practical outcome (wait, then take a fresh handful)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "כלי שרת מקדשין אפילו שלא בזמנו"
+   },
+   "problem": "The page answers the question with the father of Rabbi Avin's reason: service vessels consecrate even out of their time, so the nighttime handful is consecrated and cannot be returned and replaced (it is burned, per his baraita begun on 29a). Nothing on the page says to leave the kometz and take a new one by day; the 'leave it' instruction (yanichenu, line 11) concerns the showbread left to the next Shabbat in Rabbi Zeira's mishna.",
+   "fix": "Rewrite around the real open point, e.g. how a day differs from night as lack of time."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling; P3",
+   "quote": "A nighttime kometz is not permanently disqualified - a new daytime kometz may be taken.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "כלי שרת מקדשין אפילו שלא בזמנו"
+   },
+   "problem": "The page answers the question with the father of Rabbi Avin's reason: service vessels consecrate even out of their time, so the nighttime handful is consecrated and cannot be returned and replaced (it is burned, per his baraita begun on 29a). Nothing on the page says to leave the kometz and take a new one by day; the 'leave it' instruction (yanichenu, line 11) concerns the showbread left to the next Shabbat in Rabbi Zeira's mishna. P3: no such ruling is stated.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling",
+    "sugyot[0].argumentFlow[5].text",
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "Priests must leave service to relieve themselves.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "רגלים משום ניצוצות אלא ידים"
+   },
+   "problem": "The page only quotes the Mishnah heading and asks why the hands (not only the feet) need sanctifying after urinating; nothing on the page says a priest must leave the service area. Quote appears in finalRuling; the same claim is in argumentFlow[5].text and quizSeeds[1].answer.",
+   "fix": "The Gemara asks why one who urinates must sanctify his hands as well as his feet (feet because of drops); Rabbi Abba begins an answer cut off at the foot of the page."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling",
+   "quote": "It is actually in a waiting state and can be followed by a valid daytime kometz.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "כלי שרת מקדשין אפילו שלא בזמנו"
+   },
+   "problem": "The 'misconception' (night kometz cannot be replaced) is what the page holds; the correction states the opposite of the page.",
+   "fix": "Misconception: the night kometz can be returned and retaken by day. Correction: the service vessel consecrated it even before its time, so it cannot."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling",
+   "quote": "Kometz removed at night: in waiting state. Dawn breaks: valid time resumes. New kometz taken in daytime.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "כלי שרת מקדשין אפילו שלא בזמנו"
+   },
+   "problem": "The page answers the question with the father of Rabbi Avin's reason: service vessels consecrate even out of their time, so the nighttime handful is consecrated and cannot be returned and replaced (it is burned, per his baraita begun on 29a). Nothing on the page says to leave the kometz and take a new one by day; the 'leave it' instruction (yanichenu, line 11) concerns the showbread left to the next Shabbat in Rabbi Zeira's mishna.",
+   "fix": "Kometz taken at night: placed in service vessel, consecrated to be disqualified, cannot be returned."
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling",
+   "quote": "The offering is left in place; the priest waits until daytime and takes a new, invalid kometz then.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "כלי שרת מקדשין אפילו שלא בזמנו"
+   },
+   "problem": "The page answers the question with the father of Rabbi Avin's reason: service vessels consecrate even out of their time, so the nighttime handful is consecrated and cannot be returned and replaced (it is burned, per his baraita begun on 29a). Nothing on the page says to leave the kometz and take a new one by day; the 'leave it' instruction (yanichenu, line 11) concerns the showbread left to the next Shabbat in Rabbi Zeira's mishna. The answer also calls the new kometz 'invalid', which contradicts its own claim.",
+   "fix": "It cannot be returned and retaken; the service vessel consecrated it even before its time (consecrated to be disqualified)."
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "invalid kometz",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "כלי שרת מקדשין אפילו שלא בזמנו"
+   },
+   "problem": "Within the answer's own claim, 'invalid' reverses the intended 'valid' (a new kometz taken properly), so the answer contradicts itself.",
+   "fix": "Rewrite whole answer as in the previous finding.",
+   "doubt": true
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / wrong content",
+   "quote": "The father of Rabbi Avin raises the question of whether a nighttime kometz can be replaced by a new daytime handful. Rabbi Zeira objects from a baraita: an offering whose proper time has not yet arrived cannot be disqualified by improper intent",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "מתיב רבי זירא סידר את הלחם"
+   },
+   "problem": "The Gemara asks the question and the father of Rabbi Avin answers it (lines 1-3). The baraita objection (lines 3-8) is anonymous (meitivei) and says what is offered by day is consecrated by day; nothing about improper intent. Rabbi Zeira objects from the showbread mishna (lines 8-13).",
+   "fix": "The Gemara asks why the handful is not returned; the father of Rabbi Avin says service vessels consecrate even before their time. An anonymous baraita objection (by day yes, night no) is answered: not consecrated to be offered, but consecrated to be disqualified. Rabbi Zeira objects from the showbread mishna."
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].argumentFlow[1].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content; P4 type",
+   "quote": "A baraita teaches: an offering whose proper time has not yet arrived cannot be disqualified by improper intent - suggesting nighttime kometz is in a protected state.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "כל הקרב ביום קדוש ביום"
+   },
+   "problem": "The baraita says what is offered by day is consecrated by day, and it is brought as an objection (meitivei), answered by 'not consecrated to be offered, but consecrated to be disqualified'. No improper intent, no protected state. Type 'proof' is also wrong (objection).",
+   "fix": "Objection from a baraita: what is offered by day is consecrated by day, implying not at night. Answer: not consecrated to be offered, but consecrated to be disqualified. Type: objection + answer."
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].argumentFlow[2].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content of objection",
+   "quote": "Rabbi Zeira: the baraita principle shows a nighttime kometz cannot simply be replaced - it has a valid future and must wait for its time.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "מתיב רבי זירא סידר את הלחם"
+   },
+   "problem": "Rabbi Zeira objects from the showbread mishna (arranged after Shabbat, may be left to the next Shabbat), challenging the father of Rabbi Avin: why is it not consecrated and disqualified? He does not argue from the baraita about the kometz.",
+   "fix": "Rabbi Zeira objects from a mishna: showbread arranged after Shabbat may be left to the next Shabbat; why is it not consecrated and disqualified?"
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].argumentFlow[3].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content; P4 type",
+   "quote": "Practical ruling: leave the offering in place overnight; in the morning take a new kometz properly.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "כיצד יעשה יניחנו לשבת הבאה"
+   },
+   "problem": "Lines 10-13 are the rest of the showbread mishna cited in Rabbi Zeira's objection (leave the bread until next Shabbat) and his question 'why? let it be consecrated and disqualified'. Not a ruling on the kometz; type 'resolution' wrong.",
+   "fix": "Mishna continues: leave the bread to the next Shabbat; even many days on the table do not matter. Why, if it should be consecrated and disqualified? (type objection)"
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / layer",
+   "quote": "Rabbi Zeira raises objections from a baraita about principles governing disqualified offerings.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "מתיב רבי זירא סידר את הלחם"
+   },
+   "problem": "Rabbi Zeira objects from a mishna about showbread; the baraita objection is anonymous.",
+   "fix": "An anonymous objection from a baraita, then Rabbi Zeira's objection from the showbread mishna."
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint"
+   ],
+   "severity": "S2",
+   "rule": "S2 misleading frame",
+   "quote": "The nighttime kometz question hinges on whether a 'disqualified' offering that can theoretically become valid (once day breaks) is in the same category as an offering whose time has permanently passed.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "אינו קדוש ליקרב אבל קדוש ליפסל"
+   },
+   "problem": "The page's distinction is consecrated to be offered vs consecrated to be disqualified, and night vs day as lack of time; the hint invents a framing in which the kometz may become valid. Also not a question.",
+   "fix": "Why can a handful placed in a service vessel at night not be returned, though it cannot be offered at night?"
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "priests who needed to relieve themselves would leave the service area",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "אלא ידים מאי טעמא"
+   },
+   "problem": "Not on the page (see F11); the page asks why hands need sanctifying.",
+   "fix": "The page closes with the Gemara's question why one who urinates sanctifies his hands, cut off in Rabbi Abba's answer."
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[1].misconception",
+    "sugyot[0].misconceptions[1].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Gemara applies it to nighttime offerings that will become valid at dawn.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "כל הקרב ביום קדוש ביום"
+   },
+   "problem": "No baraita about 'offerings not yet ready' is on the page, and the Gemara does not say nighttime offerings become valid at dawn.",
+   "fix": "Replace with a misconception about the baraita's inference (by day yes, night no) and the answer 'consecrated to be disqualified'."
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].text"
+   ],
+   "severity": "S3",
+   "rule": "S3 secondary detail left out",
+   "quote": "Rava says both Rabbi Zeira's objection and the father of Rabbi Avin's principle are correctly stated - they resolve different aspects of the question.",
+   "problem": "The flow omits the answer on lines 1-3 (service vessels consecrate out of time), the answer on lines 7-8, Rava's night/day distinction, the twilight challenge (line 16) and the answers of Ravina and Mar Zutra/Rav Ashi (lines 17-20). Rava's 'different aspects' is loose: he says the father of Rabbi Avin cites a baraita whose tanna holds night is not a lack of time.",
+   "fix": "Add those steps."
+  },
+  {
+   "id": "F25",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English opposite of Hebrew (P7)",
+   "quote": "to be invalid",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "ליקרב להיות כשר"
+   },
+   "problem": "Rashi says להיות כשר, to be valid (fit) to be offered.",
+   "fix": "To be sacrificed - to be valid"
+  },
+  {
+   "id": "F26",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en",
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English exchanged between lines (P7)",
+   "quote": "is not merely a statement of the Amoraim, of which we would say it stands refuted, but rather a baraita that a tanna taught,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "אבל קדוש להיות מוכשר באותה"
+   },
+   "problem": "Rashi 14's English belongs to line 39 (לאו שמעתתא דאמוראי ... מתניתא תנא) and Rashi 39's English ('to be sacrificed, but it is consecrated to become fit with that same') belongs to line 14.",
+   "fix": "Exchange the two English lines."
+  },
+  {
+   "id": "F27",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en",
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English exchanged between lines (P7)",
+   "quote": "the conclusion of our sugya does not consider the first day's arrangement",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "ובלינה אם לן"
+   },
+   "problem": "Rashi 17 (ובלינה אם לן וזו גם היא נפסלת) has 24's English and Rashi 24 (מסקנא דשמעתין לא חשיב סידור) has 17's English.",
+   "fix": "Exchange the two English lines."
+  },
+  {
+   "id": "F28",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en",
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English exchanged between lines (P7)",
+   "quote": "together with the bread. How shall he proceed: he shall leave it - on the table until the following Shabbat. It should become consecrated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "דקי\"ל בזבחים"
+   },
+   "problem": "Rashi 18 (בלינה דקי\"ל בזבחים ... עמוד) has 35's English, and Rashi 35 (עם הלחם]: כיצד יעשה יניחנו) has 18's English.",
+   "fix": "Exchange the two English lines."
+  },
+  {
+   "id": "F29",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en",
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English exchanged between lines (P7)",
+   "quote": "the tanna cited by the father of Rabbi Avin, that night is not a lack of time, since it was fit",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "פסולה. שלא נסדרה בשבת"
+   },
+   "problem": "Rashi 21 (פסולה. שלא נסדרה בשבת לעמוד) has 41's English and Rashi 41 (תנא דאבוה דר' אבין לילה לא הוי חסרון זמן) has 21's English.",
+   "fix": "Exchange the two English lines."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 40,
+  "rashiLinesChecked": 54,
+  "segmentsChecked": 7
+ },
+ "notChecked": [
+  "Rashi 31-32 'Rabbeinu Chananel of Rome' for ר\"ח איש רומי: identity of the figure cannot be shown from the page.",
+  "Rashi 20 'cannot be re-tithed' for שאין חוזרת עוד לטבלה: loose but metaphorically defensible; not filed.",
+  "topicTags are display labels rather than slugs (format, not meaning)."
+ ]
+}

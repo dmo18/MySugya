@@ -1,0 +1,228 @@
+{
+ "reviewId": "mc1-28a-c6",
+ "daf": "28a",
+ "pageReading": "Lines 1-5: (continuing 27b, second version of an objection) limbs and fats are end of day service; removal of ashes is start of day service (R. Yochanan: sanctified hands for ashes need not sanctify next day); 'rather, difficult'. Rashi deletes this. Lines 5-7: rather, R. Asi in R. Yochanan's name: non-priest who arranged two logs is liable, complete service. Lines 7-11: Rava: then it needs a lottery; but baraita: ashes winner wins logs; rather, a lottery of its own; as we said. Lines 11-14: is that to say lottery only where non-priest liable? slaughter: start of day service. Lines 14-18: second 'is that to say' (Rashi deletes). Lines 18-21: Mar Zutra or Rav Ashi: we learned (Mishnah) time of slaughter, not time of logs. Lines 21-22: rejected: teaches what has no remedy. Line 23 end of chapter. Lines 24-33: Mishnah: look for daylight; barkai; Matya ben Shmuel; moonlight mistake; High Priest to immersion; covering feet needs immersion, urinating needs hands and feet sanctification. Line 34 catchword Gemara.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "it is a complete service - for its arranging is finished.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "ודתרומת הדשן הכא"
+   },
+   "problem": "The English is that of entry 7. The Hebrew speaks of the removal of the ashes, already counted in the dispute of Rav and Levi.",
+   "fix": "and about the removal of the ashes here, since we already enumerated them regarding the dispute of Rav and Levi"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "and about the removal of the ashes here, since we already enumerated them regarding the dispute of Rav and Levi",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "ועבודה תמה"
+   },
+   "problem": "The English is that of entry 2. The Hebrew says 'and it is a complete service: its arranging is finished'.",
+   "fix": "it is a complete service - for its arranging is finished."
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "is exempt, because it is followed by the arranging of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "חייב עליה"
+   },
+   "problem": "The Hebrew says the non-priest is liable (completing Rashi 12, 'did not count it among those for which a non-priest is liable'); the English says exempt.",
+   "fix": "is liable, because it is followed by the arranging of"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "in the Gemara. Why did they need this - to go up",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "והוא גמר סידור מערכה"
+   },
+   "problem": "The English is that of entry 31. The Hebrew says it completes the arranging of the wood-pile, whereas the arranging of the limbs.",
+   "fix": "and it is the completion of the arranging of the wood-pile, whereas the arranging of the limbs,"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "and it is the completion of the arranging of the wood-pile, whereas the arranging of the limbs,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "למה הוצרכו לכך"
+   },
+   "problem": "The English is that of entry 16. The Hebrew says 'in the Gemara. Why did they need this: to go up'.",
+   "fix": "in the Gemara. Why did they need this - to go up"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "a non-priest is exempt to death requires a lottery",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "חייב עליה מיתה"
+   },
+   "problem": "The Gemara speaks of a complete service for which a non-priest is liable to death, not exempt.",
+   "fix": "a non-priest is liable to death requires a lottery"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[9].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term against Rashi",
+   "quote": "the slaughter of the daily offering is valid at night",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "שהשחיטה פסולה בלילה"
+   },
+   "problem": "Rashi says slaughter is invalid at night; the text says valid.",
+   "fix": "the slaughter of the daily offering is invalid at night"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "since the baraita has the appointed one say",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "אף אנן נמי תנינא"
+   },
+   "problem": "The proof is from a Mishnah (we too have learned), not a baraita.",
+   "fix": "since the Mishnah has the appointed one say"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Yet a Mishnah says whoever won the removal of the ashes",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "והתניא מי שזכה"
+   },
+   "problem": "The source is a baraita (והתניא), not a Mishnah.",
+   "fix": "Yet a baraita says whoever won the removal of the ashes"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "תקנתא קתני"
+   },
+   "problem": "Nothing on the page or in Rashi says anything about later practice; the lines only reject a proof.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "תקנתא קתני"
+   },
+   "problem": "The page states no halachic ruling; the topic is analytical and the field turns the write-up's summary into halacha.",
+   "fix": "Leave finalRuling empty."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 90,
+  "rashiLinesChecked": 45,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "Outside verse wording (Leviticus 19, Ezekiel 21, Psalms 77, I Samuel 24, Nazir 54b) checked from memory only, not looked up."
+ ]
+}

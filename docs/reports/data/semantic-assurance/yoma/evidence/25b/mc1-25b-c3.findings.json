@@ -1,0 +1,247 @@
+{
+ "reviewId": "mc1-25b-c3",
+ "daf": "25b",
+ "pageReading": "L1-3: Come and hear, R. Yehuda: no lottery for the coal pan; the incense winner tells the one with him 'win with me in the coal pan'. L3-4: rejected, coal pan and incense are one service. L4-8: some say: specifically those, other services need a lottery; answered: the coal pan needed stating since it is uncommon and enriches, lest it get its own lottery. L8-11: R. Chiyya's baraita: no lottery per service; twelve brother priests are drawn with the tamid winner; learn from it. L11: Mishnah 'second lottery'. L12-15: question: who receives, slaughterer (sprinkler out of fondness would not receive all) or sprinkler (a non-priest sometimes slaughters). L15-20: Ben Katin's twelve spigots; if slaughterer received there would be thirteen; so sprinkler receives. L20-22: Rav Acha son of Rava to Rav Ashi: we learned it too, slaughterer slaughtered, receiver received and comes to sprinkle. L23: Mishnah Ben Azzai before R. Akiva; baraita: walking order (L23-25), R. Yosei skinning (L25-28), R. Akiva dissection (L28-31), R. Yosei HaGelili quality (L31-34). L34-35 challenge from Ezekiel 24:4, answered lean animal. L35-38 Rava: our tanna and R. Yosei both follow quality, limb vs fat. L38-40 leg with head because head is bony. L40-43 head first by all, baraita on Lev 1:12; 'and the other: the other peder, for what' cut off, L44 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Ben Azzai said before Rava, etc.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "אמר בן עזאי לפני רבי עקיבא"
+   },
+   "problem": "The Mishnah quoted on line 23 has Ben Azzai speaking before R. Akiva, not Rava.",
+   "fix": "Ben Azzai said before R. Akiva, etc."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title",
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].argumentFlow[2].label",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].argumentFlow[5].label",
+    "sugyot[2].argumentFlow[5].text",
+    "sugyot[2].misconceptions[1].misconception",
+    "sugyot[2].misconceptions[1].correction",
+    "sugyot[2].visualizableElements[0].item",
+    "sugyot[2].visualizableElements[1].item",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, two sages exchanged (P8)",
+   "quote": "Rava says it was brought up the way it is cut up",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "ר\"ע אומר דרך ניתוחו היה קרב"
+   },
+   "problem": "R. Akiva and Rava are exchanged through the topic: the order by dismemberment (ניתוחו, lines 28 to 29) is R. Akiva's, and the statement that our tanna and R. Yosei both follow the quality of the meat (line 35) is Rava's (אמר רבא). The summary has them right, so the screen also contradicts itself.",
+   "fix": "R. Akiva: the way it is cut up; Rava: our tanna and R. Yosei both follow the quality of the meat. Apply in every listed field."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     25
+    ],
+    "quote": "ר' יוסי אומר"
+   },
+   "problem": "The topic is a dispute among tannaim on the order of the limbs, undecided on this amud (its own resolution says so); no ruling is stated, and the text filled in is the takeaway, not a ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "ש\"מ זורק מקבל"
+   },
+   "problem": "The page concludes only that the sprinkler receives; nothing on the page mentions the Rambam or any later codification.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].label",
+    "sugyot[1].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Side three: the sprinkler receives",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "או דילמא זורק מקבל"
+   },
+   "problem": "The question has two sides (slaughterer or, או דילמא, sprinkler). 'Side three' and 'The three sides of the question' give a wrong count; the item itself lists only two.",
+   "fix": "Side two: the sprinkler receives; The two sides of the question."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "the Mishnah (Leviticus 1) requires priests",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24,
+     26
+    ],
+    "quote": "והקריבו הכהנים את הדם מקבלה ואילך מצות כהונה"
+   },
+   "problem": "Rashi derives the priestly requirement from the verse in Leviticus 1, not from a Mishnah.",
+   "fix": "the verse (Leviticus 1) requires priests"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that slaughter alone needs no washing, but receiving does.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "שהשחיטה אינה טעונה קידוש ידים ורגלים"
+   },
+   "problem": "The Gemara says only 'there would be thirteen'; that slaughter needs no washing and receiving does is Rashi's explanation.",
+   "fix": "Rashi: slaughter alone needs no washing, but receiving does."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (valid/invalid)",
+   "quote": "slaughter needs no washing even by a priest because it is invalid by a non-priest",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "עבודה שהיא כשירה בזר"
+   },
+   "problem": "Rashi's reason is that slaughter is valid (כשירה) by a non-priest; 'invalid' reverses it and contradicts argumentFlow[4] and the Rashi line.",
+   "fix": "because it is valid by a non-priest"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says the opposite (P7)",
+   "quote": "invalid by a non-priest; and if you say the slaughterer receives the blood,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "כשירה בזר ואי אמרת שוחט מקבל"
+   },
+   "problem": "כשירה בזר means valid by a non-priest; the English says invalid.",
+   "fix": "valid by a non-priest; and if you say the slaughterer receives the blood,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en",
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English exchanged between lines (P7)",
+   "quote": "and makes wealthy those occupied with it, as we say",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "ונותן על המזבח הפנימי להקטיר את הקטורת"
+   },
+   "problem": "The English of Rashi 4 and Rashi 14 is exchanged: line 4 says he places the coals on the inner altar to burn the incense on them, as we derive further on; line 14 says it enriches those occupied with it, as we say.",
+   "fix": "rashi[4].en: and places them on the inner altar, to burn the incense upon them, as we derive further on; rashi[14].en: and makes wealthy those occupied with it, as we say"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en",
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English exchanged between lines (P7)",
+   "quote": "the tail-piece and the leg.' In the manner of its superior order - the manner of the best",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "וקאמר ר' יהודה לא היו מפיסין מי"
+   },
+   "problem": "The English of Rashi 7 and Rashi 54 is exchanged: line 7 is R. Yehuda's statement about the lottery; line 54 is the end of the dismemberment order and the lemma 'the way of its quality'.",
+   "fix": "rashi[7].en: And Rabbi Yehuda says: they would not cast the lottery for who; rashi[54].en: the tail-piece and the leg.' In the manner of its superior order - the manner of the best"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 62,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "The Tamid mishna wording cited by Rav Acha son of Rava and Rashi's Tamid 31a reference could not be checked from the packet."
+ ]
+}

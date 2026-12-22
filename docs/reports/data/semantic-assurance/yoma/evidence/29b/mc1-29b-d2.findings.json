@@ -1,0 +1,304 @@
+{
+ "reviewId": "mc1-29b-d2",
+ "daf": "29b",
+ "pageReading": "l1-3: Gemara answers the question of restoring the night handful: he taught the baraita and said service vessels consecrate even out of time. l3-8: objection from the principle baraita (by day consecrated by day, by night at night, both); inference: day yes, night no; answer: perhaps not consecrated to be offered but consecrated to be disqualified. l8-12: Rabbi Zeira objects from the mishna of showbread arranged after Shabbat then incense burned on Shabbat (disqualified); how shall he act, leave it until next Shabbat; why, it should be consecrated and disqualified. l13-16: Rava: the objector objects well and the father of Rabbi Avin also states a baraita, holding night is not lack of time, a day is. l16-20: when Shabbat evening comes it should be consecrated and disqualified; Ravina: that he removed it first; Mar Zutra or Rav Ashi: even if not, arranged not by its mitzva, like a monkey arranged it. l20-22: this was the principle in the Temple; granted feet (drops), why hands; Rabbi Abba: this says ... (cut off). l23 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en",
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line (swapped)",
+   "quote": "lacking its time and is consecrated so as to become disqualified",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     4
+    ],
+    "quote": "כל הקרב ביום. כגון"
+   },
+   "problem": "Rashi 4 and 51 carry each other's English: line 4 (since this is called a handful, the rest are leftovers; anything sacrificed by day, such as) is given 51's English about arranging the showbread, and 51 is given 4's.",
+   "fix": "Swap the two English lines back."
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en",
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line (swapped)",
+   "quote": "there its seven days as required, so it is lacking its",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9,
+     9
+    ],
+    "quote": "ומנחתם ונסכיהם אפילו בלילה"
+   },
+   "problem": "Rashi 9 (quotes 'and their meal-offerings and their libations, even at night') shows English about seven days and lack of time, and Rashi 22 shows 9's English.",
+   "fix": "Swap the two English lines back."
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en",
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line (swapped)",
+   "quote": "lacking a whole day's worth of time, which counts as a lack of time",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33,
+     33
+    ],
+    "quote": "והקטיר הבזיכין בשבת כיצד יעשה"
+   },
+   "problem": "Rashi 33 (Rabbeinu Chananel's reading, 'and he burned the frankincense vessels on Shabbat, how shall he proceed') shows English that belongs to 44 (a day is lack of time), and 44 shows 33's English.",
+   "fix": "Swap the two English lines back."
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed word",
+   "quote": "to be invalid",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "להיות כשר ליקרב"
+   },
+   "problem": "Hebrew says 'to be fit to be sacrificed' (כשר); English says 'invalid'.",
+   "fix": "To be sacrificed - to be fit to be sacrificed."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].argumentFlow[3].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "leave the offering in place overnight; in the morning take a new kometz properly.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     12
+    ],
+    "quote": "יניחנו לשבת הבאה"
+   },
+   "problem": "Step 3 (l10-l12) is about the showbread in Rabbi Zeira's mishna, left on the table until the next Shabbat, then the Gemara asks why it is not consecrated and disqualified. Nothing there concerns a kometz or taking a new one in the morning.",
+   "fix": "The mishna says he should leave the shewbread until next Shabbat; the Gemara objects that it should be consecrated and disqualified."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].display.title",
+    "sugyot[0].quizSeeds[0].answer",
+    "sugyot[0].finalRuling",
+    "sugyot[0].visualizableElements[0].item",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].misconceptions[1].correction",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].learning.learnerQuestion"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling / central thesis",
+   "quote": "the nighttime kometz is treated as suspended rather than disqualified",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "כלי שרת מקדשין אפילו שלא בזמנו"
+   },
+   "problem": "The whole topic says the nighttime handful is on hold and a fresh daytime handful may be taken. The page says the opposite: service vessels consecrate even out of time (l1-2), the inference is that it is consecrated to be disqualified (l7-8), and Rava and Ravina keep it consecrated and disqualified (l13-16). No fresh handful is mentioned anywhere.",
+   "fix": "Rewrite resolution, coreMove, takeaway, ahaMoment, memoryAnchor, title, quiz answer, misconception corrections, finalRuling and timeline: a handful put in a service vessel is consecrated even before its time, so it is consecrated to be disqualified; the topic is the debate over Rabbi Avin's father's baraita and the showbread objection."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].argumentFlow[1].label",
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].display.whats",
+    "sugyot[0].display.hint",
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker and source",
+   "quote": "an offering whose proper time has not yet arrived cannot be disqualified by improper intent",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     10
+    ],
+    "quote": "מתיב רבי זירא סידר את הלחם"
+   },
+   "problem": "Invented baraita about disqualification by improper intent. The baraita on the page is the principle that what is sacrificed by day is consecrated by day (l3-8) and says disqualification is possible (קדוש ליפסל). Rabbi Zeira's objection is the showbread mishna (l8-12), not a Mishnah principle about the kometz and not 'from a baraita'. The father of Rabbi Avin does not 'raise the question'; he taught a baraita.",
+   "fix": "Describe the principle baraita (l3-8), then Rabbi Zeira's objection from the showbread mishna (l8-12), and say the father of Rabbi Avin taught a baraita."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].text",
+    "sugyot[0].argumentFlow[5].label",
+    "sugyot[0].quizSeeds[1].answer",
+    "sugyot[0].quizSeeds[1].question",
+    "sugyot[0].visualizableElements[1].item",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].finalRuling",
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1 invented content",
+   "quote": "must leave the service area before doing so",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     22
+    ],
+    "quote": "בשלמא רגלים משום ניצוצות אלא ידים"
+   },
+   "problem": "The page has no rule that a priest leaves the service area. Line 20-22 is the end of a mishna principle, and the Gemara asks why hands (not only feet) need sanctifying, answered by Rabbi Abba. A 'Temple hygiene protocol' and a 'euphemism used throughout' are not on the Hebrew.",
+   "fix": "Say the Gemara asks why hands need sanctifying where feet are due to drops of urine, and that Rabbi Abba answers (cut off at the end of the page)."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].text",
+    "sugyot[0].argumentFlow[4].label",
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 misleading",
+   "quote": "Rava says both Rabbi Zeira's objection and the father of Rabbi Avin's principle are correctly stated - they resolve different aspects of the question.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "וקסבר לילה אין מחוסר זמן יום מחוסר זמן"
+   },
+   "problem": "Rava affirms the objection is well made and the baraita is a tannaitic source, then explains the baraita holds that night is not lack of time but a day is. 'Different aspects of the status' is not said, and the Gemara's further objection and the answers of Ravina and Mar Zutra/Rav Ashi (l16-19) have no step.",
+   "fix": "State the tanna holds night is not lack of time, day is; add the Gemara's objection on Shabbat evening and the two answers."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "הוא תני לה והוא אמר לה"
+   },
+   "problem": "Three claims not on the page: a general rule that doubt is treated stringently, that the Rambam rules this way, and that it became accepted practice in later generations.",
+   "fix": "Delete the three sentences."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason / omitted answer",
+   "quote": "when altar service is valid",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "נהדרה ונהדר ונקמצה ביממא"
+   },
+   "problem": "The step adds 'when altar service is valid' (not said) and stops at the question, leaving out the Gemara's answer on the same lines that service vessels consecrate even not at their time.",
+   "fix": "Add the answer: he taught the baraita and said that service vessels consecrate even out of time."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "glossary[1].en",
+    "glossary[1].he"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "a biblical euphemism for relieving oneself (defecation)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     21
+    ],
+    "quote": "בשלמא רגלים משום ניצוצות"
+   },
+   "problem": "The Hebrew of the page never uses כסוי רגלים; it says רגלים (feet, due to drops), and the term is a Mishnaic euphemism if anything, not biblical.",
+   "fix": "Remove the entry or mark it as appearing only in the English shown, and drop 'biblical'.",
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 clarifying wording",
+   "quote": "can no longer be re-tithed",
+   "problem": "Hebrew says it can no longer return to being untithed (tevel), not 're-tithed'.",
+   "fix": "it can no longer return to being untithed."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 45,
+  "rashiLinesChecked": 54,
+  "segmentsChecked": 7
+ },
+ "notChecked": [
+  "relatedSugyot ids and the 29a/30a pages (outside the packet)",
+  "the Sefaria English was read and no error found, so no segmentEn findings"
+ ]
+}

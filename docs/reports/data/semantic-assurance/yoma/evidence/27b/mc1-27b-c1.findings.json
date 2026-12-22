@@ -1,0 +1,131 @@
+{
+  "reviewId": "mc1-27b-c1",
+  "daf": "27b",
+  "pageReading": "Line 1: end of Rav Hamnuna's report begun on 27a: 'hevei omer zeh taleh' (it is the lamb); Rashi 1-13: the morning tamid, for which the verse obligated (hizkikkha) a new woodpile each morning; the wood and fire in the young bull's passage refer to the morning woodpile because the passage of 'Tzav' had not yet been said. Lines 1-4: R. Asi in R. Yochanan's name: a zar who arranged the ma'arakha is liable (Rashi: death); how is it fixed: dismantle and rearrange; what does that help; rather a zar dismantles (Rashi: no priest needed) and a priest rearranges. Lines 4-6: R. Zeira objects: is there a service valid at night yet invalid by a zar? Lines 6-11: challenges: limbs and fats (end of day service), terumat hadeshen (start of day service, proven by R. Asi/R. Yochanan on sanctifying hands); so it is difficult. Lines 11-13: restated: a zar who arranged the two logs (shnei gezirei etzim) is liable since it is a day service. Lines 13-17: Rava: then it should need a lottery; it escaped him that a baraita says the winner of terumat hadeshen won the ma'arakha and the two logs. Lines 16-19: does a day service need a lottery and a night one not? limbs and fats: end of day service; terumat hadeshen: because of an incident. Lines 20-23: does a day service with death liability need a lottery and one without not? slaughter differs, start of service. Lines 23-28: Mar Zutra or Rav Ashi: the mishna names only the time of slaughter, not the two logs; answer: it names what has no remedy, not what has a remedy (Rashi: logs are dismantled and rearranged by day). Lines 28-29: another version: R. Zeira: is there a service with another service after it that is invalid by a zar? Line 30: catchword, continues on 28a.",
+  "findings": [
+    {
+      "id": "F1",
+      "layer": "rashiEn",
+      "paths": ["rashi[1].en"],
+      "severity": "S1",
+      "rule": "S1 reversed term; P7",
+      "quote": "the verse exempt you regarding it to a fresh arrangement of wood",
+      "hebrew": {"src": "r", "lines": [1], "quote": "הזקיקך הכתוב בו למערכת עצים"},
+      "problem": "הזקיקך means the verse obligated/bound you; the English says exempt, the reverse.",
+      "fix": "the verse obligated you regarding it to a fresh arrangement of wood"
+    },
+    {
+      "id": "F2",
+      "layer": "writeup",
+      "paths": ["sugyot[0].learning.coreMove"],
+      "severity": "S1",
+      "rule": "S1 reversed term",
+      "quote": "the verse exempt a new arrangement of wood for it every morning",
+      "hebrew": {"src": "r", "lines": [1], "quote": "הזקיקך הכתוב בו למערכת עצים"},
+      "problem": "Rashi says the verse obligated a new arrangement for the morning tamid; the write-up says exempt, contradicting Rashi and the other fields of the topic.",
+      "fix": "the verse requires a new arrangement of wood for it every morning"
+    },
+    {
+      "id": "F3",
+      "layer": "rashiEn",
+      "paths": ["rashi[21].en"],
+      "severity": "S1",
+      "rule": "S1 reversed term; P7",
+      "quote": "at night yet valid by a non-priest",
+      "hebrew": {"src": "r", "lines": [21], "quote": "בלילה שפסולה בזר"},
+      "problem": "שפסולה בזר is invalid by a non-priest; the English says valid.",
+      "fix": "at night yet invalid by a non-priest"
+    },
+    {
+      "id": "F4",
+      "layer": "rashiEn",
+      "paths": ["rashi[31].en", "rashi[35].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English does not translate its line (exchanged); P7",
+      "quote": "a remedy - if he arranged them at night, he dismantles them",
+      "hebrew": {"src": "r", "lines": [31], "quote": "המזרח ועת לשחוט את התמידין"},
+      "problem": "The English of Rashi 31 and Rashi 35 are exchanged: 31 says 'the east had lit up and it was time to slaughter the daily offerings' and 35 says 'a remedy, if he arranged them at night he dismantles them'.",
+      "fix": "rashi[31].en: 'the east had lit up and it was time to slaughter the daily-offerings,'; rashi[35].en: 'a remedy - if he arranged them at night, he dismantles them'"
+    },
+    {
+      "id": "F5",
+      "layer": "writeup",
+      "paths": ["sugyot[1].display.title", "sugyot[1].display.whats", "sugyot[1].learning.coreMove", "sugyot[1].learning.resolution", "sugyot[1].learning.takeaway.text", "sugyot[1].learning.memoryAnchor", "sugyot[1].argumentFlow[6].label", "sugyot[1].argumentFlow[6].text", "sugyot[1].argumentFlow[8].text", "sugyot[1].argumentFlow[12].text", "sugyot[1].argumentFlow[14].text", "sugyot[1].misconceptions[2].misconception", "sugyot[1].misconceptions[2].correction", "sugyot[1].misconceptions[3].misconception", "sugyot[1].misconceptions[3].correction", "sugyot[1].quizSeeds[2].answer", "sugyot[1].quizSeeds[3].question"],
+      "severity": "S1",
+      "rule": "S1 wrong number",
+      "quote": "three logs",
+      "hebrew": {"src": "g", "lines": [12], "quote": "שני גזירי עצים"},
+      "problem": "The Gemara, the baraita, the mishna discussion and Rashi all speak of the two logs (שני גזירי עצים); the topic says three logs throughout, contradicting the summary, glossary and the Hebrew.",
+      "fix": "two logs"
+    },
+    {
+      "id": "F6",
+      "layer": "writeup",
+      "paths": ["sugyot[1].learning.ahaMoment"],
+      "severity": "S2",
+      "rule": "S2 beyond the page (later practice added)",
+      "quote": "The Rambam rules in accordance with this view.",
+      "hebrew": {"src": "g", "lines": [8, 9], "quote": "קידש ידיו לתרומת הדשן"},
+      "problem": "Nothing on the page mentions the Rambam or any later ruling; this is a claim beyond the page.",
+      "fix": "Delete the sentence."
+    },
+    {
+      "id": "F7",
+      "layer": "writeup",
+      "paths": ["sugyot[1].finalRuling"],
+      "severity": "S2",
+      "rule": "P3",
+      "quote": "The halacha follows this conclusion",
+      "hebrew": {"src": "g", "lines": [28, 29], "quote": "שיש אחריה עבודה ופסולה בזר"},
+      "problem": "The topic is analytical and its own resolution says the second version is cut off and continues on the next amud; no ruling is stated in so many words, so finalRuling must be empty.",
+      "fix": "Empty finalRuling."
+    },
+    {
+      "id": "F8",
+      "layer": "writeup",
+      "paths": ["sugyot[0].finalRuling"],
+      "severity": "S2",
+      "rule": "P3",
+      "quote": "The halacha follows this conclusion: Line 1 identifies the lamb.",
+      "hebrew": {"src": "g", "lines": [1], "quote": "הוי אומר זה טלה"},
+      "problem": "Line 1 is an exegetical identification, not a halachic ruling; the topic is analytical, so finalRuling must be empty.",
+      "fix": "Empty finalRuling."
+    },
+    {
+      "id": "F9",
+      "layer": "writeup",
+      "paths": ["sugyot[0].quizSeeds[0].question"],
+      "severity": "S2",
+      "rule": "S2 wrong layer credited",
+      "quote": "what did the Mishnah require for it?",
+      "hebrew": {"src": "r", "lines": [1], "quote": "הזקיקך הכתוב בו למערכת עצים"},
+      "problem": "Rashi says the verse (הכתוב) requires the new woodpile; no Mishnah is involved. The answer itself says 'the verse obligated'.",
+      "fix": "what did the verse require for it?"
+    },
+    {
+      "id": "F10",
+      "layer": "writeup",
+      "paths": ["sugyot[0].misconceptions[0].correction"],
+      "severity": "S2",
+      "rule": "S2 wrong layer credited",
+      "quote": "The Gemara states it as the morning tamid, for which the verse requires a new arrangement of wood every morning.",
+      "hebrew": {"src": "r", "lines": [1], "quote": "תמיד של שחר הזקיקך"},
+      "problem": "The Gemara says only 'this is the lamb'; the identification as the morning tamid with a new woodpile is Rashi's.",
+      "fix": "Rashi explains it as the morning tamid, for which the verse requires a new arrangement of wood every morning."
+    },
+    {
+      "id": "F11",
+      "layer": "writeup",
+      "paths": ["sugyot[1].learning.coreMove"],
+      "severity": "S2",
+      "doubt": true,
+      "rule": "S1/S2 wrong number",
+      "quote": "against three apparent counter-cases",
+      "hebrew": {"src": "g", "lines": [6, 7], "quote": "והרי אברים ופדרים"},
+      "problem": "Only two counter-cases are raised to R. Zeira's premise (limbs and fats, removal of the ashes), and the sentence itself lists two.",
+      "fix": "against two apparent counter-cases"
+    }
+  ],
+  "counts": {"writeupFieldsChecked": 95, "rashiLinesChecked": 44, "segmentsChecked": 11},
+  "notChecked": ["Rashi's citation (Leviticus 19) for 'on the day of your sacrifice' was not looked up beyond the chapter given; it is printed in the Hebrew.", "Rashi 41 'סידורו בקרקע עזרה' is translated literally; I did not verify the reading against other editions."]
+}

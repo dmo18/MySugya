@@ -1,0 +1,163 @@
+{
+  "reviewId": "mc1-29a-c1",
+  "daf": "29a",
+  "pageReading": "Lines 1-6: Rav Nachman's list (begun on 28b) continues with no new speaker: thoughts of transgression are harder than transgression (mnemonic smell of meat, l1-2); end of summer harder than summer (heated oven, l2-3); winter fever harder than summer fever (cold oven, l3-4); relearning old material harder than new (clay from clay, l4-6). l6-8: R. Abbahu gives Rabbi's reason (sun's light spreads, 28b) from 'lamnatzeach al ayelet hashachar': as the hind's horns branch, dawn spreads. l9-13: R. Zeira: Esther likened to a hind, womb narrow, dear to Ahasuerus every hour like the first. l13-15: R. Asi: Esther likened to dawn, end of all miracles. l15: objection, Hanukkah. l16: answer, miracles given to be written. l16-18: that works for the view Esther was given to be written; for the other view, what? l18-24: he establishes the verse like R. Binyamin bar Yefet citing R. Elazar: prayer of the righteous like a hind; as long as they increase prayer it is heard. l24-26: Mishnah quote 'they slaughtered the tamid': when? Other days, no need for the High Priest; Yom Kippur, is there moonlight? l27-28: answer, the clause means on Yom Kippur at 'barak barkai' they brought the High Priest down to immerse (Rashi: separate statement). l28-30: the father of R. Avin taught (baraita, tanei): not only this, but also a bird pinched and a handful taken at night are burned. l31: granted the bird, what was was; but the handful... cut off; l32 catchword nehadrah.",
+  "findings": [
+    {
+      "id": "F1",
+      "layer": "rashiEn",
+      "paths": ["rashi[5].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English says something the line does not; P7",
+      "quote": "bring the High Priest down on Yom Kippur to the Hall of Immersion in the morning. Not this alone - not the offering alone",
+      "hebrew": {"src": "r", "lines": [5], "quote": "בחום הקיץ שעבר עליו תמיד מתחמם"},
+      "problem": "Rashi 5 is about the body heated by the summer heat that passed over it; its English is the English of Rashi 52 (exchanged).",
+      "fix": "grown warm from the summer heat that passed over them; one constantly grows warmer"
+    },
+    {
+      "id": "F2",
+      "layer": "rashiEn",
+      "paths": ["rashi[52].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English says something the line does not; P7",
+      "quote": "grown warm from the summer heat that passed over them; one constantly grows warmer",
+      "hebrew": {"src": "r", "lines": [52], "quote": "מורידין כ\"ג ביוה\"כ לבית הטבילה שחרית"},
+      "problem": "Rashi 52 says they bring the High Priest down on Yom Kippur to immerse in the morning, and opens 'not this alone, not the offering alone'; the English is Rashi 5's.",
+      "fix": "bring the High Priest down on Yom Kippur to the Hall of Immersion in the morning. Not this alone - not the offering alone"
+    },
+    {
+      "id": "F3",
+      "layer": "rashiEn",
+      "paths": ["rashi[33].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English says something the line does not; P7",
+      "quote": "dawn as Rabbi Binyamin bar Yefet does. Why was",
+      "hebrew": {"src": "r", "lines": [33], "quote": "דאינה מטמאה את הידים"},
+      "problem": "Rashi 33 says the other view holds Esther does not render the hands impure; the English belongs to Rashi 36 (exchanged).",
+      "fix": "who says it does not render the hands impure,"
+    },
+    {
+      "id": "F4",
+      "layer": "rashiEn",
+      "paths": ["rashi[36].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English says something the line does not; P7",
+      "quote": "who says it does not render the hands impure,",
+      "hebrew": {"src": "r", "lines": [36], "quote": "שחר כר' בנימין בר יפת"},
+      "problem": "Rashi 36 says he interprets this 'shachar' like R. Binyamin bar Yefet, then 'why was the prayer...'; the English is Rashi 33's.",
+      "fix": "dawn as Rabbi Binyamin bar Yefet does. Why was"
+    },
+    {
+      "id": "F5",
+      "layer": "rashiEn",
+      "paths": ["rashi[32].en"],
+      "severity": "S1",
+      "rule": "S1 reversed term (impure/pure); P7",
+      "quote": "says it renders the hands pure",
+      "hebrew": {"src": "r", "lines": [32], "quote": "דאמר מטמאה את הידים"},
+      "problem": "מטמאה את הידים means renders the hands impure, not pure.",
+      "fix": "says it renders the hands impure"
+    },
+    {
+      "id": "F6",
+      "layer": "writeup",
+      "paths": ["sugyot[0].display.whats"],
+      "severity": "S2",
+      "rule": "S2 beyond the page (later practice added)",
+      "quote": "The Rambam rules in accordance with this view.",
+      "hebrew": {"src": "g", "lines": [19, 20], "quote": "רבי בנימין בר יפת אמר רבי אלעזר"},
+      "problem": "Nothing on the page mentions the Rambam or any ruling; this aggadic topic has no halachic ruling.",
+      "fix": "Delete the sentence."
+    },
+    {
+      "id": "F7",
+      "layer": "writeup",
+      "paths": ["sugyot[0].learning.takeaway.text"],
+      "severity": "S2",
+      "rule": "S2 beyond the page (later practice added)",
+      "quote": "The Rambam rules in accordance with this view.",
+      "hebrew": {"src": "g", "lines": [19, 20], "quote": "רבי בנימין בר יפת אמר רבי אלעזר"},
+      "problem": "Same added claim about the Rambam in the takeaway; not on the page.",
+      "fix": "Delete the sentence."
+    },
+    {
+      "id": "F8",
+      "layer": "writeup",
+      "paths": ["sugyot[0].finalRuling"],
+      "severity": "S2",
+      "rule": "P3 bottom line on an aggadic topic",
+      "quote": "The halacha follows this conclusion:",
+      "hebrew": {"src": "g", "lines": [9, 10], "quote": "למה נמשלה אסתר לאילה"},
+      "problem": "The topic is aggadic (maxims and readings of a verse); finalRuling must be empty, and it presents an interpretive summary as halacha.",
+      "fix": "Empty finalRuling."
+    },
+    {
+      "id": "F9",
+      "layer": "writeup",
+      "paths": ["sugyot[1].finalRuling"],
+      "severity": "S2",
+      "rule": "P3 bottom line filled for an analytical, unresolved topic",
+      "quote": "The halacha follows this conclusion:",
+      "hebrew": {"src": "g", "lines": [27, 28], "quote": "הכי קאמר וביום הכפורים"},
+      "problem": "The answer is a reading of the mishnah, not a ruling, and the resolution says the topic is cut off on this amud; finalRuling must be empty.",
+      "fix": "Empty finalRuling."
+    },
+    {
+      "id": "F10",
+      "layer": "writeup",
+      "paths": ["sugyot[0].learning.coreMove"],
+      "severity": "S2",
+      "rule": "S2 wrong layer (verse given as Mishnah)",
+      "quote": "this view reads the Mishnah like R. Binyamin bar Yefet citing R. Elazar",
+      "hebrew": {"src": "r", "lines": [35, 36], "quote": "דריש להאי שחר"},
+      "problem": "מוקים לה refers to the verse 'ayelet hashachar' (Rashi: he interprets this shachar), not to a Mishnah.",
+      "fix": "this view reads the verse like R. Binyamin bar Yefet citing R. Elazar"
+    },
+    {
+      "id": "F11",
+      "layer": "writeup",
+      "paths": ["sugyot[1].learning.coreMove", "sugyot[1].learning.ahaMoment", "sugyot[1].visualizableElements[1].item"],
+      "severity": "S1",
+      "rule": "S1 wrong number",
+      "quote": "three statements",
+      "hebrew": {"src": "r", "lines": [50], "quote": "מסקנא דמילתא הוא והורידו כ\"ג מילתא באפיה נפשיה היא"},
+      "problem": "Rashi divides the mishnah into two statements (the incident ending with burning, and the separate High Priest clause); the fields themselves list only two, and memoryAnchor says 'Two statements'.",
+      "fix": "two statements"
+    },
+    {
+      "id": "F12",
+      "layer": "writeup",
+      "paths": ["sugyot[1].visualizableElements[0].item"],
+      "severity": "S2",
+      "rule": "S2 wrong number, screen contradicts itself",
+      "quote": "three-sided question",
+      "hebrew": {"src": "g", "lines": [25, 26], "quote": "בשאר ימות השנה"},
+      "problem": "The question has two sides (other days, Yom Kippur), as the item itself lists.",
+      "fix": "two-sided question",
+      "doubt": true
+    },
+    {
+      "id": "F13",
+      "layer": "writeup",
+      "paths": ["sugyot[1].learning.resolution"],
+      "severity": "S2",
+      "rule": "S2 wrong layer credited",
+      "quote": "The father of R. Avin's Mishnah is stated",
+      "hebrew": {"src": "g", "lines": [28, 29], "quote": "תני אבוה דרבי אבין"},
+      "problem": "תני marks a baraita taught by the father of R. Avin, not a Mishnah; the topic elsewhere calls it a baraita.",
+      "fix": "The father of R. Avin's baraita is stated"
+    },
+    {
+      "id": "F14",
+      "layer": "rashiEn",
+      "paths": ["rashi[23].en"],
+      "severity": "S3",
+      "rule": "S3 wording",
+      "quote": "a column of sunlight splits open",
+      "problem": "מפצע here means spreads out to here and there (as the Gemara uses מפציע); 'splits open' is loose.",
+      "fix": "a column of sunlight spreads out"
+    }
+  ],
+  "counts": {"writeupFieldsChecked": 80, "rashiLinesChecked": 56, "segmentsChecked": 9},
+  "notChecked": ["Verse lookups beyond the page (Psalms 22:1, Isaiah 26:9) checked from memory of verse wording only; layout fingerprint not checkable from the packet."]
+}

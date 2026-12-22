@@ -1,0 +1,236 @@
+{
+ "reviewId": "mc1-28a-c5",
+ "daf": "28a",
+ "pageReading": "L1-5: continues the later version (ואיכא דאמרי, 27b) of Rabbi Zeira's objection 'is there a service followed by another service and invalid for a non-priest': limbs and fats are the end of the day service; terumat hadeshen is the start of the day service (R. Yochanan: one who sanctified hands for terumat hadeshen need not sanctify the next day); 'אלא קשיא'. Rashi 1-6: this exchange is not read here (it was counted under Rav and Levi and repeated from the first version); read only 'is there... invalid for a non-priest? אלא אי איתמר'. L5-7: rather, R. Asi in the name of R. Yochanan: a non-priest who arranged the two logs is liable, since it is a complete service (Rashi: its arranging is finished). L7-10: Rava objects: then it should require a lottery; Gemara: does it not? A baraita: whoever won terumat hadeshen wins the two logs. L10-11: he meant a lottery by itself; answer: 'as we said'. L11-14: is that to say a complete service with death liability needs a lottery and one without does not? Slaughter! Different, start of day service. L14-18: is that to say a complete service needs a lottery and one followed by another does not? Limbs and fats: end of day service; terumat hadeshen: because of the incident (Rashi 8-9: not read). L18-22: Mar Zutra, and some say Rav Ashi: we too learned it, the Mishnah asks the time of slaughter, not of the logs (Rashi: logs are a night service, completion of the pile, supporting R. Yochanan against Rav and Levi); rejected: the Mishnah teaches what has no remedy, not what has a remedy. L23 chapter ends. L24-33 Mishnah: the appointed one sends priests to see if slaughter time came; observer says barkai; Matya ben Shmuel: has the whole east lit up to Hebron? yes. Reason: moonlight once mistaken, tamid slaughtered and burned. High Priest taken to the immersion house; rule: one who covers his feet requires immersion, one who urinates requires sanctification of hands and feet. L34 catchword גמ'. Nothing left open except the Mishnah's Gemara on 28b.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].argumentFlow[2].label",
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].argumentFlow[6].label",
+    "sugyot[0].argumentFlow[6].text",
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].misconceptions[1].correction",
+    "sugyot[0].quizSeeds[0].answer",
+    "sugyot[0].quizSeeds[1].question",
+    "sugyot[0].quizSeeds[2].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P8 names",
+   "quote": "Rav Ashi objects that it should then require a lottery ... Mar Zutra, or some say Rava, cites the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "מתקיף לה רבא אלא מעתה תבעי פייס"
+   },
+   "problem": "Rava and Rav Ashi are exchanged throughout the topic. The Hebrew has Rava raise the lottery objection (lines 7 to 8) and gives the support as 'Mar Zutra, and some say Rav Ashi' (lines 18 to 19). The summary and the shown English have it right, so the screen contradicts itself.",
+   "fix": "Rava objects that it should then require a lottery ... Mar Zutra, or some say Rav Ashi, cites the Mishnah (and Rava for Rav Ashi in every field of the topic, Rav Ashi for Rava in the Mar Zutra alternative)"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en",
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says something else than the Hebrew line (P7)",
+   "quote": "on the roof. The time for slaughtering - the slaughtering of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6,
+     6
+    ],
+    "quote": "בזר אלא אי איתמר"
+   },
+   "problem": "The helper English of Rashi 6 and Rashi 22 are exchanged. Rashi 6 reads 'בזר אלא אי איתמר כו': הואיל' and Rashi 22 reads 'על הגג: זמן השחיטה. שחיטת'.",
+   "fix": "rashi[6]: \"by a non-priest? Rather, if it was stated, etc.' Since\"; rashi[22]: \"on the roof. The time for slaughtering - the slaughtering of\""
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en",
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says something else than the Hebrew line (P7)",
+   "quote": "And they thought - and reckoned. And they took it out to the",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7,
+     7
+    ],
+    "quote": "ועבודה תמה דשלים ליה סידור"
+   },
+   "problem": "The helper English of Rashi 7 and Rashi 34 are exchanged. Rashi 7 explains 'ועבודה תמה' (its arranging is finished); Rashi 34 is 'ודימו. וחישבו: והוציאוהו לבית'.",
+   "fix": "rashi[7]: 'it is a complete service - for its arranging is finished.'; rashi[34]: 'And they thought - and reckoned. And they took it out to the'"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en",
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says something else than the Hebrew line (P7)",
+   "quote": "as far as Hebron. And he says to them, yes - explained",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     13
+    ],
+    "quote": "חייב עליה משום דיש אחריה סידור"
+   },
+   "problem": "The helper English of Rashi 13 and Rashi 30 are exchanged. Rashi 13 continues Rav and Levi's reason (liable, because the arranging of the limbs follows); Rashi 30 is 'עד חברון: והוא אמר להן הן. מפרש'.",
+   "fix": "rashi[13]: 'is liable, because it is followed by the arranging of'; rashi[30]: 'as far as Hebron. And he says to them, yes - explained'"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says the opposite of the Hebrew (P7)",
+   "quote": "for the slaughtering is valid at night",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24,
+     24
+    ],
+    "quote": "שהשחיטה פסולה בלילה"
+   },
+   "problem": "Rashi says the slaughter is invalid (פסולה) at night, which is why they check for daylight; the English reverses it.",
+   "fix": "for the slaughtering is invalid at night, as it is written"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[9].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "the slaughter of the daily offering is valid at night",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24,
+     24
+    ],
+    "quote": "שהשחיטה פסולה בלילה"
+   },
+   "problem": "Rashi says slaughter is invalid at night; the step reports Rashi as saying it is valid, which also makes the Mishnah's check pointless.",
+   "fix": "the slaughter of the daily offering is invalid at night, 'on the day of your sacrifice'"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "the baraita teaches the one that has no remedy",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     21
+    ],
+    "quote": "אף אנן נמי תנינא"
+   },
+   "problem": "The proof and its rejection are about the Mishnah (תנינא, the appointed one's words, quoted in our Mishnah), not a baraita. The label of the same step says 'the Mishnah'.",
+   "fix": "the Mishnah teaches the one that has no remedy, and does not teach the one that has a remedy"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice added)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "הך דלית לה תקנתא קתני"
+   },
+   "problem": "Nothing on the page speaks of later practice; the amud ends the discussion with a rejected proof. Added claim.",
+   "fix": "Delete the last sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (added general rule)",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "הך דאית לה תקנתא לא קתני"
+   },
+   "problem": "The Gemara only says the Mishnah names the act that has no remedy. Nothing here is a source for a rule about doubts being treated stringently.",
+   "fix": "Delete the last sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "יפייסו לה בפני עצמה כדאמרינן"
+   },
+   "problem": "The topic's lines state no ruling in so many words: the lottery question is answered only with 'as we said' and the Mishnah proof is rejected. The field copies the takeaway and calls it halacha, which the write-up derives itself.",
+   "fix": "Leave finalRuling empty (or give only the Mishnah's own rule on lines 31 to 33, named as the Mishnah's)."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 70,
+  "rashiLinesChecked": 45,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna scan (not in the packet).",
+  "Rashi 45 catchword placement: no segment for line 34, so it shows under l30; treated as the convention in P14."
+ ]
+}

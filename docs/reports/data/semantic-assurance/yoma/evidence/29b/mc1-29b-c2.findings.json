@@ -1,0 +1,155 @@
+{
+ "reviewId": "mc1-29b-c2",
+ "daf": "29b",
+ "pageReading": "Lines 1-3: Gemara asks why not return the handful taken at night and take again by day; answer: he taught the baraita and gave its reason, service vessels consecrate even not at their time. Lines 3-8: objection from the baraita 'zeh haklal' (by day yes, at night no); answer: not consecrated to be offered but consecrated to be disqualified. Lines 8-13: Rabbi Zeira objects from the arranged bread and bowls after Shabbat (leave it to next Shabbat; why not consecrated and disqualified). Lines 13-16: Rava: objector is right, father of Rabbi Avin also states a baraita; he holds night is not lacking time, day is. Lines 16-20: challenge at Friday evening; Ravina: he removed it beforehand; Mar Zutra or Rav Ashi: as if a monkey arranged it. Lines 20-22: mishna 'this was the rule in the Temple'; feet due to drops, why hands; Rabbi Abba: this says... cut off. Line 23 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en",
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English exchanged between two lines",
+   "quote": "atonement, if he touched it; and by going out, if it went out;",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "ותיפסל משום סידור"
+   },
+   "problem": "English of Rashi 16 and 46 is exchanged: 16 (Hebrew: if he touched it, going out) carries the 'should become consecrated on the table' text and 46 carries the 'atonement, if he touched it' text.",
+   "fix": "Swap the two English lines."
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en",
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English exchanged between two lines",
+   "quote": "there its seven days as required, so it is lacking its",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "שם שבעת ימים כמשפטם"
+   },
+   "problem": "English of Rashi 22 and 48 is exchanged: 22 (seven days as prescribed) shows the monkey text and 48 (not in accordance with its mitzva, monkey) shows the seven days text.",
+   "fix": "Swap the two English lines."
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en",
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English exchanged between two lines",
+   "quote": "arrives, the priest enters in the morning, removes it, and arranges it again); and when its own",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "הלכך כלי שרת מקדשין"
+   },
+   "problem": "English of Rashi 42 and 52 is exchanged: 42 (therefore service vessels consecrate the handful at night) shows the priest-enters-in-the-morning text and 52 shows the 'therefore service vessels consecrate the handful' text.",
+   "fix": "Swap the two English lines."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer",
+   "quote": "But a Mishnah says whatever is offered by day is consecrated by day",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "מיתיבי זה הכלל"
+   },
+   "problem": "The principle 'whatever is offered by day is consecrated by day' is cited as an objection (מיתיבי) from a baraita (the English shown and the topic's own steps say baraita), not a Mishnah.",
+   "fix": "Say 'a baraita says'."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "claim beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "לילה אין מחוסר זמן"
+   },
+   "problem": "Nothing on the page says the Rambam rules this way; a later ruling is added to the amud's content.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "לילה אין מחוסר זמן"
+   },
+   "problem": "finalRuling states a halacha the page does not state; it is the write-up's own takeaway presented as a ruling, and the topic is analytical and ends cut off.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "דילמא אינו קדוש"
+   },
+   "problem": "A general halachic rule about doubt is added that nothing on this page states or derives.",
+   "fix": "Delete the sentence in both fields."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 60,
+  "rashiLinesChecked": 54,
+  "segmentsChecked": 7
+ },
+ "notChecked": [
+  "Menachot and Zevachim citations in Rashi not looked up"
+ ]
+}

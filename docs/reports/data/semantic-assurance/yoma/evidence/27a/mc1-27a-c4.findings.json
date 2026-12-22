@@ -1,0 +1,256 @@
+{
+ "reviewId": "mc1-27a-c4",
+ "daf": "27a",
+ "pageReading": "L1: objection that the fire verse (put fire) is needed for itself. L1-9: Rav Shimi bar Ashi: Abaye explained to his son from a baraita that 'and he shall slaughter' is valid by a non-priest; from receiving onward is priestly. L9-11: so 'put' excludes flaying and cutting. L11-14: still needed since placing fire does not hold back atonement. L14-17: rather 'and they shall arrange' excludes flaying and cutting. L17-19: perhaps it excludes arranging the two logs; answer and counter. L20-24: carrying limbs needs a priest, carrying wood does not, so arranging logs does. L24-25: 'arrange' may be needed for itself. L25-27: rather 'burn all of it' excludes flaying and cutting. L27-31: 'bring near' is carrying limbs, 'put' is for itself. L31-32: three plurals teach six for a lamb. L33-36: Rav Hamnuna: Rabbi Elazar's difficulty (verse is of a young bull, 24) and resolution from 'on the wood', cut off; L37 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer credited",
+   "quote": "explains the fire verse from a Mishnah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "דתניא בתורת כהנים"
+   },
+   "problem": "The source Abaye uses is a baraita (Rashi: taught in Torat Kohanim, introduced by דתניא), not a Mishnah; the other fields call it a baraita. Rashi's word מתני' refers to the wording of that tannaitic teaching.",
+   "fix": "explains the fire verse from a baraita"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[3].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer / false",
+   "quote": "the Mishnah is written of a young bull",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "האי בבן הבקר כתיב"
+   },
+   "problem": "Rabbi Elazar's difficulty is that the verse (Leviticus 1:8) is written of a young bull, not a Mishnah.",
+   "fix": "the verse is written of a young bull"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     27
+    ],
+    "quote": "והקטיר הכהן את הכל למאי אתא למעוטי"
+   },
+   "problem": "The amud states no halakhic ruling; this is a derivational discussion that is cut off at the foot of the page, yet a halacha is claimed.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "beyond the page: claim about later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "איזהו דבר שנאמר בו עצים אש ומזבח"
+   },
+   "problem": "Nothing on the page says anything about later practice; the amud ends mid sentence in Rabbi Elazar's resolution.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "beyond the page: added general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     11
+    ],
+    "quote": "למה לי למעוטי הפשט וניתוח"
+   },
+   "problem": "The page says nothing about doubts or stringency; this rule is invented.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 direction reversed",
+   "quote": "slaughtering is invalid by a non-priest",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     3
+    ],
+    "quote": "ושחט שחיטה בזר כשירה"
+   },
+   "problem": "Rashi says slaughter by a non-priest is valid, the opposite of the English.",
+   "fix": "slaughtering by a non-priest is valid"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (exchanged lines)",
+   "quote": "that these six priests were required for a matter",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17,
+     17
+    ],
+    "quote": "למעוטי הפשט וניתוח"
+   },
+   "problem": "The English belongs to another Rashi line; this line says 'To exclude flaying and dismemberment - for it is not written'.",
+   "fix": "To exclude flaying and dismemberment - for priesthood is not written"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (exchanged lines)",
+   "quote": "To exclude flaying and dismemberment - for priesthood is not written",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51,
+     51
+    ],
+    "quote": "כהנים הוצרכו לדבר שנאמר בו אש ועצים ומזבח"
+   },
+   "problem": "The English belongs to another Rashi line; this line is about the six priests being required for a matter of which fire, wood and altar are said.",
+   "fix": "that these six priests were required for a matter of which fire, wood and altar are stated, and which"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (exchanged lines)",
+   "quote": "and the innards by one. And he resolved it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20,
+     20
+    ],
+    "quote": "דלא כתיב כהן בהפשט וניתוח משום"
+   },
+   "problem": "The English belongs to another Rashi line; this line says the absence of 'priest' in flaying and dismemberment is because.",
+   "fix": "absence of 'priest' in flaying and dismemberment is because"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (exchanged lines)",
+   "quote": "absence of 'priest' in flaying and dismemberment is because",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48,
+     48
+    ],
+    "quote": "והקרבים באחד"
+   },
+   "problem": "The English belongs to another Rashi line; this line says 'and the innards by one. And he resolved it: he then answers thus: on'.",
+   "fix": "and the innards by one. And he resolved it: he then answers it thus: 'on"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (exchanged lines)",
+   "quote": "since it does not hold back atonement, it would not require",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38,
+     38
+    ],
+    "quote": "אשמעינן מקבלה ואילך מצות כהונה"
+   },
+   "problem": "The English belongs to another Rashi line; this line says it already taught that from receiving onward is a priestly requirement.",
+   "fix": "we already learned that from the receiving onward is a priestly requirement."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (exchanged lines)",
+   "quote": "we already learned that from the receiving onward is a priestly requirement",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42,
+     42
+    ],
+    "quote": "כיון דלא מיעכבא כפרה לא תיבעי"
+   },
+   "problem": "The English belongs to another Rashi line; this line says 'since it does not hold back atonement, it would not require'.",
+   "fix": "since it does not hold back atonement, it would not require"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 75,
+  "rashiLinesChecked": 53,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Verse numbers were checked from memory of Leviticus and Numbers, not against an outside text."
+ ]
+}

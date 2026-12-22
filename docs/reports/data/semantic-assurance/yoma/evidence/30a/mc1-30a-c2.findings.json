@@ -1,0 +1,541 @@
+{
+ "reviewId": "mc1-30a-c2",
+ "daf": "30a",
+ "pageReading": "Lines 1-3 end Rabbi Abba's 'mitzva to rub' (from 29b), which supports Rabbi Ami (urine drops, kerut shofkha, mamzerim). Lines 4-8 Rav Pappa: excrement in its place forbids Shema; case visible sitting, not standing; difference from excrement on flesh where Rav Huna permits and Rav Chisda forbids; in its place the filth is great. Lines 13-18 baraita on the meal: one hand, both hands if lingered, wash at his place not outside for suspicion, return the jug. Lines 18-22 Rav Chisda: only to drink, to eat wash outside; Rav Nachman bar Yitzchak: even to drink for me. Lines 22-27 Mishnah: immersion before the courtyard, five immersions and ten sanctifications, all on Beit HaParva except this one, sheet of linen. Lines 28-33 ben Zoma's a fortiori; 33-35 Rabbi Yehuda serekh tevila; line 35 Gemara asks in what they disagree, open at amud end; line 36 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Huna permits Shema and Rav Nachman bar Yitzchak forbids",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "ורב חסדא אמר אסור"
+   },
+   "problem": "The one who forbids is Rav Chisda, not Rav Nachman bar Yitzchak.",
+   "fix": "Rav Huna permits Shema and Rav Chisda forbids"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Nachman bar Yitzchak said one may not",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "ורב חסדא אמר אסור"
+   },
+   "problem": "Rav Chisda forbids; Rashi 7 also names Rav Chisda.",
+   "fix": "Rav Chisda said one may not"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Nachman bar Yitzchak's reason is 'all my bones shall say'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "חסדא אמר אסור. משום כל"
+   },
+   "problem": "Rashi 7 attributes the reason 'all my bones' to Rav Chisda.",
+   "fix": "Rav Chisda's reason is"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Nachman bar Yitzchak: only when he comes in to drink",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "לא אמרן אלא לשתות"
+   },
+   "problem": "The limit to drinking is Rav Chisda's (line 18); Rav Nachman bar Yitzchak speaks later and about himself.",
+   "fix": "Rav Chisda: only when he comes in to drink"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Chisda: and I, even to drink",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "אמר רב נחמן בר יצחק ואנא"
+   },
+   "problem": "'And I, even to drink' is Rav Nachman bar Yitzchak's.",
+   "fix": "Rav Nachman bar Yitzchak: and I, even to drink"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "and Rav Nachman bar Yitzchak limits this to one who comes in to drink",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "האורחין א\"ר חסדא"
+   },
+   "problem": "The limit is Rav Chisda's.",
+   "fix": "and Rav Chisda limits this"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "one who comes in to eat washes outside (Rav Nachman bar Yitzchak), and Rav Chisda says that he himself",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     21
+    ],
+    "quote": "אמר רב נחמן בר יצחק"
+   },
+   "problem": "Speakers exchanged: Rav Chisda gives the rule, Rav Nachman bar Yitzchak speaks of himself.",
+   "fix": "(Rav Chisda), and Rav Nachman bar Yitzchak says that he himself"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Nachman bar Yitzchak says this does not apply to one who comes in to eat",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "האורחין א\"ר חסדא"
+   },
+   "problem": "The qualification is Rav Chisda's.",
+   "fix": "Rav Chisda says"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[8].label",
+    "sugyot[0].argumentFlow[8].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Nachman bar Yitzchak",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "האורחין א\"ר חסדא"
+   },
+   "problem": "Step 8 (the qualification, Hebrew lines 18-20) is Rav Chisda's; the label and text name Rav Nachman bar Yitzchak.",
+   "fix": "Rav Chisda"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[9].label",
+    "sugyot[0].argumentFlow[9].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Chisda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "אמר רב נחמן בר יצחק"
+   },
+   "problem": "Step 9 (lines 21-22) is Rav Nachman bar Yitzchak, named Rav Chisda.",
+   "fix": "Rav Nachman bar Yitzchak"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[3].misconception",
+    "sugyot[0].misconceptions[3].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Nachman bar Yitzchak",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "האורחין א\"ר חסדא"
+   },
+   "problem": "The limit to drinking is Rav Chisda's.",
+   "fix": "Rav Chisda"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[2].question",
+    "sugyot[0].quizSeeds[2].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Nachman bar Yitzchak",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "האורחין א\"ר חסדא"
+   },
+   "problem": "Speaker of the limit is Rav Chisda.",
+   "fix": "Rav Chisda"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Nachman bar Yitzchak: this is only for one who comes in to drink",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "האורחין א\"ר חסדא"
+   },
+   "problem": "Wrong speaker in the bottom line.",
+   "fix": "Rav Chisda: this is only for one who comes in to drink"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "(Rav Nachman bar Yitzchak)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "האורחין א\"ר חסדא"
+   },
+   "problem": "Wrong speaker.",
+   "fix": "(Rav Chisda)"
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[1]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "dispute of Rav Huna and Rav Nachman bar Yitzchak",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "ורב חסדא אמר אסור"
+   },
+   "problem": "The dispute on excrement on the flesh is Rav Huna and Rav Chisda.",
+   "fix": "dispute of Rav Huna and Rav Chisda"
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "אי דלא נראית"
+   },
+   "problem": "Nothing on the page states or derives a general rule about doubt; Rav Pappa's case is not a doubt.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F17",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English exchanged",
+   "quote": "wash outside - so that they not say about him that he did not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "ויאמרו על בניו שאינם שלו: במקומה"
+   },
+   "problem": "Rashi 3 says people would say his children are not his, and begins 'in its place - at the opening of'; the English is the text of Rashi 21 (exchanged with it).",
+   "fix": "and one with a severed member cannot father children, so people would say his children are not his own. In its place - in the opening of"
+  },
+  {
+   "id": "F18",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English exchanged",
+   "quote": "and one with a severed member cannot father children",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "יטול מבחוץ. שלא יאמרו עליו לא"
+   },
+   "problem": "Rashi 21 says: should not wash outside, so that they not say of him he did not wash; the English is Rashi 3's.",
+   "fix": "wash outside - so that they not say about him that he did not"
+  },
+  {
+   "id": "F19",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English exchanged",
+   "quote": "and this is only to make known that he has washed, this one",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "הסיח דעתו מסעודתו ולא"
+   },
+   "problem": "Rashi 19 says he turned his mind from his meal and did not; the English is Rashi 27's.",
+   "fix": "or two, he turned his mind away from his meal and did not"
+  },
+  {
+   "id": "F20",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English exchanged",
+   "quote": "or two, he turned his mind away",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "ואין זאת אלא להודיע שנטל"
+   },
+   "problem": "Rashi 27 says this is only to make known that he washed; the English is Rashi 19's.",
+   "fix": "and this is only to make known that he has washed, this one who brought his hands in"
+  },
+  {
+   "id": "F21",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "one who enters pure is liable to karet",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48
+    ],
+    "quote": "הנכנס בטומאה"
+   },
+   "problem": "Rashi: one who enters impure (בטומאה) is liable to karet.",
+   "fix": "one who enters impure is liable to karet"
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "one who enters either impure is exempt to karet",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "ענוש כרת הנכנס בטומאה"
+   },
+   "problem": "Rashi says one who enters either place impure is liable to karet (ענוש כרת), not exempt.",
+   "fix": "one who enters either impure is liable to karet"
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "gets three reasons",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "סרך טבילה היא"
+   },
+   "problem": "Only two reasons are given (ben Zoma, Rabbi Yehuda), as the same field lists and finalRuling says.",
+   "fix": "gets two reasons",
+   "doubt": true
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong number",
+   "quote": "What three moves",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "מקודש לקודש"
+   },
+   "problem": "The answer gives two moves (sacred to sacred, ordinary to sacred).",
+   "fix": "What two moves",
+   "doubt": true
+  },
+  {
+   "id": "F25",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "סרך טבילה היא"
+   },
+   "problem": "Nothing on the page mentions the Rambam or a ruling; also the dispute is left open.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F26",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The baraita requires immersion",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "אין אדם נכנס"
+   },
+   "problem": "The rule that no one enters the courtyard until he immerses is the Mishnah (line 23), not a baraita.",
+   "fix": "The Mishnah requires immersion"
+  },
+  {
+   "id": "F27",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line on unresolved topic",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "במאי קא מיפלגי"
+   },
+   "problem": "The topic's resolution says it is unresolved and ends in a question; finalRuling must be empty, and it derives its own ruling ('follows this conclusion').",
+   "fix": "Empty finalRuling"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 54,
+  "segmentsChecked": 9
+ },
+ "notChecked": [
+  "Rashi 54 catchword shown under l35, accepted per P1 and P14",
+  "Tosafot not in packet"
+ ]
+}
