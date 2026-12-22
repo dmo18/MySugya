@@ -1,0 +1,290 @@
+{
+ "reviewId": "mc1-25b-c6",
+ "daf": "25b",
+ "pageReading": "Lines 1-3: R. Yehuda's baraita, no lottery for the coal pan; the incense winner co-opts the one with him. 3-4: deflected, coal pan and incense are one service. 4-6: some say this implies other services need a lottery. 6-8: the coal pan had to be stated (infrequent and enriching). 8-11: R. Chiyya's baraita, not a lottery per service, twelve brothers drawn with the tamid winner; learn from it. 11-15: who receives the blood, slaughterer or sprinkler. 15-20: Ben Katin's twelve spigots prove the sprinkler. 20-22: Rav Acha son of Rava to Rav Ashi, support from a mishnah. 23-34: baraita with four orders of the limbs (walking; R. Yosei skinning; R. Akiva cutting; R. Yosei HaGelili quality). 34-35: Ezekiel verse, lean animal. 35-38: Rava, both follow quality of meat, limb or fat. 38-40: leg goes with head for its bones. 40-43: head first by all views from Lev 1:12; question about the other fat left open at the foot; 44 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the incense needs three priests",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "והקטורת צריכה שני כהנים"
+   },
+   "problem": "Rashi says the incense needs two priests, one who carries and burns the incense and one who scoops the coals.",
+   "fix": "the incense needs two priests"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].argumentFlow[5].label",
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "P8 wrong name",
+   "quote": "Rava son of Rav Acha",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "רב אחא בריה דרבא"
+   },
+   "problem": "The speaker is Rav Acha son of Rava; the names are reversed (the summary has them correctly).",
+   "fix": "Rav Acha son of Rava"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added later ruling",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "נמשכין עמו שמע מינה"
+   },
+   "problem": "Nothing on the page or in Rashi mentions the Rambam or later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "since slaughter is invalid by a non-priest",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "השחיטה שכשירה בזר"
+   },
+   "problem": "Slaughter by a non-priest is valid; the sentence says the reverse.",
+   "fix": "since slaughter is valid by a non-priest"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Side three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "או דילמא זורק מקבל"
+   },
+   "problem": "The question has only two sides; the sprinkler is the second.",
+   "fix": "Side two: the sprinkler receives"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three sides of the question",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "או דילמא זורק מקבל"
+   },
+   "problem": "The question has two sides, and the item itself lists only two.",
+   "fix": "The two sides of the question"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited to the Gemara)",
+   "quote": "The Gemara states that slaughter alone needs no washing, but receiving does.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "טעונה קידוש ידים ורגלים"
+   },
+   "problem": "The Gemara says only that there would be thirteen; the explanation about washing is Rashi's.",
+   "fix": "Rashi explains that slaughter alone needs no washing, but receiving does."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "ואידך פדר אחרינא"
+   },
+   "problem": "The topic is an undecided dispute over the order, cut off in a question; no halachic ruling is stated.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English wrong",
+   "quote": "and go and carry them to the ramp, one after",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "הקטרת באה נדבה"
+   },
+   "problem": "The English belongs to another line (49); this line says the incense does not come as a freewill offering, and it enriches.",
+   "fix": "the incense-offering does not come as a freewill offering. And it enriches -"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English wrong",
+   "quote": "the incense-offering does not come as a freewill offering. And it enriches -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49
+    ],
+    "quote": "והולכין ומוליכין אותן לכבש"
+   },
+   "problem": "The English belongs to line 13; this line is about going and carrying the limbs to the ramp.",
+   "fix": "and go and carry them to the ramp, one after"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English wrong",
+   "quote": "In the manner of its walking - the parts on the head side come",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "ומעשרת את העוסקין בה"
+   },
+   "problem": "The English belongs to line 38; this line says it makes those who perform it wealthy.",
+   "fix": "and makes wealthy those occupied with it, as we say"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English wrong",
+   "quote": "and makes wealthy those occupied with it, as we say",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "של צד הראש קודמין"
+   },
+   "problem": "The English belongs to line 14; this line explains the way of its walking.",
+   "fix": "In the manner of its walking - the parts on the head side come"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "that it is invalid by a non-priest",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "השחיטה שכשירה בזר"
+   },
+   "problem": "Rashi says slaughter is valid by a non-priest.",
+   "fix": "that it is valid by a non-priest"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[59].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "did not follow either of them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59
+    ],
+    "quote": "לא אמר כחד מנייהו"
+   },
+   "problem": "The Hebrew says he did not speak like any one of them; several orders are in view, not two.",
+   "fix": "did not speak like any of them"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 62,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Cross-references to other folios (45a, 48a, 26a, 31a) beyond what the packet shows",
+  "Whether Rava's 'R. Yosei' is R. Yosei HaGelili, as the shown English says; the page alone does not decide it"
+ ]
+}

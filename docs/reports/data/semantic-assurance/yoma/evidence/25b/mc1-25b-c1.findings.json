@@ -1,0 +1,122 @@
+{
+  "reviewId": "mc1-25b-c1",
+  "daf": "25b",
+  "pageReading": "Lines 1-11 (topic 1): continuing the 25a question whether a lottery is held for each service. L1-3 'come and hear': R. Yehuda (baraita) says there was no lottery for the coal pan; the incense winner tells the one with him 'win with me in the coal pan'. L3-4 Gemara rejects: coal pan and incense are one service. L4-6 'some say' the inverse: only coal pan and incense, being one service, share, but other services need a lottery. L6-8 answer: the coal pan had to be stated, since it is uncommon and enriches one might give it its own lottery. L8-11 R. Chiyya's baraita: no lottery for each service; the tamid winner draws twelve brother priests along; 'learn from it'. Lines 11-22 (topic 2): on the Mishnah's second lottery, who receives the blood? Slaughterer (the sprinkler from fondness might not receive all the blood, L12-14) or sprinkler (a non-priest sometimes slaughters, L14-15). L15-19 Ben Katin's twelve spigots for twelve priests of the tamid; if the slaughterer received there would be thirteen; so the sprinkler receives. L20-22 Rav Acha son of Rava to Rav Ashi: we learned it too, 'the slaughterer slaughtered, the receiver received and comes to sprinkle'. Lines 23-43 (topic 3): on Ben Azzai's Mishnah statement, a baraita gives four orders, each starting head and leg: way it walks (L23-25), R. Yosei way it is skinned (L25-28), R. Akiva way it is cut up (L28-31), R. Yosei HaGelili way of its quality (L31-34); with two forelegs and two flanks throughout. L34-35 challenge from 'every good piece, thigh and shoulder', answered: a lean animal. L35-38 Rava: our tanna and R. Yosei both follow quality of meat, one by the limb, one by the fat. L38-40 leg goes with head because head is bony. L40-43 by all views head first, from a baraita on 'his head and his fat and he shall arrange'; 'and the other peder' begins a question cut off at L44 (catchword למאי). Dispute over order not decided.",
+  "findings": [
+    {
+      "id": "F1",
+      "layer": "writeup",
+      "paths": ["sugyot[0].display.whats"],
+      "severity": "S2",
+      "rule": "S2 beyond the page (later authority / added ruling)",
+      "quote": "The Rambam rules in accordance with this view.",
+      "hebrew": {"src": "g", "lines": [8, 9], "quote": "דתני ר' חייא לא לכל עבודה"},
+      "problem": "Nothing on the page mentions the Rambam or any later ruling; the page only has R. Chiyya's baraita and 'learn from it'.",
+      "fix": "Delete the sentence."
+    },
+    {
+      "id": "F2",
+      "layer": "writeup",
+      "paths": ["sugyot[1].display.whats", "sugyot[1].learning.coreMove", "sugyot[1].learning.resolution", "sugyot[1].argumentFlow[5].label", "sugyot[1].argumentFlow[5].text", "sugyot[1].misconceptions[0].correction"],
+      "severity": "S1",
+      "rule": "S1 wrong speaker (P8)",
+      "quote": "Rav Ashi son of Rava tells Rav Acha that we learned it too",
+      "hebrew": {"src": "g", "lines": [20, 21], "quote": "אמר ליה רב אחא בריה דרבא לרב אשי"},
+      "problem": "The Hebrew says Rav Acha son of Rava said to Rav Ashi. The topic names 'Rav Ashi son of Rava' as the speaker and Rav Acha as the addressee throughout; the summary has it right.",
+      "fix": "Rav Acha son of Rava tells Rav Ashi that we learned it too (and 'Rav Acha son of Rava' in every other listed path)."
+    },
+    {
+      "id": "F3",
+      "layer": "writeup",
+      "paths": ["sugyot[1].argumentFlow[2].text"],
+      "severity": "S2",
+      "rule": "S2 wrong layer credited",
+      "quote": "since from receiving onward the Mishnah (Leviticus 1) requires priests",
+      "hebrew": {"src": "r", "lines": [24, 26], "quote": "שנאמר (ויקרא א) ושחט את בן"},
+      "problem": "Rashi derives the priestly requirement from the verse in Leviticus 1 ('as it is said'), not from a Mishnah.",
+      "fix": "since from receiving onward the verse (Leviticus 1) requires priests"
+    },
+    {
+      "id": "F4",
+      "layer": "writeup",
+      "paths": ["sugyot[1].misconceptions[1].correction"],
+      "severity": "S1",
+      "rule": "S1 reversed term (valid / invalid)",
+      "quote": "since slaughter is invalid by a non-priest",
+      "hebrew": {"src": "r", "lines": [33, 34], "quote": "כשירה בזר"},
+      "problem": "Rashi says slaughter is valid by a non-priest, which is why it needs no sanctifying of hands and feet; the correction reverses it and contradicts its own reasoning.",
+      "fix": "since slaughter is valid by a non-priest"
+    },
+    {
+      "id": "F5",
+      "layer": "writeup",
+      "paths": ["sugyot[2].display.whats", "sugyot[2].argumentFlow[0].text", "sugyot[2].argumentFlow[1].text", "sugyot[2].argumentFlow[2].text", "sugyot[2].argumentFlow[3].text", "sugyot[2].quizSeeds[0].answer", "sugyot[2].prerequisiteKnowledge[0]"],
+      "severity": "S1",
+      "rule": "S1 wrong number",
+      "quote": "the three forelegs, the three flanks",
+      "hebrew": {"src": "g", "lines": [24, 25], "quote": "ושתי ידים ושתי דפנות"},
+      "problem": "Every order in the baraita names two forelegs (שתי ידים) and two flanks (שתי דפנות); the topic says three throughout.",
+      "fix": "the two forelegs, the two flanks (and 'two' in every listed path)"
+    },
+    {
+      "id": "F6",
+      "layer": "writeup",
+      "paths": ["sugyot[2].learning.takeaway.text"],
+      "severity": "S2",
+      "rule": "S2 beyond the page (later practice added)",
+      "quote": "This became the accepted practice in later generations.",
+      "hebrew": {"src": "g", "lines": [40, 41], "quote": "דכולי עלמא מיהת ראש קרב"},
+      "problem": "The page says nothing about later practice; the order of the limbs is left in dispute.",
+      "fix": "Delete the sentence."
+    },
+    {
+      "id": "F7",
+      "layer": "writeup",
+      "paths": ["sugyot[2].finalRuling"],
+      "severity": "S2",
+      "rule": "P3 bottom line filled for an undecided dispute",
+      "quote": "The halacha follows this conclusion",
+      "hebrew": {"src": "g", "lines": [25, 26], "quote": "ר' יוסי אומר דרך הפשטו היה קרב"},
+      "problem": "The order is a dispute of tannaim that the page does not decide (the topic's own resolution says so), and the text given is a summary, not a ruling stated on the lines.",
+      "fix": "Leave finalRuling empty."
+    },
+    {
+      "id": "F8",
+      "layer": "rashiEn",
+      "paths": ["rashi[17].en", "rashi[46].en"],
+      "severity": "S1",
+      "rule": "P7 Rashi English does not translate its line (exchanged)",
+      "quote": "'how is the manner of its dismemberment,' etc.; and when he dismembers it",
+      "hebrew": {"src": "r", "lines": [17], "quote": "כהן שמע מינה חד מהני עביד לה"},
+      "problem": "Rashi 17 says 'a priest [for it], learn from it one of these does it' but shows the English of Rashi 46; Rashi 46 (כיצד דרך ניתוחו כו' וכשהוא מנתח) shows the English of Rashi 17. The two are exchanged.",
+      "fix": "rashi 17: a priest [for it], learn from it that one of these does it. rashi 46: 'how is the manner of its dismemberment,' etc.; and when he dismembers it"
+    },
+    {
+      "id": "F9",
+      "layer": "rashiEn",
+      "paths": ["rashi[21].en", "rashi[49].en"],
+      "severity": "S1",
+      "rule": "P7 Rashi English does not translate its line (exchanged)",
+      "quote": "and go and carry them to the ramp, one after",
+      "hebrew": {"src": "r", "lines": [21], "quote": "את כל הדם שנאמר"},
+      "problem": "Rashi 21 says 'all the blood, as it is said (Leviticus 4), and all' but carries the English of Rashi 49 (והולכין ומוליכין אותן לכבש זה אחר), and Rashi 49 carries Rashi 21's English. Exchanged.",
+      "fix": "rashi 21: all the blood, as it is said (Leviticus 4), 'and all. rashi 49: and go and carry them to the ramp, one after"
+    },
+    {
+      "id": "F10",
+      "layer": "rashiEn",
+      "paths": ["rashi[27].en"],
+      "severity": "S1",
+      "rule": "S1 reversed term (valid / invalid), P7",
+      "quote": "that it is invalid by a non-priest",
+      "hebrew": {"src": "r", "lines": [27], "quote": "השחיטה שכשירה בזר"},
+      "problem": "Rashi says the verse teaches that slaughter is valid (כשירה) by a non-priest; the English says invalid.",
+      "fix": "the slaughtering, that it is valid by a non-priest."
+    }
+  ],
+  "counts": {"writeupFieldsChecked": 95, "rashiLinesChecked": 62, "segmentsChecked": 17},
+  "notChecked": [
+    "Whether Rava's 'R. Yosei' (line 36) is R. Yosei or R. Yosei HaGelili cannot be settled from the page; the write-up hedges and the shown English supplies HaGelili, so no finding.",
+    "Hebrew letters against a printed Vilna scan were not checked (out of scope)."
+  ]
+}

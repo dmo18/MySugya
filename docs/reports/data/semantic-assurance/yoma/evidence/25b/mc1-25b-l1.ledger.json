@@ -1,0 +1,6070 @@
+{
+ "module": "yoma",
+ "daf": "25b",
+ "candidateFingerprint": "8debd1e953c8e1e105cbb3ebc1c0f241f90b5d2af4f12e50af74c442ceda141a",
+ "topics": [
+  {
+   "sugyaId": "yoma-025b-s01",
+   "lineRange": {
+    "startVilnaLine": 1,
+    "endVilnaLine": 10
+   },
+   "dafEndState": "COMPLETE",
+   "continuity": {
+    "continuesFromPreviousAmud": true,
+    "previousAmud": "25a",
+    "startVilnaLine": 42,
+    "endVilnaLine": 49,
+    "justification": "Background-only prerequisite: the question of 25a lines 42-44 (one service or each and every service) and the opening word of the first proof at the foot of 25a line 49."
+   },
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Read whats, flow, learning and quiz of lines 1-10 against the Hebrew; no leftover wrong claim found."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "R. Yehuda (line 1), R. Chiyya (line 8) and the incense winner (lines 2-3) match the Hebrew."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "No field gives a different speaker for the baraitot than the flow steps."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Resolution, takeaway, aha and quiz all agree that R. Chiyya's baraita settles it."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "The topic ends with שמע מינה on line 11 and the write-up closes it that way; no unsettled point is shown as closed."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "No field states content of 26a; the 25a background item rests on 25a lines 43-44 and is marked as background."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Every claim was quoted from lines 1-11 or Rashi 1-15; only the shared-line 'learn from it' is logged as S3 (P11)."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Both quiz answers checked against lines 6-11; consistent."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "finalRuling restates R. Chiyya's baraita as accepted by the Gemara, matching line 11 (P3 met; the line is outside the range, logged S3)."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "Summary opening and the first sentences match topic 1; the fat-question wording is logged S3 on the summary entry."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Checked learnerQuestion, coreTension, coreMove, resolution, blocker, anchor against lines 1-11."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Both misconceptions and corrections match lines 2-3, 6-8 and Rashi 2."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "relatedSugyot points to s02 only by id, no prose to check against the Hebrew."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Both elements match lines 1-8 and 8-11."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "sourceRefs lines 1-2, 3, 4-5, 6-8 and 8-10 each hold the words their step relies on."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "The only reference outside 1-10 is line 11 (shared line, 'learn from it'); logged S3 under P11."
+    }
+   ],
+   "entries": [
+    {
+     "path": "dafLevel.glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "The lottery by which the priests were assigned to the Temple services.",
+     "claims": [
+      {
+       "claim": "payis is the lottery for the services",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "לא היה פייס למחתה"
+       }
+      },
+      {
+       "claim": "a lottery is not held for each service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "לא לכל עבודה ועבודה מפייסין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "פַּיִיס",
+     "claims": [
+      {
+       "claim": "the term פייס stands on the page",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "היה פייס"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "payis",
+     "claims": [
+      {
+       "claim": "transliterates פייס",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "היה פייס"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].en",
+     "class": "SEMANTIC",
+     "value": "The coal pan. Rashi: a second priest scoops coals from the outer altar, brings them into the Sanctuary and puts them on the inner altar so the incense can be burned on them.",
+     "claims": [
+      {
+       "claim": "machta is the coal pan of the incense priest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "כהן שזכה בקטרת אומר לזה שעמו זכה עמי במחתה"
+       }
+      },
+      {
+       "claim": "Rashi: a second priest scoops coals from the outer altar",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "ואחד שחותה גחלים מעל המזבח החיצון"
+       }
+      },
+      {
+       "claim": "Rashi: brings and puts them on the inner altar",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "ואחד שחותה גחלים מעל המזבח החיצון ומכניס להיכל ונותן על המזבח הפנימי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].he",
+     "class": "SEMANTIC",
+     "value": "מַחְתָּה",
+     "claims": [
+      {
+       "claim": "the term מחתה stands on the page",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "זכה עמי במחתה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].translit",
+     "class": "SEMANTIC",
+     "value": "machta",
+     "claims": [
+      {
+       "claim": "transliterates מחתה",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "זכה עמי במחתה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].en",
+     "class": "SEMANTIC",
+     "value": "The one who receives the blood of the slaughtered animal in a vessel.",
+     "claims": [
+      {
+       "claim": "mekabel is the one who receives the blood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "איבעיא להו מי מקבל שוחט מקבל"
+       }
+      },
+      {
+       "claim": "the blood is the object received",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "לא מקבל ליה לכוליה דם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].he",
+     "class": "SEMANTIC",
+     "value": "מְקַבֵּל",
+     "claims": [
+      {
+       "claim": "the term מקבל stands on the page",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "מי מקבל שוחט מקבל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].translit",
+     "class": "SEMANTIC",
+     "value": "mekabel",
+     "claims": [
+      {
+       "claim": "transliterates מקבל",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "מי מקבל שוחט מקבל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].en",
+     "class": "SEMANTIC",
+     "value": "The one who sprinkles (tosses) the blood on the altar.",
+     "claims": [
+      {
+       "claim": "zorek is the one in the sprinkling role",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "או דילמא זורק מקבל"
+       }
+      },
+      {
+       "claim": "Rashi: tossing is the service of the altar",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "אגב חביבותיה דזריקה שהיא עבודת מזבח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].he",
+     "class": "SEMANTIC",
+     "value": "זוֹרֵק",
+     "claims": [
+      {
+       "claim": "the term זורק stands on the page",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "או דילמא זורק מקבל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].translit",
+     "class": "SEMANTIC",
+     "value": "zorek",
+     "claims": [
+      {
+       "claim": "transliterates זורק",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "או דילמא זורק מקבל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].en",
+     "class": "SEMANTIC",
+     "value": "A spigot of the laver (kiyor); Ben Katin made twelve. Rashi: spouts through which water is poured.",
+     "claims": [
+      {
+       "claim": "Ben Katin made twelve dad for the laver",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "בן קטין עשה י\"ב דד לכיור"
+       }
+      },
+      {
+       "claim": "Rashi: spouts through which water is poured",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "שהוא יוצק בהן מים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].he",
+     "class": "SEMANTIC",
+     "value": "דַּד",
+     "claims": [
+      {
+       "claim": "the term דד stands on the page",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "י\"ב דד לכיור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].translit",
+     "class": "SEMANTIC",
+     "value": "dad",
+     "claims": [
+      {
+       "claim": "transliterates דד",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "י\"ב דד לכיור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[5].en",
+     "class": "SEMANTIC",
+     "value": "Skinning, cutting into limbs, and quality: the bases of the orders of R. Yosei, R. Akiva and R. Yosei HaGelili for bringing the limbs up.",
+     "claims": [
+      {
+       "claim": "skinning is R. Yosei's order",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "ר' יוסי אומר דרך הפשטו היה קרב"
+       }
+      },
+      {
+       "claim": "cutting into limbs is R. Akiva's order",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "ר\"ע אומר דרך ניתוחו היה קרב"
+       }
+      },
+      {
+       "claim": "quality is R. Yosei HaGelili's order",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "רבי יוסי הגלילי אומר דרך עילויו היה קרב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[5].he",
+     "class": "SEMANTIC",
+     "value": "הֶפְשֵׁט / נִיתּוּחַ / עִילּוּי",
+     "claims": [
+      {
+       "claim": "הפשט in the printed form הפשטו",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "דרך הפשטו היה קרב"
+       }
+      },
+      {
+       "claim": "ניתוח in ניתוחו",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ניתוחו היה קרב"
+       }
+      },
+      {
+       "claim": "עילוי in עילויו",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "עילויו היה קרב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[5].translit",
+     "class": "SEMANTIC",
+     "value": "hefshet / nituach / ilui",
+     "claims": [
+      {
+       "claim": "transliterates the three terms",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "דרך הפשטו היה קרב"
+       }
+      },
+      {
+       "claim": "ניתוח",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ניתוחו היה קרב"
+       }
+      },
+      {
+       "claim": "עילוי",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "עילויו היה קרב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[6].en",
+     "class": "SEMANTIC",
+     "value": "The fat of the offering, which with the head precedes all the limbs (Leviticus 1:12).",
+     "claims": [
+      {
+       "claim": "the head and the fat precede all limbs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         42
+        ],
+        "quote": "דתניא מניין לראש ופדר שקודמין לכל האברים"
+       }
+      },
+      {
+       "claim": "verse: his head and his fat and he shall arrange",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         43
+        ],
+        "quote": "ת\"ל את ראשו ואת פדרו וערך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[6].he",
+     "class": "SEMANTIC",
+     "value": "פֶּדֶר",
+     "claims": [
+      {
+       "claim": "the term פדר stands on the page",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "לראש ופדר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[6].translit",
+     "class": "SEMANTIC",
+     "value": "peder",
+     "claims": [
+      {
+       "claim": "transliterates פדר",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "לראש ופדר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.summary",
+     "class": "SEMANTIC",
+     "value": "The amud opens with proofs on whether a lottery is held for each Temple service. R. Yehuda's baraita says there was no lottery for the coal pan: the priest who won the incense told the one with him, 'Win with me in the coal pan.' The Gemara answers that coal pan and incense are one service, and when some read the baraita the other way (other services do need a lottery), it answers that the coal pan had to be stated, since one might think that because it is not common and it enriches it gets a lottery of its own. R. Chiyya's baraita settles it: not every service gets a lottery; twelve of his brother priests are drawn along with the priest who won the tamid. On the Mishnah's second lottery the Gemara asks who receives the blood: the slaughterer (the sprinkler, out of fondness for sprinkling, might not receive all of it) or the sprinkler (a non-priest sometimes slaughters). Ben Katin's twelve spigots for the laver show that the sprinkler receives, since otherwise there would be thirteen; Rav Acha son of Rava adds the wording 'the slaughterer slaughtered, the receiver received, and he comes to sprinkle.' On Ben Azzai's statement in the Mishnah a baraita gives four orders for bringing the limbs up: the way it walks, the way it is skinned (R. Yosei), the way it is cut up (R. Akiva) and the way of its quality (R. Yosei HaGelili). The verse 'every good piece, the thigh and the shoulder' is answered as speaking of a lean animal. Rava says our tanna and R. Yosei both follow the quality of the meat, one by the limb and one by the fat. The leg goes up with the head because the head has many bones, and the head goes first, by all views, from 'his head and his fat, and he shall arrange' (Leviticus 1:12). The amud ends as the Gemara begins to ask what the other mention of the fat comes for; the question continues on the next amud.",
+     "claims": [
+      {
+       "claim": "opening: a lottery for each service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "לא היה פייס למחתה"
+       }
+      },
+      {
+       "claim": "R. Yehuda: no lottery for the coal pan",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "לא היה פייס למחתה"
+       }
+      },
+      {
+       "claim": "the incense winner tells the one with him to win with him in the coal pan",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "כהן שזכה בקטרת אומר לזה שעמו זכה עמי במחתה"
+       }
+      },
+      {
+       "claim": "coal pan and incense are one service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "שאני מחתה וקטרת דחדא עבודה היא"
+       }
+      },
+      {
+       "claim": "some say other services need a lottery",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "איכא דאמרי דוקא מחתה"
+       }
+      },
+      {
+       "claim": "other services need a lottery (the reverse reading)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "אבל שאר עבודות בעי פייס"
+       }
+      },
+      {
+       "claim": "the coal pan had to be stated",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "מחתה אצטריכא ליה"
+       }
+      },
+      {
+       "claim": "not common and enriches, so a lottery of its own might be thought",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "סלקא דעתך אמינא הואיל ולא שכיחא ומעתרא נתקין"
+       }
+      },
+      {
+       "claim": "R. Chiyya: not a lottery for each service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "דתני ר' חייא לא לכל עבודה ועבודה מפייסין"
+       }
+      },
+      {
+       "claim": "twelve brother priests drawn with the tamid winner",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "אלא כהן שזכה בתמיד שנים עשר אחיו הכהנים"
+       }
+      },
+      {
+       "claim": "the Mishnah's second lottery",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "פייס השני וכו'"
+       }
+      },
+      {
+       "claim": "who receives the blood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "איבעיא להו מי מקבל שוחט מקבל"
+       }
+      },
+      {
+       "claim": "slaughterer receives: the sprinkler's fondness for sprinkling",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         14
+        ],
+        "quote": "שוחט מקבל דאי אמרת זורק מקבל אגב חביבותיה לא מקבל ליה לכוליה דם"
+       }
+      },
+      {
+       "claim": "sprinkler receives: a non-priest sometimes slaughters",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "או דילמא זורק מקבל דאי אמרת שוחט מקבל זימנין דשחיט זר"
+       }
+      },
+      {
+       "claim": "Ben Katin's twelve spigots for the laver",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "בן קטין עשה י\"ב דד לכיור כדי שיהיו י\"ב אחיו הכהנים העסוקין בתמיד"
+       }
+      },
+      {
+       "claim": "otherwise there would be thirteen",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "ואי סלקא דעתך שוחט מקבל תליסר הוי"
+       }
+      },
+      {
+       "claim": "so the sprinkler receives",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "אלא לאו ש\"מ זורק מקבל"
+       }
+      },
+      {
+       "claim": "Rav Acha son of Rava: we learned it too",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "אמר ליה רב אחא בריה דרבא לרב אשי אף אנן נמי תנינא"
+       }
+      },
+      {
+       "claim": "the slaughterer slaughtered, the receiver received, he comes to sprinkle",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "שחט השוחט וקבל המקבל ובא לו לזרוק"
+       }
+      },
+      {
+       "claim": "on Ben Azzai's statement",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "אמר בן עזאי לפני רבי עקיבא"
+       }
+      },
+      {
+       "claim": "baraita: the way it walks",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "ת\"ר כיצד דרך הלוכו"
+       }
+      },
+      {
+       "claim": "R. Yosei: the way it is skinned",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "ר' יוסי אומר דרך הפשטו היה קרב"
+       }
+      },
+      {
+       "claim": "R. Akiva: the way it is cut up",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "ר\"ע אומר דרך ניתוחו היה קרב"
+       }
+      },
+      {
+       "claim": "R. Yosei HaGelili: the way of quality",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "רבי יוסי הגלילי אומר דרך עילויו היה קרב"
+       }
+      },
+      {
+       "claim": "every good piece: a lean animal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "והכתיב כל נתח טוב ירך וכתף ההיא בכחושה"
+       }
+      },
+      {
+       "claim": "Rava: tanna and R. Yosei follow quality of the meat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "אמר רבא בין תנא דידן ובין ר' יוסי בתר עילויא דבשרא אזלינן"
+       }
+      },
+      {
+       "claim": "one by the limb, one by the fat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "מר אזיל בתר איברא דבישרא ומר אזיל בתר שמנא דבישרא"
+       }
+      },
+      {
+       "claim": "the leg goes with the head because the head has many bones",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "מ\"ט סלקא רגל בהדי רישא משום דרישא נפישי ביה עצמות"
+       }
+      },
+      {
+       "claim": "the head goes first by all views",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         41
+        ],
+        "quote": "דכולי עלמא מיהת ראש קרב ברישא"
+       }
+      },
+      {
+       "claim": "from his head and his fat and he shall arrange",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         43
+        ],
+        "quote": "ת\"ל את ראשו ואת פדרו וערך"
+       }
+      },
+      {
+       "claim": "the Gemara begins a question on the other mention of the fat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "ואידך פדר אחרינא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "",
+     "defect": "S3: P13/P1 - 'what the other mention of the fat comes for' names the content of the cut-off question; only the catchword למאי (line 44, outside the topic range 23-43) and the next amud show it, while line 43 shows only the objection opener ואידך פדר אחרינא.",
+     "leadRuling": {
+      "severity": "S3",
+      "ruling": "Coordinate points. The s01 wording rests on the Gemara's conclusion at the head of line 11, at the end of a segment that begins inside s01 (P11, S3); the s03 wording about the other mention of the fat names the kind of the cut-off question opened by the catchword למאי on line 44 without saying its answer (P13, S3)."
+     }
+    },
+    {
+     "path": "argumentFlow[yoma-025b-l01].label",
+     "class": "SEMANTIC",
+     "value": "Attempted proof: R. Yehuda, no lottery for the coal pan",
+     "claims": [
+      {
+       "claim": "attempted proof from R. Yehuda: no lottery for the coal pan",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "לא היה פייס למחתה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-025b-l01].text",
+     "class": "SEMANTIC",
+     "value": "Come and hear: R. Yehuda says there was no lottery for the coal pan; rather, the priest who won the incense says to the one with him, 'Win with me in the coal pan.' Rashi: the incense needs two priests, one who brings it into the Sanctuary and burns it and one who scoops coals from the outer altar and puts them on the inner altar; the lottery was held only for the incense, so evidently not for each and every service.",
+     "claims": [
+      {
+       "claim": "come and hear: R. Yehuda says no lottery for coal pan",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "תא שמע רבי יהודה אומר"
+       }
+      },
+      {
+       "claim": "the incense winner tells the one with him to win in the coal pan",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "כהן שזכה בקטרת אומר לזה שעמו זכה עמי במחתה"
+       }
+      },
+      {
+       "claim": "Rashi: incense needs two priests",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "והקטורת צריכה שני כהנים"
+       }
+      },
+      {
+       "claim": "Rashi: one carries the incense in and burns it",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "שמוליך הקטורת להיכל ומקטירו"
+       }
+      },
+      {
+       "claim": "Rashi: the other scoops coals and puts them on the inner altar",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "ואחד שחותה גחלים מעל המזבח החיצון ומכניס להיכל ונותן על המזבח הפנימי"
+       }
+      },
+      {
+       "claim": "Rashi: lottery only for incense, so not for each and every service",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         7,
+         10
+        ],
+        "quote": "וקאמר ר' יהודה לא היו מפיסין מי שזוכה במחתה אלא מי יזכה בקטורת"
+       }
+      },
+      {
+       "claim": "Rashi: evidently not for every service",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "עמי במחתה אלמא לאו לכל עבודה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-025b-l01].type",
+     "class": "METADATA",
+     "value": "proof",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "A 'proof' step fits: the line opens with תא שמע and brings R. Yehuda's statement as evidence for the question of lotteries."
+    },
+    {
+     "path": "argumentFlow[yoma-025b-l03].label",
+     "class": "SEMANTIC",
+     "value": "Coal pan and incense are one service",
+     "claims": [
+      {
+       "claim": "coal pan and incense are one service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "שאני מחתה וקטרת דחדא עבודה היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-025b-l03].text",
+     "class": "SEMANTIC",
+     "value": "The proof is turned aside: the coal pan and the incense are different, because they are one service.",
+     "claims": [
+      {
+       "claim": "the coal pan and the incense are different because they are one service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "שאני מחתה וקטרת דחדא עבודה היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-025b-l03].type",
+     "class": "METADATA",
+     "value": "rejection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "A 'rejection' step fits: line 3 answers the proof with שאני, setting aside the inference."
+    },
+    {
+     "path": "argumentFlow[yoma-025b-l04].label",
+     "class": "SEMANTIC",
+     "value": "Some say: the other services do need a lottery",
+     "claims": [
+      {
+       "claim": "some say: other services do need a lottery",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "איכא דאמרי דוקא מחתה"
+       }
+      },
+      {
+       "claim": "other services require a lottery",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "אבל שאר עבודות בעי פייס"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-025b-l04].text",
+     "class": "SEMANTIC",
+     "value": "Some say the inference runs the other way: specifically coal pan and incense, which are one service, go without a separate lottery, but other services require a lottery.",
+     "claims": [
+      {
+       "claim": "some say the inference runs the other way: specifically coal pan and incense are one service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "איכא דאמרי דוקא מחתה"
+       }
+      },
+      {
+       "claim": "other services require a lottery",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "אבל שאר עבודות בעי פייס"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-025b-l04].type",
+     "class": "METADATA",
+     "value": "challenge",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "A 'challenge' step fits loosely: the איכא דאמרי view turns the baraita against the thesis that services go without their own lottery."
+    },
+    {
+     "path": "argumentFlow[yoma-025b-l06].label",
+     "class": "SEMANTIC",
+     "value": "The coal pan had to be stated",
+     "claims": [
+      {
+       "claim": "the coal pan had to be stated",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "מחתה אצטריכא ליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-025b-l06].text",
+     "class": "SEMANTIC",
+     "value": "R. Yehuda needed to state the coal pan: you might have said that since it is not common and it enriches, we should institute a lottery for it by itself; he teaches us otherwise. Rashi: the incense is offered only twice a day, since it does not come as a freewill offering, and it makes those who are occupied with it wealthy.",
+     "claims": [
+      {
+       "claim": "R. Yehuda needed to state the coal pan",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "מחתה אצטריכא ליה"
+       }
+      },
+      {
+       "claim": "one might think, since not common and it enriches, a lottery of its own",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "סלקא דעתך אמינא הואיל ולא שכיחא ומעתרא נתקין"
+       }
+      },
+      {
+       "claim": "he teaches us otherwise",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "פייס בפני עצמה קמ\"ל"
+       }
+      },
+      {
+       "claim": "Rashi: incense offered only twice a day, not a freewill offering",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "הקטורת אלא פעמיים ליום שאין הקטרת באה נדבה"
+       }
+      },
+      {
+       "claim": "Rashi: it makes those occupied with it wealthy",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "ומעתרא ומעשרת את העוסקין בה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-025b-l06].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "An 'answer' step fits: lines 6 to 8 answer the 'some say' reading by explaining why the coal pan had to be stated."
+    },
+    {
+     "path": "argumentFlow[yoma-025b-l08].label",
+     "class": "SEMANTIC",
+     "value": "R. Chiyya: not a lottery for each service",
+     "claims": [
+      {
+       "claim": "R. Chiyya: not a lottery for each service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "דתני ר' חייא לא לכל עבודה ועבודה מפייסין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-025b-l08].text",
+     "class": "SEMANTIC",
+     "value": "Come and hear: R. Chiyya taught: a lottery is not held for each and every service; rather, the priest who won the tamid, twelve of his brother priests are drawn along with him. The Gemara: learn from it.",
+     "claims": [
+      {
+       "claim": "come and hear: R. Chiyya taught",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "דתני ר' חייא לא לכל עבודה ועבודה מפייסין"
+       }
+      },
+      {
+       "claim": "not a lottery for each and every service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "דתני ר' חייא לא לכל עבודה ועבודה מפייסין"
+       }
+      },
+      {
+       "claim": "the tamid winner draws twelve brother priests with him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "אלא כהן שזכה בתמיד שנים עשר אחיו הכהנים"
+       }
+      },
+      {
+       "claim": "the Gemara: learn from it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "נמשכין עמו שמע מינה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "",
+     "defect": "S3: P11 - 'learn from it' (שמע מינה) stands on line 11, which the topic's range (1-10) does not declare; the segment ends there, so it is a coordinate point only.",
+     "leadRuling": {
+      "severity": "S3",
+      "ruling": "Coordinate points. The s01 wording rests on the Gemara's conclusion at the head of line 11, at the end of a segment that begins inside s01 (P11, S3); the s03 wording about the other mention of the fat names the kind of the cut-off question opened by the catchword למאי on line 44 without saying its answer (P13, S3)."
+     }
+    },
+    {
+     "path": "argumentFlow[yoma-025b-l08].type",
+     "class": "METADATA",
+     "value": "proof",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "A 'proof' step fits: line 8 opens with תא שמע and brings R. Chiyya's baraita as evidence that settles the question."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intermediate",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Intermediate fits: a sequence of baraita proofs and answers over lotteries that needs the earlier question, but with no layered logic."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "If R. Yehuda says the coal pan had no lottery of its own, why does that not settle whether each service needs a lottery, and what does settle it?",
+     "claims": [
+      {
+       "claim": "R. Yehuda says the coal pan had no lottery of its own",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "לא היה פייס למחתה"
+       }
+      },
+      {
+       "claim": "what settles it is R. Chiyya's baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "דתני ר' חייא לא לכל עבודה ועבודה מפייסין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "A lottery for each service? R. Yehuda's coal pan and R. Chiyya's twelve priests",
+     "claims": [
+      {
+       "claim": "a lottery for each service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "דתני ר' חייא לא לכל עבודה ועבודה מפייסין"
+       }
+      },
+      {
+       "claim": "R. Yehuda's coal pan",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "לא היה פייס למחתה"
+       }
+      },
+      {
+       "claim": "R. Chiyya's twelve priests",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "אלא כהן שזכה בתמיד שנים עשר אחיו הכהנים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "Come and hear: R. Yehuda says there was no lottery for the coal pan; the priest who won the incense said to the one with him, 'Win with me in the coal pan.' The Gemara answers that coal pan and incense are different, because they are one service. Some say the reasoning runs the other way: only coal pan and incense, being one service, go without a separate lottery, but other services require one. That is answered too: the coal pan had to be stated, since one might think that because it is not common and it enriches it should get a lottery of its own. Then R. Chiyya's baraita: a lottery is not held for each and every service; rather, twelve of his brother priests are drawn along with the priest who won the tamid. The Gemara: learn from it.",
+     "claims": [
+      {
+       "claim": "R. Yehuda: no lottery for the coal pan",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "לא היה פייס למחתה"
+       }
+      },
+      {
+       "claim": "the incense winner tells the one with him to win in the coal pan",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "כהן שזכה בקטרת אומר לזה שעמו זכה עמי במחתה"
+       }
+      },
+      {
+       "claim": "coal pan and incense are different because one service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "שאני מחתה וקטרת דחדא עבודה היא"
+       }
+      },
+      {
+       "claim": "some say other services require a lottery",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "אבל שאר עבודות בעי פייס"
+       }
+      },
+      {
+       "claim": "coal pan had to be stated",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "מחתה אצטריכא ליה"
+       }
+      },
+      {
+       "claim": "not common and enriches so a lottery of its own",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "סלקא דעתך אמינא הואיל ולא שכיחא ומעתרא נתקין"
+       }
+      },
+      {
+       "claim": "R. Chiyya: not for each and every service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "דתני ר' חייא לא לכל עבודה ועבודה מפייסין"
+       }
+      },
+      {
+       "claim": "twelve brother priests drawn with the tamid winner",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "אלא כהן שזכה בתמיד שנים עשר אחיו הכהנים"
+       }
+      },
+      {
+       "claim": "the Gemara: learn from it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "נמשכין עמו שמע מינה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "",
+     "defect": "S3: P11 - 'The Gemara: learn from it' rests on שמע מינה on line 11, outside the declared range 1-10.",
+     "leadRuling": {
+      "severity": "S3",
+      "ruling": "Coordinate points. The s01 wording rests on the Gemara's conclusion at the head of line 11, at the end of a segment that begins inside s01 (P11, S3); the s03 wording about the other mention of the fat names the kind of the cut-off question opened by the catchword למאי on line 44 without saying its answer (P13, S3)."
+     }
+    },
+    {
+     "path": "finalRuling",
+     "class": "SEMANTIC",
+     "value": "R. Chiyya's baraita, accepted by the Gemara with 'learn from it' (lines 8 to 11): a lottery is not held for each and every service; rather, twelve of his brother priests are drawn along with the priest who won the tamid.",
+     "claims": [
+      {
+       "claim": "R. Chiyya: not a lottery for each and every service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "דתני ר' חייא לא לכל עבודה ועבודה מפייסין"
+       }
+      },
+      {
+       "claim": "twelve brother priests drawn with the tamid winner",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "אלא כהן שזכה בתמיד שנים עשר אחיו הכהנים"
+       }
+      },
+      {
+       "claim": "accepted by the Gemara with learn from it, line 11",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "נמשכין עמו שמע מינה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "",
+     "defect": "S3: P11 - the cited 'lines 8 to 11' and 'learn from it' rest on line 11, which is outside the topic range 1-10 (shared line, segment ends there).",
+     "leadRuling": {
+      "severity": "S3",
+      "ruling": "Coordinate points. The s01 wording rests on the Gemara's conclusion at the head of line 11, at the end of a segment that begins inside s01 (P11, S3); the s03 wording about the other mention of the fat names the kind of the cut-off question opened by the catchword למאי on line 44 without saying its answer (P13, S3)."
+     }
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "The same baraita of R. Yehuda is read as a proof for both sides, and the Gemara turns both readings aside; only R. Chiyya's explicit wording decides.",
+     "claims": [
+      {
+       "claim": "R. Yehuda's baraita read as a proof for both sides",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "שאני מחתה וקטרת דחדא עבודה היא"
+       }
+      },
+      {
+       "claim": "the other reading",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "איכא דאמרי דוקא מחתה"
+       }
+      },
+      {
+       "claim": "turned aside by the coal pan having to be stated",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "מחתה אצטריכא ליה"
+       }
+      },
+      {
+       "claim": "R. Chiyya's explicit wording decides",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "דתני ר' חייא לא לכל עבודה ועבודה מפייסין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "The Gemara blocks R. Yehuda's baraita as a proof in both directions. Against the first reading: coal pan and incense are one service. Against the 'some say' reading: R. Yehuda had to state the coal pan, since one might think that because it is not common and it enriches it deserves a lottery of its own (Rashi: the incense is offered only twice a day, since it does not come as a freewill offering, and it makes those who perform it wealthy). The question is then settled from R. Chiyya's baraita, which says outright that a lottery is not held for each service.",
+     "claims": [
+      {
+       "claim": "first reading: coal pan and incense are one service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "שאני מחתה וקטרת דחדא עבודה היא"
+       }
+      },
+      {
+       "claim": "some say reading: coal pan had to be stated",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "מחתה אצטריכא ליה"
+       }
+      },
+      {
+       "claim": "not common and enriches, a lottery of its own",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "סלקא דעתך אמינא הואיל ולא שכיחא ומעתרא נתקין"
+       }
+      },
+      {
+       "claim": "Rashi: incense twice a day, not a freewill offering",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "הקטורת אלא פעמיים ליום שאין הקטרת באה נדבה"
+       }
+      },
+      {
+       "claim": "Rashi: it makes the one engaged wealthy",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "ומעתרא ומעשרת את העוסקין בה"
+       }
+      },
+      {
+       "claim": "settled from R. Chiyya's baraita: not a lottery for each service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "דתני ר' חייא לא לכל עבודה ועבודה מפייסין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "R. Yehuda's statement that the coal pan had no lottery seems to show that services go without their own lottery, but it can also be read as an exception: coal pan and incense are one service, so other services would still need a lottery.",
+     "claims": [
+      {
+       "claim": "R. Yehuda: the coal pan had no lottery",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "לא היה פייס למחתה"
+       }
+      },
+      {
+       "claim": "can be read as an exception: coal pan and incense are one service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "שאני מחתה וקטרת דחדא עבודה היא"
+       }
+      },
+      {
+       "claim": "other services would still need a lottery",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "אבל שאר עבודות בעי פייס"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "Is a separate lottery held for each and every Temple service, or do other priests come along with the one who won?",
+     "claims": [
+      {
+       "claim": "is a separate lottery held for each and every service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "דתני ר' חייא לא לכל עבודה ועבודה מפייסין"
+       }
+      },
+      {
+       "claim": "or do other priests come along with the winner",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "אלא כהן שזכה בתמיד שנים עשר אחיו הכהנים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "Learners take 'one service' to mean one priest does both the coal pan and the incense. In R. Yehuda's words the incense winner tells another priest, 'Win with me in the coal pan', and Rashi says the incense needs two priests; it is one service only in that the coal pan has no lottery of its own.",
+     "claims": [
+      {
+       "claim": "the incense winner tells another priest to win with him in the coal pan",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "כהן שזכה בקטרת אומר לזה שעמו זכה עמי במחתה"
+       }
+      },
+      {
+       "claim": "Rashi: incense needs two priests",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "והקטורת צריכה שני כהנים"
+       }
+      },
+      {
+       "claim": "one service in that the coal pan has no lottery of its own",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "לא היה פייס למחתה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "Coal pan rides on the incense lottery; twelve priests ride on the tamid winner.",
+     "claims": [
+      {
+       "claim": "coal pan rides on the incense lottery",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "כהן שזכה בקטרת אומר לזה שעמו זכה עמי במחתה"
+       }
+      },
+      {
+       "claim": "twelve priests ride on the tamid winner",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "אלא כהן שזכה בתמיד שנים עשר אחיו הכהנים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "Settled by R. Chiyya's baraita, with the Gemara's 'learn from it': a lottery is not held for each and every service; twelve of his brother priests are drawn along with the priest who won the tamid.",
+     "claims": [
+      {
+       "claim": "settled by R. Chiyya's baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "דתני ר' חייא לא לכל עבודה ועבודה מפייסין"
+       }
+      },
+      {
+       "claim": "twelve brother priests drawn with the tamid winner",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "אלא כהן שזכה בתמיד שנים עשר אחיו הכהנים"
+       }
+      },
+      {
+       "claim": "with the Gemara's learn from it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "נמשכין עמו שמע מינה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "",
+     "defect": "S3: P11 - 'learn from it' rests on line 11, outside the topic range 1-10.",
+     "leadRuling": {
+      "severity": "S3",
+      "ruling": "Coordinate points. The s01 wording rests on the Gemara's conclusion at the head of line 11, at the end of a segment that begins inside s01 (P11, S3); the s03 wording about the other mention of the fat names the kind of the cut-off question opened by the catchword למאי on line 44 without saying its answer (P13, S3)."
+     }
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "R. Chiyya's baraita: not every service gets its own lottery; the winner of the tamid draws twelve of his brother priests along with him. R. Yehuda's coal-pan baraita proves nothing either way, because coal pan and incense are one service and the coal pan had to be stated.",
+     "claims": [
+      {
+       "claim": "not every service gets its own lottery",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "דתני ר' חייא לא לכל עבודה ועבודה מפייסין"
+       }
+      },
+      {
+       "claim": "the tamid winner draws twelve brother priests",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "אלא כהן שזכה בתמיד שנים עשר אחיו הכהנים"
+       }
+      },
+      {
+       "claim": "coal-pan baraita proves nothing: coal pan and incense are one service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "שאני מחתה וקטרת דחדא עבודה היא"
+       }
+      },
+      {
+       "claim": "and the coal pan had to be stated",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "מחתה אצטריכא ליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "legal_principle",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "'legal_principle' fits: the topic ends with the rule that a lottery is not held for each service but twelve priests are drawn with the winner."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "The incense winner says to the one with him, 'Win with me in the coal pan' (lines 2 to 3), and Rashi says the incense needs two priests. Coal pan and incense are one service in that the coal pan gets no lottery of its own.",
+     "claims": [
+      {
+       "claim": "the incense winner says win with me in the coal pan",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "כהן שזכה בקטרת אומר לזה שעמו זכה עמי במחתה"
+       }
+      },
+      {
+       "claim": "Rashi: the incense needs two priests",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "והקטורת צריכה שני כהנים"
+       }
+      },
+      {
+       "claim": "one service in that the coal pan gets no lottery of its own",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "שאני מחתה וקטרת דחדא עבודה היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "R. Yehuda means that one priest both carries the coal pan and burns the incense.",
+     "claims": [
+      {
+       "claim": "a single priest carrying the coal pan and burning incense is contrary to the text, which has a second priest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "כהן שזכה בקטרת אומר לזה שעמו זכה עמי במחתה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].correction",
+     "class": "SEMANTIC",
+     "value": "It is answered at once (the coal pan had to be stated, lest it be given its own lottery because it is not common and it enriches), and R. Chiyya's baraita then says a lottery is not held for each and every service.",
+     "claims": [
+      {
+       "claim": "answered at once: coal pan had to be stated",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "מחתה אצטריכא ליה"
+       }
+      },
+      {
+       "claim": "not common and it enriches",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "סלקא דעתך אמינא הואיל ולא שכיחא ומעתרא נתקין"
+       }
+      },
+      {
+       "claim": "R. Chiyya: not a lottery for each service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "דתני ר' חייא לא לכל עבודה ועבודה מפייסין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].misconception",
+     "class": "SEMANTIC",
+     "value": "The 'some say' reading is the Gemara's conclusion: every service other than the coal pan has its own lottery.",
+     "claims": [
+      {
+       "claim": "the some-say reading about other services",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "אבל שאר עבודות בעי פייס"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[0]",
+     "class": "SEMANTIC",
+     "value": "Background from 25a: the Gemara asked whether, when the priests hold a lottery, they hold it for one service or for each and every service. The first proof's opening word (תא, 'come') stands at the foot of 25a.",
+     "claims": [
+      {
+       "claim": "25a asked whether a lottery is for one service or each and every service",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         43,
+         44
+        ],
+        "quote": "לעבודה אחת מפייסין או דילמא לכל עבודה"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "the first proof opens with תא שמע (come and hear)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "תא שמע רבי יהודה אומר"
+       }
+      },
+      {
+       "claim": "the word תא stands at the foot of 25a",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         48,
+         49
+        ],
+        "quote": "בה טובא פייסות תא"
+       },
+       "previousAmudContext": true
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[1]",
+     "class": "SEMANTIC",
+     "value": "The incense was burned on coals that a priest brought in a coal pan (Rashi on line 1).",
+     "claims": [
+      {
+       "claim": "the incense was burned on coals brought in a coal pan (Rashi)",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "ואחד שחותה גחלים מעל המזבח החיצון"
+       }
+      },
+      {
+       "claim": "placed on the inner altar to burn the incense on them",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "ואחד שחותה גחלים מעל המזבח החיצון ומכניס להיכל ונותן על המזבח הפנימי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "Because it is not common and it enriches (line 7). Rashi: the incense is offered only twice a day, since it does not come as a freewill offering, and it makes those occupied with it wealthy. R. Yehuda teaches that it still has no separate lottery.",
+     "claims": [
+      {
+       "claim": "not common and it enriches",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "סלקא דעתך אמינא הואיל ולא שכיחא ומעתרא נתקין"
+       }
+      },
+      {
+       "claim": "Rashi: twice a day, not a freewill offering",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "הקטורת אלא פעמיים ליום שאין הקטרת באה נדבה"
+       }
+      },
+      {
+       "claim": "makes those occupied with it wealthy",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "ומעתרא ומעשרת את העוסקין בה"
+       }
+      },
+      {
+       "claim": "R. Yehuda teaches it has no separate lottery",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "נתקין לה פייס בפני עצמה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "Why might one have thought the coal pan deserves a lottery of its own?",
+     "claims": [
+      {
+       "claim": "a lottery of its own for the coal pan",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "נתקין לה פייס בפני עצמה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "It states outright that a lottery is not held for each and every service: twelve of his brother priests are drawn along with the priest who won the tamid. The Gemara concludes 'learn from it'.",
+     "claims": [
+      {
+       "claim": "a lottery is not held for each and every service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "דתני ר' חייא לא לכל עבודה ועבודה מפייסין"
+       }
+      },
+      {
+       "claim": "twelve brother priests drawn with the tamid winner",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "אלא כהן שזכה בתמיד שנים עשר אחיו הכהנים"
+       }
+      },
+      {
+       "claim": "the Gemara concludes learn from it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "נמשכין עמו שמע מינה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "",
+     "defect": "S3: P11 - 'learn from it' rests on line 11, outside the topic range 1-10.",
+     "leadRuling": {
+      "severity": "S3",
+      "ruling": "Coordinate points. The s01 wording rests on the Gemara's conclusion at the head of line 11, at the end of a segment that begins inside s01 (P11, S3); the s03 wording about the other mention of the fat names the kind of the cut-off question opened by the catchword למאי on line 44 without saying its answer (P13, S3)."
+     }
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "What does R. Chiyya's baraita add that R. Yehuda's does not?",
+     "claims": [
+      {
+       "claim": "R. Chiyya's baraita compared with R. Yehuda's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "דתני ר' חייא לא לכל עבודה ועבודה מפייסין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "R. Yehuda's baraita read two ways: no lottery per service (answered: coal pan and incense are one service) and other services need a lottery (answered: the coal pan had to be stated)",
+     "claims": [
+      {
+       "claim": "R. Yehuda's baraita: no lottery for the coal pan",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "לא היה פייס למחתה"
+       }
+      },
+      {
+       "claim": "coal pan and incense are one service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "שאני מחתה וקטרת דחדא עבודה היא"
+       }
+      },
+      {
+       "claim": "other services need a lottery",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "אבל שאר עבודות בעי פייס"
+       }
+      },
+      {
+       "claim": "the coal pan had to be stated",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "מחתה אצטריכא ליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "'contrast' fits: the element sets the two readings of the same baraita against each other."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "R. Chiyya: one priest wins the tamid lottery and twelve of his brother priests are drawn along with him",
+     "claims": [
+      {
+       "claim": "one priest wins the tamid lottery",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "כהן שזכה בתמיד"
+       }
+      },
+      {
+       "claim": "twelve of his brother priests are drawn along",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "אלא כהן שזכה בתמיד שנים עשר אחיו הכהנים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "diagram",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "'diagram' fits: one winner with twelve priests drawn in is a structure that a picture can show."
+    }
+   ]
+  },
+  {
+   "sugyaId": "yoma-025b-s02",
+   "lineRange": {
+    "startVilnaLine": 11,
+    "endVilnaLine": 22
+   },
+   "dafEndState": "COMPLETE",
+   "continuity": null,
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Read whats, flow, learning and quiz of lines 11-22 against the Hebrew; no leftover wrong claim found."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Ben Katin (line 16), Rav Acha son of Rava to Rav Ashi (lines 20-21) match the Hebrew."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "No field gives another speaker than the flow steps."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Finalruling, resolution, takeaway and quiz all conclude that the sprinkler receives."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "Line 19 and line 22 both close with שמע מינה; write-up closes no more than that."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "No field states 26a content; the Mishnah's thirteen services are on 25a and are taken via Rashi 29-31 and line 19."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Every claim was quoted from lines 11-22 or Rashi 15-37."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Both quiz answers checked against lines 12-19; consistent."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "finalRuling is the Gemara's 'learn from it' on line 19, matching the Hebrew (P3 met)."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "The daf summary's passage on the blood matches lines 11-22."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Checked all learning fields against lines 12-22 and Rashi 16-37."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Both misconceptions and corrections match lines 16-22 and Rashi 29-35."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "relatedSugyot points to s01 by id only, no prose to check."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Both elements match lines 12-15 and 16-18."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "sourceRefs lines 11-12, 12-13, 14-15, 15-17, 18-19 and 20-21 each hold the words their step relies on (step l12 cites lineId l11 with vilnaLine 12-13, same segment)."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "No reference to a line outside 11-22."
+    }
+   ],
+   "entries": [
+    {
+     "path": "argumentFlow[yoma-025b-l11].label",
+     "class": "SEMANTIC",
+     "value": "Who receives the blood?",
+     "claims": [
+      {
+       "claim": "who receives the blood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "איבעיא להו מי מקבל שוחט מקבל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-025b-l11].text",
+     "class": "SEMANTIC",
+     "value": "On the Mishnah's 'the second lottery, etc.' a question was asked: who receives? Rashi: the blood of the tamid; since the Mishnah did not count a priest for it, one of these does it.",
+     "claims": [
+      {
+       "claim": "on the Mishnah's second lottery",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "פייס השני וכו'"
+       }
+      },
+      {
+       "claim": "a question was asked: who receives",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "איבעיא להו מי מקבל שוחט מקבל"
+       }
+      },
+      {
+       "claim": "Rashi: the blood of the tamid; the Mishnah counted no priest for it",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "כיון דלא מנה לה במתני' כהן שמע מינה חד מהני עביד לה"
+       }
+      },
+      {
+       "claim": "so one of these does it",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "כיון דלא מנה לה במתני' כהן שמע מינה חד מהני עביד לה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-025b-l11].type",
+     "class": "METADATA",
+     "value": "question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "'question' fits: line 12 opens with איבעיא להו, a dilemma put before the sages, with no answer yet."
+    },
+    {
+     "path": "argumentFlow[yoma-025b-l12].label",
+     "class": "SEMANTIC",
+     "value": "Side one: the slaughterer receives",
+     "claims": [
+      {
+       "claim": "side one: the slaughterer receives",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "איבעיא להו מי מקבל שוחט מקבל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-025b-l12].text",
+     "class": "SEMANTIC",
+     "value": "The slaughterer receives, for if you say the sprinkler receives, out of his fondness [for sprinkling] he would not receive all the blood. Rashi: sprinkling is the altar's service, and one must receive all the blood, as the Gemara says later (48a).",
+     "claims": [
+      {
+       "claim": "the slaughterer receives; if the sprinkler received, out of fondness he would not receive all the blood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         14
+        ],
+        "quote": "שוחט מקבל דאי אמרת זורק מקבל אגב חביבותיה לא מקבל ליה לכוליה דם"
+       }
+      },
+      {
+       "claim": "Rashi: sprinkling is the altar's service",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "אגב חביבותיה דזריקה שהיא עבודת מזבח"
+       }
+      },
+      {
+       "claim": "Rashi: one must receive all the blood, as said later (48a)",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "צריך שיקבל את כל הדם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-025b-l12].type",
+     "class": "METADATA",
+     "value": "claim",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "'claim' fits: the lines state one side of the dilemma with its reason, without proof or conclusion."
+    },
+    {
+     "path": "argumentFlow[yoma-025b-l14].label",
+     "class": "SEMANTIC",
+     "value": "Side two: the sprinkler receives",
+     "claims": [
+      {
+       "claim": "side two: the sprinkler receives",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "או דילמא זורק מקבל דאי אמרת שוחט מקבל זימנין דשחיט זר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-025b-l14].text",
+     "class": "SEMANTIC",
+     "value": "Or perhaps the sprinkler receives, for if you say the slaughterer receives, sometimes a non-priest slaughters. Rashi: slaughter is valid by a non-priest, but receiving by him is invalid, since from receiving onward the verse (Leviticus 1) requires priests.",
+     "claims": [
+      {
+       "claim": "or perhaps the sprinkler receives; if the slaughterer received, sometimes a non-priest slaughters",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "או דילמא זורק מקבל דאי אמרת שוחט מקבל זימנין דשחיט זר"
+       }
+      },
+      {
+       "claim": "Rashi: slaughter valid by a non-priest, receiving invalid by him",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "שהשחיטה כשרה בזר והקבלה פסולה בו"
+       }
+      },
+      {
+       "claim": "Rashi: from receiving onward a priestly requirement (Leviticus 1)",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "מקבלה ואילך מצות כהונה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-025b-l14].type",
+     "class": "METADATA",
+     "value": "claim",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "'claim' fits: the lines state the second side of the dilemma with its reason, without a proof."
+    },
+    {
+     "path": "argumentFlow[yoma-025b-l15].label",
+     "class": "SEMANTIC",
+     "value": "Ben Katin's twelve spigots",
+     "claims": [
+      {
+       "claim": "Ben Katin's twelve spigots",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "בן קטין עשה י\"ב דד לכיור כדי שיהיו י\"ב אחיו הכהנים העסוקין בתמיד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-025b-l15].text",
+     "class": "SEMANTIC",
+     "value": "Come and hear: Ben Katin (Rashi: a High Priest) made twelve spigots for the laver, so that the twelve brother priests engaged in the tamid could sanctify their hands and feet at once.",
+     "claims": [
+      {
+       "claim": "come and hear: Ben Katin made twelve spigots for the laver",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "בן קטין עשה י\"ב דד לכיור כדי שיהיו י\"ב אחיו הכהנים העסוקין בתמיד"
+       }
+      },
+      {
+       "claim": "so that the twelve brother priests engaged in the tamid could sanctify hands and feet at once",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "מקדשין ידיהן ורגליהן בבת אחת"
+       }
+      },
+      {
+       "claim": "Rashi: Ben Katin was a High Priest",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "כ\"ג היה: י\"ב דדים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-025b-l15].type",
+     "class": "METADATA",
+     "value": "proof",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "'proof' fits: line 15 opens with תא שמע and brings Ben Katin's twelve spigots as evidence for one side."
+    },
+    {
+     "path": "argumentFlow[yoma-025b-l18].label",
+     "class": "SEMANTIC",
+     "value": "Otherwise there would be thirteen",
+     "claims": [
+      {
+       "claim": "otherwise there would be thirteen",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "ואי סלקא דעתך שוחט מקבל תליסר הוי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-025b-l18].text",
+     "class": "SEMANTIC",
+     "value": "If the slaughterer received, there would be thirteen. Rashi: the Mishnah counts thirteen services in the tamid lottery, but slaughter needs no sanctifying of hands and feet even by a priest, since it is valid by a non-priest; a slaughterer who received would have to sanctify them for the receiving. So the sprinkler receives. Learn from it.",
+     "claims": [
+      {
+       "claim": "if the slaughterer received there would be thirteen",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "ואי סלקא דעתך שוחט מקבל תליסר הוי"
+       }
+      },
+      {
+       "claim": "Rashi: the Mishnah counts thirteen services in the tamid lottery",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         29,
+         31
+        ],
+        "quote": "שהרי שלש עשרה עבודות נמנו במשנתנו"
+       }
+      },
+      {
+       "claim": "slaughter needs no sanctifying of hands and feet even by a priest",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         31,
+         33
+        ],
+        "quote": "אלא שהשחיטה אינה טעונה קידוש ידים ורגלים אפילו כשהיא בכהן"
+       }
+      },
+      {
+       "claim": "since valid by a non-priest",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         33,
+         34
+        ],
+        "quote": "לפי שהיא עבודה שהיא כשירה בזר"
+       }
+      },
+      {
+       "claim": "a slaughterer who received would have to sanctify for the receiving",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "ואי אמרת שוחט מקבל נמצא שהוא צריך לקדש ידיו ורגליו"
+       }
+      },
+      {
+       "claim": "so the sprinkler receives; learn from it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "אלא לאו ש\"מ זורק מקבל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-025b-l18].type",
+     "class": "METADATA",
+     "value": "conclusion",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "'conclusion' fits: line 19 draws the result (the sprinkler receives) from the count of twelve and closes it with שמע מינה."
+    },
+    {
+     "path": "argumentFlow[yoma-025b-l20].label",
+     "class": "SEMANTIC",
+     "value": "Rav Acha son of Rava: we learned it too",
+     "claims": [
+      {
+       "claim": "Rav Acha son of Rava: we learned it too",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "אמר ליה רב אחא בריה דרבא לרב אשי אף אנן נמי תנינא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-025b-l20].text",
+     "class": "SEMANTIC",
+     "value": "Rav Acha son of Rava said to Rav Ashi: we too learned it: 'The slaughterer slaughtered, and the receiver received, and he comes to sprinkle.' Rashi: in tractate Tamid. The Gemara: learn from it.",
+     "claims": [
+      {
+       "claim": "Rav Acha son of Rava said to Rav Ashi: we too learned it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "אמר ליה רב אחא בריה דרבא לרב אשי אף אנן נמי תנינא"
+       }
+      },
+      {
+       "claim": "the slaughterer slaughtered, the receiver received, and he comes to sprinkle",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "שחט השוחט וקבל המקבל ובא לו לזרוק"
+       }
+      },
+      {
+       "claim": "Rashi: in tractate Tamid",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "אף אנן נמי תנינא במסכת תמיד"
+       }
+      },
+      {
+       "claim": "the Gemara: learn from it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "ובא לו לזרוק שמע מינה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-025b-l20].type",
+     "class": "METADATA",
+     "value": "proof",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "'proof' fits: Rav Acha brings a further Mishnah wording as support for the conclusion that the sprinkler receives."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intermediate",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Intermediate fits: a two-sided dilemma decided by counting spigots, needing the earlier Mishnah's thirteen services but no layered argument."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "If the sprinkler might not receive all the blood out of fondness for sprinkling, why does the Gemara conclude that the sprinkler is the one who receives it?",
+     "claims": [
+      {
+       "claim": "the sprinkler might not receive all the blood out of fondness for sprinkling",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         14
+        ],
+        "quote": "שוחט מקבל דאי אמרת זורק מקבל אגב חביבותיה לא מקבל ליה לכוליה דם"
+       }
+      },
+      {
+       "claim": "the Gemara concludes the sprinkler receives",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "אלא לאו ש\"מ זורק מקבל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "Who receives the tamid's blood: the slaughterer or the sprinkler?",
+     "claims": [
+      {
+       "claim": "who receives the blood: the slaughterer or the sprinkler",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "איבעיא להו מי מקבל שוחט מקבל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "On the Mishnah's second lottery the Gemara asks who receives the blood (Rashi: the Mishnah counted no priest for it, so one of the listed priests does it). Perhaps the slaughterer, for if the sprinkler received, out of his fondness for sprinkling he would not receive all the blood. Or perhaps the sprinkler, for if the slaughterer received, sometimes a non-priest slaughters. Come and hear: Ben Katin made twelve spigots for the laver so that the twelve priests engaged in the tamid could sanctify their hands and feet at once; if the slaughterer received, there would be thirteen. So the sprinkler receives. Rav Acha son of Rava tells Rav Ashi that we learned it too: 'the slaughterer slaughtered, the receiver received, and he comes to sprinkle.'",
+     "claims": [
+      {
+       "claim": "on the Mishnah's second lottery the Gemara asks who receives the blood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "פייס השני וכו'"
+       }
+      },
+      {
+       "claim": "Rashi: the Mishnah counted no priest for it, so one of the priests does it",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "כיון דלא מנה לה במתני' כהן שמע מינה חד מהני עביד לה"
+       }
+      },
+      {
+       "claim": "perhaps the slaughterer, for the sprinkler's fondness for sprinkling",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         14
+        ],
+        "quote": "שוחט מקבל דאי אמרת זורק מקבל אגב חביבותיה לא מקבל ליה לכוליה דם"
+       }
+      },
+      {
+       "claim": "or perhaps the sprinkler, for sometimes a non-priest slaughters",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "או דילמא זורק מקבל דאי אמרת שוחט מקבל זימנין דשחיט זר"
+       }
+      },
+      {
+       "claim": "Ben Katin made twelve spigots for the twelve priests engaged in the tamid",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "בן קטין עשה י\"ב דד לכיור כדי שיהיו י\"ב אחיו הכהנים העסוקין בתמיד"
+       }
+      },
+      {
+       "claim": "sanctify their hands and feet at once",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "מקדשין ידיהן ורגליהן בבת אחת"
+       }
+      },
+      {
+       "claim": "if the slaughterer received, thirteen",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "ואי סלקא דעתך שוחט מקבל תליסר הוי"
+       }
+      },
+      {
+       "claim": "so the sprinkler receives",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "אלא לאו ש\"מ זורק מקבל"
+       }
+      },
+      {
+       "claim": "Rav Acha son of Rava tells Rav Ashi we learned it too",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "אמר ליה רב אחא בריה דרבא לרב אשי אף אנן נמי תנינא"
+       }
+      },
+      {
+       "claim": "the slaughterer slaughtered, the receiver received, and he comes to sprinkle",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "שחט השוחט וקבל המקבל ובא לו לזרוק"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "finalRuling",
+     "class": "SEMANTIC",
+     "value": "The Gemara's conclusion, 'learn from it' (line 19): the one who sprinkles is the one who receives the blood.",
+     "claims": [
+      {
+       "claim": "the Gemara's conclusion, learn from it (line 19)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "אלא לאו ש\"מ זורק מקבל"
+       }
+      },
+      {
+       "claim": "the one who sprinkles is the one who receives the blood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "אלא לאו ש\"מ זורק מקבל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "The number of spigots on the laver answers a question about the blood: twelve spigots fit only if the slaughterer, who needs no washing, does not also receive.",
+     "claims": [
+      {
+       "claim": "twelve spigots answer a question about the blood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "בן קטין עשה י\"ב דד לכיור כדי שיהיו י\"ב אחיו הכהנים העסוקין בתמיד"
+       }
+      },
+      {
+       "claim": "twelve fit only if the slaughterer does not also receive",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "ואי סלקא דעתך שוחט מקבל תליסר הוי"
+       }
+      },
+      {
+       "claim": "the slaughterer needs no washing (Rashi)",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         31,
+         33
+        ],
+        "quote": "אלא שהשחיטה אינה טעונה קידוש ידים ורגלים אפילו כשהיא בכהן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "The Gemara decides by counting. Ben Katin made twelve spigots so the twelve priests engaged in the tamid could sanctify their hands and feet at once. If the slaughterer received, there would be thirteen; Rashi explains that the Mishnah counts thirteen services, slaughter needs no washing even by a priest because it is valid by a non-priest, but a slaughterer who also received would have to wash for the receiving. So the sprinkler receives. Rav Acha son of Rava supports it from the wording 'the slaughterer slaughtered, the receiver received, and he comes to sprinkle' (Rashi: in tractate Tamid).",
+     "claims": [
+      {
+       "claim": "Ben Katin made twelve spigots for the twelve priests of the tamid",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "בן קטין עשה י\"ב דד לכיור כדי שיהיו י\"ב אחיו הכהנים העסוקין בתמיד"
+       }
+      },
+      {
+       "claim": "if the slaughterer received there would be thirteen",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "ואי סלקא דעתך שוחט מקבל תליסר הוי"
+       }
+      },
+      {
+       "claim": "Rashi: the Mishnah counts thirteen services",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         29,
+         31
+        ],
+        "quote": "שהרי שלש עשרה עבודות נמנו במשנתנו"
+       }
+      },
+      {
+       "claim": "slaughter needs no washing even by a priest because valid by a non-priest",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         31,
+         33
+        ],
+        "quote": "אלא שהשחיטה אינה טעונה קידוש ידים ורגלים אפילו כשהיא בכהן"
+       }
+      },
+      {
+       "claim": "a slaughterer who also received would have to wash for the receiving",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "ואי אמרת שוחט מקבל נמצא שהוא צריך לקדש ידיו ורגליו"
+       }
+      },
+      {
+       "claim": "so the sprinkler receives",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "אלא לאו ש\"מ זורק מקבל"
+       }
+      },
+      {
+       "claim": "Rav Acha son of Rava supports it from the wording",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "שחט השוחט וקבל המקבל ובא לו לזרוק"
+       }
+      },
+      {
+       "claim": "Rashi: in tractate Tamid",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "אף אנן נמי תנינא במסכת תמיד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "Each side has a concern: if the sprinkler receives, his fondness for sprinkling may keep him from receiving all the blood; if the slaughterer receives, the slaughterer is sometimes a non-priest, who cannot receive.",
+     "claims": [
+      {
+       "claim": "if the sprinkler receives, his fondness for sprinkling may stop him receiving all the blood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         14
+        ],
+        "quote": "שוחט מקבל דאי אמרת זורק מקבל אגב חביבותיה לא מקבל ליה לכוליה דם"
+       }
+      },
+      {
+       "claim": "if the slaughterer receives, he is sometimes a non-priest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "או דילמא זורק מקבל דאי אמרת שוחט מקבל זימנין דשחיט זר"
+       }
+      },
+      {
+       "claim": "who cannot receive (Rashi)",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "שהשחיטה כשרה בזר והקבלה פסולה בו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "The Mishnah's second lottery names a slaughterer and a sprinkler but no one who receives the blood; which of them receives it?",
+     "claims": [
+      {
+       "claim": "the Mishnah's second lottery",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "פייס השני וכו'"
+       }
+      },
+      {
+       "claim": "which of them receives the blood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "איבעיא להו מי מקבל שוחט מקבל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "Rashi counts thirteen services in the Mishnah's tamid lottery, so learners expect thirteen spigots. Rashi: slaughter needs no sanctifying of hands and feet, since it is valid by a non-priest, so twelve suffice as long as the slaughterer does not receive.",
+     "claims": [
+      {
+       "claim": "Rashi counts thirteen services in the tamid lottery",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         29,
+         31
+        ],
+        "quote": "שהרי שלש עשרה עבודות נמנו במשנתנו"
+       }
+      },
+      {
+       "claim": "learners expect thirteen spigots",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "ואי סלקא דעתך שוחט מקבל תליסר הוי"
+       }
+      },
+      {
+       "claim": "slaughter needs no sanctifying of hands and feet, valid by a non-priest",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         31,
+         33
+        ],
+        "quote": "אלא שהשחיטה אינה טעונה קידוש ידים ורגלים אפילו כשהיא בכהן"
+       }
+      },
+      {
+       "claim": "so twelve suffice if the slaughterer does not receive",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "ואי אמרת שוחט מקבל נמצא שהוא צריך לקדש ידיו ורגליו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "Twelve spigots, not thirteen: the sprinkler is the receiver.",
+     "claims": [
+      {
+       "claim": "twelve spigots not thirteen",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "בן קטין עשה י\"ב דד לכיור כדי שיהיו י\"ב אחיו הכהנים העסוקין בתמיד"
+       }
+      },
+      {
+       "claim": "the sprinkler is the receiver",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "אלא לאו ש\"מ זורק מקבל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "The Gemara concludes, 'learn from it': the one who sprinkles receives the blood. Rav Acha son of Rava adds a supporting source, also closed with 'learn from it'.",
+     "claims": [
+      {
+       "claim": "the Gemara concludes learn from it: the sprinkler receives",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "אלא לאו ש\"מ זורק מקבל"
+       }
+      },
+      {
+       "claim": "Rav Acha adds a supporting source",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "אמר ליה רב אחא בריה דרבא לרב אשי אף אנן נמי תנינא"
+       }
+      },
+      {
+       "claim": "also closed with learn from it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "ובא לו לזרוק שמע מינה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "The sprinkler receives the tamid's blood: with twelve spigots for twelve priests, a slaughterer who also received would make thirteen.",
+     "claims": [
+      {
+       "claim": "the sprinkler receives the blood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "אלא לאו ש\"מ זורק מקבל"
+       }
+      },
+      {
+       "claim": "twelve spigots for twelve priests",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "בן קטין עשה י\"ב דד לכיור כדי שיהיו י\"ב אחיו הכהנים העסוקין בתמיד"
+       }
+      },
+      {
+       "claim": "a slaughterer who also received would make thirteen",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "ואי סלקא דעתך שוחט מקבל תליסר הוי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "legal_principle",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "'legal_principle' fits: the topic ends with the rule that the sprinkler is the one who receives the tamid's blood."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "The page gives no such reason. It decides from Ben Katin's twelve spigots: if the slaughterer received there would be thirteen, so the sprinkler receives; Rav Acha son of Rava adds the wording 'the receiver received, and he comes to sprinkle'.",
+     "claims": [
+      {
+       "claim": "decides from Ben Katin's twelve spigots",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "בן קטין עשה י\"ב דד לכיור כדי שיהיו י\"ב אחיו הכהנים העסוקין בתמיד"
+       }
+      },
+      {
+       "claim": "if the slaughterer received there would be thirteen",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "ואי סלקא דעתך שוחט מקבל תליסר הוי"
+       }
+      },
+      {
+       "claim": "so the sprinkler receives",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "אלא לאו ש\"מ זורק מקבל"
+       }
+      },
+      {
+       "claim": "Rav Acha adds the wording the receiver received and he comes to sprinkle",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "שחט השוחט וקבל המקבל ובא לו לזרוק"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "The Gemara chooses the sprinkler because handing the blood from one priest to another could make it invalid.",
+     "claims": [
+      {
+       "claim": "the page's reasons for the sprinkler are the non-priest slaughter and the spigot count, not invalidity by handing over",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "או דילמא זורק מקבל דאי אמרת שוחט מקבל זימנין דשחיט זר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].correction",
+     "class": "SEMANTIC",
+     "value": "Rashi: the Mishnah counts thirteen services, but the slaughterer needs no sanctifying of hands and feet, since slaughter is valid by a non-priest. Only a slaughterer who also received would bring the count to thirteen.",
+     "claims": [
+      {
+       "claim": "Rashi: the Mishnah counts thirteen services",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         29,
+         31
+        ],
+        "quote": "שהרי שלש עשרה עבודות נמנו במשנתנו"
+       }
+      },
+      {
+       "claim": "the slaughterer needs no sanctifying of hands and feet",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         31,
+         33
+        ],
+        "quote": "אלא שהשחיטה אינה טעונה קידוש ידים ורגלים אפילו כשהיא בכהן"
+       }
+      },
+      {
+       "claim": "slaughter is valid by a non-priest",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         33,
+         34
+        ],
+        "quote": "לפי שהיא עבודה שהיא כשירה בזר"
+       }
+      },
+      {
+       "claim": "only a slaughterer who also received would make thirteen",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "ואי אמרת שוחט מקבל נמצא שהוא צריך לקדש ידיו ורגליו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].misconception",
+     "class": "SEMANTIC",
+     "value": "Thirteen spigots would be needed because thirteen priests serve in the tamid.",
+     "claims": [
+      {
+       "claim": "the twelve who sanctify are the twelve brother priests of the tamid",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "בן קטין עשה י\"ב דד לכיור כדי שיהיו י\"ב אחיו הכהנים העסוקין בתמיד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[0]",
+     "class": "SEMANTIC",
+     "value": "Receiving (kabbalah) is catching the slaughtered animal's blood in a vessel; sprinkling (zerika) is applying it to the altar.",
+     "claims": [
+      {
+       "claim": "receiving: the one who receives the blood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "איבעיא להו מי מקבל שוחט מקבל"
+       }
+      },
+      {
+       "claim": "sprinkling: Rashi tossing is the altar service",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "אגב חביבותיה דזריקה שהיא עבודת מזבח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[1]",
+     "class": "SEMANTIC",
+     "value": "The laver (kiyor) is where the priests sanctify their hands and feet (lines 16 to 18).",
+     "claims": [
+      {
+       "claim": "the laver is where the priests sanctify hands and feet",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "לכיור כדי שיהיו י\"ב אחיו הכהנים העסוקין בתמיד מקדשין ידיהן"
+       }
+      },
+      {
+       "claim": "hands and feet",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "מקדשין ידיהן ורגליהן בבת אחת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "Slaughterer receives: otherwise the sprinkler, out of fondness for sprinkling, would not receive all the blood. Sprinkler receives: otherwise, since a non-priest sometimes slaughters, the slaughterer could not receive.",
+     "claims": [
+      {
+       "claim": "slaughterer receives: otherwise the sprinkler out of fondness would not receive all the blood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         14
+        ],
+        "quote": "שוחט מקבל דאי אמרת זורק מקבל אגב חביבותיה לא מקבל ליה לכוליה דם"
+       }
+      },
+      {
+       "claim": "sprinkler receives: otherwise a non-priest sometimes slaughters",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "או דילמא זורק מקבל דאי אמרת שוחט מקבל זימנין דשחיט זר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "What concern supports each side of 'who receives the blood?'",
+     "claims": [
+      {
+       "claim": "each side of who receives the blood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "איבעיא להו מי מקבל שוחט מקבל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "They served the twelve priests engaged in the tamid. If the slaughterer also received there would be thirteen; Rashi explains that slaughter alone needs no washing, but receiving does. So the sprinkler receives.",
+     "claims": [
+      {
+       "claim": "they served the twelve priests engaged in the tamid",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "בן קטין עשה י\"ב דד לכיור כדי שיהיו י\"ב אחיו הכהנים העסוקין בתמיד"
+       }
+      },
+      {
+       "claim": "if the slaughterer also received there would be thirteen",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "ואי סלקא דעתך שוחט מקבל תליסר הוי"
+       }
+      },
+      {
+       "claim": "Rashi: slaughter alone needs no washing",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         31,
+         33
+        ],
+        "quote": "אלא שהשחיטה אינה טעונה קידוש ידים ורגלים אפילו כשהיא בכהן"
+       }
+      },
+      {
+       "claim": "but receiving does",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "ואי אמרת שוחט מקבל נמצא שהוא צריך לקדש ידיו ורגליו"
+       }
+      },
+      {
+       "claim": "so the sprinkler receives",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "אלא לאו ש\"מ זורק מקבל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "How do Ben Katin's twelve spigots decide the question?",
+     "claims": [
+      {
+       "claim": "Ben Katin's twelve spigots decide the question",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "בן קטין עשה י\"ב דד לכיור כדי שיהיו י\"ב אחיו הכהנים העסוקין בתמיד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "The two sides of the question: slaughterer receives (the sprinkler might not receive all the blood) and sprinkler receives (a non-priest sometimes slaughters)",
+     "claims": [
+      {
+       "claim": "slaughterer receives: sprinkler might not receive all the blood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         14
+        ],
+        "quote": "שוחט מקבל דאי אמרת זורק מקבל אגב חביבותיה לא מקבל ליה לכוליה דם"
+       }
+      },
+      {
+       "claim": "sprinkler receives: a non-priest sometimes slaughters",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "או דילמא זורק מקבל דאי אמרת שוחט מקבל זימנין דשחיט זר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "'contrast' fits: the element sets the two sides of the dilemma against each other."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "Ben Katin's laver with twelve spigots for the twelve priests who sanctify hands and feet, the slaughterer standing apart",
+     "claims": [
+      {
+       "claim": "Ben Katin's laver with twelve spigots",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "בן קטין עשה י\"ב דד לכיור כדי שיהיו י\"ב אחיו הכהנים העסוקין בתמיד"
+       }
+      },
+      {
+       "claim": "twelve priests sanctify hands and feet",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "מקדשין ידיהן ורגליהן בבת אחת"
+       }
+      },
+      {
+       "claim": "the slaughterer standing apart (Rashi: no sanctifying for slaughter)",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         31,
+         33
+        ],
+        "quote": "אלא שהשחיטה אינה טעונה קידוש ידים ורגלים אפילו כשהיא בכהן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "diagram",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "'diagram' fits: the laver, twelve spigots and the priests' positions form a structure a picture can show."
+    }
+   ]
+  },
+  {
+   "sugyaId": "yoma-025b-s03",
+   "lineRange": {
+    "startVilnaLine": 23,
+    "endVilnaLine": 43
+   },
+   "dafEndState": "MID_QUESTION",
+   "continuity": null,
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Read whats, flow, learning and quiz of lines 23-43 against the Hebrew; the four orders match line by line."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Sages (line 23), R. Yosei (25), R. Akiva (28), R. Yosei HaGelili (31), Rava (35) match the Hebrew."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "No field gives another speaker than the flow steps; the two Yoseis are kept apart."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Resolution, takeaway and aha agree that the order dispute is open and the head goes first."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "The cut-off question is shown as cut off and continuing; no answer is claimed for it."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "No field states an answer of 26a; the 'what is for' wording is logged S3 (P13), not a claimed answer."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Every claim was quoted from lines 23-43 or Rashi 38-61; Ezekiel 24:4 is cited in the flow text without the page naming it (shown English names it), not logged."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "All three quiz answers checked against lines 28-39; consistent."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "finalRuling is empty, right for an unsettled dispute (P3)."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "The daf summary passage on the limbs matches lines 23-43."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Checked all learning fields against lines 23-43 and Rashi 38-61."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "All three misconceptions and corrections match lines 34-40."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "relatedSugyot has no prose on this topic that needs the Hebrew."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Both elements match lines 23-34 and 35-38."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "sourceRefs lines 23-25, 25-27, 28-30 and the later steps each hold the words their step relies on."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "No reference outside 23-43; line 44 (catchword) is not cited."
+    }
+   ],
+   "entries": [
+    {
+     "path": "argumentFlow[yoma-025b-l23].label",
+     "class": "SEMANTIC",
+     "value": "Baraita: the way it walks",
+     "claims": [
+      {
+       "claim": "baraita: the way it walks",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "ת\"ר כיצד דרך הלוכו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-025b-l23].text",
+     "class": "SEMANTIC",
+     "value": "On the Mishnah's 'Ben Azzai said before R. Akiva, etc.' the Sages taught: how is the way it walks? The head and the leg, the breast and the gerah, the two forelegs, the two flanks, the tail and the leg. Rashi: the parts on the head side come first; the leg with the head is the right one, which by all views comes first.",
+     "claims": [
+      {
+       "claim": "on the Mishnah's Ben Azzai said before R. Akiva",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "אמר בן עזאי לפני רבי עקיבא"
+       }
+      },
+      {
+       "claim": "the Sages taught: the way it walks",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "ת\"ר כיצד דרך הלוכו"
+       }
+      },
+      {
+       "claim": "head and leg, breast and gerah, two forelegs, two flanks, tail and leg",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "הראש והרגל החזה והגרה ושתי ידים ושתי דפנות העוקץ והרגל"
+       }
+      },
+      {
+       "claim": "Rashi: the parts on the head side come first",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         38,
+         40
+        ],
+        "quote": "דרך הלוכו. של צד הראש קודמין"
+       }
+      },
+      {
+       "claim": "Rashi: the leg with the head is the right one, by all views first",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         39,
+         40
+        ],
+        "quote": "הראש והרגל. של ימין לדברי הכל קודמת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-025b-l23].type",
+     "class": "METADATA",
+     "value": "teaching",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "'teaching' fits: the lines open with תנו רבנן and set out a baraita's list of the order of limbs."
+    },
+    {
+     "path": "argumentFlow[yoma-025b-l25].label",
+     "class": "SEMANTIC",
+     "value": "R. Yosei: the way it is skinned",
+     "claims": [
+      {
+       "claim": "R. Yosei: the way it is skinned",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "ר' יוסי אומר דרך הפשטו היה קרב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-025b-l25].text",
+     "class": "SEMANTIC",
+     "value": "R. Yosei says it was brought up the way it is skinned: the head and the leg, the tail and the leg, the two flanks, the two forelegs, the breast and the gerah. Rashi: skinning runs from the legs toward the head.",
+     "claims": [
+      {
+       "claim": "R. Yosei says the way it is skinned",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "ר' יוסי אומר דרך הפשטו היה קרב"
+       }
+      },
+      {
+       "claim": "head and leg, tail and leg, two flanks, two forelegs, breast and gerah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         28
+        ],
+        "quote": "כיצד דרך הפשטו הראש והרגל העוקץ והרגל ושתי דפנות ושתי הידים החזה והגרה"
+       }
+      },
+      {
+       "claim": "Rashi: skinning runs from the legs toward the head",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         41,
+         42
+        ],
+        "quote": "דרך הפשטו. מצד הרגלים לצד הראש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-025b-l25].type",
+     "class": "METADATA",
+     "value": "dispute",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "'dispute' fits: R. Yosei's order is set against the previous anonymous order with a different principle."
+    },
+    {
+     "path": "argumentFlow[yoma-025b-l28].label",
+     "class": "SEMANTIC",
+     "value": "R. Akiva: the way it is cut up",
+     "claims": [
+      {
+       "claim": "R. Akiva: the way it is cut up",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "ר\"ע אומר דרך ניתוחו היה קרב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-025b-l28].text",
+     "class": "SEMANTIC",
+     "value": "R. Akiva says it was brought up the way it is cut up: the head and the leg, the two forelegs, the breast and the gerah, the two flanks, the tail and the leg. Rashi: the order in which it is cut into limbs after the skinning, set out in tractate Tamid; each limb is handed to the priest who won it, and they carry them to the ramp one after another.",
+     "claims": [
+      {
+       "claim": "R. Akiva says the way it is cut up",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "ר\"ע אומר דרך ניתוחו היה קרב"
+       }
+      },
+      {
+       "claim": "head and leg, two forelegs, breast and gerah, two flanks, tail and leg",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         31
+        ],
+        "quote": "כיצד דרך ניתוחו הראש והרגל ושתי ידים החזה והגרה ושתי דפנות והעוקץ והרגל"
+       }
+      },
+      {
+       "claim": "Rashi: the order of cutting into limbs after the skinning",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         42,
+         43
+        ],
+        "quote": "דרך ניתוחו. כסדר שמנתחין אותו לאחר הפשטו"
+       }
+      },
+      {
+       "claim": "set out in tractate Tamid",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         44,
+         45
+        ],
+        "quote": "וסדר ניתוחו מפורש במס' תמיד"
+       }
+      },
+      {
+       "claim": "each limb is handed to the priest who won it",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         47,
+         49
+        ],
+        "quote": "נותן כל אבר ואבר למי שזכה בו"
+       }
+      },
+      {
+       "claim": "they carry them to the ramp one after another",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         49,
+         50
+        ],
+        "quote": "והולכין ומוליכין אותן לכבש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-025b-l28].type",
+     "class": "METADATA",
+     "value": "dispute",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "'dispute' fits: R. Akiva's order is a third opinion on the same question with a different principle."
+    },
+    {
+     "path": "argumentFlow[yoma-025b-l31].label",
+     "class": "SEMANTIC",
+     "value": "R. Yosei HaGelili: the way of its quality",
+     "claims": [
+      {
+       "claim": "R. Yosei HaGelili: the way of its quality",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "רבי יוסי הגלילי אומר דרך עילויו היה קרב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-025b-l31].text",
+     "class": "SEMANTIC",
+     "value": "R. Yosei HaGelili says it was brought up the way of its quality: the head and the leg, the breast and the gerah, the two flanks, the tail and the leg, the two forelegs. Rashi: the choicest pieces come first.",
+     "claims": [
+      {
+       "claim": "R. Yosei HaGelili says the way of its quality",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "רבי יוסי הגלילי אומר דרך עילויו היה קרב"
+       }
+      },
+      {
+       "claim": "head and leg, breast and gerah, two flanks, tail and leg, two forelegs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         34
+        ],
+        "quote": "כיצד דרך עילויו הראש והרגל החזה והגרה ושתי הדפנות והעוקץ והרגל ושתי הידים"
+       }
+      },
+      {
+       "claim": "Rashi: the choicest pieces come first",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         54,
+         55
+        ],
+        "quote": "דרך עילויו. דרך מיטב שלו ומבחר נתחיו המובחר קודם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-025b-l31].type",
+     "class": "METADATA",
+     "value": "dispute",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "'dispute' fits: R. Yosei HaGelili's order is a fourth opinion on the same question."
+    },
+    {
+     "path": "argumentFlow[yoma-025b-l34].label",
+     "class": "SEMANTIC",
+     "value": "'Every good piece, the thigh and the shoulder'",
+     "claims": [
+      {
+       "claim": "every good piece, the thigh and the shoulder",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "והכתיב כל נתח טוב ירך וכתף ההיא בכחושה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-025b-l34].text",
+     "class": "SEMANTIC",
+     "value": "But it is written: 'Every good piece, the thigh and the shoulder' (Ezekiel 24:4). Rashi: so the thigh is better than the shoulder. Answer: that verse speaks of a lean animal. Rashi: in a lean one the thigh is better, because it is sturdy.",
+     "claims": [
+      {
+       "claim": "but it is written: every good piece, the thigh and the shoulder",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "והכתיב כל נתח טוב ירך וכתף ההיא בכחושה"
+       }
+      },
+      {
+       "claim": "Rashi: so the thigh is better than the shoulder",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         58,
+         58
+        ],
+        "quote": "אלמא ירך מעלי מכתף"
+       }
+      },
+      {
+       "claim": "answer: that verse is a lean animal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "ההיא בכחושה"
+       }
+      },
+      {
+       "claim": "Rashi: in a lean one the thigh is better because it is sturdy",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         58,
+         58
+        ],
+        "quote": "בכחושה. ירך מעלי דאלים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-025b-l34].type",
+     "class": "METADATA",
+     "value": "challenge",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "'challenge' fits: והכתיב raises a verse against R. Yosei HaGelili's order, then the same lines answer it."
+    },
+    {
+     "path": "argumentFlow[yoma-025b-l35].label",
+     "class": "SEMANTIC",
+     "value": "Rava: both follow the quality of the meat",
+     "claims": [
+      {
+       "claim": "Rava: both follow the quality of the meat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "אמר רבא בין תנא דידן ובין ר' יוסי בתר עילויא דבשרא אזלינן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-025b-l35].text",
+     "class": "SEMANTIC",
+     "value": "Rava: both our tanna and R. Yosei go by the quality of the meat; one goes by the limb of the meat and the other by the fat of the meat. Rashi: our tanna is the tanna of the Mishnah, who did not say like any of them; he goes by the size of the limbs and R. Yosei by the fat.",
+     "claims": [
+      {
+       "claim": "Rava: both our tanna and R. Yosei go by the quality of the meat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "אמר רבא בין תנא דידן ובין ר' יוסי בתר עילויא דבשרא אזלינן"
+       }
+      },
+      {
+       "claim": "one by the limb of the meat and the other by the fat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "מר אזיל בתר איברא דבישרא ומר אזיל בתר שמנא דבישרא"
+       }
+      },
+      {
+       "claim": "Rashi: our tanna is the tanna of the Mishnah, who did not say like any of them",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         59,
+         59
+        ],
+        "quote": "תנא דמתניתין לא אמר כחד מנייהו"
+       }
+      },
+      {
+       "claim": "Rashi: he goes by the size of the limbs, R. Yosei by the fat",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         60,
+         60
+        ],
+        "quote": "הולך אחר עילוי גודל האיברים ור' יוסי הולך אחר עילוי השמן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-025b-l35].type",
+     "class": "METADATA",
+     "value": "explanation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "'explanation' fits: Rava explains the shared principle behind the two views rather than arguing for one."
+    },
+    {
+     "path": "argumentFlow[yoma-025b-l38].label",
+     "class": "SEMANTIC",
+     "value": "Why the leg goes up with the head",
+     "claims": [
+      {
+       "claim": "why the leg goes up with the head",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "מ\"ט סלקא רגל בהדי רישא משום דרישא נפישי ביה עצמות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-025b-l38].text",
+     "class": "SEMANTIC",
+     "value": "What is the reason the leg goes up with the head? Because the head has many bones in it, the leg is brought up with it.",
+     "claims": [
+      {
+       "claim": "what is the reason the leg goes up with the head",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "מ\"ט סלקא רגל בהדי רישא משום דרישא נפישי ביה עצמות"
+       }
+      },
+      {
+       "claim": "because the head has many bones in it, the leg is brought up with it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "מ\"ט סלקא רגל בהדי רישא משום דרישא נפישי ביה עצמות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-025b-l38].type",
+     "class": "METADATA",
+     "value": "explanation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "'explanation' fits: the lines give the reason the leg goes with the head, with no dispute."
+    },
+    {
+     "path": "argumentFlow[yoma-025b-l40].label",
+     "class": "SEMANTIC",
+     "value": "The head first by all views; a question begins",
+     "claims": [
+      {
+       "claim": "by all views the head first",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         41
+        ],
+        "quote": "דכולי עלמא מיהת ראש קרב ברישא"
+       }
+      },
+      {
+       "claim": "a question begins on the other mention of fat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "ואידך פדר אחרינא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "",
+     "defect": "S3: P13/P1 - 'what the other mention of the fat is for' names the content of the cut-off question; only the catchword למאי (line 44, outside the topic range 23-43) shows it, line 43 shows only the objection opener ואידך פדר אחרינא.",
+     "leadRuling": {
+      "severity": "S3",
+      "ruling": "Coordinate points. The s01 wording rests on the Gemara's conclusion at the head of line 11, at the end of a segment that begins inside s01 (P11, S3); the s03 wording about the other mention of the fat names the kind of the cut-off question opened by the catchword למאי on line 44 without saying its answer (P13, S3)."
+     }
+    },
+    {
+     "path": "argumentFlow[yoma-025b-l40].text",
+     "class": "SEMANTIC",
+     "value": "At any rate, by all views the head goes up first; from where do we know it? A baraita: from where that the head and the fat precede all the limbs? The verse says 'his head and his fat, and he shall arrange' (Leviticus 1:12). The Gemara begins to ask what the other mention of the fat is for (Rashi: a different verse, 'the pieces, the head and the fat'); the question is cut off at the foot of the amud and continues on the next amud.",
+     "claims": [
+      {
+       "claim": "at any rate by all views the head goes up first; from where do we know it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         41
+        ],
+        "quote": "דכולי עלמא מיהת ראש קרב ברישא"
+       }
+      },
+      {
+       "claim": "a baraita: from where that the head and the fat precede all limbs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         42
+        ],
+        "quote": "דתניא מניין לראש ופדר שקודמין לכל האברים"
+       }
+      },
+      {
+       "claim": "the verse says his head and his fat and he shall arrange",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         43
+        ],
+        "quote": "ת\"ל את ראשו ואת פדרו וערך"
+       }
+      },
+      {
+       "claim": "the Gemara begins to ask about the other mention of the fat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "ואידך פדר אחרינא"
+       }
+      },
+      {
+       "claim": "Rashi: a different verse, the pieces, the head and the fat",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         61,
+         61
+        ],
+        "quote": "ואידך פדר. קרא אחרינא כתיב את הנתחים את הראש ואת הפדר"
+       }
+      },
+      {
+       "claim": "the question is cut off at the foot and continues on the next amud",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "ואידך פדר אחרינא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "",
+     "defect": "S3: P13/P1 - 'what the other mention of the fat is for' names the content of the cut-off question; only the catchword למאי (line 44, outside the topic range 23-43) shows it, line 43 shows only the objection opener ואידך פדר אחרינא.",
+     "leadRuling": {
+      "severity": "S3",
+      "ruling": "Coordinate points. The s01 wording rests on the Gemara's conclusion at the head of line 11, at the end of a segment that begins inside s01 (P11, S3); the s03 wording about the other mention of the fat names the kind of the cut-off question opened by the catchword למאי on line 44 without saying its answer (P13, S3)."
+     }
+    },
+    {
+     "path": "argumentFlow[yoma-025b-l40].type",
+     "class": "METADATA",
+     "value": "derivation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "'derivation' fits: the lines derive the head-first rule from a verse, then begin an objection that is cut off."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intermediate",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Intermediate fits: four listed orders, a verse objection and Rava's shared principle need care but no layered argument."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "All four orders begin with the head and the leg; what does each order follow, and from where does the Gemara learn that the head goes first?",
+     "claims": [
+      {
+       "claim": "all four orders begin with the head and the leg",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "הראש והרגל החזה והגרה ושתי ידים ושתי דפנות העוקץ והרגל"
+       }
+      },
+      {
+       "claim": "each order follows a different principle",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "רבי יוסי הגלילי אומר דרך עילויו היה קרב"
+       }
+      },
+      {
+       "claim": "the head goes first learned from a verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         43
+        ],
+        "quote": "ת\"ל את ראשו ואת פדרו וערך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "Four orders for bringing up the limbs, Rava on quality, and why the head goes first",
+     "claims": [
+      {
+       "claim": "four orders for bringing up the limbs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "ת\"ר כיצד דרך הלוכו"
+       }
+      },
+      {
+       "claim": "Rava on quality",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "אמר רבא בין תנא דידן ובין ר' יוסי בתר עילויא דבשרא אזלינן"
+       }
+      },
+      {
+       "claim": "why the head goes first",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         41
+        ],
+        "quote": "דכולי עלמא מיהת ראש קרב ברישא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "On the Mishnah's 'Ben Azzai said before R. Akiva, etc.' a baraita sets out four orders for bringing the limbs up: the way it walks (head and leg, breast and gerah, two forelegs, two flanks, tail and leg); R. Yosei, the way it is skinned (head and leg, tail and leg, two flanks, two forelegs, breast and gerah); R. Akiva, the way it is cut up (head and leg, two forelegs, breast and gerah, two flanks, tail and leg); R. Yosei HaGelili, the way of its quality (head and leg, breast and gerah, two flanks, tail and leg, two forelegs). The verse 'every good piece, the thigh and the shoulder' is answered: that is a lean animal. Rava: our tanna and R. Yosei both follow the quality of the meat; one follows the limb, the other the fat. The leg goes up with the head because the head has many bones. That the head goes first by all views is learned from 'his head and his fat, and he shall arrange' (Leviticus 1:12). The Gemara then begins to ask what the other mention of the fat is for; the question continues on the next amud.",
+     "claims": [
+      {
+       "claim": "the Mishnah's Ben Azzai said before R. Akiva",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "אמר בן עזאי לפני רבי עקיבא"
+       }
+      },
+      {
+       "claim": "a baraita: four orders; the way it walks",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "הראש והרגל החזה והגרה ושתי ידים ושתי דפנות העוקץ והרגל"
+       }
+      },
+      {
+       "claim": "R. Yosei: skinned",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         28
+        ],
+        "quote": "כיצד דרך הפשטו הראש והרגל העוקץ והרגל ושתי דפנות ושתי הידים החזה והגרה"
+       }
+      },
+      {
+       "claim": "R. Akiva: cut up",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         31
+        ],
+        "quote": "כיצד דרך ניתוחו הראש והרגל ושתי ידים החזה והגרה ושתי דפנות והעוקץ והרגל"
+       }
+      },
+      {
+       "claim": "R. Yosei HaGelili: quality",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         34
+        ],
+        "quote": "כיצד דרך עילויו הראש והרגל החזה והגרה ושתי הדפנות והעוקץ והרגל ושתי הידים"
+       }
+      },
+      {
+       "claim": "verse every good piece is a lean animal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "והכתיב כל נתח טוב ירך וכתף ההיא בכחושה"
+       }
+      },
+      {
+       "claim": "Rava: tanna and R. Yosei follow quality of the meat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "אמר רבא בין תנא דידן ובין ר' יוסי בתר עילויא דבשרא אזלינן"
+       }
+      },
+      {
+       "claim": "one follows the limb, the other the fat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "מר אזיל בתר איברא דבישרא ומר אזיל בתר שמנא דבישרא"
+       }
+      },
+      {
+       "claim": "the leg goes up with the head because the head has many bones",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "מ\"ט סלקא רגל בהדי רישא משום דרישא נפישי ביה עצמות"
+       }
+      },
+      {
+       "claim": "the head first by all views from his head and his fat and he shall arrange",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         43
+        ],
+        "quote": "ת\"ל את ראשו ואת פדרו וערך"
+       }
+      },
+      {
+       "claim": "the Gemara begins to ask what the other mention of the fat is for",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "ואידך פדר אחרינא"
+       }
+      },
+      {
+       "claim": "the question continues on the next amud",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "ואידך פדר אחרינא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "",
+     "defect": "S3: P13/P1 - 'what the other mention of the fat is for' names the content of the cut-off question; only the catchword למאי (line 44, outside the topic range 23-43) shows it, line 43 shows only the objection opener ואידך פדר אחרינא.",
+     "leadRuling": {
+      "severity": "S3",
+      "ruling": "Coordinate points. The s01 wording rests on the Gemara's conclusion at the head of line 11, at the end of a segment that begins inside s01 (P11, S3); the s03 wording about the other mention of the fat names the kind of the cut-off question opened by the catchword למאי on line 44 without saying its answer (P13, S3)."
+     }
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "Rava finds a shared principle where the orders differ: our tanna and R. Yosei both rank by the quality of the meat, but one measures it by the limb and the other by the fat.",
+     "claims": [
+      {
+       "claim": "Rava: our tanna and R. Yosei both rank by the quality of the meat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "אמר רבא בין תנא דידן ובין ר' יוסי בתר עילויא דבשרא אזלינן"
+       }
+      },
+      {
+       "claim": "one measures by the limb and the other by the fat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "מר אזיל בתר איברא דבישרא ומר אזיל בתר שמנא דבישרא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "The baraita gives four orders, each tied to a principle (Rashi: walking puts the head side first; skinning runs from the legs toward the head; cutting up follows the order the animal is cut into limbs after skinning; quality puts the choicest first). A verse naming thigh and shoulder as the good pieces is answered as speaking of a lean animal. Rava then says that our tanna and R. Yosei both follow the quality of the meat, one by the limb and one by the fat (Rashi: limb size against fat). The Gemara explains why the leg joins the head and derives from Leviticus 1:12 that the head goes first.",
+     "claims": [
+      {
+       "claim": "four orders, each tied to a principle",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "ת\"ר כיצד דרך הלוכו"
+       }
+      },
+      {
+       "claim": "Rashi: walking puts the head side first",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         38,
+         40
+        ],
+        "quote": "דרך הלוכו. של צד הראש קודמין"
+       }
+      },
+      {
+       "claim": "Rashi: skinning runs from the legs toward the head",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         41,
+         42
+        ],
+        "quote": "דרך הפשטו. מצד הרגלים לצד הראש"
+       }
+      },
+      {
+       "claim": "Rashi: cutting up follows the order after skinning",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         42,
+         43
+        ],
+        "quote": "דרך ניתוחו. כסדר שמנתחין אותו לאחר הפשטו"
+       }
+      },
+      {
+       "claim": "Rashi: quality puts the choicest first",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         54,
+         55
+        ],
+        "quote": "דרך עילויו. דרך מיטב שלו ומבחר נתחיו המובחר קודם"
+       }
+      },
+      {
+       "claim": "verse of thigh and shoulder answered as a lean animal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "והכתיב כל נתח טוב ירך וכתף ההיא בכחושה"
+       }
+      },
+      {
+       "claim": "Rava: our tanna and R. Yosei follow the quality of the meat, one by limb one by fat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "מר אזיל בתר איברא דבישרא ומר אזיל בתר שמנא דבישרא"
+       }
+      },
+      {
+       "claim": "Rashi: limb size against fat",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         60,
+         60
+        ],
+        "quote": "הולך אחר עילוי גודל האיברים ור' יוסי הולך אחר עילוי השמן"
+       }
+      },
+      {
+       "claim": "the Gemara explains why the leg joins the head",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "מ\"ט סלקא רגל בהדי רישא משום דרישא נפישי ביה עצמות"
+       }
+      },
+      {
+       "claim": "derives from Leviticus 1:12 that the head goes first",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         43
+        ],
+        "quote": "ת\"ל את ראשו ואת פדרו וערך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "The tannaim agree that the head and the leg come first, but disagree on everything after: the way the animal walks, the way it is skinned, the way it is cut up, or the quality of the pieces.",
+     "claims": [
+      {
+       "claim": "the head and the leg come first in all four",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "הראש והרגל החזה והגרה ושתי ידים ושתי דפנות העוקץ והרגל"
+       }
+      },
+      {
+       "claim": "the way it walks",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "ת\"ר כיצד דרך הלוכו"
+       }
+      },
+      {
+       "claim": "the way it is skinned",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "ר' יוסי אומר דרך הפשטו היה קרב"
+       }
+      },
+      {
+       "claim": "the way it is cut up",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "ר\"ע אומר דרך ניתוחו היה קרב"
+       }
+      },
+      {
+       "claim": "the quality of the pieces",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "רבי יוסי הגלילי אומר דרך עילויו היה קרב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "In what order are the tamid's limbs brought up to the altar, and what is each order based on?",
+     "claims": [
+      {
+       "claim": "the order the limbs are brought up",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "ת\"ר כיצד דרך הלוכו"
+       }
+      },
+      {
+       "claim": "what each order is based on",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "רבי יוסי הגלילי אומר דרך עילויו היה קרב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "Two different R. Yoseis appear: R. Yosei (skinning order) and R. Yosei HaGelili (quality order). Rava's words name only 'R. Yosei'; his phrase 'the quality of the meat' (עילויא) matches the quality order (עילויו), and Rashi says that R. Yosei follows the fat.",
+     "claims": [
+      {
+       "claim": "R. Yosei (skinning) and R. Yosei HaGelili (quality) appear",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "ר' יוסי אומר דרך הפשטו היה קרב"
+       }
+      },
+      {
+       "claim": "R. Yosei HaGelili",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "רבי יוסי הגלילי אומר דרך עילויו היה קרב"
+       }
+      },
+      {
+       "claim": "Rava names only R. Yosei, quality of the meat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "אמר רבא בין תנא דידן ובין ר' יוסי בתר עילויא דבשרא אזלינן"
+       }
+      },
+      {
+       "claim": "עילויא matches עילויו",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         34
+        ],
+        "quote": "כיצד דרך עילויו הראש והרגל החזה והגרה ושתי הדפנות והעוקץ והרגל ושתי הידים"
+       }
+      },
+      {
+       "claim": "Rashi: R. Yosei follows the fat",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         60,
+         60
+        ],
+        "quote": "הולך אחר עילוי גודל האיברים ור' יוסי הולך אחר עילוי השמן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "Walk, skin, cut, quality: four orders, one opening. Head and leg first, the leg because the head is mostly bone.",
+     "claims": [
+      {
+       "claim": "walk, skin, cut, quality",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "ת\"ר כיצד דרך הלוכו"
+       }
+      },
+      {
+       "claim": "head and leg first",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "הראש והרגל החזה והגרה ושתי ידים ושתי דפנות העוקץ והרגל"
+       }
+      },
+      {
+       "claim": "the leg because the head is mostly bone",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "מ\"ט סלקא רגל בהדי רישא משום דרישא נפישי ביה עצמות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "The dispute over the order is not decided on this amud. The Gemara states that by all views the head goes first, from 'his head and his fat, and he shall arrange'; its question about the other mention of the fat is cut off at the foot of the amud and continues on the next amud.",
+     "claims": [
+      {
+       "claim": "the dispute over the order is not decided",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         34
+        ],
+        "quote": "כיצד דרך עילויו הראש והרגל החזה והגרה ושתי הדפנות והעוקץ והרגל ושתי הידים"
+       }
+      },
+      {
+       "claim": "by all views the head goes first, from his head and his fat and he shall arrange",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         43
+        ],
+        "quote": "ת\"ל את ראשו ואת פדרו וערך"
+       }
+      },
+      {
+       "claim": "the question about the other mention of fat is cut off and continues on the next amud",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "ואידך פדר אחרינא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "Four orders for the limbs, each built on a different principle (walking, skinning, cutting up, quality), all opening with the head and the leg. The leg goes with the head because the head has many bones, and the head first is learned from Leviticus 1:12.",
+     "claims": [
+      {
+       "claim": "four orders each built on a different principle",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "ת\"ר כיצד דרך הלוכו"
+       }
+      },
+      {
+       "claim": "all opening with the head and the leg",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "הראש והרגל החזה והגרה ושתי ידים ושתי דפנות העוקץ והרגל"
+       }
+      },
+      {
+       "claim": "the leg goes with the head because the head has many bones",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "מ\"ט סלקא רגל בהדי רישא משום דרישא נפישי ביה עצמות"
+       }
+      },
+      {
+       "claim": "the head first is learned from Leviticus 1:12",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         43
+        ],
+        "quote": "ת\"ל את ראשו ואת פדרו וערך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "conceptual",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "'conceptual' fits: the topic gives four principles behind the orders, not a single rule."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "The Gemara's reason (lines 38 to 40) is that the head has many bones in it, so the leg is brought up with it.",
+     "claims": [
+      {
+       "claim": "the reason: the head has many bones in it, so the leg is brought up with it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "מ\"ט סלקא רגל בהדי רישא משום דרישא נפישי ביה עצמות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "The leg goes up with the head as a mark of honor for the right side.",
+     "claims": [
+      {
+       "claim": "the leg goes with the head, the Gemara's reason is bones, not honor",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "מ\"ט סלקא רגל בהדי רישא משום דרישא נפישי ביה עצמות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].correction",
+     "class": "SEMANTIC",
+     "value": "Rava says our tanna and R. Yosei both follow the quality of the meat, one by the limb and one by the fat. That the head goes first by all views is the Gemara's own statement on line 40, derived from a baraita on Leviticus 1:12.",
+     "claims": [
+      {
+       "claim": "Rava: our tanna and R. Yosei both follow quality of the meat, one by the limb and one by the fat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "אמר רבא בין תנא דידן ובין ר' יוסי בתר עילויא דבשרא אזלינן"
+       }
+      },
+      {
+       "claim": "the head first by all views is the Gemara's own statement on line 40",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         41
+        ],
+        "quote": "דכולי עלמא מיהת ראש קרב ברישא"
+       }
+      },
+      {
+       "claim": "derived from a baraita on Leviticus 1:12",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         43
+        ],
+        "quote": "ת\"ל את ראשו ואת פדרו וערך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].misconception",
+     "class": "SEMANTIC",
+     "value": "Rava says all the tannaim agree that the head goes first.",
+     "claims": [
+      {
+       "claim": "Rava speaks of tanna and R. Yosei and the quality of meat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "אמר רבא בין תנא דידן ובין ר' יוסי בתר עילויא דבשרא אזלינן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[2].correction",
+     "class": "SEMANTIC",
+     "value": "It is brought as a challenge (Rashi: it shows the thigh is better than the shoulder) and answered: that verse speaks of a lean animal.",
+     "claims": [
+      {
+       "claim": "brought as a challenge",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "והכתיב כל נתח טוב ירך וכתף ההיא בכחושה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[2].misconception",
+     "class": "SEMANTIC",
+     "value": "The verse 'every good piece, the thigh and the shoulder' supports the quality order.",
+     "claims": [
+      {
+       "claim": "the verse every good piece the thigh and the shoulder",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "והכתיב כל נתח טוב ירך וכתף ההיא בכחושה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[0]",
+     "class": "SEMANTIC",
+     "value": "The parts named: the head, the leg (regel), the two forelegs (yadayim), the breast (chazeh) and the gerah, the two flanks, and the tail (oketz).",
+     "claims": [
+      {
+       "claim": "head, leg, breast, gerah, forelegs and flanks, tail named",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "הראש והרגל החזה והגרה ושתי ידים ושתי דפנות העוקץ והרגל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[1]",
+     "class": "SEMANTIC",
+     "value": "The priests who won the limbs carried them to the altar ramp (Rashi on line 28).",
+     "claims": [
+      {
+       "claim": "Rashi: each limb handed to its winner",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         47,
+         49
+        ],
+        "quote": "נותן כל אבר ואבר למי שזכה בו"
+       }
+      },
+      {
+       "claim": "carried to the ramp",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         49,
+         50
+        ],
+        "quote": "והולכין ומוליכין אותן לכבש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "R. Akiva: the way it is cut up (Rashi: the order of cutting into limbs after the skinning): head and leg, two forelegs, breast and gerah, two flanks, tail and leg. R. Yosei: the way it is skinned (Rashi: from the legs toward the head): head and leg, tail and leg, two flanks, two forelegs, breast and gerah.",
+     "claims": [
+      {
+       "claim": "R. Akiva: the way it is cut up",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "ר\"ע אומר דרך ניתוחו היה קרב"
+       }
+      },
+      {
+       "claim": "head and leg, two forelegs, breast and gerah, two flanks, tail and leg",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         31
+        ],
+        "quote": "כיצד דרך ניתוחו הראש והרגל ושתי ידים החזה והגרה ושתי דפנות והעוקץ והרגל"
+       }
+      },
+      {
+       "claim": "Rashi: cutting into limbs after the skinning",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         42,
+         43
+        ],
+        "quote": "דרך ניתוחו. כסדר שמנתחין אותו לאחר הפשטו"
+       }
+      },
+      {
+       "claim": "R. Yosei: the way it is skinned",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "ר' יוסי אומר דרך הפשטו היה קרב"
+       }
+      },
+      {
+       "claim": "head and leg, tail and leg, two flanks, two forelegs, breast and gerah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         28
+        ],
+        "quote": "כיצד דרך הפשטו הראש והרגל העוקץ והרגל ושתי דפנות ושתי הידים החזה והגרה"
+       }
+      },
+      {
+       "claim": "Rashi: from the legs toward the head",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         41,
+         42
+        ],
+        "quote": "דרך הפשטו. מצד הרגלים לצד הראש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "What does R. Akiva's order follow, and how is it different from R. Yosei's?",
+     "claims": [
+      {
+       "claim": "R. Akiva's order and R. Yosei's order",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "ר\"ע אומר דרך ניתוחו היה קרב"
+       }
+      },
+      {
+       "claim": "R. Yosei",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "ר' יוסי אומר דרך הפשטו היה קרב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "That verse speaks of a lean animal. Rashi: in a lean one the thigh is better, because it is sturdy.",
+     "claims": [
+      {
+       "claim": "that verse is a lean animal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "ההיא בכחושה"
+       }
+      },
+      {
+       "claim": "Rashi: in a lean one the thigh is better, because it is sturdy",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         58,
+         58
+        ],
+        "quote": "בכחושה. ירך מעלי דאלים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "How does the Gemara answer the verse 'every good piece, the thigh and the shoulder'?",
+     "claims": [
+      {
+       "claim": "the verse every good piece, the thigh and the shoulder",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "והכתיב כל נתח טוב ירך וכתף ההיא בכחושה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[2].answer",
+     "class": "SEMANTIC",
+     "value": "Because the head has many bones in it, the leg is brought up with it (lines 38 to 40).",
+     "claims": [
+      {
+       "claim": "because the head has many bones in it the leg is brought up with it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "מ\"ט סלקא רגל בהדי רישא משום דרישא נפישי ביה עצמות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[2].question",
+     "class": "SEMANTIC",
+     "value": "Why does the leg go up together with the head?",
+     "claims": [
+      {
+       "claim": "why the leg goes up with the head",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "מ\"ט סלקא רגל בהדי רישא משום דרישא נפישי ביה עצמות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "Four orders side by side: walking, skinning (R. Yosei), cutting up (R. Akiva) and quality (R. Yosei HaGelili), each starting with the head and the leg",
+     "claims": [
+      {
+       "claim": "four orders: walking",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "ת\"ר כיצד דרך הלוכו"
+       }
+      },
+      {
+       "claim": "skinning R. Yosei",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "ר' יוסי אומר דרך הפשטו היה קרב"
+       }
+      },
+      {
+       "claim": "cutting up R. Akiva",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "ר\"ע אומר דרך ניתוחו היה קרב"
+       }
+      },
+      {
+       "claim": "quality R. Yosei HaGelili",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "רבי יוסי הגלילי אומר דרך עילויו היה קרב"
+       }
+      },
+      {
+       "claim": "each starting with the head and the leg",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "הראש והרגל החזה והגרה ושתי ידים ושתי דפנות העוקץ והרגל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "table",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "'table' fits: four orders listed side by side by principle and speaker form a table."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "Rava: our tanna ranks by the limb (Rashi: size), R. Yosei by the fat; both follow the quality of the meat",
+     "claims": [
+      {
+       "claim": "Rava: our tanna and R. Yosei both follow quality of meat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "אמר רבא בין תנא דידן ובין ר' יוסי בתר עילויא דבשרא אזלינן"
+       }
+      },
+      {
+       "claim": "one by limb, one by fat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "מר אזיל בתר איברא דבישרא ומר אזיל בתר שמנא דבישרא"
+       }
+      },
+      {
+       "claim": "Rashi: size against fat",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         60,
+         60
+        ],
+        "quote": "הולך אחר עילוי גודל האיברים ור' יוסי הולך אחר עילוי השמן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "'contrast' fits: the element sets the limb-based view against the fat-based view."
+    }
+   ]
+  }
+ ]
+}
