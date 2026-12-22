@@ -312,7 +312,7 @@ def main():
     assurance_ok = False
     _sm = Path(SEMANTIC_MANIFEST_PATH)
     if _sm.exists() and SEMANTIC_MANIFEST_PATH in changed:
-        # A measured batch holds the same blocks on at most one of its pages.
+        # A measured batch holds the same blocks on its pages.
         # Owner decision 2026-12-10: the same hand-off for an authorized
         # segmentPlacement (a segment moves topic, its printed line number or
         # a display break changes; no Hebrew or English letter may change).

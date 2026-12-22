@@ -360,6 +360,20 @@ def file_review(rid: str, agent: dict, role: str, fp: str, work: Path, ev: Path)
     return row
 
 
+def file_escalation(esc: dict, work: Path, ev: Path) -> None:
+    """Copy the escalation adjudicator's file and hand-back into the evidence.
+
+    A page past the version limit names them in plan.meta.escalation;
+    measured_cert.py validate judges whether they are enough (83b, 2026-12-22)."""
+    aid = esc["adjudicatorId"]
+    if esc.get("file") != f"{aid}.json":
+        raise SystemExit(f"escalation file must be named {aid}.json")
+    for name in (f"{aid}.json", f"{aid}.handback.txt"):
+        if not (work / name).exists():
+            raise SystemExit(f"escalation evidence {name} is not in the work folder")
+        shutil.copy(work / name, ev / name)
+
+
 def record(work: Path, plan: dict, module: str, base: str, finish: bool = True) -> None:
     daf = plan["daf"]
     agents = plan["agents"]
@@ -415,6 +429,9 @@ def record(work: Path, plan: dict, module: str, base: str, finish: bool = True) 
     for f in sorted(work.glob(f"mc1-{daf}-x*")):
         shutil.copy(f, ev / f.name)
     write_json(ev / "independent-rulings.json", {"module": module, "daf": daf, "adjudications": ind})
+    esc = (plan.get("meta") or {}).get("escalation")
+    if esc:
+        file_escalation(esc, work, ev)
     meta = {"reviews": reviews}
     meta.update(plan.get("meta") or {})
     tmp = work / "_pr"

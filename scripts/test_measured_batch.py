@@ -80,7 +80,27 @@ def main() -> int:
     check(refused(batch_of(a, {k: v for k, v in b.items() if k != "sugyaIds"}), "sugyaIds"), "a page without topics is refused")
     check(refused(batch_of(a, dict(b, type="measured-batch")), "unsupported"), "a batch inside a batch is refused")
     check(refused(batch_of(dict(a, catchwordRow={}), dict(b, segmentPlacement={})), "source store"),
-          "two pages that change the source store are refused")
+          "a catchword row next to another page that changes the source store is refused")
+    check(refused(batch_of(dict(a, sugyaStructure={}), dict(b, segmentPlacement={})), "source store"), "so is a topic change")
+    check(refused(batch_of(dict(a, segmentPlacement={}, sugyaStructure={}), dict(b, segmentPlacement={})), "source store"),
+          "and a page that mixes both")
+    check(load(batch_of(dict(a, segmentPlacement={}), dict(b, segmentPlacement={})))[0], "two placement pages may share a batch")
+
+    print("several placement pages in one batch")
+    def store(l1: int, l2: int, l3: int, he: str = "x") -> str:
+        block = '  "{}": {{\n          {{ kind: "gemara", he: "{}",\n          vilna_line: {}, en: "e" }},\n  }},\n'.format
+        return "const X = {\n" + block("1a", he, l1) + block("1b", "y", l2) + block("2a", "z", l3) + "};\n"
+
+    def placed(old: str, new: str, daf: str, others: list) -> list:
+        return scope.segment_placement_errors(scope.with_blocks_from(old, new, others), new, daf)
+
+    base_store = store(1, 5, 7)
+    check(not placed(base_store, store(2, 5, 8), "1a", ["2a"]) and not placed(base_store, store(2, 5, 8), "2a", ["1a"]),
+          "each of two declared placements passes")
+    check(has(placed(base_store, store(2, 5, 8), "1a", []), "outside the 1a block"), "an undeclared second page fails")
+    check(has(placed(base_store, store(2, 6, 8), "1a", ["2a"]), "outside the 1a block"), "a third page nobody declared fails")
+    check(has(placed(base_store, store(2, 5, 8, "w"), "1a", ["2a"]), "segment text"), "a changed letter fails on its own page")
+    check(not placed(base_store, store(2, 5, 8, "w"), "2a", ["1a"]), "and is reported there, not on the other page")
 
     other = unmeasured or "99a"
 
@@ -234,6 +254,27 @@ def main() -> int:
         row = filed(agent, "confirmation")
         check(isinstance(row, dict) and "provenance" not in row and (ev / f"{rid}.handback.txt").exists(),
               "a review with its hand-back is filed as before", row)
+
+    print("escalation evidence")
+    with tempfile.TemporaryDirectory() as tmp:
+        work, ev = Path(tmp) / "work", Path(tmp) / "ev"
+        work.mkdir()
+        ev.mkdir()
+
+        def escalated(esc: dict) -> str:
+            try:
+                measured_pr.file_escalation(esc, work, ev)
+                return ""
+            except SystemExit as exc:
+                return str(exc)
+
+        esc = {"adjudicatorId": "mc1-25a-x1", "file": "mc1-25a-x1.json"}
+        (work / "mc1-25a-x1.json").write_text("{}", encoding="utf-8")
+        check("handback" in escalated(esc), "an escalation without its hand-back stops the build")
+        (work / "mc1-25a-x1.handback.txt").write_text("text", encoding="utf-8")
+        check(escalated(esc) == "" and (ev / "mc1-25a-x1.json").exists() and (ev / "mc1-25a-x1.handback.txt").exists(),
+              "a complete escalation is filed with the evidence")
+        check("must be named" in escalated(dict(esc, file="other.json")), "a file under another name is refused")
 
     print("measured batch tests: " + ("FAILED" if failures else "OK"))
     return 1 if failures else 0

@@ -89,6 +89,14 @@ which also lists the defects that are still open.
 10. A page whose line labels change carries a `placement` block in `plan.json`
     (see `scripts/measured_pr.py`); its English corrections are filed under the
     old line id and follow the rename.
+11. Give every step of one topic its own id. Two steps with one id pass the
+    reviews and the ledger, and only the last certification gate refuses them:
+    83b had to be measured again.
+12. Check a late addition against the precedents before it goes to reviewers. A
+    background item from 83a was put on a topic that starts at line 4, which P9
+    forbids, and cost 83b a fifth version. A page past four versions names its
+    escalation in `plan.json` (`meta.escalation`), with `<id>.json` and
+    `<id>.handback.txt` in the work folder.
 
 ## Measuring a range of pages: lessons from 61a to 70b (2026-12-22)
 
@@ -170,9 +178,10 @@ assurance file belongs to a page outside the manifest, and that no
 known-finding list grows. One bad page fails the whole PR. Tests:
 `scripts/test_measured_batch.py`.
 
-At most one page of a batch may change `source_store.js` (catchword row,
-segment placement or topic structure change), because the proof that no
-letter changed compares everything outside one daf. For such a page, or one
+Several pages of a batch may carry a segment placement change: each proves its
+own block of `source_store.js` letter for letter, and any change outside the
+declared pages fails. A catchword row or a topic structure change may be the
+only source store change in its batch. For such a page, or one
 that needs a round-limit waiver or a new known finding, use the two-PR path:
 `python3 scripts/measured_pr.py content|record --work WORK/<daf> --branch <b>`,
 write-up first, record after it has merged. A line renumbering is described
