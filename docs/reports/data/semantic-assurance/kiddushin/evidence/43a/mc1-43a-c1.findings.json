@@ -1,0 +1,274 @@
+{
+ "reviewId": "mc1-43a-c1",
+ "daf": "43a",
+ "pageReading": "Lines 1-21: 'let us derive from misuse' (continued from 42b). Answer: misuse and slaughter/sale are two verses that come as one and do not teach (1-3). Agency in slaughter/sale: comparison to sale (4-6), school of R. Yishmael from 'or' (6-7), school of Chizkiyah from 'tachat' (7-8). For the view that two verses do teach: offerings slaughtered outside, 'he and not his agent' (8-12), extended to the whole Torah by the second 'that man' (12-16). The view that they do not teach uses the two mentions for two who hold a knife, and for forced, unwitting and mistaken (16-20); the other learns these from hu/hahu, and the first does not expound that (20-21). Lines 21-41: baraita: one who tells his agent to kill, the agent is liable and the sender exempt; Shammai in the name of Haggai holds the sender liable (21-25). Explanations: two verses do teach and hu/hahu is not expounded (25-27); liable in the law of Heaven, the difference being a great or small judgment (27-31); or killing is different because the verse revealed it (31-32). The other side: like the sword of Ammon, no punishment, since Uriah was a rebel (32-37). Rava: even so Shammai concedes for forbidden relations and fat, since one does not benefit and another become liable (37-41). Lines 41-50: Rav: an agent becomes a witness; school of R. Sheila: he does not. The 'not told be my witness' reason is rejected (42-44); the dispute is strengthening versus being like the sender himself (44-45). Baraita of three people, BS and BH, objection to Rav (45-47); he follows R. Natan's version, reversed (47-48). Rav Acha son of Rava teaches the opposite (48-49). Halakha: an agent becomes a witness (49). Rava in the name of Rav Nachman: two sent are agents and witnesses, and so in divorce (50). Line 51 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[2].label",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three verses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "שני כתובים הבאים כאחד"
+   },
+   "problem": "The Gemara and Rava both speak of two verses that come as one (misuse, and slaughter or sale), not three.",
+   "fix": "Write 'two verses' in all four places."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "The school of Chizkiyah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "דבי ר' ישמעאל תנא או"
+   },
+   "problem": "The derivation from 'or' is taught by the school of Rabbi Yishmael. The school of Chizkiyah derives from 'in place of' (the next step). It also contradicts the topic's own first quiz question.",
+   "fix": "The school of Rabbi Yishmael"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "ולמ\"ד שני כתובים הבאים כאחד אין מלמדים"
+   },
+   "problem": "Nothing on the page mentions the Rambam or any later ruling, and 'this view' does not say which of the two views is meant.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: When a word is repeated and is not needed for its own subject, it can be applied to the whole Torah.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "אם אינו ענין לגופו תנהו ענין לכל התורה כולה"
+   },
+   "problem": "The topic is analytical and its lines state no halachic ruling. This is a derivation step used for one of two views, presented as the halacha.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that for Shammai the sender receives a great punishment, and for the first opinion he is not punished as the killer himself but as one who caused it.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24,
+     26
+    ],
+    "quote": "בעונש גדול ולת\"ק לא מיענש כולי האי כהורג עצמו אלא כגורם"
+   },
+   "problem": "The Gemara says only that a great judgment and a small judgment is between them. The great punishment and 'as one who caused it' are Rashi's explanation.",
+   "fix": "Rashi explains that for Shammai the sender receives a great punishment, ..."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed argument",
+   "quote": "The Gemara accepts one explanation of the school of Rabbi Sheila",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "אלא מעתה קידש אשה בפני שנים ולא אמר להם אתם עדיי ה\"נ דלא הוו קידושי אלא"
+   },
+   "problem": "The Gemara rejects this explanation: by that logic a betrothal before two people who were not told 'you are my witnesses' would be invalid. The rest of the sentence and the other fields also show a rejection.",
+   "fix": "The Gemara rejects one explanation of the school of Rabbi Sheila"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45
+    ],
+    "quote": "כיון דאמר מר שלוחו של אדם כמותו הוה ליה כגופיה"
+   },
+   "problem": "The page says nothing about doubts or treating them stringently. The rule that an agent is like the sender is not presented as a source for such a principle.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 reversed term",
+   "quote": "that this \"exempt\" that Shammai said",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "דהאי חייב דקאמר שמאי"
+   },
+   "problem": "The Hebrew is 'liable', not 'exempt'. Shammai says that the sender is liable.",
+   "fix": "\"If you say\" - that this \"liable\" that Shammai said,"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 English of another line",
+   "quote": "strengthened the matter\" - of the testimony, when he did",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "הגנב מוכר והלוקח לוקח: אף טביחה. אפילו טבחה שליח נתחייב"
+   },
+   "problem": "The English does not translate this line. It belongs to Rashi 46.",
+   "fix": "the thief sells and the buyer buys. \"So slaughter\" - even if an agent slaughtered it, the thief is liable"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 English of another line",
+   "quote": "the thief sells and the buyer buys. \"So slaughter\" - even if an agent slaughtered it, the thief is liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "אלמוה למילתא. דעדות כשעשה"
+   },
+   "problem": "The English does not translate this line. It belongs to Rashi 2.",
+   "fix": "strengthened the matter\" - of the testimony, when he did"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 English of another line",
+   "quote": "if he sent a bill of divorce to his wife through two people.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "כאחד כו' אפ\"ה מודה הוא באומר"
+   },
+   "problem": "The English does not translate this line, which says that Shammai still concedes about one who says. It belongs to Rashi 53.",
+   "fix": "as one, etc.: even so he concedes about one who says,"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 English of another line",
+   "quote": "as one, etc.: even so he concedes about one who says,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53
+    ],
+    "quote": "אם שלח גט לאשתו ע\"י שנים"
+   },
+   "problem": "The English does not translate this line, which is about sending a bill of divorce through two people. It belongs to Rashi 31.",
+   "fix": "if he sent a bill of divorce to his wife through two people."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S3",
+   "rule": "P16",
+   "quote": "answers it with a second pair of verses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "משום דהוה מעילה טביחה ומכירה שני כתובים הבאים כאחד"
+   },
+   "problem": "'Second pair' relies on the first pair (misuse and misappropriation), which stands only on 42b. This amud shows one pair.",
+   "fix": "answers it with a pair of verses",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 502,
+  "rashiLinesChecked": 54,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna; line 36 of the printed list has 'וכל עבדי' where the pointed segment has 'ועבדי', noted only",
+  "Content of the topics on 42b and 43b that are linked as related, beyond the context lines",
+  "Sefaria English was read against the Hebrew and the cited verses from memory; no outside source was opened"
+ ]
+}

@@ -1,0 +1,270 @@
+{
+ "reviewId": "mc1-43a-c2",
+ "daf": "43a",
+ "pageReading": "Lines 1-8: the question to learn from misuse is answered: misuse and slaughter/sale are two verses that come as one and do not teach; agency in slaughter/sale from the comparison to sale, 'or' (school of R. Yishmael), 'tachat' (school of Chizkiyah). 8-12: for the view that two verses teach, the Torah revealed 'that man' at slaughter outside: he, not his agent. 12-16: extended to the whole Torah from the second 'that man'. 16-21: what each side does with the two 'that's. 21-25: baraita: one who sends an agent to kill: agent liable, sender exempt; Shammai the Elder from Haggai: sender liable. 25-32: Shammai explained: two verses teach; or liable in heavenly law (great vs small judgment); or killing differs. 32-37: the other view reads the verse; Uriah a rebel. 37-41: Rava: Shammai concedes for forbidden relations and fat. 41-45: Rav and the school of R. Sheila on agent as witness; reason. 45-50: baraita objection, R. Natan version, reversal, R. Acha's reversed teaching; halakha: agent becomes witness. 50-51: Rava in the name of Rav Nachman: two agents are witnesses; same in divorce; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].display.hint",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].argumentFlow[5].label",
+    "sugyot[0].argumentFlow[5].text",
+    "sugyot[0].argumentFlow[10].text",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].visualizableElements[1].item",
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "are three verses that come as one",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "שני כתובים הבאים כאחד"
+   },
+   "problem": "The Gemara speaks of two verses that come as one, and of the two occurrences of 'that' (ההוא ההוא). The topic says three throughout ('three verses', 'three views', 'three mentions').",
+   "fix": "Say 'two verses that come as one', 'the two views', and 'the two mentions of \"that\"' in every listed field."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[10].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "One excludes three people who hold a knife",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "שנים שאוחזים בסכין ושוחטים"
+   },
+   "problem": "The exclusion is of two people who hold a knife and slaughter, not three.",
+   "fix": "One excludes two people who hold a knife and slaughter together."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that in a sale the thief sells and the buyer buys",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "הגנב מוכר והלוקח לוקח"
+   },
+   "problem": "'The thief sells and the buyer buys' is Rashi's explanation; the Gemara says only 'just as a sale is through another'.",
+   "fix": "Rashi explains that in a sale the thief sells and the buyer buys."
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en",
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "he said of human law, and he derives from misuse",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "הגנב מוכר והלוקח לוקח"
+   },
+   "problem": "The English of Rashi lines 2 and 29 is exchanged: each shows the other line's translation ('the thief sells and the buyer buys...' is on line 29).",
+   "fix": "rashi 2: 'the thief sells and the buyer buys. \"So slaughter\" - even if an agent slaughtered it, the thief is liable'; rashi 29: 'he said of human law, and he derives from misuse'."
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en",
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "and slaughter, and holds that two verses that come",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16,
+     16
+    ],
+    "quote": "דעתו: קסבר שני כתובים הבאים"
+   },
+   "problem": "The English of Rashi lines 16 and 30 is exchanged: line 16 begins with 'mind' (דעתו), line 30 with 'and slaughter' (וטביחה).",
+   "fix": "rashi 16: 'mind. \"He holds that two verses that come'; rashi 30: 'and slaughter, and holds that two verses that come'."
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "in his place to slaughter, the thief is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "תחתיו לטבוח חייב הגנב"
+   },
+   "problem": "Rashi says the thief is liable (חייב); the English says exempt.",
+   "fix": "in his place to slaughter, the thief is liable. \"What is there"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "the one who sent him is obligated",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     23
+    ],
+    "quote": "הוא חייב ושולחיו פטור"
+   },
+   "problem": "The first opinion exempts the sender; the text says the sender is obligated.",
+   "fix": "the agent is liable and the one who sent him is exempt."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "ואיבעית אימא לעולם דריש"
+   },
+   "problem": "The 'if you wish, say' alternative is the anonymous Gemara; Rava's statement begins only on line 37.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "in a case of permitted relations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     39
+    ],
+    "quote": "צא בעול את הערוה"
+   },
+   "problem": "Rava's case is forbidden relations (ערוה), not permitted relations.",
+   "fix": "in a case of forbidden relations or eating forbidden fat"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     30
+    ],
+    "quote": "דינא רבה ודינא זוטא איכא"
+   },
+   "problem": "The topic states no ruling; it offers several unresolved explanations, yet a bottom line is filled in.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49,
+     49
+    ],
+    "quote": "והילכתא שליח נעשה עד"
+   },
+   "problem": "The page states the halakha only; nothing says anything about practice in later generations.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F12",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[0].argumentFlow[8].sourceRefs[0]"
+   ],
+   "severity": "S3",
+   "rule": "P2",
+   "quote": "Learn from those",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     14
+    ],
+    "quote": "ניליף מהנך"
+   },
+   "problem": "The words 'let us learn from those' stand on line 14, not line 13 (same segment).",
+   "fix": "vilnaLine 14"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 54,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "Verse chapter and verse numbers in the Gemara English were checked from memory only, not against an outside text.",
+  "The 43b content named in the s03 relatedSugyot reason rests on the context lines only."
+ ]
+}

@@ -1,0 +1,300 @@
+{
+ "reviewId": "mc1-43a-c4",
+ "daf": "43a",
+ "pageReading": "L1-6 (to 'al yedei acher'): the question 'let us derive from me'ilah' (begun on 42b) is answered: me'ilah and tevicha/mechira are two verses that come as one and do not teach; source for agency in slaughter is the juxtaposition to sale. L6-8: school of R. Yishmael 'or', school of Chizkiyah 'in place of' include the agent. L8-16: for the view that such verses teach, shechutei chutz 'that man', he and not his agent; applied to the whole Torah from the second 'that man'. L16-21: what the other view does with 'that', 'that' (two holding the knife; not forced, unwitting, mistaken) and hu/hahu. L21-25: baraita, one who sends to kill: agent liable, sender exempt; Shammai in name of Haggai: sender liable. L25-37: three explanations (two verses teach; laws of Heaven, great vs small judgment; killing differs by the verse) and the other view's reading (Uriah a rebel). L37-41: Rava: Shammai concedes for forbidden relations and fat. L41-49: Rav vs school of R. Sheila on agent as witness; reason; objection from baraita; R. Natan; reversal; Rav Acha son of Rava's reversed version; halakha: agent becomes witness. L50-51: Rava in name of Rav Nachman: two sent to betroth are agents and witnesses, likewise divorce; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion: When a word is repeated and is not needed for its own subject, it can be applied to the whole Torah.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "אם אינו ענין לגופו תנהו ענין"
+   },
+   "problem": "The topic states no halakhic ruling; this turns a derivation rule into a ruling the page never announces.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[8].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "The school of Rabbi Yishmael",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "אדיליף משחוטי חוץ ניליף מהנך"
+   },
+   "problem": "This objection is the anonymous Gemara's; the school of Rabbi Yishmael spoke only on the word או on line 6.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (P7)",
+   "quote": "even if an agent slaughtered it, the thief is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "אפילו טבחה שליח נתחייב"
+   },
+   "problem": "נתחייב means the thief is liable, not exempt.",
+   "fix": "even if an agent slaughtered it, he (the thief) is liable"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "We read: \"And the halakha is that an agent becomes a witness\". \"They themselves are",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9,
+     9
+    ],
+    "quote": "ממעילה וטביחה דיש שליח לדבר"
+   },
+   "problem": "The English belongs to another Rashi line; this line speaks of deriving from misuse and slaughter that there is agency.",
+   "fix": "from misuse and slaughter that there is an agent for a matter"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "from misuse and slaughter that there is an agent for a matter",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51,
+     51
+    ],
+    "quote": "והלכתא שליח נעשה עד"
+   },
+   "problem": "The English belongs to another Rashi line; this line records the reading of the halakha that an agent becomes a witness.",
+   "fix": "We read: \"And the halakha is that an agent becomes a witness\". \"They themselves are"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "to an admission, for sometimes a person admits to one who claims",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31,
+     31
+    ],
+    "quote": "אפ\"ה מודה הוא באומר"
+   },
+   "problem": "The English is another line's (on admissions); this line says that even so Shammai concedes about one who says.",
+   "fix": "as one, etc.: even so he concedes about one who says,"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "as one, etc.: even so he concedes about one who says,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40,
+     40
+    ],
+    "quote": "שפעמים שאדם מודה לתובעו"
+   },
+   "problem": "The English is another line's; this line is about admission: sometimes a person admits to his claimant.",
+   "fix": "to an admission, for sometimes a person admits to one who claims"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[2].label",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three verses that come as one",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "קסבר שני כתובים הבאים כאחד"
+   },
+   "problem": "The Hebrew says two verses that come as one, both in Shammai's reason and in Rava's statement, not three.",
+   "fix": "two verses that come as one"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Yet the Mishnah says \"him you killed\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "שנא' אותו הרגת בחרב בני עמון"
+   },
+   "problem": "The words are a verse (II Samuel) quoted by Shammai inside a baraita, not a Mishnah.",
+   "fix": "Yet the verse says \"him you killed\""
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "why is the sender liable when he tells his agent to eat forbidden fat",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     40
+    ],
+    "quote": "שהוא חייב ושולחיו פטור"
+   },
+   "problem": "Rava says the agent is liable and the sender is exempt in this case.",
+   "fix": "why is the sender exempt when he tells his agent to eat forbidden fat?"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49,
+     49
+    ],
+    "quote": "והילכתא שליח נעשה עד"
+   },
+   "problem": "The page states the halakha but says nothing about practice in later generations.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "P8 names",
+   "quote": "Rav Acha son of Rav Nachman",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     48
+    ],
+    "quote": "ורב אחא בריה דרבא"
+   },
+   "problem": "The Hebrew names Rav Aha son of Rava; the step's own source note also says so.",
+   "fix": "Rav Acha son of Rava"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[9].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Nachman, in the name of Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50,
+     50
+    ],
+    "quote": "אמר רבא אמר רב נחמן"
+   },
+   "problem": "The chain is reversed: Rava speaks in the name of Rav Nachman.",
+   "fix": "Rava, in the name of Rav Nachman"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.resolution"
+   ],
+   "severity": "S3",
+   "rule": "S3 secondary detail left out",
+   "quote": "Rava says that when a man sends two people",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50,
+     50
+    ],
+    "quote": "אמר רבא אמר רב נחמן"
+   },
+   "problem": "The statement is given as Rava's own; the Hebrew has Rava quoting Rav Nachman.",
+   "fix": "Rava says in the name of Rav Nachman"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 54,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "The content of 42b beyond the last lines given in context (the prerequisiteKnowledge account of Beit Hillel and Beit Shammai was checked only against those lines).",
+  "Related sugya ids on other pages."
+ ]
+}

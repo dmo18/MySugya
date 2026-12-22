@@ -1,0 +1,292 @@
+{
+ "reviewId": "mc1-43a-c3",
+ "daf": "43a",
+ "pageReading": "Lines 1-8: continuing from 42b, 'let us derive from it' (misuse). Answer: misuse and slaughter/sale are two verses that come as one and do not teach. Source for slaughter/sale: as sale is through another, so slaughter; school of R. Yishmael from 'or'; school of Chizkiyah from 'in place of'. Lines 8-16: for the view that two verses teach, offerings slaughtered outside reveal 'he and not his agent', and the second 'that man' is applied to the whole Torah. Lines 16-21: the view that they do not teach uses the two mentions to exclude two who hold the knife, and the forced, unwitting and mistaken; the other view learns these from he/that; the first does not expound that. Lines 21-25: baraita: one who sends an agent to kill, the agent is liable and the sender exempt; Shammai in the name of Haggai: the sender is liable. Lines 25-32: Shammai holds two verses teach; or he means the law of Heaven, the dispute being a great or small judgment; or killing is different because the verse revealed it. Lines 32-37: the other view reads the verse as like the sword of Ammon, Uriah being a rebel. Lines 37-41: Rava: Shammai concedes for forbidden relations and fat that the agent is liable and the sender exempt. Lines 41-49: Rav: an agent becomes a witness; school of R. Sheila: he does not. Not for lack of appointment; Rav: it strengthens the matter; R. Sheila: he is like the sender himself. Objection from a baraita on three people; Rav follows R. Natan's version, reversed. Rav Acha son of Rava teaches the amoraic dispute the other way. Halakha: an agent becomes a witness. Lines 50-51: Rava in the name of Rav Nachman: two sent to betroth are agents and witnesses, and so in divorce; the catchword 'and so' opens the next amud.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[10].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "The school of Chizkiyah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     18
+    ],
+    "quote": "ולמ\"ד שני כתובים הבאים"
+   },
+   "problem": "This is the Gemara's anonymous question about the view that two verses do not teach, and its answer. The school of Chizkiyah spoke only on line 7, on the word 'in place of'.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: When a word is repeated and is not needed for its own subject, it can be applied to the whole Torah.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "אם אינו ענין לגופו תנהו ענין"
+   },
+   "problem": "The lines state no halakhic ruling. This is a step in a derivation given only for one of two views, presented as a decided halacha.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[2].label",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three verses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     38
+    ],
+    "quote": "שני כתובים הבאים כאחד"
+   },
+   "problem": "The Gemara and Rava both speak of two verses that come as one, not three.",
+   "fix": "two verses"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling, reversed",
+   "quote": "Shammai concedes that the sender is liable when he sent the agent to forbidden relations or to eat forbidden fat",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "שהוא חייב ושולחיו פטור"
+   },
+   "problem": "Rava says that in these cases Shammai concedes that the agent is liable and the sender is exempt. The field says the reverse and contradicts step 8, the misconception correction and the quiz.",
+   "fix": "Shammai concedes that the sender is exempt when he sent the agent to forbidden relations or to eat forbidden fat."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "דינא רבה ודינא זוטא איכא"
+   },
+   "problem": "Nothing on these lines speaks of doubt or of treating a doubt stringently.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The other reading of the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "הרי לך כחרב בני עמון"
+   },
+   "problem": "The step rereads the verse 'him you killed with the sword of the children of Ammon', cited in a baraita. No Mishnah is being read.",
+   "fix": "The other reading of the verse"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name, P8",
+   "quote": "Rav Acha son of Rabbi Natan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48
+    ],
+    "quote": "ורב אחא בריה דרבא"
+   },
+   "problem": "The sage is Rav Acha son of Rava.",
+   "fix": "Rav Acha son of Rava"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].speaker",
+    "sugyot[2].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47
+    ],
+    "quote": "דתניא רבי נתן אומר"
+   },
+   "problem": "The baraita's version of the dispute of Beit Shammai and Beit Hillel is Rabbi Natan's, not Rava's.",
+   "fix": "Speaker: Gemara, citing Rabbi Natan. Text: Rabbi Natan says that Beit Shammai say..."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[9].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Natan, in the name of Rav Nachman",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50
+    ],
+    "quote": "אמר רבא אמר רב נחמן"
+   },
+   "problem": "The ruling is reported by Rava in the name of Rav Nachman.",
+   "fix": "Rava, in the name of Rav Nachman"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, opposite of the Hebrew",
+   "quote": "they are liable from a sin-offering",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "שפטורין מחטאת"
+   },
+   "problem": "Rashi says that two who hold the knife are exempt from a sin-offering.",
+   "fix": "that they are exempt from a sin-offering"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English belongs to another line",
+   "quote": "that he must say \"you are my witnesses\", that is about witnesses",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "עצמו אלא כגורם"
+   },
+   "problem": "The line ends the comment on the great and small judgment and opens the one on 'and my lord Yoav'. The English given is that of Rashi 39.",
+   "fix": "himself, but as one who causes it. \"And my lord Yoav\" -"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English belongs to another line",
+   "quote": "himself, but as one who causes it. \"And my lord Yoav\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39
+    ],
+    "quote": "צריך שיאמר אתם עדיי"
+   },
+   "problem": "The line says that the need to say 'you are my witnesses' applies to witnesses to an admission. The English given is that of Rashi 26.",
+   "fix": "that he must say \"you are my witnesses\", that is about witnesses"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English belongs to another line",
+   "quote": "if he sent a bill of divorce to his wife through two people.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "להשתיקו מעליו עד לאחר זמן"
+   },
+   "problem": "The line speaks of quieting a claimant until later. Divorce is not mentioned; the English given is that of Rashi 53.",
+   "fix": "to quiet him until some time later, even though"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English belongs to another line",
+   "quote": "to quiet him until some time later, even though",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53
+    ],
+    "quote": "אם שלח גט לאשתו"
+   },
+   "problem": "The line explains 'and so in divorce': he sent his wife a bill of divorce through two people. The English given is that of Rashi 42.",
+   "fix": "if he sent a bill of divorce to his wife through two people."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 74,
+  "rashiLinesChecked": 54,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna: the packet has no scan. The segment text at line 36 lacks the word 'all' that the printed line has in the quotation from Samuel; not filed.",
+  "Verse references were checked from knowledge of the verses, not a Bible text in the packet."
+ ]
+}
