@@ -1,0 +1,11 @@
+1. Entries filled: all 260 in 3 topics, plus dafEndState (MID_SENTENCE), the 42b continuity declaration for s01, and all 48 sweep notes. One sweep category is `found: true`: next_daf_content_leaked_backward in s03, which is the S2 below.
+2. Claims quoted: 375, each with Hebrew that I chose. The checker reports no quote problems.
+3. Defects: S1 0, S2 1, S3 2.
+   - S2: s03 `relatedSugyot[0].reason`. "With monetary law" is found only on 43b; this amud ends at the catchword וכן (P1). The entry is labelled as a 43b link, so the severity is arguable. `importsNextDafConclusion` is set to true.
+   - S3: `dafLevel.summary`, "a second pair of verses", and s01 `argumentFlow[step-02].label`, "Another pair of verses". Both presuppose the first pair, which stands only on 42b (P16).
+4. Checker result: FAIL, only on those three recorded defects and the matching import flag. No `leadRuling` was written.
+5. For the owner's layers, not counted as defects: Vilna line 36 has וכל עבדי אדוני, but segment l32 has וְעַבְדֵי without וכל. The Sefaria English of l32 adds "not even according to the laws of Heaven", which the Hebrew there does not say and which sits badly with the great and small judgment answer at l29.
+
+Ledger: /tmp/mc/43a/mc1-43a-l1/ledger.json
+
+mc1-43a-l1

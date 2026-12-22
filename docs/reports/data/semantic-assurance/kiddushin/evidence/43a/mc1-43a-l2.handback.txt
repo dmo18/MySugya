@@ -1,0 +1,5 @@
+1. Entries filled: 260 of 260 (topic 1: 106, topic 2: 73, topic 3: 81). Each topic also has its end state (MID_SENTENCE: the last line is only the catchword וכן) and all 16 sweep notes, with nothing found. I added a continuity declaration on topic 1 for 42b lines 24 to 46.
+2. Claims quoted: 369, each with Hebrew from the Gemara lines, pointed segments, Rashi or 42b. The metadata labels each have their own note instead.
+3. Defects recorded: S1 0, S2 0, S3 1. The S3 is kiddushin-043a-s02 `prerequisiteKnowledge[0]`: it names King David and the Book of Samuel, which the Hebrew of the amud and its Rashi never name. The identification is correct background from outside the page. No problem to report in the Sefaria English or the Hebrew layout, which I did not audit separately.
+4. Checker result: FAIL, only because of that one S3, which needs a repair or a lead ruling. Every quote passes, and I wrote no leadRuling.
+5. Ledger: /tmp/mc/43a/mc1-43a-l2/ledger.json. Auditor: mc1-43a-l2

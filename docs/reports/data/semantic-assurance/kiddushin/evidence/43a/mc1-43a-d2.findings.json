@@ -1,0 +1,346 @@
+{
+ "reviewId": "mc1-43a-d2",
+ "daf": "43a",
+ "pageReading": "Lines 1-3: the Gemara (continuing 42b) asks to learn from misuse; answer: misuse and slaughter/sale are two verses that come as one, which do not teach. 4-8: sources for agency in slaughter and sale (comparison to sale; school of R. Yishmael 'or'; school of Chizkiyah 'in place of'). 8-16: for the view that they do teach, 'that man' at offerings slaughtered outside: he and not his agent; extended to the whole Torah from the repeated 'that man'. 16-21: what the other view learns from 'that' (two holding a knife; not forced, unwitting or mistaken). 21-25: baraita, agent to kill: agent liable, sender exempt; Shammai the Elder in Haggai's name: sender liable. 25-37: explanations (two verses teach; law of Heaven, great or small judgment; killing revealed by the verse) and the other side's reading (Uriah a rebel). 37-41: Rava: Shammai concedes for forbidden relations or fat. 41-45: Rav and school of R. Sheila on agent as witness; reason. 45-49: objection from baraita, R. Natan's version, reversal, R. Acha's reversed version, halakha. 50-51: Rava citing Rav Nachman: two sent are agents and witnesses, also divorce; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: When a word is repeated and is not needed for its own subject, it can be applied to the whole Torah.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15
+    ],
+    "quote": "אם אינו ענין לגופו תנהו ענין"
+   },
+   "problem": "No line of the topic states a halakhic ruling; the write-up turns a derivation method into a bottom line.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer",
+   "quote": "A Mishnah teaches",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "דתני האומר לשלוחו"
+   },
+   "problem": "The source is introduced by ודתני: it is a baraita, not a Mishnah.",
+   "fix": "A baraita teaches"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "added claim beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "דינא רבה ודינא זוטא"
+   },
+   "problem": "Nothing on the page or in Rashi speaks of practice in later generations.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "reversed term",
+   "quote": "the sender is obligated",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "שהוא חייב ושולחיו פטור"
+   },
+   "problem": "The Hebrew says the sender is exempt.",
+   "fix": "the sender is exempt"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[2].label",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "wrong number",
+   "quote": "before three people",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "קידש אשה בפני שנים"
+   },
+   "problem": "The betrothal in the argument is before two people, not three. With three the point is lost.",
+   "fix": "before two people"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].argumentFlow[9].text"
+   ],
+   "severity": "S1",
+   "rule": "wrong number",
+   "quote": "three people",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50
+    ],
+    "quote": "אמר לשנים צאו וקדשו"
+   },
+   "problem": "Rav Nachman speaks of one who tells two people, not three.",
+   "fix": "two people"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "wrong number",
+   "quote": "three are witnesses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46
+    ],
+    "quote": "אחד שליח ושנים עדים"
+   },
+   "problem": "Beit Shammai say one is the agent and two are witnesses.",
+   "fix": "two are witnesses"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "wrong number",
+   "quote": "but with three, all agree that he does not",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47
+    ],
+    "quote": "אבל בשנים דברי הכל לא"
+   },
+   "problem": "The inference is that with two all agree an agent is not a witness.",
+   "fix": "but with two, all agree that he does not"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "wrong number",
+   "quote": "an agent and three witnesses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48
+    ],
+    "quote": "שליח ושני עדים"
+   },
+   "problem": "Beit Hillel in Rabbi Natan's version require two witnesses.",
+   "fix": "an agent and two witnesses"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "wrong speaker",
+   "quote": "Rava, in the name of Rav Nachman",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "אלא מעתה קידש אשה"
+   },
+   "problem": "This rejection is the anonymous Gemara; Rava in the name of Rav Nachman speaks only at line 50.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "reversed term",
+   "quote": "the thief is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "לטבוח חייב הגנב"
+   },
+   "problem": "Rashi says the thief is liable.",
+   "fix": "the thief is liable"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "\"If you say\" - that this \"liable\" that Shammai said,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "דההוא משמע שיהא בהוייתו"
+   },
+   "problem": "The English belongs to another line (entry 28). This line says that 'that one' implies he is in his normal state and settled.",
+   "fix": "for \"that\" implies that he is in his own state and with a settled"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "for \"that\" implies that he is in his own state and with a settled",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "דהאי חייב דקאמר שמאי"
+   },
+   "problem": "The English belongs to entry 15. This line is the lemma 'If you say' and the 'liable' that Shammai said.",
+   "fix": "\"If you say\" - that this \"liable\" that Shammai said,"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "he owes him nothing; therefore one who hears it cannot",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "שלוחים היו ביחד שניהם מעידים"
+   },
+   "problem": "The English belongs to entry 43. This line says that if both were agents together, the two of them testify.",
+   "fix": "were agents together, the two of them testify"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "were agents together, the two of them testify",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43
+    ],
+    "quote": "שאינו חייב לו כלום"
+   },
+   "problem": "The English belongs to entry 36. This line says he owes him nothing, so one who hears it cannot.",
+   "fix": "he owes him nothing; therefore one who hears it cannot"
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S3",
+   "rule": "wrong layer (speaker)",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "דתני האומר לשלוחו"
+   },
+   "problem": "The case and ruling in this step are a baraita that the Gemara quotes.",
+   "fix": "Baraita, quoted by the Gemara",
+   "doubt": true
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S3",
+   "rule": "one explanation stated generally",
+   "quote": "The statement that the sender is exempt does not mean that he has no share in the act.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "מכלל דת\"ק סבר אפילו מדיני שמים"
+   },
+   "problem": "That the first opinion still holds the sender answerable to Heaven follows only on the second explanation of Shammai (liable in the law of Heaven), but it is stated without that condition.",
+   "fix": "On the explanation that Shammai means the law of Heaven, the first opinion's exemption does not mean that the sender has no share in the act.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 170,
+  "rashiLinesChecked": 54,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "Verse chapter and verse numbers were checked from memory, as no verse text is in the packet."
+ ]
+}

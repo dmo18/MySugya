@@ -1,0 +1,257 @@
+{
+ "reviewId": "mc1-43a-d1",
+ "daf": "43a",
+ "pageReading": "Lines 1-6: the question from misuse is answered: misuse and slaughter or sale are two verses that come as one and do not teach; slaughter through another is learned from the comparison to a sale. 6-8: school of Rabbi Yishmael from 'or', school of Chizkiyah from 'in place of'. 8-12: for the view that two verses do teach, 'that man' about offerings slaughtered outside means he and not his agent. 12-16: extended to the whole Torah by the second 'that man'. 16-20: the view that they do not teach uses the two mentions to exclude two who hold a knife, and one forced, in error or mistaken. 20-21: the first view learns these from 'he' versus 'that'; the other does not expound this. 21-25: baraita: agent told to kill is liable and the sender exempt; Shammai the Elder in the name of Haggai holds the sender liable. 25-32: explanations: two verses teach; or law of Heaven, with a great and a small judgment between them; or killing is different because of the verse. 32-37: the other opinion: like the sword of Ammon, since Uriah was a rebel. 37-41: Rava: even so Shammai concedes for forbidden relations and forbidden fat. 41-45: Rav: an agent becomes a witness; school of Rabbi Sheila: he does not; a missing appointment is rejected as the reason from a betrothal before two; the dispute is strengthening versus being like the sender himself. 45-48: objection from a baraita on three people, with two all agree not; Rav follows Rabbi Natan's version, reversed. 48-49: Rav Acha son of Rava teaches the reverse; the halakha is that an agent becomes a witness. 50-51: Rava in the name of Rav Nachman: two sent are his agents and his witnesses, and so in divorce; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added claim about later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "אם אינו ענין לגופו תנהו ענין לכל התורה כולה"
+   },
+   "problem": "The page only says that the extra wording is applied to the whole Torah. It says nothing about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: invented general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "שלא מצינו בכל התורה כולה זה נהנה וזה מתחייב"
+   },
+   "problem": "Nothing on these lines concerns doubt. Rava's reason is that we do not find one person benefiting and another becoming liable.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer: Rashi credited to the Gemara",
+   "quote": "The Gemara states that for Shammai the sender receives a great punishment",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24,
+     26
+    ],
+    "quote": "מיחייב בדינא רבה בעונש גדול ולתק לא מיענש כולי האי כהורג עצמו אלא כגורם"
+   },
+   "problem": "The Gemara says only that a great and a small judgment are between them. The great punishment for Shammai, and the killer versus one who causes it, are Rashi's explanation.",
+   "fix": "Rashi explains that for Shammai the sender receives a great punishment, and for the first opinion he is not punished as the killer himself but as one who caused it."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "one person benefits and another becomes exempt",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "זה נהנה וזה מתחייב"
+   },
+   "problem": "The Hebrew says the other becomes liable, not exempt. As written the answer reverses Rava's reason.",
+   "fix": "Because we do not find in the whole Torah that one person benefits and another becomes liable."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: The Gemara measures the sender's responsibility in more than one way",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "אלא דינא רבה ודינא זוטא איכא בינייהו"
+   },
+   "problem": "No halakha is stated in this topic. The Gemara explains Shammai in several ways and leaves the dispute undecided, as the topic's own resolution says.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].argumentFlow[2].label",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].argumentFlow[5].text",
+    "sugyot[2].argumentFlow[9].text",
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "before three people",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "קידש אשה בפני שנים"
+   },
+   "problem": "The number two is given as three through the topic. The betrothal is before two people; in the baraita one is agent and two are witnesses, and it is with two that all agree; Rabbi Natan's Beit Hillel say an agent and two witnesses; Rav Nachman speaks of two agents (line 50: אמר לשנים); Rav Acha reverses two opinions. Only the baraita's opening case has three people. This also contradicts the topic's own memory anchor.",
+   "fix": "Use two in all these places: a betrothal before two people; one is the agent and two are witnesses; with two, all agree that he does not; an agent and two witnesses; Rav Nachman: said to (sends) two people; Rav Acha taught the two opinions the other way around. Keep three only in 'said to three people' and 'disagree only about three people'."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav; the school of Rabbi Sheila",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "מיתיבי אמר לשלשה צאו וקדשו לי האשה"
+   },
+   "problem": "This is an objection the Gemara raises from a tannaitic source (Beit Shammai and Beit Hillel) against Rav. It is not said by Rav or by the school of Rabbi Sheila.",
+   "fix": "Gemara, citing a baraita"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "that they are liable from a sin-offering",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "שפטורין מחטאת"
+   },
+   "problem": "Rashi says that the two who hold the knife are exempt from a sin-offering. The English says liable.",
+   "fix": "two who hold\", etc. - that they are exempt from a sin-offering"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "P7: English does not translate this line",
+   "quote": "to an admission, for sometimes a person admits to one who claims",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "דעתו קסבר שני כתובים הבאים"
+   },
+   "problem": "The English belongs to Rashi line 40 about witnesses to an admission, not to this line.",
+   "fix": "mind. \"He holds that two verses that come"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "P7: English does not translate this line",
+   "quote": "mind. \"He holds that two verses that come",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "הודאה שפעמים שאדם מודה לתובעו"
+   },
+   "problem": "The English belongs to Rashi line 16. This line speaks of an admission to a claimant.",
+   "fix": "to an admission, for sometimes a person admits to one who claims"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "P7: English does not translate this line",
+   "quote": "etc., since this agent had the benefit. \"An agent",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "מיחייב בדינא רבה בעונש גדול"
+   },
+   "problem": "The English belongs to Rashi line 32. This line says that for Shammai the sender is liable to a great judgment.",
+   "fix": "he is liable to a great judgment, to a great punishment,"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "P7: English does not translate this line",
+   "quote": "he is liable to a great judgment, to a great punishment,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "הואיל ונהנה שליח זה"
+   },
+   "problem": "The English belongs to Rashi line 24. This line gives the reason that the agent had the benefit, and opens the comment on an agent becoming a witness.",
+   "fix": "etc., since this agent had the benefit. \"An agent"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 485,
+  "rashiLinesChecked": 54,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "Whether ids and lines on other amudim (42b, 43b) resolve, beyond the context lines supplied.",
+  "The visual page layout, beyond the printed lines, segment starts and topic placement in the packet."
+ ]
+}
