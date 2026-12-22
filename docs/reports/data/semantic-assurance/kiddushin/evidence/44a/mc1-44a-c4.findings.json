@@ -1,0 +1,281 @@
+{
+ "reviewId": "mc1-44a-c4",
+ "daf": "44a",
+ "pageReading": "L1-3: end of the cited source on ma'amar: minor from betrothal only with father's consent, na'arah with hers or his, unlike betrothal. L4-7: restatement by R. Yosei b. R. Chanina of R. Yochanan's reason for the Rabbis. L7-11: objection from ma'amar; answer: ma'amar against her will, Rabbi (baraita, Rabbi vs Sages). L11-17: their sources. L17-19: support for R. Yochanan from the last clause. L19-22: not a refutation of Reish Lakish: R. Yehuda, two hands. L22-25: should say divorce; because it taught ma'amar. L25-28: R. Yehuda: she is already bound; this also answers for R. Yochanan. L28-31: mishna 'a man betroths' against Reish Lakish; answer R. Yehuda. L31-35: later clause is R. Shimon (Rabba); can R. Yehuda follow him? L35-39: baraita on oaths (R. Meir, R. Yehuda, R. Eliezer, R. Shimon): no. L39-40: all R. Shimon, agreeing with R. Yehuda on agency. L40-44: R. Asi and R. Zeira, R. Avin's report, Reish Lakish's cry. L44-46: Rav Nachman b. Yitzchak on which R. Avin. L46: Rava asked Rav Nachman; L47 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added fact not on the page",
+   "quote": "This became the accepted practice in later generations.",
+   "problem": "The page says nothing about later practice; it only gives the distinction for ma'amar.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "שאני מאמר הואיל וזקוקה ועומדת"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three hands do not acquire as one",
+   "problem": "Rabbi Yehuda says two hands, not three.",
+   "fix": "two hands do not acquire as one",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "אין שתי ידים זוכות"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Gemara, citing the baraita",
+   "problem": "The clause about the dates is the later clause of the mishna, not a baraita.",
+   "fix": "Gemara, citing the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "והקתני סיפא האומר לאשה התקדשי לי"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara, citing the Mishnah",
+   "problem": "The identification with Rabbi Shimon is Rabba's statement, not a Mishnah.",
+   "fix": "Gemara, citing Rabba",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "ואמר רבה ר\"ש היא"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "exempt for each one",
+   "problem": "Saying 'an oath' to each one makes him liable for each one, not exempt.",
+   "fix": "liable for each one",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "אינו חייב עד שיאמר שבועה לכל אחד ואחד"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion: To say that a source follows one sage, every clause of it must fit that sage.",
+   "problem": "The page states no halachic ruling; the field turns an analytical attribution into halacha.",
+   "fix": "Leave empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "אלא כולה ר' שמעון היא"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added fact not on the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "The page says nothing about the Rambam, and it reports that no one heeded Reish Lakish.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     43
+    ],
+    "quote": "וליכא דאשגח ביה"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "until he says \"an oath\" to each and every one.",
+   "problem": "The line says ma'amar takes hold of a yevama against her will, if he threw; the English belongs to another line.",
+   "fix": "takes hold of a yevama against her will, if he threw",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9,
+     9
+    ],
+    "quote": "תופס ביבמה בעל כרחה"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "takes hold of a yevama against her will, if he threw",
+   "problem": "The line says until he says 'an oath' to each and every one.",
+   "fix": "until he says \"an oath\" to each and every one.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55,
+     55
+    ],
+    "quote": "עד שיאמר שבועה לכל אחד ואחד"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "And about separate statements he holds like Rabbi Shimon",
+   "problem": "The line says that he disagrees in divorce, which is against her will.",
+   "fix": "in divorce, which can be against her will, he disagrees",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27,
+     27
+    ],
+    "quote": "בגירושין דאיתנהו בעל כרחה פליג"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "in divorce, which can be against her will,",
+   "problem": "The line says that about separate statements he holds like Rabbi Shimon, who does not count it.",
+   "fix": "\"And about separate statements he holds like Rabbi Shimon\" - that it does not count",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56,
+     56
+    ],
+    "quote": "ובפרטי סבר לה כר\"ש"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction",
+   "quote": "he agrees about divorce",
+   "problem": "פליג means he disagrees, not agrees.",
+   "fix": "for he disagrees about divorce, which can be against",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30,
+     30
+    ],
+    "quote": "דבגירושין פליג"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-044a-l35].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 minor detail",
+   "quote": "your deposit, <b>nor yours, nor yours, nor yours,</b>",
+   "problem": "The Hebrew has 'not yours' three times; the English gives four claimants.",
+   "fix": "your deposit, nor yours, nor yours"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-044a-l07].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 layer label",
+   "quote": "in the <i>baraita</i> that",
+   "problem": "The previous amud introduces this source with ותנן (a mishna), while the English calls it a baraita.",
+   "fix": "in the mishna",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 110,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Cross-references to other pages (46a, Shevuot, Yevamot 8b, related sugya ids) beyond the context lines in the packet",
+  "Printed layout and line breaks against a scan"
+ ]
+}

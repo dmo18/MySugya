@@ -1,0 +1,277 @@
+{
+ "reviewId": "mc1-44a-c1",
+ "daf": "44a",
+ "pageReading": "Lines 1-3: end of a tannaitic source begun on 43b: ma'amar with a minor only with her father's consent, with a na'arah with her own or her father's, unlike betrothal. 4-7: R. Yosei b. R. Chanina's reason for R. Yochanan restated: betrothal needs consent, so father and not she; divorce can be against her will, so either. 7-11: objection from ma'amar; answer: ma'amar against her will, following Rabbi (baraita: Rabbi, acquired; Sages, not acquired). 11-17: Rabbi derives from relations with a yevama, the Sages from betrothal. 17-19: 'unlike betrothal' supports R. Yochanan. 19-25: Reish Lakish answers it is R. Yehuda; why 'betrothal' and not 'divorce': because ma'amar resembles betrothal. 25-28: for R. Yehuda ma'amar differs since she is bound and standing; the same would have answered for R. Yochanan. 28-31: mishna 'a man betroths his daughter' against Reish Lakish; he says R. Yehuda. 31-34: but the clause of the two dates was identified by Rabba as R. Shimon. 34-39: R. Yehuda does not share R. Shimon's view, as the baraita on oaths shows. 39-40: all is R. Shimon, who holds like R. Yehuda on agency. 40-44: R. Asi asks R. Zeira what was said; R. Avin reported all sided with R. Yochanan and Reish Lakish shouted 'veyatzah vehaytah' unheeded; is he reliable? Like from sea to pan. 44-46: Rav Nachman b. Yitzchak: R. Avin unspecified; it matters for setting his statements against each other. 46: Rava asks Rav Nachman; the question is left for the next amud. 47: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     28
+    ],
+    "quote": "השתא דאתית להכי ר' יוחנן נמי לא תיקשי לך מעיקרא"
+   },
+   "problem": "Nothing on the page speaks of later practice. The Gemara only says that the difficulty for Rabbi Yochanan falls away.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, wrong layer",
+   "quote": "Tannaitic source (continued from 43b)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     17
+    ],
+    "quote": "במאי קמיפלגי רבי סבר מילי"
+   },
+   "problem": "The step is the Gemara's own Aramaic analysis of why Rabbi and the Sages differ. It is not part of the tannaitic source about ma'amar that began on 43b and ends on line 3.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "Rabbi Yehuda agrees with Rabbi Shimon on that very point",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     37
+    ],
+    "quote": "ומי סבר לה והתניא"
+   },
+   "problem": "The Gemara brings the baraita to show that Rabbi Yehuda does not agree: he makes one oath followed by 'not yours, not yours, not yours' liable for each, while Rabbi Shimon requires an oath to each one. It also contradicts display.whats and step-06.",
+   "fix": "Rabbi Yehuda disagrees with Rabbi Shimon on that very point"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states this point: her father and not she.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61,
+     62
+    ],
+    "quote": "ובשליחות סבר לה כרבי יהודה דאביה ולא היא"
+   },
+   "problem": "The Gemara here says only that about agency he holds like Rabbi Yehuda. The words 'her father and not she' as the content of that point are Rashi's explanation.",
+   "fix": "Rashi explains this point: her father and not she."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "A clause about three dates",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "התקדשי לי בתמרה זו התקדשי לי בזו"
+   },
+   "problem": "The clause as quoted on the page has two dates, 'with this date' and 'with this one', not three.",
+   "fix": "A clause about two dates"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion: To say that a source follows one sage, every clause of it must fit that sage.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "אלא כולה ר' שמעון היא ובשליחות סבר לה כרבי יהודה"
+   },
+   "problem": "The topic is an analysis of whose view the mishna is. No halachic ruling is stated on its lines; the text is the write-up's own takeaway presented as halacha.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava did not go to the study hall",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "ר' אסי לא על לבי מדרשא אשכחיה לרבי זירא"
+   },
+   "problem": "The one who missed the study hall, asked Rabbi Zeira what was said, and asked whether Rabbi Avin can be relied on is Rabbi Asi, not Rava.",
+   "fix": "Rabbi Asi in place of Rava in each of these fields."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].argumentFlow[6].speaker",
+    "sugyot[2].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Asi asked Rav Nachman",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46
+    ],
+    "quote": "בעא מיניה רבא מרב נחמן"
+   },
+   "problem": "The question at the foot of the amud is asked by Rava, not Rabbi Asi. The page summary and the step's own source note say Rava.",
+   "fix": "Rava in place of Rabbi Asi in each of these fields."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "and standing. \"By herself or through her agent, no\" - this shows",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "כל זמן שלא השיאה והנערה בין מדעת אביה"
+   },
+   "problem": "The English belongs to Rashi line 41. This line ends the comment on the minor and opens the one on the young woman.",
+   "fix": "as long as he has not married her off. \"And a na'arah, either with her father's consent\", etc. - this shows that where"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "as long as he has not married her off. \"And a na'arah, either with her father's consent\", etc. - this shows that where",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "ועומדת בה ובשלוחה לא אלמא"
+   },
+   "problem": "The English belongs to Rashi line 2. This line finishes 'bound and standing' and opens the comment on 'by herself or through her agent, no'.",
+   "fix": "and standing. \"By herself or through her agent, no\" - this shows"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "she removes herself, and we objected from ma'amar,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "לה כסף ואמר לה הרי את מקודשת"
+   },
+   "problem": "The English belongs to Rashi line 38. This line describes the yavam throwing her money and declaring her betrothed.",
+   "fix": "her money and said to her, \"you are betrothed"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "her money and said to her, \"you are betrothed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "מפקעת עצמה ואותיבנא ממאמר"
+   },
+   "problem": "The English belongs to Rashi line 10. This line says that by betrothal she removes herself and that we objected from ma'amar.",
+   "fix": "she removes herself, and we objected from ma'amar,"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "he is exempt for only one",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "כלל אינו חייב אלא אחת"
+   },
+   "problem": "The Hebrew says he is liable for only one. 'Exempt' reverses it.",
+   "fix": "he is liable for only one"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 445,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "The page reference 46b for the mishna of the dates in the English of segment kiddushin-044a-l31: that mishna is not on this page. From memory it stands on 46a, so the reference is worth checking.",
+  "Whether related topics on 43b and 44b match their descriptions, beyond the context lines given."
+ ]
+}

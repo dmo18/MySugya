@@ -1,0 +1,283 @@
+{
+ "reviewId": "mc1-44a-d2",
+ "daf": "44a",
+ "pageReading": "Lines 1-3: the baraita continued from 43b: ma'amar with a minor from betrothal needs her father's consent, with a na'arah hers or her father's, unlike kiddushin. Lines 4-9: restated reason of Rabbi Yochanan (Rabbi Yosei b. Chanina), objection from ma'amar, answered: against her will, per Rebbi. Lines 10-17: baraita of Rebbi and the Sages and their sources. Lines 17-28: the last clause supports Yochanan; Reish Lakish: it is Rabbi Yehuda (two hands); it should say divorce; bound yevama, which also answers Yochanan. Lines 28-40: mishna against Reish Lakish; Rabbi Yehuda? but the seifa is Rabbi Shimon per Rabba; baraita of oaths shows Yehuda differs; so all Rabbi Shimon, who holds like Yehuda on agency. Lines 40-46: Rabbi Asi asks Rabbi Zeira, report of Rabbi Avin, reliability, Rav Nachman b. Yitzchak on which Avin. Line 46 end: Rava asks Rav Nachman; line 47 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (baraita called Mishnah)",
+   "quote": "For a Mishnah teaches",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     10
+    ],
+    "quote": "דתניא העושה מאמר ביבמתו"
+   },
+   "problem": "The source is introduced by דתניא, a baraita, not a Mishnah. The step's own speaker field says baraita.",
+   "fix": "For a baraita teaches"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three hands do not acquire as one",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "אין שתי ידים זוכות"
+   },
+   "problem": "The Hebrew says two hands, not three.",
+   "fix": "who says that two hands do not acquire as one"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion: An act that needs consent and an act that can be done without it need not follow the same rule, even when both concern the same woman.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "שאני מאמר הואיל וזקוקה ועומדת"
+   },
+   "problem": "The page states no halachic ruling. The field presents the write-up's own takeaway as halacha.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice added)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "ובשליחות סבר לה כרבי יהודה"
+   },
+   "problem": "Nothing on the page or in its Rashi says how the Rambam rules.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "Rabbi Yehuda agrees with Rabbi Shimon on that very point",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     35
+    ],
+    "quote": "ומי סבר לה והתניא"
+   },
+   "problem": "The Gemara shows from a baraita that Rabbi Yehuda does not hold like Rabbi Shimon on separate statements.",
+   "fix": "and Rabbi Yehuda disagrees with Rabbi Shimon on that very point."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged)",
+   "quote": "Rav Nachman bar Yitzchak did not go to the study hall",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     40
+    ],
+    "quote": "ר' אסי לא על"
+   },
+   "problem": "Rabbi Asi is the one who missed the study hall, asked Rabbi Zeira and asked whether Rabbi Avin is reliable. Rav Nachman bar Yitzchak is the one who says to cite Rabbi Avin without a further name (line 44). The topic exchanges the two, including the speaker of step 5 (Rabbi Asi).",
+   "fix": "Exchange the names: Rabbi Asi in the narrative, coreTension and steps 1 and 3; Rav Nachman bar Yitzchak for the statement about which Rabbi Avin."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Nachman bar Yitzchak",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     44
+    ],
+    "quote": "אמר ליה אין כמין ימא"
+   },
+   "problem": "The answer Yes, like from the sea to the frying pan, is Rabbi Zeira's reply to the question about Rabbi Avin.",
+   "fix": "Rabbi Zeira"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en",
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English exchanged",
+   "quote": "she removes herself, and we objected from ma'amar",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28,
+     28
+    ],
+    "quote": "ר' יהודה נמי ואמר אין שתי ידים"
+   },
+   "problem": "The English of Rashi lines 28 and 38 is exchanged: line 28 says Rabbi Yehuda disagrees too and says two hands do not, and line 38 says she removes herself and we objected from ma'amar.",
+   "fix": "Swap the two English lines."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en",
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English exchanged",
+   "quote": "for since he said \"be betrothed\" about each one, each",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43,
+     43
+    ],
+    "quote": "וקס\"ד דברי הכל היא"
+   },
+   "problem": "The English of Rashi lines 43 and 46 is exchanged: line 43 says we think this is everyone's view, and line 46 says since he said be betrothed about each one.",
+   "fix": "Swap the two English lines."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "he is exempt for only one",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58,
+     58
+    ],
+    "quote": "כלל אינו חייב אלא אחת"
+   },
+   "problem": "אינו חייב אלא אחת means he is liable for only one, not exempt.",
+   "fix": "he is liable for only one"
+  },
+  {
+   "id": "F11",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].argumentFlow[2].sourceRefs[0]"
+   ],
+   "severity": "S3",
+   "rule": "P2 source line inside the named segment",
+   "quote": "With this date",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     33
+    ],
+    "quote": "בתמרה זו"
+   },
+   "problem": "The words about the date stand on line 33, not line 32.",
+   "fix": "vilnaLine 33"
+  },
+  {
+   "id": "F12",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[2].argumentFlow[4].sourceRefs[0]"
+   ],
+   "severity": "S3",
+   "rule": "P2 source line inside the named segment",
+   "quote": "Which Rabbi Avin",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     45
+    ],
+    "quote": "לא רבי אבין ברבי חייא"
+   },
+   "problem": "The names that the step reports stand on line 45; the link gives line 44.",
+   "fix": "vilnaLine 45"
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-044a-l35].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 minor addition",
+   "quote": "I take <b>an oath</b> that I do not have your deposit, <b>nor yours, nor yours, nor yours,</b>",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     37
+    ],
+    "quote": "לא לך לא לך לא לך"
+   },
+   "problem": "Rabbi Yehuda's formula has three denials; the added gloss makes it four.",
+   "fix": "I take an oath that I do not have yours, nor yours, nor yours"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "The page reference (46b) in the English of segment l31: the following mishna is not in the packet.",
+  "Whether related sugya ids outside this packet contain what their reason text says, beyond the context lines given."
+ ]
+}
