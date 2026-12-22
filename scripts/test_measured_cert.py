@@ -746,7 +746,10 @@ def test_neighbour_correction() -> None:
             new["context"] = dict(new.get("context") or {}, nextAmudFirstRashiLines=["a corrected line"])
             base = evidence_v12(Path(tmp))
             check(state(base, new)[0] == "INVALID", "a page whose neighbour changed is not measured by its old reviews")
+            before = len(mc.committed_versions("demo", "2a"))
             meta = add(base, new, ("mc1-2a-c3", "mc1-2a-c4"))
+            check(len(mc.committed_packet_digests("demo", "2a")) > before and len(mc.committed_versions("demo", "2a")) == before,
+                  "the same page with other neighbour lines is not one more version")
             check(state(meta) == ("MEASURED", []) and state(meta, new) == ("MEASURED", []),
                   f"two new reviews of the new packet measure it again {state(meta, new)}")
             check(state(meta, packet())[0] == "INVALID", "the new reviews must be of the packet the live page builds")
@@ -758,10 +761,12 @@ def test_neighbour_correction() -> None:
             other["writeup"]["summary"] = "a different page"
             meta = add(evidence_v12(Path(tmp)), other, ("mc1-2a-c3", "mc1-2a-c4"))
             check(state(meta)[0] == "INVALID", "packets that differ in the page itself still cannot share a version label")
+            check(len(mc.committed_versions("demo", "2a")) == before + 1, "a packet with another page text is one more version")
 
             meta = add(evidence_v12(Path(tmp)), new, ("mc1-2a-c3", "mc1-2a-c4"))
             mc.packet_path("demo", "2a", mc.digest(packet())).unlink()
             check(state(meta)[0] == "INVALID", "without both stored packets nothing shows that only the neighbour changed")
+            check(len(mc.committed_versions("demo", "2a")) == before + 1, "a packet that is not stored counts as a version by itself")
     finally:
         for n, f in saved.items():
             setattr(mc, n, f)

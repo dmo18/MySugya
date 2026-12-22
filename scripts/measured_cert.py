@@ -1803,6 +1803,25 @@ def committed_packet_digests(module: str, daf: str) -> set:
     return out
 
 
+def committed_versions(module: str, daf: str) -> set:
+    """The versions of the page that the committed keys show a reviewer saw.
+
+    Packets that differ only in `context`, the few lines of the neighbouring
+    amudim, are one version of the page: a correction on the neighbour, or
+    the neighbour's text arriving, changes the packet and not the page
+    (Kiddushin 42a, 2026-12-22, a fourth version whose packet gained the
+    lines of 41b). A packet that is not stored, or does not match its digest,
+    counts by itself, so nothing can leave the count this way."""
+    out = set()
+    for dg in committed_packet_digests(module, daf):
+        packet = load_stored_packet(module, daf, str(dg))
+        if packet is None or digest(packet) != dg:
+            out.add(str(dg))
+        else:
+            out.add("page:" + digest({k: v for k, v in packet.items() if k != "context"}))
+    return out
+
+
 def ledger_count_problems(ledgers: Dict[str, int], final_fp: Any, waived: bool) -> List[str]:
     """At most two ledger audits of one version. An owner's round-limit
     waiver also covers extra ledger audits of an earlier, superseded version
@@ -2111,8 +2130,9 @@ def validate_record(module: str, rec: Any, live: bool = True,
     if v12:
         # Every key committed for this page is a version some reviewer saw, so
         # a version cannot drop out of the count by leaving its review out of
-        # the record (outside audit 2026-12-16).
-        versions = max(versions, len(committed_packet_digests(module, daf)))
+        # the record (outside audit 2026-12-16). Packets that are the same
+        # page with other neighbour lines are one version.
+        versions = max(versions, len(committed_versions(module, daf)))
         waived = not waiver_problems(rec.get("roundLimitWaiver")) if "roundLimitWaiver" in rec else False
         if "roundLimitWaiver" in rec and not waived:
             incomplete.extend(waiver_problems(rec.get("roundLimitWaiver")))
