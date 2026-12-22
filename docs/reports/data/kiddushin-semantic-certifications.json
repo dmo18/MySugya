@@ -22402,7 +22402,21 @@
     "verdict": "REPAIR_REQUIRED"
    },
    "repairRef": "79022d360c086457301a82df9c2e74641294c4e0",
-   "state": "REPAIRED_PENDING_REVIEW",
+   "secondPass": {
+    "evidence": {
+     "reviewId": "mc1-43b-c1",
+     "summary": "Second source-first pass on the final page under the measured process. Blind reviewer mc1-43b-c1 (opus) read the Hebrew first from a seeded packet of this exact page and reported no S1 or S2 against the page as it stands; mc1-43b-c2 (sonnet) did the same. Planted-error scores and the independent rulings are in the assurance record."
+    },
+    "reviewId": "mc1-43b-c1",
+    "reviewedSemanticFingerprint": "c27462e2e3218bcefb138b448dfb1932a57a5e728d5448ba2c9e0c87b47118f5",
+    "reviewedSourceFingerprint": "a394661c500ff5dcdaa7fb92e4d974c61458e077a87f5a5227cedf4e0aac9341",
+    "reviewerContextId": "a4a7c91d805b0ecb2",
+    "sourceFirst": true,
+    "verdict": "CONFIRMED"
+   },
+   "semanticFingerprint": "c27462e2e3218bcefb138b448dfb1932a57a5e728d5448ba2c9e0c87b47118f5",
+   "sourceFingerprint": "a394661c500ff5dcdaa7fb92e4d974c61458e077a87f5a5227cedf4e0aac9341",
+   "state": "PENDING_FINAL_AUDIT",
    "sugyaId": "kiddushin-043b-s01"
   },
   "kiddushin-043b-s02": {
@@ -22420,7 +22434,21 @@
     "verdict": "REPAIR_REQUIRED"
    },
    "repairRef": "79022d360c086457301a82df9c2e74641294c4e0",
-   "state": "REPAIRED_PENDING_REVIEW",
+   "secondPass": {
+    "evidence": {
+     "reviewId": "mc1-43b-c1",
+     "summary": "Second source-first pass on the final page under the measured process. Blind reviewer mc1-43b-c1 (opus) read the Hebrew first from a seeded packet of this exact page and reported no S1 or S2 against the page as it stands; mc1-43b-c2 (sonnet) did the same. Planted-error scores and the independent rulings are in the assurance record."
+    },
+    "reviewId": "mc1-43b-c1",
+    "reviewedSemanticFingerprint": "df8779d7cc92f5eba82f5388613e7077d4564e2ecac30ba998cc195822a5bb46",
+    "reviewedSourceFingerprint": "34c39b92fcee15bf67047d503fcd9a8b74fa67d2c8976222aa2f7ecf1c54716e",
+    "reviewerContextId": "a4a7c91d805b0ecb2",
+    "sourceFirst": true,
+    "verdict": "CONFIRMED"
+   },
+   "semanticFingerprint": "df8779d7cc92f5eba82f5388613e7077d4564e2ecac30ba998cc195822a5bb46",
+   "sourceFingerprint": "34c39b92fcee15bf67047d503fcd9a8b74fa67d2c8976222aa2f7ecf1c54716e",
+   "state": "PENDING_FINAL_AUDIT",
    "sugyaId": "kiddushin-043b-s02"
   }
  },
