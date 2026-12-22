@@ -59,19 +59,11 @@ test.describe('Jump to daf search modal', () => {
     expect(pageErrors).toEqual([]);
   });
 
-  test("content-type query 'rich' returns only RICH-badged rows", async ({ page }) => {
-    const pageErrors = collectPageErrors(page);
+  test('rows carry no content badge, since every daf would have it', async ({ page }) => {
     await page.goto(DAF_2A);
     await openJumpModal(page);
-
-    await page.locator('.modal-search input').fill('rich');
-    const rowCount = await page.locator('.modal-row').count();
-    if (rowCount > 0) {
-      const badgeCount = await page.locator('.modal-row .badge.rich').count();
-      expect(badgeCount).toBe(rowCount);
-    }
-
-    expect(pageErrors).toEqual([]);
+    await expect(page.locator('.modal-row').first()).toBeVisible();
+    await expect(page.locator('.modal-row .badge')).toHaveCount(0);
   });
 
   test('no-match query shows the empty state, not stale rows', async ({ page }) => {
