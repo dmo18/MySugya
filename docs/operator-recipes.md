@@ -137,6 +137,9 @@ blamed for files that other PRs landed while its CI was running.
 
 ## Checks that do not prove what their name suggests
 
+- The Rashi and Gemara line lists came from talmud.dev, and no CI gate
+  compares them with the printed page. `docs/printed-page-check.md` does,
+  outside CI. Run it before a tractate's first page is measured.
 - `validate:yoma` and `validate:en:yoma` (live Sefaria comparison) need the
   network and are not in CI. Without network they now fail with NOT
   VERIFIED instead of comparing the data with itself.

@@ -9,6 +9,9 @@ canonical printed Talmud.
 
 ## Where the scans are
 
+To check the wording itself, not only the breaks, see
+`docs/printed-page-check.md`.
+
 `assets/daf-scans/yoma_XXa.pdf` — 173 PDFs (2a–88a). GIFs are no longer used.
 `scripts/vilna_lines.py` reads PDFs directly via PyMuPDF; no separate GIF conversion needed.
 
