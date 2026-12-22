@@ -12,8 +12,8 @@ afterward. All file edits and git commits in these tests happen ONLY
 inside that disposable copy; nothing here ever writes to this repository's
 own working tree, and modules/yoma is never touched outside the fixture.
 
-Run from repo root (takes roughly a minute: several full worker:verify
-passes, each running the offline gate suite):
+Run from repo root (takes a few minutes: four full worker:verify passes,
+each running the offline gate suite, run beside the other checks):
   python3 scripts/test_worker_pipeline_integration.py
 """
 import json
@@ -23,6 +23,7 @@ import subprocess
 import sys
 import tempfile
 import pathlib
+from concurrent.futures import ThreadPoolExecutor
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 FAILED = []
@@ -47,6 +48,23 @@ def git(*args, cwd):
 
 def wp(*args):
     return run([sys.executable, "scripts/worker_pipeline.py", *args], cwd=FIXTURE)
+
+
+# worker:verify runs the whole offline gate suite, over a minute a call, and
+# only reads the repository. Each verify therefore runs beside the rest of the
+# test on its own frozen copy of the fixture, and its checks run at the end.
+VERIFY_POOL = ThreadPoolExecutor(3)
+PENDING_VERIFY = []
+
+
+def verify_later(args, checks):
+    """Run `worker_pipeline.py verify <args>` on the fixture exactly as it is
+    now, and pass the result to checks() before the test ends."""
+    copy = FIXTURE.parent / ("verify-%d" % len(PENDING_VERIFY))
+    r = run(["cp", "-a", str(FIXTURE), str(copy)], cwd=FIXTURE)
+    assert r.returncode == 0, r.stderr
+    job = VERIFY_POOL.submit(run, [sys.executable, "scripts/worker_pipeline.py", "verify", *args], copy)
+    PENDING_VERIFY.append((job, checks))
 
 
 def out(r):
@@ -104,6 +122,9 @@ def make_fixture_repo():
     dest.mkdir()
     r = subprocess.run(
         "tar --exclude=.git --exclude=node_modules --exclude=dist --exclude=__pycache__ "
+        # Review evidence is large, grows with every measured page, and is
+        # read by nothing this test runs.
+        "--exclude='./docs/reports/data/semantic-assurance/*/evidence' "
         "-cf - . | tar -xf - -C %s" % dest,
         shell=True, cwd=str(ROOT), capture_output=True, text=True)
     assert r.returncode == 0, r.stderr
@@ -346,12 +367,13 @@ try:
     r = wp("scope", "--manifest", ".worker-manifest.json", "--base", BASE_SHA)
     check("3. exact concepts deletion (every sugya) passes production scope", r.returncode == 0, out(r))
 
-    r = wp("verify", "--manifest", ".worker-manifest.json", "--base", BASE_SHA, "--fast")
-    check("corpus-wide purge passes production verify (deleteOnly + exact-count + rule-scoped)",
-          r.returncode == 0 and "concepts-purge-exact-deletion" in out(r), out(r)[-1500:])
-    check("verify reports zero legacy_concepts_present debt after the purge",
-          "task-scoped-enrichment-clean" in out(r) and "FAIL" not in out(r).split("task-specific")[-1][:400],
-          out(r)[-800:])
+    def checks_purge(r):
+        check("corpus-wide purge passes production verify (deleteOnly + exact-count + rule-scoped)",
+              r.returncode == 0 and "concepts-purge-exact-deletion" in out(r), out(r)[-1500:])
+        check("verify reports zero legacy_concepts_present debt after the purge",
+              "task-scoped-enrichment-clean" in out(r) and "FAIL" not in out(r).split("task-specific")[-1][:400],
+              out(r)[-800:])
+    verify_later(["--manifest", ".worker-manifest.json", "--base", BASE_SHA, "--fast"], checks_purge)
 
     # ---- 4. setting concepts to null instead of deleting the key fails ----
     reset_to_base()
@@ -439,9 +461,10 @@ try:
     save_learning("2a", doc)
     rebuild_yoma()
     commit("migration: fix difficulty enum on 2a, unrelated debt untouched")
-    r = wp("verify", "--manifest", ".worker-manifest.json", "--base", BASE_SHA, "--fast")
-    check("10. schema migration passes rule-scoped target-clean despite unrelated semantic debt",
-          r.returncode == 0 and "task-scoped-enrichment-clean" in out(r), out(r)[-1800:])
+    verify_later(
+        ["--manifest", ".worker-manifest.json", "--base", BASE_SHA, "--fast"],
+        lambda r: check("10. schema migration passes rule-scoped target-clean despite unrelated semantic debt",
+                        r.returncode == 0 and "task-scoped-enrichment-clean" in out(r), out(r)[-1800:]))
 
     # =========================================================================
     # 11-13. audited-sugya-enrichment-repair: auditRecordIds is real,
@@ -1366,11 +1389,13 @@ try:
 
     # ---- 30c. Sub-proof 3: `worker_pipeline.py verify` (with the new gate
     #           wired in) REJECTS it. -----------------------------------------
-    r30c = wp("verify", "--manifest", ".worker-manifest.json", "--base", BASE_A_SHA)
-    check("30c. worker_pipeline.py verify REJECTS the reintroduced old value "
-         "(enrichment-regression-vs-merge-base gate fires)",
-          r30c.returncode != 0 and "enrichment-regression-vs-merge-base" in out(r30c)
-          and "FAIL  enrichment-regression-vs-merge-base" in out(r30c), out(r30c))
+    verify_later(
+        ["--manifest", ".worker-manifest.json", "--base", BASE_A_SHA],
+        lambda r30c: check(
+            "30c. worker_pipeline.py verify REJECTS the reintroduced old value "
+            "(enrichment-regression-vs-merge-base gate fires)",
+            r30c.returncode != 0 and "enrichment-regression-vs-merge-base" in out(r30c)
+            and "FAIL  enrichment-regression-vs-merge-base" in out(r30c), out(r30c)))
 
     # ---- 30d. Sub-proof 4: `worker_pipeline.py ci-check` REJECTS it. --------
     r30d = wp("ci-check", "--base", BASE_A_SHA)
@@ -1572,12 +1597,14 @@ try:
     rebuild_yoma()
     commit("attempt: same unauthorized prerequisiteKnowledge edit, checked via verify/ci-check")
     r_scope = wp("scope", "--manifest", ".worker-manifest.json", "--base", PK_BASE_32H)
-    r_verify = wp("verify", "--manifest", ".worker-manifest.json", "--base", PK_BASE_32H)
     r_ci = wp("ci-check", "--base", PK_BASE_32H)
-    check("32h. worker:scope, worker:verify and worker:ci-check all reject the SAME "
-         "unauthorized prerequisiteKnowledge edit (all three reach the same underlying gate)",
-          r_scope.returncode != 0 and r_verify.returncode != 0 and r_ci.returncode != 0,
-          (out(r_scope), out(r_verify), out(r_ci)))
+    verify_later(
+        ["--manifest", ".worker-manifest.json", "--base", PK_BASE_32H],
+        lambda r_verify: check(
+            "32h. worker:scope, worker:verify and worker:ci-check all reject the SAME "
+            "unauthorized prerequisiteKnowledge edit (all three reach the same underlying gate)",
+            r_scope.returncode != 0 and r_verify.returncode != 0 and r_ci.returncode != 0,
+            (out(r_scope), out(r_verify), out(r_ci))))
 
     # =========================================================================
     # 33a-33f. A NARROW FOLLOW-UP REPAIR ON AN ALREADY-EFFECTIVELY-COMPLETE
@@ -1685,7 +1712,12 @@ try:
 
     os.chdir(str(ROOT))
 
+    assert len(PENDING_VERIFY) == 4, "every worker:verify call above must be collected here"
+    for job, checks in PENDING_VERIFY:
+        checks(job.result())
+
 finally:
+    VERIFY_POOL.shutdown(wait=True, cancel_futures=True)
     if FIXTURE and FIXTURE.exists():
         shutil.rmtree(FIXTURE.parent, ignore_errors=True)
     print("\nfixture repository cleaned up.")

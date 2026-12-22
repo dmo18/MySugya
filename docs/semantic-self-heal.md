@@ -409,7 +409,7 @@ During bootstrap, existing untouched uncertified debt may remain. However:
 
 - any changed source or semantic payload must leave the PR freshly `CERTIFIED`
 - a previously certified record may never silently regress
-- semantic repair PRs are limited to one daf and explicit target sugyot
+- semantic repair PRs are limited to one daf and explicit target sugyot, or are a measured batch whose every page passes the one-daf rules and is MEASURED
 - raw source and Rashi source files remain protected
 - normal non-semantic PRs still use the existing worker pipeline scope gate
 

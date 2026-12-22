@@ -26,7 +26,7 @@ which also lists the defects that are still open.
 | Write-up field on a certified page (hint, quiz, summary, glossary, steps) | Semantic repair PR for that daf: `scripts/make_semantic_repair_manifest.py`, first pass on the unedited file, edit, rebuild, `repaired`, independent second pass, final audit. Shared fields (daf summary, glossary) need `--all-sugyot`. | Full re-review of the touched sugyot |
 | Write-up field on an uncertified page | The same path. There is no cheaper one: the ratchet rejects any changed sugya that is not freshly CERTIFIED in the same PR. | Full certification of that page |
 | Worker types `glossary-edit`, `summary-edit`, `learning-copy-edit`, `quiz-edit`, `display-only-edit`, `gemara-learning`, `structural-repair` | Not usable alone. Preflight refuses them. `audited-sugya-enrichment-repair` hits the same ratchet in CI. Fold the change into the page's certification. | - |
-| Sefaria English line that is wrong | `english-correction` (overlay in `modules/yoma/assets/en_corrections.json`; the stored Sefaria text stays verbatim). Owner approval plus 2 blind outside sources. | One PR per daf. Procedure, sources and the candidate finder: `docs/sefaria-english-corrections.md`. |
+| Sefaria English line that is wrong | `english-correction` (overlay in `modules/yoma/assets/en_corrections.json`; the stored Sefaria text stays verbatim). Owner approval plus 2 blind outside sources. | Up to 20 daf in one PR (`--range`), one report file per daf. Procedure, sources and the candidate finder: `docs/sefaria-english-corrections.md`. |
 | Hebrew source text | `source-correction`, one daf per PR, `--authorize ownerApprovedSourceCorrection`, owner approval per correction plus 2 blind outside sources. Any change to `modules/yoma/source_store.js` now requires a manifest in CI. | One PR per daf |
 | Displayed row breaks in the wrong place (the break inside `he`, no word or label change) | `vilna-line-breaks`, `--authorize ownerApprovedLineBreaks`, no `--range`. Find candidates with `npm run audit:line-breaks:yoma`, confirm every moved break on a scan of the printed page, apply with `python3 scripts/vilna_break_audit.py --module yoma --apply --daf <pages>`, rebuild, and list the confirmations in `docs/reports/vilna-line-breaks-<date>.md`. The scope check runs `scripts/check_line_break_only.py`, which fails on any change other than break positions, so no fingerprint or certificate moves. Not for a segment whose `vilna_line` label is wrong, and not for a page with a MEASURED record unless that page is being re-measured anyway. | Many pages in one PR |
 | Tosafot column for the Vilna page view | `tosafot-layer`, `--authorize ownerApprovedTosafotLayer`, no `--range`. Files under `modules/yoma/assets/tosafot/` are written only by `modules/yoma/scripts/fetch_tosafot.py`; never edit one by hand. Report the word agreement from `validate_tosafot.py --compare <dir of Sefaria responses>`. The layer is text only and outside every fingerprint. | One PR for the tractate |
@@ -62,27 +62,63 @@ which also lists the defects that are still open.
    regenerates the Rashi audit doc, which an offline gate compares.
 9. Run `npm ci` before `npm run lint`. Lint is the first required CI check.
 
-## Turning a measured page into its pull requests
+## Landing measured pages: one batch pull request
 
 After the last version of an amud is measured (two clean confirmation
 reviews on two models, a passing ledger, every S1/S2 ruled and every lead
-rejection, PLANTED ruling and logged S3 ruled independently), each amud
-lands as two PRs, merged one after the other, then the next amud
-(`measured_cert.py validate` fails CI when two pages carry mc1
-certificates without a record). Rashi helper English changes land first,
-for the whole batch, in one `rashi-translation-review` PR with the
-inventory updated by hand and a `rashi-step6-batch-measured-<range>-report.md`.
+rejection, PLANTED ruling and logged S3 ruled independently), it lands in a
+batch: one pull request with any number of finished pages, each with its
+write-up repair, new certificates and assurance record. Until 2026-12-22
+every page took two pull requests, one page at a time.
 
-`python3 scripts/measured_pr.py content|record --work WORK/<daf> --branch <b>`
-builds both branches from one work folder (layout and plan format in the
-script's docstring): the write-up PR records the first pass on the page as
-found, applies the candidate and rebuilds, records `repaired`, `second` and
-`final-audit` from the checked ledger, and bumps VERSION; the record PR
-stores every reviewed packet, copies the evidence, assembles the record and
-refuses to finish unless the page validates as MEASURED and `ci-check` and
-`history-check` pass. Batch of 16a to 20b (2026-12-17): plan the order so
-each PR is opened from a fresh main right after the previous merge, because
-main requires an up-to-date branch and every PR bumps VERSION.
+**In the thread that measures the pages:**
+
+1. Land Rashi helper English first, for the whole range, in one
+   `rashi-translation-review` PR, with the inventory updated by hand and a
+   `rashi-step6-batch-measured-<range>-report.md`. The batch refuses a page
+   whose candidate Rashi English differs from main.
+2. Build one work folder per amud. The layout and the plan format are in the
+   docstring of `scripts/measured_pr.py`. The folder must be complete by
+   itself: owner-layer flags in `plan.json`, escalation files beside it, and
+   any known-finding list the repair shortens under `files/`.
+3. Try it on a scratch branch, never pushed:
+   `python3 scripts/measured_pr.py batch --work WORK/31a --work WORK/31b --branch try-31`.
+   It is finished when every check prints `ok` and the page is listed under
+   "In the batch". Fix any page listed under "Taken out" and run it again.
+4. Copy the folder to `/mnt/project-files/measured/ready/<module>/<daf>/`,
+   and add an empty `READY` file last. Never change a folder that has one;
+   remove the file first.
+
+**In the one thread that lands them** (one at a time for the whole
+repository, so nobody takes turns):
+
+1. `python3 scripts/measured_pr.py batch --ready /mnt/project-files/measured/ready/yoma --branch <branch>`
+   takes every folder with a `READY` file that main does not have as
+   MEASURED. It builds the pages one after another with the same steps as
+   before. A page that fails is taken out whole and reported, and the others
+   go on. Then it writes the manifest, bumps VERSION once and runs the pull
+   request checks.
+2. Push, open the PR, and turn on auto-merge (squash), so it lands the moment
+   the checks pass.
+3. If main moved first, do not merge or resolve anything. Run the same
+   command again with a new branch name; it rebuilds from fresh main in
+   minutes.
+
+What CI checks on a batch: everything it checks on a one-daf PR, for each
+page separately (`semantic_repair_scope_v2.py`, the certification ratchet,
+the Rashi scope check), and also that every page in the manifest is MEASURED
+at the PR's own commit, that every topic of each page is named, that no
+assurance file belongs to a page outside the manifest, and that no
+known-finding list grows. One bad page fails the whole PR. Tests:
+`scripts/test_measured_batch.py`.
+
+At most one page of a batch may change `source_store.js` (catchword row,
+segment placement or topic structure change), because the proof that no
+letter changed compares everything outside one daf. For such a page, or one
+that needs a round-limit waiver or a new known finding, use the two-PR path:
+`python3 scripts/measured_pr.py content|record --work WORK/<daf> --branch <b>`,
+write-up first, record after it has merged. `content` writes the ordinary
+manifest, so add the source-store block and its authorization yourself.
 
 Plants in a previous-amud background field (a topic's first
 `prerequisiteKnowledge` item, the speaker of a step continued from the
@@ -99,15 +135,11 @@ data (the first baseline occurrence still present), never to keep a wrong
 value so a test passes. When a fixture names a daf you are about to
 repair, fix the fixture in its own tooling PR first.
 
-When two sessions land PRs on the same main, take turns by message: a
-measured page's write-up and record PRs count as one turn.
-
-A write-up PR removes only its own daf's known findings. When several
-pages are repaired in one worktree, a copied `structure_exceptions.json`
-also drops the next page's entries, and the gate fails because that page
-is still unrepaired on main (20a carried 20b's lineRange entry on
-2026-12-18). `measured_pr.py content` now refuses a `files/` known-finding
-list that removes an entry not about its daf.
+A page removes only its own daf's known findings. A copied
+`structure_exceptions.json` can be older than main or come from a worktree
+where several pages were repaired, so `measured_pr.py` keeps main's list and
+takes from the copy only the removals about the page's own daf (20a carried
+20b's lineRange entry on 2026-12-18).
 
 ## Landing a PR while other sessions are landing theirs
 
@@ -117,7 +149,8 @@ rewrites `VERSION`, `package.json`, `package-lock.json`,
 every other open PR stale. Recipe:
 
 1. `git fetch origin main && git merge origin/main`.
-2. Conflicts in `VERSION`, `package.json`, `package-lock.json`,
+2. If your PR also changes npm scripts, put them back into `package.json`
+   after this step. Conflicts in `VERSION`, `package.json`, `package-lock.json`,
    `docs/rashi-audit-backlog.md`: take main's side, set `VERSION` to main's
    value plus one, run `python3 scripts/sync_version.py`.
 3. Conflict in `.worker-manifest.json` or `.semantic-repair-manifest.json`:
@@ -134,6 +167,18 @@ instead of restarting a merged branch.
 
 The scope checks compare against the merge-base, so a PR is no longer
 blamed for files that other PRs landed while its CI was running.
+
+## How the pull request checks run
+
+One job, `build`, runs every check. Its two slowest suites, the worker
+pipeline integration test and the browser tests, start in the background on
+their own copies of the checkout (`scripts/ci_background.sh`), run beside the
+gates, and are waited for before the job ends. They are the same commands
+that ran one after another for 16 minutes until 2026-12-22. They share one
+machine on purpose: separate jobs each wait for a free runner, and that day
+only about two ran at a time. `npm test` still runs everything locally.
+`scripts/test_ci_workflow.py` fails when a gate is dropped or a background
+suite is not waited for.
 
 ## Checks that do not prove what their name suggests
 

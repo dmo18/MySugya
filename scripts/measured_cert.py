@@ -1939,9 +1939,14 @@ def provenance_problems(module: str, daf: str, rec: Dict[str, Any], adjudication
     return probs
 
 
-def registry_problems(module: str, daf: str) -> List[str]:
-    """The registry must agree: every topic of a measured page is CERTIFIED there."""
-    _, details = corpus_status(module)
+def registry_problems(module: str, daf: str, details: Dict[str, Dict[str, Any]] | None = None) -> List[str]:
+    """The registry must agree: every topic of a measured page is CERTIFIED there.
+
+    details is corpus_status(module)[1] when the caller already has it: it
+    covers the whole tractate, so recomputing it for each page made validate
+    slower with every measured page."""
+    if details is None:
+        _, details = corpus_status(module)
     rows = {sid: d for sid, d in details.items() if d.get("daf") == daf}
     bad = sorted(f"{sid} is {d['state']}" for sid, d in rows.items() if d["state"] != "CERTIFIED")
     return [f"registry disagrees: {', '.join(bad)}"] if bad or not rows else []
@@ -1957,7 +1962,8 @@ def measured_prefix_dafs(module: str) -> List[str]:
     return sorted(out, key=daf_sort_key)
 
 
-def validate_record(module: str, rec: Any, live: bool = True) -> Tuple[str, List[str]]:
+def validate_record(module: str, rec: Any, live: bool = True,
+                    details: Dict[str, Dict[str, Any]] | None = None) -> Tuple[str, List[str]]:
     """Return (state, problems). States: MEASURED, STALE, INCOMPLETE, INVALID, WITHDRAWN.
 
     Nothing in a record is taken on trust: seed counts are rescored from the
@@ -2135,7 +2141,7 @@ def validate_record(module: str, rec: Any, live: bool = True) -> Tuple[str, List
                      if h["rule"] != "segment-continuity"]
         if lint_hits:
             return "INCOMPLETE", [f"content lint hit on a measured page: {h['key']}" for h in lint_hits]
-        reg = registry_problems(module, daf)
+        reg = registry_problems(module, daf, details)
         if reg:
             return "INCOMPLETE", reg
     return "MEASURED", []
@@ -2450,9 +2456,10 @@ def main() -> int:
         pooled = pooled_seed_counts(args.module)
         files = sorted(d.glob("*.json"), key=lambda p: daf_sort_key(p.stem)) if d.exists() else []
         states: Dict[str, str] = {}
+        counts, details = corpus_status(args.module)
         for path in files:
             rec = json.loads(path.read_text(encoding="utf-8"))
-            state, problems = validate_record(args.module, rec)
+            state, problems = validate_record(args.module, rec, details=details)
             if path.stem != rec.get("daf"):
                 state, problems = "INVALID", ["file name does not match daf"]
             states[path.stem] = state
@@ -2474,7 +2481,6 @@ def main() -> int:
             bad += 1
             print(f"{len(pending)} page(s) carry {MEASURED_ID_PREFIX} certificates without a MEASURED record "
                   f"(allowed: {0 if strict else MAX_PENDING_RECORDS})")
-        counts, _ = corpus_status(args.module)
         measured = sum(1 for v in states.values() if v == "MEASURED")
         print(f"{len(files)} assurance record(s), {measured} MEASURED; pooled planted-error recall {pooled[0]}/{pooled[1]}")
         print("registry topics: " + ", ".join(f"{k} {v}" for k, v in sorted(counts.items()))
