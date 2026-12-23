@@ -76084,7 +76084,7 @@ const DAF_CONTENT = {
             type: "conceptual",
             text: "A division can be free of error and still leave an heir with something to protest: where his portion lies."
           },
-          ahaMoment: "Rashi's example turns on something outside the inheritance from the father: the heir already owns a neighboring field that came from his mother.",
+          ahaMoment: "Rashi's example turns on something outside the property being divided: the heir already owns a neighboring field that came from his mother.",
           learningBlocker: "\"Locations\" translates a word that means winds or directions. Rashi explains it through north and south.",
           memoryAnchor: "A portion in the south, a mother's field in the north."
         },
@@ -76526,7 +76526,7 @@ const DAF_CONTENT = {
               {
                 sourceType: "gemara",
                 lineId: "kiddushin-042b-l20",
-                vilnaLine: 22,
+                vilnaLine: 23,
                 note: "Through a competent person"
               }
             ]
@@ -76686,7 +76686,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "And for Beit Shammai?",
             speaker: "Gemara",
-            text: "This works for Beit Hillel. But according to Beit Shammai, who explain this verse as making the thought like the deed, the question remains. The amud ends in the middle of this question.",
+            text: "This works for Beit Hillel. But according to Beit Shammai, who explain this verse as making the thought like the deed, an objection begins here, and the amud ends in the middle of it.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -76697,7 +76697,7 @@ const DAF_CONTENT = {
               {
                 sourceType: "gemara",
                 lineId: "kiddushin-042b-l44",
-                vilnaLine: 45,
+                vilnaLine: 44,
                 note: "But for Beit Shammai"
               }
             ]

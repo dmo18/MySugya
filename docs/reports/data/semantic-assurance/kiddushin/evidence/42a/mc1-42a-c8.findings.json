@@ -1,0 +1,252 @@
+{
+ "reviewId": "mc1-42a-c8",
+ "daf": "42a",
+ "pageReading": "Lines 1-4 finish the baraita-based teaching (Rabbi Yonatan, from 41b) that all Israel fulfil with one korban pesach; 4-15 search for his source of agency in offerings: same verse, rejected (partner); Exodus 12:3, partner objection, two verses answer; needed for Rabbi Yitzchak, moved to 12:4; 12:4 needed for an individual, answered by the view that one does not slaughter for an individual. 16-32 Rav Giddel/Rav on one prince: agency rejected (minors), benefit in absence rejected (hill/valley), court steward for orphans to disadvantage in order to benefit. 32-37 Rav Nachman/Shmuel orphans may protest; Rav Nachman says not. 37-42 challenge from mishna of judges' appraisal and his ruling like the Sages; 'not difficult', explanation on next amud.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker",
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yitzchak",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "דא\"ר יצחק איש זוכה"
+   },
+   "problem": "The teaching that all Israel fulfill their obligation with one korban pesach is Rabbi Yonatan's (context, 41b: דתניא רבי יונתן אומר מנין שכל ישראל כולן יוצאים בפסח). Rabbi Yitzchak's teaching on this amud is that a man acquires and a minor does not.",
+   "fix": "Rabbi Yonatan (continued from 41b)"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution",
+    "sugyot[0].argumentFlow[7].label",
+    "sugyot[0].argumentFlow[7].text",
+    "sugyot[0].argumentFlow[8].text",
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yonatan's teaching",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "דא\"ר יצחק איש זוכה ולא הקטן זוכה"
+   },
+   "problem": "The teaching that a man acquires and a minor does not is Rabbi Yitzchak's, not Rabbi Yonatan's.",
+   "fix": "Rabbi Yitzchak's teaching (label: Rabbi Yitzchak needs the verse)"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yonatan (continued from 41b)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "אלא מהכא"
+   },
+   "problem": "The turn 'Rather, from here' is the anonymous Gemara replacing its rejected source, not a continued statement of a sage.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].label",
+    "sugyot[0].argumentFlow[6].text",
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three verses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "תרי קראי למה לי"
+   },
+   "problem": "The Gemara speaks of two verses, not three.",
+   "fix": "Why have two verses? / two verses"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15
+    ],
+    "quote": "אין שוחטין את הפסח על היחיד"
+   },
+   "problem": "Nothing on the page states or derives any rule about treating a doubt stringently.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "אם אינו ענין להיכא דשייך"
+   },
+   "problem": "The page states no ruling here; this is an analytical derivation and no halakha is declared.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that the steward may litigate for them, and if they are found liable in the judgment, what was done is done.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37,
+     40
+    ],
+    "quote": "לדון ולערער בשבילם לזכותם"
+   },
+   "problem": "That the steward litigates for them and that an adverse judgment stands is Rashi's explanation, not stated by the Gemara.",
+   "fix": "Rashi explains that the steward may litigate for them, and if they are found liable in the judgment, what was done is done."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "Rabban Shimon ben Gamliel says that it is invalid",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "אומר מכרן קיים"
+   },
+   "problem": "Rabban Shimon ben Gamliel says the sale stands.",
+   "fix": "and Rabban Shimon ben Gamliel says that it is valid."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "their division was a [invalid] division",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "היתה חלוקתם חלוקה"
+   },
+   "problem": "Rashi says their division stands as a division; the English says it was invalid.",
+   "fix": "their division was a [valid] division."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "the court is forbidden to do even a disadvantage",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "רשאין ב\"ד לעשות להן"
+   },
+   "problem": "Rashi says the court is permitted to do even a disadvantage that comes because of a benefit.",
+   "fix": "the court is permitted to do even a disadvantage that comes because of a benefit,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "Catchword: 'This one' - printed at the foot of the page",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39
+    ],
+    "quote": "ולהנאתם ואם יתחייבו בדין מה"
+   },
+   "problem": "This line is part of the comment, not a catchword; its translation is missing.",
+   "fix": "and their advantage; and if they are found liable in the judgment, what"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "and their advantage; and if they are found liable in the judgment, what",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47
+    ],
+    "quote": "הא"
+   },
+   "problem": "The line is only the catchword; the English belongs to another line.",
+   "fix": "Catchword: 'This one' - printed at the foot of the page to show how the next amud begins."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 47,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna scan"
+ ]
+}

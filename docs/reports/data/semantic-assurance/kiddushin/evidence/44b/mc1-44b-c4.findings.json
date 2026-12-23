@@ -1,0 +1,275 @@
+{
+ "reviewId": "mc1-44b-c4",
+ "daf": "44b",
+ "pageReading": "Lines 1-5: Rava (continued from 44a, to Rav Nachman) asks whether a naarah can appoint an agent to receive her get: like her father's hand or courtyard. 6-12: Gemara asks how Rava can doubt, from his own ruling on the sleeping slave; a courtyard reading would invalidate even her own hand. 12-15: the question is whether her hand is strong enough to appoint; answer: she does not. 15-18: Rava objects from the mishna of the minor; answer: no father. 18-25: objection from the last clause; mishna read with words added. 26-29: Shmuel: a minor betrothed without her father's knowledge needs get and refusal; Karna objects. 29-32: Mar Ukva in Kafri; they switch names and send to Rav, who requires both. 32-36: Rav Acha b. Rav Ika gives the reason. 36-37: Rav Nachman: when they arranged the match. 37-39: Ulla: not even refusal; two versions. 39-42: Rav Kahana objects from the mishna of co-wives and resolves it: orphan's act in the father's lifetime. 42-43: Rav Hamnuna objects from selling to relatives, unfinished. 44: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[6].speaker",
+    "sugyot[1].argumentFlow[8].speaker",
+    "sugyot[1].argumentFlow[8].text",
+    "sugyot[1].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Ulla says that a minor who was betrothed without her father's knowledge needs a bill of divorce and also needs refusal",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "אמר שמואל צריכה גט וצריכה מיאון"
+   },
+   "problem": "Ulla and Shmuel are exchanged throughout the topic: Shmuel requires both, and Ulla (line 37) says not even refusal is needed. Rashi also says Rav was Shmuel's friend and Abba bar Abba was Shmuel's father.",
+   "fix": "Exchange the names back: Shmuel requires both (his friend Rav, his father Abba bar Abba); Ulla says she does not need even refusal."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     17
+    ],
+    "quote": "איתיביה קטנה שאמרה"
+   },
+   "problem": "Rava is the one raising the objection; the answer 'here she has no father' (lines 17-18) is the reply to him, not his own words.",
+   "fix": "Rav Nachman (or: Gemara)"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "אין עושה שליח"
+   },
+   "problem": "The page states no halachic ruling in these terms; the field turns the write-up's own generalisation into the halacha.",
+   "fix": "Leave empty, or state only that Rav Nachman says she does not appoint an agent."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "אמר ר\"נ והוא"
+   },
+   "problem": "Nothing on the page or in Rashi says how the Rambam rules.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "their co-wives are forbidden",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "צרותיהן מותרות"
+   },
+   "problem": "The mishna says the co-wives are permitted.",
+   "fix": "their co-wives are permitted"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that her father is alive, but she was married by him and then widowed or divorced",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42
+    ],
+    "quote": "מעשה יתומה בחיי האב"
+   },
+   "problem": "The Gemara says only that she had an orphan's act in her father's lifetime; marriage by him and widowhood or divorce is Rashi's explanation.",
+   "fix": "Rashi explains that her father is alive, but she was married by him and then widowed or divorced as a minor..."
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English does not translate its line",
+   "quote": "in Mo'ed Katan (16b). \"They switched it and sent it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "הילכך המביאו לה"
+   },
+   "problem": "This English belongs to another line (exchanged with entry 42).",
+   "fix": "therefore the one who brings it to her is to be the husband's agent"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English does not translate its line",
+   "quote": "therefore the one who brings it to her is to be the husband's agent",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "במו\"ק (דף טז:): אפכוה ושדרוה"
+   },
+   "problem": "This English belongs to entry 14 (exchanged).",
+   "fix": "in Mo'ed Katan (16b). \"They switched it and sent it"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English does not translate its line",
+   "quote": "to us; if Neharde'a, where Shmuel is, is far",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "בדברי שמואל: אמרו ליה"
+   },
+   "problem": "This English belongs to another line (exchanged with entry 39).",
+   "fix": "about Shmuel's words. \"They said to him\" - the members of the study"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English does not translate its line",
+   "quote": "about Shmuel's words. \"They said to him\" - the members of the study",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39
+    ],
+    "quote": "לנו אם נהרדעא"
+   },
+   "problem": "This English belongs to entry 36 (exchanged).",
+   "fix": "to us; if Neharde'a, where Shmuel is, is far"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[63].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "the forbidden woman did not obligated her co-wives",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     63
+    ],
+    "quote": "ולא פטרה ערוה צרותיה"
+   },
+   "problem": "Rashi says the forbidden woman did not exempt her co-wives; the English says obligate (and is ungrammatical).",
+   "fix": "the forbidden woman did not exempt her co-wives"
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-044b-l37].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 added gloss contradicting Rashi",
+   "quote": "only in a case where the match was not arranged",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-044b-l37",
+    "quote": "מַאן דְּמַתְנֵי הָא, לָא"
+   },
+   "problem": "Rashi 58-59 says whoever teaches Ulla's dispute does not teach Rav Nachman's limitation, so in that version the dispute is not confined to an unarranged match. The gloss says Ulla spoke only of an unarranged one.",
+   "fix": "Whoever teaches Ulla's dispute with Shmuel does not teach Rav Nachman's limitation.",
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "and Rav agrees with it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "שדרוה לקמיה דרב"
+   },
+   "problem": "'It' can be read as Karna's puzzlement; Rav agrees with the ruling that both are needed.",
+   "fix": "and Rav also requires both"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "The content of 43b cited by relatedSugyot[0] and requiresUnderstanding of sugyot[0]: not on the packet's lines."
+ ]
+}

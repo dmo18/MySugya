@@ -60,7 +60,7 @@
   {
    "reviewId": "mc1-44b-c1",
    "contextId": "aa2b3322bfc5e8805",
-   "role": "confirmation",
+   "role": "discovery",
    "candidateFingerprint": "9950397331e650af4afe90c042ba4e348cc44252f9a7ce1a88d6f3cc807d6735",
    "reviewerModel": "opus",
    "agentId": "aa2b3322bfc5e8805",
@@ -82,7 +82,7 @@
   {
    "reviewId": "mc1-44b-c2",
    "contextId": "a34a0a98f63757c00",
-   "role": "confirmation",
+   "role": "discovery",
    "candidateFingerprint": "9950397331e650af4afe90c042ba4e348cc44252f9a7ce1a88d6f3cc807d6735",
    "reviewerModel": "sonnet",
    "agentId": "a34a0a98f63757c00",
@@ -128,20 +128,70 @@
    "ledgerEntries": 223,
    "ledgerClaims": 330,
    "ledgerCheck": "PASS"
+  },
+  {
+   "reviewId": "mc1-44b-c3",
+   "contextId": "ad1ab97614a88353c",
+   "role": "confirmation",
+   "candidateFingerprint": "9950397331e650af4afe90c042ba4e348cc44252f9a7ce1a88d6f3cc807d6735",
+   "reviewerModel": "opus",
+   "agentId": "ad1ab97614a88353c",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "429b7560389758230ec2f36f4976423ddc2316749ff7b103067b9de3cc274a6a",
+    "handback": "6749538594293d92f8e84ac8294398f0646af26755ff2bad0a5f55812b5faa59",
+    "key": "94304e3a64ac6d28b9892c7c578bf1182080d87f5240645bb2b51dbe59217d04"
+   }
+  },
+  {
+   "reviewId": "mc1-44b-c4",
+   "contextId": "a8874e38ebfcf7e79",
+   "role": "confirmation",
+   "candidateFingerprint": "9950397331e650af4afe90c042ba4e348cc44252f9a7ce1a88d6f3cc807d6735",
+   "reviewerModel": "sonnet",
+   "agentId": "a8874e38ebfcf7e79",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1,
+    "ownerFlagged": 1,
+    "ownerFlaggedIds": [
+     "F12"
+    ]
+   },
+   "evidence": {
+    "findings": "5d9bc9d095d074c50703f226706fb221455f9f0af25899691be909762624219d",
+    "handback": "5d664b4cc929abf0ceddaca8eb1ce6790343099dca504f33c5e9acefa7fe9c14",
+    "key": "ab7451fa9de8d3a380cfd323a52f885af3701636a7ef33682a79270558a451f6"
+   }
   }
  ],
- "adjudicationSha256": "9da5f7e3486ad39a4c9a519d5c79297f39922d598dd8b39d450248bf01415842",
- "independentRulingsSha256": "333897762479e2cacdafc389817c4eb1c094320d1eaaea6d68ae0dd536174663",
+ "adjudicationSha256": "8d0203add6222015ff9b8c1315f89b8db5c86b203e5287c2b268d03b2bf759c0",
+ "independentRulingsSha256": "886886e080eb47251a8012b8f89588220cab59120485c8fdea4fd6b73c1c732f",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 0
+  "S3": 1
  },
  "ownerFlaggedFindings": [
-  "mc1-44b-c2 F14"
+  "mc1-44b-c2 F14",
+  "mc1-44b-c4 F12"
  ],
  "ownerLayerFlags": [
-  "mc1-44b-c2 F14 segments[kiddushin-044b-l37].en says that in the first version Ulla spoke only of a match that was not arranged; Rashi does not say so. Two blind outside checkers (opus, sonnet, 2026-12-22) both kept it: Tosafot, Tosafot HaRosh and Penei Yehoshua hold that reading. Not corrected. See docs/reports/english-correction-kiddushin-44a.md."
+  "mc1-44b-c2 F14 segments[kiddushin-044b-l37].en says that in the first version Ulla spoke only of a match that was not arranged; Rashi does not say so. Two blind outside checkers (opus, sonnet, 2026-12-22) both kept it: Tosafot, Tosafot HaRosh and Penei Yehoshua hold that reading. Not corrected. See docs/reports/english-correction-kiddushin-44a.md.",
+  "mc1-44b-c4 F12 raises the same point on segments[kiddushin-044b-l37].en again (see the flag of mc1-44b-c2 F14). Not corrected."
  ],
  "limitations": [
   "The Hebrew letters were not compared with a photographed Vilna page.",
@@ -152,10 +202,7 @@
  ],
  "notes": [
   "Rashi helper English changes of 43a and 44b landed first in their own pull request.",
-  "A separate sweep of all Rashi helper English on 42a to 44b by two blind readers led to one change on this page (line 69), made before the final version was reviewed."
- ],
- "withdrawn": {
-  "date": "2026-12-22",
-  "reason": "The stored text of the whole tractate now puts lines of 45a in this page's review packet, which its final reviews did not see. Nothing on the page itself changed. It needs two new final reviews."
- }
+  "A separate sweep of all Rashi helper English on 42a to 44b by two blind readers led to one change on this page (line 69), made before the final version was reviewed.",
+  "2026-12-22: the printed text of the whole tractate went in, so this page's packet now shows lines of 45a. The page itself did not change. Two new final reviews (mc1-44b-c3, mc1-44b-c4) read the packet with those lines; the earlier reviews of the same text stay in the record. The claim ledger of the same text stands."
+ ]
 }
