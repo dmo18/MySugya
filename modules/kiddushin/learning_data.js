@@ -3009,7 +3009,7 @@ const DAF_CONTENT = {
         daf: "42b",
         vilnaLine: 56,
         he: "אלא בזמן ששלח בה יד הוא עצמו:",
-        en: "except when he himself put forth a hand to it.",
+        en: "only when he himself put forth a hand to it.",
         enSource: "ai_helper_translation",
         source: "talmud.dev",
         confidence: "helper",
