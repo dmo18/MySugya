@@ -1,0 +1,325 @@
+{
+ "reviewId": "mc1-18b-d1",
+ "daf": "18b",
+ "pageReading": "Lines 1-6: end of a baraita on בבגדו בה. Rabbi Akiva (1-2): once he spread his garment over her he may not sell her. Rabbi Eliezer (2-3): once he betrayed her he may not sell her. The Gemara (3-6): Rabbi Eliezer follows the written form, Rabbi Akiva the read form, Rabbi Shimon both. Rashi: the master spreads the garment (yiud), the father betrays by selling and is the one who may not sell again.\nLines 6-8: Rabba bar Avuh asks whether yiud makes nisuin or erusin; it matters for inheritance, impurity and vows. Lines 8-13: the Gemara's proof from the garment baraita: he may not sell but may designate, so she is not out of his authority, so erusin. Lines 13-16: Rav Nachman bar Yitzchak: the baraita is about ordinary betrothal by the father.\nLines 16-19: second proof, a baraita: not sold to relatives (Rashi: who are forbidden to her); in Rabbi Eliezer's name, sold; all agree on a widow to a High Priest, a divorcee or chalutza to an ordinary priest. Lines 19-23: which widow? Not self-betrothed, and not betrothed by her father, since no sale into slavery after ishut. Lines 23-26: Rav Amram in the name of Rabbi Yitzchak: widowed from yiud, following Rabbi Yosei son of Rabbi Yehuda that the first money was not for betrothal. Lines 26-28: if yiud makes nisuin her father has no authority. Lines 27-33: but erusin is hard too; one must distinguish her erusin from her father's, and so one could for nisuin. Lines 33-35: that is questioned: erusin from erusin differs, but nisuin from nisuin - cut off; line 35 is the catchword. The question stays open on this amud.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong source credited",
+   "quote": "as in the Mishnah \"she seized him by his garment\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "ותתפשהו בבגדו (בראשית לט)"
+   },
+   "problem": "Rashi's parallel is a verse of the Torah, Genesis 39, not a Mishnah.",
+   "fix": "Rashi explains that we read \"bevigdo\", as in the verse \"and she seized him by his garment\" (Genesis 39)."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabba bar Avuh",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "תא שמע בבגדו בה"
+   },
+   "problem": "Rabba bar Avuh only asks the question (lines 6-8). \"Come and hear\" is the Gemara bringing a baraita as a proof, not Rabba bar Avuh.",
+   "fix": "Baraita, cited by the Gemara"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].speaker",
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, chain of report reversed",
+   "quote": "Rav Amram, reported by Rabbi Yitzchak",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "ואמר רב עמרם א\"ר יצחק"
+   },
+   "problem": "The Hebrew says that Rav Amram said that Rabbi Yitzchak said. The explanation is Rabbi Yitzchak's and Rav Amram reports it. The page summary itself credits Rabbi Yitzchak, so the screen also contradicts itself.",
+   "fix": "Rabbi Yitzchak, reported by Rav Amram"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of Rashi",
+   "quote": "these are relatives to whom she is permitted",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49
+    ],
+    "quote": "לקרובים שהיא אסורה עליהם"
+   },
+   "problem": "Rashi says that she is forbidden to these relatives, which is why they cannot designate her.",
+   "fix": "Rashi explains that these are relatives to whom she is forbidden, so that they may not designate her."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "אלא נישואין מנישואין"
+   },
+   "problem": "Nothing on the page mentions the Rambam or a ruling. The topic ends in an unfinished sentence and an open question, so there is also no \"view\" to rule by.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "אלא נישואין מנישואין"
+   },
+   "problem": "The page states no ruling here. The topic's own resolution says that the matter is not settled on this amud, and the text given as a ruling is itself an open question.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong number, contradicts itself",
+   "quote": "between the three scenes",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "בבגדו בה כיון שבגד בה"
+   },
+   "problem": "The item describes two scenes, one on each side, matching the two explanations of the word (garment and betrayal). \"Three\" is wrong.",
+   "fix": "between the two scenes",
+   "doubt": true
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].misconception"
+   ],
+   "severity": "S3",
+   "rule": "S3 wrong number inside a strawman misconception",
+   "quote": "explaining three different words in the verse",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "בבגדו בה כיון שבגד בה"
+   },
+   "problem": "Only two sages are named, with two explanations of one word. The likely misconception is two different words, not three. The correction beside it is right.",
+   "fix": "Rabbi Akiva and Rabbi Eliezer are explaining two different words in the verse.",
+   "doubt": true
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "once he has betrayed her, he shall not sell her again;",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "כרבנן דאמרי לעיל לשפחות אחר"
+   },
+   "problem": "The English does not translate this line. It is the English of Rashi line 20; the two are exchanged. It makes Rabbi Akiva's explanation state Rabbi Eliezer's rule.",
+   "fix": "like the Rabbis, who say above that it is into slavery after"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "like the Rabbis, who say above that it is into slavery after",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "כיון שבגד בה שוב לא ימכרנה"
+   },
+   "problem": "The English does not translate this line. It is the English of Rashi line 12. Here Rashi says that Rabbi Shimon expounds, like Rabbi Eliezer, that once he betrayed her he shall not sell her again.",
+   "fix": "once he has betrayed her, he shall not sell her again;"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "in the third chapter (daf 68a). \"If she betrothed herself\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "דפנות הכשרת לא תדרש מקרא"
+   },
+   "problem": "The English does not translate this line. It is the English of Rashi line 53. The Hebrew is about the walls of the sukkah.",
+   "fix": "walls you have declared valid, the read form is not expounded, and if"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "walls you have declared valid, the read form is not expounded, and if",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53
+    ],
+    "quote": "אי דקדיש נפשה. שלא ע\"י אביה"
+   },
+   "problem": "The English does not translate this line. It is the English of Rashi line 38. The Hebrew explains the case of a girl who betrothed herself.",
+   "fix": "in the third chapter (daf 68a). \"If she betrothed herself\" - not through her father, and she was widowed from him [the man who betrothed her]."
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, opposite of the Hebrew",
+   "quote": "to whom she is permitted",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49
+    ],
+    "quote": "לקרובים שהיא אסורה עליהם"
+   },
+   "problem": "The Hebrew says that she is forbidden to them.",
+   "fix": "to relatives, to whom she is forbidden"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S3",
+   "rule": "P7, correct clarification without brackets",
+   "quote": "without the letter yod,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "בבגדו כתיב"
+   },
+   "problem": "The line says only that \"בבגדו\" is written. The words about the yod are a correct clarification but are not in this line and stand without brackets.",
+   "fix": "it is written \"בבגדו\" [without the letter yod],"
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-018b-l23].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 added gloss contradicts Rashi",
+   "quote": "if the master wishes to designate her he must give her additional money for that purpose",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-018b-l23",
+    "quote": "מָעוֹת הָרִאשׁוֹנוֹת לָאו לְקִידּוּשִׁין"
+   },
+   "problem": "The Hebrew says only that the original money was not given for betrothal. Rashi (lines 57-58) says that the master designates her with the servitude that he has over her (בעבדות שיש לו עליה מייעד לה), not with additional money.",
+   "fix": "and if the master wishes to designate her, he does so with the servitude that he has over her"
+  },
+  {
+   "id": "F16",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-018b-l27].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 added gloss contradicts Rashi",
+   "quote": "by the master giving her additional money, as held by Rabbi Yosei",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-018b-l27",
+    "quote": "שָׁאנֵי אֵירוּסִין דִּידַהּ"
+   },
+   "problem": "Same added gloss as in l23. Rashi (line 58) says that according to Rabbi Yosei son of Rabbi Yehuda he designates her with the servitude that he has over her, not with additional money.",
+   "fix": "by the master designating her with the servitude that he has over her, as held by Rabbi Yosei"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 487,
+  "rashiLinesChecked": 64,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "Rashi's references to Sanhedrin, Bekhorot, the Mekhilta and daf 68a and 19a were checked only for translation, not against those sources.",
+  "Verse references (Genesis 39, Exodus 21, Numbers 27:11 and 30:10, Deuteronomy 29) were checked from knowledge; no outside text was opened."
+ ]
+}

@@ -1,0 +1,336 @@
+{
+ "reviewId": "mc1-21a-d1",
+ "daf": "21a",
+ "pageReading": "Lines 1-3: the contradiction from 20b is settled (Rabbis / Rabbi Shimon), then two baraitot on borrowing to redeem and redeeming in halves are settled the same way. 3-4: mnemonic. 4-7: Rav Acha son of Rava to Rav Ashi refutes the inference from a walled-city house to one who consecrates. 7-16: Rav Acha Sava to Rav Ashi rebuilds it from the common factor of two cases, ancestral field and walled-city house. 17-20: Mar Zutra son of Rav Mari to Ravina: both are weak in the second year. 20-23: Ravina: a Hebrew slave sold to a non-Jew proves it. 23-31: Rav Huna bar Chinana asks Rav Sheshet whether relatives redeem a walled-city house; two sides; it is not redeemed. 31-36: objection from 'in all', answered as houses in unwalled towns, to fix an obligation, per Rabbi Eliezer. 36-43: baraita, Rabbi Yehoshua optional, Rabbi Eliezer obligation. 43-46: the Sages or Ravina to Rav Ashi: what is 'in all'? Difficult. 46-49: Abaye objects from 'shall redeem him' three times; the Gemara answers unwalled towns and ancestral field, and as Rav Nachman bar Yitzchak said, the closer relative first. 50-56: where that was said: may relatives redeem a slave sold to a Jew; no question for Rabbi (they may not); open for the Rabbis (hired worker link, or 'him' and not another); proof from 'in all' rejected as one sold to a non-Jew; objection that this is explicit. 57: catchword; left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].argumentFlow[2].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "assigns three sources to three views",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "תני חדא לוה וגואל"
+   },
+   "problem": "There are two sources and two views (the Rabbis and Rabbi Shimon), and two baraitot (one teaches, another teaches). The topic says three sources, three views, 'It then cites three baraitot', 'The three baraitot' and 'Again, three views', which also contradicts the page summary ('two baraitot').",
+   "fix": "assigns two sources to two views; It then cites two baraitot; The two baraitot; Again, two views"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[8].label",
+    "sugyot[0].argumentFlow[8].text",
+    "sugyot[0].argumentFlow[9].text",
+    "sugyot[0].argumentFlow[5].text",
+    "sugyot[0].display.whats",
+    "sugyot[0].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "What the three have in common",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     19
+    ],
+    "quote": "מה להצד השוה שבהן שכן הורע"
+   },
+   "problem": "The common factor is drawn from two cases only: the ancestral field and the house in a walled city. The third case, the Hebrew slave, is brought later by Ravina precisely because the two share a weakness. Also wrong: 'learned from what three cases have in common', 'rebuilt from three cases together', 'If three cases each have their own weakness'.",
+   "fix": "What the two have in common; learned from what two cases have in common; rebuilt from two cases together; If two cases each have their own weakness"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     23
+    ],
+    "quote": "יוכיח שיפה כחו ליגאל בשנה"
+   },
+   "problem": "Nothing on the page (Gemara or Rashi) mentions the Rambam or a ruling; the topic ends with Ravina's reply.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that the statement that one who sells a house in a walled city may borrow and redeem follows Rabbi Shimon.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "לוה וגואל כו' לר\"ש קאמינא"
+   },
+   "problem": "The Gemara says only 'this is the Rabbis, this is Rabbi Shimon'. It is Rashi who says that the statement about the house follows Rabbi Shimon, as the topic's own misconception correction says.",
+   "fix": "Rashi explains that the statement that one who sells a house in a walled city may borrow and redeem follows Rabbi Shimon."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[10].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "or some say Rav Nachman bar Yitzchak",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "ואמרי לה רבינא לרב אשי"
+   },
+   "problem": "The alternative speaker to Rav Ashi is Ravina, not Rav Nachman bar Yitzchak.",
+   "fix": "The Sages, or some say Ravina, to Rav Ashi"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[15].speaker",
+    "sugyot[1].argumentFlow[15].text",
+    "sugyot[1].misconceptions[1].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "It is as Ravina said",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49
+    ],
+    "quote": "כדאמר רב נחמן בר יצחק"
+   },
+   "problem": "The statement that the closer relative comes first is cited from Rav Nachman bar Yitzchak, not Ravina. The speaker label 'Gemara, citing Ravina' and the misconception 'Ravina's words are brought' have the same error, and topic 3 names Rav Nachman bar Yitzchak.",
+   "fix": "Rav Nachman bar Yitzchak in all three fields"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[13].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye, from a baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "לא בתי חצרים ושדה אחוזה"
+   },
+   "problem": "This is the Gemara's rejection of Abaye's objection, not Abaye and not the baraita. Abaye is the one who proposed houses in walled cities.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     52,
+     53
+    ],
+    "quote": "כי תיבעי לך אליבא דרבנן"
+   },
+   "problem": "The page says nothing about later practice; the question is open at the foot of the amud.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     52,
+     54
+    ],
+    "quote": "או דילמא יגאלנו לזה ולא"
+   },
+   "problem": "An undecided question is presented as a halachic conclusion. The page states no ruling, and the topic's own resolution says the question remains open.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "regarding relatives, and it implies an exclusion.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "המוכר בית בעיר חומה לוה"
+   },
+   "problem": "The English belongs to another line (Rashi 69). This line says that the baraita is about one who sells a house in a walled city, who may borrow.",
+   "fix": "one\" - one who sells a house in a walled city may borrow"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[69].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "one who sells a house in a walled city may borrow",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     69
+    ],
+    "quote": "גבי קרובים ומשמע מיעוטא"
+   },
+   "problem": "The English belongs to another line (Rashi 5). This line says that the word is written about relatives and implies an exclusion.",
+   "fix": "regarding relatives, and it implies an exclusion."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "\"his redemption\" that they are written. \"In all, you shall grant redemption\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "כולו ולא כדי חציו"
+   },
+   "problem": "The English belongs to another line (Rashi 39). This line says 'all of it and not enough for half of it; therefore, when it wrote again'.",
+   "fix": "all of it and not enough for half of it. Therefore, when [the verse] wrote again"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "all of it and not enough for half of it. Therefore, when [the verse] wrote again",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39
+    ],
+    "quote": "גאולתו כתיבי בכל גאולה תתנו"
+   },
+   "problem": "The English belongs to another line (Rashi 36). This line ends the comment on 'his redemption' and opens the comment on 'in all, you shall grant redemption'.",
+   "fix": "\"his redemption\" that they are written. \"In all, you shall grant redemption\" -"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "this shows that he holds that [the slave] is not redeemed by relatives.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "הגאולות העומדות ליגאל שיהא נגאל"
+   },
+   "problem": "The English belongs to another line (Rashi 67). This line explains 'all the redemptions' as those that stand to be redeemed.",
+   "fix": "the redemptions\" - that stand to be redeemed, that each be redeemed"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[67].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "the redemptions\" - that stand to be redeemed, that each be redeemed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     67
+    ],
+    "quote": "אלמא ס\"ל דאין נגאל בקרובים"
+   },
+   "problem": "The English belongs to another line (Rashi 58). This line draws the conclusion that Rabbi holds he is not redeemed by relatives.",
+   "fix": "this shows that he holds that [the slave] is not redeemed by relatives."
+  },
+  {
+   "id": "F16",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-021a-l50].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 false gloss contradicting the Hebrew",
+   "quote": "holds that a Hebrew slave sold to a gentile",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-021a-l50",
+    "quote": "עבד עברי הנמכר לישראל"
+   },
+   "problem": "The question in this segment is about a slave sold to a Jew, and Rabbi's view is cited to settle that case: such a slave is not redeemed by relatives. The added words 'sold to a gentile' reverse the case; for a slave sold to a non-Jew redemption by relatives is written explicitly (lines 55-56).",
+   "fix": "holds that a Hebrew slave sold to a Jew cannot be redeemed by his relatives"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 581,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 22
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page",
+  "The mnemonic's decoding in the shown English of segment l03, which nothing on the page confirms or contradicts"
+ ]
+}

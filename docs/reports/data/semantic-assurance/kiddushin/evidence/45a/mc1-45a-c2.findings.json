@@ -1,0 +1,269 @@
+{
+ "reviewId": "mc1-45a-c2",
+ "daf": "45a",
+ "pageReading": "Lines 1-9: close of the source cited in Rav Hamnuna's objection from 44b (he may sell a widow to a High Priest, a divorcee or chalutzah to an ordinary kohen); how is she a widow, since no sale into servitude follows betrothal; so she betrothed herself; Rav Amram in R. Yitzchak's name: betrothal by designation, per R. Yosei b. R. Yehuda. Lines 9-23: Rav Huna in Rav's name: refusal for the yavam's ma'amar, not for his bond; with ma'amar get (maybe father accepted the second), chalitzah (maybe the first), refusal (maybe neither, lest people say kiddushin do not take with her sister); without ma'amar only chalitzah; all know a chalutzah's sister is rabbinic (Reish Lakish). Lines 23-28: two men drinking, betroth your daughter to my son; Ravina: even according to the one who says we are concerned the father consented, cut off (catchword).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Reish Lakish",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "אמר רב הונא אמר רב"
+   },
+   "problem": "The ruling on refusal for ma'amar is said by Rav Huna in the name of Rav, not Reish Lakish.",
+   "fix": "Rav Huna, in the name of Rav"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[9].speaker",
+    "sugyot[1].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Huna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "דאמר ריש לקיש כאן שנה רבי"
+   },
+   "problem": "The statement about the sister of a divorcee and of a chalutzah is Reish Lakish's, not Rav Huna's.",
+   "fix": "Reish Lakish"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "אמר רבינא אפילו"
+   },
+   "problem": "The amud states no ruling; Ravina's sentence is cut off and the topic's own resolution says it is not settled.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "אמר רבינא אפילו"
+   },
+   "problem": "Nothing on the page or in Rashi says anything about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "חיישינן שמא נתרצה האב"
+   },
+   "problem": "The page states no general rule about doubts and no such derivation.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S2",
+   "rule": "P15 same-screen contradiction / wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "אמר רבינא אפילו"
+   },
+   "problem": "These words are Ravina's, as the takeaway, core move and source note say, but the step is labelled Gemara.",
+   "fix": "Ravina"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew",
+   "quote": "those permitted by a [Torah] prohibition",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "תופסין בחייבי לאוין"
+   },
+   "problem": "Chayavei lavin are those forbidden by a Torah prohibition, not permitted by it.",
+   "fix": "for betrothal takes effect with those forbidden by a [Torah] prohibition."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "because of the sun.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "דקי\"ל ביבמות"
+   },
+   "problem": "The English of this line is the English of entry 49 (swapped): the Hebrew says 'for we hold in Yevamot (50a) that one who performs'.",
+   "fix": "for we hold in Yevamot (50a) that one who performs"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "for we hold in Yevamot (50a) that one who performs",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49
+    ],
+    "quote": "ברתך לברי"
+   },
+   "problem": "The English of this line is the English of entry 23 (swapped).",
+   "fix": "because of the sun. \"Berattaich livri\" - \"your daughter to my son\". \"Even according to the one who says\" - that about a daughter"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "Catchword: 'Perhaps' - printed at the foot of the page",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "אין זה גט"
+   },
+   "problem": "This line is part of the comment, not the catchword; its English is that of entry 51 (swapped).",
+   "fix": "he did not consent, this is not a get; and since there is no"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "he did not consent, this is not a get; and since there is no",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "שמא"
+   },
+   "problem": "The line is only the catchword שמא; its English is that of entry 35 (swapped).",
+   "fix": "Catchword: 'Perhaps' - printed at the foot of the page to show how the next amud begins; it is not a comment of its own."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S3",
+   "rule": "S2 single case turned general (doubtful)",
+   "quote": "The Gemara then turns to a woman who came for yibum before the brother of the man who died.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "שמא נתרצה האב בקידושי שני"
+   },
+   "problem": "The summary never says the dead man's betrothal was made without the father's knowledge, so refusal can read as the rule for any ma'amar.",
+   "fix": "Add that the man who died had betrothed her without her father's knowledge.",
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].visualizableElements[0].item"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "as The Gemara states tzifei",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "חמרא תותי ציפי"
+   },
+   "problem": "Garbled wording, and willow trees is Rashi's first explanation, given as settled.",
+   "fix": "Two people drinking wine under tzifei in Babylonia (Rashi: a kind of willow, or mats for shade), one handing a cup to the other"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 400,
+  "rashiLinesChecked": 51,
+  "segmentsChecked": 7
+ },
+ "notChecked": [
+  "Verse or tractate page references against the outside texts (Yevamot 41a and 50a): not on the page"
+ ]
+}

@@ -1,0 +1,157 @@
+{
+ "schemaVersion": "1.1",
+ "standardVersion": "1.2",
+ "module": "kiddushin",
+ "daf": "21b",
+ "candidateFingerprint": "42a130c513cad10921c42750902feef6f5199aada777ffdbd6d533cfcd124ed0",
+ "layerFingerprints": {
+  "writeup": "9354448c6870bc03cd3a16a15b8a3adcd6a0b4baa274465c9c5a87af28ca89dd",
+  "rashiEn": "1c8746231a092cdc61960bf92c6c78d5607e6539d7726daf5c8c9adbc1686905",
+  "rashiLink": "24415ef98f5d01c240b19be79364b5c5622acf109933ddcbc3fe730b1f7bdf09",
+  "segmentEn": "b94a915b84b5f88971ff6f34829f2cec9c277e44930780197e4ba7e8e74c56b5",
+  "layout": "757266b939ec4f53d49958ee0e2bf6629ef777133166137c569a2e3a12476945",
+  "rashiHe": "a1f2c7134a445d4693f3d137109d641cee21b32a369ba6a8bd3ab9cf599a05d7"
+ },
+ "reviews": [
+  {
+   "reviewId": "mc1-21b-d1",
+   "contextId": "a1286b9d3be14de3d",
+   "role": "discovery",
+   "candidateFingerprint": "8aeca2e4b7a64230bb5e9b886c34989cc0be7ce6fa2f9fa63e147ee4de2cc4c1",
+   "reviewerModel": "opus",
+   "agentId": "a1286b9d3be14de3d",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0,
+    "ownerFlagged": 1,
+    "ownerFlaggedIds": [
+     "F14"
+    ]
+   },
+   "evidence": {
+    "findings": "75312558c01c06e930637085054f8cddc3c26bb54d5ccc2cc8704b3a3642059b",
+    "handback": "f93d999bc714a9884eacfa3da99fe1e8bf9eb0f76455a0030e52b9469a7295ec",
+    "key": "a152706a4e175fb5b1807ede3a936e831b774b910c10f99340d11ea51e4ca324"
+   }
+  },
+  {
+   "reviewId": "mc1-21b-d2",
+   "contextId": "a6c00811c8b98b305",
+   "role": "discovery",
+   "candidateFingerprint": "8aeca2e4b7a64230bb5e9b886c34989cc0be7ce6fa2f9fa63e147ee4de2cc4c1",
+   "reviewerModel": "sonnet",
+   "agentId": "a6c00811c8b98b305",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "7cb84487eca7e7a04d112dfcb8ab66c0ac607186b01f85181e6993f93f147a76",
+    "handback": "5c3474db005c745d2841dabcca714eeedc6fda62d0f39eaf25b9d317646d9a7d",
+    "key": "6562ee551663f070fb7cb7984d63c67404eed5ba02fb7d1461fcb8c37073464a"
+   }
+  },
+  {
+   "reviewId": "mc1-21b-c1",
+   "contextId": "a07df6ad46cb4944e",
+   "role": "confirmation",
+   "candidateFingerprint": "42a130c513cad10921c42750902feef6f5199aada777ffdbd6d533cfcd124ed0",
+   "reviewerModel": "opus",
+   "agentId": "a07df6ad46cb4944e",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "bf1fb0eab3a58517e096c4c93560bc72c80ec2a080d132cc0082dd7ca99f6872",
+    "handback": "b2948707797365c6a9714d377a7b016b2a50e39e847cd38fd121832614ed43fd",
+    "key": "c31ccdd4d704ecc51636545862ba04ff947bee77b83c9cd772ae79bae51bb43a"
+   }
+  },
+  {
+   "reviewId": "mc1-21b-c2",
+   "contextId": "a63e894b83263763f",
+   "role": "confirmation",
+   "candidateFingerprint": "42a130c513cad10921c42750902feef6f5199aada777ffdbd6d533cfcd124ed0",
+   "reviewerModel": "sonnet",
+   "agentId": "a63e894b83263763f",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1,
+    "rejectedBlocking": 1
+   },
+   "evidence": {
+    "findings": "70514175959c93ca08cacc0f79ae218b560dd0d39bbb59aa8b406500f83b2a1f",
+    "handback": "8211afe6d3fc887d3a0e1f2f5b901205886f573109753b2ab23932462d521927",
+    "key": "2c63bc4c54b1d9d89ae19a7dbb8f3238e588165ce2b4fda668de77bea87ac95b"
+   }
+  },
+  {
+   "reviewId": "mc1-21b-l1",
+   "contextId": "a0154230b5ce3a03d",
+   "role": "ledger",
+   "candidateFingerprint": "42a130c513cad10921c42750902feef6f5199aada777ffdbd6d533cfcd124ed0",
+   "reviewerModel": "opus",
+   "agentId": "a0154230b5ce3a03d",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "77d93914c044bdc637116f017c52b287326712453fa552be146bb015a067a34e",
+    "handback": "0eb5b45b6ea65524cd8180f4f8203752a443f6268d2d7c9129a6b94b2377fb5b"
+   },
+   "ledgerEntries": 439,
+   "ledgerClaims": 575,
+   "ledgerCheck": "PASS"
+  }
+ ],
+ "adjudicationSha256": "375c66447da26504ea8de93d25d7dc4f96aa3207057633cd49fdb5e77ff47315",
+ "independentRulingsSha256": "a4169f8fc70a30ee4fe08d0d406703ded0b02960a777fcea788dd594a931e204",
+ "openFindings": {
+  "S1": 0,
+  "S2": 0,
+  "S3": 1
+ },
+ "ownerFlaggedFindings": [
+  "mc1-21b-d1 F14"
+ ],
+ "ownerLayerFlags": [
+  "mc1-21b-d1 F14: segments[kiddushin-021b-l01b].en: The objection in the Hebrew names only houses in open areas. The bold English adds \"and an ancestral field\" as translated words, though the quoted verse is what compares those houses to the field. (corrected in a later version of the page)"
+ ],
+ "limitations": [
+  "New page: written from the Hebrew, then read in full a second time by another reader before the first measured version.",
+  "The Hebrew letters were compared with one scan of the Vilna page by program and by eye at the flagged spots, not letter by letter by a person.",
+  "Planted errors are mechanical, so recall on real errors is lower than recall on planted ones.",
+  "S3 (minor) findings left on the page are logged; they do not fail a page under the standard."
+ ],
+ "notes": [
+  "Versions without a claim ledger are named by the digest of their stored packet.",
+  "The claim ledger auditor said it ran one text search in scripts/measured_cert.py and kept helper files outside its folder."
+ ]
+}

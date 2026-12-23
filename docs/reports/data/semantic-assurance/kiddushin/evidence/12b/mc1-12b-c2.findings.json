@@ -1,0 +1,268 @@
+{
+ "reviewId": "mc1-12b-c2",
+ "daf": "12b",
+ "pageReading": "Lines 1-4: continuing from 12a, Rav Chisda compares his case to Yehudit, wife of Rabbi Chiya, whose report of her mother's words about a childhood betrothal he dismissed. 4-7: the Sages ask why, since witnesses in Idit know it was worth a peruta; he answers they are not before us. 7-9: he compares Rabbi Chanina (witnesses in the north). 9-11: Abaye and Rava reject: leniency for a captive does not extend to a married woman. 11-14: the Gemara reports that the Sages avoided a family of that woman in Sura, because of Abaye and Rava, not Shmuel. 14-17: myrtle branch in the marketplace; Rav Acha bar Huna asks Rav Yosef: flog like Rav, get like Shmuel. 17-25: list of those Rav flogs; Rav Sheshet son-in-law case answered by suspicion. 26-28: Neharde'a limit it to intercourse without arrangement; some say even with arrangement. 28-33: myrtle mat, four zuz, silence; Rava: silence after money is nothing. 33-39: baraita on a sela deposit; Gemara analyses 'wanted / did not want'; cut off, catchword at 40.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction; P7",
+   "quote": "this husband is permitted to you",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "ובעל זה אסור לך"
+   },
+   "problem": "Rashi says this husband is forbidden to you; the English says permitted.",
+   "fix": "from another man, and this husband is forbidden to you."
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "\"And not because they hold with Shmuel\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "על שבייתן ונתירם"
+   },
+   "problem": "The English belongs to another line. This line says 'about their captivity, and we will permit them. Her witnesses are on the side of'.",
+   "fix": "about their captivity, and we will permit them. \"Her witnesses are on the side of"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "about their captivity, and we will permit them.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "ולאו משום דסבירא להו דשמואל"
+   },
+   "problem": "The English belongs to another line. This line is the lemma 'And not because they hold with Shmuel'.",
+   "fix": "\"And not because they hold with Shmuel\" -"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "and was silent. \"It was silence after the giving of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "גט שנתתי לך בטל"
+   },
+   "problem": "The English belongs to another line. This line says he told the agent that the bill of divorce he gave him is void.",
+   "fix": "with the agent and said to him: \"The bill of divorce that I gave you is void.\""
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "with the agent and said to him: \"The bill of divorce that I gave you is void.\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48
+    ],
+    "quote": "הויא שתיקה דלאחר מתן"
+   },
+   "problem": "The English belongs to another line. This line says 'and was silent: it was silence after the giving of'.",
+   "fix": "and was silent. \"It was silence after the giving of"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "If they were stringent about a captive woman",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "אם הקילו בשבויה"
+   },
+   "problem": "The Gemara says 'if they were lenient' (הקילו) about a captive woman; the text says stringent.",
+   "fix": "If they were lenient about a captive woman"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Chisda (continued from 12a)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "אישתאר מההיא משפחה בסורא"
+   },
+   "problem": "The report that some of that family remained in Sura and the Sages kept apart is the Gemara's narration, not Rav Chisda's words.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rav Yosef gives three separate answers about one act",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "נגדיה כרב ואצטריך גיטא כשמואל"
+   },
+   "problem": "Rav Yosef's reply has two parts: flogging and a bill of divorce. The same field then names only those two.",
+   "fix": "Rav Yosef gives two separate answers about one act"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "\"There are those who say\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "דרב מנגיד על דמקדש"
+   },
+   "problem": "The list of those whom Rav flogs is stated by the Gemara itself; no 'there are those who say' formula stands here (it appears only on line 27).",
+   "fix": "Gemara, reporting Rav's practice"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "דלאחר מתן מעות לאו כלום היא"
+   },
+   "problem": "Nothing on the page or in Rashi says anything about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "אמר רבא מנא אמינא לה"
+   },
+   "problem": "The page states Rava's view and begins a proof that is cut off; it never says the halacha follows it, and the topic's resolution says the proof is unfinished.",
+   "fix": "Leave finalRuling empty, or state only 'Rava: silence after the giving of the money is nothing.'"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that Rabbi Chanina was speaking of captive women.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "עידיה בצד אסתן"
+   },
+   "problem": "The Gemara quotes Rabbi Chanina without saying whom he spoke of; the identification as captive women is explained by Rashi (Abaye and Rava's reply only implies it). Step 5 itself credits it to Rashi.",
+   "fix": "Rashi explains that Rabbi Chanina was speaking of captive women.",
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-012b-l07].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 added gloss that contradicts Rashi",
+   "doubt": true,
+   "quote": "and consequently, the court need not rely on her statement alone",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-012b-l07",
+    "quote": "עֵידֶיהָ בְּצַד אַסְתָּן"
+   },
+   "problem": "Rashi says the absent witnesses are disregarded and the women are permitted on their own statement. The gloss says that because witnesses exist elsewhere the court need not rely on her statement alone, which muddles or reverses the point.",
+   "fix": "Although there are witnesses elsewhere who can testify that she was taken captive, they are not here, and so her statement is accepted."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 57,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Printed Hebrew letters against the Vilna scan",
+  "Verse or cross-tractate citations in Rashi (Yevamot 65b, Pesachim 113a, Sotah 27a) against their sources",
+  "Layout/line breaks beyond reading them"
+ ]
+}

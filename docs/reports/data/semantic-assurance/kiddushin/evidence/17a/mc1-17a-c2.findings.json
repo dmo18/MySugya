@@ -1,0 +1,266 @@
+{
+ "reviewId": "mc1-17a-c2",
+ "daf": "17a",
+ "pageReading": "Lines 1: end of the 16b baraita (even if sick? no: 'and in the seventh he shall go out'). Lines 2-5: Rav Sheshet: the runaway whom the Jubilee met; one might have said he is sent away from you and gets the gift; no. Lines 5-9: the Gemara quotes 'even if sick' and asks even all six, against a baraita (sick 3, worked 3: exempt; sick all six: must complete); Rav Sheshet: needlework. Lines 9-14: the baraita is self-contradictory about four years; four counts as all six, obligated. Lines 14-18: baraita: R. Meir 15 sela (5 of each), R. Yehuda 30, R. Shimon 50. Lines 18-29: R. Meir's total is the minimum; source reikam from firstborn; applied to each kind; not from olat re'iyah because of 'blessed you'. Lines 29-44: R. Yehuda netinah from slave; not valuations (two reasons). R. Shimon netinah from valuations; not the lowest (blessed you); not from slave (same two reasons); he learns mich-mich. Lines 44-53: why flock etc. for R. Yehuda and R. Shimon; baraita: every thing included in blessing; R. Shimon excludes money, R. Eliezer ben Yaakov mules; each explained; flock and threshing floor both needed; why winepress is left open; catchword lamar.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en",
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement / P7",
+   "quote": "exempt to complete, for he did work for him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "חייב להשלים דהא עבד ליה מלאכה"
+   },
+   "problem": "Rashi 3-4 say אינו חייב להשלים, he is not obligated to complete. Read across the two lines the English says 'he is not exempt to complete', the opposite.",
+   "fix": "obligated to complete, for he did work for him."
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement / P7",
+   "quote": "all six, and he is exempt to complete",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "כל שש והוא חייב להשלים"
+   },
+   "problem": "The Hebrew says he is obligated (חייב) to complete; the English says exempt.",
+   "fix": "all six, and he is obligated to complete."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "he is exempt to complete the time",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "כל שש וחייב להשלים"
+   },
+   "problem": "The Gemara says he is obligated to complete; the answer says exempt, contradicting its own 'Yes'.",
+   "fix": "he is obligated to complete the time."
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "that the \"giving\" of the severance gift is expounded for a gezerah shavah, we",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "בשלשה מינין של חמש"
+   },
+   "problem": "This line says that with three kinds of five they are fifteen; the English shown belongs to line 42.",
+   "fix": "with three kinds of five [each], they are fifteen."
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "with three kinds of five [each], they are fifteen",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "דנתינת הענק נדרש לג\"ש הוה"
+   },
+   "problem": "This line says that the 'giving' of the severance gift is expounded for a gezerah shavah, we [were]; the English shown belongs to line 15.",
+   "fix": "that the \"giving\" of the severance gift is expounded for a gezerah shavah, we"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added later practice",
+   "quote": "This became the accepted practice in later generations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "נעשה כמי שחלה כל שש"
+   },
+   "problem": "Nothing on the amud or in Rashi speaks of later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "It gives three answers",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42
+    ],
+    "quote": "חדא דתפשתה מרובה לא תפשתה ועוד"
+   },
+   "problem": "The Gemara gives two reasons (one, and furthermore), and 'giving' can be taken from two sources, the slave or valuations. The topic says three reasons/answers and three passages.",
+   "fix": "two answers / the two reasons / two passages (the slave and valuations)."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "A gezerah shavah links three passages of the Torah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "יליף נתינה נתינה מעבד"
+   },
+   "problem": "A gezerah shavah links two passages through a shared word (the glossary says so too); here the severance gift and the slave.",
+   "fix": "A gezerah shavah links two passages of the Torah through a word that they share."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "ר' שמעון מיכה מיכה גמר"
+   },
+   "problem": "The topic states no halachic ruling; it is analysis of the sources of two undecided opinions, and no ruling that halacha follows is on the page.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[0].text",
+    "sugyot[3].argumentFlow[3].speaker",
+    "sugyot[3].argumentFlow[4].speaker",
+    "sugyot[3].argumentFlow[5].label",
+    "sugyot[3].argumentFlow[5].text",
+    "sugyot[3].argumentFlow[6].label",
+    "sugyot[3].argumentFlow[6].text",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].learning.memoryAnchor",
+    "sugyot[3].quizSeeds[1].question",
+    "sugyot[3].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8",
+   "quote": "Rabbi Eliezer says that this excludes money, and Rabbi Shimon ben Yaakov says that it excludes mules",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "יצאו כספים דברי ר' שמעון רבי אליעזר בן"
+   },
+   "problem": "The names are wrong throughout the topic: it is Rabbi Shimon who excludes money and Rabbi Eliezer ben Yaakov who excludes mules; the first question is about Rabbi Yehuda and Rabbi Shimon.",
+   "fix": "Replace 'Rabbi Eliezer' with 'Rabbi Shimon' and 'Rabbi Shimon ben Yaakov' with 'Rabbi Eliezer ben Yaakov' throughout the topic."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[9].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Eliezer ben Yaakov",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     52
+    ],
+    "quote": "צאן יקב למה לי"
+   },
+   "problem": "The question why winepress is needed is the anonymous Gemara's, not Rabbi Eliezer ben Yaakov's.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.learnerQuestion"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "why does the Mishnah name flock, threshing floor and winepress",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47
+    ],
+    "quote": "מה ת\"ל צאן גורן ויקב"
+   },
+   "problem": "Flock, threshing floor and winepress are named by the verse (Deuteronomy 15:14), not by a Mishnah.",
+   "fix": "why does the verse name flock, threshing floor and winepress?"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 700,
+  "rashiLinesChecked": 54,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "Printed letters against an image of the Vilna page",
+  "Verse citations in the English were checked from memory, not against a text of Tanakh"
+ ]
+}

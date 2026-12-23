@@ -1,0 +1,315 @@
+{
+ "reviewId": "mc1-15b-c1",
+ "daf": "15b",
+ "pageReading": "Lines 1-5: baraita (begun at the foot of the previous amud). Rabbi: \"by these\" he is redeemed and not by six years; a kal vachomer from one not redeemed by these (Rashi: sold to a Jew) would have freed him at six, and the verse excludes it. 5-7: the Gemara proves that Rabbi does not derive sachir sachir, for otherwise the first case too would be redeemed by relatives. 8-10: Rav Nachman bar Yitzchak: he does derive, but \"redeem him\" limits it to this one. 10-14: those who disagree are Rabbi Yosei HaGelili (these, freedom; others, servitude) and Rabbi Akiva (the reverse). 14-18: first explanation from \"if he is not redeemed by these\"; objection that \"except by these\" is not written. 18-27: second explanation from the verse listing relatives, himself, others: expounded toward what is before it or after it. 27-29: why \"by these\"? Without it both directions, all to freedom. 29-30: the difficulty returns; rather they disagree in reasoning. 30-35: others would refrain; he would sell himself daily. 35-37: Rabbi Chiya bar Abba from Rabbi Yochanan: the Sages say all to freedom. 37-39: the Sages are Rabbi, who uses \"by these\" for another derivation and expounds both ways. 39-42: what he does with \"and he goes out in the Jubilee year\": needed for a baraita, cut off at the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title",
+    "sugyot[0].display.whats",
+    "sugyot[0].display.hint",
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].argumentFlow[0].label",
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].visualizableElements[0].item",
+    "sugyot[0].quizSeeds[0].question",
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "seven",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "ואין נגאל בשש"
+   },
+   "problem": "The page says six throughout: he is not redeemed after six years. The whole topic says seven, against the Hebrew, the shown English, its own source notes and the summary.",
+   "fix": "six (six years) in every place"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "רבי אומר באלה הוא"
+   },
+   "problem": "No line of the page states that the halacha follows Rabbi. This is one side of a dispute: the page itself brings tannaim who disagree with him (line 10).",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "כל יומא ויומא אזל ומזבין נפשיה"
+   },
+   "problem": "Nothing on the page speaks of doubts or stringency. The unit ends with Rabbi Akiva's reason that the slave would sell himself every day.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Rabbi Akiva's reading of the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "ור\"ע אומר אם לא יגאל אלא באלה"
+   },
+   "problem": "Rabbi Akiva is reading the verse (Leviticus 25:54), not a Mishnah.",
+   "fix": "Rabbi Akiva's reading of the verse"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[12].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yosei HaGelili, in a baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "אלא בסברא קמיפלגי"
+   },
+   "problem": "This is the Gemara's own conclusion about both tannaim, not a statement of Rabbi Yosei HaGelili and not in the baraita.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name, P8",
+   "quote": "Rabbi Chiya HaNasi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "מאן חכמים רבי היא"
+   },
+   "problem": "The Gemara identifies the Sages as Rabbi, that is Rabbi Yehuda HaNasi. There is no Rabbi Chiya HaNasi; the names were exchanged.",
+   "fix": "Rabbi Yehuda HaNasi"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yehuda bar Abba",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "א\"ר חייא בר אבא"
+   },
+   "problem": "The reporter of Rabbi Yochanan's statement is Rabbi Chiya bar Abba.",
+   "fix": "Rabbi Chiya bar Abba"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states what it teaches",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52,
+     53
+    ],
+    "quote": "ללמדך שאע\"פ שהעובד כוכבים תחת ידך"
+   },
+   "problem": "On this amud the Gemara quotes only the opening words of the baraita. The teaching given here is Rashi's explanation, as the topic's own display text says.",
+   "fix": "Rashi explains what it comes to teach"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "and they say that one sold to a non-Jew",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "ומה מי שאינו נגאל באלה. נמכר"
+   },
+   "problem": "This is the English of entry 8, not of this line. This line cites the verse above and begins the comment on \"one who is not redeemed by these\".",
+   "fix": "as it is written above it: \"or his uncle\" etc. \"Now, if one who is not redeemed by these\" - one sold"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed",
+   "quote": "for we derive (above, daf 14b)",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "דלא נפקא לן"
+   },
+   "problem": "The Hebrew says that we do NOT derive it (except redemption of herself). The negative is missing, so the line says the opposite.",
+   "fix": "for we do not derive (above, daf 14b)"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "and the servitude of \"and he goes out in the Jubilee\" refers to relatives,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "מוהפדה אלא גאולת עצמה"
+   },
+   "problem": "This is the English of entry 51, not of this line.",
+   "fix": "from \"he shall let her be redeemed\" [Exodus 21:8] only her redemption of herself. \"Let him derive 'hired worker' 'hired worker'\" - redemption by relatives"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed",
+   "quote": "\"Who agrees",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "יהיה עמו : דפליגי"
+   },
+   "problem": "The lemma means \"who disagrees\" (with Rabbi). The English says the opposite.",
+   "fix": "\"Who disagrees"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "as it is written above it: \"or his uncle\" etc.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "עליה דרבי. ואמרי דנמכר לעובד"
+   },
+   "problem": "This is the English of entry 2, not of this line, which says that those who disagree with Rabbi hold that one sold to a non-Jew goes out at six.",
+   "fix": "with Rabbi [Yehuda HaNasi]\" - and they say that one sold to a non-Jew"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "only her redemption of herself",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "ושעבוד דויצא ביובל אקרובים"
+   },
+   "problem": "This is the English of entry 4, not of this line, which finishes Rabbi Akiva's view: the servitude is about relatives.",
+   "fix": "and the servitude of \"and he goes out in the Jubilee\" refers to relatives,"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 452,
+  "rashiLinesChecked": 55,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Continuation of the baraita on 16a beyond the context lines",
+  "The Hebrew letters against a printed Vilna page",
+  "The derivation on 14b that Rashi refers to: it is not in the packet"
+ ]
+}

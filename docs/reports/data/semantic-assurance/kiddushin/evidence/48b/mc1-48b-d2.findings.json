@@ -1,0 +1,313 @@
+{
+ "reviewId": "mc1-48b-d2",
+ "daf": "48b",
+ "pageReading": "Lines 1-2: end of first explanation begun on 48a: wage owed only at the end versus from start to end. 2-7: second explanation: all agree wage accrues throughout and betrothal with a loan fails; dispute is whether a craftsman acquires through improving the vessel. 7-12: third: nobody holds he acquires; he added a jewel; dispute whether with loan and perutah her mind is on the perutah or the loan. 13-19: baraita: first tanna (past no, future yes), Rabbi Natan (neither), Rabbi Yehuda HaNasi (neither, yes with added jewel). 20-23: first two differ on wage accrual, last two on loan and perutah. 24-29: Mishnah: cup, coin, wealth not as said, not betrothed; Rabbi Shimon: betrothed if misled to advantage. 29-33: Gemara: three baraitot on 'this cup', resolved by water, wine, tzihara. 33-38: objection to Rabbi Shimon from wine and vinegar. 39-47: Rav Shimi bar Ashi reports Abaye: man's agent lent gold; strict or showing a place; objected from wording. 47-52: Rava with Rabbi Chiyya bar Avin: woman's agent received gold; 'found' because wrapped. 52-54: Abaye: Rabbi Shimon, Rabban Shimon ben Gamliel, Rabbi Elazar hold showing a place; Mishnah for Rabban Shimon ben Gamliel begins, catchword get.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.title",
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.learnerQuestion",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].argumentFlow[0].text",
+    "sugyot[3].argumentFlow[3].text",
+    "sugyot[3].argumentFlow[9].text",
+    "sugyot[3].misconceptions[1].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Elazar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "ולית ליה לר\"ש"
+   },
+   "problem": "The view that she is betrothed if misled to her advantage, and the view Rashi explains as showing a place, is Rabbi Shimon's (Mishnah line 28, Gemara line 34), not Rabbi Elazar's; Rabbi Elazar appears only in Abaye's list on line 53.",
+   "fix": "Rabbi Shimon"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The first tanna separates the three cases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "אינה מקודשת בשכר שאעשה עמך מקודשת"
+   },
+   "problem": "The first tanna distinguishes two cases (past work and future work), not three.",
+   "fix": "The first tanna separates the two cases"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three points of dispute",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "בין ת\"ק לרבי נתן איכא בינייהו"
+   },
+   "problem": "The Gemara finds two points of dispute in the baraita (the wage, and a loan with a perutah); the sentence itself lists only those two.",
+   "fix": "two points of dispute"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "Rabbi Yehuda HaNasi disagrees with Rabbi Natan about the wage itself",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "לר' יהודה הנשיא איכא בינייהו מלוה ופרוטה"
+   },
+   "problem": "Both say she is not betrothed with the wage; they differ only on a loan with a perutah.",
+   "fix": "Rabbi Yehuda HaNasi agrees with Rabbi Natan about the wage itself."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The baraita lists both directions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "מתני' התקדשי לי בכוס זה"
+   },
+   "problem": "The list of both directions is in the Mishnah, not a baraita.",
+   "fix": "The Mishnah lists both directions"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Another baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "ולא קשיא הא במיא"
+   },
+   "problem": "The resolution 'there is no difficulty' is the Gemara's, not a baraita's.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "ולא קשיא הא במיא הא בחמרא הא בציהרא"
+   },
+   "problem": "The lines state no halachic ruling; the bottom line is derived by the write-up.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "מר סבר קפידא ומר סבר מראה מקום"
+   },
+   "problem": "Nothing on the page speaks of a general rule about doubts or names this dispute as its source.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "and gives it to her, for he holds that a wage is owed only",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "ובאומן קבלן כשמשביחו"
+   },
+   "problem": "The English belongs to a different Rashi line and does not translate this one.",
+   "fix": "And with a contractor craftsman, when he improves it and makes from the"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "And it is about whether a craftsman who is a contractor",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "ויתננו לה דקא סבר"
+   },
+   "problem": "The English belongs to a different Rashi line and does not translate this one.",
+   "fix": "and gives it to her, for he holds that a wage is owed only"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "wine is better, sometimes this person needs",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "דכל מה שמשביח אינו מלוה"
+   },
+   "problem": "The English belongs to a different Rashi line and does not translate this one.",
+   "fix": "etc.\", for whatever he improves is not a loan owed by"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "for whatever he improves is not a loan owed by",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "דחמרא עדיף פעמים שזה צריך"
+   },
+   "problem": "The English belongs to a different Rashi line and does not translate this one.",
+   "fix": "wine is better, sometimes this person needs"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "to do something for him with a light [less costly] thing",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56
+    ],
+    "quote": "אם הטעהו מבעי ליה"
+   },
+   "problem": "The English belongs to a different Rashi line and does not translate this one.",
+   "fix": "\"if he misled him\" is what it should say. And also, \"it was found to be of"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[68].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "\"if he misled him\" is what it should say",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     68
+    ],
+    "quote": "לעשות לו בדבר הקל"
+   },
+   "problem": "The English belongs to a different Rashi line and does not translate this one.",
+   "fix": "to do something for him with a light thing, and he did it for him with a weighty thing: this is not a change, and he told him the light thing only to show him a place, to make his errand easier if another way is hard for him."
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.resolution"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "Abaye's list of three Sages who hold \"showing a place\" is cut off",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     52,
+     53
+    ],
+    "quote": "כולהו סבירא להו מראה מקום"
+   },
+   "problem": "All three names and the view are stated in full; only the source brought for the second is cut off.",
+   "fix": "Abaye's sources for his list are cut off at the foot of the amud."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 523,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "The Bava Batra 160a and 83b citations in the shown English are not on this page.",
+  "The Numbers 18 reference in Rashi was not looked up beyond memory of the word yitzhar."
+ ]
+}

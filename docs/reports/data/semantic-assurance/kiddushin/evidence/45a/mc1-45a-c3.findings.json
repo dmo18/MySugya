@@ -1,0 +1,325 @@
+{
+ "reviewId": "mc1-45a-c3",
+ "daf": "45a",
+ "pageReading": "Lines 1-6: the objection continued from 44b (Rav Hamnuna): they agree that he may sell her as a widow to a High Priest, as a divorcee or chalutzah to an ordinary kohen. Which widow? If her father betrothed her he cannot sell her, for one does not sell a daughter into servitude after betrothal; so she betrothed herself and is still called a widow. Lines 6-9: Rav Amram in the name of Rabbi Yitzchak: betrothal by designation, following Rabbi Yosei son of Rabbi Yehuda, that the first money was not given for betrothal. Lines 9-12: a statement: he died and she fell before his brother for yibum; Rav Huna in the name of Rav: she refuses his ma'amar and not his bond; with ma'amar she needs three things, get, chalitzah and refusal. Lines 13-17: get, perhaps the father consented to the second betrothal; chalitzah, perhaps to the first; refusal, perhaps to neither, and people will say betrothal does not take effect with her sister. Lines 17-23: without ma'amar only chalitzah; no worry about the sister, since all know that a chalutzah's sister is forbidden rabbinically, as Reish Lakish said: here Rabbi taught that a divorcee's sister is Torah law and a chalutzah's sister is from the Sages. Lines 23-27: two men drinking wine under tzifei in Babylonia; one gives a cup and asks for the other's daughter for his son; Ravina: even for the view that we are concerned that perhaps the father consented, and the sentence is cut off. Line 28 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "מעות הראשונות לאו לקידושין"
+   },
+   "problem": "Nothing on these lines states or derives a general rule about doubts; the answer is only about betrothal by designation.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that the buyer can betroth her even though it involves a transgression.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "בעבירה דקידושין תופסין בחייבי לאוין"
+   },
+   "problem": "This is Rashi's explanation, not a statement of the Gemara; display.whats and the second misconception credit it to Rashi.",
+   "fix": "Rashi explains that the buyer can betroth her even though it involves a transgression."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Reish Lakish says in the name of Rav that she makes a refusal",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "אמר רב הונא אמר רב ממאנת למאמרו"
+   },
+   "problem": "The ruling is said by Rav Huna in the name of Rav, not by Reish Lakish. The page summary has it right.",
+   "fix": "Rav Huna says in the name of Rav that she makes a refusal"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Reish Lakish, in the name of Rav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "אמר רב הונא אמר רב ממאנת למאמרו"
+   },
+   "problem": "The speaker of this ruling is Rav Huna in the name of Rav.",
+   "fix": "Rav Huna, in the name of Rav"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "as Rav Huna said",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "דאמר ריש לקיש כאן שנה רבי"
+   },
+   "problem": "The proof about the sister of a chalutzah is Reish Lakish's statement.",
+   "fix": "as Reish Lakish said"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[9].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Huna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "דאמר ריש לקיש כאן שנה רבי"
+   },
+   "problem": "Reish Lakish, not Rav Huna, says 'Here Rabbi taught'.",
+   "fix": "Reish Lakish"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Huna says that the sister of a divorcee is forbidden by Torah law",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "דאמר ריש לקיש כאן שנה רבי"
+   },
+   "problem": "The distinction is stated by Reish Lakish.",
+   "fix": "Reish Lakish says that the sister of a divorcee is forbidden by Torah law"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Reish Lakish",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "צריכה חליצה שמא נתרצה האב בקידושי"
+   },
+   "problem": "The reason for chalitzah is part of the same unattributed explanation as the get and the refusal; Reish Lakish speaks only from line 21, on another point.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "With ma'amar: four requirements",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "צריכה גט וצריכה חליצה וצריכה מיאון"
+   },
+   "problem": "The line lists three requirements: get, chalitzah and refusal.",
+   "fix": "With ma'amar: three requirements"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "The sister of a divorcee, permitted by Torah law",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "אחות גרושה מדאורייתא"
+   },
+   "problem": "The sister of a divorcee is forbidden by Torah law, not permitted.",
+   "fix": "The sister of a divorcee, forbidden by Torah law"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "אמר רב הונא אמר רב ממאנת למאמרו"
+   },
+   "problem": "The page never says that the halacha follows this statement; it only reports what Rav Huna said in the name of Rav.",
+   "fix": "Leave out 'The halacha follows this conclusion' (state it only as Rav Huna's ruling in the name of Rav, or leave the field empty)."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 helper English of another line, P7",
+   "quote": "for his bond. And this one, whom he betrothed without her father's knowledge,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "איתמר מת. זה שקדשה שלא לדעת"
+   },
+   "problem": "This is the English of Rashi line 26. Line 13 opens the comment 'It was stated: he died' and identifies the man who died; it says nothing about a bond.",
+   "fix": "\"It was stated: he died\" - this one who betrothed her without the knowledge"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 helper English of another line, P7",
+   "quote": "\"It was stated: he died\" - this one who betrothed her without the knowledge",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "לזיקתו וזו שקדשה שלא לדעת אביה"
+   },
+   "problem": "This is the English of Rashi line 13. Line 26 finishes 'chalitzah for his bond' and turns to this woman, who also needs refusal.",
+   "fix": "for his bond. And this one, whom he betrothed without her father's knowledge,"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement (dropped not)",
+   "quote": "perhaps he did consent to the first betrothal",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39
+    ],
+    "quote": "שמא לא נתרצה בקידושי ראשון"
+   },
+   "problem": "The Hebrew says 'perhaps he did not consent'; the English says the opposite.",
+   "fix": "perhaps he did not consent to the first betrothal"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "who is a permitted relation to him during her [the divorcee's] lifetime",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "שהיא ערוה לו בחייה"
+   },
+   "problem": "ערוה is a forbidden relation; the English reverses it.",
+   "fix": "who is a forbidden relation to him during her [the divorcee's] lifetime"
+  },
+  {
+   "id": "F16",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-045a-l23].en"
+   ],
+   "severity": "S3",
+   "rule": "P10, wording",
+   "quote": "drinking wine under poplar trees",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-045a-l23",
+    "quote": "תּוּתֵי צִיפֵּי בְּבָבֶל"
+   },
+   "problem": "The shown English has poplar trees, while Rashi 47 explains a kind of willow and our write-up says willow trees. A minor difference in identifying the tree.",
+   "fix": "under willow trees",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 100,
+  "rashiLinesChecked": 51,
+  "segmentsChecked": 7
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page",
+  "Rashi's and Sefaria's references to Yevamot against the text of that tractate, which is not in the packet",
+  "writeupFieldsChecked is an approximate count; every authored field was read"
+ ]
+}

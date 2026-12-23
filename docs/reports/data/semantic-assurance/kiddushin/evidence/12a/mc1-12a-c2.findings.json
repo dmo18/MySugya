@@ -1,0 +1,293 @@
+{
+ "reviewId": "mc1-12a-c2",
+ "daf": "12a",
+ "pageReading": "L1-4: the Gemara's answer: deduction is like designation; as a sale is no sale where he cannot designate (though he need not), so where nothing can be deducted. L4-7: Beit Shammai learn betrothal from the Hebrew maidservant: not acquired with a peruta, so no betrothal with a peruta. L7-9: why not half a dinar or two perutot? Once a peruta is excluded, set it at a dinar. L9-10: Rava: daughters of Israel not be like ownerless property. L10-12: Beit Hillel (mishnah): a peruta; Rav Yosef: any amount; Abaye: it is taught, one eighth of an Italian issar. L12-15: not only for Moses' generation: Rav Dimi (R. Simai, 1/8), Ravin (R. Dostai, R. Yannai, R. Oshaya, 1/6). L15-19: Rav Yosef from 'more than 2000 in two sela'; an old man: 'close to 2000'; it is 1536, past half. L19-28: the two reports again; Abaye asks Rav Dimi whether they follow the baraita's dispute (tanna kamma 1/8, Rashbag 1/6). L29-31: Rav Dimi: both follow tanna kamma; expensive issar 24 per zuz, cheap 32. L31-33: Shmuel: betrothal with a date is valid out of concern for Media; objection from Beit Hillel; certain vs doubtful. L34-36: bundle of rags, Rav Shimi bar Chiya before Rav; same answer. L36-39: kuchla stone, Rav Chisda does not hold as Shmuel. L39-40: 'his mother' says it was worth a peruta that day; he says she cannot forbid her to the later man. L41 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three perutot",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "ואימא שתי פרוטות"
+   },
+   "problem": "The Gemara asks about two perutot, not three.",
+   "fix": "two perutot"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "בעי מייעד ואי בעי לא מייעד"
+   },
+   "problem": "Nothing on the page or in Rashi says anything became accepted practice in later generations.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S2",
+   "rule": "P16 / S2 beyond the page",
+   "quote": "The three explanations of Beit Shammai stand side by side",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "רבא אמר היינו טעמא דב\"ש"
+   },
+   "problem": "These lines give two explanations of Beit Shammai: the derivation from the maidservant and Rava's reason. A third is not on this amud.",
+   "fix": "The two explanations of Beit Shammai on this amud stand side by side, and these lines do not choose between them."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "וב\"ה אומרים בפרוטה"
+   },
+   "problem": "\"Beit Hillel say: with a peruta\" is the Mishnah, not a baraita.",
+   "fix": "Mishnah"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name",
+   "quote": "Rabbi Yannai and Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "ר' דוסתאי ורבי ינאי ור' אושעיא"
+   },
+   "problem": "The third Sage in Ravin's report is Rabbi Oshaya, not Abaye.",
+   "fix": "Rabbi Dostai, Rabbi Yannai and Rabbi Oshaya"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].argumentFlow[5].speaker",
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Oshaya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "אמר ליה אביי לרב דימי"
+   },
+   "problem": "Abaye, not Rabbi Oshaya, questions Rav Dimi, cites the baraita and suggests that each report follows a different tanna.",
+   "fix": "Abaye"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita, cited by Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "וכי אתא רבין אמר"
+   },
+   "problem": "This step is Ravin's report brought by the Gemara. It is not a baraita and Abaye does not cite it.",
+   "fix": "Ravin"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "אליבא דת\"ק ולא קשיא"
+   },
+   "problem": "The page states no halachic ruling; this is Rav Dimi's explanation of two reports.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[8].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "Rav Chisda agrees with Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "רב חסדא לא סבר ליה דשמואל"
+   },
+   "problem": "Rav Chisda does not hold as Shmuel does.",
+   "fix": "Rav Chisda does not hold as Shmuel does"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "for I learned it, and \"close to two thousand\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "הפחותין מדינר: כל דהו. כל מה"
+   },
+   "problem": "The English does not translate this line; it belongs to line 32.",
+   "fix": "that are less than a dinar. \"Any amount\" - whatever [amount]"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "that are less than a dinar. \"Any amount\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "זו דאנא תנינא לה וקרוב לאלפים"
+   },
+   "problem": "The English does not translate this line; it belongs to line 12.",
+   "fix": "that I learn it, and \"close to two thousand\""
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "which is like the anonymous mishna",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "לקמן מפרש פלוגתייהו"
+   },
+   "problem": "The English does not translate this line; it belongs to line 53.",
+   "fix": "further on it explains their dispute. \"Rav Yosef said"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "further on it explains their dispute",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53
+    ],
+    "quote": "אליבא דת\"ק. דהיינו כסתם"
+   },
+   "problem": "The English does not translate this line; it belongs to line 19.",
+   "fix": "\"According to the first tanna\" - which is like the anonymous mishna. And that of Ravin is not because they added to the perutot; rather, the issars became cheaper and stood at thirty-two to a dinar in their days, and there are always 192"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "she is not forbidden to another man without a bill of divorce",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57
+    ],
+    "quote": "ואינה מותרת לאחר בלא גט"
+   },
+   "problem": "Rashi says she is not permitted to another man without a bill of divorce; the English says the opposite.",
+   "fix": "she is not permitted to another man without a bill of divorce"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 678,
+  "rashiLinesChecked": 61,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Who 'his mother' is on line 39 is not identified on the page or in Rashi's lines here.",
+  "Verse references were checked from memory only."
+ ]
+}

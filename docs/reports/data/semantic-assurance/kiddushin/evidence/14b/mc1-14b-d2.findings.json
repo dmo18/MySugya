@@ -1,0 +1,214 @@
+{
+ "reviewId": "mc1-14b-d2",
+ "daf": "14b",
+ "pageReading": "Lines 1-2: end of the 14a baraita (mesulyam, no heel); 'if so write shoe, why the shoe: learn two'. Lines 2-7: Mishnah, Hebrew slave acquired by money/document, freed by years, Jubilee, deduction; maidservant also by signs; pierced slave acquired by piercing, freed by Jubilee or master's death. Lines 7-21: Gemara sources for money: sold to non-Jew (mi-kesef miknato), then maidservant (vehefdah), male slave (hekesh), sold by court to seller of himself (sachir sachir, or for one who rejects it, ve-khi tasig). Lines 21-33: baraita, tanna kamma differentiates in four laws, Rabbi Elazar equates; suggestion they disagree on sachir sachir. Lines 33-45: Rav Tavyumei for Abaye: all derive; dispute over 'va'avadecha shesh shanim' (not seller of himself vs not heir; other verse; appeasing the master); tanna kamma on piercing from 'ozno'; ends on catchword ve'idach.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that it is worn away and has no heel.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "למסולים שאין לו עקב"
+   },
+   "problem": "The amud says only 'the mesulyam, which has no heel'. 'Worn away' (נפחת) is Rashi's explanation, not the Gemara's.",
+   "fix": "Rashi explains that it is worn away and has no heel."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion: Here the Gemara learns two things",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "שמעת מינה תרתי"
+   },
+   "problem": "An analytical derivation with no ruling is presented as the halacha.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "בשנים וביובל ובגרעון כסף"
+   },
+   "problem": "Nothing on these lines speaks of doubts or of any rule about stringency.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44
+    ],
+    "quote": "אזנו שלו ולא אזנו של מוכר עצמו"
+   },
+   "problem": "The derivation from 'his ear' is not a source for any rule about doubts; nothing on the amud says so.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.hint",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "First tanna: three slaves, three sets of laws.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "המוכר עצמו נמכר לשש ויתר על שש מכרוהו"
+   },
+   "problem": "There are two kinds of slave (sells himself, sold by the court), two passages linked by 'hired worker', two sides, and four laws of which two get reasons. The topic says three passages, three slaves, three sides and 'the other three laws'.",
+   "fix": "two passages; the two slaves; the other two laws; the two sides; two slaves, two sets of laws."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion: According to Rav Tavyumei",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "דכולי עלמא יליף שכיר שכיר והכא בהאי קרא קמיפלגי"
+   },
+   "problem": "The explanation of an undecided dispute is presented as the halacha, and the same field says the amud does not decide.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en",
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "according to the number of years",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "במספר שנים קנאו בשש מנים"
+   },
+   "problem": "The English of Rashi lines 7 and 16 is exchanged: line 7 (במספר שנים קנאו בשש מנים) shows line 16's text and line 16 (מקנתו בעבד עברי הנמכר לעובד) shows line 7's.",
+   "fix": "rashi[7]: according to the number of years [25:50]. If he bought him for six maneh. rashi[16]: his purchase\" - the verse speaks of a Hebrew slave who is sold to a"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en",
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "there is a lenient side to him, that he is sold against his will.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "ויש בו צד קל שנמכר בעל כרחו"
+   },
+   "problem": "The English of Rashi lines 32 and 52 is exchanged: line 32 shows 'children from her...' and line 52 (ולדות ממנה: אין רבו מוסר לו) shows line 32's text.",
+   "fix": "rashi[32]: there is a lenient side to him, that he is sold against his will. rashi[52]: children from her. \"His master may not give him"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "and she is permitted to him; but",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53
+    ],
+    "quote": "שפחה כנענית. ואסורה לו אבל"
+   },
+   "problem": "Rashi says she is forbidden to him (ואסורה לו); the English says permitted.",
+   "fix": "a Canaanite maidservant\" - and she is forbidden to him; but"
+  },
+  {
+   "id": "F10",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-014b-l10].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 added gloss ahead of the argument",
+   "quote": "applies to a male slave as well",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-014b-l10",
+    "quote": "מְלַמֵּד שֶׁמְּגָרַעַת"
+   },
+   "problem": "The added gloss says the derivation from והפדה already applies to a male slave, but the Gemara's next move (אשכחן אמה העבריה... עבד עברי מנלן) says it does not yet.",
+   "fix": "End the gloss at 'a Hebrew maidservant is acquired through money'.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 585,
+  "rashiLinesChecked": 64,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Verse numbers checked from memory; no Tanakh text was opened.",
+  "Printed page layout and letters were not compared with a scan."
+ ]
+}

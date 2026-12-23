@@ -1,0 +1,251 @@
+{
+ "reviewId": "mc1-17b-d2",
+ "daf": "17b",
+ "pageReading": "Lines 1: answer to why winepress was written: one master excludes money, the other mules. 2-6: baraita on 'asher berakhecha': gift even if the house was not blessed (haanek taanik), amount according to blessing. 6-10: R. Elazar ben Azarya: words as written, gift only if blessed; the Torah spoke in the language of people. 10-14: baraita: Hebrew slave serves son not daughter; maidservant, pierced slave, one sold to a non-Jew serve neither. 14-29: source for the slave: baraita on 'you' not an heir, son included by 'six years he shall serve', brother excluded since yibum only where no son; Gemara asks two against one, answers field is also learned from that refutation. 29-40: maidservant: R. Pedat from comparison to pierced slave; same verse also teaches severance gift (two things). 40-43: pierced slave from 'forever'; sold to non-Jew: Hizkiyya, not the purchaser's heirs. 43-54: Rava: non-Jew inherits father by Torah law; convert inherits non-Jew by rabbinic law (mishnah, reasoning, decree; baraita on partners); non-Jew/convert do not inherit a convert at all (mishnah on repaying sons); baraita says Sages pleased; answer begins: conception and birth not in sanctity. 55: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[9].text",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].visualizableElements[1].item",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[1].question",
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "here there are three, and here there is one",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "ותיפוק לי דהכא תרתי"
+   },
+   "problem": "The Gemara counts two supports for the son (designation and the ancestral field) against one for the brother, and only two verses are quoted. The topic says three supports and three verses, against its own step label 'Two supports against one'.",
+   "fix": "two supports / two verses, e.g. 'here there are two, and here there is one'"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited to the Gemara)",
+   "quote": "The Gemara states that \"designating her\" is about the Hebrew maidservant",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "קם תחת אביו ליעדה"
+   },
+   "problem": "The Gemara says only ליעדה. That this means the Hebrew maidservant is Rashi's explanation.",
+   "fix": "Rashi explains that \"designating her\" is about the Hebrew maidservant."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice added)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "דברה תורה כלשון בני"
+   },
+   "problem": "Nothing on the page says which opinion was accepted or practised later, and the topic's own resolution says the lines do not decide.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The first opinion in the Mishnah says",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "אשר ברכך"
+   },
+   "problem": "The first opinion is in a baraita (תנו רבנן), not a Mishnah.",
+   "fix": "The first opinion in the baraita says that he is given a gift in any case."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of the ruling",
+   "quote": "The mishnah permits it once they have come into his possession",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48
+    ],
+    "quote": "משבאו לרשות גר אסור"
+   },
+   "problem": "The mishnah forbids the exchange once the items have come into the convert's possession; it permits it only before.",
+   "fix": "The mishnah permits it only before they have come into his possession, and the baraita forbids it for partners."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[4].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 same-screen contradiction / wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48
+    ],
+    "quote": "ואי סלקא דעתך דאורייתא"
+   },
+   "problem": "This reasoning from the mishnah is the Gemara's: the topic's own summary and core move say 'The Gemara reasons' and 'The Gemara works back', and the next step, which concludes the same argument, is labelled Gemara.",
+   "fix": "Gemara",
+   "doubt": true
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line beyond the page",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "אמר רבא דבר תורה"
+   },
+   "problem": "The page gives Rava's statement and does not say that the halacha follows it.",
+   "fix": "Name it as Rava's statement only: 'Rava: a non-Jew inherits his father by Torah law...'"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en",
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation: Rashi English exchanged between two lines",
+   "quote": "and if he did not redeem it and the [Temple] treasurer sold it to another,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "דלא תימא אשר ברכך"
+   },
+   "problem": "Rashi 1 shows the English of Rashi 16 and Rashi 16 shows the English of Rashi 1.",
+   "fix": "Swap the two: rashi[1] '\"To exclude\" etc. - so that you do not say that \"has blessed you\" is an inclusion...'; rashi[16] 'and if he did not redeem it and the treasurer sold it to another,'"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en",
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation: Rashi English exchanged between two lines",
+   "quote": "exchanging them. Rather, learn from this that his inheriting",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "כגון הבת או האח"
+   },
+   "problem": "Rashi 8 shows the English of Rashi 61 and Rashi 61 shows the English of Rashi 8.",
+   "fix": "Swap the two: rashi[8] 'such as the daughter or the brother. \"He shall serve\" - since it is not'; rashi[61] 'exchanging them. Rather, learn from this that his inheriting'"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "it is permitted",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "אסור. להחליפם"
+   },
+   "problem": "Rashi's lemma is אסור (it is forbidden); the English says permitted.",
+   "fix": "it is forbidden\" - to exchange them, because he benefits from things forbidden"
+  },
+  {
+   "id": "F11",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-017b-l29].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation in the shown English",
+   "quote": "serves neither the brother nor the daughter",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-017b-l29",
+    "quote": "לא את הבן ולא את הבת"
+   },
+   "problem": "The Hebrew says she serves neither the son (הבן) nor the daughter; the English says brother.",
+   "fix": "serves neither the son nor the daughter"
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-017b-l01].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 name shortened in a gloss (P8)",
+   "quote": "the other <b>Master,</b> Rabbi Eliezer, it serves",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-017b-l01",
+    "quote": "למר למעוטי פרדות"
+   },
+   "problem": "The sage who excludes mules is Rabbi Eliezer ben Yaakov (previous amud lines); 'Rabbi Eliezer' alone names a different sage.",
+   "fix": "Rabbi Eliezer ben Yaakov",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 200,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Verse citations checked from memory, not against a Tanakh text",
+  "Rashi's Arakhin quotation not compared with Arakhin itself"
+ ]
+}

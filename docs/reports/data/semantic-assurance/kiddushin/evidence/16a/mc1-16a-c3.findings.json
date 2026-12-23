@@ -1,0 +1,323 @@
+{
+ "reviewId": "mc1-16a-c3",
+ "daf": "16a",
+ "pageReading": "L1-4: end of the baraita begun at the foot of 15b: the verse speaks of a non-Jew under your hand; the alternative, one not under your hand, is rejected (what can be done to him?).\nL5-29: source for 'and by a document' for a Hebrew maidservant. Ulla: 'if he takes another' compares her to another wife (5-8). This suits Rav Huna (master writes the document) but not Rav Chisda (father writes it) (8-13). Rav Acha bar Yaakov: 'she shall not go out as the slaves go out', but she is acquired as slaves are, by a document (13-15). Perhaps chazakah? 'Them' by chazakah and not another (16-19). Perhaps 'them' by a document? The verse 'she shall not go out' is written. Why include a document? It releases a Jewish woman; on the contrary, chazakah acquires a convert's property; in marriage it is not found; or 'if another' serves for this (19-24). Rav Huna uses the verse for no release through limbs; Rav Chisda learns two things (24-29).\nL29-42: Hebrew slave: years, Jubilee, deduction of money (Chizkiya, 'he shall let her be redeemed'). Baraita: money, worth of money, document. The Gemara supplies verses for the first two and asks what the document is: a note for his value is money; release, then let him say 'go' before two or before a court. Rava: his body is owned and a waived deduction is not waived.\nL42-56: Reish Lakish: a maidservant goes free from the master at her father's death by kal vachomer from signs. Rav Hoshaya objects from the Mishnah. Taught and left out; what else? The master's death is no omission since it applies to a man. Then let him teach it: he teaches only things with a set limit. But signs have none? Rav Safra: none above, but they do have one [below: catchword], unfinished.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Mishnah asks what can be done",
+   "problem": "These words belong to the baraita cited at the foot of 15b, not to the Mishnah. The rest of the topic says baraita, so the screen contradicts itself.",
+   "fix": "The baraita asks what can be done to a non-Jew who is not under your hand, and uses that question to rule him out.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "אמרת וכי מה אפשר לעשות לו"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "Neither the Gemara nor Rashi here mentions the Rambam or any ruling. The dispute about who writes the document is left undecided.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "מאי כצאת העבדים ש\"מ תרתי"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three people",
+   "problem": "The Hebrew says before two (תרי), not three.",
+   "fix": "two people",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "לימא ליה באפי תרי זיל"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "problem": "The derivation from 'he shall let her be redeemed' is Chizkiya's. The step's own source note and display.whats name Chizkiya.",
+   "fix": "Chizkiya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "אמר חזקיה דאמר קרא והפדה"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "Baraita",
+   "problem": "The baraita ends at 'and by a document'. 'Granted, money, as it is written...' is the Gemara's own discussion of it, leading into its question about the document.",
+   "fix": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "בשלמא כסף דכתיב מכסף מקנתו שוה כסף נמי"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].learning.memoryAnchor",
+    "sugyot[3].argumentFlow[1].speaker",
+    "sugyot[3].argumentFlow[2].speaker",
+    "sugyot[3].misconceptions[0].misconception",
+    "sugyot[3].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Hoshaya",
+   "problem": "The statement and its kal vachomer are Reish Lakish's. Rav Hoshaya is the one who objects. The names are swapped throughout the topic, against the summary and finalRuling.",
+   "fix": "Reish Lakish",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "אמר ר\"ל אמה העבריה קונה את עצמה במיתת האב"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].argumentFlow[3].speaker",
+    "sugyot[3].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Reish Lakish",
+   "problem": "The objection from the Mishnah is raised by Rav Hoshaya against Reish Lakish, not by Reish Lakish.",
+   "fix": "Rav Hoshaya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "מיתיבי רב הושעיא יתירה עליו אמה העבריה"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The page states no halachic ruling. This is an amora's argument under objection, and the topic's own resolution says the last answer is unfinished on this amud, so the field must be empty.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     54,
+     55
+    ],
+    "quote": "והא סימנין דאין להם קצבה וקתני"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "for he does not serve the son, as we learned in our Mishnah",
+   "problem": "The English belongs to entry 57. This line says the verse comes to teach about acquiring by a document and not by chazakah.",
+   "fix": "to teach us about acquiring by a document and not about chazakah;",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "ללמדנו על קנין השטר ולא על החזקה"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "to teach us about acquiring by a document and not about chazakah;",
+   "problem": "The English belongs to entry 20. This line says the pierced slave does not serve the son.",
+   "fix": "for he does not serve the son, as we learned in our Mishnah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57
+    ],
+    "quote": "דאינו עובד את הבן כדתנן במתניתין"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "of money, the work of six years, that is upon him.",
+   "problem": "The English belongs to entry 34. This line says that a verse needed for itself does not come for an inference.",
+   "fix": "slaves are acquired\", for any verse that is needed for itself does not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "עבדים דכל קרא דמיבעי לגופיה לא"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "slaves are acquired\", for any verse that is needed for itself does not",
+   "problem": "The English belongs to entry 29. This line describes the monetary debt of six years' work.",
+   "fix": "of money, the work of six years, that is upon him.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "ממון עבודת שש שנים שיש עליו"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "\"He left out the master's death\" - for we hold further on (17b)",
+   "problem": "The English belongs to entry 54. This line explains 'let him say to him before two: go'.",
+   "fix": "\"Let him say to him before two: go\" - \"I have no claim on you",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "נימא ליה באפי תרי זיל. לית לי עלך"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "\"Let him say to him before two: go\" - \"I have no claim on you",
+   "problem": "The English belongs to entry 35. This line explains 'he left out the master's death'.",
+   "fix": "\"He left out the master's death\" - for we hold further on (17b)",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54
+    ],
+    "quote": "שייר מיתת אדון. דקי\"ל לקמן"
+   }
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S3",
+   "rule": "P5",
+   "quote": "one lives where Jews rule and is subject to them",
+   "problem": "The Hebrew says only 'under your hand'. Where each man lives is an added detail, not marked as an inference.",
+   "fix": "Two non-Jewish men: one is under Jewish authority, and the other is not",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "שישנו תחת ידך או אינו"
+   },
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 617,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "Rashi entry 64 prints 13 years for signs of na'arut; the English follows the printed letters. Whether the print itself is right cannot be decided from this packet.",
+  "The page image and the letter accuracy of the Hebrew were not in the packet."
+ ]
+}

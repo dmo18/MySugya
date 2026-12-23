@@ -1,0 +1,363 @@
+{
+ "reviewId": "mc1-20b-d1",
+ "daf": "20b",
+ "pageReading": "1: end of Rabbi Yosei son of Rabbi Chanina's statement from 20a: the last word means one sold to idol worship itself. 1-6: Abaye replies that the verse brought him back, with a teaching of the school of Rabbi Yishmael (do not push a stone after the fallen; he shall have redemption). 6-9: Gemara: perhaps redemption is only against assimilation, and the price should be strict. 9-13: Rav Nachman bar Yitzchak: two verses, risen value goes by the purchase money, fallen value by his years. 13-16: Gemara: perhaps the verses only speak of years left. 16-19: rejected from 'in the years'. 20: Rav Yosef praises the exposition as like Sinai. 20-21: mnemonic. 21-24: Rav Huna bar Chinana asks Rav Sheshet if a slave sold to a non-Jew is redeemed by halves: like an ancestral field, or only to be lenient. 25: Rav Sheshet: whole and not half. 26-33: Abaye, on the assumption that halves count: lenient case (bought 100, paid 50, rose to 200: 100 or 150), objection from the purchase-price rule, answered by high, low, high; strict case (bought 200, paid 100, fell to 100: 50 more, or the 100 is a deposit). 33-36: the same question about a walled city house. 36-43: Rav Sheshet from Rabbi Shimon: field seller strong so weak, consecrator weak so strong, and the house seller too is weak so strong. 44-50: objection from a baraita: verse, kal vachomer from field seller to consecrator, refuted by redeeming at once, and the house seller 'will prove it', who may not borrow or redeem by halves. 50-51: 'not difficult', cut off; the last word is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[2].speaker",
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "chool of Rav Yosef",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "דתני דבי רבי ישמעאל"
+   },
+   "problem": "The teaching about pushing a stone after the fallen is from the school of Rabbi Yishmael, not Rav Yosef. The page summary names the school correctly, so the screen also contradicts itself.",
+   "fix": "school of Rabbi Yishmael"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yishmael",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "אמר רב יוסף דרשינהו רב נחמן"
+   },
+   "problem": "The one who says that Rav Nachman bar Yitzchak expounded these verses like Sinai is Rav Yosef, not Rabbi Yishmael.",
+   "fix": "Rav Yosef"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye (continued from 20a)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "ואימא הכי קאמר היכא דעבד תרי"
+   },
+   "problem": "The proposal 'But say that this is the meaning' is an anonymous challenge by the Gemara to Rav Nachman bar Yitzchak. It is not Abaye and it does not continue a statement from 20a.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "his value rose to three hundred",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "ואשבח וקם על מאתן"
+   },
+   "problem": "The slave's value rose to two hundred. With three hundred the page's sums (one hundred, or one hundred and fifty, still to pay) do not work.",
+   "fix": "his value rose to two hundred"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[8].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "he was bought for three hundred, fell to one hundred, paid fifty, and rose to three hundred",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "שקנהו במאתים והוזל ועמד על מנה"
+   },
+   "problem": "Rashi says he was bought for two hundred and rose back to two hundred.",
+   "fix": "he was bought for two hundred, fell to one hundred, paid fifty, and rose to two hundred"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[9].text",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "for three hundred",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "זבניה במאתן יהיב מאה פלגי דדמי"
+   },
+   "problem": "In the strict case he was bought for two hundred; the hundred he gave is half of that. (The step's text has 'He bought him for three hundred'.)",
+   "fix": "bought for two hundred"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "his value has risen to three hundred",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "ואשבח וקם על מאתן"
+   },
+   "problem": "The value rose to two hundred, not three hundred; the hundred he adds is half of two hundred.",
+   "fix": "his value has risen to two hundred"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "only to be stringent",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "לקולא אמרינן לחומרא לא אמרינן"
+   },
+   "problem": "The second side says the reverse: we say it to be lenient and not to be strict. The label contradicts the step's own text.",
+   "fix": "The other side: only to be lenient"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "הואיל והורע כחו שאם מלאה לו שנה תמימה"
+   },
+   "problem": "Nothing on these lines speaks of a rule about doubts. Rav Sheshet's answer is about the seller's weak and strong power, and it ends leniently for the seller.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "יפה כחו שלוה וגואל וגואל לחצאין"
+   },
+   "problem": "The page does not say that the halacha follows this. The field repeats the takeaway as a ruling, and Rav Sheshet's answer is challenged from a baraita on the next lines with the reply cut off.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "the Mishnah \"if he redeems, redeem\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44
+    ],
+    "quote": "איתיביה אם גאל יגאל מלמד שלוה וגואל"
+   },
+   "problem": "\"If he redeems, redeem\" is a verse (Leviticus 27:19), expounded in a baraita. It is not a Mishnah.",
+   "fix": "the verse \"if he redeems, redeem\""
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "[a way] to be stringent and [a way] to be strict",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "להקל ולהחמיר כדלקמיה"
+   },
+   "problem": "Rashi says 'to be lenient and to be strict'. The English says strict twice and loses the leniency.",
+   "fix": "[a way] to be lenient and [a way] to be strict"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "\"That he borrows\" - if he does not have [the money], he borrows from others and redeems,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "כוליה ברשות דמריה ויהיב ליה מאה"
+   },
+   "problem": "This English belongs to Rashi line 52. Line 29 says that all of him rose in price in his master's possession, and he gives him one hundred.",
+   "fix": "all of him, in the possession of his master, and he gives him one hundred"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "all of him, in the possession of his master, and he gives him one hundred",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52
+    ],
+    "quote": "אם אין לו לוה מאחרים וגואל"
+   },
+   "problem": "This English belongs to Rashi line 29. Line 52 explains 'that he borrows'.",
+   "fix": "\"That he borrows\" - if he does not have [the money], he borrows from others and redeems,"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "which is not so for one who sells an ancestral field,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "וחשיב ליה כפי שניו ונתן לו חמשים"
+   },
+   "problem": "This English belongs to Rashi line 53. Line 34 says that he reckoned for him according to his years and he gave him fifty.",
+   "fix": "and he reckoned for him according to his years, and he gave him fifty,"
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "and he reckoned for him according to his years, and he gave him fifty,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53
+    ],
+    "quote": "מה שאין כן מוכר בשדה אחוזה"
+   },
+   "problem": "This English belongs to Rashi line 34. Line 53 says that this is not so for one who sells an ancestral field.",
+   "fix": "which is not so for one who sells an ancestral field,"
+  },
+  {
+   "id": "F17",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-020b-l44a].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rava bar Ḥinnana <b>raised an objection to</b>",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-020b-l44a",
+    "quote": "אֵיתִיבֵיהּ: ״אִם גָּאֹל יִגְאַל״"
+   },
+   "problem": "The Hebrew names no one here, and the one talking with Rav Sheshet is Rav Huna bar Chinana (lines 21 and 33). No 'Rava bar Chinana' is on the page.",
+   "fix": "Rav Huna bar Ḥinnana raised an objection to"
+  },
+  {
+   "id": "F18",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-020b-l36b].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, gloss contradicts Rashi and the baraita",
+   "quote": "<b>and redeem</b> houses in walled cities <b>and</b> that <b>one can</b> also",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-020b-l36b",
+    "quote": "מְלַמֵּד שֶׁלֹּוֶה וְגוֹאֵל וְגוֹאֵל לַחֲצָאִין"
+   },
+   "problem": "The added gloss makes the verse itself teach about houses in walled cities. Rashi (lines 55 to 56) says it is about one who consecrates an ancestral field; Rav Sheshet only extends the reason to houses on lines 42 to 43, and the same baraita is later quoted against the house.",
+   "fix": "and redeem a consecrated field and that one can also partially redeem it"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 598,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 23
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page",
+  "Bible verses and their numbers were checked from memory only, since no other source may be opened",
+  "What the continuation on 21a answers, beyond the context lines given"
+ ]
+}

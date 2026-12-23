@@ -1,0 +1,298 @@
+{
+ "reviewId": "mc1-51a-c1",
+ "daf": "51a",
+ "pageReading": "Lines 1-3: Abaye's objection to Rabbah, begun on 50b, from one who sets aside too much tithe: produce fit, tithes ruined. 3-5: Rabbah answers that tithe works by halves, even half a grain. 5-8: objection from animal tithe, neither by halves nor in sequence, yet Rava said that if two came out as tenth and were called tenth, the tenth and eleventh are mixed. 8-9: animal tithe works in error, as in the mishnah of ninth, tenth and eleventh, all three sanctified. 9-12: objection from the thanks offering with eighty loaves: Chizkiyah says forty are sanctified, Rabbi Yochanan says not. 12-15: Rabbi Yehoshua ben Levi: all agree where he spelled it out; they dispute only an unspecified case, backup or large offering. 15-16: why did Rava answer like Rabbah and not from betrothal not given to relations; he spoke to Rami bar Chama's words. 17-20: Abaye says such betrothal is valid, Rava says not, from bar Ahina's reading of the verse. 20-22: the Mishnah's 'together' implies that one of two relatives is betrothed, a refutation of Rava. 22-26: Rava replies from the end of the Mishnah: five women, sisters not betrothed, others are; what is the case, if he said all of you it is like you and a donkey. 27: catchword, left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "if three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "יצאו שנים בעשירי"
+   },
+   "problem": "Rava speaks of two animals that came out together as the tenth, not three. The page's own source note and visual say two.",
+   "fix": "if two animals came out as the tenth"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title",
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three animals that came out",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "יצאו שנים בעשירי"
+   },
+   "problem": "Two animals came out as the tenth. Three is the number only in the mishnah about the animals called by wrong numbers.",
+   "fix": "two animals that came out"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "speaks of three different parts",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "פירותיו מתוקנים ומעשרות"
+   },
+   "problem": "The teaching speaks of two parts: the produce, which is put right, and the tithes, which are ruined.",
+   "fix": "speaks of two different parts"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yehoshua",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "ור' יוחנן אמר לא קדשי"
+   },
+   "problem": "The one who disputes Chizkiyah and says forty are not sanctified is Rabbi Yochanan, not Rabbi Yehoshua. The page summary names him correctly.",
+   "fix": "Rabbi Yochanan"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yochanan ben Levi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "אמר ר' יהושע בן לוי הכל מודים"
+   },
+   "problem": "The statement that all agree is by Rabbi Yehoshua ben Levi. The summary and the source note name him correctly.",
+   "fix": "Rabbi Yehoshua ben Levi"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "לא נחלקו אלא בסתם מר סבר לאחריות קא"
+   },
+   "problem": "Nothing on the page mentions the Rambam or a ruling, and the topic says the dispute is not decided here.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that Rava meant",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54
+    ],
+    "quote": "לא תוקמא לקרא בבת אחת"
+   },
+   "problem": "The Gemara says only that he spoke according to the words of Rami bar Chama. The explanation that follows is Rashi's.",
+   "fix": "Rashi explains that Rava meant"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "אמר רבא בר אהינא אסברא לי"
+   },
+   "problem": "Rava is the speaker who says that bar Ahina explained it to me, not the Gemara.",
+   "fix": "Rava, citing bar Ahina"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "אביי אמר הוו קידושין רבא אמר"
+   },
+   "problem": "This presents one side of the dispute between Abaye and Rava as the halacha. The lines do not decide it, as the topic's own resolution says.",
+   "fix": "Leave the field empty."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that he did not specify which one.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "ולא פירש מקודשת"
+   },
+   "problem": "The words 'did not specify' are Rashi's, not the Gemara's. Step 2 and the quiz credit Rashi correctly.",
+   "fix": "Rashi explains that he did not specify which one."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, wrong meaning",
+   "quote": "a peace offering, as [is said] below. This one too is a peace offering,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "איזה הוא והשני שם שלמים עליו כדין"
+   },
+   "problem": "This English belongs to Rashi line 30. Read in sequence it says 'it is not known a peace offering'.",
+   "fix": "which one it is, and the second has the name of a peace offering on it, like the law of"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, wrong meaning",
+   "quote": "which one it is, and the second has the name of a peace offering on it, like the law of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "שלמים כדלקמן האי הוי נמי שלמים"
+   },
+   "problem": "This English belongs to Rashi line 27. The Hebrew here says it is a peace offering, as below, and this one too is a peace offering.",
+   "fix": "a peace offering, as [is said] below. This one too is a peace offering,"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed meaning",
+   "quote": "to obligated the nine",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "מעשר לפטור את התשעה"
+   },
+   "problem": "The Hebrew says to exempt the nine, the opposite of obligate.",
+   "fix": "to exempt the nine"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, dropped negation",
+   "quote": "the tenth did lose",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "ולא הפסיד העשירי"
+   },
+   "problem": "Rashi says the tenth did not lose its name through this. The negation is missing.",
+   "fix": "the tenth did not lose"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 377,
+  "rashiLinesChecked": 60,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Rashi's and the shown English's citations to other tractates were not looked up, because only the packet may be opened.",
+  "The Hebrew letters were not compared with a printed page."
+ ]
+}

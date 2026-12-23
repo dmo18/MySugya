@@ -1,0 +1,275 @@
+{
+ "reviewId": "mc1-17b-c2",
+ "daf": "17b",
+ "pageReading": "L1: the two masters' exclusions (money; mules). L2-10 baraita on the severance gift: in any case, in accordance with the blessing; R. Elazar b. Azarya: only if the house was blessed, the doubled verb is ordinary speech. L10-15 baraita on who serves the son/daughter; Gemara asks the source for the Hebrew slave. L16-25 baraita: you and not an heir; 'six years he shall serve' includes the son; son over brother (designation, ancestral field) vs yibum, which applies only without a son. L25-29 Gemara: two against one; the field too is learned from that refutation. L29-40 R. Pedat/Padda: maidservant compared to the pierced slave; the verse also teaches the severance gift (baraita excludes piercing); two lessons from 'you shall do'. L40-43 pierced slave from 'forever'; sold to a non-Jew, Chizkiyah, 'with his purchaser'. L43-55 Rava: non-Jew inherits father by Torah law; convert inherits non-Jew by rabbinic law (mishnah on idols, baraita on partners); non-Jew/convert do not inherit a convert at all (mishnah on a loan); baraita that the Sages are pleased; answer begun, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "\"and he shall serve him\": him and not a son. \"To grant a severance gift\" - in the verse",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "מרבה אני את האח"
+   },
+   "problem": "The line says 'I include the brother, because he stands in the place of'; the English belongs to another line (Rashi 50).",
+   "fix": "\"I include the brother, because he stands in the place of"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "I include the brother, because he stands in the place of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50
+    ],
+    "quote": "ועבדו לו ולא לבן"
+   },
+   "problem": "The line reads '\"and he shall serve him\": him and not a son. \"To grant\" - in the verse'; the English belongs to Rashi 30.",
+   "fix": "\"and he shall serve him\": him and not a son. \"To grant a severance gift\" - in the verse"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "for the brother, which are written explicitly. \"Just as a pierced slave does not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "ופרכינן עלה אדרבה"
+   },
+   "problem": "The line says 'and we object to it: on the contrary, I include'; the English belongs to Rashi 48.",
+   "fix": "and we object to it: on the contrary, I include"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "and we object to it: on the contrary, I include",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48
+    ],
+    "quote": "באח דכתיב בהדיא"
+   },
+   "problem": "The line says 'for the brother, which is written explicitly. \"Just as a pierced slave does not'; the English belongs to Rashi 42.",
+   "fix": "for the brother, which are written explicitly. \"Just as a pierced slave does not"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling (P7)",
+   "quote": "it is permitted\" - to exchange them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "אסור. להחליפם"
+   },
+   "problem": "Rashi's word is אסור, 'it is forbidden', to exchange them; the English says permitted.",
+   "fix": "it is forbidden\" - to exchange them, because he benefits from things forbidden"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[9].text",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].visualizableElements[1].item",
+    "sugyot[1].quizSeeds[1].question",
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "here there are three, and here there is one",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "תרתי והכא חדא"
+   },
+   "problem": "The Gemara says the son has two cases (תרתי) against the brother's one; the topic says three supports throughout, while the step label says two and only two are listed.",
+   "fix": "here there are two, and here there is one (two supports, not three, in every listed field)"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "compares three verses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     18
+    ],
+    "quote": "ועבדך שש שנים לך ולא ליורש"
+   },
+   "problem": "The baraita works with two verses, \"and he shall serve you six years\" and \"six years he shall serve\"; there is no third.",
+   "fix": "compares two verses / Which of the two verses"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "The baraita raises this possibility and accepts it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "הרי לבן אמור"
+   },
+   "problem": "The baraita rejects 'you and not a son': the other verse already includes the son.",
+   "fix": "The baraita raises this possibility and rejects it"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "the Mishnah about the severance gift",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "מיבעי ליה לכדתניא"
+   },
+   "problem": "The teaching about the severance gift is a baraita (כדתניא), not a Mishnah.",
+   "fix": "the baraita about the severance gift"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (added later practice)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     51,
+     52
+    ],
+    "quote": "לא מדברי תורה ולא מדברי סופרים"
+   },
+   "problem": "Nothing on the amud or in its Rashi says anything about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     45
+    ],
+    "quote": "אמר רבא דבר תורה"
+   },
+   "problem": "The amud states Rava's view; it does not say that the halacha follows it.",
+   "fix": "Leave finalRuling empty, or name it only as Rava's statement."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita, cited by the Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     51,
+     52
+    ],
+    "quote": "וגר את הגר אינו"
+   },
+   "problem": "These words carry on Rava's four-part statement (no תניא introduces them; the baraita cited is only about inheriting versus partnership). The topic's resolution and takeaway call them Rava's.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-017b-l51].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "With regard to the same issue it is taught",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-017b-l51",
+    "quote": "וְגֵר אֶת הַגֵּר"
+   },
+   "problem": "The Hebrew has no 'it is taught' here; these clauses continue Rava's statement, yet the English presents them as a separate taught source.",
+   "fix": "Rava continues:",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 180,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Arakhin 25b and the Sefaria mishnah citations (Demai 6:10, Shevi'it 10:9) against outside texts"
+ ]
+}

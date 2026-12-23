@@ -1,0 +1,279 @@
+{
+ "reviewId": "mc1-15b-d2",
+ "daf": "15b",
+ "pageReading": "L1-5: baraita of Rabbi on 'and if he is not redeemed by these' (Lev 25:54): by these he is redeemed, not released at six; a kal vachomer (one not redeemed by these goes out at six, so this one should) is set aside by 'by these'. L5-10: Gemara: if Rabbi derived sachir-sachir he would not need that argument; Rav Nachman bar Yitzchak: he does derive it, but 'redeem him' means him and not another. L10-14: who disputes Rabbi: R. Yosei HaGelili (by these to freedom, others to servitude) and R. Akiva (reverse), baraita. L14-18: first attempt from 'if not redeemed by these ... goes out in Jubilee'; R. Akiva needs an unwritten 'except'. L18-27: second attempt: the verse lists relatives, himself, others; R. Yosei reads toward what precedes, R. Akiva toward what follows. L27-30: why 'by these'? else both directions and all to freedom; but then the difficulty returns; rather they disagree in reasoning. L30-35: R. Yosei: others would not redeem; R. Akiva: he would sell himself daily. L35-37: R. Chiya bar Abba in R. Yochanan's name: that is R. Yosei and R. Akiva, the Sages say all to freedom. L37-39: the Sages are Rabbi, who uses 'by these' otherwise and reads both directions. L39-42: what does Rabbi do with 'goes out in the Jubilee'? for a baraita, cut off at the foot; L42 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later ruling added)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "לעולם יליף שכיר"
+   },
+   "problem": "Nothing on this amud or its Rashi says anything about the Rambam or any later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "But the Mishnah says \"by these\".",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "באלה הוא נגאל ואין נגאל בשש"
+   },
+   "problem": "\"By these\" is the verse (Leviticus 25:54), introduced by תלמוד לומר; no Mishnah says it.",
+   "fix": "But the verse says \"by these\"."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that the first is one sold to a Jew.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "מי שאינו נגאל באלה"
+   },
+   "problem": "The Gemara never states that the one not redeemed by these is sold to a Jew; that identification is Rashi's (entries 2-3).",
+   "fix": "Rashi explains that the first is one sold to a Jew."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "goes out at seven years",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "כוכבים יוצא לשש"
+   },
+   "problem": "Rashi says one sold to a non-Jew goes out at six years, not seven.",
+   "fix": "goes out at six years."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[12].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Akiva, in a baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "אלא בסברא קמיפלגי"
+   },
+   "problem": "\"Rather, they disagree in reasoning\" is the anonymous Gemara about both tannaim, not Rabbi Akiva and not a baraita.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name",
+   "quote": "Rabbi Yosei HaGelili and Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "הגלילי ור\"ע"
+   },
+   "problem": "Rabbi Yochanan names Rabbi Yosei HaGelili and Rabbi Akiva, not Rabbi Yehuda.",
+   "fix": "Rabbi Yosei HaGelili and Rabbi Akiva"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name, P8",
+   "quote": "Rabbi Akiva HaNasi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "מאן חכמים רבי היא"
+   },
+   "problem": "The Sages are identified as Rabbi (Yehuda HaNasi); there is no \"Rabbi Akiva HaNasi\".",
+   "fix": "Rabbi Yehuda HaNasi"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line not stated by the lines",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "חכ\"א הכל לשחרור"
+   },
+   "problem": "The page reports the Sages' view and identifies them, but states no halachic ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "\"I would say\" etc. - but now that \"by these\" is written,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "לא כתיב ביה גאולת קרובים"
+   },
+   "problem": "This English belongs to another line (entry 33); this line says redemption by relatives is not written about one sold to a Jew.",
+   "fix": "to a Jew: redemption by relatives is not written about him, for we derive (above, daf 14b)"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "to a Jew: redemption by relatives is not written about him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "אבל השתא דכתיב באלה"
+   },
+   "problem": "This English belongs to entry 3; this line reads \"I would say etc. - but now that 'by these' is written\".",
+   "fix": "\"I would say\" etc. - but now that \"by these\" is written,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "so that the servitude of \"and he goes out in the Jubilee year\" is about others,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "כשכיר שנה בשנה"
+   },
+   "problem": "This English belongs to entry 48; this line is the verse \"as one hired year by year he shall be with him\" and the next heading.",
+   "fix": "\"As one hired year by year he shall be with him\" [Leviticus 25:53]. \"Who disagrees"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "\"As one hired year by year he shall be with him\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48
+    ],
+    "quote": "דשעבוד דויצא בשנת היובל"
+   },
+   "problem": "This English belongs to entry 7; this line says the servitude of \"and he goes out in the Jubilee year\" is about others.",
+   "fix": "so that the servitude of \"and he goes out in the Jubilee year\" is about others,"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "you are not forbidden to come at [the non-Jew] with trickery",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54
+    ],
+    "quote": "ואי אתה רשאי"
+   },
+   "problem": "The Hebrew says you are not permitted to use trickery against him; the English reverses it.",
+   "fix": "and you are not permitted to come at [the non-Jew] with trickery."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 497,
+  "rashiLinesChecked": 55,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Sefaria English gloss 'close of Yom Kippur of the Jubilee Year' (segment l14): cannot be tested from the page",
+  "Citations of daf 14b and verse numbers were checked from knowledge of the verses only, not by opening any other file",
+  "Hebrew letters against a printed Vilna"
+ ]
+}

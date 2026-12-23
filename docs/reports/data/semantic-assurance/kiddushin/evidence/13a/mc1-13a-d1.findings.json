@@ -1,0 +1,323 @@
+{
+ "reviewId": "mc1-13a-d1",
+ "daf": "13a",
+ "pageReading": "Lines 1-4: end of Rava's proof from 12b: \"did not want\" cannot mean she said no, so it means silence, and silence after the money is given is nothing. 5-10: in Pum Nahara, in the name of Rav Huna son of Rav Yehoshua: the deposit case differs, since she fears liability if she throws it; money given as betrothal she should throw away. 10-12: Rav Achai: do all women know the law? She may fear liability here too. 12-15: Rav Acha bar Rav asks Ravina: we did not hear it, you who heard it be concerned (Rashi: require a divorce). 15-20: the snatched belt; Rav Nachman: she can say I took my own. 20-22: Rava objects from the teaching on robbed goods or a snatched sela, betrothed; answer: there he had arranged the match. 23-37: source: the baraita on the sela he owes her; \"did not want\" must be silence, and she is not betrothed; the two teachings are reconciled as arranged and not arranged. 37-41: after Rabbi Asi's death Rabbi Yaakov reports Rabbi Asi in the name of Rabbi Mani: land, like a woman, is not acquired for less than a peruta; the Sages object from a baraita; he answers that it speaks of exchange, with a vessel. 41-44: Rav Yehuda in the name of Shmuel: one who does not know the nature of divorces and betrothals should not deal with them; Rabbi Asi in the name of Rabbi Yochanan: they are harder on the world than the flood generation, from Hosea 4:2. 44-47: Rav Yosef's translation, and Hosea 4:3, where even the fish are taken, unlike the flood. 47-48: perhaps only for all the sins together? No, \"because of swearing the land mourns\". 48: perhaps swearing is separate and the others separate? Left open; 49 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "become exempt to guard it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "נתחייבה בשמירתה"
+   },
+   "problem": "Rashi says she did not become OBLIGATED to guard it; the English says the opposite.",
+   "fix": "\"become obligated to guard it; and since she did not throw them away,\""
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 English of another line",
+   "quote": "rulings on forbidden relations and are not expert, more",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "לא הוא אמר לנו ולא אחר משמו"
+   },
+   "problem": "The line says that neither he nor anyone else in his name told us; the English is that of Rashi line 42.",
+   "fix": "hear\" - he did not tell us, nor did anyone else in his name."
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 English of another line",
+   "quote": "he did not tell us, nor did anyone else in his name.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "הוראה בעריות ואינם בקיאין יותר"
+   },
+   "problem": "The line speaks of judges ruling on forbidden relations without being expert; the English is that of Rashi line 16.",
+   "fix": "rulings on forbidden relations and are not expert, more"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 English of another line",
+   "quote": "as it is taught in the one above:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "חושו לה. ואצרכוה גיטא"
+   },
+   "problem": "The line says to be concerned and require a bill of divorce, then opens the comment on the belts; the English is that of Rashi line 26.",
+   "fix": "\"Be concerned about it\" - and require a bill of divorce for her. \"Belts\" -"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 English of another line",
+   "quote": "and require a bill of divorce for her. \"Belts\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "כי התם. כדתנא בההיא דלעיל"
+   },
+   "problem": "The line explains \"as there\" as the baraita above; nothing in it speaks of a bill of divorce or belts. The English is that of Rashi line 17.",
+   "fix": "\"As there\" - as it is taught in the one above:"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "she thinks she will be exempt if she throws it and it breaks",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "אי שדינא להו ומיתברי מחייבנא בהו"
+   },
+   "problem": "She keeps the deposit because she thinks she will be LIABLE if it breaks. The answer says exempt, which reverses the reason.",
+   "fix": "she thinks she will be liable if she throws it and it breaks"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1/S2 wrong layer credited",
+   "quote": "The proof from the Mishnah",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-013a-l05",
+    "quote": "הָתָם בְּתוֹרַת\nפִּקָּדוֹן יַהֲבִינְהוּ"
+   },
+   "problem": "The proof under challenge is from the baraita about the sela given as a deposit (12b, דתניא), as the topic's own background item says. It is not a Mishnah.",
+   "fix": "The proof from the baraita"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[9].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "אלא רצתה דאמרה אין לא רצתה דאישתיקה"
+   },
+   "problem": "This is the Gemara's continued reading of the baraita brought to support the distinction that answers Rava. Rava is the objector here (line 20) and is not named on these lines; the steps before and after are labelled Gemara.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "הא דשדיך הא דלא שדיך"
+   },
+   "problem": "Two teachings are set against each other (snatched sela; owed sela) and silence is read in two ways (arranged; not arranged). The text says three teachings and three ways, while itself listing only \"one\" and \"the other\".",
+   "fix": "\"The two teachings then seem to conflict\"; \"The Gemara compares two teachings\"; \"The same silence is read in two ways\""
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, sages exchanged",
+   "quote": "a statement of Shmuel in the name of Rav Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42
+    ],
+    "quote": "דאמר רב יהודה אמר שמואל"
+   },
+   "problem": "Rav Yehuda reports in the name of Shmuel; the English reverses them. The same exchange stands in the step speaker and the takeaway (next finding), and contradicts the summary.",
+   "fix": "a statement of Rav Yehuda in the name of Shmuel"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, sages exchanged",
+   "quote": "Rav Yehuda, reported by Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42
+    ],
+    "quote": "דאמר רב יהודה אמר שמואל"
+   },
+   "problem": "The speaker is Shmuel and the reporter is Rav Yehuda.",
+   "fix": "Shmuel, reported by Rav Yehuda"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, sages exchanged",
+   "quote": "Rav Yehuda says that anyone who does not know",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42
+    ],
+    "quote": "דאמר רב יהודה אמר שמואל"
+   },
+   "problem": "The statement is Shmuel's, reported by Rav Yehuda. The topic's own finalRuling and the page summary name Shmuel.",
+   "fix": "Shmuel says that anyone who does not know"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47
+    ],
+    "quote": "ואילו הכא אפילו דגים שבים"
+   },
+   "problem": "Nothing in the Gemara or Rashi on this page mentions the Rambam or a later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page, P3",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "כל שאינו יודע בטיב גיטין וקדושין לא יהא לו עסק עמהן"
+   },
+   "problem": "The page states Shmuel's saying but nowhere says that the halacha follows it, and the discussion reaches no conclusion on this amud.",
+   "fix": "Delete these words."
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 (must be empty when the resolution says the discussion is cut off)",
+   "quote": "Rabbi Yochanan says that such people are harder on the world than the generation of the flood.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48
+    ],
+    "quote": "ואימא אלה לחוד והנך לחודיהון"
+   },
+   "problem": "The topic's resolution says its last question is not answered on this amud, so by P3 the bottom line must be empty. Rabbi Yochanan's comparison is also not a ruling, and its proof is what remains under question.",
+   "fix": "Leave finalRuling empty.",
+   "doubt": true
+  },
+  {
+   "id": "F16",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-013a-l47].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "it may be inferred that each these acts on its own",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-013a-l47",
+    "quote": "כִּי מִפְּנֵי אָלָה אָבְלָה הָאָרֶץ"
+   },
+   "problem": "A word is missing in the shown English gloss.",
+   "fix": "it may be inferred that each of these acts on its own"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 384,
+  "rashiLinesChecked": 54,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "The printed page itself and the Hebrew letters against another edition: only the packet was used.",
+  "The continuation of the last question, which stands on 13b."
+ ]
+}

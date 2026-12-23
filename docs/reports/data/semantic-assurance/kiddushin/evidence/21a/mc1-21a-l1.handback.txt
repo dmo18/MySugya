@@ -1,0 +1,16 @@
+Claim ledger for Kiddushin 21a, written to /home/user/w/rv/mc1-21a-l1/mc1-21a-l1.ledger.json.
+Entries filled: 306 of 306 (three topics, with the page summary and glossary under the first).
+Claims quoted: 464, each with Hebrew copied from the cited Gemara line, Rashi entry or, for the one background item, 20b lines 38 to 50.
+Defects recorded: none. All 48 stale-content sweep rows are found: false, each with its own note.
+Checker result: ledger-check PASS.
+
+Choices for the lead to check:
+- The template's continuity block for s01 was empty and the checker requires one for the background item, so I declared that s01 continues from 20b, lines 38 to 50, with a justification.
+- dafEndState is COMPLETE for s01 and s02, which close within the amud, and MID_ARGUMENT for s03, where an objection has just been raised and only the catchword follows.
+
+Seen and not recorded as defects, because the Hebrew does not contradict them:
+- The summary says that both baraitot are answered as speaking of houses in unwalled towns. For Abaye's baraita the Gemara also names an ancestral field (lines 47 to 48). The summary leaves that out, but the s02 overview and step 14 give it.
+- The s03 hint calls "him" "one small word". In the Hebrew it is the ending of the single word yig'alenu, not a separate word.
+I saw no problem to report in the shown Sefaria English or the Hebrew layout, but I read them only for context and did not audit them. The same is true of the Rashi helper English and its placement, which have no ledger entries.
+
+mc1-21a-l1: S1 0, S2 0, S3 0

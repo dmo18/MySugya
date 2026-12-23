@@ -1,0 +1,258 @@
+{
+ "reviewId": "mc1-13b-d2",
+ "daf": "13b",
+ "pageReading": "Lines 1: conclusion of the 13a point that the verse reads 'they burst out' without 'and'. Lines 1-8: the sages sat again and discussed the mishna of a woman who brought her sin offering and died, heirs bring her burnt offering; Rav Yehuda in Shmuel's name: only if set aside in her lifetime (the lien is not Torah law); Rabbi Asi in Rabbi Yochanan's name: even if not (the lien is Torah law). 8-18: they already disagreed: Rav and Shmuel (oral loan not collected from heirs or purchasers) against Rabbi Yochanan and Reish Lakish (collected from both); both cases needed. 18-22: Rav Pappa: collected from heirs (lien is Torah law), not from purchasers (no publicity). 22-25: Mishnah, a woman acquires herself by get or husband's death; get has a verse; death: logic. 25-28: challenged from forbidden relatives; infer from yevama. 28-31: challenged; infer from widow to High Priest. 32-39: perhaps a positive command for others; what would it do; it lowers from death penalty to positive command, like disqualified consecrated animals. 39-42: verse of war; Rav Sheisha son of Rav Idi: 'another' may be the yavam. 42-47: Rav Ashi: a yavam is not called another, and death is compared to divorce. 47-48: Mishnah, a yevama is acquired by intercourse; from where; the verse says. 49: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].argumentFlow[2].speaker",
+    "sugyot[0].argumentFlow[3].label",
+    "sugyot[0].argumentFlow[6].text",
+    "sugyot[0].argumentFlow[7].text",
+    "sugyot[0].argumentFlow[8].text",
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].quizSeeds[0].question",
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "אמר רב יהודה אמר שמואל"
+   },
+   "problem": "The view is Shmuel's, reported by Rav Yehuda, but the topic gives it to Rav Yehuda (and step 3 and the overview reverse the chain: 'Shmuel in the name of Rav Yehuda'). Step 7 also says 'Rav and Rav Yehuda' where line 9 has דרב ושמואל.",
+   "fix": "Rav Yehuda says in the name of Shmuel; the view and the dispute with Rabbi Yochanan are Shmuel's, and line 9 is Rav and Shmuel."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "one of the three cases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     16
+    ],
+    "quote": "צריכא דאי איתמר בהא"
+   },
+   "problem": "There are only two cases, the oral loan and the burnt offering; the Gemara's need-for-both argument compares two.",
+   "fix": "would not have been enough to hear the dispute in only one of the two cases."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "אף מיתה שריא וגומרת"
+   },
+   "problem": "The page says nothing about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi given as Gemara)",
+   "quote": "The Gemara states: when he is no longer in the world she is released from him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "כשאינו בעולם נפטרה הימנו"
+   },
+   "problem": "These words are Rashi's, not the Gemara's.",
+   "fix": "Rashi explains: when he is no longer in the world she is released from him, for it was to him that she was bound."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / layer",
+   "quote": "Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "אלא מדאמר רחמנא"
+   },
+   "problem": "The inference from the High Priest is the Gemara's proposal, not a Mishnah.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[10].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "they are permitted for shearing and work",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38
+    ],
+    "quote": "ואסירי בגיזה ועבודה"
+   },
+   "problem": "Before redemption they are forbidden for shearing and work.",
+   "fix": "they are forbidden for shearing and work."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48
+    ],
+    "quote": "בביאה מנלן אמר קרא"
+   },
+   "problem": "The topic is a question whose proof is cut off; its lines state no halachic conclusion, and the field says the halacha follows one.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "that it should stand before her, when the prohibition",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "מלוה על פה לא משתעבדי"
+   },
+   "problem": "The English belongs to Rashi line 42; this line says the property is bound, an oral loan is not.",
+   "fix": "it is bound; for an oral loan it is not bound."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "it is bound; for an oral loan it is not bound.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "שיהא הוא עומד בפניה ואיסור לאו"
+   },
+   "problem": "The English belongs to Rashi line 13.",
+   "fix": "that it should stand before her, when the prohibition"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "who through the husband's betrothal became forbidden to his relatives",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "אמרוהו התם: הא פליגי"
+   },
+   "problem": "The English belongs to Rashi line 35.",
+   "fix": "his teachings that they said it there. \"But they disagreed"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "his teachings that they said it there.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "קדושי הבעל נאסרו לקרוביו"
+   },
+   "problem": "The English belongs to Rashi line 15.",
+   "fix": "who through the husband's betrothal became forbidden to his relatives,"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "And they are permitted for shearing",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52
+    ],
+    "quote": "ואסירי בגיזה"
+   },
+   "problem": "אסירי means forbidden, not permitted.",
+   "fix": "\"And they are forbidden for shearing\""
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 175,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Cited chapter and verse numbers were checked from memory, not against a text of Tanakh.",
+  "Layout and line breaks against a scan of the printed page."
+ ]
+}

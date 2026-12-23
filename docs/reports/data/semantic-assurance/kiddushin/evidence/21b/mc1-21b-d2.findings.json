@@ -1,0 +1,300 @@
+{
+ "reviewId": "mc1-21b-d2",
+ "daf": "21b",
+ "pageReading": "L1: the Gemara answers that 'that' verse (cited at the foot of 21a) makes redemption an obligation, even for Rabbi Yehoshua. L1-8: ta shema baraita on the three 'yigalenu'; proposed reading (walled-city houses and Hebrew slave sold to a Jew) rejected for open-area houses and ancestral field; objection that these are explicit; Rav Nachman bar Yitzchak: nearest relative first. L8-12: mishna clauses on the pierced slave with verse sources. L12-32: baraita on tools (R. Yosei b. R. Yehuda: anything taken in hand; Rabbi: metal; the large awl); R. Elazar: Yudan Beribbi (earlobe only) vs Sages (priest not pierced, so upper ear); basis of the tool dispute (klal-ufrat vs ribui-miut, sam excluded); large awl from Rava on 'the thigh'. L32-41: Sages repeated; why not blemish him (Rabba bar Rav Sheila); dilemma on Canaanite maidservant for a priest slave; Rav permits, Shmuel forbids; Rav Nachman to Rav Anan proof, unanswered. L41-51: priest and captive woman, Rav vs Shmuel, two versions (second or first intercourse). L51-53: baraita on the verse, cut off at 'meat of' with catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name (P8)",
+   "quote": "even according to Rav Nachman bar Yitzchak",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "לרבי יהושע"
+   },
+   "problem": "The Hebrew says 'even according to Rabbi Yehoshua', and Rashi says it is Rabbi Yehoshua who calls redeeming an ancestral field optional. The write-up names Rav Nachman bar Yitzchak for both.",
+   "fix": "even according to Rabbi Yehoshua. Rashi explains that Rabbi Yehoshua calls redeeming an ancestral field optional, but here agrees that it is an obligation."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].speaker",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehoshua explains what the baraita adds",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     7
+    ],
+    "quote": "אמר רב נחמן בר יצחק לקרוב"
+   },
+   "problem": "The answer that the nearest relative comes first is Rav Nachman bar Yitzchak's, not Rabbi Yehoshua's (speaker of step 6, the display text, the resolution and the quiz question).",
+   "fix": "Rav Nachman bar Yitzchak (in all four places)."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "the Gemara say the Mishnah means",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "ת\"ש מה ת\"ל יגאלנו"
+   },
+   "problem": "The text being interpreted is a baraita introduced by 'ta shema', not the Mishnah.",
+   "fix": "Which redemptions does the Gemara say the baraita means, after it rejects its first suggestion?"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     15
+    ],
+    "quote": "דברי ר' יוסי בר' יהודה"
+   },
+   "problem": "The view that anything taken in the hand may be used is the baraita's statement of Rabbi Yosei son of Rabbi Yehuda, not the Gemara's.",
+   "fix": "Rabbi Yosei son of Rabbi Yehuda"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     23
+    ],
+    "quote": "במאי קמיפלגי דרבי דריש"
+   },
+   "problem": "The page explains both sides of the dispute and states no ruling; the field also presents two opposite readings together as 'the halacha'.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction",
+   "quote": "He rejects that a priest is not pierced",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "אין עבד עברי כהן נרצע מפני שנעשה בעל מום"
+   },
+   "problem": "Rav Nachman does not reject that a priest is not pierced; he accepts the Sages' teaching and argues from their choice of reason.",
+   "fix": "He accepts that a priest is not pierced, and asks why the reason given is the blemish."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.coreMove",
+    "sugyot[4].learning.learningBlocker",
+    "sugyot[4].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "gives three versions of which one Rav and Shmuel dispute",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "א\"ד בביאה שניה"
+   },
+   "problem": "There are only two versions (the first, and 'some say'). The write-up counts three and speaks of a 'Version three'; the resolution on the same topic says 'both versions'.",
+   "fix": "two versions / the two versions / Version two: it is about the first."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "בביאה שניה כ\"ע לא פליגי דאסירא"
+   },
+   "problem": "Nothing on the page or in Rashi mentions the Rambam or any ruling; the Gemara leaves the versions undecided.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "this implies that because his inclination provokes him over her",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7,
+     7
+    ],
+    "quote": "לקמיה מפרש מאי גמרא"
+   },
+   "problem": "This line says 'further on it explains how it is learned. Yudan Beribbi -'. The English shown is that of the comment on 'beautiful' (entry 67).",
+   "fix": "further on [the Gemara] explains how this is learned. \"Yudan Beribbi\" -"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[67].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "further on [the Gemara] explains how this is learned.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     67,
+     67
+    ],
+    "quote": "משמע מתוך שמתגרה בה יצרו"
+   },
+   "problem": "This line is Rashi's comment on 'beautiful' (inclination, dying animals). The English shown is that of entry 7.",
+   "fix": "\"Beautiful\" - this implies that because his inclination provokes him over her, on account of her beauty, [the Torah] permitted her to him, and reluctantly; but it is better that Israel eat the meat of dying animals that were slaughtered, the meat of an animal in danger of death"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "that [the Torah] permitted a Canaanite maidservant to a Jew.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37,
+     37
+    ],
+    "quote": "ממעט קצת ממשמעו"
+   },
+   "problem": "This line explains 'restricted' (it takes away a little from its sense). The English shown belongs to entry 47.",
+   "fix": "\"restricts\" is that it takes away a little from its sense. \"It excluded"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "takes away a little from its sense",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47,
+     47
+    ],
+    "quote": "שהתיר שפחה כנענית לישראל"
+   },
+   "problem": "This line says 'that [the Torah] permitted a Canaanite maidservant to a Jew'. The English shown belongs to entry 37.",
+   "fix": "that [the Torah] permitted a Canaanite maidservant to a Jew."
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[66].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed (permitted/forbidden)",
+   "quote": "she was forbidden to him by his having set his eyes on her",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     66,
+     66
+    ],
+    "quote": "הותרה לו במה שנתן עיניו בה"
+   },
+   "problem": "Hutra means she was permitted, not forbidden.",
+   "fix": "she was permitted to him by his having set his eyes on her."
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-021b-l01b].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 added gloss",
+   "quote": "This is the context of Rav Naḥman bar Yitzḥak’s statement.",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-021b-l01b",
+    "quote": "לְקָרוֹב\nקָרוֹב קוֹדֵם"
+   },
+   "problem": "The Hebrew has no such sentence, and the previous amud (21a, lines 49-50) says Rav Nachman bar Yitzchak's statement was made on a different dilemma, which this gloss could seem to contradict.",
+   "fix": "Delete the sentence.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 862,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 22
+ },
+ "notChecked": [
+  "Old French glosses checked only for transliteration against Rashi's letters, not against a lexicon",
+  "Outside references (Bekhorot 37a, Chullin 90b, Kiddushin 15a page numbers) checked only against what Rashi prints"
+ ]
+}

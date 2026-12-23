@@ -1,0 +1,483 @@
+{
+ "reviewId": "mc1-17a-d1",
+ "daf": "17a",
+ "pageReading": "Lines 1-5: the baraita from 16b continues: might even a sick slave have to complete? 'And in the seventh he shall go out'. Rav Sheshet: the runaway who gets no gift is one who fled and was met by the Jubilee; one might have said that he counts as sent 'from you', and it teaches that he does not. Lines 5-9: is he exempt even if sick all six? A baraita says sick three and worked three, exempt; sick all six, obligated. Rav Sheshet: the exemption is for one who does needlework (Rashi: light work, so he did work). Lines 9-14: that baraita seems to contradict itself about four years; it means that four is like all six and he must complete. Lines 14-18: baraita on the sum: R. Meir five sela of each kind, fifteen; R. Yehuda thirty as of a slave; R. Shimon fifty as in valuations. Lines 18-22: the number teaches that the total is fixed, not the split. Lines 23-29: R. Meir learns 'empty' from the firstborn; not five in all, because 'empty' is written first; not from the olat re'iyah, because of 'has blessed you'. Lines 29-36: R. Yehuda learns 'giving' from the slave, not from valuations, for two reasons: grasp the smaller, and a slave from a slave. Lines 36-44: R. Shimon first by 'giving' from valuations; not the lowest, because of 'has blessed you'; why not from the slave, for the same two reasons; he learns 'michah' 'michah'. Lines 44-50: why the three kinds for R. Yehuda and R. Shimon? A baraita: everything is included, but only what is in blessing; R. Shimon excludes money, R. Eliezer ben Yaakov mules, and each one's reason. Lines 50-52: flock and threshing floor are both needed; why winepress? Left open. Line 53: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita (continued from 16b)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "אמר רב ששת"
+   },
+   "problem": "The needlework answer is Rav Sheshet's own, introduced with 'Rav Sheshet said'. It is not the baraita begun on 16b.",
+   "fix": "Rav Sheshet"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Rashi given as Gemara)",
+   "quote": "The Gemara states: he does this light work while he is sick, so he did work for the master.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "בחליו שהוא מעשה קל"
+   },
+   "problem": "The Gemara says only 'in one who does needlework'. That it is light work done while sick, and that he did work for the master, is Rashi.",
+   "fix": "Rashi explains: he does this light work while he is sick, so he did work for the master."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling (reversed word)",
+   "quote": "he is exempt to complete the time",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "וחייב להשלים"
+   },
+   "problem": "The Gemara says that one who was sick for four years is obligated to complete. The answer says exempt and contradicts its own 'Yes'.",
+   "fix": "he is obligated to complete the time"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Shimon says thirty, like the thirty of a slave. Rabbi Yehuda says fifty, like the fifty in valuations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "ר' יהודה אומר שלשים"
+   },
+   "problem": "The two names are swapped. Rabbi Yehuda says thirty and Rabbi Shimon says fifty.",
+   "fix": "Rabbi Yehuda says thirty, like the thirty of a slave. Rabbi Shimon says fifty, like the fifty in valuations."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Shimon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "ר' יהודה אומר שלשים"
+   },
+   "problem": "The opinion of thirty is Rabbi Yehuda's, as the step's own source note says.",
+   "fix": "Rabbi Yehuda"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "ר\"ש אומר חמשים"
+   },
+   "problem": "The opinion of fifty is Rabbi Shimon's, as the step's own source note says.",
+   "fix": "Rabbi Shimon"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (invented general rule)",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "השתא דכתיב ריקם ברישא"
+   },
+   "problem": "The page only applies \"empty\" to each of the three kinds. It states no rule about doubts and does not call this the source of one.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "It gives three answers",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "תפשתה מועט תפשתה ועוד עבד מעבד"
+   },
+   "problem": "The Gemara gives two reasons, \"one\" (grasping much) and \"and furthermore\" (a slave from a slave). The text itself lists only two.",
+   "fix": "It gives two answers"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "for the same three reasons",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "תפשתה מועט תפשתה ועוד עבד מעבד"
+   },
+   "problem": "The Gemara gives two reasons, \"one\" (grasping much) and \"and furthermore\" (a slave from a slave). The text itself lists only two.",
+   "fix": "for the same two reasons"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three reasons for choosing the slave",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "תפשתה מועט תפשתה ועוד עבד מעבד"
+   },
+   "problem": "The Gemara gives two reasons, \"one\" (grasping much) and \"and furthermore\" (a slave from a slave). The text itself lists only two.",
+   "fix": "The two reasons for choosing the slave"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the Gemara gives three reasons to learn from the slave",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "תפשתה מועט תפשתה ועוד עבד מעבד"
+   },
+   "problem": "The Gemara gives two reasons, \"one\" (grasping much) and \"and furthermore\" (a slave from a slave). The text itself lists only two.",
+   "fix": "the Gemara gives two reasons to learn from the slave"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Which three reasons does the Gemara give",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "תפשתה מועט תפשתה ועוד עבד מעבד"
+   },
+   "problem": "The Gemara gives two reasons, \"one\" (grasping much) and \"and furthermore\" (a slave from a slave). The text itself lists only two.",
+   "fix": "Which two reasons does the Gemara give"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "If three passages both share the word",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     33
+    ],
+    "quote": "ונילף נתינה נתינה מערכין"
+   },
+   "problem": "Two passages are weighed for \"giving\": the slave and valuations. \"Three ... both\" is also self-contradictory.",
+   "fix": "If two passages both share the word"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "could be linked to three passages",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     33
+    ],
+    "quote": "ונילף נתינה נתינה מערכין"
+   },
+   "problem": "\"Giving\" could be linked to two passages, the slave and valuations. The page names no third.",
+   "fix": "could be linked to two passages"
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "A gezerah shavah links three passages",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "יליף נתינה נתינה מעבד"
+   },
+   "problem": "A gezerah shavah links two passages, as every one on this page does. The end of the sentence (\"one ... the other\") and the glossary also say two.",
+   "fix": "A gezerah shavah links two passages"
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "דברי ר' שמעון רבי אליעזר בן יעקב אומר"
+   },
+   "problem": "No line rules that the halacha follows this. It is the write-up's own derivation, taken from a baraita with an open dispute, and the topic's resolution says the dispute and the winepress question stay open. The whole field should go.",
+   "fix": "Leave the field empty."
+  },
+  {
+   "id": "F17",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "exempt to complete, for he did work for him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "חייב להשלים דהא עבד ליה מלאכה"
+   },
+   "problem": "The Hebrew says \"obligated\". With line 3 (\"he is not\") the English now says that he is not exempt, the reverse of Rashi.",
+   "fix": "obligated to complete, for he did work for him"
+  },
+  {
+   "id": "F18",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line, P7",
+   "quote": "flock, threshing floor and winepress are written\" - to say: apply",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "כשלשים של עבד. נזק שור מועד"
+   },
+   "problem": "This is the English of line 49. Line 11 explains the thirty of a slave as the damages for a forewarned ox.",
+   "fix": "\"Like the thirty of a slave\" - the damages for a forewarned ox [one known to be dangerous]"
+  },
+  {
+   "id": "F19",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line, P7",
+   "quote": "firstborn of your sons you shall redeem, and they shall not appear before Me empty",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "שבערכין: מנינא אתא לאשמועינן"
+   },
+   "problem": "This is the English of line 23. Line 14 ends the comment on valuations and opens the one on the number.",
+   "fix": "among the valuations. \"Does he come to teach us a number?\" -"
+  },
+  {
+   "id": "F20",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line, P7",
+   "quote": "among the valuations. \"Does he come to teach us a number?\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "בכור בניך תפדה ולא יראו פני ריקם"
+   },
+   "problem": "This is the English of line 14. Line 23 is the verse about redeeming the firstborn.",
+   "fix": "firstborn of your sons you shall redeem, and they shall not appear before Me empty\"."
+  },
+  {
+   "id": "F21",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line, P7",
+   "quote": "\"Like the thirty of a slave\" - the damages for a forewarned ox [one known to be dangerous]",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49
+    ],
+    "quote": "דכתיב צאן גורן ויקב. למימר שדי"
+   },
+   "problem": "This is the English of line 11. Line 49 explains why flock, threshing floor and winepress are written for Rabbi Meir.",
+   "fix": "flock, threshing floor and winepress are written\" - to say: apply"
+  },
+  {
+   "id": "F22",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 bracketed connecting word",
+   "quote": "[but] it is taught above",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "שהוא מעשה קל קתני לעיל"
+   },
+   "problem": "Rashi draws no contrast: it is in this case of light work that the source above teaches that he need not complete. \"[but]\" points the wrong way.",
+   "fix": "for that is light work; [in this case] it is taught above",
+   "doubt": true
+  },
+  {
+   "id": "F23",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-017a-l28].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 added gloss against Rashi",
+   "quote": "The burnt-offering of appearance has no fixed value.",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-017a-l28",
+    "quote": "מֵעוֹלַת רְאִיָּה"
+   },
+   "problem": "The added gloss gives the objection as having no fixed sum. Rashi 28 says the point is that this offering is only two silver coins (דליתיה אלא שתי כסף), a definite small sum.",
+   "fix": "The burnt-offering of appearance is only two silver coins.",
+   "doubt": true
+  },
+  {
+   "id": "F24",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-017a-l40].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 bold words the Hebrew does not have",
+   "quote": "if you grasped a bit, you grasped</b> something. <b>And furthermore, one should derive</b> the <i>halakha</i> <b>of a slave from</b>",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-017a-l40",
+    "quote": "חֲדָא, דְּתָפַשְׂתָּה מְרוּבֶּה לֹא תָּפַשְׂתָּה, וְעוֹד"
+   },
+   "problem": "In this second citation the Hebrew has only the first half of the saying. The second half stands in bold as if it were translated here. The sense is not changed.",
+   "fix": "Set \"if you grasped a bit, you grasped\" in plain type."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 700,
+  "rashiLinesChecked": 54,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "Hebrew letters against a scan of the printed page: no scan in the packet.",
+  "Verse numbers in the shown English were checked from memory, since no Bible text is in the packet."
+ ]
+}

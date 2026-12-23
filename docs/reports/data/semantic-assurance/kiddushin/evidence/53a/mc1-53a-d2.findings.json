@@ -1,0 +1,270 @@
+{
+ "reviewId": "mc1-53a-d2",
+ "daf": "53a",
+ "pageReading": "Lines 1-3 (continuing R. Yochanan from 52b): they were counted and concluded that betrothal with one's portion of most holy or lesser offerings does not take effect; Rav: still a dispute; Abaye: R. Yochanan is reasonable. Lines 4-27: baraita (Sifra): no exchanging shares, meal vs animal, meal vs bird, bird vs animal, meal vs meal, griddle and deep pan, then lesser holiness; a blemished man shares, a minor does not. Lines 27-28: unattributed Sifra is R. Yehuda, who here says no law of sharing. Lines 28-31: Rava: a baraita like Rav (modest withdraw, gluttons share); share means snatch, from the later clause. Lines 31-32: verses from Rabbah bar Rav Sheila and Rabbah. Lines 33-36: second tithe, R. Meir and R. Yehuda; source from Rav Acha son of Rava. Lines 36-41: objections from terumat maaser, challah, sheviit, terumah, each answered. Line 42: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "סתם ספרא מני ר' יהודה"
+   },
+   "problem": "The page never mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "rejects what was just ruled out",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "אבל יחלקו מנחות כנגד עופות"
+   },
+   "problem": "Each 'one might have thought' keeps what was just ruled out and proposes that the rule stops there; it does not reject it.",
+   "fix": "Each \"one might have thought\" accepts what was just ruled out and suggests that the rule might stop there."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Is there no Mishnah like Rav?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "וכרב מי לא תניא"
+   },
+   "problem": "The Gemara asks for and brings a baraita (tanya), not a Mishnah.",
+   "fix": "Is there no baraita like Rav?"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbah bar Rav Sheila",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "מאי חולקים חוטפים כדקתני"
+   },
+   "problem": "The explanation that 'share' means 'snatch' is the Gemara's (or Rava's continuation); Rabbah bar Rav Sheila speaks only from line 31.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "דברי ר' מאיר"
+   },
+   "problem": "The first opinion on second tithe is Rabbi Meir's, not Rava's.",
+   "fix": "Rabbi Meir"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8",
+   "quote": "son of Rabbi Meir",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "אמר רב אחא בריה דרבא"
+   },
+   "problem": "The speaker is Rav Acha son of Rava.",
+   "fix": "Rav Acha son of Rava"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "\"to the Lord\" is missing in three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38
+    ],
+    "quote": "דלא כתיב ביה קדש"
+   },
+   "problem": "'To the Lord' is the answer in only two cases (terumah of the tithe and Sabbatical produce); challah lacks 'holy' and terumah is about Israel.",
+   "fix": "\"to the Lord\" is missing in two"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "ותנן המקדש בתרומות מקודשת"
+   },
+   "problem": "The amud states no halachic ruling on this derivation and the discussion continues on the next amud; the write-up supplies one.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "makes the Temple pure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "במטמא מקדש"
+   },
+   "problem": "The Hebrew is one who makes the Temple impure.",
+   "fix": "in poverty\" - as it is written about one who makes the Temple impure"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "griddle in exchange for griddle\" - You take my share",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "ועל מחבת וגו"
+   },
+   "problem": "This line has the English of another line (line 40).",
+   "fix": "meal-offerings: \"The verse says: 'And on a griddle'\", etc. - if"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "meal-offerings? \"The verse says: 'And on a griddle', etc.\" - if",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "מחבת כנגד מחבת"
+   },
+   "problem": "This line has the English of another line (line 24).",
+   "fix": "griddle for griddle\" - you take my share"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "a meal-offering, but they may share out one offering in exchange for another",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "טעונות לוג שמן"
+   },
+   "problem": "This line has the English of another line (line 44).",
+   "fix": "require a log of oil. A griddle is shallow and is not"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "require a log [a liquid measure] of oil. A griddle is shallow and is not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "אבל יחלקו קרבן כנגד חבירו"
+   },
+   "problem": "This line has the English of another line (line 33).",
+   "fix": "a meal-offering, but they may share out one offering in exchange for another"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 190,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "The Mishnah numbers cited in the shown English (58a, 50b, Tosefta Sota 13:7) are not on this page.",
+  "The Rashi links were checked from the packet's segment ids only, not against the app's rendering."
+ ]
+}

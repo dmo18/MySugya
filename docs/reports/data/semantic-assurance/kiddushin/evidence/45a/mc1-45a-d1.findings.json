@@ -1,0 +1,350 @@
+{
+ "reviewId": "mc1-45a-d1",
+ "daf": "45a",
+ "pageReading": "Lines 1-2: end of the source Rav Hamnuna cites from 44b: all agree that a father may sell his daughter, a widow to a High Priest, a divorcee or chalutzah to an ordinary kohen. Lines 2-6: what is the case of the widow? Not that her father betrothed her, since one does not sell a daughter to servitude after ishut; so she betrothed herself and is still called a widow. Lines 6-9: Rav Amram in the name of Rabbi Yitzchak: it is betrothal of yiud, following Rabbi Yosei son of Rabbi Yehuda, that the first money was not given for betrothal. Lines 9-12: it was stated: he died and she fell before his brother for yibum; Rav Huna in the name of Rav: she refuses his ma'amar and not his bond. With ma'amar: get, chalitzah and refusal. Lines 13-17: get in case the father consented to the second, chalitzah in case to the first, refusal in case to neither and people will say betrothal does not take hold in her sister. Lines 17-23: without ma'amar only chalitzah, since all know a chalutzah's sister is rabbinic; Reish Lakish: here Rabbi taught that a divorcee's sister is by Torah law, a chalutzah's sister by the words of the Sages. Lines 23-27: two men drinking wine under tzifei in Babylonia; one gives a cup and says: let your daughter be betrothed to me for my son. Ravina: even according to the one who is concerned that the father consented, and the sentence is cut off. Line 28: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "מעות הראשונות לאו לקידושין ניתנו"
+   },
+   "problem": "Nothing in the Gemara or Rashi on this amud speaks of later practice; the unit ends with Rav Amram's explanation.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Reish Lakish",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "אמר רב הונא אמר רב ממאנת למאמרו"
+   },
+   "problem": "The ruling about refusal for ma'amar and not for the bond is said by Rav Huna in the name of Rav, not by Reish Lakish. The summary and the bottom line name Rav Huna, so the screen also contradicts itself.",
+   "fix": "Rav Huna, in the name of Rav"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[9].speaker",
+    "sugyot[1].display.whats",
+    "sugyot[1].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Huna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "דאמר ריש לקיש כאן שנה רבי"
+   },
+   "problem": "The statement that the sister of a divorcee is forbidden by Torah law and the sister of a chalutzah by the words of the Sages is Reish Lakish's, not Rav Huna's.",
+   "fix": "Reish Lakish"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "With ma'amar: four requirements",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "צריכה גט וצריכה חליצה וצריכה מיאון"
+   },
+   "problem": "The Gemara lists three requirements: a get, chalitzah and refusal. The step's own text also lists three.",
+   "fix": "With ma'amar: three requirements"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[9].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "the sister of a divorcee is permitted by Torah law",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "אחות גרושה מדאורייתא"
+   },
+   "problem": "The sister of a divorcee is forbidden by Torah law; Rashi 46 says she is a forbidden relation (ervah) by Torah law. 'Permitted' reverses it.",
+   "fix": "the sister of a divorcee is forbidden by Torah law"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "ממאנת למאמרו ואינה ממאנת לזיקתו"
+   },
+   "problem": "The page reports a statement of Rav Huna in the name of Rav. It never says that the halacha follows it.",
+   "fix": "Rav Huna says in the name of Rav that she makes a refusal for the brother's ma'amar and does not make a refusal for his bond."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "One of the two",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "הנהו בי תרי דהוו קא שתו חמרא"
+   },
+   "problem": "The scene is told by the Gemara as narrator. One of the two speaks only in the next step, from the word amar on line 25.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].visualizableElements[0].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "under willow trees, as The Gemara states tzifei",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47
+    ],
+    "quote": "תחת אילני צפצפה שהוא מין ערבה"
+   },
+   "problem": "The Gemara only says tzifei. That these are a kind of willow tree is Rashi's explanation, and he also gives another one (mats).",
+   "fix": "under willow trees, as Rashi explains tzifei"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "for we hold in Yevamot (50a) that one who performs",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "איתמר מת. זה שקדשה שלא לדעת"
+   },
+   "problem": "This English belongs to Rashi line 23. Line 13 opens the comment on 'It was stated: he died' and says that this is the one who betrothed her without the knowledge of her father.",
+   "fix": "\"It was stated: he died\" - this one who betrothed her without the knowledge"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "this one who betrothed her without the knowledge",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "ביבמות (דף נ.) דהעושה"
+   },
+   "problem": "This English belongs to Rashi line 13. Line 23 cites Yevamot 50a about one who performs ma'amar.",
+   "fix": "for we hold in Yevamot (50a) that one who performs"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "takes effect with her sister, for the sister of a chalutzah is forbidden only by the words of the Sages.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "והרואה שהצרכנוה גט אומר שהקידושין"
+   },
+   "problem": "This English belongs to Rashi line 41. Line 30 says that one who sees that we required her to have a get says that the betrothal (is complete).",
+   "fix": "and one who sees that we required her to have a get says that the betrothal"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "and one who sees that we required her to have a get says that the betrothal",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "תופסין באחותה שאחות חלוצה אינה אסורה"
+   },
+   "problem": "This English belongs to Rashi line 30. Line 41 says that betrothal takes effect with her sister, since a chalutzah's sister is forbidden only by the words of the Sages.",
+   "fix": "takes effect with her sister, for the sister of a chalutzah is forbidden only by the words of the Sages."
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, opposite of the Hebrew",
+   "quote": "she is liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "הרי זו פטורה דהויא לה אחות גרושתו"
+   },
+   "problem": "Peturah means exempt (from yibum and chalitzah), because she is the sister of his divorcee. 'Liable' is the opposite.",
+   "fix": "she is exempt"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "summary"
+   ],
+   "severity": "S3",
+   "rule": "P15",
+   "quote": "The Gemara asks how",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "האי אלמנה היכי דמי"
+   },
+   "problem": "The steps give this question as the continuation of the objection of Rav Hamnuna (named on 44b), while these fields give it to the Gemara. The label is loose and does not change the content of the question.",
+   "fix": "The objection asks how",
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-045a-l09].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "she happened before his brothers for levirate marriage",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-045a-l09",
+    "quote": "וְנָפְלָה לִפְנֵי אָחִיו לְיִבּוּם"
+   },
+   "problem": "The pointed Hebrew has the singular, 'his brother', and the rest of the passage speaks of one brother.",
+   "fix": "she happened before his brother for levirate marriage",
+   "doubt": true
+  },
+  {
+   "id": "F16",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-045a-l23].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "drinking wine under poplar trees",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-045a-l23",
+    "quote": "חַמְרָא תּוּתֵי צִיפֵּי בְּבָבֶל"
+   },
+   "problem": "Rashi 47 explains tzifei as tzaftzafah trees, a kind of willow, or as mats. The shown English has poplar, which differs from our write-up.",
+   "fix": "drinking wine under willow trees",
+   "doubt": true
+  },
+  {
+   "id": "F17",
+   "layer": "rashiLink",
+   "paths": [
+    "rashi[33].links",
+    "rashi[34].links",
+    "rashi[35].links",
+    "rashi[39].links"
+   ],
+   "severity": "S3",
+   "rule": "S3 neighbouring segment",
+   "quote": "",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "שמא לא נתרצה האב בקידושי ראשון"
+   },
+   "problem": "This part of the long comment discusses words that stand in segment l13 (lines 15 to 16) but is shown only under l09, where the comment's heading stands. Same topic and same comment, so minor.",
+   "fix": "Add kiddushin-045a-l13 to the links.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 219,
+  "rashiLinesChecked": 51,
+  "segmentsChecked": 7
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page",
+  "Rashi's Yevamot citations against Yevamot itself, which is not in the packet"
+ ]
+}

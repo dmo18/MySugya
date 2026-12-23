@@ -1,0 +1,389 @@
+{
+ "module": "kiddushin",
+ "daf": "12b",
+ "leadModel": "opus",
+ "reviews": {
+  "mc1-12b-d1": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at sugyot[0].argumentFlow[0].text. The clean text there reads: \"not present\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports a planted change at sugyot[0].finalRuling. The clean text there reads: \"not present\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at sugyot[1].argumentFlow[1].speaker. The clean text there reads: \"not present\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at sugyot[1].argumentFlow[4].speaker. The clean text there reads: \"not present\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports a planted change at sugyot[1].misconceptions[0].correction. The clean text there reads: \"not present\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports a planted change at sugyot[2].learning.takeaway.text. The clean text there reads: \"not present\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at sugyot[2].argumentFlow[7].label. The clean text there reads: \"not present\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at rashi[11].en. The clean text there reads: \"that they were taken captive, and we learned [in a mishna]: If there are witnesses that she was taken captive, and she\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at rashi[12].en. The clean text there reads: \"says \"I am pure\", she is not believed. And he said\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at rashi[32].en. The clean text there reads: \"Perhaps people will not know that he nullified it\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at rashi[45].en. The clean text there reads: \"\"With a tzifta of myrtle\" - a mat of myrtle.\"."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at rashi[46].en. The clean text there reads: \"\"With the four zuz that are in it\" - they were wrapped in it.\"."
+   },
+   "F13": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Rashi 8 to 9 explains Rabbi Chanina's case as the daughters of Shmuel, whom he permitted to the priesthood (והתירם לכהונה), to marry kohanim. The shown gloss speaks instead of permission to a husband. The point of the comparison is not changed. Corrected in a later version of the page."
+   }
+  },
+  "mc1-12b-d2": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at sugyot[0].argumentFlow[4].speaker. The clean text there reads: \"not present\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at sugyot[0].argumentFlow[4].text. The clean text there reads: \"not present\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports a planted change at sugyot[1].learning.ahaMoment. The clean text there reads: \"not present\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports a planted change at sugyot[1].finalRuling. The clean text there reads: \"not present\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports a planted change at sugyot[2].learning.learningBlocker. The clean text there reads: \"not present\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at sugyot[2].argumentFlow[7].label. The clean text there reads: \"not present\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at rashi[12].en. The clean text there reads: \"says \"I am pure\", she is not believed. And he said\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at rashi[14].en. The clean text there reads: \"about their captivity, and we will permit them. \"Her witnesses are on the side of\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at rashi[36].en. The clean text there reads: \"by [a court of] Jews, for he casts a slur on her children. \"Who torments\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at rashi[43].en. The clean text there reads: \"suspicion about his mother-in-law because of him\" - they suspected her with regard to him;\"."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at rashi[54].en. The clean text there reads: \"that silence after the giving of the money is nothing. \"At the time of the giving of the money\" -\"."
+   }
+  },
+  "mc1-12b-c1": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports a planted change at sugyot[0].argumentFlow[0].text. The clean text there reads: \"not present\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at sugyot[0].argumentFlow[5].text. The clean text there reads: \"not present\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at sugyot[1].learning.coreMove. The clean text there reads: \"not present\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at sugyot[1].learning.resolution. The clean text there reads: \"not present\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports a planted change at sugyot[2].learning.ahaMoment. The clean text there reads: \"not present\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports a planted change at sugyot[2].finalRuling. The clean text there reads: \"not present\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at sugyot[2].argumentFlow[8].speaker. The clean text there reads: \"not present\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports a planted change at sugyot[2].argumentFlow[1].speaker. The clean text there reads: \"not present\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at rashi[3].en. The clean text there reads: \"are sisters. \"Your father accepted betrothal for you\" - from another man, and this husband is forbidden to you.\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at rashi[23].en. The clean text there reads: \"witnesses in Idit, we are not lenient about her.\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at rashi[8].en. The clean text there reads: \"\"I was taken captive and I am pure\", and so did the other, and he permitted them\"."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at rashi[19].en. The clean text there reads: \"family\" - for she had married another man and borne him [children].\"."
+   },
+   "F13": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at rashi[39].en. The clean text there reads: \"a son-in-law who lives in his father-in-law's house\" - perhaps he will stumble\"."
+   }
+  },
+  "mc1-12b-c2": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at rashi[3].en. The clean text there reads: \"are sisters. \"Your father accepted betrothal for you\" - from another man, and this husband is forbidden to you.\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at rashi[14].en. The clean text there reads: \"about their captivity, and we will permit them. \"Her witnesses are on the side of\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at rashi[20].en. The clean text there reads: \"\"And not because they hold with Shmuel\" -\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at rashi[31].en. The clean text there reads: \"with the agent and said to him: \"The bill of divorce that I gave you is void.\"\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at rashi[48].en. The clean text there reads: \"and was silent. \"It was silence after the giving of\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at sugyot[0].argumentFlow[5].text. The clean text there reads: \"not present\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at sugyot[0].argumentFlow[6].speaker. The clean text there reads: \"not present\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at sugyot[1].learning.coreMove. The clean text there reads: \"not present\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at sugyot[1].argumentFlow[3].speaker. The clean text there reads: \"not present\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports a planted change at sugyot[2].learning.takeaway.text. The clean text there reads: \"not present\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports a planted change at sugyot[2].finalRuling. The clean text there reads: \"not present\"."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports a planted change at sugyot[0].display.whats. The clean text there reads: \"not present\"."
+   },
+   "F13": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Rashi says the absent witnesses are disregarded and the women are permitted on their own statement. The gloss says that because witnesses exist elsewhere the court need not rely on her statement alone, which muddles or reverses the point. The point is reached all the same, so it is minor. Corrected in the next version after two outside checkers agreed."
+   }
+  },
+  "mc1-12b-c3": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at sugyot[1].argumentFlow[1].speaker. The clean text there reads: \"not present\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at sugyot[1].argumentFlow[1].text. The clean text there reads: \"not present\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at sugyot[1].argumentFlow[2].speaker. The clean text there reads: \"not present\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at sugyot[0].argumentFlow[7].speaker. The clean text there reads: \"not present\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at sugyot[0].quizSeeds[0].answer. The clean text there reads: \"not present\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports a planted change at sugyot[0].learning.takeaway.text. The clean text there reads: \"not present\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports a planted change at sugyot[0].learning.ahaMoment. The clean text there reads: \"not present\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports a planted change at sugyot[2].finalRuling. The clean text there reads: \"not present\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at sugyot[2].argumentFlow[7].label. The clean text there reads: \"not present\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at rashi[12].en. The clean text there reads: \"says \"I am pure\", she is not believed. And he said\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at rashi[16].en. The clean text there reads: \"and testify; \"and should she be forbidden\" is said in astonishment. \"They do not hold\"."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at rashi[37].en. The clean text there reads: \"a messenger of the Sages\" - who summons him to judgment on the word of\"."
+   },
+   "F13": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at rashi[51].en. The clean text there reads: \"afterward and was silent, it is silence after the giving of\"."
+   }
+  },
+  "mc1-12b-c4": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at sugyot[1].display.whats. The clean text there reads: \"not present\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at sugyot[0].learning.ahaMoment. The clean text there reads: \"not present\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports a planted change at sugyot[0].finalRuling. The clean text there reads: \"not present\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at sugyot[2].learning.coreMove. The clean text there reads: \"not present\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports a planted change at sugyot[2].learning.takeaway.text. The clean text there reads: \"not present\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at sugyot[2].argumentFlow[7].label. The clean text there reads: \"not present\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at rashi[12].en. The clean text there reads: \"says \"I am pure\", she is not believed. And he said\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at rashi[25].en. The clean text there reads: \"\"Flog him, in accordance with Rav\" - because of indecency, for he betrothed\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at rashi[34].en. The clean text there reads: \"after he nullified it, and she will marry on the strength of it. \"And for one who makes\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at rashi[32].en. The clean text there reads: \"Perhaps people will not know that he nullified it\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at rashi[51].en. The clean text there reads: \"afterward and was silent, it is silence after the giving of\"."
+   }
+  }
+ }
+}

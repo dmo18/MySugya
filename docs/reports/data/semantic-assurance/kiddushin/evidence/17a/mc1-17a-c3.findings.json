@@ -1,0 +1,304 @@
+{
+ "reviewId": "mc1-17a-c3",
+ "daf": "17a",
+ "pageReading": "1: end of a baraita begun on 16b: a sick slave still goes out in the seventh. 1-5 Rav Sheshet: the runaway case is one who fled and was met by the Jubilee; one might have given him the gift, and we are taught not. 5-9 Gemara: exempt even if sick all six? A baraita obligates him; Rav Sheshet: the exemption is for one who does needlework. 9-14 the baraita's two clauses conflict about four years; four is like six and he must complete. 14-18 baraita: R. Meir 15 sela (5 of each kind), R. Yehuda 30 like the slave, R. Shimon 50 like valuations. 18-22 R. Meir's total is what matters. 23-29 his source: reikam from the firstborn; reikam stands first so it applies to each kind; not from olat re'iyah because of 'has blessed you'. 29-36 R. Yehuda: giving from the slave, not valuations (grasp the smaller; slave from slave). 36-44 R. Shimon: giving from valuations is suggested, attacked, and replaced by 'michah michah'. 44-49 why the three kinds for R. Yehuda and R. Shimon: a baraita, any thing included in blessing; R. Shimon excludes money, R. Eliezer ben Yaakov mules. 49-50 why each does not exclude the other's. 50-52 flock and threshing floor both needed; why winepress? left open. 53 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "he is not exempt to complete the time",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "אינו חייב להשלים"
+   },
+   "problem": "The baraita says that after three years sick and three worked he is NOT OBLIGATED to complete. \"Not exempt\" says the opposite.",
+   "fix": "he is not obligated to complete the time"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "a link between three passages that share a word",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "ריקם ריקם מבכור"
+   },
+   "problem": "The gezerah shavah links two passages, the severance gift and the firstborn, as the sentence itself and the glossary say; not three.",
+   "fix": "a link between two passages that share a word"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[9].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "that one is only three silver coins",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "דליתיה אלא שתי כסף"
+   },
+   "problem": "Rashi says the burnt offering of appearance is only two silver coins. The glossary also says two.",
+   "fix": "that one is only two silver coins"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title",
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.learnerQuestion",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].argumentFlow[8].text",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].misconceptions[1].correction",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Shimon says thirty, like the thirty of a slave",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "רבי יהודה אומר שלשים כשלשים של עבד"
+   },
+   "problem": "The two sages are exchanged through the whole topic. Rabbi Yehuda says thirty and learns \"giving\" from the slave; Rabbi Shimon says fifty and learns \"becomes poor\" from valuations (lines 36-37, 43-44). It also contradicts the summary and topic 2.",
+   "fix": "Exchange the names throughout the topic: Rabbi Yehuda = thirty, \"giving\", slave; Rabbi Shimon = fifty, valuations, \"becomes poor\"."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].argumentFlow[8].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehuda says fifty, like the fifty in valuations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "ר' שמעון אומר חמשים כחמשים שבערכין"
+   },
+   "problem": "Fifty, and the final source \"becomes poor\" (line 43), belong to Rabbi Shimon, not Rabbi Yehuda. Same exchange as F4.",
+   "fix": "Rabbi Shimon says fifty, like the fifty in valuations. (and in step 9: Rabbi Shimon learned \"becomes poor\" \"becomes poor\")"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "תפשתה מרובה לא תפשתה"
+   },
+   "problem": "No ruling is stated on these lines. The Gemara gives reasons for one opinion and then explains the other; the topic's own resolution says it does not decide.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     52
+    ],
+    "quote": "יקב למה לי"
+   },
+   "problem": "Nothing on the page mentions the Rambam or a later ruling; the topic ends with an open question and an undecided dispute.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "but the Mishnah also names three kinds",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44
+    ],
+    "quote": "היינו דכתיב צאן גורן ויקב"
+   },
+   "problem": "The three kinds are named in the verse (\"written\"), not in a Mishnah.",
+   "fix": "but the verse also names three kinds"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Shimon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "אלא לר' יהודה ורבי שמעון האי צאן גורן ויקב למה לי"
+   },
+   "problem": "The Gemara asks this question about the opinions of Rabbi Yehuda and Rabbi Shimon. Rabbi Shimon is not the one asking.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "he should be exempt to complete the days of his sickness",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "יהא חייב להשלים ימי חליו"
+   },
+   "problem": "Rashi says he should be OBLIGATED to complete the days of his sickness; the English says the opposite.",
+   "fix": "he should be obligated to complete the days of his sickness"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "[it would be] as you said",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "להכי תני שהן חמש"
+   },
+   "problem": "The English belongs to Rashi line 26. This line says: \"This he teaches us, etc.\" - for this reason he taught \"which are fif[teen]\".",
+   "fix": "\"This he teaches us, etc.\" - for this reason he taught \"which are"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "for this reason he taught \"which are",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "ריקם כדקאמרת"
+   },
+   "problem": "The English belongs to Rashi line 16. This line says: \"empty\", as you said; \"empty\" at the start.",
+   "fix": "empty\", [it would be] as you said. \"'Empty' at the start\" -"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "the gezerah shavah to each one of them, so that they are fifteen",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47
+    ],
+    "quote": "בעבד (ויקרא כה) וכי ימוך"
+   },
+   "problem": "The English belongs to Rashi line 50. This line quotes the verse about the slave, \"and if he becomes poor\".",
+   "fix": "about the slave (Leviticus 25) \"and if he becomes poor\", and it is written"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "about the slave (Leviticus 25)",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50
+    ],
+    "quote": "אכל חד מינייהו דהוו להו"
+   },
+   "problem": "The English belongs to Rashi line 47. This line says the gezerah shavah is applied to each one of them, so that they are fifteen.",
+   "fix": "the gezerah shavah to each one of them, so that they are fifteen."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 700,
+  "rashiLinesChecked": 54,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "Verse citations were checked from memory, not against a printed Bible, since only the packet may be used.",
+  "The words in Vilna line breaks and the Hebrew text were not compared with an outside edition."
+ ]
+}

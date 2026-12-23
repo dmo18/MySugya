@@ -1,0 +1,222 @@
+{
+ "reviewId": "mc1-19a-c1",
+ "daf": "19a",
+ "pageReading": "1: end of the objection from 18b (is marriage different from marriage?). 1-6: Rav Nachman bar Yitzchak, who says that even for R. Yosei b. R. Yehuda the original money was for betrothal, explains the source by R. Eliezer: no sale into slavery after slavery, but a sale after marriage is possible. 6-9: Reish Lakish asks about designating for a minor son: any son, or a son like the father. 9-12: R. Zeira's proof from the exclusion of a minor's wife. 12-14: the Gemara turns it round. 14-18: Rav Ashi: the verse is about a yavam of nine years and a day. 18-22: what came of it: R. Aivu in the name of R. Yannai, only an adult, only with da'at, a rule and its reason. 22-25: or her knowledge, as Abaye son of R. Abbahu taught, he must inform her. 25-29: he explained it by R. Yosei b. R. Yehuda; Rav Nachman bar Yitzchak: it fits the other view too, from ye'adah. 29-34: the baraita: time in the day for redemption; R. Yosei b. R. Yehuda: a peruta's worth of work; inference that the original money was not for betrothal. 34-35: Rav Nachman bar Yitzchak: even if it was, vehefdah is different. 35-38: Rava in the name of Rav Nachman: a father tells his minor daughter to accept her betrothal. 38-40: betrothal with a loan that has collateral; the maidservant is herself the collateral. 41: catchword; the comparison is left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].argumentFlow[1].label",
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].quizSeeds[1].question",
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "even according to Rav Nachman bar Yitzchak son of Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "ולרב נחמן בר יצחק דאמר אפילו לרבי יוסי ברבי יהודה"
+   },
+   "problem": "The two sages are exchanged through the whole topic. The speaker is Rav Nachman bar Yitzchak, who says that even according to Rabbi Yosei son of Rabbi Yehuda the original money was given for betrothal, and it is Rav Nachman bar Yitzchak who must explain the source. The page summary and topic 3 have it the right way round.",
+   "fix": "Exchange the names back: \"The Gemara then turns to Rav Nachman bar Yitzchak. He says that even according to Rabbi Yosei son of Rabbi Yehuda, the original money was given for betrothal\"; and \"Rav Nachman bar Yitzchak\" for \"Rabbi Yosei\" in every other listed field."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "are three different cases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     6
+    ],
+    "quote": "לשפחות אחר שפחות הוא דלא מצי מזבין לה אבל לשפחות אחר אישות"
+   },
+   "problem": "The lines and the sentence itself name two cases, not three.",
+   "fix": "are two different cases"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "מוקים לה כרבי אליעזר"
+   },
+   "problem": "The Gemara only says that the source is explained by Rabbi Eliezer's view; it rules nothing. It also contradicts the topic's own resolution, which says these lines do not say that the law follows him.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "the Mishnah deals with a yavam",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "הכא ביבם בן תשע שנים ויום אחד"
+   },
+   "problem": "Rav Ashi explains the verse about adultery (the exclusion of the wife of a minor). No Mishnah is quoted here.",
+   "fix": "Rav Ashi answers that the verse deals with a yavam"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "רב נחמן בר יצחק אמר אפילו תימא לקידושין ניתנו"
+   },
+   "problem": "The step is said by Rav Nachman bar Yitzchak, named on the line. It is not part of the baraita.",
+   "fix": "Rav Nachman bar Yitzchak"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "המקדש במלוה שיש עליה משכון מקודשת"
+   },
+   "problem": "The page gives only Rav Nachman's rulings, reported by Rava. Nothing on it speaks of the Rambam or of later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "who rejects her own betrothal",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "אומר אדם לבתו קטנה צאי וקבלי קידושיך"
+   },
+   "problem": "The father tells her to accept her betrothal, not to reject it.",
+   "fix": "who accepts her own betrothal"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en",
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation, P7",
+   "quote": "to the reckoning of her deduction, there will still be for her a deduction",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "יעוד אלא מדעת פשיטא דאין יעוד"
+   },
+   "problem": "The English of Rashi 15 and Rashi 33 is exchanged. Line 15 says that designation is only with da'at, so it is obvious that there is none (except by an adult); line 33 (לחשבון גרעונה דיהא עליה גרעון) speaks of the deduction.",
+   "fix": "Rashi 15: \"designation except with da'at [knowledge and consent], it is obvious that there is no designation\". Rashi 33: \"to the reckoning of her deduction, there will still be for her a deduction\"."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en",
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation, P7",
+   "quote": "into slavery, according to Rabbi Akiva.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "והאי טעמא דהאי צריך ליעדה רבי"
+   },
+   "problem": "The English of Rashi 19 and Rashi 28 is exchanged. Line 19 gives the reason for \"he must inform her\" and begins the name Rabbi Yosei; line 28 (לשפחות לרבי עקיבא: שאני הכא) ends the comment about selling her into slavery.",
+   "fix": "Rashi 19: \"and this is the reason for this 'he must inform her': it is Rabbi\". Rashi 28: \"into slavery, according to Rabbi Akiva. 'It is different here' -\"."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "so that she rejects it upon herself",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "ואם אינו מודיעה שתקבל עליה"
+   },
+   "problem": "שתקבל עליה means that she accepts it upon herself. The English says the opposite.",
+   "fix": "so that she accepts it upon herself"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 579,
+  "rashiLinesChecked": 40,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Rashi 38: בתוך שש may belong to the act of saying (as the English has it) or to the words said (\"within six be designated to me\"). Both readings are possible on the page, so it is not filed.",
+  "The shown English of l38 adds that the man returns the collateral; nothing on this amud confirms or contradicts it.",
+  "The writeupFieldsChecked count is the number of all values in the write-up, ids and line numbers included."
+ ]
+}

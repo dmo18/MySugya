@@ -1,0 +1,11 @@
+Adjudicator mc1-12b-i1, Kiddushin 12b: all 51 findings of the four reviews are ruled in /home/user/w/adj/mc1-12b-i1/mc1-12b-i1.rulings.json. There were no ledger defects.
+
+Confirmed:
+- mc1-12b-d1 F13, S2, ownerLayer: the Sefaria English on l07 (packet-v1) says "permitted to her husband", but Rashi says והתירם לכהונה.
+- mc1-12b-c2 F13, S3, ownerLayer: the l07 gloss "the court need not rely on her statement alone" is muddled but still reaches the right result.
+
+Every other finding is rejected as describing only a planted change; the clean text is right at each of those places.
+
+Note for the lead: on packet-v2, l07 is marked as a project correction (the "marry a priest" wording). The words quoted in c2 F13 are still Sefaria's own, so I marked ownerLayer. The standard excludes project-corrected segments from the owner-only class, so the tool may not honour that flag. At S3 it does not block either way.
+
+Rulings: REJECTED 49, CONFIRMED 2, SPILLOVER 0.

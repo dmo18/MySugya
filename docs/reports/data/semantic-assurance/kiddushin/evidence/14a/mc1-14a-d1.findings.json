@@ -1,0 +1,266 @@
+{
+ "reviewId": "mc1-14a-d1",
+ "daf": "14a",
+ "pageReading": "Lines 1-8: the verse 'her yavam shall come to her'; perhaps she is like a wife in every way (money, document)? A baraita: veyibmah, intercourse completes and money and document do not. Perhaps veyibmah means against her will? Then write veyibem; learn two things. 8-18: chalitza, from 'his name shall be called in Israel': once the shoe is removed she is permitted to all Israel. Needed for Rav Shmuel bar Yehuda's Jewish court? 'In Israel' is written twice. Needed for R. Yehuda's story of R. Tarfon? That is from 'his name shall be called'. 18-25: death of the yavam, by kal vachomer from a married woman (strangulation) to a yevama (a prohibition). Objection: a wife has a get; this one has chalitza. Objection: for a wife the one who forbids permits; Rav Ashi: the yavam too forbids and permits (Rashi: by his death). 25-29: let a wife leave by chalitza; 'document of severance' excludes. 30-33: let a yevama leave by get; 'so' is indispensable. 33-42: but Yom Kippur has 'lot' and 'statute' and the baraita still needs a verse against a kal vachomer from name to lot. 42-45: 'for her' and not a yevama; both instances are needed (for her sake; not for her and another). 45-46: 'shoe', nothing else. 46-50: but 'shoe' is needed for the baraita on any person's shoe and a shoe fit for him; the list of exclusions is cut off and the objection is open. Line 50 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "ויבמה שמעת מינה תרתי"
+   },
+   "problem": "Nothing on the amud cites the Rambam or later halacha; the unit ends with \"learn two things from it\".",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "Chalitza forbids her to all of Israel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "הותרה לכל ישראל"
+   },
+   "problem": "The Gemara says that after chalitza she is permitted to all of Israel. The title says the opposite.",
+   "fix": "Chalitza permits her to all of Israel"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara answers from the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "דכתיב ונקרא שמו בישראל"
+   },
+   "problem": "The quoted words are introduced by \"as it is written\" and are a verse (Deuteronomy 25:10), not a Mishnah.",
+   "fix": "The Gemara answers from the verse"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "from the three times \"in Israel\" is written",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "תרי בישראל כתיבי"
+   },
+   "problem": "The Gemara says \"in Israel\" is written twice; the other fields of this topic also say twice.",
+   "fix": "from the two times \"in Israel\" is written"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "אשת איש שהיא בחנק מיתת הבעל מתירתה"
+   },
+   "problem": "Nothing on the amud cites the Rambam or a later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "מה לאשת איש שכן יוצאה בגט"
+   },
+   "problem": "The first objection is the unnamed Gemara's. Rav Ashi speaks only on line 24, where he answers the second objection and defends the kal vachomer.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: Which word shows that a bill of divorce does not free a yevama?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "והאי נעל להכי הוא דאתא"
+   },
+   "problem": "The topic is unresolved at the foot of the amud, as its own resolution says, and no ruling is stated. The field must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 reversed meaning",
+   "quote": "the verse repeated it to make it dispensable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "שנה עליה הכתוב לעכב"
+   },
+   "problem": "The repetition makes the matter indispensable; the English says the reverse.",
+   "fix": "the verse repeated it to make it indispensable"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 reversed meaning",
+   "quote": "does she become forbidden",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "ולעולם לא משתריא"
+   },
+   "problem": "Rashi says perhaps she never becomes permitted. The English says she never becomes forbidden.",
+   "fix": "does she become permitted"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 English of another line",
+   "quote": "and for another woman\" - whose names are the same; for two",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "שינה פסול: כאן שקידש הגורל"
+   },
+   "problem": "This is the English of Rashi line 51. Line 44 says that if he changed them it is invalid, and opens the comment on the lot making it holy.",
+   "fix": "he changed, it is invalid. \"Here, where the lot makes it holy\" -"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 English of another line",
+   "quote": "he changed, it is invalid. \"Here, where the lot makes it holy\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "ולחבירתה. ששמותן שוין שאין שתי"
+   },
+   "problem": "This is the English of Rashi line 44. Line 51 explains \"and for another woman\": their names are the same, for two women are not divorced with one bill.",
+   "fix": "and for another woman\" - whose names are the same; for two"
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-014a-l23].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 added gloss contradicts Rashi; P10",
+   "quote": "<b><i>yavam</i> renders her permitted</b> through <i>ḥalitza</i>",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-014a-l23",
+    "quote": "יָבָם שָׁרֵי לַהּ"
+   },
+   "problem": "The added \"through halitza\" is not in the Hebrew. The argument is about the death of the yavam, and Rashi 23-24 explains Rav Ashi so: \"when the yavam dies, it turns out that the one who forbids her permits her\". The write-up of this topic follows Rashi and so disagrees with the shown English.",
+   "fix": "The yavam renders her permitted, by his death."
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-014a-l23].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 gloss differs from Rashi",
+   "quote": "as she is rendered forbidden upon the death of her husband",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-014a-l23",
+    "quote": "שֶׁכֵּן אוֹסְרָהּ"
+   },
+   "problem": "Rashi 21-22 explains the objection differently: it is the husband's betrothal that forbids the yevama, so the death of the yavam should not permit her. The gloss names the time, not who forbids her.",
+   "fix": "as she is forbidden by her late husband's betrothal, not by the yavam",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 602,
+  "rashiLinesChecked": 57,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "Rashi's cross-references to Yevamot 8b and 54a and Yoma 41a, which are not in the packet"
+ ]
+}

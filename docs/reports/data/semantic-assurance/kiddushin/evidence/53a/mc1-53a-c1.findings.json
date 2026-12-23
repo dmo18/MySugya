@@ -1,0 +1,270 @@
+{
+ "reviewId": "mc1-53a-c1",
+ "daf": "53a",
+ "pageReading": "Lines 1-2: end of Rabbi Yochanan's report from 52b: they voted and concluded that one who betroths with his portion, most holy or lesser holiness, has not betrothed. 2-3: Rav: still a dispute. 3-4: Abaye: Rabbi Yochanan is reasonable. 4-27: baraita, one exclusion after another: meal-offerings for animal offerings (4-6), for birds (6-10), birds for animal offerings (10-14), meal-offering for meal-offering (14-18), griddle for griddle and deep pan for deep pan (18-23), lesser holiness from the thanksgiving offering next to 'a man like his brother' (23-26), a blemished man shares and a minor does not (26-27). 27-28: unattributed Sifra is Rabbi Yehuda, and he says there is no law of sharing at all; per Rashi he changed his mind and the portion is not the priest's property. 28-31: Rava brings a baraita for Rav, the gluttons 'share'; answer: they snatch, as the later part shows with ben Chamtzan. 31-32: verses for chamtzan from Rabbah bar Rav Sheila (Psalms) and Rabbah (Isaiah). 33-34: Mishnah quoted: second tithe, Rabbi Meir never betroths, Rabbi Yehuda only on purpose. 34-36: source, Rav Acha son of Rava: 'holy to the Lord', not for betrothing. 36-41: four objections and answers: terumah of the tithe (no 'to the Lord'), challah (no 'holy'), Sabbatical-year produce (no 'to the Lord'), terumah (verse is about Israel). 42: catchword; the reply to the last answer is left for the next amud.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "rejects what was just ruled out",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "יכול לא יחלקו מנחות כנגד עופות"
+   },
+   "problem": "Each new 'one might have thought' takes over and accepts the exclusion just derived, and only suggests that it stops there. It does not reject it.",
+   "fix": "Each \"one might have thought\" accepts what was just ruled out and suggests that the rule might stop there."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "one who cannot afford three doves",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "תשיג ידו לשתי תורים"
+   },
+   "problem": "Rashi quotes the verse 'if he cannot afford two doves', not three.",
+   "fix": "one who cannot afford two doves"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[8].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yochanan (continued from 52b)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     25
+    ],
+    "quote": "יכול לא יחלקו בקדש הקדשים אבל יחלקו בקדשים קלים"
+   },
+   "problem": "This step is still the baraita that Abaye brought (דתניא, line 4). Rabbi Yochanan's statement ended on line 2.",
+   "fix": "Baraita"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "so the three kinds of offerings are treated alike",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "כשם שאין חולקין בקדשי קדשים כך אין חולקים בקדשים קלים"
+   },
+   "problem": "The baraita compares two kinds, most holy offerings and offerings of lesser holiness, not three.",
+   "fix": "so the two kinds of offerings are treated alike"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong source layer",
+   "quote": "What is the Mishnah?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "מאי קראה"
+   },
+   "problem": "קראה means the verse, and what follows is a verse from Psalms, not a Mishnah.",
+   "fix": "What is the verse?"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "מאי חולקים חוטפים כדקתני סיפא"
+   },
+   "problem": "These lines only explain a word in a baraita. They state no halacha, so the bottom line must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "לא קידש דברי ר' מאיר"
+   },
+   "problem": "The view that second tithe never betroths, by mistake or on purpose, is Rabbi Meir's, not Rava's.",
+   "fix": "Rabbi Meir in all four places"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Acha son of Rabbi Meir",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "אמר רב אחא בריה דרבא"
+   },
+   "problem": "The Hebrew names Rav Acha the son of Rava, not the son of Rabbi Meir. The page summary has it right, so the screen also contradicts itself.",
+   "fix": "Rav Acha son of Rava"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38
+    ],
+    "quote": "דלא כתיב ביה קדש"
+   },
+   "problem": "Nothing on the page speaks about later practice. The lines only explain the wording of the verses.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning, P7",
+   "quote": "one who makes the Temple pure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "דכתיב במטמא מקדש"
+   },
+   "problem": "מטמא means makes impure. The passage is about one who defiles the Temple.",
+   "fix": "as it is written about one who makes the Temple impure"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning, P7",
+   "quote": "the fire does burn up",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "ואין האור שורף"
+   },
+   "problem": "The Hebrew says that the fire does not burn up the oil, which is why the deep-pan offering is soft (entries 38 and 39).",
+   "fix": "And a deep pan is deep, and the fire does not burn up"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7 (English of another line)",
+   "quote": "From then on a curse was sent into the lechem hapanim",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43
+    ],
+    "quote": "קרבן כנגד חבירו בקדשי קדשים כמו"
+   },
+   "problem": "The English belongs to entry 55, about the lechem hapanim. This line says: one offering in exchange for another, among most holy offerings such as.",
+   "fix": "one offering in exchange for another, among most holy offerings such as"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7 (English of another line)",
+   "quote": "one offering in exchange for another, among most holy offerings such as",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55
+    ],
+    "quote": "וכל כהן המגיעו כזית יש אוכל ושבע"
+   },
+   "problem": "The English belongs to entry 43. This line tells of the blessing and then the curse in the lechem hapanim.",
+   "fix": "Use the English now standing at entry 43 (hapanim, and of the priests who each received an olive-size piece ... The modest)."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 518,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "Verse citations and Mishnah page references were checked from knowledge of the verses, not against a source file"
+ ]
+}

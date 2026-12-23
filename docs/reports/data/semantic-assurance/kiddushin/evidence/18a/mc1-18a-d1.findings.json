@@ -1,0 +1,329 @@
+{
+ "reviewId": "mc1-18a-d1",
+ "daf": "18a",
+ "pageReading": "Lines 1: end of the 17b answer: the other teaching is about conception not in holiness, birth in holiness. 2-10: Rav Chiya bar Avin in R. Yochanan's name: a non-Jew inherits his father by Torah law, from Esau; the Gemara objects (apostate Jew) and brings the children of Lot; why he and Rava did not use each other's verse. 10-15: baraita, what a Hebrew slave has (years, Jubilee, master's death) and what a maidservant has (signs, not resold, redeemed against his will). 15-21: contradiction from 'she has more than he'; Rav Sheshet: she was designated; the Gemara: obvious? it teaches her laws are cancelled; the Gemara asks why then signs: if not designated. 21-29: is a male slave resold? baraita on 'for his theft'; Rava: one theft or two; Abaye objects and says one person or two. 29-37: baraita on values, R. Eliezer only when equal; Rava: R. Eliezer defeated the Rabbis. 37-44: against his will: Rava thought the master, Abaye objects (pearl and shard) and says the father, family blemish; why not a male slave's family: he would sell himself again. 44-50: she is not resold, following R. Shimon against the first tanna, who allows servitude after servitude. 51-52: linked to a dispute of tannaim on 'bevigdo vah', cut off; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that where the son's birth was in holiness, he can be mistaken for a full Jew.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "מיחלף בישראל גמור"
+   },
+   "problem": "The Gemara on line 1 only states the case. That he can be mistaken for a full Jew is Rashi's explanation (Rashi 1), as step 1 of the same topic correctly says.",
+   "fix": "Rashi explains that where the son's birth was in holiness, he can be mistaken for a full Jew."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "אי הכי אמאי יוצאה בסימנין"
+   },
+   "problem": "The question 'if so, why does she go out by signs?' is the Gemara's question about the baraita after Rav Sheshet's answer. It is not part of the baraita.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "נמכר בגניבתו אמר רחמנא"
+   },
+   "problem": "Nothing on the page speaks of doubts or derives a rule about them. The verse is read only about the sale of a thief.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.hint"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "the two words \"for his theft\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "והתניא בגניבתו"
+   },
+   "problem": "The phrase expounded is one Hebrew word (bigneivato) and three English words, so 'two words' fits neither.",
+   "fix": "What can the words \"for his theft\" tell us about how a thief is sold?"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].argumentFlow[0].speaker",
+    "sugyot[3].argumentFlow[0].text",
+    "sugyot[3].argumentFlow[1].speaker",
+    "sugyot[3].argumentFlow[1].text",
+    "sugyot[3].argumentFlow[2].speaker",
+    "sugyot[3].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Abaye thought to say",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "סבר רבא למימר בעל כרחיה דאדון א\"ל אביי"
+   },
+   "problem": "The two sages are exchanged throughout the topic. Rava first thought it means the master's will; Abaye objected with the pearl and the shard, and Abaye explained (lines 40-41) that it is the father's will. The page summary, the bottom line and the note 'Rava thought' have it right, so the screen also contradicts itself.",
+   "fix": "Exchange the names: Rava thought to say the master's will; Abaye objects (pearl and shard) and explains it as the father's will because of the blemish on the family."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45
+    ],
+    "quote": "נמכרת ונשנית ומני ר\"ש היא"
+   },
+   "problem": "The page only identifies the rule as Rabbi Shimon's view. No later ruling, by the Rambam or anyone else, is on the page.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "she went out by seven years",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "ויצאה בשש או ביובל או במיתת"
+   },
+   "problem": "Rashi says she went out by six years, not seven.",
+   "fix": "she went out by six years"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     51
+    ],
+    "quote": "ובפלוגתא דהני תנאי דתניא"
+   },
+   "problem": "The page states no halachic conclusion. The rule that she is not sold again is one side of a dispute (Rabbi Shimon against the first opinion), and the topic's own resolution says the discussion is cut off on this amud, so the field must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 English does not translate this line",
+   "quote": "and Rabbi Shimon disagree about the exposition of this verse, about which Rabbi Eliezer and Rabbi Akiva disagree. In Rabbi Akiva's words we read:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "כולן קרינן ביה בגניבתו כדכתיב"
+   },
+   "problem": "This English translates Rashi 69, not Rashi 26. The English of the two lines is exchanged.",
+   "fix": "We read all of them as \"for his theft\", as it is written"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[69].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 English does not translate this line",
+   "quote": "we read all of them as \"for his theft\", as it is written",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     69
+    ],
+    "quote": "ור\"ש בדרשה דהאי קרא דפליגי בה ר\"א ור\"ע: בדברי ר\"ע גרסינן"
+   },
+   "problem": "This English translates Rashi 26, not Rashi 69. The English of the two lines is exchanged.",
+   "fix": "and Rabbi Shimon disagree about the exposition of this verse, about which Rabbi Eliezer and Rabbi Akiva disagree. In Rabbi Akiva's words we read:"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 English does not translate this line",
+   "quote": "a thousand, he is not sold at all.\" \"Equal to his sale price\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "הדין אם גנב ועמד בדין ונמכר וחזר"
+   },
+   "problem": "This English translates Rashi 39, not Rashi 35. The English of the two lines is exchanged.",
+   "fix": "is so if he stole and stood in court and was sold, and went back"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 English does not translate this line",
+   "quote": "is so if he stole and stood in court and was sold, and went back",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39
+    ],
+    "quote": "אלף אינו נמכר כלל: כנגד ממכרו."
+   },
+   "problem": "This English translates Rashi 35, not Rashi 39. The English of the two lines is exchanged.",
+   "fix": "a thousand, he is not sold at all.\" \"Equal to his sale price\" -"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[63].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 English does not translate this line",
+   "quote": "by accepting betrothal, after he sold her for servitude and she went out and returned to him. \"But [not] for servitude",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     63
+    ],
+    "quote": "ימכור אדם את בתו כשהיא נערה"
+   },
+   "problem": "This English translates Rashi 66, not Rashi 63. The English of the two lines is exchanged.",
+   "fix": "that a man may sell his daughter when she is a young woman [na'arah];"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[66].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 English does not translate this line",
+   "quote": "that a man may sell his daughter when she is a young woman [na'arah];",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     66
+    ],
+    "quote": "בקבלת קידושין אחר שמכרה לשפחות ויצתה וחזרה אליו: אבל [לא] לשפחות"
+   },
+   "problem": "This English translates Rashi 63, not Rashi 66. The English of the two lines is exchanged.",
+   "fix": "by accepting betrothal, after he sold her for servitude and she went out and returned to him. \"But [not] for servitude"
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-018a-l44].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 shown English contradicts the Hebrew and Rashi",
+   "quote": "this time <b>for marriage, after</b> he sold her into <b>slavery.",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-018a-l44",
+    "quote": "לְשִׁפְחוּת וְשׁוֹנֶה, לְאִישׁוּת אַחַר שִׁפְחוּת,"
+   },
+   "problem": "The Hebrew has two separate permissions: for servitude and again [for servitude], and for marriage after servitude. The English merges them into one, so the first opinion's permission to sell her into servitude a second time disappears. Rashi 57-59 explains 'for servitude and does so again' as selling her again as a maidservant, and this is exactly what Rabbi Shimon disputes.",
+   "fix": "he can sell her into slavery and go back and sell her into slavery again; and he can transfer her for marriage after slavery."
+  },
+  {
+   "id": "F16",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-018a-l25].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 narrow gloss",
+   "quote": "if he stole once, was sold, and subsequently stole again",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-018a-l25",
+    "quote": "כָּאן בִּשְׁתֵּי גְּנֵיבוֹת."
+   },
+   "problem": "The gloss limits two thefts to a theft after a sale. Rashi 21-23 says that two thefts count even if he was not brought to court until he had stolen both.",
+   "fix": "as he may be sold again for a second theft, even if he stole both before standing trial.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 620,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "What the amud's last citation goes on to say (next amud), beyond the context lines",
+  "The Hebrew text itself against the printed page or other editions"
+ ]
+}

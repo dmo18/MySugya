@@ -1,0 +1,222 @@
+{
+ "reviewId": "mc1-13a-d2",
+ "daf": "13a",
+ "pageReading": "Lines 1-4: Rava's argument, continued from 12b: 'she did not want' must mean silence, so silence after the money is given is nothing. 5-10: in Pum Nahara an objection in the name of Rav Huna son of Rav Yehoshua: a deposit differs from betrothal money, which she should throw away. 10-12: Rav Achai refutes: not all women know the law. 12-15: Rav Acha bar Rav asks Ravina; those who heard Rav Huna's statement should be concerned. 15-20: woman selling belts, one snatched, she takes it back silently; Rav Nachman: she can say she took her own. 20-22: Rava objects from a baraita (snatched sela betroths); answer: where he had arranged the match. 23-33: proof from the baraita of the sela owed; 'did not want' means silence. 34-37: the two teachings: arranged versus not. 37-41: after Rabbi Asi's death, Rabbi Yaakov reports Rabbi Asi in the name of Rabbi Mani on land and peruta; objection from a baraita; it speaks of exchange. 41-44: Shmuel via Rav Yehuda; Rabbi Asi in the name of Rabbi Yochanan: harder on the world than the flood, Hosea 4:2. 44-47: Rav Yosef's translation; Hosea 4:3, even fish, unlike the flood. 47-48: perhaps only for all sins; rejected from Jeremiah 23:10; perhaps swearing is separate, left open. 49: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava said that she could say: yes, I took it, and I took my own. Rav Nachman objected",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "ואמר ר\"נ יכולה למימר"
+   },
+   "problem": "Rav Nachman and Rava are exchanged. Rav Nachman says she could say she took her own, and Rava objects to Rav Nachman (איתיביה רבא לר\"נ, line 20). The page summary and the shown English have it correctly.",
+   "fix": "Rav Nachman said she could say \"I took my own\"; Rava objected to Rav Nachman (step 3 speaker Rav Nachman, step 4 speaker Rava, \"Rava objected to Rav Nachman\", and the same in the bottom line)."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "\"There\" and \"here\" are three different cases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     8
+    ],
+    "quote": "התם בתורת פקדון"
+   },
+   "problem": "There are two cases, \"there\" (given as a deposit) and \"here\" (given as betrothal), and the field itself lists only two.",
+   "fix": "\"There\" and \"here\" are two different cases."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line the page does not state",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "אתון דשמיע לכו חושו לה"
+   },
+   "problem": "No line states that the halacha follows. The topic holds an objection, a refutation and Ravina telling those who heard the objection to be concerned about it.",
+   "fix": "Leave the bottom line empty, or state only Ravina's answer as his."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added statement about later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "הא דלא שדיך"
+   },
+   "problem": "Nothing on the page says anything about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / wrong layer",
+   "quote": "Baraita, cited by Rabbi Yaakov",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     38
+    ],
+    "quote": "הכי א\"ר אסי א\"ר מני"
+   },
+   "problem": "This statement is not a baraita. Rabbi Yaakov reports it as what Rabbi Asi said in the name of Rabbi Mani.",
+   "fix": "Rabbi Asi in the name of Rabbi Mani, reported by Rabbi Yaakov"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of the argument",
+   "quote": "and accepts this from the verse",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     48
+    ],
+    "quote": "לא סלקא דעתך דכתיב"
+   },
+   "problem": "The Gemara rejects the suggestion that all the sins are needed, using the verse \"because of swearing the land mourns\". The field says it accepts it.",
+   "fix": "...and rejects this from the verse \"because of swearing the land mourns\"."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that it refers to judges who give rulings",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "דיינים המורים"
+   },
+   "problem": "The Gemara does not say this. It is Rashi who explains that the statement is about judges who rule on forbidden relations without being expert.",
+   "fix": "Rashi explains that it refers to judges..."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "rulings on permitted relations",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42,
+     42
+    ],
+    "quote": "הוראה בעריות"
+   },
+   "problem": "עריות are forbidden relations, not permitted ones.",
+   "fix": "rulings on forbidden relations and are not expert, more"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en",
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 helper English of another line",
+   "quote": "that she was silent\" - and she received it, and even so she is not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     3
+    ],
+    "quote": "דלא איכפת לה הוא"
+   },
+   "problem": "The English of Rashi lines 3 and 28 is exchanged. Line 3 says she does not care, then opens \"Is it comparable\"; line 28 is \"that she was silent, and she received it, and even so she is not\".",
+   "fix": "rashi[3]: \"she does not care. 'Is it comparable' - the silence here to the silence there. 'There' -\". rashi[28]: \"that she was silent\" - and she received it, and even so she is not."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en",
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 helper English of another line",
+   "quote": "\"But then this is difficult, etc.\" - this is the conclusion of \"From where",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "התקדשי לי בו סברה"
+   },
+   "problem": "The English of Rashi lines 5 and 33 is exchanged. Line 5 is \"be betrothed to me with it, she thought: if I throw it\"; line 33 is \"But then this is difficult... conclusion of From where\".",
+   "fix": "Swap the two English lines back."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 250,
+  "rashiLinesChecked": 54,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Verse wording and chapter numbers were checked from memory, not against a Bible text (no other files or web allowed).",
+  "The 12b background was checked only against the previous-amud lines in the packet."
+ ]
+}

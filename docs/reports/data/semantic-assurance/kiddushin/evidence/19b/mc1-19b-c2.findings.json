@@ -1,0 +1,339 @@
+{
+ "reviewId": "mc1-19b-c2",
+ "daf": "19b",
+ "pageReading": "L1-2: end of 19a's proof: when a peruta's worth remains and he designates, it is betrothal; the same here. L2-9: baraita on how designation is done: before two, mekuddeshet or me'oreset, even end of the sixth year near sunset; treats her as wife; R. Yosei b. R. Yehuda requires a peruta's worth of work left. L9-12: comparison of 'from now, after thirty days' (to the first); whose view? L12-16: not R. Yosei b. R. Yehuda; Rav Acha b. Rava: the Rabbis; obvious? he did not say 'from now'. L16-26: second baraita: sold then betrothed to another; R. Yosei b. R. Yehuda: to the second; Sages: master may designate; comparison 'after thirty days' (to the second) follows R. Yosei b. R. Yehuda (Rav Acha b. Rava); obvious? he did not say 'after thirty days'. L26-31: third baraita: condition not to designate; R. Meir upholds, Sages void. L31-37: objection from R. Meir on food, clothing, conjugal rights (R. Yehuda: money matters stand); Chizkiya: le'ama, sometimes only as maidservant. L37-48: Rabbis use le'ama for sale to disqualified; baraita rejects logical derivation; R. Eliezer: already from im ra'ah, so le'ama teaches he may sell her to relatives (cut off; catchword).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[2].label",
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "before three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "אומר לה בפני שנים"
+   },
+   "problem": "The baraita says before two, not three; the summary and the source note say two.",
+   "fix": "before two"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "using either of three words for betrothal",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "הרי את מקודשת לי הרי את מאורסת לי"
+   },
+   "problem": "The page gives only two formulas (mekuddeshet and me'oreset), not three words.",
+   "fix": "using either of two words for betrothal"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "which of the three views",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "רבי יוסי ברבי יהודה אומר"
+   },
+   "problem": "The baraita has only two views (the first tanna and Rabbi Yosei son of Rabbi Yehuda).",
+   "fix": "which of the two views"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (added rule)",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "משל לר' יוסי בר' יהודה"
+   },
+   "problem": "Nothing on the amud speaks of doubt or derives a general stringency rule from this comparison.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[6].label",
+    "sugyot[1].argumentFlow[6].text",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8",
+   "quote": "Yosei son of Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "רבי יוסי ברבי יהודה"
+   },
+   "problem": "The tanna is Rabbi Yosei son of Rabbi Yehuda, not son of Rava.",
+   "fix": "Rabbi Yosei son of Rabbi Yehuda"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8",
+   "quote": "Rav Acha son of Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "אמר רב אחא בריה דרבא"
+   },
+   "problem": "The amora is Rav Acha son of Rava.",
+   "fix": "Rav Acha son of Rava"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "לאומר לאשה הרי את מקודשת לי"
+   },
+   "problem": "The comparison is part of the baraita (the step's own text says 'The baraita brings a comparison'), but the step is labelled Gemara.",
+   "fix": "Baraita"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[8].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "the Mishnah teaches that the two cases are alike",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "קמ\"ל תניא אידך"
+   },
+   "problem": "The text being explained is a baraita, not a Mishnah.",
+   "fix": "the baraita teaches that the two cases are alike"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 polarity reversed",
+   "quote": "who are not forbidden to designate her",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48
+    ],
+    "quote": "ממזר ונתין שאין רשאי לייעד"
+   },
+   "problem": "Rashi says a mamzer and a natin are not permitted to designate her.",
+   "fix": "who are not permitted to designate her"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "ולר\"מ תנאו קיים"
+   },
+   "problem": "The page states no halacha; the topic's own resolution says the dispute is not decided, and the field is filled with the takeaway as a ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "that can be waived. \"It teaches that he may sell her to disqualified men\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "וכי משייר בה שוה פרוטה"
+   },
+   "problem": "The English belongs to another Rashi line (47) and does not translate this one.",
+   "fix": "\"And when he leaves a peruta's worth with her, it is betrothal\" - so we see that since he sold her and knows"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "\"And when he leaves a peruta's worth with her, it is betrothal\" - so we see that since he sold her and knows",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47
+    ],
+    "quote": "למחילה: מלמד שמוכרה לפסולים"
+   },
+   "problem": "The English belongs to line 1 and does not translate this one.",
+   "fix": "that can be waived. \"It teaches that he may sell her to disqualified men\" -"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "even though he had [the ability] to betroth her with it [the money] after a time,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "שהאדון יכול ליעדה לאחר זמן"
+   },
+   "problem": "The English belongs to line 30, not to this line.",
+   "fix": "that the master can designate her after a time, it was with his [the father's] consent, and it is as if he says to her, \"Accept"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "that the master can designate her after a time, it was with his [the father's] consent",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "אע\"ג דה\"ל לקדושי בהו"
+   },
+   "problem": "The English belongs to line 2, not to this line.",
+   "fix": "even though he had [the ability] to betroth her with it [the money] after a time,"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "with those permitted by a [plain] prohibition",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "תופסין בחייבי לאוין"
+   },
+   "problem": "Chayvei lavin are those forbidden by a prohibition, not permitted.",
+   "fix": "with those forbidden by a [plain] prohibition"
+  },
+  {
+   "id": "F16",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-019b-l25].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 gloss contradicts Rashi",
+   "quote": "would hold that the designation does not take effect even if the master had said at the time of the acquisition",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-019b-l25",
+    "quote": "הָא לָא אֲמַר"
+   },
+   "problem": "Rashi (lines 36-43) says the lesson is that another man who says only 'after thirty days' is like the master's sale, so she goes to the second; the gloss instead makes the lesson about a master who explicitly said it at the sale.",
+   "fix": "The baraita teaches that the two cases are alike: even though the money was given so the master could designate her later, she is betrothed to the second, and so too with a man who says only 'after thirty days'.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 586,
+  "rashiLinesChecked": 64,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "Rashi citations to 4b and Arakhin 29b against those pages"
+ ]
+}

@@ -1,0 +1,248 @@
+{
+ "reviewId": "mc1-12b-d2",
+ "daf": "12b",
+ "pageReading": "L1-4: Rav Chisda (continued from 12a) cites Yehudit and Rabbi Chiya: her mother's word does not forbid her to him. L4-7: the Sages say witnesses in Idit know it was worth a peruta that day; he answers they are not before us. L7-9: he cites Rabbi Chanina (witnesses in the north, should she be forbidden?). L9-11: Abaye and Rava reject this: leniency for a captive does not extend to a married woman. L11-14: part of that family remained in Sura; the Sages kept apart, because of Abaye and Rava, not Shmuel. L14-17: man betroths with a myrtle branch in the market; Rav Acha bar Huna asks Rav Yosef: flog him as Rav, require a get as Shmuel. L17-25: Rav's list of those he flogs, ending with a son-in-law living with his father-in-law; Rav Sheshet's case explained by suspicion. L26-28: Nehardea: only betrothal by intercourse without arrangement; some say even with arrangement. L28-33: man betroths with a myrtle mat worth less than a peruta, then with four zuz in it; she takes it and is silent; Rava: silence after the money is given is nothing. L33-37: Rava's proof from a baraita about a sela given as a deposit. L37-39: the Gemara asks what 'wanted' and 'did not want' mean; cut off at the foot (catchword L40).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara, giving the view of Abaye and Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "לאו היינו דר' חנינא"
+   },
+   "problem": "The step citing Rabbi Chanina is Rav Chisda's own support for his answer. Abaye and Rava are the ones who reject it.",
+   "fix": "Rav Chisda"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "should she be permitted?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "ותיאסר אביי ורבא"
+   },
+   "problem": "The Hebrew asks whether she should be forbidden; the text says permitted, which reverses Rabbi Chanina's point.",
+   "fix": "Her witnesses are in the north, and should she be forbidden?"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "ונגדיה רב ששת ההוא מידם הות דיימא"
+   },
+   "problem": "Nothing on the page or in Rashi says anything about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion: In this case Rav Yosef requires both flogging",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "שלח ליה נגדיה כרב ואצטריך גיטא כשמואל"
+   },
+   "problem": "The page gives Rav Yosef's answer in one case and states no halakhic conclusion; the Gemara then leaves the versions of Rav's practice undecided.",
+   "fix": "Rav Yosef's answer in this case: flog him, in accordance with Rav, and require a bill of divorce, in accordance with Shmuel. (Or leave empty.)"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that she already had it: she held on to it and did not throw it away.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47
+    ],
+    "quote": "נקטא לה ולא השלכתה"
+   },
+   "problem": "The Gemara says only that she took it and was silent. That she held on to it and did not throw it away is Rashi's explanation.",
+   "fix": "Rashi explains that she already had it: she held on to it and did not throw it away."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[7].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "What do the three terms mean?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "מאי רצתה ומאי לא רצתה"
+   },
+   "problem": "The Gemara asks about two expressions, 'she wanted' and 'she did not want', not three.",
+   "fix": "What do the two terms mean?"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S3",
+   "rule": "speaker label fits loosely",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "אמר להו תיקדוש בארבע זוזי"
+   },
+   "problem": "The words of this step are spoken by the man who betrothed her, not by the Gemara.",
+   "fix": "The man, answering them",
+   "doubt": true
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (P7)",
+   "quote": "says \"I am impure\", she is not believed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "אומרת טהורה אני"
+   },
+   "problem": "Rashi says she claims 'I am pure'; the English says impure.",
+   "fix": "says \"I am pure\", she is not believed. And he said"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "by [a court of] Jews, for he casts a slur on her children.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "על שבייתן ונתירם"
+   },
+   "problem": "This English belongs to another line (rashi 36); the line says 'about their captivity, and we will permit them. Her witnesses are on the side of'.",
+   "fix": "about their captivity, and we will permit them. \"Her witnesses are on the side of"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "about their captivity, and we will permit them.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "דמוציא לעז על בניה"
+   },
+   "problem": "This English belongs to rashi 14; the line says 'by [a court of] Jews, for he casts a slur on her children. Who torments'.",
+   "fix": "by [a court of] Jews, for he casts a slur on her children. \"Who torments"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "that silence after the giving of the money is nothing.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43
+    ],
+    "quote": "חשדוה ממנו"
+   },
+   "problem": "This English belongs to rashi 54; the line says they suspected her with regard to him.",
+   "fix": "suspicion about his mother-in-law because of him\" - they suspected her with regard to him;"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "suspicion about his mother-in-law because of him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54
+    ],
+    "quote": "דשתיקה דלאחר מתן מעות"
+   },
+   "problem": "This English belongs to rashi 43; the line says that silence after the giving of the money is nothing, and opens 'At the time of the giving of the money'.",
+   "fix": "that silence after the giving of the money is nothing. \"At the time of the giving of the money\" -"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 496,
+  "rashiLinesChecked": 57,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Cross-references cited by Rashi (Yevamot 65b, Ketubot, Sotah 27a, Pesachim 113a) were not looked up; only what the packet shows was checked."
+ ]
+}

@@ -1,0 +1,20 @@
+# English correction, Kiddushin 45a
+
+Correction of Sefaria's English, shown as an overlay marked "Corrected". Sefaria's text stays verbatim in the source layer.
+
+## kiddushin-045a-l13
+
+- Why: Rashi says the onlooker is misled by the requirement of a get: he sees that a get was demanded and concludes the betrothal was full and that the sister cannot be betrothed. He adds that the first betrothal is mentioned only in passing. The proposed words say exactly this; the current words tie the mistake to the first betrothal.
+- Sefaria: The Gemara clarifies: <b>She requires a bill of divorce,</b> as <b>perhaps the father desired the betrothal of</b> only <b>the second</b> man. Levirate betrothal is performed in the same manner as standard betrothal, i.e., by giving money. If the father did not desire the first betrothal she is not a <i>yevama</i>, and the second betrothal goes into effect, requiring a bill of divorce to end the betrothal. She <b>requires <i>ḥalitza</i>,</b> as <b>perhaps the father desired the betrothal of the first</b> man, in which case she is a regular <i>yevama</i>, who requires <i>ḥalitza</i> to be released from the <i>yavam</i>. <b>She requires refusal,</b> as <b>perhaps the father did not desire either the betrothal of the first</b> man <b>or the betrothal of the second</b> man. If she receives a bill of divorce and performs <i>ḥalitza</i>, <b>and</b> the second man proceeds to betroth her sister, people <b>will say</b> that the <b>betrothal does not take effect with her sister,</b> as they will think that the first betrothal was fully valid.
+- Corrected: The Gemara clarifies: <b>She requires a bill of divorce,</b> as <b>perhaps the father desired the betrothal of</b> only <b>the second</b> man. Levirate betrothal is performed in the same manner as standard betrothal, i.e., by giving money. If the father did not desire the first betrothal she is not a <i>yevama</i>, and the second betrothal goes into effect, requiring a bill of divorce to end the betrothal. She <b>requires <i>ḥalitza</i>,</b> as <b>perhaps the father desired the betrothal of the first</b> man, in which case she is a regular <i>yevama</i>, who requires <i>ḥalitza</i> to be released from the <i>yavam</i>. <b>She requires refusal,</b> as <b>perhaps the father did not desire either the betrothal of the first</b> man <b>or the betrothal of the second</b> man. If she receives a bill of divorce and performs <i>ḥalitza</i>, <b>and</b> the second man proceeds to betroth her sister, people <b>will say</b> that the <b>betrothal does not take effect with her sister,</b> as they will see that a bill of divorce was needed and think that the betrothal it ended was fully valid.
+- Blind outside checker A (opus): CONFIRMED. Steinsaltz's Hebrew commentary explains it by the first marriage, as the current words do; that is not Rashi.
+  - Rashi, Kiddushin 45a:3 (s.v. keitzad): https://www.sefaria.org/Rashi_on_Kiddushin.45a.3
+  - Tosafot, Kiddushin 45a:4:1: https://www.sefaria.org/Tosafot_on_Kiddushin.45a.4.1
+  - Tosafot Ri HaZaken, Kiddushin 45a:2: https://www.sefaria.org/Tosafot_Ri_HaZaken_on_Kiddushin.45a.2
+  - Kollel Iyun Hadaf outline, Kidushin 45: https://www.dafyomi.co.il/kidushin/points/kd-ps-045.htm
+- Blind outside checker B (sonnet): CONFIRMED. Steinsaltz (Hebrew) has the current reading (first marriage was certain); as a wording item it follows another explanation than Rashi's.
+  - Rashi 45a: https://www.sefaria.org/Rashi_on_Kiddushin.45a.3
+  - Tosafot 45a: https://www.sefaria.org/Tosafot_on_Kiddushin.45a.4
+  - Soncino footnotes 45a: https://halakhah.com/pdf/nashim/Kiddushin.pdf
+  - Dafyomi outline 45a: https://www.dafyomi.co.il/kidushin/points/kd-ps-045.htm
+- Approval: D approved correcting Sefaria English lines confirmed by two blind outside checks (decision card 2026-12-09) and on 2026-12-17 asked for five outside sources on flagged lines and handed the decision to Claude; the request of 2026-12-22 for all of Kiddushin asks for the same check. Held reading that clashes with the Rashi on the page: both blind outside checkers (opus, sonnet) found the new wording right by Rashi.

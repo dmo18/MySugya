@@ -1,0 +1,252 @@
+{
+ "reviewId": "mc1-20a-c1",
+ "daf": "20a",
+ "pageReading": "Lines 1-5: end of Rabbi Eliezer's view in the baraita begun on the previous amud: leamah teaches a sale to relatives; the a fortiori from unfit men is refuted because they can designate her and relatives cannot. 5-7: Rabbi Meir learns unfit men from Rabbi Eliezer's source and holds like the Rabbis about relatives. 7-13: two baraitot (father yes, son no; neither); the first also follows the Rabbis, who concede where designation is possible. 13-16: baraita on begapo, two readings: with his body, and (Rabbi Eliezer ben Yaakov) alone. 16-20: Rava: not freed by loss of limbs; Abaye: that is from 'she shall not go out'; answer: one might have said he is paid for the eye and also goes free. 20-24: Rav Nachman bar Yitzchak: only a slave with wife and children is given a Canaanite maidservant. 25-31: baraita: value rose or fell, only a maneh is counted; sold to a non-Jew, and to a Jew by sachir-sachir. 31-38: Abaye like Ben Azzai; one of the Rabbis asks why leniently; the Torah was lenient to him, 'with you' in food and drink; like buying a master. 38-40: perhaps only food and drink, but strict on redemption, from Rabbi Yosei son of Rabbi Chanina. 40-53: his baraita: trade in Sabbatical produce, then movables, fields, house, daughter, interest, himself; interrupted at 45-48 by the wording question and Rav Huna, and at 49-51 by the Gemara on the daughter. 53-55: sold to a ger, to a resident stranger, to a non-Jew; 'le'eker' is cut off, catchword 'zeh'. The challenge of line 38 is left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "about relatives he disagrees with the Rabbis",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "סבר לה כרבנן"
+   },
+   "problem": "The Gemara says Rabbi Meir holds LIKE the Rabbis about relatives, not against them. It also contradicts argumentFlow step 6 of the same topic.",
+   "fix": "about relatives he agrees with the Rabbis, who say that he may not sell her to relatives"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Mishnah for baraita)",
+   "quote": "The Mishnah that forbids both fits the Rabbis",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "ותניא אידך"
+   },
+   "problem": "The source that forbids both a sale to his father and to his son is a baraita (\"tanya idakh\"), not a Mishnah.",
+   "fix": "The baraita that forbids both fits the Rabbis."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "בגופו נכנס בגופו יצא רבי אליעזר בן יעקב אומר יחידי נכנס"
+   },
+   "problem": "The baraita gives two readings, \"with his body\" and \"alone\", not three. The fields themselves list only two, and the summary says two.",
+   "fix": "two readings / read in two ways / between the two readings / read in two ways"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page, a single case turned into a general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "לא סלקא דעתך מדאקיל רחמנא לגביה"
+   },
+   "problem": "Nothing on the page states such a rule. The passage goes the other way: verses that could be read either way are read leniently for the slave.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "מנין שאין מחשבין לו אלא מנה"
+   },
+   "problem": "The page gives a baraita's teaching and never says that the halacha follows it. The leniency about redemption is challenged at line 38 and left open on this amud.",
+   "fix": "Leave finalRuling empty, or state it only as the baraita's ruling without \"The halacha follows this conclusion\"."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44
+    ],
+    "quote": "לא באת לידו עד שמוכר את ביתו"
+   },
+   "problem": "The step about selling the house is still the baraita of Rabbi Yosei son of Rabbi Chanina. The Gemara's own question about its wording begins only at \"mai shna\" (line 45).",
+   "fix": "Rabbi Yosei son of Rabbi Chanina, in a baraita"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[8].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Huna, cited by the Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48
+    ],
+    "quote": "לא באת לידו עד שמוכר את בתו"
+   },
+   "problem": "Rav Huna's statement ends with the repeated sin (lines 46 to 48). The step about selling the daughter resumes the baraita of Rabbi Yosei son of Rabbi Chanina.",
+   "fix": "Rabbi Yosei son of Rabbi Chanina, in a baraita"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English says the opposite of the Hebrew",
+   "quote": "with those [permitted] on pain of karet",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "בחייבי כריתות"
+   },
+   "problem": "Rashi speaks of unions forbidden on pain of karet, with which betrothal does not take hold. \"Permitted\" reverses this.",
+   "fix": "with those [forbidden] on pain of karet, as [stated] below (daf 66b)."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "attention to the punishment coming upon him, to turn back",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "לפעולת שש שנים ויתן לו שליש מנה"
+   },
+   "problem": "The English belongs to Rashi line 53. This line finishes the calculation of two hundred over six years.",
+   "fix": "for the work of six years, and let him give him a third of a maneh."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "for the work of six years, and let him give him a third of a maneh.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53
+    ],
+    "quote": "לבו לפורענות הבא עליו לחזור בו"
+   },
+   "problem": "The English belongs to Rashi line 27. This line explains \"he did not notice\".",
+   "fix": "attention to the punishment coming upon him, to turn back"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "since the passage about lending at interest is adjacent to the passage of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "תורה כבן עזאי שהיה דר בטבריא"
+   },
+   "problem": "The English belongs to Rashi line 67. This line is about Ben Azzai, who lived in Tiberias.",
+   "fix": "Torah, like Ben Azzai, who lived in Tiberias,"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[67].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "Torah, like Ben Azzai, who lived in Tiberias,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     67
+    ],
+    "quote": "הואיל ופרשת רבית סמוכה לפרשת"
+   },
+   "problem": "The English belongs to Rashi line 37. This line explains the adjacency of the interest passage to the sale of a house.",
+   "fix": "since the passage about lending at interest is adjacent to the passage of"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 758,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 23
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page",
+  "Rashi's cross-references to Kiddushin 66b and Bekhorot 58a, and his Tosefta reading, which are not in the packet",
+  "writeupFieldsChecked counts every stored leaf value of the write-up, ids and line numbers included"
+ ]
+}

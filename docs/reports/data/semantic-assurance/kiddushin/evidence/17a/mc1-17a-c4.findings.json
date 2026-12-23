@@ -1,0 +1,281 @@
+{
+ "reviewId": "mc1-17a-c4",
+ "daf": "17a",
+ "pageReading": "L1 baraita (continued from 16b): even sick? 'and in the seventh he shall go out'. L1-5 Rav Sheshet: runaway met by Jubilee; one might think he is sent away 'from you' and given the gift; kamashma lan not. L5-9 Gemara: even sick all six? baraita: sick three, worked three, not obligated; sick all six, obligated; Rav Sheshet: needlework. L9-14 Gemara: the baraita is self-contradictory about four years; four is like six, obligated. L14-18 baraita: R Meir five sela per kind = fifteen; R Yehuda thirty like a slave; R Shimon fifty like valuations. L18-29 R Meir: total not to be reduced; reikam from firstborn; reikam written first applies to each kind; not olat reiyah because 'has blessed you'. L29-44 R Yehuda: netinah from slave; why not valuations: grasp little, slave from slave. R Shimon: netinah from valuations; lowest? 'has blessed you'; why not slave (same two reasons); R Shimon learns mikha mikha. L44-53 why flock etc. for R Yehuda and R Shimon: baraita includes all that is in blessing; R Shimon excludes money, R Eliezer b Yaakov mules; reasons; why flock and threshing floor; why winepress, open; catchword lemar.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title",
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].argumentFlow[8].text",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].misconceptions[1].correction",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "for Rabbi Shimon, and \"becomes poor\" from valuations for Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "ר' שמעון מיכה"
+   },
+   "problem": "Rabbi Yehuda and Rabbi Shimon are exchanged through topic 3. Rabbi Yehuda says thirty (learned from the slave) and Rabbi Shimon says fifty (from valuations), and it is Rabbi Shimon who learns \"becomes poor\".",
+   "fix": "Exchange the two names throughout the topic: Rabbi Yehuda thirty from the slave; Rabbi Shimon fifty, finally from \"becomes poor\"."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "but the Mishnah says \"and in the seventh he shall go out\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "יכול אפילו חלה ת\"ל ובשביעית יצא"
+   },
+   "problem": "These words are a verse (Exodus 21:2) cited in a baraita, not a Mishnah.",
+   "fix": "but the verse says \"and in the seventh he shall go out\""
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Sheshet",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "הא גופא קשיא"
+   },
+   "problem": "The difficulty within the baraita is raised by the anonymous Gemara; Rav Sheshet's words ended with needlework.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "is not exempt to complete the time",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "חלה שלש ועבד שלש אין חייב להשלים"
+   },
+   "problem": "The baraita says one who was sick three and worked three is not obligated to complete; the text says the opposite.",
+   "fix": "is not obligated to complete the time"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "a link between three passages that share a word",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "יליף ריקם ריקם מבכור"
+   },
+   "problem": "The gezerah shavah links two passages, the severance gift and the firstborn.",
+   "fix": "a link between two passages that share a word"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[9].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "that one is only three silver coins",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "דליתיה אלא שתי כסף"
+   },
+   "problem": "Rashi says the burnt offering of appearance is only two silver coins.",
+   "fix": "that one is only two silver coins"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "עבד מעבד הוה ליה למילף"
+   },
+   "problem": "Nothing on the page speaks of later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "ר' שמעון מיכה מיכה גמר"
+   },
+   "problem": "The page states no halakhic ruling; this is a derivation in a dispute it does not decide.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed",
+   "quote": "and he is exempt to complete",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "והוא חייב להשלים"
+   },
+   "problem": "The Hebrew says he is obligated to complete, not exempt.",
+   "fix": "all six, and he is obligated to complete."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "objection, until \"a slave from a slave he should have",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "דהכי קתני כי חלה שלש"
+   },
+   "problem": "The English belongs to another Rashi line (36).",
+   "fix": "\"He becomes, etc.\" - for this is what it teaches: if he was sick three [years],"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "for this is what it teaches: if he was sick three",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "קושיא היא עד עבד מעבד הוה ליה"
+   },
+   "problem": "The English belongs to Rashi line 5.",
+   "fix": "objection, until \"a slave from a slave he should have"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "were saying that Rabbi Shimon learned from his teacher",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "מיכה מיכה גמר. אין אדם דן ג\"ש"
+   },
+   "problem": "The English belongs to Rashi line 41.",
+   "fix": "learn\". \"He learned 'becomes poor' 'becomes poor'\" - a person does not make a gezerah shavah"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "a person does not make a gezerah shavah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "אמרינן דרבי שמעון גמר מרביה"
+   },
+   "problem": "The English belongs to Rashi line 37.",
+   "fix": "were saying that Rabbi Shimon learned from his teacher"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 451,
+  "rashiLinesChecked": 54,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "Printed Hebrew against a scan of the Vilna page",
+  "Previous amud statements beyond the context lines given"
+ ]
+}

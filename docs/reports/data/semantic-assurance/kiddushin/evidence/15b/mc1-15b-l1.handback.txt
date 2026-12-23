@@ -1,0 +1,15 @@
+Claim ledger audit of Kiddushin 15b, id mc1-15b-l1.
+
+Entries filled: 264 of 264 in three topics (229 SEMANTIC, 35 METADATA with their own note).
+Claims quoted: 416, each with Hebrew from the Gemara lines, Rashi or, for the one background item, 15a line 58.
+Defects recorded: S1 0, S2 0, S3 0.
+Checker result: PASS (ledger-check, final run).
+End states: s01 COMPLETE, s02 COMPLETE, s03 MID_SENTENCE (the baraita is cut off at the catchword). No stale content sweep category was found true.
+
+What I checked: every template field against the Hebrew lines and Rashi; all 63 source links on steps and quiz answers against their printed lines; the three line ranges (1-10, 10-35, 35-42). I also read the Rashi helper English, the Rashi placement and the Sefaria English against the Hebrew once, outside the ledger, and saw nothing to report.
+
+One thing to know: the first checker run failed only because the background item quotes 15a and the template's continuity field for s01 was null. The brief does not mention that field. I filled it (15a lines 58-59, "as was taught" leads into the baraita of 15b line 1), because the page shows it, and the check then passed. No quote was changed.
+
+Not checked: the Hebrew letters against a printed Vilna, any outside source or edition, how the app draws the page, and topic tags, requiresUnderstanding and the empty final rulings, which have no ledger entry (I only saw that the rulings are empty).
+
+File: /home/user/w/rv/mc1-15b-l1/mc1-15b-l1.ledger.json

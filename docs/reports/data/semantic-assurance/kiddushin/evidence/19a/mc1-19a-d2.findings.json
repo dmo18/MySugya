@@ -1,0 +1,283 @@
+{
+ "reviewId": "mc1-19a-d2",
+ "daf": "19a",
+ "pageReading": "L1-6: 'Is it different?' (ends the 18b challenge); Gemara: for Rav Nachman bar Yitzchak (original money given for betrothal even per R. Yosei b. R. Yehuda), how is it established? As R. Eliezer: no slavery after slavery, but slavery after marriage yes. L6-18: Reish Lakish asks about designating for a minor son; R. Zeira brings proof from the adultery verse (excludes wife of a minor); Gemara turns it around; Rav Ashi: a yavam of nine years and a day; one might think one who has relations with her is liable for a married woman, kamashma lan not. L18-29: R. Aivu in R. Yannai's name: designation only by adult and only with da'at; explained as rule plus reason, or her knowledge (Abaye b. R. Abbahu: must inform her; following R. Yosei b. R. Yehuda; Rav Nachman bar Yitzchak: even if money given for betrothal, ye'adah differs). L29-35: baraita: time in the day for redemption; R. Yosei b. R. Yehuda: a peruta's work, betrothed; inference money not for betrothal; Rav Nachman bar Yitzchak: vehefdah differs. L35-40: Rava in Rav Nachman's name: minor daughter may accept her betrothal; betrothal with a secured loan, from R. Yosei b. R. Yehuda; sentence unfinished; L41 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Nachman bar Yitzchak brings a proof from the verse about adultery",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "אמר רבי זירא תא שמע"
+   },
+   "problem": "The proof from the adultery verse is brought by Rabbi Zeira, not Rav Nachman bar Yitzchak. The same error is in the speaker of steps 3 and 4 and in the quiz question, and contradicts the page summary.",
+   "fix": "Rabbi Zeira brings the proof (speaker of steps 3 and 4; quiz: 'Rabbi Zeira's proof')."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[14].speaker",
+    "sugyot[1].misconceptions[1].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Zeira says that it can fit the other view too",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "רב נחמן בר יצחק אמר אפילו תימא לקידושין"
+   },
+   "problem": "The answer that it can fit the view that the original money was given for betrothal is Rav Nachman bar Yitzchak's, not Rabbi Zeira's. Step 15's speaker and misconception 2 repeat the error.",
+   "fix": "Rav Nachman bar Yitzchak says that it can fit the other view too."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction / reversed word",
+   "quote": "another man who has relations with her is exempt for relations with a married woman",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "הבא עליה מתחייב באשת איש"
+   },
+   "problem": "The Hebrew says that one might have thought that one who has relations with her is liable for a married woman, and the verse teaches otherwise. The write-up says 'exempt', which reverses the conclusion.",
+   "fix": "You might have said that ... another man who has relations with her is liable for relations with a married woman. The verse teaches us that this is not so."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Nachman bar Yitzchak",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "מכאן א\"ר יוסי ברבי יהודה"
+   },
+   "problem": "The ruling about a peruta's worth of work is said by Rabbi Yosei son of Rabbi Yehuda (in the baraita), not by Rav Nachman bar Yitzchak.",
+   "fix": "Rabbi Yosei son of Rabbi Yehuda"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "שאני הכא דאמר רחמנא והפדה"
+   },
+   "problem": "Nothing on the page says anything about later practice; the unit ends with Rav Nachman bar Yitzchak's explanation.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rava reports three rulings in the name of Rav Nachman",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     38
+    ],
+    "quote": "אמר רבא אמר רב נחמן אומר אדם לבתו קטנה"
+   },
+   "problem": "Only two rulings are reported (the minor daughter and the loan with collateral). The text then lists only two and says 'both'.",
+   "fix": "Rava reports two rulings; misconception: 'only one of these two rulings'."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "אמר רבא אמר רב נחמן אומר אדם לבתו קטנה"
+   },
+   "problem": "The page reports Rav Nachman's rulings but never says the halacha follows them.",
+   "fix": "Rava said in the name of Rav Nachman: ... (without 'The halacha follows this conclusion'), or leave empty."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that this makes it the father's betrothal",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     3
+    ],
+    "quote": "במאי מוקים לה"
+   },
+   "problem": "The Gemara only asks how he establishes the source. That it is the father's betrothal is Rashi's explanation (Rashi lines 3 and 4), not a statement of the Gemara.",
+   "fix": "Rashi explains that this makes it the father's betrothal, and then it is hard to see how he sells her again."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "and nevertheless the verse excluded her [the wife of a minor] from the death penalty",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     3
+    ],
+    "quote": "היא מתקדשת דקידושין דאב נינהו"
+   },
+   "problem": "The English belongs to Rashi line 10. This line says she becomes betrothed, it is the father's betrothal, how does he establish it, even if only betrothal.",
+   "fix": "that she becomes betrothed, so it is the father's betrothal, \"how does he establish it?\" - and even if [designation] makes [only] a betrothal,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "that she becomes betrothed, so it is the father's betrothal",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10,
+     10
+    ],
+    "quote": "ומיהו מיעטה קרא ממיתה"
+   },
+   "problem": "The English belongs to Rashi line 3. This line says the verse nevertheless excluded her from the death penalty.",
+   "fix": "and nevertheless the verse excluded her [the wife of a minor] from the death penalty. \"That by Torah law"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "except by an adult. \"That he must inform her\" - this is our reading.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "לשפחות אחר שפחות"
+   },
+   "problem": "The English belongs to Rashi line 16. This line is the lemma 'into slavery after slavery' and 'for he expounds'.",
+   "fix": "\"Into slavery after slavery\" and so on. For he expounds:"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "into slavery after slavery\" and so on. For he expounds:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16,
+     16
+    ],
+    "quote": "אלא בגדול: שצריך ליעדה"
+   },
+   "problem": "The English belongs to Rashi line 5. This line says 'except by an adult. That he must inform her, this is our reading'.",
+   "fix": "except by an adult. \"That he must inform her\" - this is our reading."
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "so that she rejects it upon herself",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24,
+     24
+    ],
+    "quote": "ואם אינו מודיעה שתקבל עליה"
+   },
+   "problem": "שתקבל עליה means that she should accept it upon herself, not reject it.",
+   "fix": "and if he does not inform her so that she accepts it upon herself, there is no"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 40,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Verse numbers were checked from memory, not against a printed Tanakh.",
+  "Niddah 45a citation in Rashi line 13 not verifiable from the packet.",
+  "Visual layout of the page was not rendered."
+ ]
+}

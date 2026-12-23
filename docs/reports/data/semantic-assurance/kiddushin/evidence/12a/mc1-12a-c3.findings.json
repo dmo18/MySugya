@@ -1,0 +1,276 @@
+{
+ "reviewId": "mc1-12a-c3",
+ "daf": "12a",
+ "pageReading": "Lines 1-4: rejection of the suggestion at the end of 11b: deduction is like designation; where he cannot designate, or she cannot deduct, the sale is no sale. 4-7: so Beit Shammai derive betrothal from the maidservant: not with a peruta (Rashi: the conclusion of Reish Lakish's words). 7-9: Gemara asks why not half a dinar or two perutot; once a peruta is excluded, a dinar. 9-10: Rava's separate reason, not like hefker. 10-12: Beit Hillel, a peruta; Rav Yosef thinks any amount; Abaye objects from one eighth of an issar. 12-15: not only Moses' generation, for Rabbi Simai (Rav Dimi) and Rabbi Dostai, Yannai and Oshaya (Ravin) estimated it. 15-19: Rav Yosef objects from two sela, more than 2,000; an old man learned close to 2,000; it is 1,536, past the half. 19-29: Abaye to Rav Dimi: do you and Ravin follow the first tanna (1/8) and Rabban Shimon ben Gamliel (1/6)? 29-31: Rav Dimi: both follow the first tanna; issar dear, 24 to a zuz, or cheap, 32. 31-33: Shmuel: a date, perhaps worth a peruta in Media; the mishna is certain betrothal, Shmuel doubtful. 34-36: bundle of rags, Rav Shimi bar Chiya before Rav; same question and answer. 36-39: kuchla stone, Rav Chisda does not hold as Shmuel. 39-40: his mother says it was worth a peruta that day; Rav Chisda: not in your power to forbid her to the later man. 41: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].argumentFlow[5].label",
+    "sugyot[0].argumentFlow[5].speaker",
+    "sugyot[0].quizSeeds[1].question",
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Reish Lakish",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "רבא אמר היינו טעמא"
+   },
+   "problem": "The reason that the daughters of Israel should not be like ownerless property is said by Rava, not Reish Lakish. The page summary, the shown English and this topic's own source note (\"Rava said\") all name Rava.",
+   "fix": "Replace Reish Lakish with Rava in every one of these fields."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker",
+    "sugyot[0].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "מסקנא דמילתא דר\"ל היא"
+   },
+   "problem": "Rashi says the derivation from the maidservant is the conclusion of the words of Reish Lakish. Rava is the one who gives the other reason, on line 9.",
+   "fix": "Speaker \"Reish Lakish, as Rashi explains\"; text \"Rashi explains that this is the conclusion of the words of Reish Lakish.\""
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Reish Lakish, as Rashi explains",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "כיון דאפיקתיה מפרוטה אוקמה אדינר"
+   },
+   "problem": "The answer to the half-dinar question is given by the Gemara without a name. Rashi on these words names no speaker; his remark about Reish Lakish is on the derivation in lines 4 to 7.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "He also accepts the idea that this amount was only for the generation of Moses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "וכ\"ת ה\"מ בדורו של משה"
+   },
+   "problem": "Abaye raises this idea only to reject it, from the reports that later Sages also estimated the peruta. The sentence also contradicts its own \"because\" clause and steps 4 and 5.",
+   "fix": "He also rejects the idea that this amount was only for the generation of Moses, because ..."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that this is half of the second thousand, passed by thirty-six",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "אלף השני מחציו שלשים וששה"
+   },
+   "problem": "The Gemara says only that it has passed the half. That this is the half of the second thousand, passed by thirty-six, is Rashi's explanation.",
+   "fix": "Rashi explains that this is half of the second thousand, passed by thirty-six."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "כמה היא פרוטה אחד משמנה"
+   },
+   "problem": "No line of this topic says that the halacha follows this. The amud also cites one sixth, and the topic's own resolution says Rav Yosef is not said to have taken back his view.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "ולא קשיא הא דאיקור איסורי"
+   },
+   "problem": "Nothing in this topic speaks of doubt or stringency. Rav Dimi only reconciles two figures by the value of the issar.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Chisda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "והאמר שמואל חיישינן"
+   },
+   "problem": "The objection from Shmuel about the bundle of rags is asked by the Gemara. Rav Chisda appears only in the next case and does not hold as Shmuel does.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "This is about certain betrothal",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "וגירוע נמי כייעוד"
+   },
+   "problem": "The English belongs to Rashi line 56. This line says that deduction is like designation, and that the derivation of betrothal is Reish Lakish's conclusion.",
+   "fix": "and deduction, too, is like designation. \"Just as designation, even though\" etc. \"And the betrothal of a woman\" etc. - this is the conclusion of the words of Reish Lakish, who concludes and says that Beit Shammai's reason is as Chizkiya [said]. \"So a woman"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "and deduction, too, is like designation",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56
+    ],
+    "quote": "הא בקידושי ודאי"
+   },
+   "problem": "The English belongs to Rashi line 4. This line explains certain betrothal: an item worth a peruta in its place.",
+   "fix": "\"This is about certain betrothal\" - if it is worth a peruta in its place, it is certain betrothal, and if another man came and betrothed her afterwards, she is permitted to the first and does not need a bill of divorce from the second; and if"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "for I learned it, and \"close to two thousand\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "הפחותין מדינר"
+   },
+   "problem": "The English belongs to Rashi line 32. This line ends the comment on betrothals of less than a dinar and opens the comment on \"any amount\".",
+   "fix": "that are less than a dinar. \"Any amount\" - whatever [amount]"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "that are less than a dinar.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "דאנא תנינא לה וקרוב לאלפים"
+   },
+   "problem": "The English belongs to Rashi line 12. This line is the old man saying that he learned it as \"close to two thousand\".",
+   "fix": "for I learned it, and \"close to two thousand\""
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "she is not forbidden to another man without a bill of divorce",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57
+    ],
+    "quote": "ואינה מותרת לאחר בלא גט"
+   },
+   "problem": "Rashi says that she is not permitted to another man without a bill of divorce. The English says the opposite.",
+   "fix": "and she is not permitted to another man without a bill of divorce"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 668,
+  "rashiLinesChecked": 61,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed page or scan, which the packet does not contain.",
+  "Rashi references to 18b and to Torat Kohanim were checked only for translation, not against those sources."
+ ]
+}

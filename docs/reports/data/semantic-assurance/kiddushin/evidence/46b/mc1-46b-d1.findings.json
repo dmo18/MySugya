@@ -1,0 +1,251 @@
+{
+ "reviewId": "mc1-46b-d1",
+ "daf": "46b",
+ "pageReading": "Lines 1-9: 1 ends Rava's three inferences from 46a: money in general is returned. 1-9 one who betroths his sister: Rav, returned (he knew, gave as a deposit, did not say so since she would not accept); Shmuel, a gift (he knew, gave as a gift, did not say so since it would embarrass her). Lines 10-25: Ravina objects from challah separated as flour, which is not challah and is stolen property in the priest's hand; why not a gift? Answer: a ruin, the priest may knead it with his own small amount and eat tevel; he knows the rule and not the reason, and thinks he waived his trouble. Let it be terumah and separate again, as from a perforated vessel for an unperforated one? In two vessels he listens, in one he does not. Lines 25-34: second answer, the priest listens but the householder thinks his dough is in order; he thinks the priest accepted the trouble. Let him separate again, as from unperforated for perforated? Same answer, two vessels and one. Lines 34-42: objection from the bitter cucumber and spoiled melon; there it is proper terumah by Torah law, from Rabbi Ilai's reading of the verse on bearing sin. Lines 42-43: Rava said, cut off, with the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava (continued from 46a)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "ושמואל סבר"
+   },
+   "problem": "These lines give Shmuel's reasoning ('and Shmuel holds'), stated by the Gemara. Rava does not speak here.",
+   "fix": "Gemara, explaining Shmuel"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "רב אמר מעות חוזרים"
+   },
+   "problem": "The page says nothing about later practice. The dispute is left standing.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: Rav and Shmuel agree that the man knows the betrothal does not take effect",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "ושמואל אמר מעות מתנה"
+   },
+   "problem": "The dispute of Rav and Shmuel is undecided on this page and the topic's own resolution says so. No line states a halacha.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states five fourths as five lugin, a measure of volume",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "חמשה לוגין צפורים"
+   },
+   "problem": "The Gemara says only 'five fourths of flour'. The explanation as five lugin is Rashi's.",
+   "fix": "Rashi explains five fourths as five lugin, a measure of volume"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "separating from what is obligated for what is liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53
+    ],
+    "quote": "מן החיוב על הפטור"
+   },
+   "problem": "Rashi says from the obligated for the exempt. 'Liable' reverses the second term and removes the point of the case.",
+   "fix": "separating from what is obligated for what is exempt"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 under P7, reversed term",
+   "quote": "from what is obligated for what is liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53
+    ],
+    "quote": "מן החיוב על הפטור"
+   },
+   "problem": "הפטור means the exempt, not the liable.",
+   "fix": "which is from what is obligated for what is exempt."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "with three vessels he listens",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "בתרי מאני צאית"
+   },
+   "problem": "The Gemara says two vessels, not three.",
+   "fix": "with two vessels he listens"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "אם אינו קדוש נשיאות חטא למה"
+   },
+   "problem": "Nothing on the page mentions the Rambam or a later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 under P7, English of another line",
+   "quote": "say that it should be returned to be tevel, in which case he [the owner] would mix it with his produce",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "לגולגולת והעומר עשירית האיפה"
+   },
+   "problem": "This is the English of Rashi line 69. Line 18 completes 'an omer for each head' and says the omer is a tenth of the eifah.",
+   "fix": "for each head\". And the omer is a tenth of the eifah,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[69].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 under P7, English of another line",
+   "quote": "And the omer is a tenth of the eifah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     69
+    ],
+    "quote": "למימר ליהדרה להיות טבל"
+   },
+   "problem": "This is the English of Rashi line 18. Line 69 says one cannot tell him to return it to be tevel, and that there is no decree because of a ruin.",
+   "fix": "say that it should be returned to be tevel, in which case he [the owner] would mix it with his produce; and the decree because of a ruin is also not there, for even if he does not listen to you and eats the rest, there is no Torah prohibition,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 under P7, English of another line",
+   "quote": "they have left over a desert log and an egg and a fifth",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "שבעה לוגין פשו להו שתי לוגין"
+   },
+   "problem": "This is the English of Rashi line 29. Line 22 says a tenth of 70 lugin is seven lugin, with two lugin left over.",
+   "fix": "is seven lugin. Two lugin are left over, which are"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 under P7, English of another line",
+   "quote": "is seven lugin. Two lugin are left over, which are",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "פשו להו לוג מדברי וביצה וחומש"
+   },
+   "problem": "This is the English of Rashi line 22. Line 29 says that a desert log and an egg and a fifth are left over.",
+   "fix": "they have left over a desert log and an egg and a fifth,"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 560,
+  "rashiLinesChecked": 71,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Verse and Mishnah reference numbers in the shown English were checked from memory only, since no outside source may be opened.",
+  "The Old French word in Rashi line 68 was not checked against a dictionary.",
+  "writeupFieldsChecked counts every stored leaf value of the write-up, ids and line numbers included."
+ ]
+}

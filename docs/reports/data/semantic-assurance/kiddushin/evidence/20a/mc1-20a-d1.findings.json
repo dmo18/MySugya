@@ -1,0 +1,292 @@
+{
+ "reviewId": "mc1-20a-d1",
+ "daf": "20a",
+ "pageReading": "Lines 1-5: end of R. Eliezer's statement: leamah teaches sale to relatives; a kal vachomer from unfit men is refuted because they can designate and relatives cannot. 5-7: R. Meir learns unfit men from R. Eliezer's verse and holds like the Rabbis on relatives. 7-13: two baraitot, father but not son / neither; the first also follows the Rabbis, who agree where designation is possible (Rashi: through the grandfather's other son). 13-20: begapo, 'with his body' or (R. Eliezer b. Yaakov) 'alone'; Rava: no release through tips of limbs; Abaye: known from 'she shall not go out'; answer: one would have thought he gets the eye's value and goes free. 20-24: Rav Nachman b. Yitzchak: only a slave with wife and children is given a Canaanite maidservant. 25-31: baraita: rise or fall in value, only a maneh is counted, for one sold to a non-Jew, and by sachir-sachir to a Jew. 31-34: Abaye like Ben Azzai; one of the Rabbis asks why expound leniently. 34-38: because the Torah was lenient, 'with you' in food and drink; like buying a master. 38-40: perhaps only for food and drink, and redemption should be strict, from R. Yosei b. R. Chanina. 40-54: chain: movables, fields, house, (Rav Huna on repeated sin), daughter (better than interest), interest, himself, to a ger, ger toshav, non-Jew. 54-55: 'le'eker' is cut off, catchword zeh. The strictness suggestion is left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "מודו רבנן היכא דאיכא צד יעוד"
+   },
+   "problem": "The page only says that the Rabbis agree where designation is possible. Nothing here is about doubt or a general rule of stringency.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "אמר רבא לומר שאינו יוצא בראשי אברים"
+   },
+   "problem": "Rava, not Abaye, explains 'with his body' as not going free through the loss of the tips of the limbs. The topic exchanges the two sages (and contradicts the glossary, which says Rava).",
+   "fix": "Rava"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "א\"ל אביי ההוא מלא תצא כצאת העבדים"
+   },
+   "problem": "Abaye, not Rava, objects that this is learned from 'she shall not go out as the slaves go out'. The resolution should speak of Abaye's objection to Rava.",
+   "fix": "Abaye (and in the resolution: 'Abaye's objection to Rava is answered')"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states: there is no law of going free through the loss of limbs at all.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "דאין דין יציאה בחסרון אברים"
+   },
+   "problem": "This sentence is Rashi's explanation. The Gemara says only 'it teaches us' (קמ\"ל).",
+   "fix": "Rashi explains: there is no law of going free through the loss of limbs at all."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "רבי אליעזר בן יעקב אומר יחידי נכנס יחידי"
+   },
+   "problem": "The topic gives two readings of a verse and decides nothing. The page states no halachic conclusion, and the topic's own resolution says that the Gemara does not decide.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "Being stringent with the slave about food and drink spares him suffering.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38
+    ],
+    "quote": "לענין אכילה ושתיה כי היכי דלא ליצטער"
+   },
+   "problem": "It is the leniency toward the slave in food and drink that spares him suffering. The strictness is suggested only for redemption.",
+   "fix": "Being lenient with the slave about food and drink spares him suffering."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong speaker on a quoted statement",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "רבי יוסי ברבי חנינא אומר בא וראה כמה קשה אבקה של שביעית"
+   },
+   "problem": "The words quoted in this step are those of Rabbi Yosei son of Rabbi Chanina in a baraita. With the speaker given only as the Gemara, 'his words' in the text points to nobody and the quotation is credited to the Gemara.",
+   "fix": "Rabbi Yosei son of Rabbi Chanina, in a baraita cited by the Gemara",
+   "doubt": true
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "his redemption. \"Lost value\" - he deteriorated.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "לקרובים אע\"ג שאין כאן יעוד שאין קדושין תופסין בה"
+   },
+   "problem": "The English belongs to Rashi line 29. Line 1 explains 'to relatives'.",
+   "fix": "\"To relatives\" - even though there is no designation here, since betrothal does not take hold with her. \"And Rabbi"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "even though there is no designation here, since betrothal does not take hold with her",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "גאולתו הכסיף נתקלקל שאין מחשבין"
+   },
+   "problem": "The English belongs to Rashi line 1. Line 29 ends the verse about redemption and explains 'lost value'.",
+   "fix": "his redemption. \"Lost value\" - he deteriorated. \"That we do not count"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "that it will not come to his hand to turn back in repentance",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "השביח שנתייקרה הפעולה או החליף"
+   },
+   "problem": "The English belongs to Rashi line 63. Line 25 speaks of the slave's rise in value.",
+   "fix": "gone up in value, for the work has become dearer or he has gained new"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[63].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "gone up in value, for the work has become dearer or he has gained new",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     63
+    ],
+    "quote": "בכך דלא תבא לידו שישוב בתשובה"
+   },
+   "problem": "The English belongs to Rashi line 25. Line 63 speaks of repentance not coming to his hand.",
+   "fix": "that it will not come to his hand to turn back in repentance"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "with those [permitted] on pain of karet",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "ואין קידושין תופסין בחייבי כריתות"
+   },
+   "problem": "Those liable to karet are forbidden, not permitted. The bracketed word reverses the sense.",
+   "fix": "with those [forbidden] on pain of karet, as [stated] below (daf 66b)."
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-020a-l05].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 gloss contradicts the Hebrew",
+   "quote": "to people of unflawed lineage or relatives",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-020a-l05",
+    "quote": "לִפְסוּלִין, נָפְקָא"
+   },
+   "problem": "The question is about selling her to people of flawed lineage (לפסולין). The gloss says 'unflawed', the opposite, and contradicts the answer in the same segment.",
+   "fix": "to people of flawed lineage or relatives"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[6].speaker"
+   ],
+   "severity": "S3",
+   "rule": "S3 speaker label looser than the page allows",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     34
+    ],
+    "quote": "א\"ל ההוא מרבנן לאביי"
+   },
+   "problem": "The question is put to Abaye and the reply follows directly, so the natural speaker is Abaye, as the shown English says. The Hebrew does not name him in the reply, so this is only a loose label.",
+   "fix": "Abaye (the reply is not marked with a name)",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 312,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 23
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page"
+ ]
+}

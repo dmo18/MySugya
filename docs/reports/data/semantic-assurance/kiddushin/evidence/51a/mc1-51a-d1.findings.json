@@ -1,0 +1,279 @@
+{
+ "reviewId": "mc1-51a-d1",
+ "daf": "51a",
+ "pageReading": "Lines 1-3: Abaye's objection to Rabbah (begun on 50b): too much tithe leaves the produce fixed and the tithes ruined; why, if what cannot be sequential cannot be simultaneous? 3-5: he answers him that tithe works by halves, even half a grain. 5-8: animal tithe has neither halves nor sequence, yet Rava said two that came out tenth and were called tenth are tenth and eleventh mixed. 8-9: animal tithe is different since it works in error, as a mishnah teaches (ninth, tenth, eleventh all sanctified). 9-12: thanks offering loaves work neither in error nor in sequence, yet with eighty loaves Chizkiyah says forty are sanctified and Rabbi Yochanan says not. 12-15: Rabbi Yehoshua ben Levi: all agree in two explicit cases; they dispute only the unspecified case, backup or large offering. 15-16: why did Rava answer like Rabbah and not from betrothal not open to relations? He spoke by the words of Rami bar Chama. 17-20: Abaye says such betrothal is valid, Rava says not, from the verse as bar Ahina explained. 20-22: the Mishnah implies one of two relatives is betrothed, a refutation of Rava. 22-26: Rava replies from the end of the Mishnah, five women with two sisters: the unrelated women are betrothed. 26: what is the case? If he said all of you, it is like you and a donkey, which does not acquire. 27: catchword; the discussion is open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yochanan ben Levi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "אמר ר' יהושע בן לוי"
+   },
+   "problem": "The sage who limits the dispute is Rabbi Yehoshua ben Levi, not \"Rabbi Yochanan ben Levi\". The summary and the source link note in the same topic name him correctly, so the screen also contradicts itself.",
+   "fix": "Rabbi Yehoshua ben Levi"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yehoshua",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "ור' יוחנן אמר לא קדשי"
+   },
+   "problem": "The sage who disputes Chizkiyah and says the forty are not sanctified is Rabbi Yochanan, not Rabbi Yehoshua.",
+   "fix": "Rabbi Yochanan"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "all agree in these three cases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     14
+    ],
+    "quote": "הכל מודים כל היכא דאמר"
+   },
+   "problem": "The statement gives two agreed cases (forty out of eighty; forty only if eighty), not three. The step itself then lists only two.",
+   "fix": "all agree in these two cases"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that just as it takes effect in error, it also takes effect when the eleventh comes out together with the tenth.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "כי היכי דחל שמו על הטעות חל נמי כי נפיק אחד עשר בהדיה"
+   },
+   "problem": "The Gemara says only that animal tithe is different because it can take effect in error. The sentence \"just as in error, so also when the eleventh comes out with it\" is Rashi.",
+   "fix": "Rashi explains that just as it takes effect in error, it also takes effect when the eleventh comes out together with the tenth."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbah (continued from 50b)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "שאני מעשר בהמה דאיתיה בטעות דתנן"
+   },
+   "problem": "This step is a mishnah quoted (as we learned) by the Gemara in its answer about animal tithe. The page does not name Rabbah here, and the answer it supports is labelled Gemara in the step before.",
+   "fix": "Gemara, citing a mishnah"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong speaker label",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "אביי אמר הוו קידושין רבא אמר"
+   },
+   "problem": "The two statements in this step are those of Abaye and Rava, whom the line names as speakers. The label credits the Gemara alone, unlike the matching dispute step in the topic before.",
+   "fix": "Abaye; Rava",
+   "doubt": true
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     20
+    ],
+    "quote": "קידושין המסורין לביאה הוו קידושין"
+   },
+   "problem": "Nothing on these lines or in Rashi speaks of a general rule about treating doubts stringently. The verse is used only for whether a betrothal not open to marital relations takes effect.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "אביי אמר הוו קידושין רבא אמר"
+   },
+   "problem": "Abaye and Rava disagree and the page does not decide between them, as the resolution field says. One side of an undecided dispute is presented as the halacha.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "which one it is, and the second has the name of a peace offering on it, like the law of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "אחת כלל אמאי פירותיו מתוקנין ולמה"
+   },
+   "problem": "The English belongs to Rashi 27 (animal tithe). This line finishes the question about too much tithe.",
+   "fix": "one time at all, why is his produce put right, and why"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "one time at all, why is his produce put right, and why",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "איזה הוא והשני שם שלמים עליו כדין"
+   },
+   "problem": "The English belongs to Rashi 9 (too much tithe). This line says that it is not known which animal is the tithe and that the second is a peace offering.",
+   "fix": "which one it is, and the second has the name of a peace offering on it, like the law of"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "to obligated the nine",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "חשיב חד מינייהו מעשר לפטור את התשעה"
+   },
+   "problem": "The Hebrew says the tithe exempts the nine animals, the opposite of obligating them.",
+   "fix": "to exempt the nine"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "I intended. \"They are not sanctified\" - as Rabbah says",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "גם אלו עם אלו לא קדשו שהתודה טעונה ארבעים חלות"
+   },
+   "problem": "The English belongs to Rashi 50. This line says a second forty are not sanctified, because the thanks offering requires forty loaves (Menachot 76a) and the slaughter sanctifies them.",
+   "fix": "these too be sanctified with those, they are not sanctified. For the thanks offering requires forty loaves, as we say in Menachot (76a), and the slaughter of the offering sanctifies them with bodily sanctity, as we say there"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "these too be sanctified with those, they are not sanctified. For the thanks offering requires forty loaves",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50
+    ],
+    "quote": "נתכוונתי: לא קדשו. כדרבה דכל שאינו בזה אחר זה"
+   },
+   "problem": "The English belongs to Rashi 44. This line explains \"they are not sanctified\" by the rule of Rabbah, and then the case where he did not specify and the backup.",
+   "fix": "I intended. \"They are not sanctified\" - as Rabbah says, that whatever cannot be done one after the other cannot be done at one time. \"When he did not specify\" - he slaughtered without saying more and went on his way. \"He means it as a backup\" - and"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 437,
+  "rashiLinesChecked": 60,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Citations to other tractates in Rashi and in the shown English (Nazir, Menachot, Eruvin, Bekhorot, Kiddushin 9b) were not looked up, since only the packet may be used.",
+  "Hebrew letters were not compared with a scan of the print."
+ ]
+}

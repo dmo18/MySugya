@@ -1,0 +1,275 @@
+{
+ "reviewId": "mc1-12b-d1",
+ "daf": "12b",
+ "pageReading": "Lines 1-4: Rav Chisda (Rashi 1), continuing from 12a, compares his case to Yehudit, wife of Rabbi Chiya: her mother said her father had accepted betrothal for her as a child; Rabbi Chiya said the mother has no power to forbid her to him. 4-7: the Sages object that witnesses in Idit know it was worth a peruta that day; he answers that they are not before us. 7-9: he compares Rabbi Chanina, on captives whose witnesses are in the north. 9-11: Abaye and Rava disagree: leniency for a captive does not carry over to a married woman. 11-14: the Sages kept apart from that family in Sura, following Abaye and Rava, not Shmuel. 14-17: betrothal with a myrtle branch in the marketplace; Rav Acha bar Huna asks Rav Yosef, who answers flogging like Rav and a bill of divorce like Shmuel. 17-23: the Gemara lists whom Rav flogs. 23-25: objection from Rav Sheshet flogging a son-in-law who passed the door; answer, there was suspicion. 26-28: Nehardea: only betrothal by intercourse without arrangement; some say even with arrangement. 28-33: mat of myrtle, four zuz in it, she took it and was silent; Rava: silence after the giving of the money is nothing. 33-37: Rava's proof from the baraita of the sela given as a deposit. 37-39: the Gemara begins to define 'she wanted' and 'she did not want'; the sentence is unfinished. 40: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "so that this husband is permitted to you",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "ובעל זה אסור לך"
+   },
+   "problem": "Rashi says the opposite: because the father accepted betrothal from another man, this husband is forbidden to her.",
+   "fix": "from another man, so that this husband is forbidden to you."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: Rav Chisda does not forbid her because of witnesses who are not before us.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "אביי ורבא לא סבירא להו להא דרב חסדא"
+   },
+   "problem": "The page states no halacha. It gives a dispute, and the topic's own resolution says the Gemara gives no ruling in its own name. The 'conclusion' is moreover the view that Abaye and Rava reject.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].display.whats",
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Acha bar Huna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "שלחה רב אחא בר הונא לקמיה דרב יוסף"
+   },
+   "problem": "The two sages are exchanged through the whole topic. Rav Acha bar Huna sent the question to Rav Yosef, and Rav Yosef answered: flog him like Rav and require a bill of divorce like Shmuel. The page summary has it right, so the screen also contradicts itself.",
+   "fix": "Exchange the names: Rav Acha bar Huna asks; Rav Yosef answers, in every listed field."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yosef",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "דרב מנגיד על דמקדש בשוקא"
+   },
+   "problem": "This step continues the Gemara's list of those whom Rav flogs. It is not a statement of Rav Yosef; the steps before and after it, from the same list, are labelled as the Gemara.",
+   "fix": "Gemara, reporting Rav's practice"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that the flogging is for the indecency of betrothing in the marketplace",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "משום פריצותא דקדיש בשוקא"
+   },
+   "problem": "The reason for flogging in this case is given by Rashi, not by the Gemara, which says only 'flog him, in accordance with Rav'. The same topic's coreMove credits Rashi.",
+   "fix": "Rashi explains that the flogging is for the indecency of betrothing in the marketplace."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     33
+    ],
+    "quote": "אמר רבא הוה שתיקותא דלאחר מתן מעות"
+   },
+   "problem": "Nothing on the page mentions the Rambam or any later ruling, and Rava's proof is still being worked out at the foot of the amud.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[7].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "What do the three terms mean?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "מאי רצתה ומאי לא רצתה"
+   },
+   "problem": "The Gemara asks about two terms, 'she wanted' and 'she did not want', as the step's own text says.",
+   "fix": "What do the two terms mean?"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "\"With a tzifta of myrtle\" - a mat of myrtle.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "שנשבו ותנן אם יש עדים שנשבית והיא"
+   },
+   "problem": "The English belongs to Rashi 45. This line is about the captives and the mishna on witnesses to captivity.",
+   "fix": "that they were taken captive, and we learned [in a mishna]: If there are witnesses that she was taken captive, and she"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed meaning",
+   "quote": "says \"I am impure\", she is not believed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "אומרת טהורה אני אינה נאמנת"
+   },
+   "problem": "The Hebrew is 'I am pure', the reverse of the English.",
+   "fix": "says \"I am pure\", she is not believed. And he said"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "\"With the four zuz that are in it\" - they were wrapped in it.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "הוא דילמא לא ידעי ליה אינשי דבטליה"
+   },
+   "problem": "The English belongs to Rashi 46. This line gives the concern that people will not know he nullified the bill of divorce.",
+   "fix": "Perhaps people will not know that he nullified it"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "that they were taken captive, and we learned [in a mishna]",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "בציפתא דאסא מחצלת של הדס"
+   },
+   "problem": "The English belongs to Rashi 11. This line explains the mat of myrtle.",
+   "fix": "\"With a tzifta of myrtle\" - a mat of myrtle."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "Perhaps people will not know that he nullified it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "זוזי דאית בה כרוכים היו בה"
+   },
+   "problem": "The English belongs to Rashi 32. This line says that the four zuz were wrapped in the mat.",
+   "fix": "\"With the four zuz that are in it\" - they were wrapped in it."
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-012b-l07].en"
+   ],
+   "severity": "S3",
+   "rule": "added gloss against Rashi",
+   "quote": "and therefore she is permitted to her husband",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-012b-l07",
+    "quote": "עידיה בצד אסתן"
+   },
+   "problem": "Rashi 8 to 9 explains Rabbi Chanina's case as the daughters of Shmuel, whom he permitted to the priesthood (והתירם לכהונה), to marry kohanim. The shown gloss speaks instead of permission to a husband. The point of the comparison is not changed.",
+   "fix": "and therefore she is permitted to marry into the priesthood",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 412,
+  "rashiLinesChecked": 57,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "Cross-references in Rashi (Yevamot 65b, Pesachim 113a, Sotah 27a, Ketubot) against those pages: not in the packet"
+ ]
+}

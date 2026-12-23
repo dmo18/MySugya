@@ -1,0 +1,261 @@
+{
+ "reviewId": "mc1-15b-c2",
+ "daf": "15b",
+ "pageReading": "L1-5: baraita-style statement of Rabbi on 'if he is not redeemed by these': redeemed by these, not released at six, despite a kal vachomer from one not redeemed by these (sold to a Jew). L5-8: Gemara: if Rabbi derives 'hired worker', why argue so; derive from it. L8-10: Rav Nachman bar Yitzchak: he does derive, but 'redeem him' means this one only. L10-14: those disagreeing with Rabbi are R. Yosei HaGelili and R. Akiva; baraita: Yosei, by these to freedom, others to servitude; Akiva the reverse. L14-18: reasons from the verse; 'except' not written. L18-27: rather the verse of relatives, self, others; expounded before (Yosei) or after (Akiva). L27-30: why 'by these'; else all to freedom; then the difficulty returns. L30-35: dispute is in reasoning. L35-39: R. Chiya bar Abba in R. Yochanan's name: Sages say all to freedom; Sages are Rabbi, who uses 'by these' otherwise and expounds both ways. L39-42: what Rabbi does with 'he goes out in the Jubilee': baraita, cut off; L42 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title",
+    "sugyot[0].display.whats",
+    "sugyot[0].display.hint",
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].argumentFlow[0].label",
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].visualizableElements[0].item",
+    "sugyot[0].quizSeeds[0].question",
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "after seven",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "ואין נגאל בשש"
+   },
+   "problem": "The page says the slave is not released at six (בשש). Topic 1 says seven throughout, against the page summary, its own finalRuling and tags, and the shown English.",
+   "fix": "after six years (title: 'not after six')"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehuda HaNasi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "אמר רב נחמן בר יצחק"
+   },
+   "problem": "The answer 'actually he does derive' is Rav Nachman bar Yitzchak's, not Rabbi Yehuda HaNasi's.",
+   "fix": "Rav Nachman bar Yitzchak"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 / S2 beyond the page",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "באלה הוא נגאל ואין נגאל בשש"
+   },
+   "problem": "The page states Rabbi Yehuda HaNasi's reading; nothing says the halacha follows it, and other tannaim disagree with him on this page.",
+   "fix": "Rabbi Yehuda HaNasi's ruling: by these he is redeemed, and he is not redeemed at six."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "Who agrees with Rabbi Yehuda HaNasi?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "ומאן תנא דפליג עליה דרבי"
+   },
+   "problem": "The Gemara asks who disagrees with Rabbi, not who agrees.",
+   "fix": "Who disagrees with Rabbi Yehuda HaNasi?"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[11].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states: according to Rabbi Akiva",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "היכי משתמע שעבוד"
+   },
+   "problem": "The question how Rabbi Akiva gets servitude about relatives is Rashi's explanation of 'the difficulty returns', not words of the Gemara.",
+   "fix": "Rashi explains: according to Rabbi Akiva, how is the servitude ... understood to be about relatives?"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "what was taught in a Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "מיבעי ליה לכדתניא"
+   },
+   "problem": "לכדתניא introduces a baraita, not a Mishnah; the same field then calls it a baraita.",
+   "fix": "what was taught in a baraita"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added fact beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "מאן חכמים רבי היא"
+   },
+   "problem": "Neither the Gemara nor Rashi on this page says anything about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (Rashi English)",
+   "quote": "understood to be about relatives?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "בנמכר לעובד כוכבים כתיב"
+   },
+   "problem": "The English belongs to another line (it is entry 39's). Entry 1 says the verse is written about one sold to a non-Jew.",
+   "fix": "\"And if he is not redeemed by these\" - this is written about one sold to a non-Jew. \"By these\" - by relatives,"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (Rashi English)",
+   "quote": "this is written about one sold to a non-Jew",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39
+    ],
+    "quote": "דויצא בשנת היובל אקרובים"
+   },
+   "problem": "The English belongs to entry 1. Entry 39 ends the question about the servitude of 'he goes out in the Jubilee' referring to relatives, then 'Rather'.",
+   "fix": "of \"and he goes out in the Jubilee year\" understood to be about relatives? \"Rather,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (Rashi English)",
+   "quote": "that this \"by these\" refers to relatives, then necessarily",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "לדוכתיה דר\"ע היכי משתמע שעבוד"
+   },
+   "problem": "The English is that of entry 41. Entry 38 says 'to its place, that of Rabbi Akiva: how is servitude understood'.",
+   "fix": "to its place\", the one about Rabbi Akiva: how is the servitude"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (Rashi English)",
+   "quote": "the one about Rabbi Akiva: how is the servitude",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "דהאי באלה אקרובים קאי"
+   },
+   "problem": "The English is that of entry 38. Entry 41 says 'that this \"by these\" refers to relatives, perforce'.",
+   "fix": "that this \"by these\" refers to relatives, then necessarily"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning (P7)",
+   "quote": "you are not forbidden to come at [the non-Jew] with trickery",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54
+    ],
+    "quote": "ואי אתה רשאי"
+   },
+   "problem": "ואי אתה רשאי means you are not permitted; the English says the opposite and contradicts the write-up.",
+   "fix": "and you are not permitted to come at [the non-Jew] with trickery."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 455,
+  "rashiLinesChecked": 55,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Verse citations inside Sefaria English beyond Leviticus 25:49, 25:53, 25:54 and Exodus 21:8 as recalled; no outside text was consulted."
+ ]
+}

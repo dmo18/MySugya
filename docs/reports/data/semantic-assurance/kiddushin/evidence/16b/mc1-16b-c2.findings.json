@@ -1,0 +1,226 @@
+{
+ "reviewId": "mc1-16b-c2",
+ "daf": "16b",
+ "pageReading": "L1 'lematah' ends Rav Safra's statement from 16a; L1-5 baraita: two hairs at nine are a mole, up to twelve and a day a mole (R. Yosei b. R. Yehuda: a sign), at thirteen and a day all agree a sign. L5-8 Rav Sheshet objects from R. Shimon's four (three for a man, three for a woman). L8-14 why not teach the father's death: not an omission (four), not for lack of a set time (signs; master's death); master's death is not taught either. L14-20 the four are years, yovel, yovel of piercing, signs; the seifa supports; shema minah. L20-27 Rav Amram objects from a baraita listing 'these' with the master's death; teyuvta of Reish Lakish. L28-31 his kal vachomer is refutable: signs change the body. L31-34 two baraitot on who gets the maidservant's gift. L34-37 signs vs father's death rejected; both signs, father present or not. L38-41 'to herself' excludes brothers. L41-43 slave's gift obvious; Rav Yosef: yod keret. L43-45 Abaye citing Rav Sheshet: it is Tutai, 'lo' not his creditor. L45-49 the baraita on who receives; R. Meir on flee / deducting. L49-50 R. Shimon's four. L50-54 source: tishalchenu twice adds, 'from you' excludes; R. Meir: deducting is from you. L54 a fleeing slave must complete (baraita, six years); L55 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Safra objects from another baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     20
+    ],
+    "quote": "מתיב רב עמרם"
+   },
+   "problem": "The objector on this amud is Rav Amram, not Rav Safra; and the view the baraita is tested against (kidrav Safra, lines 26-27) is Rav Safra's, not 'as Rav Amram said'. The two names are exchanged throughout topic 2.",
+   "fix": "Rav Amram objects ...; Even if signs are treated as Rav Safra said; speakers 'Rav Amram'."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     31
+    ],
+    "quote": "משום דאיכא למיפרך מה לסימנין שנשתנה הגוף"
+   },
+   "problem": "The page only refutes the kal vachomer; it says nothing about doubts or a general rule of stringency.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[8].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Tutai, in a baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "אביי אמר הכי אמר רב ששת הא מני תוטאי הוא"
+   },
+   "problem": "The step that attributes the baraita to Tutai is said by Abaye in the name of Rav Sheshet, not by Tutai.",
+   "fix": "Abaye, in the name of Rav Sheshet"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line not stated on the page",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "לא אידי ואידי דנפקא לה בסימנין ולא קשיא"
+   },
+   "problem": "The lines only reconcile two baraitot; no halachic ruling is stated.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].label"
+   ],
+   "severity": "S2",
+   "rule": "S1/S2 wrong number",
+   "quote": "He separates the three cases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "בורח אין מעניקין לו ויוצא בגרעון כסף מעניקים לו"
+   },
+   "problem": "Rabbi Meir separates two cases, one who flees and one who leaves by deducting money, not three.",
+   "fix": "He separates the two cases",
+   "doubt": true
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[5].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited to the Gemara)",
+   "quote": "The Gemara states that the word is there twice, to include other ways of being sent.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55,
+     56
+    ],
+    "quote": "תרי זימני תשלחנו ולרבות שאר שילוחין להענק"
+   },
+   "problem": "The Gemara only cites the two phrases (line 52); the explanation that the word appears twice to include other sendings is Rashi's.",
+   "fix": "Rashi explains that the word is there twice, to include other ways of being sent."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "The baraita raises this idea and accepts it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     52,
+     52
+    ],
+    "quote": "ת\"ל תשלחנו וכי תשלחנו"
+   },
+   "problem": "The baraita raises the idea that only one who leaves after six years gets the gift and rejects it.",
+   "fix": "The baraita raises this idea and rejects it: ..."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en",
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "his teaching long for nothing. \"And not to his creditor\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6,
+     6
+    ],
+    "quote": "הכל מודים שומא"
+   },
+   "problem": "The English of Rashi lines 6 and 49 is exchanged: line 6 is about the nine-year-old being a mole, line 49 is about teaching at length for nothing and 'and not to his creditor'.",
+   "fix": "Swap the two English lines back."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en",
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "\"in his daughter\" - a right that the Torah granted him in the gain from",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12,
+     12
+    ],
+    "quote": "סימן ואפילו נשרו"
+   },
+   "problem": "The English of Rashi lines 12 and 46 is exchanged: line 12 is about a sign even if the hairs fell out and 'mole', line 46 about the right the Torah gave the father in his daughter.",
+   "fix": "Swap the two English lines back."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "that he rejects the deducted payment and sends him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58,
+     58
+    ],
+    "quote": "שיהא מקבל גרעון ומשלחו"
+   },
+   "problem": "Rashi says the master accepts the deducted payment and sends him; the English says rejects.",
+   "fix": "\"from you\" - that he accepts the deducted payment and sends him."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 652,
+  "rashiLinesChecked": 61,
+  "segmentsChecked": 22
+ },
+ "notChecked": [
+  "Niddah text cited by Rashi and the external verses beyond memory of their wording",
+  "Line breaks of the pointed segments were not compared letter by letter with a scan"
+ ]
+}

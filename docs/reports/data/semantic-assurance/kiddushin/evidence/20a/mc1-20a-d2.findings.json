@@ -1,0 +1,308 @@
+{
+ "reviewId": "mc1-20a-d2",
+ "daf": "20a",
+ "pageReading": "L1-5: end of the baraita begun on 19b (Rabbi Eliezer: leamah teaches sale to relatives; logical objection and answer). L5-7: Rabbi Meir takes pesulin from Rabbi Eliezer's source and holds like the Rabbis on relatives. L7-13: two baraitot; the one permitting sale to his father follows the Rabbis where designation is possible. L13-24: baraita on begapo (body / alone, Rabbi Eliezer ben Yaakov); Rava, Abaye's objection, answer; Rav Nachman bar Yitzchak explains 'alone'. L25-31: baraita on redemption at the lower value, extended to sale to a Jew by sachir. L31-38: Abaye like Ben Azzai; a Sage asks why lenient; answer from leniency, baraita on 'with you', a master for himself. L38-39: suggestion to be strict on redemption, from Rabbi Yosei son of Rabbi Chanina. L40-54: his baraita: chain of losses; Rav Huna on repeated sin; daughter; interest; self; ger, ger toshav, mishpachat ger; le'eker cut off; L55 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].misconceptions[0].correction",
+    "sugyot[3].argumentFlow[1].speaker",
+    "sugyot[3].argumentFlow[2].speaker",
+    "sugyot[3].argumentFlow[3].speaker",
+    "sugyot[3].argumentFlow[4].speaker",
+    "sugyot[3].argumentFlow[8].speaker",
+    "sugyot[3].argumentFlow[11].speaker",
+    "sugyot[3].argumentFlow[12].speaker",
+    "sugyot[3].argumentFlow[13].speaker",
+    "sugyot[3].argumentFlow[14].speaker",
+    "sugyot[3].argumentFlow[15].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Huna son of Rabbi Chanina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     39
+    ],
+    "quote": "מדרבי יוסי בר' חנינא דתניא רבי יוסי ברבי חנינא"
+   },
+   "problem": "The author of the baraita is Rabbi Yosei son of Rabbi Chanina, not Rav Huna son of Rabbi Chanina.",
+   "fix": "Rabbi Yosei son of Rabbi Chanina"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[6].speaker",
+    "sugyot[3].argumentFlow[6].text",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rabbi Yosei",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     46
+    ],
+    "quote": "כדרב הונא דאמר רב הונא"
+   },
+   "problem": "The statement about a sin done and repeated is Rav Huna's, not Rabbi Yosei's.",
+   "fix": "Rav Huna"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "It is not really forbidden.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "הותרה לו סלקא דעתך אלא נעשית לו כהיתר"
+   },
+   "problem": "The Gemara rejects that it is permitted; the answer says it is not really forbidden, the opposite.",
+   "fix": "It is not really permitted. It becomes to him as if it were permitted."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "הא לענין פדיון נחמיר עליה"
+   },
+   "problem": "A halachic ruling is asserted for an open suggestion (the text itself says it stays open); the page states no ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "הוה אמינא ניתיב ליה דמי עיניה וניפוק קמ\"ל"
+   },
+   "problem": "Nothing on the page or in Rashi says anything about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that when the father sells her to his own father, the designation is for the buyer's son.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     13
+    ],
+    "quote": "מודו רבנן היכא דאיכא צד יעוד"
+   },
+   "problem": "The Gemara only says there is a possibility of designation; that it is for the buyer's son is Rashi's explanation.",
+   "fix": "Rashi explains that when the father sells her to his own father, the designation is for the buyer's son."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[6].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     34
+    ],
+    "quote": "לא סלקא דעתך מדאקיל רחמנא לגביה דתניא"
+   },
+   "problem": "The reply 'it cannot enter your mind' is the Gemara's answer to the question put to Abaye; the baraita begins only at the following 'as it is taught'.",
+   "fix": "Gemara, answering for Abaye"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "I forbade you in it, in the end you will sell your merchandise",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37,
+     37
+    ],
+    "quote": "תורה כבן עזאי שהיה"
+   },
+   "problem": "The English of Rashi line 37 does not translate its Hebrew at all; it belongs to a different line.",
+   "fix": "Torah, like Ben Azzai, who lived in Tiberias,"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "Torah, like Ben Azzai, who lived in Tiberias,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51,
+     51
+    ],
+    "quote": "שאסרתי לכם בו סופך"
+   },
+   "problem": "The English of Rashi line 51 does not translate its Hebrew at all; it belongs to a different line.",
+   "fix": "I forbade you in it, in the end you will sell your merchandise"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[63].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "the sale of a house, we can be sure that he already sold his daughter",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     63,
+     63
+    ],
+    "quote": "בכך דלא תבא לידו"
+   },
+   "problem": "The English of Rashi line 63 does not translate its Hebrew at all; it belongs to a different line.",
+   "fix": "in this, that it will not come to his hand to turn back in repentance"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[68].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "that it will not come to his hand to turn back in repentance",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     68,
+     68
+    ],
+    "quote": "ממכר בית אנן סהדי"
+   },
+   "problem": "The English of Rashi line 68 does not translate its Hebrew at all; it belongs to a different line.",
+   "fix": "the sale of a house, we can be sure that he already sold his daughter, if he has a minor daughter, before he borrowed with interest, for it is preferable to him, etc. \"And if your brother becomes poor\" - all of it he expounds in the order of the adjacency of"
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-020a-l05].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term in shown English",
+   "quote": "sell her as a maidservant to people of unflawed lineage or relatives",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-020a-l05",
+    "quote": "לִפְסוּלִין, נָפְקָא"
+   },
+   "problem": "The question and answer concern sale to people of flawed lineage (pesulin); the English says unflawed.",
+   "fix": "to people of flawed lineage or relatives"
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-020a-l31a].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 direction of an added gloss",
+   "quote": "applies to one sold to a gentile as to one sold to a Jew",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-020a-l31a",
+    "quote": "נִמְכָּר לְיִשְׂרָאֵל מְנָלַן"
+   },
+   "problem": "The page extends the law from the slave sold to a gentile to the one sold to a Jew; the gloss states the direction the other way round.",
+   "fix": "applies to one sold to a Jew as to one sold to a gentile",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[8].text",
+    "sugyot[2].visualizableElements[0].item"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "clean bread",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     35
+    ],
+    "quote": "אתה אוכל פת נקיה"
+   },
+   "problem": "Pat nekiyah here means fine (white) bread; 'clean bread' is a stiff literal rendering.",
+   "fix": "fine bread"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 200,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 23
+ },
+ "notChecked": [
+  "Verse chapter and verse numbers were checked from knowledge of the verses, not from a text on the page.",
+  "The daf reference in Rashi line 5 was not checked against 66b."
+ ]
+}

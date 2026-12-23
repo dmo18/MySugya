@@ -1,0 +1,282 @@
+{
+ "reviewId": "mc1-17b-d1",
+ "daf": "17b",
+ "pageReading": "Line 1: end of the 17a discussion of the winepress: for one master it excludes money, for the other mules. Lines 2-6: baraita on 'has blessed you'; one might think the gift depends on the house being blessed because of the slave, but the doubled 'ha'anek ta'anik' teaches in any case, and 'has blessed you' teaches that the gift is according to the blessing. Lines 6-10: Rabbi Elazar ben Azarya reads the words as written, gift only if blessed because of him; the doubling is the language of people. Undecided.\nLines 10-14: baraita: a Hebrew slave serves the son, not the daughter; maidservant, pierced slave and one sold to a non-Jew serve neither. Lines 14-20: source: baraita, 'serve you' excludes an heir, 'six years he shall serve' includes the son. Lines 20-25: why the son and not the brother: designation and ancestral field; objection from yibum; yibum exists only where there is no son. Lines 25-29: Gemara: without the refutation two against one would do? The field too is learned from that refutation.\nLines 29-34: Rabbi Padda: maidservant compared to pierced slave. Lines 34-40: Gemara objects that the verse is needed for the severance gift (baraita, which excludes piercing by 'the slave'); the extra 'you shall do' gives two lessons. Lines 40-43: pierced slave from 'he shall serve him'; one sold to a non-Jew from 'with his purchaser' (Chizkiyah).\nLines 43-46: Rava: a non-Jew inherits his father by Torah law; a convert inherits a non-Jew only by the Sages' law. Lines 46-48: mishnah on dividing idols and money, forbidden once in the convert's possession. Lines 48-50: were it Torah law it would be an exchange for idols even before; so it is a decree lest he return to his ways. Lines 50-51: supporting baraita: heirs yes, partners forbidden. Lines 51-53: a non-Jew or convert does not inherit a convert by either law; mishnah: do not repay the convert's sons, the Sages are not pleased. Lines 53-55: baraita says they are pleased; answer begins, 'here where conception and birth were not in sanctity', then the catchword 'and here'; left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three opinions are set side by side",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "ר' אלעזר בן עזריה אומר"
+   },
+   "problem": "The baraita has two opinions: the first (anonymous) one and Rabbi Elazar ben Azarya. There is no third.",
+   "fix": "The two opinions are set side by side, and these lines do not decide between them."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "הכל לפי ברכה תן לו"
+   },
+   "problem": "Nothing on the page speaks of later practice or decides the dispute; it also contradicts the topic's own resolution.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (invented general rule)",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38
+    ],
+    "quote": "יאמר העבד ולא אמה העבריה"
+   },
+   "problem": "The lines only exclude a maidservant from piercing. No rule about doubts is stated or derived.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[9].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita, cited by the Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42
+    ],
+    "quote": "מנין אמר חזקיה אמר"
+   },
+   "problem": "The derivation from 'with his purchaser' is said by Chizkiyah, an amora, not by a baraita. The summary, whats and the step's own link note name Chizkiyah.",
+   "fix": "Chizkiyah"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "Once they have come into the convert's possession, it is permitted.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48
+    ],
+    "quote": "משבאו לרשות גר אסור"
+   },
+   "problem": "The mishnah says it is forbidden. The next sentence of the same step also says forbidden.",
+   "fix": "Once they have come into the convert's possession, it is forbidden."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "the Mishnah forbids it for partners",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50,
+     51
+    ],
+    "quote": "תניא נמי הכי במה דברים אמורים כשירשו אבל כשנשתתפו אסור"
+   },
+   "problem": "The rule about partners is in a baraita (תניא נמי הכי), not in the Mishnah.",
+   "fix": "and the baraita forbids it for partners."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: In Rava's statement, a non-Jew inherits his father by Torah law",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "אמר רבא דבר תורה עובד כוכבים יורש את אביו"
+   },
+   "problem": "No line says the halacha follows Rava. The topic's resolution also says that the discussion stays open on this amud, so under P3 the bottom line must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 wrong line's English",
+   "quote": "a convert\" - a father and his son who converted. \"He should not return it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "פירכא דכלום יש יבום לא קיימא לן"
+   },
+   "problem": "This is the English of Rashi line 68. Line 37 says that without this refutation, 'is there yibum', we would not hold...",
+   "fix": "refutation, \"is there yibum\", we would not hold"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[68].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 wrong line's English",
+   "quote": "refutation, \"is there yibum\", we would not hold",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     68
+    ],
+    "quote": "הגר. אב ובנו שנתגיירו: לא יחזיר"
+   },
+   "problem": "This is the English of Rashi line 37. Line 68 explains 'a convert [inheriting] a convert' as a father and son who converted, and opens 'he should not return'.",
+   "fix": "a convert\" - a father and his son who converted. \"He should not return it"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 wrong line's English",
+   "quote": "[inheriting] a convert\" - where the father converted. \"And a convert [inheriting]",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55
+    ],
+    "quote": "לאמתך כן מאי תעשה לאגמורי נמי"
+   },
+   "problem": "This is the English of Rashi line 67. Line 55 says: 'to your maidservant so'. Why 'you shall do'? To teach also...",
+   "fix": "to your maidservant so\". Why \"you shall do\"? To teach also"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[67].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 wrong line's English",
+   "quote": "to your maidservant so\". Why \"you shall do\"? To teach also",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     67
+    ],
+    "quote": "את הגר. שנתגייר האב: וגר את"
+   },
+   "problem": "This is the English of Rashi line 55. Line 67 explains a non-Jew inheriting a convert: the father converted.",
+   "fix": "[inheriting] a convert\" - where the father converted. \"And a convert [inheriting]"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 reversed",
+   "quote": "it is permitted\" - to exchange them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "אסור. להחליפם דקמתהני מאיסורי"
+   },
+   "problem": "Rashi's lemma is אסור, forbidden; the reason he gives (he benefits from forbidden things) also requires it.",
+   "fix": "it is forbidden\" - to exchange them, because he benefits from things forbidden"
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-017b-l29].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation in the shown English",
+   "quote": "serves neither the brother nor the daughter",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-017b-l29",
+    "quote": "לֹא אֶת הַבֵּן וְלֹא אֶת הַבַּת"
+   },
+   "problem": "The Hebrew says the son (הבן), not the brother. The same segment later correctly has 'neither the son nor the daughter'.",
+   "fix": "serves neither the son nor the daughter"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-017b-l01].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 incomplete name in an added gloss",
+   "quote": "Rabbi Eliezer, it serves",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-017b-l01",
+    "quote": "לְמָר – לְמַעוֹטֵי פְּרָדוֹת"
+   },
+   "problem": "The gloss names the second master as Rabbi Eliezer. The context lines (17a, lines 48-50) name Rabbi Eliezer ben Yaakov, a different sage from plain Rabbi Eliezer. The words are an unbolded addition and the Hebrew here names no one.",
+   "fix": "Rabbi Eliezer ben Yaakov, it serves",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 674,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page",
+  "The Arakhin baraita, Demai and Shevi'it citations against their own texts; judged only from the packet and general knowledge"
+ ]
+}

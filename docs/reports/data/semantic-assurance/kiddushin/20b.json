@@ -1,0 +1,167 @@
+{
+ "schemaVersion": "1.1",
+ "standardVersion": "1.2",
+ "module": "kiddushin",
+ "daf": "20b",
+ "candidateFingerprint": "5be3756e46e44e9440b942ec3cc0682e07dbb42605334ee4945d93a23857f2ac",
+ "layerFingerprints": {
+  "writeup": "9218b3190455631faa753fce51f63eadfa6d8f82a5988719ae4f483f7a40c810",
+  "rashiEn": "4842d717810f1cdadc361b1b31b0bb1ae24d1e28c85f95a9baafd5082e42c46d",
+  "rashiLink": "2ad0252ec019ae5925e9efcf4fe4e65c6c6354bfd8515b319755c07fc17e7106",
+  "segmentEn": "55913526fb710f0c2ca3dd62c5745b6dbb00223eba5ac8e054268e27b0a99e62",
+  "layout": "b403610f0ce090fe813a3a62fdd4aef2bc709da93e27e3896f55b2559cd22553",
+  "rashiHe": "a75b229ac61a14fe2ca60d3ee76be73148a19356d5e14e9e5e251fbe7b944be5"
+ },
+ "reviews": [
+  {
+   "reviewId": "mc1-20b-d1",
+   "contextId": "a4ca754edb06398ba",
+   "role": "discovery",
+   "candidateFingerprint": "6b8737c972a8b4f14cb006e57b452fbb860427d30aa3dd66f1b766f1928a27f6",
+   "reviewerModel": "opus",
+   "agentId": "a4ca754edb06398ba",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0,
+    "ownerFlagged": 2,
+    "ownerFlaggedIds": [
+     "F17",
+     "F18"
+    ]
+   },
+   "evidence": {
+    "findings": "041413d6d1d248d64b8275e68536eef6c0f16c15847f989d39bd0670a5330d24",
+    "handback": "72e281fa00b9c0dc71b604be1152c6e1ad8a8917496118e29345133f20cd66d5",
+    "key": "a46e111c94c513070c383beea320e666a1e821b6aaeba6556df09e8b791e65c1"
+   }
+  },
+  {
+   "reviewId": "mc1-20b-d2",
+   "contextId": "a7d0da646852d477b",
+   "role": "discovery",
+   "candidateFingerprint": "6b8737c972a8b4f14cb006e57b452fbb860427d30aa3dd66f1b766f1928a27f6",
+   "reviewerModel": "sonnet",
+   "agentId": "a7d0da646852d477b",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0,
+    "ownerFlagged": 2,
+    "ownerFlaggedIds": [
+     "F14",
+     "F15"
+    ]
+   },
+   "evidence": {
+    "findings": "a9ac8c5c5c8bf221a33991acb218038c5787c64d77840f62b0989c4bd58e011f",
+    "handback": "e569646f253e1b8b715b246e35b2c1266d655870e78fdfb92329f88bb60fa75b",
+    "key": "c72761397c8b0b6a6607cb16479503b761491c045c03d77646feaff945c33a7b"
+   }
+  },
+  {
+   "reviewId": "mc1-20b-c1",
+   "contextId": "af5c4a2fabe5fe982",
+   "role": "confirmation",
+   "candidateFingerprint": "5be3756e46e44e9440b942ec3cc0682e07dbb42605334ee4945d93a23857f2ac",
+   "reviewerModel": "opus",
+   "agentId": "af5c4a2fabe5fe982",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "6a04562d6534f03fde6978eb1c5c208471a08f19ae9b232682dd3fea49ed900e",
+    "handback": "3d2c1792f630dfa0bf8582787f74d08c950de338ca1defe27b6cc87cff4a4e90",
+    "key": "d9babc489697683b9dae5f422b214cd3400ea3d9a6983d97f43dd82c0b58918f"
+   }
+  },
+  {
+   "reviewId": "mc1-20b-c2",
+   "contextId": "a492d79516130b216",
+   "role": "confirmation",
+   "candidateFingerprint": "5be3756e46e44e9440b942ec3cc0682e07dbb42605334ee4945d93a23857f2ac",
+   "reviewerModel": "sonnet",
+   "agentId": "a492d79516130b216",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 2
+   },
+   "evidence": {
+    "findings": "b6f45034619905130862414b10d9c84d05501425a0f1bd246104f026d54163a0",
+    "handback": "6f88762793129141e7813cfd62277576ac117bfd19250fe1212f9cb83ac4c19e",
+    "key": "05db2a99eea5f7844023790fe5e807c4c847e81ab34bec1c19a8975f3fd8ddab"
+   }
+  },
+  {
+   "reviewId": "mc1-20b-l1",
+   "contextId": "a697892a7b7ca8dfb",
+   "role": "ledger",
+   "candidateFingerprint": "5be3756e46e44e9440b942ec3cc0682e07dbb42605334ee4945d93a23857f2ac",
+   "reviewerModel": "opus",
+   "agentId": "a697892a7b7ca8dfb",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "ledger": "c85a5537c9506301f944018d38b619ef6dfc29cacb0a53dc61e6616e2ed780ae",
+    "handback": "9e576b6988d9b8fa4f2b4d0bdfcd566f4f00e386711400db9fa229f7046ce3e5"
+   },
+   "ledgerEntries": 319,
+   "ledgerClaims": 532,
+   "ledgerCheck": "PASS"
+  }
+ ],
+ "adjudicationSha256": "7ce28dc80ccc4b205096c2c436d764399e9f2b42a5d8954b9403b01f3f2bbaf8",
+ "independentRulingsSha256": "fb7b48c427d85f7cd8668f7cea18ffdaced9e5e9a2503020a7c204894057429d",
+ "openFindings": {
+  "S1": 0,
+  "S2": 0,
+  "S3": 4
+ },
+ "ownerFlaggedFindings": [
+  "mc1-20b-d1 F17",
+  "mc1-20b-d1 F18",
+  "mc1-20b-d2 F14",
+  "mc1-20b-d2 F15"
+ ],
+ "ownerLayerFlags": [
+  "mc1-20b-d1 F17: segments[kiddushin-020b-l44a].en: The Hebrew names no one here, and the one talking with Rav Sheshet is Rav Huna bar Chinana (lines 21 and 33). No 'Rava bar Chinana' is on the page. (corrected in a later version of the page)",
+  "mc1-20b-d1 F18: segments[kiddushin-020b-l36b].en: The added gloss makes the verse itself teach about houses in walled cities. Rashi (lines 55 to 56) says it is about one who consecrates an ancestral field; Rav Sheshet only extends the reason to houses on lines 42 to 43, and the same baraita is later quoted against the house. (corrected in a later version of the page)",
+  "mc1-20b-d2 F14: segments[kiddushin-020b-l44a].en: The Hebrew names no objector. 'Rava bar Ḥinnana' appears nowhere; the questioner in this exchange is Rav Huna bar Ḥinnana, a different name. (corrected in a later version of the page)",
+  "mc1-20b-d2 F15: segments[kiddushin-020b-l36b].en: The baraita's verse is about a consecrated field (Leviticus 27:19; Rashi: one who consecrates an ancestral field), not houses in walled cities. The extension to houses comes only afterward. (corrected in a later version of the page)"
+ ],
+ "limitations": [
+  "New page: written from the Hebrew, then read in full a second time by another reader before the first measured version.",
+  "The Hebrew letters were compared with one scan of the Vilna page by program and by eye at the flagged spots, not letter by letter by a person.",
+  "Planted errors are mechanical, so recall on real errors is lower than recall on planted ones.",
+  "S3 (minor) findings left on the page are logged; they do not fail a page under the standard."
+ ],
+ "notes": [
+  "Versions without a claim ledger are named by the digest of their stored packet."
+ ]
+}

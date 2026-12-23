@@ -1,0 +1,331 @@
+{
+ "reviewId": "mc1-16a-d1",
+ "daf": "16a",
+ "pageReading": "1-4: end of the baraita begun on 15b: the verse speaks of a non-Jew under your hand; the other option is dismissed with 'what can one do to him'. 5-8: source for 'by a document': Ulla compares the maidservant to 'another' wife. 8-13: fits Rav Huna (master writes it), not Rav Chisda (father writes it). 13-15: Rav Acha bar Yaakov: she does not go out as slaves do, but is acquired as slaves are, by a document. 16-24: Gemara: why not chazakah? 'Them' by chazakah and not another. Why not the reverse? A document releases a Jewish woman; but chazakah acquires a convert's property; not found in marriage; or 'if another' serves for this. 24-29: Rav Huna uses the verse for limbs; Rav Chisda learns two things. 29-31: verses for years and Jubilee. 31-33: Chizkiya on the deduction. 33-34: baraita: money, its worth, a document. 34-40: Gemara: money and worth have verses; a note for his value is money; a release document, why needed, say 'go' before two or a court. 40-42: Rava: his body is owned and a waived deduction is not waived. 42-47: Reish Lakish: father's death frees her from the master, by kal vachomer from signs. 47-50: Rav Hoshaya objects from the Mishnah; taught and left out. 50-53: what else was left out? Master's death; no, that applies to a man too. 53-54: the tanna lists only things with a set limit. 54-55: but signs have none. 55: Rav Safra: none above, but they do have one; 56 is the catchword 'below' and the sentence continues on 16b.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (added rule)",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "הא אין הכתוב"
+   },
+   "problem": "Nothing on lines 1 to 4 speaks of doubts or stringency. The baraita only settles which non-Jew the verse means.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: For Rav Chisda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     29
+    ],
+    "quote": "ורב חסדא א\"כ לכתוב"
+   },
+   "problem": "The page gives no ruling. This is how one side of an undecided dispute reads the verse, and the topic's own resolution says the Gemara does not decide who is right.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited to the Gemara)",
+   "quote": "The Gemara states that in the Gemara's second answer they show that the likeness to slaves is about a document and not about chazakah.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18,
+     20
+    ],
+    "quote": "לגלות על הלימוד של כצאת העבדים"
+   },
+   "problem": "The Gemara says only 'it is for this that \"if another\" is effective' (line 24). The explanation that this reveals a document and not chazakah is Rashi's.",
+   "fix": "Rashi explains that in the Gemara's second answer they show that the likeness to slaves is about a document and not about chazakah."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three people",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "לימא ליה באפי תרי"
+   },
+   "problem": "The Gemara says 'before two' (תרי), not three. Rashi's Hebrew repeats 'before two'.",
+   "fix": "before two people"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Chizkiya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "בשלמא כסף דכתיב"
+   },
+   "problem": "Chizkiya spoke only about the deduction of money (lines 32 to 33). The 'granted... but this document' discussion of the baraita is the anonymous Gemara, the same voice as the next step.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].argumentFlow[3].speaker",
+    "sugyot[3].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Safra",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "מיתיבי רב הושעיא"
+   },
+   "problem": "The objection from the Mishnah is Rav Hoshaya's, not Rav Safra's. The page summary has it right, so the screen also contradicts itself.",
+   "fix": "Rav Hoshaya"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].argumentFlow[11].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Hoshaya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     55
+    ],
+    "quote": "אמר רב ספרא אין להם קצבה למעלה"
+   },
+   "problem": "The answer that signs have no set limit above is Rav Safra's, not Rav Hoshaya's.",
+   "fix": "Rav Safra"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.hint"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Mishnah called a baraita)",
+   "quote": "what would we expect the baraita to say?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     50
+    ],
+    "quote": "ואם איתא ניתני נמי מיתת האב"
+   },
+   "problem": "The words quoted in the objection, 'a Hebrew maidservant has more than him', are the Mishnah's (heading on lines 42 to 43), as the rest of the topic says. No baraita is involved.",
+   "fix": "what would we expect the Mishnah to say?"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 mistranslation (English of another line)",
+   "quote": "as slaves are acquired\" - Canaanites, and they are acquired",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "לקיחת קידושין"
+   },
+   "problem": "This is the English of Rashi 9. The Hebrew explains 'to another' as a taking of betrothal, notes that the dispute comes further on, and opens 'the master writes it'.",
+   "fix": "\"To another\" - a taking of betrothal. \"This works well\" etc. - their dispute is [given] further on. \"The master writes it\" -"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 mistranslation (English of another line)",
+   "quote": "\"To another\" - a taking of betrothal.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "כקנין עבדים כנענים והם נקנין"
+   },
+   "problem": "This is the English of Rashi 1. The Hebrew says 'as slaves are acquired: Canaanites, and they are acquired'.",
+   "fix": "as slaves are acquired\" - Canaanites, and they are acquired"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 mistranslation (English of another line)",
+   "quote": "for he does not serve the son, as we learned in our Mishnah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "משלים שש ויוצא"
+   },
+   "problem": "This is the English of Rashi 57. The Hebrew says that the Hebrew slave completes six years and goes out, and then opens 'but she is acquired'.",
+   "fix": "completes six [years] and goes out. \"But she is acquired"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 mistranslation (English of another line)",
+   "quote": "completes six [years] and goes out. \"But she is acquired",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57
+    ],
+    "quote": "דאינו עובד את הבן כדתנן במתניתין"
+   },
+   "problem": "This is the English of Rashi 8. The Hebrew says that the pierced slave does not serve the son, as we learned in our Mishnah.",
+   "fix": "for he does not serve the son, as we learned in our Mishnah"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 mistranslation (English of another line)",
+   "quote": "after 13 years, they are signs of na'arut [young womanhood].",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "והתנחלתם אותם בעבד כנעני"
+   },
+   "problem": "This is the English of Rashi 64. The Hebrew ends 'one [piece of work]' and opens the verse 'and you shall hold them as an inheritance', about a Canaanite slave.",
+   "fix": "piece of work. \"And you shall hold them as an inheritance\" - about a Canaanite slave"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[64].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 mistranslation (English of another line)",
+   "quote": "piece of work. \"And you shall hold them as an inheritance\" - about a Canaanite slave",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     64
+    ],
+    "quote": "לאחר י\"ג שנים הוו סימני נערות"
+   },
+   "problem": "This is the English of Rashi 14. The Hebrew says that after 13 years they are signs of na'arut.",
+   "fix": "after 13 years, they are signs of na'arut [young womanhood]."
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-016a-l34].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording of an added gloss",
+   "quote": "he can be acquired through <b>money, as it is written",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-016a-l34",
+    "quote": "דִּכְתִיב: ״מִכֶּסֶף מִקְנָתוֹ״"
+   },
+   "problem": "The unbolded gloss speaks of the slave being acquired, but the line explains the baraita's 'and he acquires himself with money' (lines 33 to 34), his redemption. The same slip recurs with 'he can be acquired with an item worth money'. The rest of the paragraph speaks of redemption.",
+   "fix": "he can acquire himself through money",
+   "doubt": true
+  },
+  {
+   "id": "F16",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-016a-l54].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 added gloss that differs from Rashi",
+   "quote": "once she reaches the age of twelve she is emancipated",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-016a-l54",
+    "quote": "אֵין לָהֶם קִצְבָה לְמַעְלָה"
+   },
+   "problem": "The added gloss gives age twelve, while the printed Rashi on 'above' (entries 63 to 64) says whenever she brings them after 13 years. The Gemara line itself gives no age.",
+   "fix": "Drop the age, or note that the printed Rashi says 13 years.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 617,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "Rashi's cross-references to other pages (9a, 14b, 17b, 22b, Ketubot 43a) could not be opened; only the translation was checked.",
+  "Whether the printed Rashi's '13 years' for a girl (entry 64) is the right reading cannot be decided from the packet."
+ ]
+}

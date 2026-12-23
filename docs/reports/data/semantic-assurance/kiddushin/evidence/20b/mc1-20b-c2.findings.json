@@ -1,0 +1,262 @@
+{
+ "reviewId": "mc1-20b-c2",
+ "daf": "20b",
+ "pageReading": "Lines 1-9: end of Rabbi Yosei b. Chanina's teaching (sold to idol worship itself); reply that the verse brought him back (school of R. Yishmael); objection to be strict in redemption. Lines 9-20: Rav Nachman b. Yitzchak's two verses; proposal of year count rejected from 'in the years'; Rav Yosef. Lines 20-33: mnemonic; Rav Huna b. Chinana asks Rav Sheshet on halves for the slave; Sheshet: all and not half; Abaye: lenient and strict cases (100/200, 200/100). Lines 33-43: same question on walled-city house; Sheshet from R. Shimon. Lines 44-51: objection from the baraita's end; 'not difficult', continued on 21a (catchword).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "and accepts this because the verses say \"in the years\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "שנים מאי בשנים"
+   },
+   "problem": "The Gemara rejects the reading that the verses speak only of how many years are left (אם כן נכתוב קרא ... מאי בשנים); it does not accept it.",
+   "fix": "The Gemara proposes that the verses speak simply of how many years are left, and rejects this because the verses say \"in the years\"."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line the page does not state",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "דרשינהו רב נחמן"
+   },
+   "problem": "The amud states no halachic ruling here; Rav Yosef only praises the exposition.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "which The Gemara states as their value now",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "דמי שניו של עכשיו"
+   },
+   "problem": "That \"according to his years\" means the value now is Rashi's explanation; the Gemara does not say it.",
+   "fix": "If it fell, the amount according to his years, which Rashi explains as their value now."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].argumentFlow[5].speaker",
+    "sugyot[1].argumentFlow[6].speaker",
+    "sugyot[1].argumentFlow[9].speaker",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Huna bar Chinana asks Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "בעא מיניה רב הונא בר חיננא מרב ששת"
+   },
+   "problem": "Abaye and Rav Sheshet are exchanged through the whole topic. The question is put to Rav Sheshet, who answers \"he is redeemed, all of him\"; Abaye is the one who says \"if you say he is redeemed by halves\" and gives the lenient and strict cases (אמר אביי, line 26).",
+   "fix": "Rav Huna bar Chinana asks Rav Sheshet; Rav Sheshet answers (all of him and not half); Abaye then gives the lenient and strict cases. Correct every listed field accordingly."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].text",
+    "sugyot[1].argumentFlow[8].text",
+    "sugyot[1].argumentFlow[9].text",
+    "sugyot[1].quizSeeds[1].question",
+    "sugyot[1].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "then his value rose to three hundred",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "וקם על מאתן"
+   },
+   "problem": "The Gemara's figure is two hundred (קם על מאתן; זבניה במאתן), not three hundred, in the lenient case, the high-low-high answer and the strict case.",
+   "fix": "Replace three hundred with two hundred in each listed field."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita, cited by Rav Sheshet",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "או דילמא היכא דגלי גלי"
+   },
+   "problem": "\"Or perhaps where the verse revealed it\" is the second side of Rav Huna bar Chinana's question, not a baraita cited by Rav Sheshet; Rav Sheshet's reply begins only afterwards.",
+   "fix": "Rav Huna bar Chinana"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50
+    ],
+    "quote": "לא קשיא"
+   },
+   "problem": "Nothing on the amud or in Rashi states a general rule about doubts.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed meaning",
+   "quote": "to be stringent",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "כמשעת קנייה להקל"
+   },
+   "problem": "Rashi says להקל, to be lenient; the English says the opposite.",
+   "fix": "it is reckoned as at the time of the purchase, to be lenient."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en",
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "the master did not acquire them [the coins] as redemption, and now",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "כתיב בה ומצא כדי"
+   },
+   "problem": "The English of Rashi lines 7 and 41 is exchanged: line 7 is about the ancestral field verse, line 41 says the master did not acquire the coins as redemption.",
+   "fix": "rashi[7]: \"An ancestral field\" - it is written about it, \"and he finds enough. rashi[41]: the master did not acquire them as redemption, and now"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en",
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "from the heirs. Since the power of a seller is strong, in that",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "דהיכא דנשבח אין מחשבים"
+   },
+   "problem": "The English of Rashi lines 31 and 61 is exchanged.",
+   "fix": "rashi[31]: that where he went up in value, we reckon for him only. rashi[61]: from the heirs. Since the power of a seller is strong, in that"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S3",
+   "rule": "S3 omitted qualifier",
+   "quote": "where it is strict we say that he is not redeemed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "דהוי חומרא אמרינן דאינו נגאל"
+   },
+   "problem": "The point is that he is or is not redeemed by halves; without \"by halves\" it reads as not redeemed at all.",
+   "fix": "where it is lenient for him we say that he is redeemed by halves, and where it is strict we say that he is not redeemed by halves."
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-020b-l29].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 gloss not on the page",
+   "quote": "he initially, before being sold,",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-020b-l29",
+    "quote": "דְּאוֹקִיר וְזָל וְאוֹקִיר"
+   },
+   "problem": "The gloss adds a rise in value before the sale; Rashi explains the first stage simply as the price he was bought for.",
+   "fix": "where he was sold when his value was high, then it fell, and then it rose again.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 620,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 23
+ },
+ "notChecked": [
+  "Cited chapter and verse numbers and the Bava Metzia 115a reference were checked from memory only; the packet holds no Bible or other tractate text."
+ ]
+}

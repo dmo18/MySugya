@@ -1,0 +1,218 @@
+{
+ "reviewId": "mc1-46b-c4",
+ "daf": "46b",
+ "pageReading": "Line 1: the close of Rava's third inference from Rabbi Ami (begun 46a): money in general is returned. Lines 2-9: Rav (money returned, a deposit) and Shmuel (a gift) on one who betroths his sister; why he did not say so. Lines 10-13: Ravina objects from challah separated as flour (gazel in the priest's hand). Lines 13-25: the Gemara answers that a ruin results (priest may eat tevel); he knows and does not know; let it be terumah as in Demai; two vessels versus one. Lines 25-34: alternative answer, the householder may eat tevel; same question and answer. Lines 34-42: objection from the bitter cucumber and spoiled melon; proper terumah by Torah law, from Rabbi Ilai's verse. Lines 42-43: Rava begins; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added content beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "המקדש אחותו רב אמר מעות חוזרים"
+   },
+   "problem": "Nothing on the page or in Rashi says how the Rambam rules, and 'this view' points to no single side of the dispute.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "ושמואל אמר מעות מתנה"
+   },
+   "problem": "The page states no halachic ruling; Rav and Shmuel's dispute is left open, yet the field presents a conclusion the halacha follows.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[6].text",
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three vessels",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "בתרי מני צאית"
+   },
+   "problem": "The Gemara says with two vessels he listens, not three.",
+   "fix": "two vessels"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Ravina, citing a teaching",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "שאני התם דנפיק חורבה"
+   },
+   "problem": "'It is different there' is the Gemara's answer to Ravina's objection, not Ravina quoting a teaching.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "from what is obligated for what is liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53,
+     53
+    ],
+    "quote": "מן החיוב על הפטור"
+   },
+   "problem": "Rashi says from what is obligated for what is exempt; 'liable' reverses it.",
+   "fix": "from what is obligated for what is exempt"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "as in a baraita about one who separates",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "לא תנן משאינו נקוב"
+   },
+   "problem": "The source is introduced by תנן, a Mishnah, not a baraita; step 4 also calls it a Mishnah.",
+   "fix": "as in a Mishnah about one who separates"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Ilai",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "אמר רבא"
+   },
+   "problem": "The step is the opening of Rava's statement; Rabbi Ilai does not say it.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "they are here at the time the betrothal is completed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     3
+    ],
+    "quote": "וליתנהו בשעת גמר קידושין"
+   },
+   "problem": "וליתנהו means they are not there when the betrothal is completed.",
+   "fix": "they are not here at the time the betrothal is completed"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "five lugin [a measure of volume] of Tzippori are exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14,
+     14
+    ],
+    "quote": "חמשה לוגין צפורים חייבין"
+   },
+   "problem": "Rashi says five Tzippori lugin are obligated in challah, not exempt.",
+   "fix": "five lugin [a measure of volume] of Tzippori are obligated"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en",
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English exchanged between two lines)",
+   "quote": "is seven lugin. Two lugin are left over ... his words. \"It is not challah\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9,
+     9
+    ],
+    "quote": "אינה חלה. דכתיב ראשית"
+   },
+   "problem": "The English of Rashi lines 9 and 22 is exchanged: each shows the translation of the other's Hebrew.",
+   "fix": "rashi 9: his words. \"It is not challah\" - for it is written, \"the first of; rashi 22: is seven lugin. Two lugin are left over, which are"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 130,
+  "rashiLinesChecked": 71,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Sefaria's Mishnah tractate and chapter citations (Challah 2:5, Demai 5:10, Terumot 3:1) could not be verified from the packet."
+ ]
+}

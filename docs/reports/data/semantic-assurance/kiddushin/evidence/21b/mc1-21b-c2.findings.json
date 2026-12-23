@@ -1,0 +1,274 @@
+{
+ "reviewId": "mc1-21b-c2",
+ "daf": "21b",
+ "pageReading": "Lines 1-8: end of an answer (that verse makes redemption obligatory, even for Rabbi Yehoshua). Baraita on the three 'may redeem him' (2-3); Gemara proposes walled-city houses and a Hebrew slave sold to a Jew (3-5), rejects: open-area houses and ancestral field (5); Gemara objects these are written (6-7); Rav Nachman bar Yitzchak: nearest relative first (7-8). 8-12: Mishnah clauses and sources: piercing; Jubilee and master's death; serve him not son or daughter; forever of Jubilee. 12-17: baraita on the tool: R. Yosei b. R. Yehuda anything taken in hand; Rabbi only metal; another reading: the large awl. 17-23: R. Elazar in name of Yudan Beribbi: only the earlobe; Sages: a priest slave is not pierced due to blemish, so only upper ear. 23-30: basis of dispute: klal-prat-klal vs ribui-miut-ribui; excluded: caustic substance. 30-32: large awl explained via Rava on 'the thigh'. 32-35: repeat; why not blemish him: Rabba bar Rav Sheila, return to family standing. 35-41: may a priest slave be given a Canaanite maidservant; Rav permits, Shmuel forbids; Rav Nachman to Rav Anan proves against Shmuel; nothing more. 41-51: priest and beautiful captive; Rav permits, Shmuel forbids; two versions (dispute about second or first intercourse). 51-53: baraita on the verse, cut off at 'it is better that Israel eat meat of dying animals'.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Nachman bar Yitzchak",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "בתי חצרים בהדיא כתיב בהו"
+   },
+   "problem": "The objection that houses in open areas are written explicitly is the Gemara's own. Rav Nachman bar Yitzchak begins only with the answer that follows.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "לקרוב קרוב קודם"
+   },
+   "problem": "The page says only that the nearest relative comes first. It says nothing about doubts or any rule of stringency.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "P8 wrong name",
+   "quote": "Rabbi Yosei",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15
+    ],
+    "quote": "ר' יוסי בר' יהודה"
+   },
+   "problem": "These fields call the sage Rabbi Yosei son of Rava. The page names Rabbi Yosei son of Rabbi Yehuda, as the page summary does.",
+   "fix": "Rabbi Yosei son of Rabbi Yehuda (in every listed field)."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three ways of reading the same three phrases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "כללי ופרטי"
+   },
+   "problem": "The Gemara gives two ways of reading: Rabbi's generalizations and details, and Rabbi Yosei's amplifications and restrictions.",
+   "fix": "two ways of reading the same three phrases"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "ר' יוסי דריש ריבויי"
+   },
+   "problem": "The page states both readings of the dispute and decides neither; the topic's own resolution says so. The field also presents two contradictory readings as one ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[12].speaker",
+    "sugyot[2].argumentFlow[12].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "כדאמר רבא הירך המיומנת"
+   },
+   "problem": "The Gemara cites Rava for the reading of 'the thigh', not Rabbi Yehuda. Rabbi Yehuda appears only in Rashi's account of the Chullin discussion.",
+   "fix": "Rava (for example 'Gemara, citing Rava'; 'as Rava said')."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling",
+   "quote": "Shmuel, who permits",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "ושמואל אמר אסור"
+   },
+   "problem": "Shmuel forbids; Rav is the one who permits.",
+   "fix": "to answer Shmuel, who forbids."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Mishnah for baraita)",
+   "quote": "A Mishnah then explains the words of the verse one by one",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     51
+    ],
+    "quote": "ת\"ר וראית בשביה"
+   },
+   "problem": "The closing passage is a baraita introduced by תנו רבנן, not a Mishnah; the summary and the argument steps call it a baraita.",
+   "fix": "A baraita then explains the words of the verse one by one"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong helper English",
+   "quote": "for you, in the last generalization, anything but what is similar to the detail.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "הראשון ולקמיה ילפינן"
+   },
+   "problem": "This line's English belongs to another line. The Hebrew says '(to his) original [standing], and further on we derive: and he shall return to his family'.",
+   "fix": "standing; and further on we derive it: \"and he shall return to his family\" [Leviticus 25:41] -"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong helper English",
+   "quote": "standing; and further on we derive it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "בכלל האחרון אלא הדומה לפרט"
+   },
+   "problem": "This line's English belongs to another line (swapped with line 15). The Hebrew is about the last generalization including only what is like the detail.",
+   "fix": "for you, in the last generalization, anything but what is similar to the detail."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed meaning",
+   "quote": "that [the Torah] forbidden a Canaanite maidservant to a Jew.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47
+    ],
+    "quote": "שהתיר שפחה כנענית לישראל"
+   },
+   "problem": "Rashi says the Torah permitted a Canaanite maidservant to a Jew; the English says the opposite.",
+   "fix": "that [the Torah] permitted a Canaanite maidservant to a Jew."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed meaning",
+   "quote": "he is permitted [to marry] a convert",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55
+    ],
+    "quote": "אסור בגיורת שהיתה"
+   },
+   "problem": "Rashi says a priest is forbidden a convert; the English says he is permitted.",
+   "fix": "he is forbidden [to marry] a convert, because she was"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S3",
+   "rule": "P18 unglossed Hebrew term",
+   "quote": "From where do we include a sol, a sira",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "הסול והסירא"
+   },
+   "problem": "'Sol' is given no English gloss at its first use; a general reader will not know it, and 'sira' is glossed only afterwards.",
+   "fix": "a sol (a sharp thorn), a sira (a thorn)",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 603,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 22
+ },
+ "notChecked": [
+  "Old French glosses in Rashi beyond transliteration",
+  "Rashi's external references (Bekhorot 37a, Chullin 90b, 15a) against those pages"
+ ]
+}

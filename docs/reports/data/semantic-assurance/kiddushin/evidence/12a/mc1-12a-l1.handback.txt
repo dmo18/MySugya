@@ -1,0 +1,17 @@
+Claim ledger audit mc1-12a-l1, Kiddushin 12a.
+File: /home/user/w/rv/mc1-12a-l1/mc1-12a-l1.ledger.json
+
+1. Entries filled: 339 of 339, in four topics (93, 78, 77, 91). I read the Hebrew page and the Hebrew Rashi, then judged every authored field against them.
+2. Claims quoted: 493, each with its Hebrew quote. Labels (step types, takeaway types, difficulty, picture types) have a one sentence note instead.
+3. Defects recorded: S1 0, S2 0, S3 1.
+   S3, kiddushin-012a-s01, argumentFlow[s01-step-03].speaker: the label says "Gemara", while the same step's text reports Rashi that this is the conclusion of the words of Reish Lakish (Rashi 4). The lead should weigh P15: its letter makes a label that contradicts another field on the screen S2. I rated it S3 because P15 is about an amud that opens inside a named speaker's statement, this is the third step and not the first, and the attribution stands in the same step, so a careful learner is not misled.
+4. Checker result: FAIL, only because of that recorded S3, which needs a repair or a lead ruling. It reports no other problem: every quote was found where cited.
+5. Remarks, not recorded as defects:
+   - s01 misconceptions[0].correction says the sale is not a sale "only where he cannot designate her". In context this contrasts "cannot" with "does not wish to", but the topic also gives the case where nothing can be deducted. The word "only" could be tightened.
+   - The glossary entry for girua and the s01 overview explain deduction as reducing the redemption price. That is the meaning of the term, spelled out on 11b line 29; 12a has only the term.
+   - Three related-topic reasons describe lines that stand partly in the neighbouring topic. They describe those lines rightly; the quotes given are from the topic's own lines.
+   - s03 step 8 is labelled Rav Dimi, while the shown Sefaria English gives that sentence to the Gemara. The Hebrew has no new speaker, so the label is supported.
+   - I filled the continuity declaration on s01 (11b lines 27 to 35) because the checker requires it for the background item.
+   - All topics are marked COMPLETE at the end: the last sentence of the amud is finished on line 40, and line 41 is only the catchword. All sweep categories are found: false. The S3 above is named in the notes of the two speaker categories.
+
+Not checked: the Hebrew letters against a printed page, the Sefaria English and the Rashi helper English line by line (read only as context), Rashi placement as a layer of its own, the topic tags (the template has no entry for them), and anything outside the packet.

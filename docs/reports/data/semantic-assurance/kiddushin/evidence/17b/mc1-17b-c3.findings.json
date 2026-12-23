@@ -1,0 +1,265 @@
+{
+ "reviewId": "mc1-17b-c3",
+ "daf": "17b",
+ "pageReading": "Line 1 finishes the reply begun on 17a: for one master to exclude money, for the other mules. Lines 2-6: baraita, a severance gift is given in any case (doubled verb), and 'has blessed you' sets it by the blessing; lines 6-10: Rabbi Elazar ben Azarya, only if the house was blessed because of him, the Torah spoke in the language of people. Lines 10-14: baraita, a Hebrew slave serves the son and not the daughter; the maidservant, the pierced slave and one sold to a non-Jew serve neither. Lines 14-25: source baraita, 'serve you' excludes an heir, 'he shall serve' includes the son; the son has designation and ancestral field, the brother has yibum, but yibum exists only without a son. Lines 25-29: Gemara asks that two against one would suffice; the field itself is learned from the same refutation. Lines 29-40: Rabbi Padda compares the maidservant to the pierced slave; objection from a baraita that uses the verse for the severance gift and not piercing; 'you shall do' gives two lessons. Lines 40-43: the pierced slave from 'and he shall serve him', the one sold to a non-Jew from Chizkiyah's 'with his purchaser'. Lines 43-46: Rava, a non-Jew inherits his father by Torah law, a convert inherits a non-Jew by the Sages' law. Lines 46-51: Mishnah on dividing idols and money, the inference, the decree, and a supporting baraita (heirs and not partners). Lines 51-53: a non-Jew or a convert does not inherit a convert by either law; Mishnah on a debt to a convert. Lines 53-55: a contrary baraita, and the first half of the answer (conception and birth not in sanctity); the page ends with the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three opinions are set side by side",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "ר' אלעזר בן עזריה אומר"
+   },
+   "problem": "The baraita has two opinions, the unnamed first one and Rabbi Elazar ben Azarya. There is no third.",
+   "fix": "The two opinions are set side by side, and these lines do not decide between them."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3, an undecided dispute presented as decided",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "ר' אלעזר בן עזריה אומר דברים ככתבן"
+   },
+   "problem": "No line rules between the two opinions, and the topic's own resolution says these lines do not decide. The field states a halachic conclusion that the page does not contain.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Rashi given as Gemara)",
+   "quote": "The Gemara states that the case is that the master died.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "אם מת אדוניו עובד את בנו"
+   },
+   "problem": "The Gemara never says this in these lines; it is Rashi's explanation.",
+   "fix": "Rashi explains that the case is that the master died."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page, a single case turned into a general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "מהאי פירכא הוא דקא נפקא ליה לתנא"
+   },
+   "problem": "The page says only that the tanna learns the ancestral field from the yibum refutation. Nothing here speaks of doubts or stringency.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement (accepts / rejects)",
+   "quote": "The baraita raises this possibility and accepts it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "כשהוא אומר שש שנים יעבד הרי לבן אמור"
+   },
+   "problem": "The baraita rejects the reading 'you and not a son': the other verse already includes the son.",
+   "fix": "The baraita raises this possibility and rejects it"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Chizkiyah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "לכדתניא ואף לאמתך תעשה כן להעניק"
+   },
+   "problem": "These words are the baraita introduced by לכדתניא. Chizkiyah speaks only on line 42, about the slave sold to a non-Jew.",
+   "fix": "Baraita, cited by the Gemara"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Padda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "אתה אומר להעניק או אינו אלא לרציעה"
+   },
+   "problem": "This is the same baraita continuing, which is cited against Rabbi Padda's use of the verse. Rabbi Padda does not say it.",
+   "fix": "Baraita, cited by the Gemara"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 under P7, the English does not translate this printed line",
+   "quote": "there is no son? But if there is a son, there is no yibum",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "ואם לא פדאה ומכרה גזבר לאחר"
+   },
+   "problem": "The Hebrew is about the consecrated field; the English belongs to Rashi line 32.",
+   "fix": "and if he did not redeem it and the [Temple] treasurer sold it to another,"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 under P7, the English does not translate this printed line",
+   "quote": "Rather, it is because he stands in his father's place for designating her,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "אין יכול עוד לפדותה וכשיוצאה מיד"
+   },
+   "problem": "The Hebrew says the owner can no longer redeem the field; the English belongs to Rashi line 40.",
+   "fix": "he can no longer redeem it, and when it leaves the hand of"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 under P7, the English does not translate this printed line",
+   "quote": "and if he did not redeem it and the [Temple] treasurer sold it to another,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "שאין בן הא אם יש בן אין יבום"
+   },
+   "problem": "The Hebrew is about yibum; the English belongs to Rashi line 16.",
+   "fix": "there is no son? But if there is a son, there is no yibum\" -"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 under P7, the English does not translate this printed line",
+   "quote": "he can no longer redeem it, and when it leaves the hand of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "אלא משום דקם תחת אביו ליעדה"
+   },
+   "problem": "The Hebrew is about the son standing in his father's place for designation; the English belongs to Rashi line 17.",
+   "fix": "Rather, it is because he stands in his father's place for designating her,"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 under P7, forbidden given as permitted",
+   "quote": "it is permitted",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "אסור. להחליפם דקמתהני מאיסורי"
+   },
+   "problem": "Rashi quotes אסור, forbidden, and gives the reason for the prohibition. The English says the opposite.",
+   "fix": "it is forbidden\" - to exchange them, because he benefits from things forbidden"
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-017b-l20].en"
+   ],
+   "severity": "S3",
+   "rule": "P10, wrong layer in an added gloss",
+   "quote": "The Gemara asks: <b>What did you see</b> that led you",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-017b-l20",
+    "quote": "מָה רָאִיתָ לְרַבּוֹת אֶת הַבֵּן"
+   },
+   "problem": "The question is still part of the baraita (the Gemara later refers to this argument as the tanna's, line 28, and Rashi quotes the parallel baraita in the same words). The added 'The Gemara asks' credits the Gemara, while the write-up credits the baraita.",
+   "fix": "The baraita asks: What did you see that led you",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 690,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Rashi's citations of Arakhin 25b and the Mishnah references (Demai 6:10, Shevi'it 10:9) in the shown English were not looked up in their sources, only judged from memory."
+ ]
+}

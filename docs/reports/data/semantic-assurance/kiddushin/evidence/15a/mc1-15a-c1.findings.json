@@ -1,0 +1,273 @@
+{
+ "reviewId": "mc1-15a-c1",
+ "daf": "15a",
+ "pageReading": "Lines 1-9: the other sage uses the ear word for a gezerah shavah (R. Eliezer: right ear, from the leper). The first tanna: the verse could say \"ear\", why \"his ear\"? The other: his ear and not her ear. First tanna: that is from \"the slave\". The other: that teaches he must say it while a slave. First tanna: that is from slave/the slave; the other does not expound it. Lines 9-20: first tanna reads \"to him\" of the severance gift as excluding one who sells himself; the other: not heirs, rejected since a hired worker's pay goes to heirs; rather not his creditor, needed because of R. Natan; first tanna does not hold like R. Natan. Lines 20-33: \"to him\" of the wife: first tanna excludes one who sells himself; the other: against his will. First tanna learns that from double the hire (baraita, by day and night; R. Yitzchak: from here his master gives him a Canaanite maidservant); the other: that alone could mean only with consent. Lines 33-44: who does not derive sachir sachir? Proposed: R. Eliezer ben Yaakov, whose baraita applies \"he shall return to his family\" to one sold by the court two or three years before the Jubilee; the Gemara argues he would not need it; Rav Nachman bar Yitzchak: he derives it, but we might have penalized the thief. Lines 44-58: source for the pierced slave is \"and you shall return\", from \"man\" (Rava bar Sheila); why both cases, and both \"you shall return\" and \"forever\", are needed; forever is until the Jubilee. Line 58: rather, it is Rabbi, as taught in a baraita, whose text is not on this amud. Line 59: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer / wrong source",
+   "quote": "let the Mishnah say \"ear\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "לימא קרא"
+   },
+   "problem": "The Hebrew says \"let the verse say\". The words \"ear\" and \"his ear\" are the Torah's, not a Mishnah's.",
+   "fix": "If so, let the verse say \"ear\"."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "accepts that because a hired worker's pay goes to his heirs",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     15
+    ],
+    "quote": "יורשיו אמאי לא שכיר"
+   },
+   "problem": "The Gemara objects to the exclusion of heirs, because a hired worker's pay goes to his heirs, and replaces it with \"Rather, to him and not to his creditor\". It rejects the suggestion; it does not accept it.",
+   "fix": "The Gemara tries the heirs, rejects that because a hired worker's pay goes to his heirs, and settles on the creditor."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "וא\"ר יצחק מכאן שרבו מוסר לו שפחה כנענית"
+   },
+   "problem": "The statement \"from here we learn that his master gives him a Canaanite maidservant\" is said by Rabbi Yitzchak by name, as the topic's other fields also say.",
+   "fix": "Rabbi Yitzchak"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[3].text",
+    "sugyot[3].visualizableElements[0].item",
+    "sugyot[3].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three or three years",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "שתים ושלש שנים לפני היובל"
+   },
+   "problem": "The baraita says two or three years before the Jubilee, not \"three or three\".",
+   "fix": "two or three years"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "finds a difference between the three slaves",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     44
+    ],
+    "quote": "מוכר עצמו הוא דלא עבד איסורא אבל מכרוהו ב\"ד דעבד איסורא"
+   },
+   "problem": "Rav Nachman bar Yitzchak compares only two slaves, one who sells himself and one sold by the court. The pierced slave is not part of his distinction.",
+   "fix": "finds a difference between the two slaves"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Eliezer ben Yaakov, in a baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     41
+    ],
+    "quote": "ואי ס\"ד יליף שכיר שכיר למה לי"
+   },
+   "problem": "\"If you think that he derives...\" is the Gemara's Aramaic argument about Rabbi Eliezer ben Yaakov, after his baraita has ended. He does not say it about himself.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "לעולם יליף שכיר שכיר ואיצטריך"
+   },
+   "problem": "The lines state no halachic ruling. Rav Nachman bar Yitzchak only explains why a verse is needed, in an analytical discussion whose question the topic itself calls left without another answer.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     57,
+     58
+    ],
+    "quote": "לעולם לעולמו של יובל"
+   },
+   "problem": "Nothing on the page speaks of later practice. The Gemara only explains the two verses.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "one who claims a hundred dinars from another, and the other from yet another,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "ואף לאמתך תעשה כן"
+   },
+   "problem": "The Hebrew quotes Deuteronomy 15:17, \"and also to your maidservant you shall do so\". The English is that of a different line (Rashi 19).",
+   "fix": "(Deuteronomy 15) \"and also to your maidservant you shall do so\" [verse 17],"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "\"and also to your maidservant you shall do so\" [verse 17],",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "הנושה בחברו מנה וחברו בחברו"
+   },
+   "problem": "The Hebrew is Rabbi Natan's case of one who claims a hundred dinars from another. The English is that of a different line (Rashi 5).",
+   "fix": "one who claims a hundred dinars from another, and the other from yet another,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, opposite of the Hebrew",
+   "quote": "the master is not exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "אין האדון מחוייב"
+   },
+   "problem": "Rashi says the master is NOT obligated to pay the severance gift to the slave's creditor. \"Not exempt\" says the opposite.",
+   "fix": "\"And not to his creditor\" - the master is not obligated"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "the Jubilee. \"It is already stated\" - as was said",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "שיצא ביובל: אם במוכר עצמו. וללמד"
+   },
+   "problem": "The English does not translate this line; it belongs to Rashi 36. The line ends the comment \"that he goes out at the Jubilee\" and opens \"If of one who sells himself\".",
+   "fix": "that he goes out at the Jubilee. \"If of one who sells himself\" - and to teach"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "that he goes out at the Jubilee. \"If of one who sells himself\" - and to teach",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "יובל כתיב: הרי כבר אמור. כדאמר"
+   },
+   "problem": "The English does not translate this line; it belongs to Rashi 26. The line says the verse is written in the passage of the Jubilee, then explains \"It is already stated\".",
+   "fix": "the Jubilee. \"It is already stated\" - as was said"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 811,
+  "rashiLinesChecked": 56,
+  "segmentsChecked": 24
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page; only the packet was available.",
+  "Verse texts and citations were checked from memory, since only the packet and the two documents were allowed."
+ ]
+}

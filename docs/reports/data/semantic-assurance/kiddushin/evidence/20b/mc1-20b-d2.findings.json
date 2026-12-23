@@ -1,0 +1,315 @@
+{
+ "reviewId": "mc1-20b-d2",
+ "daf": "20b",
+ "pageReading": "L1 ends R. Yosei b. R. Chanina's teaching from 20a (sold to idol worship itself). L1-6: reply (Abaye): the verse brings him back; school of R. Yishmael. L6-9: perhaps be strict in redemption. L9-13: Rav Nachman bar Yitzchak, two verses, value rose/fell. L13-19: alternative (years served) rejected from 'bashanim'. L20: Rav Yosef praises; memory words. L20-25: Rav Huna bar Chinana asks Rav Sheshet whether a slave sold to a non-Jew is redeemed by halves; answer: all, not half. L26-33: Abaye: if halves, lenient (100 to 200) and strict (200 to 100) cases, with objection and answer at L29-30. L33-36: Rav Huna bar Chinana asks Rav Sheshet about a walled city house. L36-43: Rav Sheshet answers from R. Shimon (ancestral-field seller vs consecrator, then the house). L44-50: objection from the baraita: kal vachomer, refutation, walled city house proves it. L50-51: 'lo kashya', left open; catchword ha.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].argumentFlow[7].speaker",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Sheshet asks Rav Huna bar Chinana",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "בעא מיניה רב הונא בר חיננא מרב ששת"
+   },
+   "problem": "The roles are reversed through this topic: Rav Huna bar Chinana asks and Rav Sheshet answers from Rabbi Shimon. The summary, the s02 related note and the s04 fields say so, so the screen also contradicts itself.",
+   "fix": "Swap the two names: Rav Huna bar Chinana asks (steps 1 to 3); Rav Sheshet answers, cites the baraita and applies it to the house (steps 4, 5, 8 and the prose fields)."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Nachman bar Yitzchak",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "אמר רב יוסף"
+   },
+   "problem": "The remark that Rav Nachman bar Yitzchak expounded the verses like Sinai is said by Rav Yosef; the step names Rav Nachman bar Yitzchak as its own speaker.",
+   "fix": "Speaker: Rav Yosef."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].text",
+    "sugyot[1].argumentFlow[8].text",
+    "sugyot[1].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "then his value rose to three hundred",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "וקם על מאתן"
+   },
+   "problem": "In the lenient case the value rises to two hundred, not three hundred. The figures that follow (one hundred, or one hundred and fifty) only work with two hundred.",
+   "fix": "Rose to two hundred (also 'rose to two hundred' in step 9 and the image item)."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[9].text",
+    "sugyot[1].quizSeeds[1].question",
+    "sugyot[1].argumentFlow[8].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "He bought him for three hundred",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "זבניה במאתן"
+   },
+   "problem": "The slave in the strict case, and in Rashi's high-low-high case, was bought for two hundred, not three hundred. One hundred is not half of three hundred, and the answer of fifty more would be wrong.",
+   "fix": "He was bought for two hundred."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 ruling the page does not state",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "אם תימצי לומר נגאל לחצאין"
+   },
+   "problem": "No halachic ruling is stated on the page. Abaye's analysis is conditional, and Rav Sheshet had answered that he is not redeemed by halves.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "single word that reverses the direction of an argument",
+   "quote": "reasoning from a stringent case to a strict one",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45
+    ],
+    "quote": "דין הוא ומה מוכר שדה אחוזה"
+   },
+   "problem": "A kal vachomer goes from the lenient case to the strict one; the next sentence itself calls the first case the lenient one.",
+   "fix": "reasoning from a lenient case to a strict one",
+   "doubt": true
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50
+    ],
+    "quote": "לא קשיא"
+   },
+   "problem": "Nothing on the page states any accepted practice; the difficulty is only answered with 'it is not difficult', continued on the next amud.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "the Mishnah \"if he redeems, redeem\" teaches that he may",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44
+    ],
+    "quote": "אם גאל יגאל מלמד"
+   },
+   "problem": "'If he redeems, redeem' is a verse (Leviticus 27:19) expounded in a baraita, not a Mishnah.",
+   "fix": "the verse \"if he redeems, redeem\", as the baraita reads it, teaches that he may"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 opposite meaning",
+   "quote": "You find it to be stringent",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "משכחת לה לקולא"
+   },
+   "problem": "The Hebrew says 'you find it to be lenient', the opposite.",
+   "fix": "\"You find it to be lenient\" -"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "This is how we read the text in the conclusion",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "והא אמרת נתרבה"
+   },
+   "problem": "The English does not translate this line; it belongs to line 36.",
+   "fix": "and fifty. \"But you said: it increased, etc.\" -"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "But you said: it increased, etc.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "ועמד על מאתים"
+   },
+   "problem": "The English does not translate this line; it belongs to line 30.",
+   "fix": "and stood at two hundred. This is how we read the text in the conclusion:"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "where we need \"and he can afford it\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "בעיר חומה. שהוא נגאל"
+   },
+   "problem": "The English does not translate this line; it belongs to line 54.",
+   "fix": "in a walled city\" - which is redeemed until a year"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "which is redeemed until a year",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54
+    ],
+    "quote": "דבעינן והשיגה ידו"
+   },
+   "problem": "The English does not translate this line; it belongs to line 45.",
+   "fix": "for which we need \"and he can afford it\" (Leviticus 25). It implies"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-020b-l44a].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 speaker the Hebrew does not name",
+   "quote": "Rava bar Ḥinnana raised an objection to",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-020b-l44a",
+    "quote": "אֵיתִיבֵיהּ: ״אִם גָּאֹל"
+   },
+   "problem": "The Hebrew names no objector. 'Rava bar Ḥinnana' appears nowhere; the questioner in this exchange is Rav Huna bar Ḥinnana, a different name.",
+   "fix": "The Gemara (or Rav Huna bar Ḥinnana) raised an objection"
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-020b-l36b].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 gloss contradicting Rashi",
+   "quote": "teaches that one can borrow</b> money <b>and redeem</b> houses in walled cities",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-020b-l36b",
+    "quote": "אִם גָּאֹל יִגְאַל"
+   },
+   "problem": "The baraita's verse is about a consecrated field (Leviticus 27:19; Rashi: one who consecrates an ancestral field), not houses in walled cities. The extension to houses comes only afterward.",
+   "fix": "teaches that one who consecrates a field may borrow money and redeem it, and may redeem it partially"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 628,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 23
+ },
+ "notChecked": [
+  "Verse numbers were checked from memory, not against a Tanakh text.",
+  "The 18a passage that Rashi cites is not in the packet."
+ ]
+}

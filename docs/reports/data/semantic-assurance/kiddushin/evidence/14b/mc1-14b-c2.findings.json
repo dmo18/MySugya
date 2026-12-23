@@ -1,0 +1,293 @@
+{
+ "reviewId": "mc1-14b-c2",
+ "daf": "14b",
+ "pageReading": "Lines 1-2: end of the baraita on the shoe (mesulyam, no heel); the Gemara: it could have written 'shoe', 'the shoe' teaches two things. Lines 2-7: Mishnah on how a Hebrew slave is acquired and freed, the maidservant's extra way (signs), the pierced slave. Lines 7-21: Gemara source for money: 'from the money of his purchase' (sold to a non-Jew); 'and he shall let her be redeemed' (maidservant); 'a Hebrew man or a Hebrew woman' (male, sold by court); 'hired worker' twice (sells himself); for one who does not derive that, 'and if' joins the passages, upper learned from lower. Lines 21-45: who does not derive it: the baraita's first tanna, four differences, against Rabbi Elazar. Suggestion that they differ on the gezerah shavah; Rav Tavyumei in Abaye's name: all derive it, they differ on a verse (six years: this one, not one who sells himself; Rabbi Elazar: you, not an heir; first tanna has another 'serve you'; Rabbi Elazar uses that to appease the master). First tanna on piercing: 'his ear', not that of one who sells himself. Line 45 'and the other' is left open (catchword).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "\"when he is sold\" that this is written",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "נפחת כדמסיים ואזיל"
+   },
+   "problem": "The English belongs to another line (it matches entry 37). This line explains mesulyam as worn away, with no heel.",
+   "fix": "\"Mesulyam\" - worn down, as [the text] goes on to specify: \"that has no heel\"; \"shola\" [sole] in Old French."
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "\"Mesulyam\" - worn down",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "כי ימכר כתיב"
+   },
+   "problem": "The English belongs to entry 1. This line says that 'is sold' is written (Deuteronomy 15), then opens the next lemma.",
+   "fix": "\"when he is sold\" that this is written (Deuteronomy 15). \"For the one"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "it is written, \"from the money of his purchase\". \"And more than six\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "נאמר במוכר עצמו"
+   },
+   "problem": "The English belongs to entry 44. This line says the words 'hired worker' are said about one who sells himself.",
+   "fix": "\"Hired worker\", \"hired worker\" - it is said about one who sells himself (there) [Leviticus 25:39-40],"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "\"Hired worker\", \"hired worker\" - it is said about one who sells himself",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "כתיב מכסף מקנתו"
+   },
+   "problem": "The English belongs to entry 33. This line says 'from the money of his purchase' is written, then opens the lemma 'and more than six'.",
+   "fix": "it is written, \"from the money of his purchase\". \"And more than six\" -"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (permitted/forbidden)",
+   "quote": "she is permitted to him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53
+    ],
+    "quote": "ואסורה לו"
+   },
+   "problem": "Rashi says she is forbidden to him; the English says permitted.",
+   "fix": "a Canaanite maidservant\" - and she is forbidden to him; but"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "Baraita (continued from 14a)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אם כן ניכתוב קרא נעל"
+   },
+   "problem": "The baraita ends with the mesulyam that has no heel. 'If so, let the verse write shoe' is the Gemara's own answer, as the shown English and the whats field say.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "שמעת מינה תרתי"
+   },
+   "problem": "Nothing on the page speaks of later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "וילמד עליון מתחתון"
+   },
+   "problem": "Nothing on the page speaks of later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line filled in an analytical topic",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "וילמד עליון מתחתון"
+   },
+   "problem": "The topic states no ruling; it only seeks sources. The field presents an observation by the write-up as halacha.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "compares the three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15
+    ],
+    "quote": "מקיש עברי"
+   },
+   "problem": "The verse compares two, a Hebrew man to a Hebrew woman; and the gezerah shavah from 'hired worker' links two passages, not three ('a link between three passages').",
+   "fix": "'compares the two'; 'a link between two passages that share a word'."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "For one who sells himself it gives three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "מאי איכא למימר"
+   },
+   "problem": "For one who sells himself the Gemara gives two sources: 'hired worker', and 'and if' for one who does not derive from it.",
+   "fix": "For one who sells himself it gives two"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[9].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "Rashi quotes more of the Mishnah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "וכי תשיג יד גר"
+   },
+   "problem": "Rashi quotes more of the verse (Leviticus 25:47), not of the Mishnah.",
+   "fix": "Rashi quotes more of the verse, which speaks of a stranger and settler"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].argumentFlow[5].speaker",
+    "sugyot[3].argumentFlow[6].speaker",
+    "sugyot[3].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged)",
+   "quote": "Abaye, in the name of Rav Tavyumei",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "אמר רב טביומי משמיה דאביי"
+   },
+   "problem": "The speaker is Rav Tavyumei, quoting Abaye. These fields reverse the two, contradicting the summary and the shown English.",
+   "fix": "Rav Tavyumei, in the name of Abaye"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-014b-l10].en"
+   ],
+   "severity": "S3",
+   "rule": "gloss that runs ahead of the Gemara",
+   "quote": "applies to a male slave as well",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-014b-l10",
+    "quote": "מלמד שמגרעת"
+   },
+   "problem": "The gloss says the maidservant's rule applies to a male slave too, but the Gemara next asks for a separate source for the male slave.",
+   "fix": "End the gloss after 'acquired through money'.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 505,
+  "rashiLinesChecked": 64,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Cross-references to 4a, 17b and the Old French gloss beyond what the packet shows",
+  "Rashi vocalization and verse wording checked from memory of the verses, not against a text on the page"
+ ]
+}

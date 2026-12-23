@@ -1,0 +1,303 @@
+{
+ "reviewId": "mc1-21b-d1",
+ "daf": "21b",
+ "pageReading": "Lines 1-8: \"that\" verse fixes an obligation, even for Rabbi Yehoshua (Rashi: so that he not be assimilated). A baraita: \"may redeem him\" three times includes all redemptions in this order. Suggested: walled-city houses and a slave sold to a Jew; rejected: open-area houses and an ancestral field; objection: open-area houses are explicit; Rav Nachman bar Yitzchak: nearest relative first. Lines 8-12: sources for the mishna on the pierced slave: piercing, \"serve him\" and not son or daughter, \"forever\" is the Jubilee. Lines 12-17: baraita on the tool: Rabbi Yosei son of Rabbi Yehuda, anything taken in the hand; Rabbi, metal only; another reading, the large awl. Lines 17-23: Rabbi Elazar reports Yudan Beribbi, earlobe only; the Sages, a priest is not pierced as he becomes blemished, so it is the upper ear. Lines 23-30: two ways of reading, generalization/detail and amplification/restriction, the latter excluding only a caustic substance. Lines 30-32: the large awl from Rava on \"the thigh\". Lines 32-35: why not let him be blemished? Rabba bar Rav Sheila: \"return to his family\", to its standing. Lines 35-41: may a priest slave be given a Canaanite maidservant? Rav permits, Shmuel forbids; Rav Nachman to Rav Anan brings a proof against Shmuel from the Sages' reason; nothing more. Lines 41-51: priest and captive woman: Rav permits, Shmuel forbids; version one they dispute the second intercourse, version two the first. Lines 51-53: baraita on the verse: at the time of captivity, even a married woman, against the evil inclination, better that Israel eat meat of... (cut off; catchword).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "It accepts this and says that the baraita means houses in open areas",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "לא בתי חצרים ושדה אחוזה"
+   },
+   "problem": "The Gemara answers \"no\": it rejects the suggestion of walled-city houses and a slave sold to a Jew. The text says it accepts it, also against the topic's own resolution.",
+   "fix": "It rejects this and says that the baraita means houses in open areas and an ancestral field."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Nachman bar Yitzchak",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "ת\"ש מה ת\"ל יגאלנו"
+   },
+   "problem": "The question and its answer are the baraita brought with \"come and hear\". Rav Nachman bar Yitzchak speaks only on lines 7-8, answering the objection.",
+   "fix": "Baraita"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "המרצע מיוחד שבמרצעין"
+   },
+   "problem": "Nothing on these lines or in Rashi speaks of doubts or stringency. The line only teaches that \"the awl\" means the special awl.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three ways of reading the same three phrases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "ר' יוסי דריש ריבויי ומיעוטי"
+   },
+   "problem": "The Gemara gives two ways of reading: Rabbi's generalizations and details, and Rabbi Yosei's amplifications and restrictions. There is no third.",
+   "fix": "two ways of reading the same three phrases"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].argumentFlow[8].speaker",
+    "sugyot[3].argumentFlow[9].speaker",
+    "sugyot[3].misconceptions[0].misconception",
+    "sugyot[3].misconceptions[0].correction",
+    "sugyot[3].visualizableElements[1].item",
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38
+    ],
+    "quote": "א\"ל רב נחמן לרב ענן"
+   },
+   "problem": "Rav Nachman, not Shmuel, speaks to Rav Anan and brings the proof from the Sages' reason. The topic names Shmuel as the one who argues, throughout; the page summary has it right.",
+   "fix": "Name Rav Nachman as the one who speaks to Rav Anan and brings the proof, in every listed field."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].argumentFlow[7].speaker",
+    "sugyot[3].argumentFlow[7].text",
+    "sugyot[3].argumentFlow[8].label",
+    "sugyot[3].argumentFlow[8].text",
+    "sugyot[3].misconceptions[0].misconception",
+    "sugyot[3].misconceptions[0].correction",
+    "sugyot[3].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, dispute side given to the wrong sage",
+   "quote": "Rav Nachman",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "רב אמר מותר ושמואל אמר אסור"
+   },
+   "problem": "Shmuel is the one who forbids, and it was in Mar Shmuel's house that Rav Anan studied. The topic gives the forbidding view and the house to Rav Nachman, against the Hebrew, the shown English and the page summary.",
+   "fix": "Name Shmuel as the one who forbids, whose house it was, and against whom the proof is brought, in every listed field."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "A Mishnah then explains the words of the verse one by one",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     51
+    ],
+    "quote": "ת\"ר וראית בשביה"
+   },
+   "problem": "The passage opens with \"the Sages taught\" (tanu rabbanan), which introduces a baraita, not a Mishnah. The steps of the same topic call it a baraita.",
+   "fix": "A baraita then explains the words of the verse one by one"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": 45,
+    "quote": "רב אמר מותר ושמואל אמר אסור"
+   },
+   "problem": "No ruling is stated here. The Gemara leaves both the versions and the dispute undecided, as the topic's own resolution says, and the text calls an open question a conclusion.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "he is forbidden [to marry] a convert, because she was",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "וריבה ריבה הכל ולא מיעט לך"
+   },
+   "problem": "The English is that of Rashi line 55 (a priest and a convert). This line says that when it amplified again it amplified everything and did not exclude for you.",
+   "fix": "amplified, it included everything, and did not exclude for you"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "amplified, it included everything, and did not exclude for you",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55
+    ],
+    "quote": "כהן. אסור בגיורת שהיתה"
+   },
+   "problem": "The English is that of Rashi line 34 (amplification). This line ends the comment \"there is no answer to this\" and says that a priest is forbidden to a convert.",
+   "fix": "this. \"A priest\" - he is forbidden [to marry] a convert, because she was"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "\"The Torah spoke\" - it permitted her only because of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "שבירך. בפרק גיד הנשה"
+   },
+   "problem": "The English is that of Rashi line 58 (the captive). This line finishes the lemma about the thigh and refers to the chapter on the sciatic nerve.",
+   "fix": "of the thigh\" - in the chapter \"The Sciatic Nerve\" (Chullin 90b):"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "in the chapter \"The Sciatic Nerve\" (Chullin 90b)",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "דברה תורה. לא התירתה אלא בשביל"
+   },
+   "problem": "The English is that of Rashi line 41. This line says that the Torah permitted her only because of [the evil inclination].",
+   "fix": "\"The Torah spoke\" - it permitted her only because of"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[66].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, opposite of the Hebrew",
+   "quote": "she was forbidden to him by his having set his eyes on her",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     66
+    ],
+    "quote": "הותרה לו במה שנתן עיניו בה"
+   },
+   "problem": "The Hebrew says that she became permitted to him; the English says forbidden.",
+   "fix": "she was permitted to him by his having set his eyes on her"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-021b-l01b].en"
+   ],
+   "severity": "S2",
+   "rule": "S2, bold words the Hebrew does not have",
+   "quote": "Concerning houses in open areas and an ancestral field, it is written explicitly",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-021b-l01b",
+    "quote": "בָּתֵּי חֲצֵרִים בְּהֶדְיָא כְּתִיב בְּהוּ"
+   },
+   "problem": "The objection in the Hebrew names only houses in open areas. The bold English adds \"and an ancestral field\" as translated words, though the quoted verse is what compares those houses to the field.",
+   "fix": "Concerning houses in open areas, it is written explicitly",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 741,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 22
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page.",
+  "The Old French words in Rashi (lines 4, 5, 50) beyond a plausibility reading.",
+  "Sources Rashi cites outside the page (15a, Bekhorot 37a, Chullin 90b) were not opened."
+ ]
+}

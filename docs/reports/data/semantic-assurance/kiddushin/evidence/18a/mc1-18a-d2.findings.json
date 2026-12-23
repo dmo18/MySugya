@@ -1,0 +1,341 @@
+{
+ "reviewId": "mc1-18a-d2",
+ "daf": "18a",
+ "pageReading": "Lines 1-10: close of the 17b answer (conceived before, born after conversion); Rav Chiya bar Avin in R. Yochanan's name: a non-Jew inherits by Torah law (Esau verse, objection of apostate, then children of Lot); why not Rava's verse, and why Rava not this one (honor of Abraham). Lines 10-21: baraita on Hebrew slave vs maidservant; contradiction from 'she has more than he'; Rav Sheshet: where designated; obvious?; if not designated, signs too. Lines 21-37: she is not resold, so he is; baraita on bigneivato; Rava one vs two thefts; Abaye objects, one vs two people; baraita on values, R. Eliezer; Rava: R. Eliezer prevailed. Lines 37-51: redeemed against whose will: Rava thought master, Abaye: father, family flaw; why not slave's family: he resells himself; father resells: she is not resold, R. Shimon's view; baraita; line 51 begins the dispute on bevigdo vah, cut off; line 52 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "יעדה פשיטא"
+   },
+   "problem": "The question 'if he designated her, it is obvious' is the Gemara's own objection to Rav Sheshet, not a baraita.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer credited",
+   "quote": "The Mishnah's two halves speak of two different maidservants",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "תנו רבנן יש"
+   },
+   "problem": "The text with the two halves is a baraita (tanu rabbanan), not a Mishnah.",
+   "fix": "The baraita's two halves speak of two different maidservants ..."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 derived ruling",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "אמר רב ששת כגון שיעדה"
+   },
+   "problem": "The page states no halachic ruling here; Rav Sheshet only answers a contradiction.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "added later practice, beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "אם לא יעדה יוצאה אף בסימנין"
+   },
+   "problem": "Nothing on the page mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "added later practice, beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "כבודו דאברהם שאני"
+   },
+   "problem": "Nothing on the page mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].argumentFlow[2].label",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].argumentFlow[4].label",
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "כאן בשתי גניבות"
+   },
+   "problem": "Rava contrasts one theft with TWO thefts and Abaye one person with TWO people (lines 26-29). There are also two teachings and two answers, not three.",
+   "fix": "Read 'two' for 'three' in each place (two thefts, two people, two teachings, two answers, 'separates the two')."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.hint"
+   ],
+   "severity": "S3",
+   "rule": "wording",
+   "quote": "the three words",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "בגניבתו ולא בכפילו"
+   },
+   "problem": "The phrase expounded is the single Hebrew word bigneivato; calling it 'the three words' counts the English.",
+   "fix": "What can the word \"for his theft\" tell us ...",
+   "doubt": true
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[0].speaker",
+    "sugyot[3].argumentFlow[0].text",
+    "sugyot[3].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Shimon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "סבר רבא למימר"
+   },
+   "problem": "It is Rava, not Rabbi Shimon, who thought to say 'against the will of the master'.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].argumentFlow[6].text",
+    "sugyot[3].argumentFlow[8].speaker",
+    "sugyot[3].argumentFlow[9].text",
+    "sugyot[3].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     48
+    ],
+    "quote": "ומני ר\"ש היא"
+   },
+   "problem": "The view that she is not sold into servitude twice is Rabbi Shimon's, not Rava's (line 45, and the baraita on line 48).",
+   "fix": "Rabbi Shimon"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "more than a Hebrew slave? If you say that",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "דהוה דומיא דאחת"
+   },
+   "problem": "The English of Rashi 31 translates the Hebrew of Rashi 46; the two lines' English is exchanged.",
+   "fix": "since they are like one; the verse expressed it"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "since they are like one; the verse expressed it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "טפי מעברי"
+   },
+   "problem": "The English of Rashi 46 translates the Hebrew of Rashi 31; the two lines' English is exchanged.",
+   "fix": "more than a Hebrew slave? If you say that, where there is no [money for]"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "and sold again\". \"A man sells his daughter for marriage",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "מאי נינהו"
+   },
+   "problem": "The English of Rashi 45 translates the Hebrew of Rashi 53; the two lines' English is exchanged.",
+   "fix": "\"What is this\" - what is the case of \"against his will\" that a Hebrew maidservant has"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "what is the case of \"against his will\" that a Hebrew maidservant has",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53
+    ],
+    "quote": "מוכר אדם בתו לאישות"
+   },
+   "problem": "The English of Rashi 53 translates the Hebrew of Rashi 45; the two lines' English is exchanged.",
+   "fix": "and sold again\". \"A man sells his daughter for marriage"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "you say: if one who is already sold goes out, now, one",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "ויצאה בשש או ביובל"
+   },
+   "problem": "The English of Rashi 58 translates the Hebrew of Rashi 64; the two lines' English is exchanged.",
+   "fix": "and she went out by six [years] or by the Jubilee year or by the death of"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[64].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "and she went out by six [years] or by the Jubilee year or by the death of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     64
+    ],
+    "quote": "ומה מכורה כבר יוצאה"
+   },
+   "problem": "The English of Rashi 64 translates the Hebrew of Rashi 58; the two lines' English is exchanged.",
+   "fix": "you say: if one who is already sold goes out, now, one"
+  },
+  {
+   "id": "F16",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-018a-l44].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation that changes the meaning",
+   "quote": "transfer her <b>again,</b> this time <b>for marriage, after</b> he sold her into <b>slavery.",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-018a-l44",
+    "quote": "לְשִׁפְחוּת וְשׁוֹנֶה"
+   },
+   "problem": "The clause 'lishfachut veshoneh' means he may sell her into servitude and do so again. The English turns the second sale into marriage (merging it with the next clause), so the very permission Rabbi Shimon disputes disappears.",
+   "fix": "he can sell her into slavery and sell her into slavery again, and he can give her in marriage after slavery"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 636,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Claims about Rambam or later halacha cannot be checked on the page",
+  "Printed Vilna letters against a scan"
+ ]
+}

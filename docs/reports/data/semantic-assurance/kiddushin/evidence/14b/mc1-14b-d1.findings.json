@@ -1,0 +1,303 @@
+{
+ "reviewId": "mc1-14b-d1",
+ "daf": "14b",
+ "pageReading": "Lines 1-2: end of the 14a discussion: the mesulyam, which has no heel. If so, let the verse write \"shoe\"; why \"the shoe\"? Learn two things from it. Lines 2-7, Mishnah: a Hebrew slave is acquired with money and a document and goes out through years, Jubilee and deduction of money; a maidservant has signs in addition; the pierced slave is acquired by piercing and goes out through Jubilee and the master's death. Lines 7-21, Gemara: source for money. \"From the money of his purchase\" (sold to a non-Jew, whose acquisitions are all with money); \"and he shall let her be redeemed\" (maidservant, who is betrothed with money); comparison of Hebrew man and woman (sold by the court, against his will); for one who sells himself, \"hired worker\", or for one who does not derive it, \"and if he prospers\", upper learned from lower. Lines 21-33: who does not derive it? The first tanna of a baraita gives four differences between one who sells himself and one sold by the court; Rabbi Elazar equates them; the Gemara suggests they dispute \"hired worker\". Lines 33-41: Rav Tavyumei in the name of Abaye: all derive it, and they dispute \"he shall serve you six years\": the first tanna excludes one who sells himself; the other reads \"you and not an heir\"; the first has another \"he shall serve you\"; for the other that one appeases the master. Lines 41-45: the first tanna's source on piercing is \"his ear\"; \"and the other\" is cut off at the foot of the page.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three things",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "שמעת מינה תרתי"
+   },
+   "problem": "The Gemara says two things (תרתי) are learned from \"the shoe\". The topic says three, against its own label, its quiz answer and the page summary.",
+   "fix": "two things"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: later practice added",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "בשנים וביובל ובגרעון כסף"
+   },
+   "problem": "Nothing in the Mishnah or in Rashi on this amud speaks of later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three ways a Hebrew slave is acquired",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "נקנה בכסף ובשטר"
+   },
+   "problem": "The Mishnah lists two ways a Hebrew slave is acquired, money and a document, and the item itself pictures only two.",
+   "fix": "the two ways a Hebrew slave is acquired"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[9].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer: Rashi credited to the Gemara",
+   "quote": "The Gemara states that this passage, about one who sells himself to a non-Jew, stands next to the passage of one who sells himself to a Jew",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "במוכר עצמו לעובד כוכבים וסמכוה לפרשת מוכר עצמו לישראל"
+   },
+   "problem": "The Gemara says only that the verse adds to the first matter and that the upper is learned from the lower. That the passages are about these two sales and were placed next to each other is Rashi's explanation.",
+   "fix": "Rashi explains that this passage, about one who sells himself to a non-Jew, stands next to the passage of one who sells himself to a Jew"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.memoryAnchor",
+    "sugyot[3].argumentFlow[3].speaker",
+    "sugyot[3].argumentFlow[4].text",
+    "sugyot[3].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Tavyumei",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "רבי אלעזר אומר זה וזה אינו נמכר אלא לשש"
+   },
+   "problem": "The tanna of the baraita who makes the two slaves the same is Rabbi Elazar. Rav Tavyumei is the amora who later reports in the name of Abaye. The topic exchanges the two names.",
+   "fix": "Rabbi Elazar"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].argumentFlow[5].speaker",
+    "sugyot[3].argumentFlow[6].speaker",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Elazar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "אמר רב טביומי משמיה דאביי"
+   },
+   "problem": "The one who says in the name of Abaye that everyone derives from \"hired worker\" is Rav Tavyumei, not the tanna Rabbi Elazar.",
+   "fix": "Rav Tavyumei, in the name of Abaye"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Tavyumei, in the name of Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "ומאן תנא דלא יליף שכיר שכיר האי תנא הוא דתניא"
+   },
+   "problem": "The question who the tanna is, and its answer, are the anonymous Gemara's. Rav Tavyumei speaks only from line 33, where he rejects the reading suggested from this baraita.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "דכולי עלמא יליף שכיר שכיר והכא בהאי קרא קמיפלגי"
+   },
+   "problem": "No halachic ruling is stated on these lines. They explain an undecided dispute whose discussion is cut off at the foot of the amud, so the field must be empty. It also contradicts its own last sentence.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7: English does not translate this line",
+   "quote": "his master gives him a wife\" [21:4]. \"Does not derive from 'hired worker',",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "ועתיד לצאת בסוף שש נמצא קונה"
+   },
+   "problem": "The Hebrew continues the example of the six maneh. The English is about the master giving a wife and about \"hired worker\", which is Rashi line 55.",
+   "fix": "and he is due to go out at the end of six [years], it turns out that he is buying"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7: English does not translate this line",
+   "quote": "that he should be acquired with money, without an act of taking possession, since",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "ובמיתת האדון. ואינו עובד"
+   },
+   "problem": "The Hebrew ends the verse \"for nothing\" and begins the comment on the death of the master. The English is about being acquired with money without taking possession, which is Rashi line 31.",
+   "fix": "for nothing\" [Exodus 21:11]. \"And through the death of the master\" - and he does not serve"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7: English does not translate this line",
+   "quote": "for nothing\" [Exodus 21:11]. \"And through the death of the master\" - and he does not serve",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "שיהא נקנה בכסף בלא חזקה הואיל"
+   },
+   "problem": "The Hebrew says he should be acquired with money without an act of taking possession. The English is about the death of the master, which is Rashi line 12.",
+   "fix": "that he should be acquired with money, without an act of taking possession, since"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7: English does not translate this line",
+   "quote": "and he is due to go out at the end of six [years], it turns out that he is buying",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55
+    ],
+    "quote": "אדוניו יתן לו אשה"
+   },
+   "problem": "The Hebrew ends the verse about the master giving him a wife and opens the comment on \"hired worker\". The English is the six-year example of Rashi line 8.",
+   "fix": "his master gives him a wife\" [21:4]. \"Does not derive from 'hired worker',"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7: English does not translate this line",
+   "quote": "she is permitted to him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53
+    ],
+    "quote": "ואסורה לו אבל"
+   },
+   "problem": "Rashi says she is forbidden to him. The English says the opposite.",
+   "fix": "a Canaanite maidservant\" - and she is forbidden to him; but"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-014b-l39].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 added gloss that differs from Rashi",
+   "quote": "The verse emphasizes that the servitude is of limited duration to encourage the master to free the slave",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-014b-l39",
+    "quote": "לְהַרְצָאַת אָדוֹן"
+   },
+   "problem": "The gloss explains the appeasing as being about the limited length of the service. Rashi (lines 61-62) says that the verse is \"for double the wage of a hired worker he has served you\" and that it appeases the master about the severance gift. The write-up beside it follows Rashi, so the two explanations differ.",
+   "fix": "The verse appeases the master about giving the severance gift, so that it should not be hard in his eyes (Rashi).",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 553,
+  "rashiLinesChecked": 64,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Rashi's references to daf 4a and daf 17b, which are not in the packet"
+ ]
+}

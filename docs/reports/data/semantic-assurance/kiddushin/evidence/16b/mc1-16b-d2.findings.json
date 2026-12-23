@@ -1,0 +1,274 @@
+{
+ "reviewId": "mc1-16b-d2",
+ "daf": "16b",
+ "pageReading": "L1-5: 'below' ends Rav Safra's statement from 16a; baraita on two hairs: at nine a mole, to twelve and a day a mole (R. Yosei b. R. Yehuda: sign), at thirteen and a day all agree a sign. L5-20: Rav Sheshet objects from R. Shimon's four (no father's death); excuses (omission, set time, Rav Safra) fail until the Gemara says the master's death is not taught; four are years, Jubilee, Jubilee of piercing, signs; end of baraita supports, shema mina. L20-31: Rav Amram objects from 've'elu' baraita listing the master's death; teyuvta of Reish Lakish; his kal vachomer refuted (body changed). L31-45: two baraitot on the maidservant's gift; proposed signs vs father's death rejected, rather father alive or not; her own excludes brothers; slave's own obvious: Rav Yosef (yod a city), Abaye citing Rav Sheshet (Tutai). L45-55: gufa: tanna kamma excludes flee and deducting; R. Meir gives to deducting; R. Shimon counts four; anonymous baraita derives from tishlechenu and me'imakh; R. Meir: deducting is from you; flee must complete (six years) - open, catchword yakhol.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].argumentFlow[2].speaker",
+    "sugyot[3].argumentFlow[3].speaker",
+    "sugyot[3].argumentFlow[7].speaker",
+    "sugyot[3].quizSeeds[0].question",
+    "sugyot[3].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Shimon agrees about one who flees, but says that one who leaves by deducting money is given one. Rabbi Meir says that four are given one",
+   "problem": "Rabbi Meir and Rabbi Shimon are exchanged throughout the topic. Rabbi Meir gives the gift to one who leaves by deducting money (also line 53, רמ\"א), and Rabbi Shimon counts the four.",
+   "fix": "Exchange the two names in every listed field: Rabbi Meir distinguishes the flee and deducting cases; Rabbi Shimon says four.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "ר\"מ אומר בורח אין מעניקין לו ויוצא בגרעון כסף מעניקים לו ר\"ש אומר ארבעה"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Meir",
+   "problem": "The derivation from \"send him\" is an anonymous baraita (the Sages taught), not Rabbi Meir, who speaks only later on line 53.",
+   "fix": "Baraita, cited by the Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     51
+    ],
+    "quote": "דת\"ר יכול לא יהו מעניקים אלא ליוצא בשש"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "The baraita raises this idea and accepts it",
+   "problem": "The baraita raises the idea that only one leaving after six years gets the gift and rejects it.",
+   "fix": "The baraita raises this idea and rejects it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     51,
+     52
+    ],
+    "quote": "מנין לרבות יוצא ביובל ובמיתת האדון ואמה העבריה בסימנין ת\"ל תשלחנו"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "problem": "No line of this topic states a halakhic ruling; the baraita's derivation and an open dispute are presented as decided halacha.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     53
+    ],
+    "quote": "בורח אין מעניקין לו דאין שילוחו מעמך"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "problem": "The page says nothing about later practice.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "מיתת אדון נמי לא קתני"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three hairs",
+   "problem": "The baraita speaks of two hairs, not three.",
+   "fix": "two hairs",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "בן תשע שנים שהביא שתי שערות שומא"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[12].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "counted the three Jubilee years as one",
+   "problem": "Rashi says the two Jubilee years are counted as one, not three.",
+   "fix": "counted the two Jubilee years as one",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "ותרתי יובלי כחד חשיב להו"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[1].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Mishnah says that at nine they are a mole",
+   "problem": "The source is a baraita (דתניא), not a Mishnah.",
+   "fix": "The baraita says that at nine they are a mole",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "למטה דתניא בן תשע שנים"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "\"A Hebrew slave's severance gift is his own\" is obvious! \"This one is where she leaves",
+   "problem": "The English belongs to another Rashi line (42); this line reads 'nine until twelve years, and they are still on him'.",
+   "fix": "nine until twelve years, and they are still on him\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "תשע ועד בן י\"ב שנה ועודן בו"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "nine until twelve years, and they are still on him",
+   "problem": "The English belongs to Rashi line 7; this line reads 'A Hebrew slave's severance gift is his own is obvious. This one that she leaves'.",
+   "fix": "\"A Hebrew slave's severance gift is his own\" is obvious! \"This one is where she leaves",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "ענק ע\"ע לעצמו פשיטא"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "by signs\" - and her father is alive: they are her father's.",
+   "problem": "The English belongs to Rashi line 43; this line speaks of the Jubilee year and a pierced slave who leaves by the master's death.",
+   "fix": "in the Jubilee year, a pierced slave, who leaves by the master's death,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "ביובל ונרצע שיוצא במיתת אדון"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "in the Jubilee year, a pierced slave, who leaves by the master's death,",
+   "problem": "The English belongs to Rashi line 22; this line says 'by signs, and her father is alive, they are her father's'.",
+   "fix": "by signs\" - and her father is alive: they are her father's.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43
+    ],
+    "quote": "בסימנים. ואביה קיים הוו דאב"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "that he rejects the deducted payment and sends him",
+   "problem": "מקבל means accepts, the opposite of rejects.",
+   "fix": "that he accepts the deducted payment and sends him.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "מקבל גרעון ומשלחו"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 786,
+  "rashiLinesChecked": 61,
+  "segmentsChecked": 22
+ },
+ "notChecked": [
+  "Letters against a printed Vilna"
+ ]
+}

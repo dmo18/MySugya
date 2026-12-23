@@ -1,0 +1,281 @@
+{
+ "reviewId": "mc1-16a-c4",
+ "daf": "16a",
+ "pageReading": "L1-4: end of the baraita from 15b: the verse speaks only of a non-Jew under your hand, since nothing could be done to one who is not. L5-15: 'and by a document', from where: Ulla from 'if he takes another' (compared to another wife); works for the view that the master writes it, not the father (Rav Huna: master; Rav Chisda: father, L10-12); Rav Acha bar Yaakov: 'she shall not go out as slaves go out', but is acquired as slaves are: document. L16-24: why not chazakah (them by chazakah, not another); why not 'them' by document (the verse on going out); what did you see: document releases a Jewish woman / chazakah acquires a convert's property / not found in marriage; or 'if another' serves for this. L24-29: Rav Huna needs the verse for limb tips; Rav Chisda learns two things. L29-33: Mishnah clauses: six years, Jubilee, deduction (Chizkiya, 'let her be redeemed'). L33-42: baraita: money, worth money, document; verses for money and worth; what document: not a note for value; release; why not say go; Rava: his body is owned, master's waiver of deduction is void. L42-47: Mishnah 'more than him'; Reish Lakish: father's death frees her from the master by kal vachomer. L47-55: Rav Hoshaya objects from the Mishnah; taught and omitted; what else: master's death, not an omission since it applies to a man; teaches only things with a set limit; signs? Rav Safra: no limit above but there is a limit, continuing (catchword below, L56).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].argumentFlow[17].label",
+    "sugyot[1].argumentFlow[17].text",
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rav Chisda learns three things",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "ש\"מ תרתי"
+   },
+   "problem": "The Gemara concludes that two things are learned (תרתי), not three; only two answers are likewise given to 'what did you see' and only two views on who writes the document. The number is changed throughout the topic (also 'three answers', 'which of the three').",
+   "fix": "Rav Chisda learns two things from it; two answers; which of the two is right."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].learning.memoryAnchor",
+    "sugyot[3].argumentFlow[1].speaker",
+    "sugyot[3].argumentFlow[2].speaker",
+    "sugyot[3].argumentFlow[11].speaker",
+    "sugyot[3].misconceptions[0].misconception",
+    "sugyot[3].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Safra",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "אמר ר\"ל אמה העבריה קונה את"
+   },
+   "problem": "Reish Lakish states the kal vachomer and Rav Safra answers 'no set limit above' (line 55, אמר רב ספרא); the two names are exchanged throughout the topic.",
+   "fix": "Reish Lakish for the kal vachomer; Rav Safra for the answer about signs."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "אינו דין שמוציאה מרשות אדון מיתיבי רב"
+   },
+   "problem": "The page states no halachic ruling; Reish Lakish's argument is challenged and the discussion continues past the amud.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "והרב שמחל על גרעונו אין גרעונו מחול"
+   },
+   "problem": "Nothing on the page says anything about doubts or a rule of stringency.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learnerQuestion"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "the baraita's words",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "ובשטר: מנלן"
+   },
+   "problem": "'And by a document' is quoted from the Mishnah, not a baraita; the display says Mishnah.",
+   "fix": "What is the source for the Mishnah's words \"and by a document\"?"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "וקונה את עצמו בשנים: דכתיב"
+   },
+   "problem": "The Gemara quotes the Mishnah's clause and supplies the verse; no baraita is cited here (the baraita starts at תנא, line 33).",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong speaker",
+   "quote": "Rav Acha bar Yaakov",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "חזקה אמר קרא והתנחלתם אותם"
+   },
+   "problem": "The answer from 'and you shall hold them' is the Gemara's unnamed reply to its own objection; Rav Acha bar Yaakov's statement ends with the inference to a document.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "the document of the purchase",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "עיניה וכן עינו של עבד עברי אינו"
+   },
+   "problem": "This English belongs to Rashi line 26; it does not translate this line.",
+   "fix": "her eyes, and likewise the eye of a Hebrew slave, he does not"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "her eyes, and likewise the eye of a Hebrew slave",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "את ספר המקנה: שאינה יוצאה"
+   },
+   "problem": "This English belongs to Rashi line 6; it does not translate this line.",
+   "fix": "the document of the purchase\" [Jeremiah 32:11]. \"That she does not go out"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "a document\" - after all, his body is not owned",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "כקנין עבדים. כנענים והם נקנין"
+   },
+   "problem": "This English belongs to Rashi line 33; it does not translate this line.",
+   "fix": "as slaves are acquired\" - Canaanites, and they are acquired"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "as slaves are acquired\" - Canaanites",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "שטר. הא אין גופו קנוי אלא חוב"
+   },
+   "problem": "This English belongs to Rashi line 9; it does not translate this line.",
+   "fix": "a document\" - after all, his body is not owned; rather, it is a debt"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "as it is written \"or her freedom was not given to her\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "לקרקעות דנקנין בשטר בכסף ובחזקה"
+   },
+   "problem": "This English belongs to Rashi line 43; it does not translate this line.",
+   "fix": "to land, which is acquired by a document, by money and by chazakah [an act of taking possession]."
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "to land, which is acquired by a document",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43
+    ],
+    "quote": "דכתיב או חופשה לא ניתן לה וגמר"
+   },
+   "problem": "This English belongs to Rashi line 11; it does not translate this line.",
+   "fix": "as it is written \"or her freedom was not given to her\" [Leviticus 19:20], and we learn"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 190,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "Rashi line 64 reads 13 years while the shown English of segment l54 says twelve; I could not settle from the page whether the printed Rashi figure is right.",
+  "Verse chapter and number citations were checked from memory, not against a text."
+ ]
+}

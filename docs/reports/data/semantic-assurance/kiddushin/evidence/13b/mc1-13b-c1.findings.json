@@ -1,0 +1,289 @@
+{
+ "reviewId": "mc1-13b-c1",
+ "daf": "13b",
+ "pageReading": "Line 1 closes 13a's point: the verse has 'they burst out', without 'and', so (Rashi) 'therefore the land mourns' refers to it alone. Lines 1-5: they sat again and cited the mishna that heirs bring the burnt offering of a woman who brought her sin offering and died; Rav Yehuda in Shmuel's name: only if she set it aside alive. 5-6: so he holds the lien is not Torah law. 6-8: Rabbi Asi in Rabbi Yochanan's name: even if she did not; so the lien is Torah law. 8-12: they already disputed this about an oral loan (Rav and Shmuel against Rabbi Yochanan and Reish Lakish). 13-18: both cases are needed. 18-22: Rav Pappa rules that an oral loan is collected from heirs, not purchasers. 22-25: the Mishnah's divorce and husband's death; divorce has a verse, death is from logic. 25-26: challenged from forbidden relatives. 26-28: inferred from the yevama; 28-30 rejected. 30-31: inferred from the High Priest; 32 perhaps others are under a positive command; 33-35 what would that command do; 35-39 why not, like disqualified consecrated animals. 39-40: 'another man take her'. 41-42: Rav Sheisha son of Rav Idi: perhaps the yavam. 42-47: Rav Ashi's two answers: a yavam is not 'another', and death is compared to divorce. 47-49: the source for acquiring a yevama by intercourse; a verse is introduced and the page ends on the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "in only one of the three cases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "צריכא דאי איתמר בהא בהך"
+   },
+   "problem": "The Gemara compares two cases, the burnt offering and the oral loan; there is no third. The same field itself says 'both'.",
+   "fix": "in only one of the two cases"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Mishnah, cited by the Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "אמר רב יהודה אמר שמואל והוא שהפרישתה מחיים"
+   },
+   "problem": "The limit 'only if she set it aside while alive' is said by Rav Yehuda in the name of Shmuel, not by the mishna, which gives no such condition.",
+   "fix": "Rav Yehuda in the name of Shmuel"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states the view he rejects: that a person's property is like a guarantor for him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8,
+     10
+    ],
+    "quote": "דאינש ערבין ביה ומשתעבדים מדין"
+   },
+   "problem": "The guarantor explanation is Rashi's. The Gemara says only that he holds the lien is not Torah law.",
+   "fix": "Rashi explains the view he rejects: that a person's property is like a guarantor for him, and is bound by the law of a guarantor."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[8].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "say that he disagrees with Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "אימא מודה ליה לשמואל"
+   },
+   "problem": "The Hebrew says he concedes to Shmuel. The step's own source note also says 'agrees'.",
+   "fix": "say that he agrees with Shmuel"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[12].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Ashi son of Rav Idi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "מתקיף לה רב שישא בריה דרב אידי"
+   },
+   "problem": "The objection that 'another' may be the yavam is by Rav Sheisha son of Rav Idi, not Rav Ashi. The two sages are exchanged through the topic; the summary and the source note have them right.",
+   "fix": "Rav Sheisha son of Rav Idi"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].argumentFlow[13].speaker",
+    "sugyot[1].argumentFlow[14].speaker",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Sheisha",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42
+    ],
+    "quote": "א\"ר אשי ב' תשובות בדבר"
+   },
+   "problem": "The two answers (a yavam is not called 'another'; death is compared to divorce) are Rav Ashi's. Rav Sheisha is the one who objected.",
+   "fix": "Rav Ashi"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: a single case turned into a general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "מידי דהוה אפסולי המוקדשים"
+   },
+   "problem": "The disqualified animals are only an example of a prohibition that lapses while others remain. Nothing here speaks of doubt or gives a general rule of stringency.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48
+    ],
+    "quote": "בביאה מנלן אמר קרא"
+   },
+   "problem": "The topic is cut off with its proof unfinished, and its resolution says so, so finalRuling must be empty. The page also has no 'halacha follows' statement here.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "etc., and if it has no effect\" - for the verse has let you",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "וכ\"ש מן הלקוחות אבל מלוה בשטר"
+   },
+   "problem": "The English belongs to Rashi line 44. This line says: all the more so not from the purchasers, but a loan in a document.",
+   "fix": "and all the more so not from the purchasers. But with a loan in a document,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "and all the more so not from the purchasers. But with a loan in a document,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "ואי לא אהני. דאשמיעך"
+   },
+   "problem": "The English belongs to Rashi line 19. This line continues the husband's death lemma: 'and if it has no effect', for the verse has let you (know).",
+   "fix": "etc., and if it has no effect\" - for the verse has let you"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "to write a prohibition for a High Priest. \"Why not\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "דלאו מלוה הכתובה בתורה"
+   },
+   "problem": "The English belongs to Rashi line 47. This line is on the loan not written in the Torah.",
+   "fix": "\"Because it is not a loan written in the Torah\" - no"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "\"Because it is not a loan written in the Torah\" - no",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47
+    ],
+    "quote": "למיכתב לאו בכ\"ג: אלמה לא"
+   },
+   "problem": "The English belongs to Rashi line 22. This line speaks of writing a prohibition for a High Priest and opens the comment on 'why not'.",
+   "fix": "to write a prohibition for a High Priest. \"Why not\" -"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "became permitted to his relatives",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "קדושי הבעל נאסרו לקרוביו"
+   },
+   "problem": "The Hebrew says the betrothal made them forbidden to his relatives.",
+   "fix": "who through the husband's betrothal became forbidden to his relatives,"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-013b-l42].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 bold words not in the Hebrew",
+   "quote": "and gives it in her hand and sends her out of his house, or if",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-013b-l42",
+    "quote": "סֵפֶר\nכְּרִיתֻת״ ״אוֹ כִי יָמוּת"
+   },
+   "problem": "The shown English prints in bold, as translated words, a part of Deuteronomy 24:3 that the Gemara does not quote. It is a true part of the verse, so the meaning is not changed.",
+   "fix": "Print 'and gives it in her hand and sends her out of his house' without bold."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 508,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Vilna line 6 prints 'Rav Asi' where the pointed segment and Rashi have 'Rabbi Asi'; which reading is right cannot be settled from the packet.",
+  "The Hebrew letters were not compared with a printed Vilna page.",
+  "The mishna reference (Kinnim 2:5) and Rashi's Bechorot 15a reference were not looked up in those tractates."
+ ]
+}

@@ -1,0 +1,314 @@
+{
+ "reviewId": "mc1-15a-d2",
+ "daf": "15a",
+ "pageReading": "Lines 1-9: continuing from 14b, 'the other' (Rabbi Elazar) uses 'his ear' for a gezerah shavah (Rabbi Eliezer's baraita: right ear, from the leper, lines 1-4); the first tanna asks why not just 'ear' (4-5); 'his ear not her ear' (5-6); the other derives that from 'if the slave says' (6-7); used instead for 'says it while a slave' (7-8); the other derives that from 'slave/the slave' (8-9), which the first does not expound. Lines 9-20: why the first tanna denies the severance gift to one who sells himself: 'to him' (9-12); the other: not heirs, rejected (hired worker), rather not creditor, given that we hold like Rabbi Natan (12-19); the first: we do not hold like him (19-20). Lines 20-33: maidservant: 'to him' excludes the self-seller; other: against his will; first learns that from 'double the hire' (baraita, Rabbi Yitzchak); other: that alone would mean only with consent. Lines 33-44: who does not derive sakhir-sakhir? Proposed Rabbi Eliezer ben Yaakov (baraita: court-sold released at Jubilee); Rav Nachman bar Yitzchak: he does derive it, verse needed because the court-sold transgressed. Lines 44-58: pierced slave released from 'you shall return' (baraita; Rava bar Sheila from 'man'); why court-sold and pierced, and 'you shall return' and 'forever', are each needed. Lines 58-59: the tanna is Rabbi, baraita starts with the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added later ruling",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "עבד העבד לא דריש"
+   },
+   "problem": "Nothing on the amud or in Rashi mentions the Rambam or decides between the two sages; the topic's own resolution says the Gemara does not decide.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that \"slave\" teaches that he says it while he is a slave, and the extra letter heh excludes a maidservant.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "ואידך מעבד העבד נפקא"
+   },
+   "problem": "The Gemara says only that he derives it from 'slave', 'the slave'. The split between 'slave' and the extra heh is Rashi's explanation (Rashi lines 10-12).",
+   "fix": "Rashi explains that \"slave\" teaches that he says it while he is a slave, and the extra letter heh excludes a maidservant."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "the master is not exempt to pay the slave's severance gift to the slave's creditor",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "אין האדון מחוייב"
+   },
+   "problem": "Rashi says the master is not obligated to pay the gift to the creditor; 'not exempt' says the opposite.",
+   "fix": "the master is not obligated to pay the slave's severance gift to the slave's creditor"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed meaning",
+   "quote": "the master is not exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "אין האדון מחוייב"
+   },
+   "problem": "The Hebrew says the master is not obligated; the English says the opposite.",
+   "fix": "\"And not to his creditor\" - the master is not obligated"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Natan, in a baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "מדסבירא לן בעלמא כרבי נתן"
+   },
+   "problem": "The statement that this is needed because we generally hold like Rabbi Natan is the Gemara's, not Rabbi Natan's; his baraita is quoted only afterwards.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "בעלמא נמי לא סבירא לן כרבי נתן"
+   },
+   "problem": "The amud states no halachic ruling here; the two sages disagree and the Gemara does not decide.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.learnerQuestion",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].argumentFlow[2].speaker",
+    "sugyot[3].argumentFlow[3].speaker",
+    "sugyot[3].argumentFlow[5].speaker",
+    "sugyot[3].misconceptions[0].misconception",
+    "sugyot[3].quizSeeds[0].question",
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8 names",
+   "quote": "Rav Nachman bar Yitzchak ben Yaakov",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "אמר רב נחמן בר יצחק"
+   },
+   "problem": "The two sages are exchanged through the topic: the baraita is Rabbi Eliezer ben Yaakov's (line 35), and the answer that he does derive the gezerah shavah is Rav Nachman bar Yitzchak's (line 41). 'Rabbi Eliezer' is given the answer and a non-existent 'Rav Nachman bar Yitzchak ben Yaakov' the baraita.",
+   "fix": "Name Rabbi Eliezer ben Yaakov for the baraita and the proposal, and Rav Nachman bar Yitzchak for the answer."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "pierced three or three years before the Jubilee",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48
+    ],
+    "quote": "שתים ושלש שנים לפני היובל"
+   },
+   "problem": "The Hebrew says two or three years.",
+   "fix": "pierced two or three years before the Jubilee"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Here the three verses limit each other",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     54
+    ],
+    "quote": "למיכתב ושבתם ואיצטריך למיכתב לעולם"
+   },
+   "problem": "Only two verses are weighed against each other here, 'and you shall return' and 'forever'.",
+   "fix": "Here the two verses limit each other"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "releases him. \"It is already stated\" - for it is written",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "לעצמה במצורע עשיר והוכפלה"
+   },
+   "problem": "The English does not translate this line; it belongs to Rashi line 28.",
+   "fix": "for its own sake about a rich leper, and it was repeated; and so we say in Menachot (10a):"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "for its own sake about a rich leper, and it was repeated; and so we say in Menachot (10a):",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "הרי כבר אמור"
+   },
+   "problem": "The English does not translate this line; it belongs to Rashi line 2.",
+   "fix": "releases him. \"It is already stated\" - for it is written"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "the Jubilee reached within six [years], say that we should not cause a loss",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "דסבירא לן בעלמא כרבי נתן"
+   },
+   "problem": "The English does not translate this line; it belongs to Rashi line 46.",
+   "fix": "we generally hold like Rabbi Natan, who said:"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "we generally hold like Rabbi Natan, who said:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "יובל בתוך שש אימא דלא נפסדיה"
+   },
+   "problem": "The English does not translate this line; it belongs to Rashi line 18.",
+   "fix": "the Jubilee reached within six [years], say that we should not cause a loss"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-015a-l01].en"
+   ],
+   "severity": "S2",
+   "rule": "Added gloss contradicting Rashi: wrong verse cited",
+   "quote": "and it is stated there, with regard to the ritual purification of a leper: “The right ear of he who is to be purified” (Leviticus 14:14)",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-015a-l01",
+    "quote": "וְנֶאֱמַר לְהַלָּן"
+   },
+   "problem": "Rashi (lines 1-2) says 'there' is the poor leper's passage, because the rich leper's verse (14:14) is needed for itself. The poor leper's verse is Leviticus 14:25 (or 14:28), not 14:14.",
+   "fix": "(Leviticus 14:25)"
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-015a-l33].en"
+   ],
+   "severity": "S3",
+   "rule": "Verse cited by the wrong number",
+   "quote": "then he shall go out from you” (Leviticus 25:40)",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-015a-l33",
+    "quote": "הֲרֵי כְּבָר\nאָמוּר"
+   },
+   "problem": "'Then he shall go out from you' is Leviticus 25:41; only 'until the Jubilee year he shall labor with you' is 25:40.",
+   "fix": "(Leviticus 25:40-41)"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 844,
+  "rashiLinesChecked": 56,
+  "segmentsChecked": 24
+ },
+ "notChecked": [
+  "Verse numbers were checked from memory of the Tanakh, not against a text in the folder.",
+  "Text of 15b beyond the context lines; layout against a scan of the page."
+ ]
+}

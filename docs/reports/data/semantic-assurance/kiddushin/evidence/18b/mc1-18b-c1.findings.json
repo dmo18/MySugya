@@ -1,0 +1,299 @@
+{
+ "reviewId": "mc1-18b-c1",
+ "daf": "18b",
+ "pageReading": "Lines 1-3: the baraita begun on 18a continues. Rabbi Akiva: once he (Rashi: the master, for yiud) has spread his garment over her, he (the father) may no longer sell her; Rabbi Eliezer: once he (the father, by selling her) betrayed her, he may no longer sell her. Lines 3-6: the Gemara explains the dispute: Rabbi Eliezer follows the written form, Rabbi Akiva the read form, Rabbi Shimon both. Lines 6-8: Rabba bar Avuh asks whether yiud makes nisuin or erusin; it matters for inheritance, impurity and vows. Lines 8-13: a proof for erusin from the garment teaching: he may not sell her, but may designate her, so he still has authority. Lines 13-16: Rav Nachman bar Yitzchak answers that it speaks of ordinary betrothal, to one who became obligated in food, clothing and conjugal rights. Lines 16-19: a second source: selling to relatives is disputed, but all agree he may sell her as a widow to a High Priest, a divorcee or chalutza to an ordinary priest. Lines 19-23: which widow? Not one who betrothed herself, and not one her father betrothed, since he may not sell into slavery after ishut. Lines 23-27: Rav Amram in the name of Rabbi Yitzchak: widowed from yiud, following Rabbi Yosei son of Rabbi Yehuda that the original money was not for betrothal; if yiud makes nisuin the father has no authority. Lines 27-33: erusin is hard too, so one must distinguish her erusin from her father's, and the same can be said of nisuin. Lines 33-35: that is questioned: erusin from erusin is granted, but nisuin from nisuin... cut off at the catchword. The question stays open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "ור\"ש סבר יש אם למקרא"
+   },
+   "problem": "Nothing on the amud mentions the Rambam or any ruling. The Gemara only states three views, and the topic's own resolution says it does not decide. \"This view\" does not even name one of the three.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that the word is written without a yod",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "בבגדו כתיב"
+   },
+   "problem": "The Gemara says only that Rabbi Eliezer holds the written form is authoritative. The point about the missing yod and the betrayal spelling is Rashi's (entries 24-29).",
+   "fix": "Rashi explains that the word is written without a yod, so by its spelling it is an expression of betrayal."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Akiva",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "ור\"ש סבר יש אם למקרא"
+   },
+   "problem": "This step is the Gemara's account of Rabbi Shimon, who holds both forms are authoritative. Rabbi Akiva holds only the read form.",
+   "fix": "Gemara, explaining Rabbi Shimon"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong number, field contradicts itself",
+   "quote": "between the three scenes",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "שפירש טליתו עליה"
+   },
+   "problem": "The item describes two scenes, one on each side: the garment and the sale. The page gives two readings of the word, not three.",
+   "fix": "with the one Hebrew word בבגדו between the two scenes",
+   "doubt": true
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].misconception"
+   ],
+   "severity": "S3",
+   "rule": "S3 wrong number in a misconception",
+   "quote": "three different words",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "בבגדו בה כיון"
+   },
+   "problem": "Two sages are named, so the natural mistake is that they explain two different words. \"Three\" fits nothing on the page.",
+   "fix": "Rabbi Akiva and Rabbi Eliezer are explaining two different words in the verse.",
+   "doubt": true
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Nachman bar Yitzchak bar Avuh",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "בעי רבה בר אבוה"
+   },
+   "problem": "The question whether yiud makes marriage or betrothal is asked by Rabba bar Avuh. Rav Nachman bar Yitzchak is the one who answers the proof (lines 13-14). The two names are exchanged through the topic, which contradicts the page summary.",
+   "fix": "Rabba bar Avuh"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].argumentFlow[5].speaker",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabba",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "אמר רב נחמן בר יצחק"
+   },
+   "problem": "The answer that the teaching deals with an ordinary betrothal is given by Rav Nachman bar Yitzchak, not Rabba. In whats the words are \"Rabba answers that the teaching deals with an ordinary betrothal\".",
+   "fix": "Rav Nachman bar Yitzchak"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "one who became exempt in her food",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "למי שנתחייב בשארה"
+   },
+   "problem": "The Hebrew says he became obligated in her food, clothing and conjugal rights. \"Exempt\" is the opposite.",
+   "fix": "one who became obligated in her food, her clothing and her conjugal rights"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     35
+    ],
+    "quote": "אלא נישואין מנישואין"
+   },
+   "problem": "The page states no halacha here. The discussion is cut off mid sentence, the topic's resolution calls it unsettled, and the \"conclusion\" given is itself an open question.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "that which is said in Sanhedrin concerning \"in sukkot\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "לא יעדה וחזרה אצל אב חוזר ומוכרה"
+   },
+   "problem": "The English belongs to entry 34. This line says that if he did not designate her and she returned to her father, he may sell her again.",
+   "fix": "if he did not designate her and she went back to [her] father, he may sell her again,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "if he did not designate her and she went back to [her] father",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "הא דאמר בסנהדרין גבי בסכת"
+   },
+   "problem": "The English belongs to entry 11. This line opens Rashi's question from what is said in Sanhedrin about \"basukkot\".",
+   "fix": "that which is said in Sanhedrin concerning \"in sukkot\" [written without a vav],"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "does not refer to designation but to the betrothal",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "העבריה הרי את יעודה לי בכסף"
+   },
+   "problem": "The English belongs to entry 47. This line gives the master's words of designation to his Hebrew maidservant.",
+   "fix": "Hebrew maidservant: \"You are hereby designated to me with the money of"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "You are hereby designated to me with the money of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47
+    ],
+    "quote": "דקתני פירש טליתו לאו בייעוד קאי אלא בקידושי"
+   },
+   "problem": "The English belongs to entry 41. This line ends \"his wife\" and then explains that \"he has spread his garment\" refers to betrothal, not to designation.",
+   "fix": "his wife. \"Here\" - that which it teaches, \"he has spread his garment\", does not refer to designation but to the betrothal"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "to whom she is permitted",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49
+    ],
+    "quote": "לקרובים שהיא אסורה עליהם"
+   },
+   "problem": "Rashi says the relatives are those to whom she is forbidden. That is why designation is not possible.",
+   "fix": "to relatives, to whom she is forbidden"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 475,
+  "rashiLinesChecked": 64,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "Rashi's references to Sanhedrin, Bekhorot, the Mekhilta and Kiddushin 19a and 68a were checked only for translation, since those texts are not in the packet."
+ ]
+}

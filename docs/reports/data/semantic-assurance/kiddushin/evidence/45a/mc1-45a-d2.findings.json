@@ -1,0 +1,220 @@
+{
+ "reviewId": "mc1-45a-d2",
+ "daf": "45a",
+ "pageReading": "Lines 1-2: end of the source cited from 44b: they agree he may sell her as a widow to a High Priest, as a divorcee or chalutzah to an ordinary kohen. Lines 2-6: what is this widow? If her father betrothed her he cannot sell her (no servitude after ishut), so she betrothed herself and is called a widow. Lines 6-9: Rav Amram in the name of R. Yitzchak: betrothal by designation, per R. Yosei b. R. Yehuda, the first money was not given for betrothal. Lines 9-12: it was stated: he died and she fell to his brother; Rav Huna in the name of Rav: refusal for his ma'amar, not for his bond; with ma'amar she needs get, chalitzah, refusal. Lines 13-17: get (perhaps the father consented to the second), chalitzah (to the first), refusal (to neither, lest people say betrothal does not take effect with her sister). Lines 17-23: without ma'amar only chalitzah; no refusal for the sister worry since all know a chalutzah's sister is rabbinic, as Reish Lakish said: here Rabbi taught, divorcee's sister is Torah, chalutzah's sister is by the Sages. Lines 23-27: two men drinking wine under tzifei in Babylonia; one gives a cup: betroth your daughter to me for my son; Ravina: even according to the one who says we are concerned the father consented (cut off). Line 28: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Reish Lakish",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     10
+    ],
+    "quote": "אמר רב הונא אמר רב ממאנת למאמרו"
+   },
+   "problem": "The ruling on refusal for the ma'amar and not for the bond is said by Rav Huna in the name of Rav, not Reish Lakish.",
+   "fix": "Rav Huna, in the name of Rav"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[9].speaker",
+    "sugyot[1].display.whats",
+    "sugyot[1].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Huna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     21
+    ],
+    "quote": "דאמר ריש לקיש כאן שנה רבי"
+   },
+   "problem": "The statement 'Here Rabbi taught', on the sisters of a divorcee and of a chalutzah, is Reish Lakish's, not Rav Huna's.",
+   "fix": "Reish Lakish"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "The sister of a divorcee, permitted by Torah law",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     22
+    ],
+    "quote": "אחות גרושה מדאורייתא"
+   },
+   "problem": "The sister of a divorcee is forbidden by Torah law, not permitted.",
+   "fix": "The sister of a divorcee, forbidden by Torah law"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "ממאנת למאמרו ואינה ממאנת לזיקתו"
+   },
+   "problem": "The lines state Rav's ruling as reported by Rav Huna, but nothing on the page says the halacha follows it.",
+   "fix": "Name it only as that source's ruling: Rav Huna says in the name of Rav that she makes a refusal for his ma'amar and not for his bond."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice added)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "ואליבא דר' יוסי בר' יהודה דאמר מעות הראשונות"
+   },
+   "problem": "Neither the Gemara nor Rashi on this page says anything about the Rambam's ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[1].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that the sale is possible because betrothal takes effect with her",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "ויש לו בה קידושין"
+   },
+   "problem": "The Gemara does not state this reason; it is Rashi's explanation (entries 1 and 2).",
+   "fix": "Rashi explains that the sale is possible because betrothal takes effect with her even though it involves a transgression."
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "take effect for him with her sister. And it is difficult to me",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "ושוב אינו מוכרה לשפחות"
+   },
+   "problem": "This English belongs to another line; this line says he may not sell her again into servitude.",
+   "fix": "and he may not sell her again into servitude - this teaching"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "and he may not sell her again into servitude - this teaching",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32,
+     32
+    ],
+    "quote": "תופסין לו באחותה וקשיא לי"
+   },
+   "problem": "This English belongs to another line; this line speaks of betrothal taking effect with her sister and raises a difficulty.",
+   "fix": "takes effect for him with her sister. And it is difficult to me: why do I need"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "who is a permitted relation to him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44,
+     44
+    ],
+    "quote": "שהיא ערוה לו בחייה"
+   },
+   "problem": "ערוה means a forbidden relation; the English says the opposite.",
+   "fix": "who is forbidden to him as an ervah during her [the divorcee's] lifetime"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "the sister of a divorcee is a permitted relation by Torah law",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46,
+     46
+    ],
+    "quote": "דאחות גרושה הויא ערוה מן התורה"
+   },
+   "problem": "Rashi says the sister of a divorcee is a forbidden relation (ervah) by Torah law.",
+   "fix": "that the sister of a divorcee is a forbidden relation by Torah law"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 51,
+  "segmentsChecked": 7
+ },
+ "notChecked": [
+  "Printed-page letter accuracy of the Hebrew against a scan",
+  "The Yevamot references beyond what Rashi on this page quotes"
+ ]
+}
