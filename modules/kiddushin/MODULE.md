@@ -1,11 +1,13 @@
-# Kiddushin Module - published page by page
+# Kiddushin Module
 
-The owner asked for 42a to 44b on 2026-12-22 and for the whole tractate later the same day ("All
-of kiddushin"). The stored text covers all 162 pages, 2a to 82b. The reader shows only the pages
-that have a file in `assets/pages/`; every script, gate and npm command takes its page list from
-those files. `partial: true` in `manifest.js` makes the app say "In part" until all are in.
+The whole tractate, all 162 pages from 2a to 82b, is in the reader since VERSION 15.952. The owner
+asked for 42a to 44b on 2026-12-22 and for the rest later the same day ("All of kiddushin").
+Every script, gate and npm command takes its page list from the files in `assets/pages/`. The
+build writes `partial: true` and the page ranges in `manifest.js` only while pages are missing.
 
-## Adding pages
+## How pages were added
+
+Kept as the working example for the next tractate that grows page by page.
 
 A page lands finished, in one pull request of the type `module-page-addition`:
 
