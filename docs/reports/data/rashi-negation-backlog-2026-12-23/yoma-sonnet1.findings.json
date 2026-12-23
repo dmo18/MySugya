@@ -1,0 +1,49 @@
+{
+ "read": 90,
+ "findings": [
+  {
+   "module": "yoma",
+   "daf": "3a",
+   "lines": "29-32",
+   "severity": "S1",
+   "hebrew": "ההוא דאחרי מות חובת היום ואינו קרוי מוסף",
+   "english": "the one in Acharei Mot is the day's own obligation and is called a mussaf offering",
+   "problem": "The Hebrew says it is not called a mussaf; the English says it is.",
+   "fix": "... is the day's own obligation and is not called a mussaf offering",
+   "doubt": false
+  },
+  {
+   "module": "yoma",
+   "daf": "9a",
+   "lines": "15-17",
+   "severity": "S1",
+   "hebrew": "לא אטרחונהו",
+   "english": "'They did burden them'",
+   "problem": "The negative is lost.",
+   "fix": "'They did not burden them'",
+   "doubt": false
+  },
+  {
+   "module": "yoma",
+   "daf": "12b",
+   "lines": "60-61",
+   "severity": "S1",
+   "hebrew": "קא משמע לן דלא חיישינן",
+   "english": "It teaches us that we are concerned [about this].",
+   "problem": "The Hebrew says we are not concerned.",
+   "fix": "It teaches us that we are not concerned [about this].",
+   "doubt": false
+  },
+  {
+   "module": "yoma",
+   "daf": "13a",
+   "lines": "4-15",
+   "severity": "S1",
+   "hebrew": "ואם לא מתה היא ומתה חבירתה נשארה לו זאת",
+   "english": "and if she does die, / she [herself], and her counterpart dies, this one remains his",
+   "problem": "The negative is lost: the case is that she does not die and her counterpart does.",
+   "fix": "and if she does not die and her counterpart dies, this one remains his",
+   "doubt": false
+  }
+ ]
+}

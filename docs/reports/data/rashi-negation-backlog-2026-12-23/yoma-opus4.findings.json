@@ -1,0 +1,82 @@
+{
+ "read": 90,
+ "findings": [
+  {
+   "module": "yoma",
+   "daf": "36a",
+   "lines": "47-48",
+   "severity": "S1",
+   "hebrew": "נמצא זנבו שלא כנגד המזבח",
+   "english": "so that its tail is opposite the altar",
+   "problem": "Negative lost: the tail is NOT opposite the altar.",
+   "fix": "so that its tail is not opposite the altar",
+   "doubt": false
+  },
+  {
+   "module": "yoma",
+   "daf": "37a",
+   "lines": "52-59",
+   "severity": "S1",
+   "hebrew": "ויותר מכאן לא / יכול לקרבן",
+   "english": "and beyond that he could / bring it closer",
+   "problem": "Negative lost: he could NOT bring it closer.",
+   "fix": "and beyond that he could not / bring it closer",
+   "doubt": false
+  },
+  {
+   "module": "yoma",
+   "daf": "38b",
+   "lines": "23-25",
+   "severity": "S1",
+   "hebrew": "ולא כתיב שם רשע",
+   "english": "and it is written '[the] name of a wicked person'",
+   "problem": "Negative lost: the singular is NOT written.",
+   "fix": "and it is not written '[the] name of a wicked person'",
+   "doubt": false
+  },
+  {
+   "module": "yoma",
+   "daf": "43a",
+   "lines": "55-61",
+   "severity": "S1",
+   "hebrew": "איש טהור דהכא לאו לאכשורי / זר ואשה ולמיפסל קטן",
+   "english": "'a man, pure' here does come to validate / a non-priest and a woman and to disqualify a minor",
+   "problem": "Negative lost: the phrase here does NOT come to validate them.",
+   "fix": "'a man, pure' here does not come to validate",
+   "doubt": false
+  },
+  {
+   "module": "yoma",
+   "daf": "43b",
+   "lines": "13-14",
+   "severity": "S1",
+   "hebrew": "שלא יקרוש",
+   "english": "'So that it does congeal'",
+   "problem": "Negative lost: stirring is so that it does NOT congeal.",
+   "fix": "'So that it does not congeal'",
+   "doubt": false
+  },
+  {
+   "module": "yoma",
+   "daf": "41b",
+   "lines": "54-58",
+   "severity": "S1",
+   "hebrew": "אין לשון קשור עליהם",
+   "english": "have the thread tied on them.",
+   "problem": "The Hebrew negative is on this line, but this entry's English has none. It may stand at the end of the previous line, which the sheet does not show.",
+   "fix": "Confirm the previous line ends with 'do not'; otherwise 'do not have the thread tied on them.'",
+   "doubt": true
+  },
+  {
+   "module": "yoma",
+   "daf": "41b",
+   "lines": "31-34",
+   "severity": "S2",
+   "hebrew": "אבל שאר חייבי קרבן / עולה ויורד לא",
+   "english": "but the rest of those liable for a sliding-scale / offering - not.",
+   "problem": "After 'does a rich person ... not fulfill his obligation', the bare 'not' can be read as 'they do not fulfill'; the meaning is that they are not excluded and do fulfill.",
+   "fix": "but for the rest of those liable for a sliding-scale / offering this is not so [he does fulfill it].",
+   "doubt": true
+  }
+ ]
+}

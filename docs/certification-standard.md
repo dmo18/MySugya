@@ -284,6 +284,18 @@ added here in the same pull request, and applies to all later pages.
   olah, shaliach, cheresh) is not a finding, but it takes a short gloss at
   its first use on the page.
 
+- **P19 "Baraita" where the print has a Mishnah formula.** When the Hebrew
+  opens a quotation with תנן or כדתנן and a gloss calls it a baraita, the
+  page alone cannot decide which is right: the Gemara sometimes quotes a
+  baraita with that word. The gloss is right, and not a finding, only when
+  the outside check of that very line searched the Mishnah, did not find the
+  passage there, and is written up in the page's English correction report.
+  Lines settled this way so far: Kiddushin 80a l29 (dough, creeping animals
+  and frogs; four blind outside checkers on two models, 2026-12-22, found it
+  in no Mishnah, and the Ritva quotes the line with דתניא). Any other line is
+  rated as before: a wrong layer is S2, and the line goes to the outside
+  check.
+
 ## The process for one amud
 
 1. **Mechanical checks first.** `npm run lint:content:yoma`, `npm run lint:terminology` and all existing

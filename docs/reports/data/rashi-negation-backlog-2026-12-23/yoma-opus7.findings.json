@@ -1,0 +1,71 @@
+{
+ "read": 90,
+ "findings": [
+  {
+   "module": "yoma",
+   "daf": "70a",
+   "lines": "2-4",
+   "severity": "S2",
+   "hebrew": "יותר ממה שקריתי לפניכם כתוב כאן",
+   "english": "more than what I have read before you is written here?",
+   "problem": "A flat statement by the High Priest is punctuated as a question, so it can read as doubting that more is written.",
+   "fix": "'More than what I have read before you is written here' - so as not to ...",
+   "doubt": true
+  },
+  {
+   "module": "yoma",
+   "daf": "70a",
+   "lines": "26-28",
+   "severity": "S1",
+   "hebrew": "שאינו עסוק בה",
+   "english": "he is engaged with it",
+   "problem": "The negative is lost: the Hebrew says he is NOT engaged with it.",
+   "fix": "he is not engaged with it",
+   "doubt": false
+  },
+  {
+   "module": "yoma",
+   "daf": "73a",
+   "lines": "19-22",
+   "severity": "S1",
+   "hebrew": "ומן המקדש לא יצא",
+   "english": "and from the sanctuary he shall depart",
+   "problem": "The negative in the verse is lost, which also destroys the proof.",
+   "fix": "and from the sanctuary he shall not depart",
+   "doubt": false
+  },
+  {
+   "module": "yoma",
+   "daf": "73a",
+   "lines": "59-60",
+   "severity": "S1",
+   "hebrew": "בהדיא לא אמרה רבי יוחנן",
+   "english": "outright: Rabbi Yochanan did say it",
+   "problem": "The negative is lost: they should have told him outright that Rabbi Yochanan did NOT say it.",
+   "fix": "outright: Rabbi Yochanan did not say it",
+   "doubt": false
+  },
+  {
+   "module": "yoma",
+   "daf": "75b",
+   "lines": "24-25",
+   "severity": "S1",
+   "hebrew": "ותחתונה אינה נאכלת",
+   "english": "And the bottom one is eaten",
+   "problem": "The negative is lost: the bottom loaf is NOT eaten.",
+   "fix": "And the bottom one is not eaten",
+   "doubt": false
+  },
+  {
+   "module": "yoma",
+   "daf": "78a",
+   "lines": "20-30",
+   "severity": "S1",
+   "hebrew": "ובערב יוה\"כ לא אמרת עושה אותן",
+   "english": "and on the eve of Yom Kippur you did say he makes them",
+   "problem": "The negative is lost: he did NOT say this of the eve of Yom Kippur.",
+   "fix": "and on the eve of Yom Kippur you did not say he makes them",
+   "doubt": false
+  }
+ ]
+}

@@ -31,14 +31,27 @@ gate fails on a new entry and on an entry whose comment has been read or changed
 
 ## Steps
 
-1. `python3 scripts/rashi_negation_check.py sheet --module M --daf D --unread-only --out FOLDER/comments.txt`, one folder
-   for each reader. Give the reader that folder and the brief below, nothing else.
-2. Every S1 or S2 a reader reports is ruled by an independent adjudicator on another model than the lead. A confirmed
-   one is corrected, and the corrected comment goes back to step 1.
-3. `python3 scripts/rashi_negation_check.py record --module M --daf D --agent-id ID --model MODEL --date YYYY-MM-DD`
-   for each reader, with `--fault FIRST-LAST` for a comment that was ruled S1 or S2. For a page that lands through a work
-   folder add `--out WORK/D/negation-check.json`; `measured_pr.py` refuses the page while a comment is unread.
-4. Do this before the final reviews, with the grammar sweep. A later change to one comment opens that comment only.
+1. `python3 scripts/rashi_negation_check.py sheet --module M --daf D --daf D2 --unread-only --out FOLDER/comments.txt
+   --key KEYS/NAME.json`, one sheet for each reader, at most 90 comments. The tool drops a "not" from five of the
+   comments and notes them in the key, which stays outside the reader's folder. Give the reader the folder and the
+   brief below, and say that some errors were planted. For the backlog use
+   `--backlog 90 --model MODEL` in place of `--daf`; `record` takes the comments that two models have read off the list.
+2. `python3 scripts/rashi_negation_check.py record --key KEYS/NAME.json --findings FOLDER/findings.json --agent-id ID
+   --model MODEL --date YYYY-MM-DD`. A reader who caught fewer than three in four planted errors files nothing. A
+   comment whose planted error was missed stays open, and so does every comment the reader reported.
+3. A reported S1 or S2 that was not planted is ruled by an independent adjudicator on another model than the lead, who
+   writes `rulings.json`. File it with `python3 scripts/rashi_negation_check.py rule --module M --rulings FILE
+   --agent-id ID --model MODEL`. REJECTED or S3 closes the report. For a confirmed S1 or S2 the English is corrected,
+   and the corrected comment goes back to step 1. Until then the comment counts as unread, even if a later reader finds
+   nothing in it.
+4. For a page that lands through a work folder add `--work WORK`, which writes `WORK/D/negation-check.json`;
+   `measured_pr.py` refuses the page while a comment is unread.
+5. Do this before the final reviews, with the grammar sweep. A later change to one comment opens that comment only.
+
+A reading dated 2026-12-24 or later counts only with its planted-error score. The reason: on 2026-12-23 a reader who
+got 176 comments in one sitting caught 3 of 6 planted errors, and one who got the first unplanted sheet answered "no
+findings" after 26 seconds, with no way to tell whether it had read. Two sheets of 88, with a line written for every
+comment, brought the same model to 10 of 12.
 
 ## Brief for the reader
 
@@ -69,7 +82,9 @@ Severity: S1 the English as read says the opposite of the Hebrew or a different 
 seriously confused about the yes or no, or a restriction is lost. When unsure, report it with "doubt": true.
 
 Rules: read only your own folder and this brief. Do not open any repository or other folder, do not search the web, do
-not start other agents. Read every entry; do not sample and do not rely on a search script. Write findings.json in your
-folder: {"read": <number of comments read>, "findings": [{"module","daf","lines":"27-28","severity","hebrew":"<exact words>","english":"<exact words>",
+not start other agents. Read every entry; do not sample and do not rely on a search script. Open the sheet in pieces of
+about 30 comments. After each piece write check1.txt, check2.txt and so on: one line for every comment, with its place,
+each Hebrew negative or "only" word and the word it governs, the English that answers to it, and OK or WRONG. Quoted
+headings count too. Then write findings.json in your folder: {"read": <number of comments read>, "findings": [{"module","daf","lines":"27-28","severity","hebrew":"<exact words>","english":"<exact words>",
 "problem","fix","doubt":false}]}. An empty list is a good answer. Reply in at most three lines: number read, number of
 findings, S1 and S2 places.

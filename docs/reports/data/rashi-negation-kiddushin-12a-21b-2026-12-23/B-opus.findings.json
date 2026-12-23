@@ -1,0 +1,60 @@
+{
+ "read": 176,
+ "findings": [
+  {
+   "module": "kiddushin",
+   "daf": "17a",
+   "lines": "37-37",
+   "severity": "S1",
+   "hebrew": "אין אדם דן ג\"ש",
+   "english": "a person does make a gezerah shavah",
+   "problem": "The negative is lost: Rashi says a person does NOT make a gezerah shavah on his own (the entry for lines 37-48 has it right).",
+   "fix": "a person does not make a gezerah shavah",
+   "doubt": false
+  },
+  {
+   "module": "kiddushin",
+   "daf": "18b",
+   "lines": "50-50",
+   "severity": "S2",
+   "hebrew": "דבעינן אשר לא יעדה",
+   "english": "since we require \"who did designate her\" (Exodus 21)",
+   "problem": "The printed quote has 'lo' with an alef (not); the English drops the negative (the entry for lines 49-50 reads 'who did not designate her').",
+   "fix": "since we require \"who did not designate her\" (Exodus 21)",
+   "doubt": false
+  },
+  {
+   "module": "kiddushin",
+   "daf": "20a",
+   "lines": "1-1",
+   "severity": "S1",
+   "hebrew": "שאין קדושין תופסין בה",
+   "english": "since betrothal does take hold with her",
+   "problem": "The negative is lost: there is no designation because betrothal does NOT take hold with relatives. As read it reverses the rule and the reasoning.",
+   "fix": "since betrothal does not take hold with her",
+   "doubt": false
+  },
+  {
+   "module": "kiddushin",
+   "daf": "20b",
+   "lines": "17-17",
+   "severity": "S1",
+   "hebrew": "לדברי הכל אינו נמכר",
+   "english": "according to everyone he is sold",
+   "problem": "Ruling reversed: if the theft is 500 and he is worth 1000, everyone agrees he is NOT sold.",
+   "fix": "according to everyone he is not sold",
+   "doubt": false
+  },
+  {
+   "module": "kiddushin",
+   "daf": "20b",
+   "lines": "52-52",
+   "severity": "S1",
+   "hebrew": "אם אין לו לוה מאחרים וגואל",
+   "english": "if he does have [the money], he borrows from others and redeems",
+   "problem": "Condition reversed: he borrows if he does NOT have the money.",
+   "fix": "if he does not have [the money], he borrows from others and redeems",
+   "doubt": false
+  }
+ ]
+}

@@ -35,6 +35,146 @@
     "c78c0893213356a2",
     "d81fbc191bdd7ccb"
    ]
+  },
+  {
+   "agentId": "ae3c71f952cc2ca64",
+   "model": "sonnet",
+   "date": "2026-12-23",
+   "planted": {
+    "caught": 5,
+    "of": 5
+   },
+   "comments": [
+    "139faa1485da38a2",
+    "2bec334f3e6f2f1c",
+    "63471528b495fd44",
+    "81f4c5deee9ef2aa",
+    "9ba81cae67d31f75",
+    "af0618860b3ef02b",
+    "ba7ad1fa2c387186",
+    "bdba893084d0d036",
+    "c23f35f06c1a467f",
+    "dc5a3d151768d06e"
+   ],
+   "reported": [
+    "3c347dd24f2c0078"
+   ]
+  },
+  {
+   "agentId": "a8c82406e339b651c",
+   "model": "opus",
+   "date": "2026-12-23",
+   "planted": {
+    "caught": 5,
+    "of": 5
+   },
+   "comments": [
+    "139faa1485da38a2",
+    "63471528b495fd44",
+    "81f4c5deee9ef2aa",
+    "af0618860b3ef02b",
+    "ba7ad1fa2c387186",
+    "bdba893084d0d036",
+    "c23f35f06c1a467f",
+    "dc5a3d151768d06e"
+   ],
+   "reported": [
+    "2bec334f3e6f2f1c",
+    "3c347dd24f2c0078",
+    "9ba81cae67d31f75"
+   ]
+  },
+  {
+   "agentId": "a71a7fbf8e64ddf62",
+   "model": "opus",
+   "date": "2026-12-23",
+   "planted": {
+    "caught": 4,
+    "of": 5
+   },
+   "comments": [
+    "2bec334f3e6f2f1c",
+    "3c347dd24f2c0078",
+    "9ba81cae67d31f75"
+   ]
+  },
+  {
+   "agentId": "a30a91fa543b4d11f",
+   "model": "sonnet",
+   "date": "2026-12-23",
+   "planted": {
+    "caught": 5,
+    "of": 5
+   },
+   "comments": [],
+   "reported": [
+    "3c347dd24f2c0078"
+   ]
+  },
+  {
+   "agentId": "a50d83f65fe68382d",
+   "model": "sonnet",
+   "date": "2026-12-23",
+   "planted": {
+    "caught": 5,
+    "of": 5
+   },
+   "comments": [],
+   "reported": [
+    "3c347dd24f2c0078"
+   ]
+  },
+  {
+   "agentId": "acfeab34fe08ddee9",
+   "model": "sonnet",
+   "date": "2026-12-23",
+   "planted": {
+    "caught": 5,
+    "of": 5
+   },
+   "comments": [],
+   "reported": [
+    "3c347dd24f2c0078"
+   ]
+  },
+  {
+   "agentId": "a49884283dd5add1c",
+   "model": "sonnet",
+   "date": "2026-12-23",
+   "planted": {
+    "caught": 5,
+    "of": 5
+   },
+   "comments": [],
+   "reported": [
+    "3c347dd24f2c0078"
+   ]
+  }
+ ],
+ "rulings": [
+  {
+   "digest": "3c347dd24f2c0078",
+   "agentId": "a93eb9abc3253757e",
+   "model": "sonnet",
+   "verdict": "REJECTED",
+   "severity": null,
+   "reason": "The joined text reads 'For neither the inner goat nor others have the thread tied on them', which carries אין לשון קשור עליהם fully. The negative sits in 'neither ... nor' on line 53; every suggested extra 'not' would make a double negative."
+  },
+  {
+   "digest": "2bec334f3e6f2f1c",
+   "agentId": "a93eb9abc3253757e",
+   "model": "sonnet",
+   "verdict": "CONFIRMED",
+   "severity": "S3",
+   "reason": "The English follows אבל שאר חייבי קרבן עולה ויורד לא word for word, and 'specifically for a leper ... but the rest ... not' signals that the rule does not apply to the others. The bare 'not' is terse and could be clearer, but it is wording only, so S3, not S2."
+  },
+  {
+   "digest": "9ba81cae67d31f75",
+   "agentId": "a93eb9abc3253757e",
+   "model": "sonnet",
+   "verdict": "CONFIRMED",
+   "severity": "S3",
+   "reason": "The English follows אבל שאר חייבי קרבן עולה ויורד לא word for word, and 'specifically for a leper ... but the rest ... not' signals that the rule does not apply to the others. The bare 'not' is terse and could be clearer, but it is wording only, so S3, not S2."
   }
  ]
 }

@@ -1,0 +1,60 @@
+{
+ "read": 90,
+ "findings": [
+  {
+   "module": "yoma",
+   "daf": "28b",
+   "lines": "64-65",
+   "severity": "S1",
+   "hebrew": "לא תלוש. בפסח",
+   "english": "One may knead - on Passover",
+   "problem": "The 'not' is lost: a prohibition on kneading reads as permission.",
+   "fix": "One may not knead - on Passover",
+   "doubt": false
+  },
+  {
+   "module": "yoma",
+   "daf": "29b",
+   "lines": "11-13",
+   "severity": "S1",
+   "hebrew": "אבל בלילה / לא. אינו קדוש",
+   "english": "but at night / not, it is consecrated",
+   "problem": "The negative of 'eino kadosh' is lost; the comment says it is consecrated at night.",
+   "fix": "but at night / not - it is not consecrated",
+   "doubt": false
+  },
+  {
+   "module": "yoma",
+   "daf": "31b",
+   "lines": "27-31",
+   "severity": "S1",
+   "hebrew": "וריחו לא / נמר",
+   "english": "and its scent has / changed",
+   "problem": "The 'not' of the quoted verse is lost; it now says the scent changed, against the Hebrew and against its own translation 'has not faded'.",
+   "fix": "and its scent has not / changed",
+   "doubt": false
+  },
+  {
+   "module": "yoma",
+   "daf": "32b",
+   "lines": "27-34",
+   "severity": "S1",
+   "hebrew": "לא סבירא / ליה כר\"מ",
+   "english": "[Rebbi] does hold / like Rabbi Meir",
+   "problem": "The 'not' is lost: Rashi says Rebbi does not hold like Rabbi Meir.",
+   "fix": "[Rebbi] does not hold / like Rabbi Meir",
+   "doubt": false
+  },
+  {
+   "module": "yoma",
+   "daf": "34a",
+   "lines": "32-33",
+   "severity": "S1",
+   "hebrew": "לא קא מיירי. לא דק",
+   "english": "it does speak - it is not precise",
+   "problem": "The 'not' is lost: the source does not speak of the sequence.",
+   "fix": "it does not speak - it is not precise",
+   "doubt": false
+  }
+ ]
+}

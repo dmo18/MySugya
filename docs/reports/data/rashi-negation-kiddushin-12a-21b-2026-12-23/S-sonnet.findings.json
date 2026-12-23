@@ -1,0 +1,71 @@
+{
+ "read": 17,
+ "findings": [
+  {
+   "module": "kiddushin",
+   "daf": "15a",
+   "lines": "7-10",
+   "severity": "S1",
+   "hebrew": "שאם לא אמר אהבתי את אדוני",
+   "english": "that if he did say",
+   "problem": "Negative lost: piercing condition reversed.",
+   "fix": "that if he did not say",
+   "doubt": false
+  },
+  {
+   "module": "kiddushin",
+   "daf": "15a",
+   "lines": "50-54",
+   "severity": "S1",
+   "hebrew": "היכא דלא עבד שש אחר רציעה",
+   "english": "where he did serve six [years] after the piercing",
+   "problem": "Negative lost; contradicts the next clause.",
+   "fix": "where he did not serve six years after the piercing",
+   "doubt": false
+  },
+  {
+   "module": "kiddushin",
+   "daf": "16a",
+   "lines": "26-30",
+   "severity": "S1",
+   "hebrew": "שאינה יוצאה בראשי איברים",
+   "english": "That she does go out through the tips of the limbs",
+   "problem": "Negative lost.",
+   "fix": "That she does not go out",
+   "doubt": false
+  },
+  {
+   "module": "kiddushin",
+   "daf": "18a",
+   "lines": "7-9",
+   "severity": "S1",
+   "hebrew": "תצא קמ\"ל",
+   "english": "she may go out; it teaches us [that this is not so]",
+   "problem": "The added bracket negates the statement; Rashi's kamashma lan has no introducing 'you might have thought', so it may teach the statement itself.",
+   "fix": "Check against the Gemara; likely '... she may go out; it teaches us [this]'",
+   "doubt": true
+  },
+  {
+   "module": "kiddushin",
+   "daf": "18a",
+   "lines": "28-36",
+   "severity": "S1",
+   "hebrew": "אינו נמכר ונשנה",
+   "english": "he is sold and sold again",
+   "problem": "Negative lost: says he is resold, Hebrew says he is not.",
+   "fix": "he is not sold and sold again",
+   "doubt": false
+  },
+  {
+   "module": "kiddushin",
+   "daf": "18a",
+   "lines": "39-40",
+   "severity": "S1",
+   "hebrew": "אלף אינו נמכר כלל",
+   "english": "a thousand, he is sold at all",
+   "problem": "Negative lost.",
+   "fix": "he is not sold at all",
+   "doubt": false
+  }
+ ]
+}

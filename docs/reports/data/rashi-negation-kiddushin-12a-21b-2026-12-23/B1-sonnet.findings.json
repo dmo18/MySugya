@@ -1,0 +1,60 @@
+{
+ "read": 88,
+ "findings": [
+  {
+   "module": "kiddushin",
+   "daf": "18a",
+   "lines": "50-52",
+   "severity": "S1",
+   "hebrew": "הא דקתני אינה נמכרת",
+   "english": "that which is taught, \"she is sold",
+   "problem": "The negation in eina (is not sold) is lost; the quoted teaching says the opposite.",
+   "fix": "that which is taught, \"she is not sold",
+   "doubt": false
+  },
+  {
+   "module": "kiddushin",
+   "daf": "18a",
+   "lines": "57-65",
+   "severity": "S1",
+   "hebrew": "אם לא בגרה",
+   "english": "if she has become a grown woman",
+   "problem": "The negation is lost: the father's power applies only if she has not become a grown woman.",
+   "fix": "if she has not become a grown woman",
+   "doubt": false
+  },
+  {
+   "module": "kiddushin",
+   "daf": "18a",
+   "lines": "66-68",
+   "severity": "S1",
+   "hebrew": "אין חוזר ומוכרה / לשפחות",
+   "english": "he does go back and sell her / for servitude",
+   "problem": "The ruling is reversed: after she was widowed from marriage he may not sell her again into servitude.",
+   "fix": "he does not go back and sell her / for servitude",
+   "doubt": false
+  },
+  {
+   "module": "kiddushin",
+   "daf": "19b",
+   "lines": "19-23",
+   "severity": "S2",
+   "hebrew": "הא לא א\"ל",
+   "english": "but he did say to him",
+   "problem": "The negation in the quoted heading is lost; it contradicts the bracketed gloss that follows ([did not say]).",
+   "fix": "but he did not say to him",
+   "doubt": false
+  },
+  {
+   "module": "kiddushin",
+   "daf": "18a",
+   "lines": "9-11",
+   "severity": "S1",
+   "hebrew": "בלא גט תצא / קמ\"ל",
+   "english": "it teaches us [that this is not so]",
+   "problem": "The same line reads '[that this is so]' in comment 7-9. The added 'not' says she may not go out by these without a bill of divorce, while the Hebrew states that she goes out and adds kamal.",
+   "fix": "it teaches us [that this is so]",
+   "doubt": true
+  }
+ ]
+}
