@@ -135465,7 +135465,7 @@ const DAF_CONTENT = {
   "49b": {
     canonicalRef: "Yoma 49b",
     daf: "49b",
-    summary: "The amud opens with how the High Priest acts with the incense: he holds the ladle with his fingertips, or some say with his teeth, raises it with his thumb until it reaches between his elbows, turns it back into his handfuls and heaps the incense so that its smoke is slow to come; some say he scatters it so that its smoke comes quickly. Rashi explains that this is the second scooping, the one done inside. The words 'this is the difficult service in the Temple' are revised to 'a difficult service among the difficult services in the Temple', and the Gemara learns that he scoops and scoops again. A question is then raised: if he slaughtered and died, may another enter with the blood? Rabbi Chanina and Rabbi Ami read 'with a bull' as not including its blood; Reish Lakish and Rabbi Yitzchak read it as including even its blood. Rabbi Ami objects from the Paschal offering and Mar Zutra from an animal used for redemption (Rashi: of a firstborn donkey). Each objection is answered by a verse or derivation particular to its case, and this amud does not decide the dispute.",
+    summary: "The amud opens with how the High Priest acts with the incense: he holds the ladle with his fingertips, or some say with his teeth, raises it with his thumb until it reaches between his elbows, turns it back into his handfuls and heaps the incense so that its smoke is slow to come; some say he scatters it so that its smoke comes quickly. Rashi explains that this is the second scooping, the one done inside. The words 'this is the difficult service in the Temple' are revised to 'a difficult service among the difficult services in the Temple', and the Gemara learns that he scoops and scoops again. A question is then raised: if he slaughtered and died, may another enter with the blood? Rabbi Chanina and Rabbi Ami read 'with a bull' as not including its blood; Reish Lakish and Rabbi Yitzchak read it as including even its blood. Rabbi Ami objects from the korban pesach and Mar Zutra from an animal used for redemption (Rashi: of a firstborn donkey). Each objection is answered by a verse or derivation particular to its case, and this amud does not decide the dispute.",
     sugyot: [
       {
         id: "yoma-049b-s01",
@@ -135700,22 +135700,22 @@ const DAF_CONTENT = {
           endVilnaLine: 22
         },
         display: {
-          whats: "If he slaughtered and died, may another enter with the blood? The question turns on the words 'with a bull': do they include even the blood of the bull, or not its blood? Rabbi Chanina and Rabbi Ami say not its blood; Reish Lakish and Rabbi Yitzchak say even its blood. Rabbi Ami objects from the Paschal offering, where people may withdraw only until it is slaughtered; the answer is that a verse there speaks of the life of the sheep. Mar Zutra objects from the rule that one may not redeem with a slaughtered animal; the answer is that the rule there is derived from the Paschal offering. The dispute is not decided on this amud.",
-          hint: "Once the bull has been slaughtered, does its blood still count as entering 'with a bull'?",
+          whats: "If he slaughtered and died, may another enter with the blood? The question turns on the words 'with a bull': do they include even the blood of the bull, or not its blood? Rabbi Chanina and Rabbi Ami say not its blood; Reish Lakish and Rabbi Yitzchak say even its blood. Rabbi Ami objects from the korban pesach, where people may withdraw only until it is slaughtered; the answer is that a verse there speaks of the life of the sheep. Mar Zutra objects from the rule that one may not redeem with a slaughtered animal; the answer is that the rule there is derived from the korban pesach. The dispute is not decided on this amud.",
+          hint: "If the one who slaughtered the bull died, does its blood still count as 'with a bull' for another to enter?",
           title: "'With a bull': may another enter with the blood?"
         },
         learning: {
           ahaMoment: "Both objections test the same point, whether a slaughtered animal still has its name. Both are met with 'it is different there', so neither one decides what 'with a bull' means.",
           memoryAnchor: "'With a bull': Chanina and Ami, not its blood; Reish Lakish and Yitzchak, even its blood. Pesach and the redemption are each 'different there'.",
           learnerQuestion: "If the one who slaughtered the bull died, may another enter with its blood?",
-          coreTension: "The words are 'with a bull'. After the slaughter there is blood, and it is unclear whether entering with the blood counts as 'with a bull'.",
-          coreMove: "Four sages divide over 'with a bull'. Two objections are then raised against 'even with the blood of the bull'. Rabbi Ami: people may withdraw from a Paschal offering only until it is slaughtered, not until the blood is sprinkled. Mar Zutra: one may not redeem with a slaughtered animal; Rashi spells out the point, that a slaughtered animal is evidently not a 'sheep'. Each is answered 'it is different there': the Paschal rule rests on 'mihyot miseh', read as 'from the life of the sheep', and the redemption rule is derived 'seh', 'seh' from the Paschal offering. Two follow-up questions then test how far that derivation goes.",
+          coreTension: "The words are 'with a bull'. If the one who slaughtered it died, only its blood is left, and it is unclear whether another who enters with the blood enters 'with a bull'.",
+          coreMove: "Four sages divide over 'with a bull'. Two objections are then raised against 'even with the blood of the bull'. Rabbi Ami: people may withdraw from a korban pesach only until it is slaughtered, not until the blood is sprinkled. Mar Zutra: one may not redeem with a slaughtered animal; Rashi spells out the point, that a slaughtered animal is evidently not a 'sheep'. Each is answered 'it is different there': the korban pesach rule rests on 'mihyot miseh', read as 'from the life of the sheep', and the redemption rule is derived 'seh', 'seh' from the korban pesach. Two follow-up questions then test how far that derivation goes.",
           resolution: "Unresolved on this amud: both objections are answered, and the dispute between the four sages is not decided. The discussion continues on the next amud.",
           takeaway: {
             type: "conceptual",
-            text: "The sages dispute whether 'with a bull' includes the blood of the bull. The rules of the Paschal offering and of the redemption, where slaughter matters, are each explained by their own source and do not settle the dispute here."
+            text: "The sages dispute whether 'with a bull' includes the blood of the bull. The rules of the korban pesach and of the redemption, where slaughter matters, are each explained by their own source and do not settle the dispute here."
           },
-          learningBlocker: "Learners may take the Paschal rule as proof that another may not enter with the blood. It is Rabbi Ami's objection, and it is answered: 'it is different there', because of the words 'mihyot miseh'."
+          learningBlocker: "Learners may take the korban pesach rule as proof that another may not enter with the blood. It is Rabbi Ami's objection, and it is answered: 'it is different there', because of the words 'mihyot miseh'."
         },
         lines: [
           { id: "yoma-049b-l11", kind: "gemara", he: "אִיבַּעְיָא לְהוּ: שָׁחַט וָמֵת, מַה הוּא שֶׁיִּכָּנֵס\nאַחֵר בְּדָמוֹ? מִי אָמְרִינַן: ״בְּפַר״ — וַאֲפִילּוּ בְּדָמוֹ שֶׁל\nפַּר, אוֹ דִילְמָא: ״בְּפַר״ — וְלֹא בְּדָמוֹ שֶׁל פַּר.",
@@ -135793,8 +135793,8 @@ const DAF_CONTENT = {
             id: "yoma-049b-l16",
             type: "objection",
             speaker: "Rabbi Ami",
-            label: "Rabbi Ami: the Paschal offering, until it is slaughtered",
-            text: "Rabbi Ami objected to Rabbi Yitzchak Nappacha: people register for it and withdraw their hands from it until it is slaughtered. If it is so, it should have said 'until he sprinkles'. Rashi: this is the Paschal offering, and 'if it is so' means that after slaughter too we would still apply to it 'for the sheep'.",
+            label: "Rabbi Ami: the korban pesach, until it is slaughtered",
+            text: "Rabbi Ami objected to Rabbi Yitzchak Nappacha: people register for it and withdraw their hands from it until it is slaughtered. If it is so, it should have said 'until he sprinkles'. Rashi: this is the korban pesach, and 'if it is so' means that after slaughter too we would still apply to it 'for the sheep'.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -135850,8 +135850,8 @@ const DAF_CONTENT = {
             id: "yoma-049b-l20a",
             type: "answer",
             speaker: "Gemara",
-            label: "It is different there: derived from the Paschal offering",
-            text: "It is different there, for the rule derives 'seh', 'seh' from the Paschal offering.",
+            label: "It is different there: derived from the korban pesach",
+            text: "It is different there, for the rule derives 'seh', 'seh' from the korban pesach.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -135926,7 +135926,7 @@ const DAF_CONTENT = {
         requiresUnderstanding: [],
         misconceptions: [
           {
-            misconception: "The Paschal rule proves that another may not enter with the blood of the bull.",
+            misconception: "The korban pesach rule proves that another may not enter with the blood of the bull.",
             correction: "It is raised by Rabbi Ami as an objection and is answered: 'it is different there', because the verse says 'mihyot miseh', read as 'from the life of the sheep' (line 18)."
           },
           {
@@ -135941,7 +135941,7 @@ const DAF_CONTENT = {
             type: "contrast"
           },
           {
-            item: "Two objections, each with its answer: the Paschal offering ('from the life of the sheep') and the redemption (derived from the Paschal offering)",
+            item: "Two objections, each with its answer: the korban pesach ('from the life of the sheep') and the redemption (derived from the korban pesach)",
             type: "relationship"
           }
         ],
@@ -135968,7 +135968,7 @@ const DAF_CONTENT = {
             ]
           },
           {
-            question: "What is Rabbi Ami's objection from the Paschal offering, and how is it answered?",
+            question: "What is Rabbi Ami's objection from the korban pesach, and how is it answered?",
             answer: "People may withdraw until it is slaughtered; if it still counted as the sheep after slaughter, it should have said 'until he sprinkles'. The answer: it is different there, for it is written 'mihyot miseh', read as 'from the life of the sheep'.",
             sourceRefs: [
               {
@@ -135985,7 +135985,7 @@ const DAF_CONTENT = {
           },
           {
             question: "Why does the rule against redeeming with a slaughtered animal not settle the dispute about the bull?",
-            answer: "Because it is different there: that rule is derived 'seh', 'seh' from the Paschal offering.",
+            answer: "Because it is different there: that rule is derived 'seh', 'seh' from the korban pesach.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -136002,8 +136002,8 @@ const DAF_CONTENT = {
           "with-a-bull",
           "blood-of-the-bull",
           "high-priest",
-          "paschal-offering",
-          "withdrawing-from-the-paschal-offering",
+          "korban-pesach",
+          "withdrawing-from-the-korban-pesach",
           "redemption-of-a-firstborn-donkey"
         ],
         review: "reviewed"
@@ -171371,7 +171371,7 @@ const DAF_CONTENT = {
   "61b": {
     canonicalRef: "Yoma 61b",
     daf: "61b",
-    summary: "The amud opens with a metzora's (leper's) guilt-offering that was slaughtered not for its own sake. Rabbi Yochanan (continued from 61a) places it under a dispute: for Rabbi Meir he brings another and slaughters it; for Rabbi Elazar and Rabbi Shimon he has no remedy. Rav Chisda objects from the word 'it' (אותו), and the Gemara says: difficult. A baraita is brought in accord with Rabbi Yochanan, since it says he requires another guilt-offering, but Rav Chisda can read 'requires' as 'requires, and has no remedy'. The Gemara finds the same usage in Beit Shammai's words about a bald nazirite as Rabbi Avina explains them; Rabbi Pedat disagrees with that explanation. Next, a baraita derives that the blood of the metzora's guilt-offering for the metzora is received by hand and the blood for the altar in a vessel, so two priests receive it. Then a cited mishna records a dispute: Rabbi Elazar and Rabbi Shimon say all of them (Rashi: the bulls and goats brought because blood was spilled) make garments impure and are burned at the place of the ashes; the Sages say only the last. Finally Rava asks Rav Nachman how many goats he sends away, and Rav Nachman answers: 'Does he send away his flock?' The amud ends as Rava begins to answer back.",
+    summary: "The amud opens with a metzora's (leper's) guilt-offering that was slaughtered not for its own sake. Rabbi Yochanan (continued from 61a) places it under a dispute: for Rabbi Meir he brings another and slaughters it; for Rabbi Elazar and Rabbi Shimon he has no remedy. Rav Chisda objects from the word 'it' (אותו), and the Gemara says: difficult. A baraita is brought in accord with Rabbi Yochanan, since it says he requires another guilt-offering, but Rav Chisda can read 'requires' as 'requires, and has no remedy'. The Gemara finds the same usage in Beit Shammai's words about a bald nazir as Rabbi Avina explains them; Rabbi Pedat disagrees with that explanation. Next, a baraita derives that the blood of the metzora's guilt-offering for the metzora is received by hand and the blood for the altar in a vessel, so two priests receive it. Then a cited mishna records a dispute: Rabbi Elazar and Rabbi Shimon say all of them (Rashi: the bulls and goats brought because blood was spilled) make garments impure and are burned at the place of the ashes; the Sages say only the last. Finally Rava asks Rav Nachman how many goats he sends away, and Rav Nachman answers: 'Does he send away his flock?' The amud ends as Rava begins to answer back.",
     sugyot: [
       {
         id: "yoma-061b-s01",
@@ -171385,22 +171385,22 @@ const DAF_CONTENT = {
           endVilnaLine: 22
         },
         display: {
-          whats: "A metzora's (leper's) guilt-offering was slaughtered not for its own sake (Rashi: for instance, for the sake of a burnt-offering or a peace-offering). Rabbi Yochanan (continued from 61a) says this falls under a dispute. For Rabbi Meir, who says he brings another and begins from the beginning, here too he brings another and slaughters it. For Rabbi Elazar and Rabbi Shimon, who say he begins from the place where he stopped, here he has no remedy. Rav Chisda objects: but 'it' (אותו) is written! The Gemara says: difficult. A baraita is then brought in accord with Rabbi Yochanan: such an offering goes up on the altar and requires libations, and he requires another guilt-offering to render him fit. Rav Chisda can say that 'requires' means he requires it and has no remedy. The Gemara shows that a tanna can speak this way from Beit Shammai's ruling that a bald nazirite requires the passing of a razor, which Rabbi Avina explains as 'requires, and has no remedy'. Rabbi Pedat disagrees: he says Beit Shammai and Rabbi Elazar said the same thing, Rabbi Elazar's view being that for one with no thumb or big toe, the priest puts it on its place and he fulfills his obligation.",
+          whats: "A metzora's (leper's) guilt-offering was slaughtered not for its own sake (Rashi: for instance, for the sake of a burnt-offering or a peace-offering). Rabbi Yochanan (continued from 61a) says this falls under a dispute. For Rabbi Meir, who says he brings another and begins from the beginning, here too he brings another and slaughters it. For Rabbi Elazar and Rabbi Shimon, who say he begins from the place where he stopped, here he has no remedy. Rav Chisda objects: but 'it' (אותו) is written! The Gemara says: difficult. A baraita is then brought in accord with Rabbi Yochanan: such an offering goes up on the altar and requires libations, and he requires another guilt-offering to render him fit. Rav Chisda can say that 'requires' means he requires it and has no remedy. The Gemara shows that a tanna can speak this way from Beit Shammai's ruling that a bald nazir requires the passing of a razor, which Rabbi Avina explains as 'requires, and has no remedy'. Rabbi Pedat disagrees: he says Beit Shammai and Rabbi Elazar said the same thing, Rabbi Elazar's view being that for one with no thumb or big toe, the priest puts it on its place and he fulfills his obligation.",
           hint: "If a metzora's guilt-offering was slaughtered not for its own sake, can he bring another in its place, or is he left with no remedy?",
           title: "A metzora's guilt-offering slaughtered not for its own sake: another offering, or no remedy?"
         },
         learning: {
           learnerQuestion: "When the metzora's guilt-offering was slaughtered not for its own sake, does bringing another guilt-offering help him?",
           coreTension: "The baraita says he 'requires another guilt-offering to render him fit', which sounds as if another can be brought. But the verse says 'it' (אותו), which Rashi explains as that very animal, the one waved with the log of oil, and not another.",
-          coreMove: "Rabbi Yochanan (continued from 61a) ties the case to a dispute: Rabbi Meir would have him bring another and slaughter it, while for Rabbi Elazar and Rabbi Shimon he has no remedy. Rav Chisda objects from 'it', which on Rashi's explanation leaves him without a remedy even for Rabbi Meir, and the Gemara says 'difficult'. The baraita's 'requires another guilt-offering' is brought in support of Rabbi Yochanan, and Rav Chisda can answer that it means 'requires, and has no remedy'. The Gemara tests that reading: would a tanna speak so? Yes, as Rabbi Avina explains Beit Shammai on the bald nazirite. Rabbi Pedat reads Beit Shammai otherwise and pairs them with Rabbi Elazar on one who lacks a thumb and big toe.",
-          resolution: "The lines do not decide between the two sides. Rav Chisda's objection is left as 'difficult', the baraita is brought in accord with Rabbi Yochanan (continued from 61a), and Rav Chisda has a way to read it. Whether Beit Shammai's 'requires' leaves the nazirite without a remedy is itself disputed by Rabbi Avina and Rabbi Pedat.",
+          coreMove: "Rabbi Yochanan (continued from 61a) ties the case to a dispute: Rabbi Meir would have him bring another and slaughter it, while for Rabbi Elazar and Rabbi Shimon he has no remedy. Rav Chisda objects from 'it', which on Rashi's explanation leaves him without a remedy even for Rabbi Meir, and the Gemara says 'difficult'. The baraita's 'requires another guilt-offering' is brought in support of Rabbi Yochanan, and Rav Chisda can answer that it means 'requires, and has no remedy'. The Gemara tests that reading: would a tanna speak so? Yes, as Rabbi Avina explains Beit Shammai on the bald nazir. Rabbi Pedat reads Beit Shammai otherwise and pairs them with Rabbi Elazar on one who lacks a thumb and big toe.",
+          resolution: "The lines do not decide between the two sides. Rav Chisda's objection is left as 'difficult', the baraita is brought in accord with Rabbi Yochanan (continued from 61a), and Rav Chisda has a way to read it. Whether Beit Shammai's 'requires' leaves the nazir without a remedy is itself disputed by Rabbi Avina and Rabbi Pedat.",
           takeaway: {
             type: "conceptual",
             text: "The discussion turns on the word 'requires' (צריך). In the baraita it can mean that he should bring another guilt-offering, in accord with Rabbi Yochanan (continued from 61a), or, as Rav Chisda can say, that he requires one and has no remedy."
           },
-          ahaMoment: "The same word, 'requires', can describe a need that cannot be met. That is how Rabbi Avina explains Beit Shammai on the bald nazirite, and it is what lets Rav Chisda live with the baraita.",
+          ahaMoment: "The same word, 'requires', can describe a need that cannot be met. That is how Rabbi Avina explains Beit Shammai on the bald nazir, and it is what lets Rav Chisda live with the baraita.",
           learningBlocker: "Learners may take 'requires another guilt-offering' as plain proof that another can be brought. Rav Chisda can read it as 'requires, and has no remedy', and the Gemara brings a parallel for that reading.",
-          memoryAnchor: "'Requires' two ways: bring another, or requires and has no remedy. The parallel: a bald nazirite and a razor."
+          memoryAnchor: "'Requires' two ways: bring another, or requires and has no remedy. The parallel: a bald nazir and a razor."
         },
         lines: [
           { id: "yoma-061b-l01", kind: "gemara", he: "אֲשַׁם מְצוֹרָע שֶׁשְּׁחָטוֹ שֶׁלֹּא לִשְׁמוֹ — בָּאנוּ\nלְמַחְלוֹקֶת רַבִּי מֵאִיר וְרַבִּי אֶלְעָזָר וְרַבִּי שִׁמְעוֹן. רַבִּי\nמֵאִיר, דְּאָמַר יָבִיא אַחֵר וְיַתְחִיל בַּתְּחִילָּה — הָכָא\nנָמֵי יָבִיא אַחֵר וְיִשְׁחוֹט.",
@@ -171496,7 +171496,7 @@ const DAF_CONTENT = {
             id: "yoma-061b-l07",
             type: "support",
             label: "A baraita in accord with Rabbi Yochanan (continued from 61a)",
-            text: "It was taught in accord with Rabbi Yochanan (continued from 61a): a metzora's guilt-offering that was slaughtered not for its own sake, or some of whose blood was not put on the thumbs and big toes, goes up on the altar and requires libations, and he requires another guilt-offering to render him fit. Rashi: so there is one who says he brings another; 'to render him fit' is to purify the metzora so that he may eat consecrated food.",
+            text: "It was taught in accord with Rabbi Yochanan (continued from 61a): a metzora's guilt-offering that was slaughtered not for its own sake, or whose blood he did not put on the thumbs and big toes, goes up on the altar and requires libations, and he requires another guilt-offering to render him fit. Rashi: so there is one who says he brings another; 'to render him fit' is to purify the metzora so that he may eat consecrated food.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -171554,8 +171554,8 @@ const DAF_CONTENT = {
           {
             id: "yoma-061b-l13",
             type: "proof",
-            label: "Yes: the bald nazirite",
-            text: "Yes, as it was taught in a baraita: a bald nazirite, Beit Shammai say, requires the passing of a razor, and Beit Hillel say he does not require it. Rabbi Avina said: when Beit Shammai say 'requires', he requires it and has no remedy.",
+            label: "Yes: the bald nazir",
+            text: "Yes, as it was taught in a baraita: a bald nazir, Beit Shammai say, requires the passing of a razor, and Beit Hillel say he does not require it. Rabbi Avina said: when Beit Shammai say 'requires', he requires it and has no remedy.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -171643,7 +171643,7 @@ const DAF_CONTENT = {
           },
           {
             misconception: "Rabbi Avina and Rabbi Pedat explain Beit Shammai's 'requires' in the same way.",
-            correction: "The Gemara says they disagree. Rabbi Avina says the bald nazirite has no remedy; Rabbi Pedat pairs Beit Shammai with Rabbi Elazar, which Rashi explains to mean that he does have a remedy: the razor is passed over the place of the hair."
+            correction: "The Gemara says they disagree. Rabbi Avina says the bald nazir has no remedy; Rabbi Pedat pairs Beit Shammai with Rabbi Elazar, which Rashi explains to mean that he does have a remedy: the razor is passed over the place of the hair."
           }
         ],
         relatedSugyot: [],
@@ -171653,7 +171653,7 @@ const DAF_CONTENT = {
             type: "contrast"
           },
           {
-            item: "A bald nazirite and a razor: Beit Shammai say he requires its passing, Beit Hillel say he does not",
+            item: "A bald nazir and a razor: Beit Shammai say he requires its passing, Beit Hillel say he does not",
             type: "contrast"
           }
         ],
@@ -171676,7 +171676,7 @@ const DAF_CONTENT = {
           },
           {
             question: "What does Rabbi Elazar say about one who has no thumb or big toe, and why is he mentioned here?",
-            answer: "He says the priest puts it on its place and he fulfills the obligation. Rabbi Pedat says that Beit Shammai, on the bald nazirite, and Rabbi Elazar said the same thing, and this disagrees with Rabbi Avina.",
+            answer: "He says the priest puts it on its place and he fulfills the obligation. Rabbi Pedat says that Beit Shammai, on the bald nazir, and Rabbi Elazar said the same thing, and this disagrees with Rabbi Avina.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -171699,7 +171699,7 @@ const DAF_CONTENT = {
           "guilt-offering",
           "not-for-its-own-sake",
           "rav-chisda",
-          "bald-nazirite",
+          "bald-nazir",
           "no-remedy"
         ],
         review: "reviewed"

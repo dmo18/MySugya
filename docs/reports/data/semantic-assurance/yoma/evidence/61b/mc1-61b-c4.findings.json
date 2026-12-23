@@ -1,0 +1,240 @@
+{
+ "reviewId": "mc1-61b-c4",
+ "daf": "61b",
+ "pageReading": "Lines 1-7: the metzora's asham slaughtered not for its own sake (R. Yochanan, from 61a) falls under R. Meir (bring another and slaughter) against R. Elazar and R. Shimon (no remedy); Rav Chisda objects from 'oto', left difficult. Lines 7-12: baraita in support of R. Yochanan requires another asham; Rav Chisda reads 'requires, with no remedy'. Lines 12-22: the Gemara asks if a tanna speaks so; yes, bald nazir, Beit Shammai, as R. Avina reads them; this disagrees with R. Pedat, who equates Beit Shammai with R. Elazar (no thumb or big toe: puts on its place; R. Shimon: left one). Lines 22-30: baraita: taking by hand like putting; the altar blood in a vessel like a chatat; two priests receive. Lines 30-35: cited mishna: R. Elazar and R. Shimon: all burned at the ash place and defile garments; Sages: only the last. Lines 35-37: Rava asks Rav Nachman how many goats are sent; 'does he send his flock?'; Rava starts to reply; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "all offerings slaughtered not for their own sake are invalid",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "שנשחטו שלא לשמן כשרין אלא"
+   },
+   "problem": "Rashi says they are valid (כשרין), except that they do not count for the owner. The English reverses it.",
+   "fix": "all offerings slaughtered not for their own sake are valid, except"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "means the language of receiving. 'One might think the same applies to the altar",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "לגומרה באחר דהא כתיב"
+   },
+   "problem": "This English belongs to another Rashi line; this line says it cannot be completed with another, for it is written (Leviticus 14).",
+   "fix": "to complete it with another animal, for it is written (Leviticus 14),"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "to complete it with another animal, for it is written (Leviticus 14),",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "לשון קבלה הוא"
+   },
+   "problem": "This English belongs to another Rashi line; this line says it means receiving, and begins the next comment on the altar.",
+   "fix": "means the language of receiving. 'One might think the same applies to the altar"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "we do require",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "וגלח הנזיר לא בעינן"
+   },
+   "problem": "Rashi says we do NOT require the verse literally where impossible (לא בעינן). The English says the opposite.",
+   "fix": "for even though it is written 'and the nazir shall shave,' we do not require"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].argumentFlow[6].text",
+    "sugyot[0].argumentFlow[7].text",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].misconceptions[1].correction",
+    "sugyot[0].quizSeeds[1].answer",
+    "sugyot[0].glossary[0].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two names exchanged)",
+   "quote": "Rabbi Pedat said: when Beit Shammai say 'requires', he requires it and has no remedy.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "וא\"ר אבינא כשאומרים בית שמאי צריך צריך ואין לו תקנה"
+   },
+   "problem": "Rabbi Pedat and Rabbi Avina are exchanged throughout: it is Rabbi Avina who reads Beit Shammai's 'requires' as having no remedy, and Rabbi Pedat who says Beit Shammai and Rabbi Elazar said the same thing (so there is a remedy). It also contradicts the summary.",
+   "fix": "Swap the two names in all these fields (Rabbi Avina: no remedy; Rabbi Pedat: same as Rabbi Elazar, has a remedy)."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states as that very animal, the one waved with the log of oil",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "והא אותו כתיב קשיא"
+   },
+   "problem": "The Gemara only says 'but it is written it'. The explanation about the animal waved with the log of oil is Rashi's (entries 19 to 21).",
+   "fix": "which Rashi explains as that very animal, the one waved with the log of oil"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "וזה שקיבל ביד בא לו אצל מצורע"
+   },
+   "problem": "Nothing on the page or in Rashi says anything about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "וכי עדרו משלח"
+   },
+   "problem": "Nothing on the page says this, and the exchange is left open, as the same field states.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "וחכמים אומרים אין מטמאין בגדים"
+   },
+   "problem": "The page records an undecided dispute and an unfinished exchange; no ruling is stated.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "he brought three more and cast lots on them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     63
+    ],
+    "quote": "להביא שנים ולהגריל"
+   },
+   "problem": "Rashi says two goats are brought each time (a pair), not three. Both fields say three.",
+   "fix": "each time he brought two more and cast lots on them; for the goats this meant bringing two"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 reversed term, garbled statement",
+   "quote": "the Sages liable all of these animals from burning",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "ואין נשרפין אבית הדשן אלא האחרון"
+   },
+   "problem": "The Sages exempt the earlier animals from burning at the place of the ashes; 'liable' reverses the word and makes the sentence unintelligible.",
+   "fix": "Learners may think the Sages exempt all of these animals from burning at the place of the ashes.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 100,
+  "rashiLinesChecked": 67,
+  "segmentsChecked": 10
+ },
+ "notChecked": [
+  "Verse wording and the Zevachim, Sanhedrin and Yevamot citations were checked from memory only; no outside source opened."
+ ]
+}
