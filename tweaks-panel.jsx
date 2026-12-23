@@ -50,7 +50,7 @@ const __TWEAKS_STYLE = `
   .twk-panel{position:fixed;right:16px;bottom:16px;z-index:2147483646;width:280px;
     max-height:calc(100vh - 32px);display:flex;flex-direction:column;
     transform:scale(var(--dc-inv-zoom,1));transform-origin:bottom right;
-    background:rgba(250,249,247,.78);color:#29261b;
+    background:rgba(251,247,238,.95);color:#29261b;
     -webkit-backdrop-filter:blur(24px) saturate(160%);backdrop-filter:blur(24px) saturate(160%);
     border:.5px solid rgba(255,255,255,.6);border-radius:14px;
     box-shadow:0 1px 0 rgba(255,255,255,.5) inset,0 12px 40px rgba(0,0,0,.18);
@@ -80,10 +80,10 @@ const __TWEAKS_STYLE = `
     border-radius:50%;background:rgba(0,0,0,.08);color:rgba(0,0,0,.5);font-size:10px;font-weight:600;
     cursor:help;flex-shrink:0}
   .twk-lbl>span:first-child{font-weight:500}
-  .twk-val{color:rgba(41,38,27,.5);font-variant-numeric:tabular-nums}
+  .twk-val{color:rgba(41,38,27,.65);font-variant-numeric:tabular-nums}
 
   .twk-sect{font-size:10px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;
-    color:rgba(41,38,27,.45);padding:10px 0 0}
+    color:rgba(41,38,27,.62);padding:10px 0 0}
   .twk-sect:first-child{padding-top:0}
 
   .twk-field{appearance:none;box-sizing:border-box;width:100%;min-width:0;height:26px;padding:0 8px;
@@ -148,11 +148,39 @@ const __TWEAKS_STYLE = `
     .twk-hd{cursor:default;padding:8px 14px 12px}
     .twk-panel::before{content:'';display:block;width:36px;height:4px;
       border-radius:2px;background:rgba(0,0,0,.18);margin:10px auto 0}
-    .twk-row-h{min-height:40px}
-    .twk-toggle{width:38px;height:22px}
-    .twk-toggle i{width:18px;height:18px}
-    .twk-toggle[data-on="1"] i{transform:translateX(16px)}
+    .twk-panel{font-size:14px}
+    .twk-hd b{font-size:15px}
+    .twk-sect{font-size:12px}
+    .twk-body{gap:4px}
+    .twk-x{width:44px;height:44px;margin:-8px -8px -8px 0;font-size:16px}
+    .twk-row-h,.twk-row-toggle{min-height:44px}
+    .twk-row-toggle .twk-lbl{align-items:center;min-height:44px}
+    .twk-seg button,.twk-btn{min-height:40px}
+    .twk-slider{margin:18px 0}
+    .twk-slider::-webkit-slider-thumb{width:24px;height:24px}
+    .twk-slider::-moz-range-thumb{width:24px;height:24px}
+    .twk-toggle{width:46px;height:28px}
+    .twk-toggle::after{content:'';position:absolute;inset:-8px -6px}
+    .twk-toggle i{width:24px;height:24px}
+    .twk-toggle[data-on="1"] i{transform:translateX(18px)}
   }
+
+  [data-mode="dark"] .twk-panel{background:rgba(36,32,25,.94);color:#f1e9d8;
+    border-color:rgba(255,255,255,.12);
+    box-shadow:0 1px 0 rgba(255,255,255,.06) inset,0 12px 40px rgba(0,0,0,.5)}
+  [data-mode="dark"] .twk-x{color:rgba(241,233,216,.7)}
+  [data-mode="dark"] .twk-x:hover{background:rgba(255,255,255,.1);color:#fff}
+  [data-mode="dark"] .twk-lbl{color:rgba(241,233,216,.86)}
+  [data-mode="dark"] .twk-val,[data-mode="dark"] .twk-sect{color:rgba(241,233,216,.62)}
+  [data-mode="dark"] .twk-hint{background:rgba(255,255,255,.14);color:rgba(241,233,216,.8)}
+  [data-mode="dark"] .twk-slider,[data-mode="dark"] .twk-toggle{background:rgba(255,255,255,.22)}
+  [data-mode="dark"] .twk-toggle[data-on="1"]{background:#2fa84f}
+  [data-mode="dark"] .twk-seg{background:rgba(255,255,255,.1)}
+  [data-mode="dark"] .twk-seg-thumb{background:rgba(255,255,255,.2)}
+  [data-mode="dark"] .twk-btn{background:rgba(255,255,255,.88);color:#1c1914}
+  [data-mode="dark"] .twk-btn.secondary{background:rgba(255,255,255,.12);color:inherit}
+  [data-mode="dark"] .twk-panel::before{background:rgba(255,255,255,.28)}
+  [data-mode="dark"] .twk-body{scrollbar-color:rgba(255,255,255,.25) transparent}
 
   .twk-swatch{appearance:none;-webkit-appearance:none;width:56px;height:22px;
     border:.5px solid rgba(0,0,0,.1);border-radius:6px;padding:0;cursor:default;
@@ -322,7 +350,7 @@ function TweaksPanel({ title = 'Tweaks', noDeckControls = false, children }) {
            style={{ right: offsetRef.current.x, bottom: offsetRef.current.y }}>
         <div className="twk-hd" onMouseDown={onDragStart}>
           <b>{title}</b>
-          <button className="twk-x" aria-label="Close tweaks"
+          <button className="twk-x" aria-label="Close settings"
                   onMouseDown={(e) => e.stopPropagation()}
                   onClick={dismiss}>✕</button>
         </div>

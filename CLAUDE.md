@@ -307,6 +307,7 @@ Playwright specs run:
 - `tests/browser/daf-features.spec.js` - Reader features: daf header (overview, bookmark, mark complete), position-indicator labels, shared sugya links, quiz, bottom line, common mistakes, related sugyot, and the Vilna layout (Mishnah/Gemara labels, justified printed lines in the study view, and the Vilna page view with Rashi on the inner margin, the print wording and the Tosafot column on the outer margin).
 - `tests/browser/reading-layout.spec.js` - The question and one folded line before the text, the sugya image, English beside the Hebrew from 1100px, and the theme.
 - `tests/browser/phone-reading.spec.js` - Reading on a phone: Back steps one daf at a time, the header names the tractate, sugya buttons, the Rashi button and the Show all Rashi switch.
+- `tests/browser/tap-size.spec.js` - On a phone every main control answers to at least 40px of touch height, the settings panel follows the dark theme, and the recap closes the daf.
 - `tests/browser/one-daf.spec.js` - The reader loads only the index and the daf files it needs, shows exactly what the complete file shows, and recovers from a failed or mismatched download.
 - `tests/browser/daf-search.spec.js` - The daf picker: grid, tractate buttons, Back and Escape, and search by daf, topic, title or Hebrew word.
 - `tests/browser/home.spec.js` - The home page for new and returning learners, light and dark.

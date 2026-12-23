@@ -2472,16 +2472,17 @@ function FootNav({ daf, onSelect }) {
   const i = dafIdx(daf);
   const prev = i > 0 ? DAF_INDEX[i - 1] : null;
   const next = i < DAF_INDEX.length - 1 ? DAF_INDEX[i + 1] : null;
+  const name = d => d.status === "title" ? (d.id === "1b" ? "List of chapters" : "Title page") : TRACTATE_META.title + " " + d.id;
   return (
     <nav className="footnav">
       <button className="footnav-btn" disabled={!prev} onClick={() => prev && onSelect(prev.id)}>
         <span className="dir"><Icons.Arrow dir="left"/> Previous</span>
-        {prev && <span className="name">{TRACTATE_META.title} {prev.id}</span>}
+        {prev && <span className="name">{name(prev)}</span>}
         {prev && <span className="name-he" lang="he" translate="no">{hebrewizeDaf(prev.id)}</span>}
       </button>
       <button className="footnav-btn next" disabled={!next} onClick={() => next && onSelect(next.id)}>
         <span className="dir">Next <Icons.Arrow dir="right"/></span>
-        {next && <span className="name">{TRACTATE_META.title} {next.id}</span>}
+        {next && <span className="name">{name(next)}</span>}
         {next && <span className="name-he" lang="he" translate="no">{hebrewizeDaf(next.id)}</span>}
       </button>
     </nav>
@@ -2770,10 +2771,11 @@ function App() {
               />
             ) : <>
               {renderedSugyot}
+              <Glossary items={content.glossary}/>
               <DafRecap key={currentDaf} daf={currentDaf} sugyot={content.sugyot || []} next={DAF_INDEX[dafIdx(currentDaf) + 1]?.id}
                 isCompleted={isCompleted} onComplete={toggleCompleted} onSelect={onSelect}/>
             </>}
-            <Glossary items={content.glossary}/>
+            {tweaks.pageView && <Glossary items={content.glossary}/>}
           </>
         ) : waiting ? (
           <div className="daf-loading" role="status">
@@ -3742,7 +3744,7 @@ function LandingPage() {
               </a>
               {MYSUGYA_MANIFEST.slice(1).map(mod => (
                 <a className="lcta lcta-outline" key={mod.id} href={"?module=" + mod.id}>
-                  {mod.partial ? mod.title + " " + dafSpan(mod) : mod.title} <span aria-hidden="true">→</span>
+                  <span>{mod.title}{mod.partial && <> <small className="lcta-span">{dafSpan(mod)}</small></>}</span> <span aria-hidden="true">→</span>
                 </a>
               ))}
               <a className="lcta lcta-ghost" href="#how">See how it works <span aria-hidden="true">→</span></a>
