@@ -2636,6 +2636,10 @@ function App() {
     const root = document.documentElement;
     root.style.setProperty("--fs-hebrew",  tweaks.fontSizeHe + "rem");
     root.style.setProperty("--fs-english", tweaks.fontSizeEn + "rem");
+    // Notes and labels grow with whichever text the reader enlarged, and never
+    // drop below their normal size, which is already small.
+    const grow = Math.max(1, tweaks.fontSizeHe / TWEAK_DEFAULTS.fontSizeHe, tweaks.fontSizeEn / TWEAK_DEFAULTS.fontSizeEn);
+    root.style.setProperty("--note-scale", grow.toFixed(4));
   }, [tweaks.fontSizeHe, tweaks.fontSizeEn]);
 
   // Keyboard shortcuts
