@@ -1,0 +1,274 @@
+{
+ "reviewId": "mc1-44b-c3",
+ "daf": "44b",
+ "pageReading": "Lines 1-5: Rava's question to Rav Nachman, begun at the foot of 44a: can a na'arah appoint an agent to receive her get? Like her father's hand, she can; like his courtyard, only when it reaches her own hand. Lines 6-12: objection from Rava's own ruling on a get put in the hand of her slave (asleep and guarded by her, valid; awake, not valid, a courtyard not guarded with her knowledge); if she were her father's courtyard, even a get in her own hand would fail. Lines 12-15: so it is clear she is like his hand, and the question is whether she is strong enough to appoint an agent; answer: she does not. Lines 15-25: objection from the mishna of the minor who said receive my get, implying that a na'arah can; answer, she has no father; the last clause mentions a father; the mishna is filled in. Lines 26-29: a minor betrothed without her father's knowledge: Shmuel requires get and mi'un; Karna is puzzled. Lines 29-32: Mar Ukva is in Kafri; they switched the names and sent it to Rav, who swore that both are needed and that the seed of Abba bar Abba (Shmuel's father, Rashi) would not say otherwise. Lines 32-36: Rav Acha son of Rav Ika: get, perhaps the father was content; mi'un, perhaps he was not and people will say betrothal does not take hold with her sister. Lines 36-37: Rav Nachman: only when they arranged the match. Lines 37-39: Ulla: not even mi'un; the one who teaches this does not teach that; another version states it independently. Lines 39-42: Rav Kahana objects from the mishna that co-wives are permitted if the forbidden women died, refused, were divorced or were ailonit; she must have betrothed herself and needs mi'un; he answers that she was an orphan in her father's lifetime. Lines 42-43: Rav Hamnuna objects from a teaching on selling a daughter to relatives, disputed in the name of Rabbi Elazar; cut off at the catchword on line 44.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (added claim)",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "אלא לעולם פשיטא ליה דכי יד"
+   },
+   "problem": "The page only concludes that it is clear to Rava that she is like her father's hand. No general rule about doubts is stated or derived here.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three sides",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "כיד אביה דמיא או כחצר אביה דמיא"
+   },
+   "problem": "The question has two sides only: like her father's hand or like her father's courtyard.",
+   "fix": "The two sides"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: Being able to receive something does not always include being able to appoint an agent to receive it.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "לשויה איהי שליח או לא א\"ל אין"
+   },
+   "problem": "The page never says that the halacha follows this. The sentence is the write-up's own takeaway turned into a general ruling. The page has only the answer to Rava that she does not appoint an agent.",
+   "fix": "Leave it empty, or give only Rav Nachman's answer in his name: a young woman does not appoint an agent to receive her bill of divorce."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Nachman",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "אמר שמואל צריכה גט וצריכה מיאון"
+   },
+   "problem": "The ruling that she needs both a bill of divorce and refusal is Shmuel's, not Rav Nachman's. Rashi also says that the names of Shmuel and Karna were switched, that Rav was Shmuel's friend, and that Abba bar Abba was Shmuel's father. The page summary and the source note name Shmuel correctly, so the screen contradicts itself.",
+   "fix": "Replace Rav Nachman with Shmuel in all these places."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].argumentFlow[5].speaker",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "אמר ר\"נ והוא"
+   },
+   "problem": "The limitation to a case where they arranged the match is Rav Nachman's (אמר רב נחמן והוא ששדכו), not Shmuel's.",
+   "fix": "Replace Shmuel with Rav Nachman in all these places."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "their co-wives are forbidden",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "צרותיהן מותרות"
+   },
+   "problem": "The mishna says that in these cases the co-wives are permitted. Step 1 of the same topic also says permitted.",
+   "fix": "their co-wives are permitted"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Hamnuna, citing a tannaitic teaching",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "מתיב רב כהנא וכולן"
+   },
+   "problem": "The objection from the mishna about co-wives is raised by Rav Kahana. Rav Hamnuna raises the later objection, on lines 42 to 43.",
+   "fix": "Rav Kahana, citing a mishna"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that her father is alive, but she was married by him and then widowed or divorced as a minor",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     66
+    ],
+    "quote": "כגון שהשיאה אביה לאחר ונתארמלה או נתגרשה בקטנותה"
+   },
+   "problem": "The Gemara says only that she had become an orphan in her father's lifetime. That he married her off, that she was widowed or divorced as a minor, and that he has no authority over her is Rashi's explanation.",
+   "fix": "Rashi explains that her father is alive, but she was married by him and then widowed or divorced as a minor, so he has no authority over her."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "that is to say, but if she has a father, she does have",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "לחזור בו. משנמסרו לו: לא יחזור"
+   },
+   "problem": "The English belongs to Rashi line 23. This line says: to take it back, after he handed it to him; he may not take it back.",
+   "fix": "to take it back\" - after he handed it to him. \"He may not take it back\" -"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "to take it back\" - after he handed it to him. \"He may not take it back\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "כלומר אבל יש לה אב שייך בה"
+   },
+   "problem": "The English belongs to Rashi line 17. This line says that if she has a father, agency does apply to her.",
+   "fix": "that is to say, but if she has a father, she does have"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "of Ulla about Shmuel does not teach about Shmuel this explanation that Rav Nachman gave",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "מיד: במה דברים אמורים. דקטנה"
+   },
+   "problem": "The English belongs to Rashi line 59. This line says: immediately; \"when is this said\", that for a minor.",
+   "fix": "immediately. \"When is this said\" - that for a minor"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[59].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "immediately. \"When is this said\" - that for a minor",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59
+    ],
+    "quote": "דעולא אדשמואל לא מתני אדשמואל האי פירושא דפריש בה ר\"נ"
+   },
+   "problem": "The English belongs to Rashi line 20. This line says that the one who teaches Ulla's dispute about Shmuel does not teach Rav Nachman's explanation about Shmuel, and then begins the comment on \"some say\".",
+   "fix": "of Ulla about Shmuel does not teach about Shmuel this explanation that Rav Nachman gave, \"and this is when they arranged the match\". \"Some say that Ulla said\" - as a matter in its own right"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "the fifteen permitted women",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60
+    ],
+    "quote": "ט\"ו עריות ששנינו ביבמות שפוטרות"
+   },
+   "problem": "עריות are women forbidden to the yavam as relatives, not permitted women. Rashi 61 and 62 call them forbidden women.",
+   "fix": "the fifteen forbidden women"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 52,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "The content of topics on 43b and the start of 44a named in relatedSugyot and requiresUnderstanding: only the ids and the 44a lines in the context were visible.",
+  "The folio references inside the shown English (Gittin 65a, Yevamot 2a) and Rashi's references to other tractates, which the packet does not show.",
+  "The Hebrew letters against a printed Vilna page."
+ ]
+}

@@ -1,0 +1,253 @@
+{
+ "reviewId": "mc1-42a-c7",
+ "daf": "42a",
+ "pageReading": "Lines 1-4: Rabbi Yonatan's teaching, begun on 41b, ends: the verse 'the whole assembly shall slaughter it' shows that all Israel fulfill their obligation with one korban pesach. Lines 4-15: the Gemara asks where he finds agency for offerings; the same verse is rejected because the slaughterer is a partner (5-6); Exodus 12:3 is proposed, the same rejection is raised, and since two verses are not needed it is applied to one with no share (6-11); it is not needed for Rabbi Yitzchak (man, not minor), which comes from 'each man according to his eating' (11-13); that verse is not needed for slaughtering for an individual, since he holds one does not (13-15). Lines 16-20: Rav Giddel in Rav's name derives agency from the princes; rejected because minors are not capable of agency. Lines 20-26: Rava bar Rav Huna, Rav Giddel, Rav: acting for a person's benefit in his absence; rejected because there is disadvantage too (hill and valley). Lines 27-32: same chain: the court appoints a steward for orphans, to their disadvantage in order to benefit. Lines 32-37: Rav Nachman in Shmuel's name: grown orphans can protest; Rav Nachman himself: they cannot, or what is the court's power worth. Lines 37-41: challenge from the mishna on the judges' appraisal, where that argument is Rabban Shimon ben Gamliel's and Rav Nachman rules like the Sages. Line 41: not difficult; line 42 is the catchword, and the explanation is left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].label",
+    "sugyot[0].argumentFlow[6].text",
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three verses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "תרי קראי למה לי"
+   },
+   "problem": "The Gemara asks why two verses are needed, not three. The learning blocker also says three and then lists only two.",
+   "fix": "two verses"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].label"
+   ],
+   "severity": "S1",
+   "rule": "S1/S2 wrong layer credited",
+   "quote": "Rabbi Yitzchak needs the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "האי מיבעי ליה לכדרבי יצחק"
+   },
+   "problem": "What is needed for Rabbi Yitzchak's teaching is the verse (Exodus 12:3). No Mishnah is involved.",
+   "fix": "Rabbi Yitzchak needs the verse"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[9].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yonatan (continued from 41b)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "ואכתי מיבעי ליה"
+   },
+   "problem": "The objection is the Gemara's, raised against the derivation made for Rabbi Yonatan. His own statement ended on line 4.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Huna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "דאמר רב גידל אמר רב"
+   },
+   "problem": "The sage who reports all three teachings in Rav's name is Rav Giddel, not Rav Huna. The second and third are said by Rava bar Rav Huna, citing Rav Giddel in Rav's name (lines 21 to 22 and 27 to 28); the write-up exchanges the names and invents 'Rava bar Rav Giddel'. It also contradicts the page summary.",
+   "fix": "Rav Giddel in Rav's name; for steps 3 and 5: Rava bar Rav Huna, citing Rav Giddel in Rav's name"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "if they are found exempt in the judgment",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39
+    ],
+    "quote": "ואם יתחייבו בדין"
+   },
+   "problem": "Rashi says the opposite: if the orphans are found liable in the judgment, what was done stands. That is the disadvantage being explained.",
+   "fix": "if they are found liable in the judgment, what was done is done"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "אלא לחוב ע\"מ לזכות"
+   },
+   "problem": "The lines give a teaching of Rav and its verse. Nothing on them says that the halakha follows it, so this bottom line is the write-up's own ruling.",
+   "fix": "Leave finalRuling empty"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "לא קשיא"
+   },
+   "problem": "Nothing on the page speaks of later practice, and the amud ends with the question unexplained.",
+   "fix": "Delete the sentence"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "Rabbi Yehuda said it, and he derives it from",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "מקום אחד מהן שוחטו בשליחותם"
+   },
+   "problem": "The English is that of Rashi line 15. This line says that in any case one of them slaughters it as their agent, and opens the comment on partnership.",
+   "fix": "case one of them slaughters it as their agent. \"He has partnership\" - for it belongs"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "case one of them slaughters it as their agent",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "רבי יהודה אמרה ויליף לה מלא"
+   },
+   "problem": "The English is that of Rashi line 3. This line says that Rabbi Yehuda said it and derives it from the verse \"You may not\".",
+   "fix": "Rabbi Yehuda said it, and he derives it from \"You may"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "of a borrower for a lender, when the borrower was not present, or without",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "לוקח לכל המשפחה"
+   },
+   "problem": "The English is that of Rashi line 45. This line says that one takes for the whole family, then opens the comment \"A man acquires\".",
+   "fix": "takes for the whole family. \"A man acquires\" -"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "takes for the whole family. \"A man acquires\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "לוה למלוה שלא בפני לוה"
+   },
+   "problem": "The English is that of Rashi line 5. This line describes a borrower's property appraised for a lender when the borrower was absent or without his consent.",
+   "fix": "of a borrower for a lender, when the borrower was not present, or without"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 reversed term",
+   "quote": "if they are found exempt in the judgment",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39
+    ],
+    "quote": "ואם יתחייבו בדין"
+   },
+   "problem": "The Hebrew means found liable, the opposite of exempt.",
+   "fix": "and their advantage; and if they are found liable in the judgment, what"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 330,
+  "rashiLinesChecked": 47,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page",
+  "Cited passages outside the packet (Ketubot 99b, Bava Metzia 71b) and verses, which were checked from memory only"
+ ]
+}

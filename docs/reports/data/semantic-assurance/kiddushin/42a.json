@@ -194,7 +194,7 @@
   {
    "reviewId": "mc1-42a-c5",
    "contextId": "a22d29f4e614751b0",
-   "role": "confirmation",
+   "role": "discovery",
    "candidateFingerprint": "2d8c549e23449340b7b8e6c6d6020ae776078d974701618711eb2086cb54682e",
    "reviewerModel": "opus",
    "agentId": "a22d29f4e614751b0",
@@ -216,7 +216,7 @@
   {
    "reviewId": "mc1-42a-c6",
    "contextId": "a2a8edd13a2a7ab22",
-   "role": "confirmation",
+   "role": "discovery",
    "candidateFingerprint": "2d8c549e23449340b7b8e6c6d6020ae776078d974701618711eb2086cb54682e",
    "reviewerModel": "sonnet",
    "agentId": "a2a8edd13a2a7ab22",
@@ -258,10 +258,54 @@
    "ledgerEntries": 205,
    "ledgerClaims": 346,
    "ledgerCheck": "PASS"
+  },
+  {
+   "reviewId": "mc1-42a-c7",
+   "contextId": "abfda659e1b5a0e63",
+   "role": "confirmation",
+   "candidateFingerprint": "2d8c549e23449340b7b8e6c6d6020ae776078d974701618711eb2086cb54682e",
+   "reviewerModel": "opus",
+   "agentId": "abfda659e1b5a0e63",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "247650557679b257c13b1a3b292023f1dc29213a096936c57c49c4a3a4198df9",
+    "handback": "1abc42d5f37759fee8df8978201f6db318c4fac14154d7d13edfa0bba400db34",
+    "key": "0db10ef8223b88d0a94b81a3d4fe916ad0bbf22e7549d9ec1020f8c45139a474"
+   }
+  },
+  {
+   "reviewId": "mc1-42a-c8",
+   "contextId": "a64d11e81c7c4e78b",
+   "role": "confirmation",
+   "candidateFingerprint": "2d8c549e23449340b7b8e6c6d6020ae776078d974701618711eb2086cb54682e",
+   "reviewerModel": "sonnet",
+   "agentId": "a64d11e81c7c4e78b",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "44470fb71af8afcd19b82045c809ce5d99062880fc556a12e8ef2b1e13676a01",
+    "handback": "ac0da70e7840664edb7fd0fc87f18e197c5c3f9a48497bbf4b6d191ad73506a0",
+    "key": "8db5ffee5707c0def46734e70346a5e75fb424a81988b2b0f7b69ef5957027c0"
+   }
   }
  ],
- "adjudicationSha256": "4dd0462dbcb1568dbb6f55e9792add8f70e412e078b629cb9c5641288381f72d",
- "independentRulingsSha256": "61c95e30024fdaa69e99018faa0028fa7eed5b9914e499766e184508e13afe4a",
+ "adjudicationSha256": "7416ba38bc74a806ced705e7a8853aa1b314fa5faa315093e0deee0a0e08c9a2",
+ "independentRulingsSha256": "b273e2a848c5eedab330cde5852817e1d51a55b3fd88276bf6b7e27686eb03af",
  "openFindings": {
   "S1": 0,
   "S2": 0,
@@ -281,10 +325,7 @@
   "The first pass of this round is mc1-42a-c3, a blind review of the page exactly as it stood on main before the change.",
   "Minor (S3) findings: the two P13 wordings logged on the third version were found again, and one P2 source link was found now. They were not reworded in this pass, and the step-06 speaker point logged on the third version also stays logged: this is the fourth and last version on the normal path, and a further edit would need another full measurement.",
   "The lead's rulings on the fourth version were written while the lead session ran on another model (fable); the independent adjudicator of this version ran on sonnet, a different model from both.",
-  "The previous amud, 41b, is not in the app, so the packets carried no lines of it. The two statements that rest on it were checked against Sefaria's Hebrew of 41b by the lead and by the independent adjudicator."
- ],
- "withdrawn": {
-  "date": "2026-12-22",
-  "reason": "The stored text of the whole tractate now puts lines of 41b in this page's review packet, which its final reviews did not see. Nothing on the page itself changed. It needs two new final reviews."
- }
+  "The previous amud, 41b, is not in the app, so the packets carried no lines of it. The two statements that rest on it were checked against Sefaria's Hebrew of 41b by the lead and by the independent adjudicator.",
+  "2026-12-22: the printed text of the whole tractate went in, so this page's packet now shows lines of 41b. The page itself did not change. Two new final reviews (mc1-42a-c7, mc1-42a-c8) read the packet with those lines; the earlier reviews of the same text stay in the record. The claim ledger of the same text stands."
+ ]
 }
