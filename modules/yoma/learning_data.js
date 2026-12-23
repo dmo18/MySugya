@@ -87464,7 +87464,7 @@ const DAF_CONTENT = {
   "33b": {
     canonicalRef: "Yoma 33b",
     daf: "33b",
-    summary: "Rava's statement (continued from 33a) ends: when he enters the Sanctuary he meets the altar first. A baraita supports this: the table is in the north and the menorah in the south, each two and a half cubits from the wall, and the altar is centered between and drawn slightly outward. It is not set in line with them because 'the menorah opposite the table' requires that they see each other. Rava concludes from Reish Lakish (Rashi: one does not pass over the mitzvot) that passing over the arm phylactery for the head one is forbidden. The amud then takes up an order of services: five lamps before the blood of the daily offering, and the blood before two lamps. Abaye derives both from the doubled 'in the morning' written of the two logs of wood, casting one to each. Rav Pappa proposes casting them otherwise, so that the blood comes before the five lamps; the reply asks what would then separate the two tendings, a difficulty for R. Yochanan, though not for Reish Lakish. Ravina asks Rav Ashi whether the phrase is really superfluous, and Rav Ashi answers. The Gemara asks why five lamps come first, and why not six. Two lamps come before the incense by the order of the verse, and the incense before the limbs by a baraita that puts what has 'in the morning' twice before what has it once. For the limbs before the meal-offering a baraita is quoted that asks from where we know that nothing precedes the daily morning offering; the amud ends there, and the baraita continues on the next amud.",
+    summary: "Rava's statement (continued from 33a) ends: when he enters the Sanctuary he meets the altar first. A baraita supports this: the table is in the north and the menorah in the south, each two and a half cubits from the wall, and the altar is centered between and drawn slightly outward. It is not set in line with them because 'the menorah opposite the table' requires that they see each other. Rava concludes from Reish Lakish (Rashi: one does not pass over the mitzvot) that passing over the arm tefillin for the head one is forbidden. The amud then takes up an order of services: five lamps before the blood of the daily offering, and the blood before two lamps. Abaye derives both from the doubled 'in the morning' written of the two logs of wood, casting one to each. Rav Pappa proposes casting them otherwise, so that the blood comes before the five lamps; the reply asks what would then separate the two tendings, a difficulty for R. Yochanan, though not for Reish Lakish. Ravina asks Rav Ashi whether the phrase is really superfluous, and Rav Ashi answers. The Gemara asks why five lamps come first, and why not six. Two lamps come before the incense by the order of the verse, and the incense before the limbs by a baraita that puts what has 'in the morning' twice before what has it once. For the limbs before the meal-offering a baraita is quoted that asks from where we know that nothing precedes the daily morning offering; the amud ends there, and the baraita continues on the next amud.",
     sugyot: [
       {
         id: "yoma-033b-s01",
@@ -87478,20 +87478,20 @@ const DAF_CONTENT = {
           endVilnaLine: 9
         },
         display: {
-          whats: "When he enters the Sanctuary he meets the altar first (Rashi: before he reaches the menorah). A baraita gives the places: table in the north, menorah in the south, each two and a half cubits from the wall, and the altar centered between and drawn slightly outward (Rashi: toward the east, toward the entrance). Why not stand it in line with them? Because it is written 'and the menorah opposite the table', and we require that they see each other. Rava: conclude from Reish Lakish (Rashi: one does not pass over the mitzvot) that passing over the arm phylactery for the head one is forbidden. How does he do it? From the arm to the head.",
-          hint: "Which does he meet first when he enters the Sanctuary, and which does he meet first when he puts on phylacteries?",
-          title: "The altar is met first, and the arm phylactery before the head"
+          whats: "When he enters the Sanctuary he meets the altar first (Rashi: before he reaches the menorah). A baraita gives the places: table in the north, menorah in the south, each two and a half cubits from the wall, and the altar centered between and drawn slightly outward (Rashi: toward the east, toward the entrance). Why not stand it in line with them? Because it is written 'and the menorah opposite the table', and we require that they see each other. Rava: conclude from Reish Lakish (Rashi: one does not pass over the mitzvot) that passing over the arm tefillin for the head one is forbidden. How does he do it? From the arm to the head.",
+          hint: "Which does he meet first when he enters the Sanctuary, and which does he meet first when he puts on tefillin?",
+          title: "The altar is met first, and the arm tefillin before the head"
         },
         learning: {
-          learnerQuestion: "Why is the altar what he meets first in the Sanctuary, and what does Rava conclude from Reish Lakish about the order of phylacteries?",
+          learnerQuestion: "Why is the altar what he meets first in the Sanctuary, and what does Rava conclude from Reish Lakish about the order of tefillin?",
           coreTension: "The altar stands in the middle, between the table and the menorah, so one would expect it to stand in line with them. Yet the baraita says it is drawn slightly outward, and the Gemara asks why.",
-          coreMove: "The Gemara answers from 'and the menorah opposite the table': we require that the two see each other. So the altar is drawn outward (Rashi: toward the entrance) and is met first. Rava then concludes from Reish Lakish that one may not pass over the arm phylactery for the head one. Rashi: Reish Lakish says one does not pass over the mitzvot, and the arm is met first.",
-          resolution: "The question about the altar's place is answered from the verse, and Rava states how phylacteries are put on: from the arm to the head.",
+          coreMove: "The Gemara answers from 'and the menorah opposite the table': we require that the two see each other. So the altar is drawn outward (Rashi: toward the entrance) and is met first. Rava then concludes from Reish Lakish that one may not pass over the arm tefillin for the head one. Rashi: Reish Lakish says one does not pass over the mitzvot, and the arm is met first.",
+          resolution: "The question about the altar's place is answered from the verse, and Rava states how tefillin are put on: from the arm to the head.",
           takeaway: {
             type: "derivation_principle",
-            text: "Rava draws a ruling about phylacteries from Reish Lakish: the arm phylactery may not be passed over for the head one."
+            text: "Rava draws a ruling about tefillin from Reish Lakish: the arm tefillin may not be passed over for the head one."
           },
-          ahaMoment: "The altar and the arm phylactery are described in the same way: Rava (continued from 33a) says he meets the altar first, and Rashi says he meets the arm first.",
+          ahaMoment: "The altar and the arm tefillin are described in the same way: Rava (continued from 33a) says he meets the altar first, and Rashi says he meets the arm first.",
           learningBlocker: "Learners may think that the altar, being in the middle, stands in one line with the table and the menorah. The baraita says it is drawn slightly outward, and that is why it is met first.",
           memoryAnchor: "Enter and meet the altar first; put on the arm first, then the head."
         },
@@ -87585,7 +87585,7 @@ const DAF_CONTENT = {
             id: "yoma-033b-l07",
             type: "ruling",
             label: "Rava: do not pass over the arm for the head",
-            text: "Rava said: conclude from Reish Lakish that passing over the arm for the head phylactery is forbidden. How does he do it? From the arm to the head phylactery. Rashi: Reish Lakish says one does not pass over the mitzvot, and he meets the arm first; he puts on the arm one first and afterward the head one.",
+            text: "Rava said: conclude from Reish Lakish that passing over the arm for the head tefillin is forbidden. How does he do it? From the arm to the head tefillin. Rashi: Reish Lakish says one does not pass over the mitzvot, and he meets the arm first; he puts on the arm one first and afterward the head one.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -87617,7 +87617,7 @@ const DAF_CONTENT = {
           },
           {
             misconception: "Rava's conclusion on these lines is about the order of tending the lamps.",
-            correction: "Rava's conclusion is about phylacteries: one may not pass over the arm for the head."
+            correction: "Rava's conclusion is about tefillin: one may not pass over the arm for the head."
           }
         ],
         relatedSugyot: [
@@ -87637,15 +87637,15 @@ const DAF_CONTENT = {
             label: "Where the table, menorah and altar stand"
           },
           {
-            item: "Rava's order for phylacteries: first the arm, then the head",
+            item: "Rava's order for tefillin: first the arm, then the head",
             type: "sequence",
             label: "From the arm to the head"
           }
         ],
         quizSeeds: [
           {
-            question: "What does Rava conclude from Reish Lakish about phylacteries?",
-            answer: "That passing over the arm phylactery for the head one is forbidden; he goes from the arm to the head.",
+            question: "What does Rava conclude from Reish Lakish about tefillin?",
+            answer: "That passing over the arm tefillin for the head one is forbidden; he goes from the arm to the head.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -87676,7 +87676,7 @@ const DAF_CONTENT = {
             ]
           }
         ],
-        finalRuling: "Rava: passing over the arm phylactery for the head phylactery is forbidden; he goes from the arm to the head.",
+        finalRuling: "Rava: passing over the arm tefillin for the head tefillin is forbidden; he goes from the arm to the head.",
         difficulty: "intermediate",
         alternateAngles: [],
         topicTags: [
@@ -88255,7 +88255,7 @@ const DAF_CONTENT = {
       {
         he: "טוֹטֶפְתָּא",
         translit: "totafta",
-        en: "The head phylactery (so Rashi); set against 'the arm', the arm phylactery."
+        en: "The head tefillin (so Rashi); set against 'the arm', the arm tefillin."
       },
       {
         he: "הֲטָבַת נֵרוֹת",
