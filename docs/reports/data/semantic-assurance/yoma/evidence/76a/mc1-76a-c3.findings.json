@@ -1,0 +1,331 @@
+{
+ "reviewId": "mc1-76a-c3",
+ "daf": "76a",
+ "pageReading": "Lines 1-5: the 'man' of the verse is Joshua, for whom manna fell corresponding to all Israel, by matching 'man' to 'man'; Moses is rejected because his verse says 'and the man'. Lines 5-16: R. Shimon ben Yochai's students ask why manna did not fall once a year; the parable of the king and his one son, first yearly then daily; so too Israel directed their hearts to Heaven. Lines 16-17: two more reasons, eaten hot and the burden of the road. Lines 18-24: R. Elazar HaModa'i says the manna was sixty cubits high, R. Tarfon objects. Lines 24-31: the Flood was fifteen cubits above the mountains, after the deep rose level with them. Lines 31-37: goodness exceeds punishment; windows against doors, four and four are eight windows, so sixty cubits (Rashi: two windows gave fifteen). Lines 37-40: baraita of Isi ben Yehuda; Abaye on David's cup, 221 log. Lines 40-41: objection that Flood and manna differ, answered by 'opening' from 'opening'. Lines 41-43: five afflictions, Rav Chisda's five verses. Lines 43-45: but six were taught; drinking is within eating, Reish Lakish from tirosh. Lines 45-46: perhaps in anigron. Lines 46-47: Rav Acha bar Yaakov from sheikhar. Lines 47-48: anigron again, answered by 'intoxicates'; perhaps a pressed fig of Ke'ilah, baraita cut off. Line 49: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "is five hundred times greater than a punishing one,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     4
+    ],
+    "quote": "למדנו שלא היה עמהם ושם היה יורד לו מן"
+   },
+   "problem": "The English belongs to Rashi line 16. This line says that Joshua was not with the people and that manna fell for him there.",
+   "fix": "from which we learn he was not with them, and there manna fell for him equal to all of Israel. 'How"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "from which we learn he was not with them, and there manna fell for him equal to all of Israel",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16,
+     16
+    ],
+    "quote": "מרובה על הרעה חמש מאות"
+   },
+   "problem": "The English belongs to Rashi line 4. This line says the good measure exceeds the bad one five hundred times.",
+   "fix": "is five hundred times greater than a punishing one,"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "[brought about] by way of eating. 'Ke'ilit' - the name of a place.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10,
+     10
+    ],
+    "quote": "לראשי ההרים אלא על כרחך"
+   },
+   "problem": "The English belongs to Rashi line 46. This line finishes the question of how the ark rose to the mountaintops.",
+   "fix": "to the mountaintops? Rather, you must say 'above'"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "to the mountaintops? Rather, you must say 'above'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46,
+     46
+    ],
+    "quote": "דרך אכילה: קעילית. שם מקום"
+   },
+   "problem": "The English belongs to Rashi line 10. This line says drunkenness is not by way of eating, and that Ke'ilit is a place name.",
+   "fix": "[brought about] by way of eating. 'Ke'ilit' - the name of a place."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "נמצאו כולן מכוונים את לבם לאביהן שבשמים"
+   },
+   "problem": "Nothing on the page speaks of a practice accepted in later generations.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "אמשול לכם משל למה הדבר דומה"
+   },
+   "problem": "The topic is aggadic: a parable about the manna. No line states a halacha, so the ruling is invented.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learnerQuestion"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "the 'man' in the Mishnah is Joshua",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "כתיב הכא איש וכתיב התם קח לך את יהושע"
+   },
+   "problem": "The word 'man' stands in a verse ('it is written here'), not in a Mishnah. The summary itself says 'the man of a verse'.",
+   "fix": "How does the page know that the 'man' in the verse is Joshua, ..."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].visualizableElements[2].item",
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three doors",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "דלת ארבע הרי לב' דלתות ח' ארובות"
+   },
+   "problem": "Rashi counts two doors of four windows each, making eight. Three doors would be twelve.",
+   "fix": "two doors"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].argumentFlow[9].text",
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three windows",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23,
+     23
+    ],
+    "quote": "לא ירד מבול אלא דרך שתי ארובות"
+   },
+   "problem": "Rashi says the Flood came through two windows, fifteen cubits for every two. With three, eight windows would not give sixty cubits, and the page glossary and memory anchor say two.",
+   "fix": "two windows"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three cases are not alike",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "הא לא דמיא התם בארבעין יומין הכא חדא שעתא"
+   },
+   "problem": "The objection compares two cases only, the Flood and the manna.",
+   "fix": "the two cases are not alike"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "rest on three verses of 'opening'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     35
+    ],
+    "quote": "וארובות השמים נפתחו במדה טובה הוא אומר ויצו שחקים ממעל ודלתי שמים פתח"
+   },
+   "problem": "Two verses of opening are used, one for the Flood and one for the manna; the sentence itself lists only two.",
+   "fix": "rest on two verses of 'opening'"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "R. Elazar HaModa'i accepts this",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "וכי מיא שורי שורי קיימי ועוד תיבה היכי סגיא"
+   },
+   "problem": "He rejects the reading that the fifteen cubits were measured in each place, with two objections.",
+   "fix": "R. Elazar HaModa'i rejects this"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "as in a Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     48
+    ],
+    "quote": "דתניא אכל דבילה קעילית"
+   },
+   "problem": "The source is introduced by דתניא, a baraita. The next sentence of the same field and the last step call it a baraita.",
+   "fix": "as in a baraita"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     43
+    ],
+    "quote": "שתיה בכלל אכילה היא"
+   },
+   "problem": "The page says nothing about how doubts are treated; the passage is about counting drinking within eating.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F15",
+   "layer": "rashiLink",
+   "paths": [
+    "rashi[25].links",
+    "rashi[26].links",
+    "rashi[27].links",
+    "rashi[28].links",
+    "rashi[29].links"
+   ],
+   "severity": "S3",
+   "rule": "S2 test for Rashi placement, lowered",
+   "quote": "how many windows are there in the length of a door - four",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "כמה ארובות יש באורך דלת ארבע"
+   },
+   "problem": "These lines explain the count of windows and the sixty cubits, which stand in segment yoma-076a-l36, but they are linked only to l31. The comment does open on words of l31, so the placement is defensible.",
+   "fix": "Add yoma-076a-l36 to the links of Rashi 25 to 29, keeping l31.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 474,
+  "rashiLinesChecked": 47,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page",
+  "Verse references were checked from memory only, since no outside source was allowed"
+ ]
+}

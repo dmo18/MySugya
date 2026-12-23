@@ -3,10 +3,10 @@
  "standardVersion": "1.2",
  "module": "yoma",
  "daf": "76a",
- "candidateFingerprint": "f1cc5a8975e1760fb0db614a35a63a1f512a25ed88c79b90a2923d1346decad7",
+ "candidateFingerprint": "158e17d6f6552b5f6f2c79d1b20a3ba66f1331b79f7269fa6b33c4f674b601a1",
  "layerFingerprints": {
-  "writeup": "c931650bcab01afedcea07ec13fbaf2b782a829d2ab4b3ef714877ac6558851b",
-  "rashiEn": "f08d8efd291189ceb365ef048ca598bc24b5586ae60396a169e54dcf322be3ee",
+  "writeup": "1b05c09c51f90a2c8fb53891841200260e1c949c5cc3e84d56f0a21b82c5f45d",
+  "rashiEn": "13d4b8abda66f6e79eab8b1279e2c553ee6062ace57eec18e54dccd7c2c1b8bf",
   "rashiLink": "dd14915d04474e3b7984c241cc719bdd19a750c8cd85dc381e4ec87bee5c8149",
   "segmentEn": "280cd1421610a9fe6699e198d84645c873cba4cc2ebc76d0ff0c16c9623fbba9",
   "layout": "c237e96f2a002e0aabe114445c678675df6c575cfb4fed4a5ee4110b6e19beb8",
@@ -62,7 +62,7 @@
   {
    "reviewId": "mc1-76a-c1",
    "contextId": "aaa6cd0b5b9724e5a",
-   "role": "confirmation",
+   "role": "discovery",
    "candidateFingerprint": "f1cc5a8975e1760fb0db614a35a63a1f512a25ed88c79b90a2923d1346decad7",
    "reviewerModel": "opus",
    "agentId": "aaa6cd0b5b9724e5a",
@@ -84,7 +84,7 @@
   {
    "reviewId": "mc1-76a-c2",
    "contextId": "afb40592e78dd1236",
-   "role": "confirmation",
+   "role": "discovery",
    "candidateFingerprint": "f1cc5a8975e1760fb0db614a35a63a1f512a25ed88c79b90a2923d1346decad7",
    "reviewerModel": "sonnet",
    "agentId": "afb40592e78dd1236",
@@ -124,18 +124,88 @@
     "handback": "f08719e5738498cc114baad188d356e87c87c6657de1a7766453f1c2f83bc506"
    },
    "ledgerEntries": 221,
-   "ledgerClaims": 431,
+   "ledgerClaims": 431
+  },
+  {
+   "reviewId": "mc1-76a-c3",
+   "contextId": "ad8f43b3af08ee0da",
+   "role": "confirmation",
+   "candidateFingerprint": "158e17d6f6552b5f6f2c79d1b20a3ba66f1331b79f7269fa6b33c4f674b601a1",
+   "reviewerModel": "opus",
+   "agentId": "ad8f43b3af08ee0da",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "9ec3cb585863608d379be2354bea517d3a931b74ccfca8e17f144e14460902a5",
+    "handback": "b678399fe395654acd11b42eebe0057b9165d1d56655598532f2516b9c59c890",
+    "key": "54c82bdeb5cdb43eb5f410a0c0192a419825d81123cb8a1c4512701bc057bd02"
+   }
+  },
+  {
+   "reviewId": "mc1-76a-c4",
+   "contextId": "ab9bc169f92296b7f",
+   "role": "confirmation",
+   "candidateFingerprint": "158e17d6f6552b5f6f2c79d1b20a3ba66f1331b79f7269fa6b33c4f674b601a1",
+   "reviewerModel": "sonnet",
+   "agentId": "ab9bc169f92296b7f",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "c7abe5457a299f81cc40419243ce89b7ea9a35343ccd2beead803c7da8b8a100",
+    "handback": "892699b39a24bc12a238d275fd8a1c3b210804a0f5d2e312182e85dae3cc31e0",
+    "key": "5163e992002dd211b213335dce20a59007121e81394dc4be6cb9dcf8950d38da"
+   }
+  },
+  {
+   "reviewId": "mc1-76a-l2",
+   "contextId": "a572758ab2ebd1aa4",
+   "role": "ledger",
+   "candidateFingerprint": "158e17d6f6552b5f6f2c79d1b20a3ba66f1331b79f7269fa6b33c4f674b601a1",
+   "reviewerModel": "opus",
+   "agentId": "a572758ab2ebd1aa4",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "4450ef0a5f2aee7ad49e57e95e277d75be33fa1c5a0964ba8c76537e4a891e6f",
+    "handback": "01e30f502755263cca9248268762c63f4a33cedebb666014c0d6d465b1ea44ea"
+   },
+   "ledgerEntries": 221,
+   "ledgerClaims": 456,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "d65145a1fcdab5b09f3d814eab8e946f1653ef5386b063e4955c76a1c7e83829",
- "independentRulingsSha256": "8e8fd3e76dcfd3edae37152551a91e359eab6d6bf353810ebef0a8d2fe2ff6b7",
+ "adjudicationSha256": "fb77e4a0059cfc927cb1794175cec1a5f9adcb0f0e4ba0fb30e3d2975a8e989b",
+ "independentRulingsSha256": "e08c8436291ff1781945d5ad5c32427950fba30d45a876c8a9f21c1891c35db8",
  "openFindings": {
   "S1": 0,
   "S2": 0,
   "S3": 2
  },
- "ownerLayerFlags": [],
+ "ownerLayerFlags": [
+  "mc1-76a-c4 F16 S3 segments[yoma-076a-l47].en: The Hebrew joins the acts with 'and' (ate the fig and drank honey and milk); the English says 'or'.",
+  "mc1-76a-l2 (claim auditor's note) segments[yoma-076a-l45].en: the English adds wine to Rabba bar Shmuel's definition of anigron, where the Hebrew has only מיא דסילקא."
+ ],
  "limitations": [
   "The Hebrew letters were not compared with a photographed Vilna page.",
   "The shown Sefaria English (owner layer) and the Hebrew layout were read by the reviewers but are flagged for the owner, not certified.",
@@ -147,10 +217,7 @@
   "The write-up of the page as found was largely wrong or about other pages. It was rewritten from the Hebrew by one author and cross-checked by a second author against the Hebrew and the discovery findings before the first repaired version was measured.",
   "The hand-back texts of the two discovery reviews were lost before they were filed; their findings, seed keys and agent ids are kept (provenance not-recorded).",
   "The Rashi helper English and placement of 71a to 80b were corrected in a batch pull request (docs/reports/rashi-step6-batch-measured-71a-80b-report.md); every review of a repaired version read that English.",
-  "The shown Sefaria English of 71a to 80b was checked against outside sources on 2026-12-22 (docs/reports/sefaria-english-outside-check-71a-80b-2026-12-22.md)."
- ],
- "withdrawn": {
-  "date": "2026-12-23",
-  "reason": "The owner asked for common terms in our own text in every tractate (2026-12-22; all 28 Yoma pages chosen 2026-12-23). This page's wording changes, so the record is withdrawn until the page is measured again on the changed text."
- }
+  "The shown Sefaria English of 71a to 80b was checked against outside sources on 2026-12-22 (docs/reports/sefaria-english-outside-check-71a-80b-2026-12-22.md).",
+  "2026-12-23, third version: the owner asked for common terms in our own text in every tractate (decision 2026-12-22, card answered 2026-12-23: all 28 Yoma pages). On this page 'sabbath' in the verse 'a sabbath of complete rest' became 'Shabbat', in the write-up and in Rashi helper English line 38, which lands first in its own pull request; that Rashi comment has no negative. The minor point logged on the second version (the hint asked 'which verse shows' although the proofs are still open on this amud) was reworded in the same pass. The claim audit of this version found no defect. One new minor point on Rashi placement (lines 25 to 29) is logged and left. Lead rulings of this version were written on fable; leadModel is kept as first recorded."
+ ]
 }

@@ -1,0 +1,326 @@
+{
+ "reviewId": "mc1-76a-c4",
+ "daf": "76a",
+ "pageReading": "Lines 1-5: 'this is Joshua', manna fell for him against all Israel; 'ish' from 'ish' (Num 27:18), not from 'veha'ish' said of Moses. 5-17: students ask R. Shimon ben Yochai why manna did not fall yearly; parable of the king and son; fathers worried about tomorrow and turned their hearts to Heaven; two more reasons (eaten hot; burden of the road). 18-23: R. Tarfon, R. Yishmael and elders sit over the manna passage; R. Elazar HaModa'i says it was sixty cubits high; R. Tarfon objects. 24-31: he expounds Gen 7:20: not fifteen from each place; the deep raised water level with the mountains, then fifteen above. 31-37: good measure exceeds punishment; windows at the Flood, doors for manna; four and four windows, sixty cubits. 37-39: Isi ben Yehuda baraita, manna seen by kings of east and west. 39-40: Abaye, David's cup holds 221 log. 40-41: objection (forty days vs one hour, all vs Israel); he learned 'opening' from 'opening'. 41-43: what do the five afflictions correspond to; Rav Chisda, five in the Torah. 43-45: but six; drinking is in eating, Reish Lakish from tirosh. 45-47: perhaps anigron; Rav Acha bar Yaakov from sheikhar. 47-48: perhaps anigron; sheikhar intoxicates; perhaps Ke'ilah fig, baraita cut off (49 catchword).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker or name",
+   "quote": "Abaye and elders",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "ורבי ישמעאל וזקנים"
+   },
+   "problem": "The sages sitting over the passage of the manna are R. Tarfon, R. Yishmael and elders, not Abaye.",
+   "fix": "R. Tarfon, R. Yishmael and elders"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Yishmael learns that David's cup",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "אמר אביי"
+   },
+   "problem": "The derivation about David's cup is Abaye's, not R. Yishmael's.",
+   "fix": "Abaye learns that David's cup"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].label",
+    "sugyot[1].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Yishmael",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "אמר אביי"
+   },
+   "problem": "The label and text give Abaye's statement to R. Yishmael.",
+   "fix": "Abaye"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].glossary[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Yishmael counts its letters as 221",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "אמר אביי"
+   },
+   "problem": "It is Abaye who reads revayah as 221.",
+   "fix": "Abaye counts its letters as 221"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "R. Elazar HaModa'i accepts this",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "וכי מיא שורי"
+   },
+   "problem": "He rejects the reading that the fifteen cubits were measured from the ground in each place; he argues against it from water not standing in rows.",
+   "fix": "R. Elazar HaModa'i rejects this"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learnerQuestion"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "the 'man' in the Mishnah is Joshua",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "הכא איש וכתיב"
+   },
+   "problem": "The 'man' is a word of a verse that the Gemara identifies; no Mishnah on this page says it.",
+   "fix": "the 'man' of the verse is Joshua"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The page adds three more",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "דבר אחר מפני משאוי"
+   },
+   "problem": "Only two further reasons follow the parable, each opened with 'another explanation'.",
+   "fix": "The page adds two more"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[2].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "What three further reasons",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "דבר אחר מפני משאוי"
+   },
+   "problem": "There are two further reasons, and the answer itself gives only two.",
+   "fix": "What two further reasons"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48
+    ],
+    "quote": "ודילמא דבילה קעילית"
+   },
+   "problem": "Nothing on the page or in its Rashi mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48
+    ],
+    "quote": "ודילמא דבילה קעילית"
+   },
+   "problem": "The lines state no ruling and the proof is still under challenge when the amud ends; the bottom line was derived by the write-up.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].glossary[0].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "from the Mishnah on eating the tithe",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44
+    ],
+    "quote": "ואכלת לפני ה' אלהיך"
+   },
+   "problem": "Reish Lakish's proof is from a verse of the Torah (Deuteronomy 14), not from a Mishnah.",
+   "fix": "from the verse on eating the tithe"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "of complete rest,' etc. - in all of them it is written",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "חמש עשרה אמה מלמעלה"
+   },
+   "problem": "The line says 'From where do you have this: Fifteen cubits above'; the English belongs to another line.",
+   "fix": "from where do you derive it? 'Fifteen cubits above'"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "from where do you derive it? 'Fifteen cubits above'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39
+    ],
+    "quote": "בכולהו כתיב תענו"
+   },
+   "problem": "The line says 'of complete rest, etc.; in all of them it is written you shall afflict'; the English belongs to another line.",
+   "fix": "of complete rest,' etc. - in all of them it is written 'you shall afflict'"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "and all the more so it is less than it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "שאינה ממועטת הימנה"
+   },
+   "problem": "Rashi says it is certainly not less than it; the English drops the 'not'.",
+   "fix": "and all the more so it is not less than it."
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S3",
+   "rule": "P14 catchword is not a comment",
+   "quote": "it is a comment of its own",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47
+    ],
+    "quote": "חייב"
+   },
+   "problem": "The Rashi catchword is not a comment; it is only the first word of the next amud's Rashi.",
+   "fix": "Delete 'it is a comment of its own'.",
+   "doubt": true
+  },
+  {
+   "id": "F16",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-076a-l47].en"
+   ],
+   "severity": "S3",
+   "rule": "segmentEn added or changed word",
+   "quote": "or drank honey or milk",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-076a-l47",
+    "quote": "וְשָׁתָה דְּבַשׁ וְחָלָב"
+   },
+   "problem": "The Hebrew joins the acts with 'and' (ate the fig and drank honey and milk); the English says 'or'.",
+   "fix": "and drank honey and milk",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 47,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Verse references checked from memory of the verses, not against an outside text."
+ ]
+}
