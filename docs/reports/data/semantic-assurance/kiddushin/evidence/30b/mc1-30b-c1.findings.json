@@ -1,0 +1,326 @@
+{
+ "reviewId": "mc1-30b-c1",
+ "daf": "30b",
+ "pageReading": "Lines 1-7: the baraita begun on 30a goes on with its verses: say to wisdom you are my sister; bind them on your fingers; like arrows in a mighty man's hand; a mighty man's sharp arrows; your arrows are sharp; happy is the man who filled his quiver. Lines 8-13: Gemara asks what enemies in the gate are; Rabbi Chiya bar Abba: even father and son, teacher and student, become enemies in study and do not leave until they love each other, from et vahev besufa read besofah. Lines 13-25: baraita, vesamtem is sam tam; parable of the father who struck his son and the bandage; God created the inclination and the Torah as its spice; proofs from Genesis 4:7 for one who engages in Torah, one who does not, and one who wishes to rule. Lines 25-26: baraita, even its Creator called it evil. Lines 26-27: Rav Yitzchak, it renews itself daily. Lines 27-30: Rabbi Shimon ben Levi, it grows stronger daily and seeks to kill him, and God helps. Lines 30-33: school of Rabbi Yishmael, pull it to the study hall; stone dissolves, iron shatters, with verses. Lines 33-36: source for marrying off a son, the question about a daughter, and the answer about dowry and clothing. Lines 36-39: Chizkiyah derives teaching a trade from see life with the wife, whether wife is literal or the Torah. Lines 39-40: some say also swimming, it is his life. Lines 40-41: Rabbi Yehuda, no trade is as if teaching robbery; the difference is one who taught him business. Lines 41-43: the Mishnah's mitzvot of the father on the son cannot be the father's duties, since a baraita excludes the mother from circumcising and redeeming. Lines 43-46: Rav Yehuda, it means what the son does for the father; baraita, man and you shall fear in the plural include a woman, but she is under others' authority; Rav Idi bar Avin in the name of Rav, if divorced they are equal. Lines 46-50: baraita comparing honor, fear and blessing (cursing) of parents to those of God, not striking, and so it is right since the three are partners. Lines 50-52: baraita, three partners, and God counts honor of parents as honor of Him. Lines 52-53: Rabbi, a son honors his mother more than his father because, cut off; line 53 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P15",
+   "quote": "Rabbi Chiya bar Abba",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "ואומר חצי גבור שנונים"
+   },
+   "problem": "The two arrow verses belong to the chain of verses that the baraita continued from 30a brings. Rabbi Chiya bar Abba first speaks on line 8, to explain \"enemies in the gate\".",
+   "fix": "Baraita (continued from 30a)"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the same three with love between them",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "האב ובנו הרב ותלמידו"
+   },
+   "problem": "The scene shows a father and son, two people. \"The same three\" is a wrong number.",
+   "fix": "and then the same two with love between them"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Shimon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "אמר רב יצחק יצרו של אדם"
+   },
+   "problem": "The saying that the inclination renews itself every day is by Rav Yitzchak, not Rabbi Shimon. The step's own source note names Rav Yitzchak.",
+   "fix": "Rav Yitzchak"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].argumentFlow[8].speaker",
+    "sugyot[1].argumentFlow[9].speaker",
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Yitzchak ben Levi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "ואמר ר\"ש בן לוי יצרו"
+   },
+   "problem": "The saying that the inclination grows stronger, seeks to kill him, and is overcome only with God's help is by Rabbi Shimon ben Levi. No Rav Yitzchak ben Levi is on the page.",
+   "fix": "Rabbi Shimon ben Levi"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "just as he is exempt to teach him Torah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "כשם שחייב ללמדו תורה"
+   },
+   "problem": "The Hebrew says he is obligated to teach him Torah. \"Exempt\" reverses it and destroys the comparison.",
+   "fix": "just as he is obligated to teach him Torah"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46
+    ],
+    "quote": "אמר רב נתגרשה שניהם שוים"
+   },
+   "problem": "Nothing on the page mentions the Rambam or a later ruling. The unit ends with Rav's statement that the two are equal.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "the Mishnahs it brings are about one who curses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "נאמר מקלל אביו ואמו מות יומת"
+   },
+   "problem": "The baraita brings verses (\"it says\"), not Mishnahs.",
+   "fix": "but the verses it brings are about one who curses"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47
+    ],
+    "quote": "השוה הכתוב כבוד אב ואם לכבוד המקום"
+   },
+   "problem": "No line of the topic states a halachic ruling. This is a comparison of verses and an aggadic teaching, so the bottom line must be empty.",
+   "fix": "Empty string."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "who comes with the reason [of robbery], it must be a trade, for many",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "הרע באדם להחטיאו"
+   },
+   "problem": "The English does not belong to this line. The Hebrew speaks of the evil inclination's dealings with a person to make him sin; the English is that of line 31.",
+   "fix": "inclination, are with a person, to make him sin. \"And if you"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "inclination, are with a person, to make him sin.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "דאתי לטעמא אומנות דוקא"
+   },
+   "problem": "The English does not belong to this line. The Hebrew explains why Rabbi Yehuda requires specifically a trade; the English is that of line 14.",
+   "fix": "who comes with the reason [of robbery], it must be a trade, for many"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "in a baraita in tractate Niddah: the man gives the seed of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "כל היום. קרא יתירא הוא ללמדנו"
+   },
+   "problem": "The English does not belong to this line. The Hebrew says that \"all the day\" is an extra phrase that teaches something; the English is that of line 45.",
+   "fix": "\"All the day\" - this is an extra phrase in the verse, to teach us"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "this is an extra phrase in the verse, to teach us",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "בברייתא במסכת נדה איש מזריע"
+   },
+   "problem": "The English does not belong to this line. The Hebrew cites the baraita in Niddah about the man's seed; the English is that of line 16.",
+   "fix": "in a baraita in tractate Niddah: the man gives the seed of"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "That a father is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "דמיחייב אבא"
+   },
+   "problem": "The Hebrew means that the father is obligated. \"Exempt\" is the opposite.",
+   "fix": "\"That a father is obligated"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.hint"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "Why would the Torah use the same words",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47
+    ],
+    "quote": "כבד את ה' מהונך"
+   },
+   "problem": "The verse about honoring God that the baraita quotes is from Proverbs (3:9), so \"the Torah\" is loose; the page says \"the verse\".",
+   "fix": "Why would Scripture use the same words for honoring parents as for honoring God?",
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-030b-l46].en"
+   ],
+   "severity": "S2",
+   "rule": "wrong verse number",
+   "quote": "Honor your father and your mother” (Exodus 20:11)",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-030b-l46",
+    "quote": "כַּבֵּד אֶת אָבִיךָ וְאֶת אִמֶּךָ"
+   },
+   "problem": "In the usual numbering \"Honor your father and your mother\" is Exodus 20:12; 20:11 is the verse about the six days of creation and Shabbat. Some editions number the Ten Commandments differently.",
+   "fix": "(Exodus 20:12)",
+   "doubt": true
+  },
+  {
+   "id": "F16",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-030b-l13].en"
+   ],
+   "severity": "S3",
+   "rule": "gloss against Rashi",
+   "quote": "will become gangrenous",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-030b-l13",
+    "quote": "הֲרֵי הִיא מַעֲלָה נוֹמֵי"
+   },
+   "problem": "Rashi on the page (entries 10 and 11) explains nomei as growths or sores, not gangrene. Our own text follows Rashi with \"sores\".",
+   "fix": "the wound will bring up sores",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 843,
+  "rashiLinesChecked": 49,
+  "segmentsChecked": 23
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page: no scan in the packet.",
+  "The Rashi citation of tractate Niddah and all verse citations were judged from general knowledge of the Bible, not from a source in the packet.",
+  "The content of topics on 30a and 31a named in relatedSugyot, beyond the context lines."
+ ]
+}

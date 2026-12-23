@@ -1,0 +1,257 @@
+{
+ "reviewId": "mc1-2b-d1",
+ "daf": "2b",
+ "pageReading": "Lines 1: end of the 2a answer: or from 'fields they shall acquire with money', so it taught 'the woman is acquired'. 2-4: let it say 'the man acquires' there; first the Torah's language, then the Sages', meaning he forbids her to all like hekdesh. 4-7: let it say 'the man acquires' here; the seifa 'and she acquires herself' is about her, so the reisha is too. 7-9: let it say 'the man acquires and gives over'; no, the husband's death is from Heaven. 9-11: alternatively, 'acquires' would imply even against her will; 'is acquired' teaches only with her consent. 11-14: why feminine 'three'? Because of derekh, feminine in Exodus 18:20. 14-18: but the zav teaching has masculine 'seven'; derekh is masculine in Deuteronomy 28:7. 18-20: then the two verses conflict and the two teachings conflict. 20-25: verses: Torah is feminine, war is a man's way. 25-28: teachings: here a woman, there a man, who is examined, while a woman is impure even through something beyond her control. 28-30: why 'ways' and not 'things'? Intercourse is called derekh (Proverbs 30). 30-32: money and document? Because of intercourse; two because of one? They too are for its sake. 32-36: alternatively it is Rabbi Shimon, baraita: a man's way is to seek a woman, parable of the lost item. 36-38: zav, 'ways' not 'things': the way of excess food and drink is to bring on ziva. 38-39: etrog like a tree in three ways: because of the seifa 'like a vegetable in one way'; the seifa too could say 'thing'. 40: catchword; the question is open at the end of the amud.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "and he is impure, for the Torah said (Leviticus 15),",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6,
+     6
+    ],
+    "quote": "הוא וטהור דרחמנא אמר"
+   },
+   "problem": "Rashi says that a man whose discharge came from something beyond his control is pure. The English says impure, the opposite, and contradicts the next Rashi line and the write-up's own step.",
+   "fix": "and he is pure, for the Torah said (Leviticus 15),"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "in one way\" - that its tithing is [set] at the time of its picking,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8,
+     8
+    ],
+    "quote": "והאשה באונס נמי מטמאה כדאמר"
+   },
+   "problem": "This line says that a woman becomes impure even through something beyond her control. The English shown is about tithing an etrog and belongs to Rashi line 23.",
+   "fix": "And a woman becomes impure even through something beyond her control, as it says"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "And a woman becomes impure even through something beyond her control, as it says",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23,
+     23
+    ],
+    "quote": "בדרך אחד. שבשעת לקיטתו עישורו"
+   },
+   "problem": "This line explains \"in one way\": the etrog is tithed by the time of its picking. The English shown is about a woman's impurity and belongs to Rashi line 8.",
+   "fix": "in one way\" - that its tithing is [set] at the time of its picking,"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "the Sabbatical year, with its fruit one goes by the forming of the fruit,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12,
+     12
+    ],
+    "quote": "משום דרכים קאמרת: ליתני דברים"
+   },
+   "problem": "This line says \"because of 'ways', you say. Let it teach 'things'\". The English shown is about the Sabbatical year and belongs to Rashi line 21.",
+   "fix": "because of \"ways\", you say. \"Let it teach 'things'"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "because of \"ways\", you say. \"Let it teach 'things'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21,
+     21
+    ],
+    "quote": "שביעית הולכין בפירותיו אחר החנטה"
+   },
+   "problem": "This line says that for the Sabbatical year the etrog's fruit goes by its forming. The English shown is about the word \"ways\" and belongs to Rashi line 12.",
+   "fix": "the Sabbatical year, with its fruit one goes by the forming of the fruit,"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Mishnah called a baraita)",
+   "quote": "What would we have thought if the baraita had said",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "אי תנא קונה ה\"א אפילו בע\"כ תנא האשה נקנית"
+   },
+   "problem": "The wording \"the woman is acquired\" is the Mishnah's, as every other field of the topic says. No baraita is discussed in this topic.",
+   "fix": "What would we have thought if the Mishnah had said \"the man acquires\" instead of \"the woman is acquired\"?"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page, added general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "דמדעתה אין שלא מדעתה לא"
+   },
+   "problem": "The lines teach only that her consent is needed. Nothing on the page speaks of doubt or of a general rule of stringency.",
+   "fix": "Delete the second sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Now the three verses seem to contradict each other, and so do the three teachings ... the three teachings differ in the same manner ... The Gemara asks three separate questions at once",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "הכי קשו קראי אהדדי וקשיא נמי מתני' אהדדי"
+   },
+   "problem": "There are two verses (Exodus on the way they shall walk, Deuteronomy on seven ways), two teachings (the Mishnah about a woman, the teaching about a zav) and two questions. The text itself then lists only two of each.",
+   "fix": "Change \"three\" to \"two\" in each place: the two verses, the two teachings, two separate questions."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Shimon, in a baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "משום דקבעי למיתני ביאה וביאה איקרי דרך"
+   },
+   "problem": "The answer that intercourse is called a \"way\" is the Gemara's own. Rabbi Shimon enters only on line 32, in the alternative explanation.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: The Mishnah's word \"ways\" is explained either",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "הנך נמי צורך ביאה נינהו ואב\"א הא מני ר\"ש היא"
+   },
+   "problem": "The topic only explains the Mishnah's wording, with two alternative explanations. It states no ruling, and no line says that the halacha follows anything here.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].prerequisiteKnowledge"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "A zav is a man with a certain discharge that can make him pure.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5,
+     7
+    ],
+    "quote": "ואנוס הוא וטהור דרחמנא אמר (ויקרא טו) מבשרו מאיליו ולא מחמת אונס"
+   },
+   "problem": "The discharge can make him impure. Rashi says he is pure only when it came from something beyond his control. The glossary on the same screen correctly says \"impure\".",
+   "fix": "A zav is a man with a certain discharge that can make him impure."
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-002b-l32].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer or speaker, P10",
+   "quote": "The Gemara cites a parable of a man who lost an item.",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-002b-l32",
+    "quote": "משל לאדם שאבדה לו אבידה"
+   },
+   "problem": "The added words credit the parable to the Gemara. In the Hebrew it runs on inside the baraita of Rabbi Shimon with no new speaker, and the write-up gives it to Rabbi Shimon.",
+   "fix": "Rabbi Shimon gives a parable of a man who lost an item.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 564,
+  "rashiLinesChecked": 34,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page.",
+  "Process note: a flattened copy of this packet write-up was briefly kept at /tmp/w.txt, outside the folder, and then deleted. writeupFieldsChecked counts every authored value, ids and source-link parts included.",
+  "Verse and Mishnah citations were checked from memory only, since no outside source may be opened."
+ ]
+}

@@ -1,0 +1,330 @@
+{
+ "reviewId": "mc1-42b-c5",
+ "daf": "42b",
+ "pageReading": "Lines 1-2: end of the answer from 42a: one ruling where they erred, the other where they did not; with no error the protest is about locations. Lines 2-5: Rav Nachman: brothers who divide are like purchasers (under a sixth stands, over a sixth void, a sixth acquires and returns). Lines 5-20: Rava limits each: no agent appointed; no agreement on a court's appraisal (mishna, Rabban Shimon ben Gamliel); movables only, and land only when divided by value, not by measure, as Rabba said. Lines 20-26: mishna on sending a fire; no agent for transgression. Lines 26-32: baraita on misuse; misuse is learned from teruma. Lines 32-36: misuse and misappropriation are two verses as one and do not teach. Lines 36-44: baraita, Beit Shammai and Beit Hillel on the deposit verses. Lines 44-46: fits Beit Hillel; for Beit Shammai an objection opens and is cut off at the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabba rules that brothers who divide property are like purchasers",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "אמר רב נחמן האחין שחלקו"
+   },
+   "problem": "The ruling on brothers who divide is Rav Nachman's, not Rabba's. The page summary also names Rav Nachman.",
+   "fix": "Rav Nachman rules that brothers who divide property are like purchasers"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabba",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "אמר רב נחמן האחין שחלקו"
+   },
+   "problem": "The three rules (less than, more than, exactly a sixth) are Rav Nachman's and are credited here to Rabba.",
+   "fix": "Rav Nachman"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[6].speaker",
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Nachman",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "כדרבה דאמר רבה כל דבר שבמדה"
+   },
+   "problem": "The rule that anything set by measure, weight or number goes back even for a small error is Rabba's, not Rav Nachman's. The step's own source note says Rabba's rule.",
+   "fix": "Rabba"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name, P8",
+   "quote": "Rav Nachmann Shimon ben Gamliel",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-042b-l09",
+    "quote": "רַבָּן שִׁמְעוֹן בֶּן גַּמְלִיאֵל"
+   },
+   "problem": "The tanna is Rabban Shimon ben Gamliel. Rav Nachman is a different sage, and the garbled name merges the two. Rashi here says Rava does not follow Rav Nachman in this.",
+   "fix": "Rabban Shimon ben Gamliel (both times)"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabba",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "אמר רבא הא דאמרן פחות משתות"
+   },
+   "problem": "The first limit (only where no agent was appointed) is said by Rava, not Rabba.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "יכולים למחות ברוחות"
+   },
+   "problem": "Nothing on the page or in Rashi mentions the Rambam or later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "יכולים למחות ברוחות"
+   },
+   "problem": "The lines only explain what the protest is about. They state no halacha, so the write-up presents its own takeaway as a ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "is obligated in human law and liable in the law of Heaven",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "פטור מדיני אדם וחייב בדיני שמים"
+   },
+   "problem": "The mishna exempts the sender in human law. The English says the reverse, against the topic's own step 1 and misconception.",
+   "fix": "is exempt in human law and liable in the law of Heaven"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "baraita, cited by the Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "והא דתנן השולח את הבעירה"
+   },
+   "problem": "The opener is דתנן, which introduces a mishna. The topic's own summary also calls it a mishna.",
+   "fix": "Mishna, cited by the Gemara"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[8].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Beit Hillel's use of the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "ת\"ל על כל דבר פשע"
+   },
+   "problem": "The step is about how the verse \"for every matter of trespass\" is used. No mishna is discussed here.",
+   "fix": "Beit Hillel's use of the verse"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 wrong translation",
+   "quote": "of one who eats it in error, \"and they shall not bear for it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "הנקנה מיד ליד: בעילויא. שלא"
+   },
+   "problem": "The English belongs to Rashi 43, on teruma. This line ends the comment on movable property and opens the one on dividing by value.",
+   "fix": "that is acquired from hand to hand. \"By value\" - that they did not"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 wrong translation",
+   "quote": "that is acquired from hand to hand. \"By value\" - that they did not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43
+    ],
+    "quote": "באוכלה בשוגג ולא ישאו עליו"
+   },
+   "problem": "The English belongs to Rashi 19. This line quotes the verse about one who eats teruma in error.",
+   "fix": "of one who eats it in error, \"and they shall not bear for it"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 wrong translation",
+   "quote": "for a matter of transgression, so that the one who sent him would be liable; rather,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "ברעה כפי דמים וזה ביפה כפי דמים"
+   },
+   "problem": "The English belongs to Rashi 30. This line says that one took of the poor land by its value and the other of the good by its value.",
+   "fix": "of the poor by its money's worth and that one of the good by its money's worth."
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 wrong translation",
+   "quote": "of the poor by its money's worth and that one of the good by its money's worth.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "לדבר עבירה שיתחייב שולחו אלא"
+   },
+   "problem": "The English belongs to Rashi 22. This line says he is not an agent for transgression so as to make the sender liable.",
+   "fix": "for a matter of transgression, so that the one who sent him would be liable; rather,"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 opposite of the Hebrew",
+   "quote": "to be exempt for all accidents that happen to it,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52
+    ],
+    "quote": "להתחייב בכל אונסין שיעלו בו"
+   },
+   "problem": "Rashi says the deposit is in his domain so that he becomes liable for all accidents. The English says exempt.",
+   "fix": "to be liable for all accidents that happen to it,"
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S3",
+   "rule": "P13",
+   "quote": "for Beit Shammai the question is raised again as the amud ends",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     46
+    ],
+    "quote": "דמוקמי ליה להאי קרא במחשבה כמעשה נילף"
+   },
+   "problem": "The page shows that an objection opens for Beit Shammai and stops at the catchword. Which question it is, is completed only on the next amud.",
+   "fix": "for Beit Shammai an objection begins as the amud ends",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 384,
+  "rashiLinesChecked": 57,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Topic ids on 42a and 43a named in relatedSugyot and requiresUnderstanding: those topics are not in the packet."
+ ]
+}

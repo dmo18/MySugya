@@ -158,6 +158,7 @@ Missing records are `UNCERTIFIED`. A changed source, boundary, line map, Sefaria
 - A logged S3 on a measured page is not fixed alone, because any edit needs the full measurement again. Fix logged S3s when the page is opened for another reason, all in one pass.
 - A review counts for the final page only if its seed key's `cleanPacketDigest` equals the packet the live page builds now, and a final confirmation review's findings file must pass the findings rules (Hebrew quotes for S1/S2). A planted error counts as caught only by a finding rated S1 or S2: S3 findings never block, so they cannot pass the planted-error test. A record may be `withdrawn` (date and reason): it is kept as history, reads as WITHDRAWN, and its page is not checked until it is measured again. On 2026-12-11 the records for 2b, 6b and 8b were withdrawn because their final reviews could not be bound to the committed page.
 - Standard 1.2 (2026-12-17, after an outside audit and the 11a to 15b real-error benchmark): each review names its harness `agentId` and `reviewerModel` and keeps its verbatim hand-back; the two clean final reviews come from two models; every S1/S2 finding is ruled on, planted match or not; a lead rejection, spillover, downgrade to S3 or doubtful PLANTED ruling of an S1/S2 needs an independent blind adjudicator on another model (`docs/certification-adjudicator-brief.md`); `measured_cert.py history-check` (CI, pull requests) keeps the measured history append-only. Planted recall and real-error recall are published separately and no survival probability is published. No file the lead writes proves a review happened; only outside audits do. After the second outside audit (2026-12-17) every S1/S2 the lead rules PLANTED also needs an independent ruling, a pull request that adds or changes a round-limit waiver cites the owner's own decision (the owner overrode the rule that left such pull requests for the owner to merge on 2026-12-17; Claude merges them once checks pass), and the owner spot-checks one random measured page per batch (`docs/reports/owner-spot-checks.md`).
+- Every Rashi comment with a negative is read whole, across its printed lines, by two models before a page gets its record; `npm run validate:rashi-negation:yoma` (in the offline chains) fails on a measured page with an unread one. Steps: `docs/rashi-negation-check.md`.
 - `npm run lint:content:yoma` holds the regression lints for defect classes already fixed. New hits fail; never add to its baseline (CI compares the baseline with the base branch and fails if it grew).
 
 ### Current Yoma bootstrap state
@@ -309,6 +310,7 @@ Playwright specs run:
 - `tests/browser/one-daf.spec.js` - The reader loads only the index and the daf files it needs, shows exactly what the complete file shows, and recovers from a failed or mismatched download.
 - `tests/browser/daf-search.spec.js` - The daf picker: grid, tractate buttons, Back and Escape, and search by daf, topic, title or Hebrew word.
 - `tests/browser/home.spec.js` - The home page for new and returning learners, light and dark.
+- `tests/browser/learning-aids.spec.js` - Argument labels stand above the exact line each step names first, and the end-of-daf recap, questions and finish button.
 - `tests/browser/raw-data-view.spec.js` - Raw data view: the footer entry, every stored value of a page shown, search, field lists, phone width.
 - `tests/browser/schema-fields.spec.js` - Every authored schema field is shown with its exact value: level, topics, In short, Before you start, Key move, Resolution, Watch out, Reasoning pattern, Other angles, source line links on argument steps and quiz answers, quiz type and choices, scene type and label. Reads expected values from the loaded data. Scope defaults to a sample of daf; `npm run test:schema-fields:all` runs all 173 daf and must be run after any change to how sugya fields are rendered.
 
@@ -479,6 +481,12 @@ Page geometry: `vilnaPageGeometry` in `app.jsx` places every printed line of the
 ## Checked status label
 
 Every sugya that is not both `CERTIFIED` in the registry and on a page whose assurance record validates as `MEASURED` shows a "Not yet checked" notice in the app (owner decisions 2026-12-10 and 2026-12-11). `scripts/build.mjs` computes the list at build time (`measured_cert.py list-checked`) and appends it to the built data file as `TRACTATE_META.checkedSugyot`. It is never committed, so no review step can leave it stale. A build without the list labels every sugya. Test: `tests/browser/check-status.spec.js`. Never add wording that calls checked content verified or error free.
+
+---
+
+## Argument labels and recap
+
+`StepLabels` in `app.jsx` puts each `argumentFlow` step's type above the first Gemara line its `sourceRefs` name (setting: "Argument labels on the Gemara", on by default). A label is read from the data and never inferred. The Hebrew term is shown only for the types in `STEP_HEBREW`, where it is the real name of that move; the taxonomy's category Hebrew is broader than that. `DafRecap` closes each daf with every sugya's `takeaway`, one question from each sugya, and a button that marks the daf finished and opens the next. Both carry the "Not yet checked" status of their sugya.
 
 ---
 

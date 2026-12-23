@@ -1,0 +1,269 @@
+{
+ "reviewId": "mc1-30a-c2",
+ "daf": "30a",
+ "pageReading": "Lines 1-4: the end of Rav Chisda's statement from 29b (arrow in the Satan's eye); Rava tells Rabbi Natan bar Ami to act while his hand is on his son's neck, 16 to 22, some say 18 to 24. Lines 4-8: like tannaim, Rabbi Yehuda and Rabbi Nechemya on 'Train the youth'. Lines 8-13: how far must one teach a son Torah; Shmuel: like Zevulun ben Dan; objection from a baraita (Scripture, not Mishnah), Rava: Scripture is Torah. Lines 13-16: like and unlike Zevulun ben Dan. Lines 16-25: is a grandfather obligated; a baraita excludes sons' sons; Shmuel follows a tanna who includes them and excludes daughters. Lines 25-29: Rabbi Yehoshua ben Levi: teaching a grandson is like receiving at Sinai. Lines 29-37: the story of the sheet, Rabbi Chiyya bar Abba and Rabbah bar Rav Huna. Lines 37-40: Rav Safra in the name of Rabbi Yehoshua ben Chananya, veshillashtam, thirds, applied to days. Lines 40-44: the soferim and midpoints. Lines 44-47: Rav Yosef on the vav; experts. Lines 47-50: Rav Yosef on vehitgalach; Abaye; Rav Acha bar Adda on the verse divided in three. Lines 50-51: number of verses. Lines 51-53: baraita on sharpness, cut off at 'as it is said', catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "about the Mishnah \"Train the youth in the way he should go\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "חנוך לנער על פי דרכו"
+   },
+   "problem": "The words are a verse (Proverbs 22:6), not a Mishnah.",
+   "fix": "about the verse \"Train the youth in the way he should go\""
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "how far a person is exempt to teach his son Torah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "עד היכן חייב אדם ללמד את"
+   },
+   "problem": "The Gemara asks how far a person is obligated, not exempt.",
+   "fix": "how far a person is obligated to teach his son Torah"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "כזבולון בן דן ולא כזבולון בן דן"
+   },
+   "problem": "The lines state no ruling; the write-up derives a halachic bottom line from the Gemara's explanation of Shmuel.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "עד דמייתי לינוקא לבית מדרשא"
+   },
+   "problem": "The page tells what two sages did and says nothing about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Chiyya bar Abba",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "רבה בר רב הונא לא טעים אומצא"
+   },
+   "problem": "The report about Rabbah bar Rav Huna is the Gemara's narration; Rabbi Chiyya bar Abba does not say it.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Acha bar Adda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "אמר רב ספרא משום ר' יהושע בן חנניא"
+   },
+   "problem": "The teaching of veshillashtam is reported by Rav Safra, not Rav Acha bar Adda.",
+   "fix": "Rav Safra, in the name of Rabbi Yehoshua ben Chananya"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[12].text",
+    "sugyot[3].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Safra",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "דכי אתא רב אחא בר אדא"
+   },
+   "problem": "The report that in the West they divide one verse into three is brought by Rav Acha bar Adda, not Rav Safra.",
+   "fix": "Rav Acha bar Adda"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rav Yosef's three questions are not answered",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47
+    ],
+    "quote": "בעי רב יוסף והתגלח מהאי גיסא"
+   },
+   "problem": "Rav Yosef asks two questions here: about the vav of gachon (line 44) and about vehitgalach (line 47).",
+   "fix": "Rav Yosef's two questions are not answered on these lines."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "the head, but is only a mere covering. He put it on",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "ידך תקיפה על בנך קודם שיגדיל"
+   },
+   "problem": "The English belongs to another line; the Hebrew says the father's hand is strong over his son, before he grows up, marry him off.",
+   "fix": "your hand is strong over your son, before he grows up and will not accept your rebuke, marry him to a wife:"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "your hand is strong over your son, before he grows up",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "הראש אלא כסוי בעלמא"
+   },
+   "problem": "The English belongs to another line; this line is about the sheet being only a plain covering for the head.",
+   "fix": "the head, but is only a mere covering. He put it on"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "on, he [the son] should study for himself",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "זהיר ללמדו תוכחות ואיזה זמנו"
+   },
+   "problem": "The English belongs to another line; this line says be careful to teach him rebukes, and what is its time.",
+   "fix": "careful to teach him rebukes. And what is its time?"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "careful to teach him rebukes. And what is its time?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "ואילך ילמד הוא לעצמו"
+   },
+   "problem": "The English belongs to another line; this line says from there on he studies for himself.",
+   "fix": "on, he [the son] should study for himself: \"Torah\" - And not"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "exempt to learn [that is, to teach] Torah in his generations",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "חייב ללמוד תורה בדורותיו"
+   },
+   "problem": "Rashi says obligated, not exempt.",
+   "fix": "obligated to learn [that is, to teach] Torah in his generations? Rav"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 230,
+  "rashiLinesChecked": 47,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Verse references were checked from memory of the verses; no Tanakh text is in the packet beyond the quotations.",
+  "The count of Rav Yosef's questions and other claims were checked only against this amud; nothing on the next amud was judged."
+ ]
+}

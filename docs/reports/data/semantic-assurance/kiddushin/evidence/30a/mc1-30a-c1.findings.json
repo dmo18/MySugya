@@ -1,0 +1,304 @@
+{
+ "reviewId": "mc1-30a-c1",
+ "daf": "30a",
+ "pageReading": "Lines 1-4: the end of a statement begun on 29b, 'I would say to the Satan: an arrow in your eye'. Rava to Rabbi Natan bar Ami: while your hand is on your son's neck, 16 to 22, or some say 18 to 24. Lines 4-8: like tannaim on 'train the youth', Rabbi Yehuda and Rabbi Nechemya, one each way, not said which. Rashi: marry him off, or (the main explanation) guide him with rebuke.\nLines 8-11: how far must one teach his son? Rav Yehuda in the name of Shmuel: like Zevulun ben Dan, taught everything by his grandfather. Lines 11-12: objection from a baraita, Scripture and not Mishnah, and Rava: Scripture is Torah. Lines 13-16: like him in the grandfather, not like him in the amount. Lines 16-21: is a grandfather obligated? A baraita excludes sons' sons and uses the second verse for credit to the end of the generations. Lines 21-25: Shmuel follows a tanna who includes sons' sons and excludes daughters.\nLines 25-29: Rabbi Yehoshua ben Levi: teaching a grandson is as receiving the Torah from Sinai, from two adjacent verses. Lines 29-37: Rabbi Chiyya bar Abba finds him with a sheet on his head bringing a child to the synagogue, asks, is answered with the same two verses, and changes his mornings. Rabbah bar Rav Huna likewise.\nLines 37-40: Rav Safra in the name of Rabbi Yehoshua ben Chananya: veshillashtam. Thirds for Scripture, Mishnah, Talmud, applied to days. Lines 40-44: soferim counted letters, midpoints of the Torah and Tehillim. Lines 44-47: Rav Yosef asks about the vav, they suggest counting, he answers that we are not experts in spellings. Lines 47-50: Rav Yosef asks about vehitgalach, Abaye suggests counting verses, the answer is that we are not experts there either, from Rav Acha bar Adda. Lines 50-51: baraita, 5,888 verses, Tehillim eight more, Divrei HaYamim eight fewer. Both questions stay open.\nLines 51-52: baraita, veshinnantam means sharp in your mouth, answer at once, 'as it is said', cut off. Line 53: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "אמר רב יהודה אמר שמואל"
+   },
+   "problem": "The answer about Zevulun ben Dan is said by Rav Yehuda in the name of Shmuel, not by a baraita. The step's own source note and the topic overview say so too.",
+   "fix": "Rav Yehuda, in the name of Shmuel"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 reversed term, the label contradicts the step text",
+   "quote": "Is a father's father exempt?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "ואבי אביו מי מיחייב"
+   },
+   "problem": "The Gemara asks whether a father's father is obligated, as the step's own text says. The label asks the reverse question.",
+   "fix": "Is a father's father obligated?",
+   "doubt": true
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three verses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     29
+    ],
+    "quote": "והודעתם לבניך ולבני בניך וסמיך ליה יום אשר עמדת"
+   },
+   "problem": "Rabbi Yehoshua ben Levi brings two neighbouring verses, 'and you shall make them known' and 'the day that you stood'. The fields say three, and the quiz answer and step 18 ('Two verses side by side') list only two.",
+   "fix": "two verses (whats: 'the same two verses'; coreMove: 'points to two verses'; quiz: 'Which two neighboring verses')"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].argumentFlow[7].speaker",
+    "sugyot[3].argumentFlow[8].speaker",
+    "sugyot[3].argumentFlow[9].speaker",
+    "sugyot[3].argumentFlow[10].speaker",
+    "sugyot[3].misconceptions[0].misconception",
+    "sugyot[3].misconceptions[0].correction",
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye asks on which side",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44
+    ],
+    "quote": "בעי רב יוסף וא\"ו דגחון"
+   },
+   "problem": "Rav Yosef, not Abaye, asks both questions about the midpoints and answers that we are not experts. Abaye only suggests counting the verses. The page summary correctly names Rav Yosef.",
+   "fix": "Replace Abaye with Rav Yosef in all these fields"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[11].speaker",
+    "sugyot[3].argumentFlow[12].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, the two sages are exchanged",
+   "quote": "Abaye, answering Rav Yosef",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "א\"ל אביי פסוקי מיהא ליתו לימנוי"
+   },
+   "problem": "Abaye is the one who says that verses at least can be counted, and Rav Yosef answers him that we are not experts in verses either. The two speakers are exchanged.",
+   "fix": "Step 35 speaker: Abaye. Step 36 speaker: Rav Yosef, answering Abaye"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states Talmud as the reasoning and reasons behind the mishnayot",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "סברות וטעמי סתימתיהן של משניות"
+   },
+   "problem": "This explanation of Talmud is Rashi's. The Gemara says only 'a third in Talmud'.",
+   "fix": "Rashi explains Talmud as the reasoning and reasons behind the mishnayot, and resolving them where they contradict each other."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "לפיכך נקראו ראשונים סופרים שהיו סופרים כל האותיות"
+   },
+   "problem": "Nothing on the page says that counting letters became a practice in later generations. The page even says that we are not experts and cannot count.",
+   "fix": "Delete the sentence"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     51,
+     52
+    ],
+    "quote": "שיהו דברי תורה מחודדים בפיך"
+   },
+   "problem": "The page has only a baraita's explanation of a word, cut off before its verse. No line says that the halacha follows it.",
+   "fix": "Leave finalRuling empty"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "on his head\" - A sheet that is not fit for wrapping",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "בנערותו ואיזוהי נערותו רבי יהודה"
+   },
+   "problem": "The English belongs to Rashi line 24. This line says 'in his youth. And what is his youth? Rabbi Yehuda'.",
+   "fix": "in his youth. And what is his youth? Rabbi Yehuda"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "in his youth. And what is his youth? Rabbi Yehuda",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "ארישיה. סדין שאינו ראוי לעטיפת"
+   },
+   "problem": "The English belongs to Rashi line 14. This line explains the sheet on his head.",
+   "fix": "on his head\" - A sheet that is not fit for wrapping"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "The reasoning and the reasons behind the unexplained words of the mishnayot,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "יהודה לבנו ולבן בנו: דשדי דיסנא"
+   },
+   "problem": "The English belongs to Rashi line 37. This line ends Rav Yehuda's answer, 'to his son and to his son's son', and opens the comment on the sheet.",
+   "fix": "Yehuda said: to his son and to his son's son: \"Who had put a sheet"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "Yehuda said: to his son and to his son's son: \"Who had put a sheet",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "סברות וטעמי סתימתיהן של משניות"
+   },
+   "problem": "The English belongs to Rashi line 23. This line explains what Talmud is.",
+   "fix": "The reasoning and the reasons behind the unexplained words of the mishnayot,"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "exempt to learn [that is, to teach] Torah in his generations?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "חייב ללמוד תורה בדורותיו"
+   },
+   "problem": "Rashi says how far a person is obligated, not exempt.",
+   "fix": "obligated to learn [that is, to teach] Torah in his generations? Rav"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].relatedSugyot[0].reason"
+   ],
+   "severity": "S3",
+   "rule": "P16",
+   "quote": "complete a statement of Rav Chisda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "הוה אמינא לשטן גירא בעיניך"
+   },
+   "problem": "The speaker is named only on the previous amud. The sentence does mark the words as the end of a statement on 29b, so this is only a matter of placement.",
+   "fix": "The words that open this topic complete a statement of Rav Chisda (continued from 29b).",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 776,
+  "rashiLinesChecked": 47,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Whether the topic ids on 29b and 30b exist: the packet does not list them.",
+  "The Hebrew letters against a printed Vilna page."
+ ]
+}

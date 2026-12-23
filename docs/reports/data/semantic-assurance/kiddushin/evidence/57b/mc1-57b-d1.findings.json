@@ -1,0 +1,253 @@
+{
+ "reviewId": "mc1-57b-d1",
+ "daf": "57b",
+ "pageReading": "L1-2: the objection carried over from 57a (set aside, worshipped) is answered: forbidden to God, permitted to an ordinary person. L2-6: Rabbi Yirmeya objects from rove'a and nirba before witnesses; Rabbi Yochanan in the name of Rabbi Shimon ben Yochai is restated as 'most' living creatures. L6-14: school of Rabbi Yishmael, like a field, permitted; 'field' is needed for the baraita on where the bird is thrown; 'the field' teaches two things. L14-15: Rava, the Torah did not say send away for a mishap. L15-20: nazir's hair, his growth is holy; not like kodesh regarding its money, since we read kadosh. L20-24: firstborn donkey, seemingly not like Rabbi Shimon; Rav Nachman citing Rabba bar Avuh: after the neck is broken, and all agree. L24-34: meat in milk, school of Rabbi Yishmael, three verses for eating, benefit, cooking; the Mishnah is not like Rabbi Shimon ben Yehuda, who permits benefit from the comparison to 'people of holiness'. L34-43: chullin in the courtyard, Rabbi Yochanan in the name of Rabbi Meir, Mine and yours; karet only for an offering; the comparison is refuted. L44-58: Abaye, three extra verses and 'when the place is far': no slaughter near; blemished, wild animals and birds included; if slaughtered, not eaten; cut off at 'only unblemished', with catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 English of another line",
+   "quote": "Yehuda and Rabbi Shimon is in Bekhorot. \"After",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "והרגת את האשה ואת הבהמה ונרבע"
+   },
+   "problem": "The line quotes Leviticus 20:16 about the woman and the animal. The English shown belongs to Rashi 32.",
+   "fix": "\"and you shall kill the woman and the animal\"; and for the one used [by a man]"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 English of another line",
+   "quote": "\"and you shall kill the woman and the animal\"; and for the one used [by a man]",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "יהודה ור' שמעון בבכורות: לאחר"
+   },
+   "problem": "The line says that the dispute of Rabbi Yehuda and Rabbi Shimon is in Bekhorot, and opens the next comment. The English shown belongs to Rashi 5.",
+   "fix": "Yehuda and Rabbi Shimon is in Bekhorot. \"After"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 English of another line",
+   "quote": "the Temple. \"You slaughter\" - Your ordinary animals, and you do not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "ושלח את הצפור החיה אל מחוץ לעיר"
+   },
+   "problem": "The line quotes Leviticus 14:53 about sending the living bird outside the city. The English shown belongs to Rashi 57.",
+   "fix": "\"and he shall send away the living bird to outside the city\" [Leviticus 14:53],"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 English of another line",
+   "quote": "\"and he shall send away the living bird to outside the city\" [Leviticus 14:53],",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57
+    ],
+    "quote": "למקדש: אתה זובח. חולין שלך ואי"
+   },
+   "problem": "The line speaks of slaughtering your ordinary animals outside the Temple. The English shown belongs to Rashi 15.",
+   "fix": "the Temple. \"You slaughter\" - Your ordinary animals, and you do not"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "it is permitted.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "שהוא אסור וגמר עריפה עריפה"
+   },
+   "problem": "Rashi says Rabbi Shimon concedes that after the neck is broken the donkey is forbidden; the English says permitted.",
+   "fix": "it is forbidden."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "just as a field is forbidden, so is the bird.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "מה שדה מותרת אף האי נמי מותרת"
+   },
+   "problem": "The derivation is that the field is permitted and so the bird is permitted. The anchor says forbidden, against the Hebrew and the rest of the topic.",
+   "fix": "Like a field: just as a field is permitted, so is the bird."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "מי קרינן קודש קדוש קרינן"
+   },
+   "problem": "The lines give an analytical answer about how a word is read. They state no halachic ruling and no 'halacha follows'; the field presents the write-up's takeaway as a ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "with the three readings kodesh and kadosh beside it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "מי קרינן קודש קדוש קרינן"
+   },
+   "problem": "The Gemara weighs two readings, kodesh and kadosh, not three; the item itself names only two.",
+   "fix": "with the two readings kodesh and kadosh beside it"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8",
+   "quote": "Rav Nachman bar Avuh",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "אמר רב נחמן אמר רבה בר אבוה"
+   },
+   "problem": "The names are exchanged. The speaker is Rav Nachman, citing Rabba bar Avuh, not Rabba citing 'Rav Nachman bar Avuh'. The topic's own source note has the right names.",
+   "fix": "Rav Nachman in the name of Rabba bar Avuh"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Shimon ben Yehuda, in a baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "דתנא דבי ר' ישמעאל לא תבשל גדי"
+   },
+   "problem": "The three-prohibitions teaching is by the school of Rabbi Yishmael. Rabbi Shimon ben Yehuda is the tanna who disagrees and permits benefit.",
+   "fix": "The school of Rabbi Yishmael"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[4].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that benefit is permitted there because it is written, \"to the dog you shall throw it\".",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "ומותר בהנאה. דכתיב (שמות כב) לכלב תשליכון"
+   },
+   "problem": "The proof from 'to the dog you shall throw it' is Rashi's. The Gemara only says that there it is permitted for benefit and does not quote this verse.",
+   "fix": "Rashi explains that benefit is permitted there because it is written, \"to the dog you shall throw it\"."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "איכא למיפרך מה לשלי בשלך שכן ענוש כרת"
+   },
+   "problem": "Nothing on the page mentions the Rambam or later practice, and the topic is still open when the amud ends.",
+   "fix": "Delete the sentence."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 627,
+  "rashiLinesChecked": 75,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "Rashi's references to other tractates (Temurah, Bava Kamma, Bekhorot, Chullin) and the Torat Kohanim and Sifrei wording: outside the packet"
+ ]
+}

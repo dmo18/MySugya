@@ -1,0 +1,216 @@
+{
+ "reviewId": "mc1-51b-c4",
+ "daf": "51b",
+ "pageReading": "L1-12: Gemara: derive from 'asher lo' that he brings from his own; baraita (L2-8): not from community nor fellow priests, repetition makes it indispensable; rejected (L8-12): then how does it atone for the priests? Aaron's treasury is made ownerless for them, and so too for temura. L13-18 Mishnah: walks to between the two curtains, a cubit between; R. Yosei: one curtain, Ex 26:33. L18-23 Gemara: R. Yosei argues well; Rabbis: that is the Mishkan; in the Second Temple there was no amah traksin, its sanctity was in doubt, so two curtains. L23-26 baraita: altar/menorah (R. Yehuda), table/altar (R. Meir), table/wall (some say). L26-28 Rav Chisda: some say is R. Yosei, entrance north. L28-29 R. Yehuda: entrance south. L29-35 whom does R. Meir follow? R. Yosei, tables north-south block him; or tables east-west and because of the Shechina it is not proper (cut off, continues 52a); L36 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].display.hint",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].argumentFlow[1].label",
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].argumentFlow[4].label",
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].misconceptions[1].correction",
+    "sugyot[2].visualizableElements[0].item",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[0].answer",
+    "sugyot[2].quizSeeds[1].question",
+    "sugyot[2].glossary[0].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged)",
+   "quote": "R. Yosei identifies 'some say' as Rav Chisda, who says the entrance stands in the north",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     28
+    ],
+    "quote": "אמר רב חסדא רבי יוסי היא דאמר פיתחא בצפון קאי"
+   },
+   "problem": "Rav Chisda and R. Yosei are exchanged throughout the topic. On the page Rav Chisda is the speaker who identifies 'some say' as R. Yosei; it is R. Yosei who says the entrance is in the north, holds there was one curtain in the Mishnah, and is the view R. Meir follows.",
+   "fix": "Rav Chisda identifies 'some say' as R. Yosei, who says the entrance stands in the north; put R. Yosei wherever the topic says Rav Chisda holds the view or path, and Rav Chisda only as the one who identifies him."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "יוסי סבירא ליה ואמר לך שולחנות צפון"
+   },
+   "problem": "The page states no ruling; this is an analytical explanation of the views, and the dispute over the path is not decided here.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "the Mishnah therefore says again 'which is his'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "ת\"ל שוב אשר לו שנה הכתוב עליו"
+   },
+   "problem": "This is the baraita's derivation from the verse (תלמוד לומר), not a Mishnah.",
+   "fix": "the verse therefore says again 'which is his'."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].glossary[0].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "To make it dispensable",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "שנה הכתוב עליו לעכב"
+   },
+   "problem": "לעכב means to make the requirement indispensable; the gloss says the opposite.",
+   "fix": "To make it indispensable"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "The baraita: he would walk in the Sanctuary",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "היה מהלך בהיכל עד שמגיע"
+   },
+   "problem": "The text is the Mishnah (מתני'), not a baraita.",
+   "fix": "The Mishnah: he would walk in the Sanctuary"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice added)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "אי כלחוץ ועבוד שתי פרוכת"
+   },
+   "problem": "Nothing on the page says anything about later generations adopting this practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en",
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says something else (two lines exchanged)",
+   "quote": "Catchword: 'To enter' - printed at the foot of the page",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "ולמזבח. דרך הצפון"
+   },
+   "problem": "The English of Rashi 26 and 60 is exchanged: entry 26 (ולמזבח. דרך הצפון: רבי יוסי) shows the catchword note, and entry 60 (למיעל) shows 26's translation.",
+   "fix": "rashi[26]: \"and the altar' - via the north. 'Rabbi Yosei\"; rashi[60]: the catchword note."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en",
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says something else (two lines exchanged)",
+   "quote": "The heads of the tables from north to south were five in a single row",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "דכניסתו לתוך חלל בית קדשי הקדשים"
+   },
+   "problem": "The English of Rashi 35 and 50 is exchanged.",
+   "fix": "rashi[35]: 'that his entry into the space of the Holy of Holies'; rashi[50]: the line about the heads of the tables, five in one row."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en",
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says something else (two lines exchanged)",
+   "quote": "were to draw it away from the wall",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49
+    ],
+    "quote": "צפון ודרום מונחין ור\"מ סבירא ליה"
+   },
+   "problem": "The English of Rashi 49 and 53 is exchanged.",
+   "fix": "rashi[49]: 'who says they were placed north-to-south, and Rabbi Meir holds like the one who says north-to-south'; rashi[53]: 'draw it away from the wall, part of the southern table would end up in the south'."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 130,
+  "rashiLinesChecked": 60,
+  "segmentsChecked": 10
+ },
+ "notChecked": [
+  "Verse citations checked from memory of Leviticus 16 and Exodus 26:33 only",
+  "Rashi's parenthesised Second Temple height reading not checked against another edition"
+ ]
+}

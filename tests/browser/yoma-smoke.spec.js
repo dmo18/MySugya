@@ -71,7 +71,7 @@ test.describe('Yoma daf smoke test', () => {
     });
     await page.goto(DAF_2A);
     const dataMode = await page.evaluate(() => document.documentElement.getAttribute('data-mode'));
-    expect(dataMode).toBe('mist');
+    expect(dataMode).toBe('light');
     const dataAccent = await page.evaluate(() => document.documentElement.getAttribute('data-accent'));
     expect(dataAccent).toBe('gold');
   });

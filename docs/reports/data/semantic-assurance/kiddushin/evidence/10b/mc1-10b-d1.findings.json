@@ -1,0 +1,327 @@
+{
+ "reviewId": "mc1-10b-d1",
+ "daf": "10b",
+ "pageReading": "Lines 1-5: the end of the baraita that Rava began citing on 10a: he makes the lower bedding impure like the upper; if married to a kohen she eats terumah; any of the arayot who has relations with her is put to death and she is exempt; one of the unfit disqualifies her from the priesthood. 5-7: the Gemara notes that it teaches both biah and niset; answer: if these are a marriage to a kohen, she eats. 7-18: new proof: Yochanan ben Bag Bag's message to Rabbi Yehuda ben Beteira in Netzivin (an arusah eats terumah?), and the reply: kal vachomer from a Canaanite maidservant (relations do not feed her, money does), but the Sages said not until chuppah. 18-23: which case? both with chuppah: in both she eats; relations with and money without: two against one; so both without. 23-27: this suits the view that relations effect marriage; if they effect betrothal, why is one obvious and the other in doubt? 27-31: Rav Nachman bar Yitzchak: relations with chuppah and money without, and there is still a kal vachomer. 31-38: the reply restated with chuppah, and the Sages' rule because of Ulla. 38-39: ben Bag Bag (the Gemara's question and answer): nothing is left over in the maidservant's acquisition, something is here. 39-41: Ravina: by Torah law it is obvious to him that she eats; he sent about rabbinic law. 41-51: message and reply restated with simfon; the Sages said she does not eat; 52: catchword \"until\", sentence open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "If one of all those permitted to her in the Torah has relations with her",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "מכל עריות שבתורה מומתין על ידה"
+   },
+   "problem": "The Hebrew says arayot, the men FORBIDDEN to her by the Torah. \"Permitted\" reverses the meaning; the topic's own summary and quiz say forbidden.",
+   "fix": "If one of all those forbidden to her in the Torah has relations with her"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "ומאי שנא הכא דמספקא ליה"
+   },
+   "problem": "Nothing on the page states a rule that doubts are treated stringently or that it comes from here. The Gemara only asks why money is in doubt for him while relations are obvious.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.learnerQuestion",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "here there are three and here there is one",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "הכא תרתי והכא חדא"
+   },
+   "problem": "The Hebrew says two against one (relations and chuppah, against money). \"Three\" is wrong throughout the topic, including \"three acts\", \"three things\", \"three acquisitions\" and \"three against one\", and contradicts topic 2, which has two and one.",
+   "fix": "Read \"two\" for \"three\" everywhere: \"here there are two and here there is one\", \"two acts\", \"two things\", \"the two acquisitions\", \"two against one\"."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Nachman bar Yitzchak, restating the reply",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38
+    ],
+    "quote": "ובן בג בג גבי שפחה כנענית"
+   },
+   "problem": "\"And ben Bag Bag?\" is the Gemara's question about how he would answer; it is no part of the reply that Rav Nachman restates. The step's own text says \"The Gemara asks\".",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Rashi given as Gemara)",
+   "quote": "The Gemara states that once the money is given for the maidservant nothing is missing",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40,
+     42
+    ],
+    "quote": "שנתן הכסף אין הקנין חסר כלום"
+   },
+   "problem": "The Gemara says only that he left nothing over / left something over. That nothing is missing once the money is given, and that she still lacks being handed to the chuppah for inheritance and impurity, is Rashi.",
+   "fix": "Rashi explains that once the money is given for the maidservant nothing is missing, ..."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.title",
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].argumentFlow[0].speaker",
+    "sugyot[3].argumentFlow[1].speaker",
+    "sugyot[3].argumentFlow[2].speaker",
+    "sugyot[3].argumentFlow[3].speaker",
+    "sugyot[3].argumentFlow[4].speaker",
+    "sugyot[3].misconceptions[0].misconception",
+    "sugyot[3].misconceptions[0].correction",
+    "sugyot[3].visualizableElements[0].item",
+    "sugyot[3].quizSeeds[0].question",
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "רבינא אמר מדאורייתא מיפשט פשיטא ליה"
+   },
+   "problem": "The speaker who explains the exchange as about rabbinic law and simfon is Ravina, not Rabbi Yehuda. The names are exchanged through the topic, so the man who replies from Netzivin also becomes \"Ravina ben Beteira\"; he is Rabbi Yehuda ben Beteira (line 8). The summary and other fields name them correctly.",
+   "fix": "\"Ravina\" for \"Rabbi Yehuda\" throughout the topic, and \"Rabbi Yehuda ben Beteira\" for \"Ravina ben Beteira\"."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].speaker",
+    "sugyot[3].argumentFlow[3].speaker",
+    "sugyot[3].argumentFlow[4].speaker",
+    "sugyot[3].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name, P8",
+   "quote": "Ravina ben Beteira",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "רבי יהודה בן בתירה לנציבין"
+   },
+   "problem": "No \"Ravina ben Beteira\" is on the page. The one who receives the message and replies is Rabbi Yehuda ben Beteira.",
+   "fix": "Rabbi Yehuda ben Beteira"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion: In Ravina's reading, by Torah law it is obvious that she eats terumah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     41
+    ],
+    "quote": "רבינא אמר מדאורייתא מיפשט פשיטא ליה דאכלה"
+   },
+   "problem": "The page gives no ruling that the halacha follows Ravina's explanation. It is an interpretation of an exchange, and the topic's resolution says the reply is cut off, so the field must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "he gave the money, the acquisition lacks nothing.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "ליה דאכלה דנפקא ליה בספרי מכל"
+   },
+   "problem": "This English belongs to Rashi line 40. Line 23 says that it is obvious to him that [a married woman] eats, since he derives it in the Sifrei from \"every [pure person]\".",
+   "fix": "to him, for he derives it in the Sifrei from \"every"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "resolve that it effects marriage, for even if",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "דיליף כסף מביאה אי נימא ביאה"
+   },
+   "problem": "This English belongs to Rashi line 44. Line 26 says that he learns money from relations: if we say it is relations [after a chuppah].",
+   "fix": "[the case in] which he learns money from relations: if we say that it is relations"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "to him, for he derives it in the Sifrei from \"every",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "שנתן הכסף אין הקנין חסר כלום:"
+   },
+   "problem": "This English belongs to Rashi line 23. Line 40 says that once he gave the money, the acquisition lacks nothing.",
+   "fix": "he gave the money, the acquisition lacks nothing."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "[the case in] which he learns money from relations: if we say that it is relations",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "למיפשט דנישואין עושה דהא אפילו"
+   },
+   "problem": "This English belongs to Rashi line 26. Line 44 says that from here one cannot resolve that it effects marriage, for even if [it effects betrothal she eats by Torah law].",
+   "fix": "resolve that it effects marriage, for even if"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "he disagrees that we are not concerned about simfon",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57
+    ],
+    "quote": "דבנישאת מודה דלא חיישינן לסימפון"
+   },
+   "problem": "The Hebrew is modeh, he AGREES that with a married woman we are not concerned about simfon. \"Disagrees\" is the opposite.",
+   "fix": "for with one who is married he agrees that we are not concerned about simfon,"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-010b-l41].en"
+   ],
+   "severity": "S3",
+   "rule": "wording of the shown English: wrong grammatical person",
+   "quote": "and we are not concerned about an annulling factor",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-010b-l41",
+    "quote": "וְלָא חָיְישַׁתְּ לְסִימְפּוֹן"
+   },
+   "problem": "The verb is second person: \"and YOU are not concerned about simfon\", ben Bag Bag's description of Rabbi Yehuda ben Beteira's view. The bold \"we are\" is not what the Hebrew says, and the write-up has \"you\".",
+   "fix": "and you are not concerned about an annulling factor",
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-010b-l20].en"
+   ],
+   "severity": "S3",
+   "rule": "added gloss that disagrees with Rashi",
+   "quote": "intercourse followed by the wedding canopy",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-010b-l20",
+    "quote": "בְּבִיאָה שֶׁעַל\nיְדֵי חוּפָּה"
+   },
+   "problem": "The gloss puts the relations before the chuppah. Rashi (lines 26-27) explains relations with a chuppah as relations AFTER a chuppah, and the shown English of the previous segment also says \"after they are married\". The argument, two against one, is not affected.",
+   "fix": "the wedding canopy followed by intercourse",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 582,
+  "rashiLinesChecked": 62,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Hebrew letters and line breaks against a printed Vilna page",
+  "Rashi's references to Niddah 32b, 5a, the Sifrei and Bava Metzia 20a against those sources (not in the packet)"
+ ]
+}

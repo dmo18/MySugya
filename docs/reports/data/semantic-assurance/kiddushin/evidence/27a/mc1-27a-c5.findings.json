@@ -1,0 +1,381 @@
+{
+ "reviewId": "mc1-27a-c5",
+ "daf": "27a",
+ "pageReading": "Lines 1-5: Rabban Gamliel's words from the foot of 26b continue: a tenth is given to Yehoshua and its place rented to him, another tenth to Akiva ben Yosef to acquire for the poor and its place rented to him. The Gemara infers that goods must be piled on the land, and rejects it: he did so in order not to trouble them. Lines 5-9: Rava bar Yitzchak in the name of Rav: two documents; with \"write him the document\" he can retract about the document only, with \"on condition\" about both. Lines 9-14: Rav Chiyya bar Avin in the name of Rav Huna: three documents; the third was written first by the seller, and once the buyer takes possession of the land the document is acquired wherever it is. Lines 14-19: so piling is not needed; a document is different, it is the bridle of the land; but the Mishnah's rule on other property was taught about it; conclusion: piling is not needed. Lines 19-23: is \"agav\" needed? It is not taught, but neither is \"acquire\"; both must be said. Halakha: no piling, but agav and acquire are required. Lines 23-26: field by sale and goods by gift: proved from Yehoshua, accepted. Lines 26-31: field to one and goods to another: proof from Akiva turned aside in two ways, left unsettled. Lines 31-33: Rava: taught only when he gave the money for all, otherwise he acquires in keeping with his money. Lines 33-42: baraita in his support: money redeems consecrated property and second tithe, a document releases a Jewish woman, both acquire a Hebrew slave, possession of one of ten fields acquires all. Line 43: catchword only.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].speaker",
+    "sugyot[0].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Huna bar Yitzchak, in the name of Rav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "דאמר רבא בר יצחק אמר רב"
+   },
+   "problem": "The teaching about two documents is said by Rava bar Yitzchak in the name of Rav. The Hebrew names no Rav Huna bar Yitzchak.",
+   "fix": "Rava bar Yitzchak, in the name of Rav"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Chiyya bar Avin, in the name of Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "ורב חייא בר אבין אמר רב הונא שלשה שטרות הן"
+   },
+   "problem": "The teaching of three documents is reported by Rav Chiyya bar Avin in the name of Rav Huna, not Rava.",
+   "fix": "Rav Chiyya bar Avin, in the name of Rav Huna"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rava's teaching that there are three. In Rava's third kind",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "רב הונא שלשה שטרות הן"
+   },
+   "problem": "The third document belongs to the teaching of Rav Huna. It is credited here to Rava, which also contradicts the page summary.",
+   "fix": "Rav Huna's teaching that there are three. In Rav Huna's third kind"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rava says that a document is acquired with the land wherever it is",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "רב הונא שלשה שטרות הן"
+   },
+   "problem": "The third document belongs to the teaching of Rav Huna. It is credited here to Rava, which also contradicts the page summary.",
+   "fix": "Rav Huna says that a document is acquired with the land wherever it is"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "the third document, which Rava adds",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "רב הונא שלשה שטרות הן"
+   },
+   "problem": "The third document belongs to the teaching of Rav Huna. It is credited here to Rava, which also contradicts the page summary.",
+   "fix": "the third document, which Rav Huna adds"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "In Rava's third case",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "רב הונא שלשה שטרות הן"
+   },
+   "problem": "The third document belongs to the teaching of Rav Huna. It is credited here to Rava, which also contradicts the page summary.",
+   "fix": "In Rav Huna's third case"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "compares the three missing words",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     22
+    ],
+    "quote": "ולא קתני אגב ולטעמיך קני מי קתני"
+   },
+   "problem": "Only two words are compared as not mentioned: \"agav\" and \"acquire\". There is no third word.",
+   "fix": "The Gemara compares the two missing words."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "The Gemara rejects the proof from Yehoshua for a sale together with a gift",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     26
+    ],
+    "quote": "ת\"ש עישור שאני עתיד למוד נתון ליהושע ומקומו מושכר לו ש\"מ"
+   },
+   "problem": "The Gemara accepts the proof from Yehoshua and closes with \"learn from it\". Only the proof from Akiva ben Yosef is turned aside. The field also contradicts the resolution and the aha moment of the same topic.",
+   "fix": "The Gemara accepts the proof from Yehoshua for a sale together with a gift."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "ש\"מ איבעיא להו שדה לאחד ומטלטלין לאחר מהו"
+   },
+   "problem": "These lines state no halakha. They give a proof for the first question and leave the second unsettled, as the resolution says, so a bottom line claiming that the halakha follows this is beyond the page.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "כיון שהחזיק באחת מהם קנאם כולם במה"
+   },
+   "problem": "Nothing on the page mentions the Rambam or any later ruling. The amud ends with the baraita and one cut-off word.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Mishnah is introduced as a support for Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "תניא כוותיה דרבא"
+   },
+   "problem": "The source is introduced with \"tanya\", so it is a baraita, not the Mishnah. The other fields of the topic call it a baraita.",
+   "fix": "The baraita is introduced as a support for Rava"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "תניא כוותיה דרבא"
+   },
+   "problem": "Rava does not speak here. The Gemara brings a baraita that agrees with him.",
+   "fix": "Gemara, citing a baraita"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, wrong English for the line",
+   "quote": "what is left he will separate its tithes. \"Given",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "אלמא לוי הוה. ספרי (פ' קרח) וכבר בקש ר' יהושע בן חנניא לסייע"
+   },
+   "problem": "The English does not translate this line. It belongs to Rashi line 17.",
+   "fix": "So we see that he was a Levite. Sifrei (Parashat Korach): And Rabbi Yehoshua ben Chananya once sought to assist"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, wrong English for the line",
+   "quote": "So we see that he was a Levite. Sifrei (Parashat Korach)",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "המותר יפריש מעשרותיו: נתון"
+   },
+   "problem": "The English does not translate this line. It belongs to Rashi line 4.",
+   "fix": "what is left he will separate its tithes. \"Given"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "for it is permitted for chaverim",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "שאסור לשהות לחברים דבר שאינו"
+   },
+   "problem": "Rashi says it is forbidden for chaverim to keep untithed produce. The English says the opposite.",
+   "fix": "for it is forbidden for chaverim [those who are careful about tithes] to keep something that is not"
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, wrong English for the line",
+   "quote": "of the land, except in keeping with his money. \"A document\" - consecrated property and second",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50
+    ],
+    "quote": "מתנה וש\"מ נקנו מטלטלין דמתנה"
+   },
+   "problem": "The English does not translate this line. It belongs to Rashi line 59.",
+   "fix": "a gift; and learn from it that movable goods given as a gift were acquired"
+  },
+  {
+   "id": "F17",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[59].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, wrong English for the line",
+   "quote": "a gift; and learn from it that movable goods given as a gift were acquired",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59
+    ],
+    "quote": "דקרקע אלא כנגד מעותיו: שטר אין פודין בו הקדשות ומעשר"
+   },
+   "problem": "The English does not translate this line. It belongs to Rashi line 50.",
+   "fix": "of the land, except in keeping with his money. \"A document\" - consecrated property and second"
+  },
+  {
+   "id": "F18",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-027a-l16].en"
+   ],
+   "severity": "S2",
+   "rule": "S2, added gloss that contradicts the Hebrew",
+   "quote": "that a document can effect acquisition wherever it is located",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-027a-l16",
+    "quote": "וְהָא עֲלַהּ קָתָנֵי: זוֹ הִיא שֶׁשָּׁנִינוּ"
+   },
+   "problem": "The teaching referred to (line 14, \"the document is acquired wherever it is\") is that the document itself is acquired together with the land. The gloss says that the document effects acquisition, which turns the acquired object into the means of acquiring.",
+   "fix": "that a document can be acquired wherever it is located",
+   "doubt": true
+  },
+  {
+   "id": "F19",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-027a-l29].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording, bold word not in the Hebrew",
+   "quote": "considered <b>like the hand of the poor.</b>",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-027a-l29",
+    "quote": "דְּיַד עֲנִיִּים הֲוָה"
+   },
+   "problem": "The Hebrew says he was the hand of the poor. The word \"like\" is bold as if it were translated text. The sense agrees with Rashi, so this is minor.",
+   "fix": "considered like <b>the hand of the poor.</b>"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 602,
+  "rashiLinesChecked": 64,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "The Tosefta reference (Ketubot 2:3) and Bava Batra 167b in the shown English, and Rashi's references to other tractates: those texts are not in the packet.",
+  "The Hebrew letters against a printed Vilna page."
+ ]
+}

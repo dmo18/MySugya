@@ -1,0 +1,213 @@
+{
+ "reviewId": "mc1-10a-c2",
+ "daf": "10a",
+ "pageReading": "Lines 1-3: R. Zeira: Rabbi concedes on the fine that all pay; the Gemara asks how this differs from the death penalty and answers from 'he alone'. Lines 3-7: the Rabbis need 'alone' for the baraita: 'both of them' until the two are equal (R. Oshaya); R. Yonatan says 'the man who lay with her alone'. Lines 7-9: R. Yochanan's source: be'ulat ba'al rather than be'ulat ish, two lessons. Lines 9-14: does the start or end of intercourse acquire; differences are acceptance of another betrothal, or a High Priest; Ameimar in Rava's name: intent is on completion. Lines 14-20: does intercourse make marriage or betrothal (inheritance, impurity, vows). Lines 20-26: Abaye's proof from the father's-rights mishnah, answered that 'married' refers to the others. Lines 26-28: Rava's proof from the girl of three years and one day, cut off; line 29 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[5].speaker",
+    "sugyot[0].argumentFlow[6].speaker",
+    "sugyot[0].argumentFlow[6].text",
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yonatan expounds",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     7
+    ],
+    "quote": "דברי ר' אושעיא רבי יונתן אומר ומת האיש אשר"
+   },
+   "problem": "The two sages are exchanged: 'and both of them shall also die' (until the two are equal) is Rabbi Oshaya's view, and Rabbi Yonatan is the one who cites 'and the man who lay with her shall die, he alone'.",
+   "fix": "Rabbi Oshaya expounds 'and both of them shall also die'; Rabbi Yonatan says 'and the man who lay with her shall die, he alone'."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yonatan, in the baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "ורבי יוחנן האי סברא מנא"
+   },
+   "problem": "The question about Rabbi Yochanan's source is asked by the anonymous Gemara, not by Rabbi Yonatan in the baraita.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "what was taught in a Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "מיבעי להו לכדתני'"
+   },
+   "problem": "The source is introduced as a baraita (kedetanya), not a Mishnah.",
+   "fix": "They need it for what was taught in a baraita."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "שאני התם דאמר קרא"
+   },
+   "problem": "The page states no halachic ruling here; it only explains Rabbi's view by a verse, and the Rabbis read the word differently.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "כל הבועל דעתו על גמר ביאה"
+   },
+   "problem": "Nothing on the page says anything about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "He rejects her get",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "ומקבל את גיטה"
+   },
+   "problem": "The father accepts her get; the text says the opposite.",
+   "fix": "He accepts her get (bill of divorce)."
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "in an eye, and it is not [legally] intercourse",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "בעולה משעת העראה שלא לשם"
+   },
+   "problem": "This English belongs to another line (rashi 29); the Hebrew says she is a non-virgin from the time of the initial stage, not for the sake of betrothal.",
+   "fix": "a non-virgin from the time of the initial stage, which was not for the sake of"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "a non-virgin from the time of the initial stage",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "בעין ואינה ביאה"
+   },
+   "problem": "This English belongs to rashi 10; the Hebrew says 'in an eye, and it is not intercourse. He has acquired her - and if he wants'.",
+   "fix": "in an eye, and it is not [legally] intercourse. \"He has acquired her\" - and if he wants"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "does not become pure for her",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "ולא מיטמא לה"
+   },
+   "problem": "Mitamei means becoming ritually impure; the English reverses it.",
+   "fix": "does not become impure for her"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "And one is exempt over her",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "וחייבין עליה"
+   },
+   "problem": "The Hebrew says one is liable, not exempt.",
+   "fix": "\"And one is liable over her"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 366,
+  "rashiLinesChecked": 35,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "Deuteronomy and Leviticus verse wording and numbers checked from memory only, not against a source"
+ ]
+}

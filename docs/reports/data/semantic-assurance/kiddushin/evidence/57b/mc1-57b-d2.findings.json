@@ -1,0 +1,277 @@
+{
+ "reviewId": "mc1-57b-d2",
+ "daf": "57b",
+ "pageReading": "L1-2 (continuing Rav Shmuel bar Rav Yitzchak's objection from 57a): set-aside and worshipped animals are living and forbidden; answer: forbidden to God, permitted to an ordinary person. L2-4 Rabbi Yirmeya: animals that had relations, with witnesses, are living and forbidden; rather Rabbi Yochanan in the name of Rabbi Shimon ben Yochai: most living creatures are not forbidden. L6-8 school of Rabbi Yishmael: 'the field', as a field is permitted so is the bird. L8-13 Gemara: 'field' is needed for a baraita about where to throw it; L13-14 'the field' teaches both. L14-15 Rava: the Torah did not say send away for a mishap. L15-20 nazir's hair: kadosh not kodesh, so no transfer to money. L20-24 firstborn donkey: Rabbi Yehuda forbids, Rabbi Shimon permits; Rav Nachman in the name of Rabba bar Avuh: after the neck is broken, all agree. L24-27 meat in milk: school of Rabbi Yishmael, three verses, eating, benefit, cooking. L27-34 Rabbi Shimon ben Yehuda: forbidden to eat, permitted for benefit, from two verses of holiness. L34-42 courtyard: Rabbi Yochanan in the name of Rabbi Meir, mine/yours; karet only for an offering. L42-43 refutation. L44-57 Abaye: the three 'slaughter' verses and 'when the place is far'; blemished, wild animals, birds; not to eat after the fact; L57-58 cut off at 'only unblemished'.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 single word reverses the statement",
+   "quote": "Just as a field is forbidden, this too is permitted",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "מותרת אף האי נמי מותרת"
+   },
+   "problem": "The Hebrew says the field is permitted, not forbidden.",
+   "fix": "Just as a field is permitted, this too is permitted."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[8].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Shmuel bar Rav Yitzchak (continued from 57a)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "רבא אמר לא אמרה תורה"
+   },
+   "problem": "The reason 'the Torah did not say send away to cause a mishap' is Rava's, named on line 14.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later authority)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "לא אמרה תורה שלח לתקלה"
+   },
+   "problem": "Nothing on the page or its Rashi mentions the Rambam or any ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "fit for an offering, there was no prohibition on the meat",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "כמיתת הבעלים"
+   },
+   "problem": "This is the English of another line. The Hebrew says: the Master (Bava Kamma 44b), 'like the death of the owner'.",
+   "fix": "by the Master (in Bava Kamma, folio 44b): Like the death of the owner,"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "by the Master (in Bava Kamma, folio 44b): Like the death of the owner,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62
+    ],
+    "quote": "ראויה להקרבה לא איתסר בשר"
+   },
+   "problem": "This is the English of line 10. The line says that for what is fit for an offering... the meat was not forbidden.",
+   "fix": "fit for an offering, there was no prohibition on the meat"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "the Temple. \"You slaughter\" - Your ordinary animals, and you do not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "בגבת. חומתה על המדבר"
+   },
+   "problem": "This is the English of line 57. The line is about the sea and Gevat, whose wall is on the desert.",
+   "fix": "the sea. \"In Gevat\" - Its wall is on the desert,"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "the sea. \"In Gevat\" - Its wall is on the desert,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57
+    ],
+    "quote": "אתה זובח. חולין שלך"
+   },
+   "problem": "This is the English of line 12. The line says: to the Temple; 'you slaughter', your ordinary animals, and you do not.",
+   "fix": "the Temple. \"You slaughter\" - Your ordinary animals, and you do not"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed meaning",
+   "quote": "the one sent away is forbidden",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "סברא הוא שהמשולחת מותרת"
+   },
+   "problem": "Rashi says the sent-away bird is permitted.",
+   "fix": "It is reasoning that the one sent away is permitted, for"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "compares three verses that speak of a holy people",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "ולהלן הוא אומר ואנשי קודש"
+   },
+   "problem": "Rabbi Shimon ben Yehuda compares two verses: 'for you are a holy people' and 'people of holiness shall you be'.",
+   "fix": "The other compares two verses that speak of holiness."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (names exchanged)",
+   "quote": "Rabbi Meir",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "אמר ר' יוחנן משום ר' מאיר"
+   },
+   "problem": "The Hebrew has Rabbi Yochanan speaking in the name of Rabbi Meir; the write-up reverses them.",
+   "fix": "Rabbi Yochanan in the name of Rabbi Meir"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[9].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that one of the three is for wild animals",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     73,
+     74
+    ],
+    "quote": "ופירושא חד לחיה וחד"
+   },
+   "problem": "The assignment of the three verses to wild animals, birds and eating after the fact is Rashi's explanation; the Gemara does not say it.",
+   "fix": "Rashi explains that one of the three is for wild animals, one for birds, and one to forbid eating after the fact."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     57
+    ],
+    "quote": "ואין לי אלא תמימים"
+   },
+   "problem": "The page states no halachic ruling, and the discussion is cut off at the foot of the amud.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[6].speaker",
+    "sugyot[4].argumentFlow[7].speaker",
+    "sugyot[4].argumentFlow[8].speaker",
+    "sugyot[4].argumentFlow[9].speaker",
+    "sugyot[4].argumentFlow[10].speaker",
+    "sugyot[4].argumentFlow[11].speaker",
+    "sugyot[4].argumentFlow[12].speaker"
+   ],
+   "severity": "S3",
+   "rule": "S3 layer: words of the teaching Abaye cites",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "לומר לפי שנאמר"
+   },
+   "problem": "The derivations are the text of the early teaching Abaye cites (as the topic's own summary says), but each step names only Abaye.",
+   "fix": "Teaching cited by Abaye",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 200,
+  "rashiLinesChecked": 75,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "The cited Torat Kohanim and Sifrei readings and the other tractate references were not checked against those works."
+ ]
+}

@@ -1,0 +1,230 @@
+{
+ "reviewId": "mc1-4b-d2",
+ "daf": "4b",
+ "pageReading": "L1: end of Mar bar Rav Ashi's statement from 4a ('it teaches us, she shall go out for nothing'). L1-5: the Gemara asks on Mar bar Rav Ashi's 'is it not a kal vachomer' from the saying that the verse writes even what a kal vachomer teaches; answer: only where no other explanation exists. L5-14: a tanna/baraita: 'when a man takes' - taking is with money (field of Ephron); kal vachomer from amah ivriyah, countered by yevamah, countered by document; so the verse says ki yikach. L14-19: Gemara: why a verse? Rav Ashi: the kal vachomer is refuted at its source (amah goes out with money). L19-25: both vayatzah chinam and ki yikach needed. L26-32: baraita: uva'alah teaches intercourse; kal vachomer from yevamah, countered by amah ivriyah (not for marriage). L32-35: Rav Ashi: refuted at source, yevamah is already bound. L36: 'and from where', continues on 5a.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en",
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "\"This one, who is acquired by intercourse\" -",
+   "problem": "The English of Rashi 7 and Rashi 11 is exchanged: line 7 reads 'by money, from a kal vachomer, and why do I need a verse', line 11 reads 'his purchase (Leviticus 25). This one, who is acquired by intercourse'.",
+   "fix": "rashi[7].en: acquired by money, from a kal vachomer, and why do I need a verse? rashi[11].en: his purchase\" (Leviticus 25). \"This one, who is acquired by intercourse\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "מק\"ו ולמה לי קרא"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en",
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "for him to release her with a get without chalitzah, as is derived",
+   "problem": "The English of Rashi 10 and Rashi 14 is exchanged; neither translates its own Hebrew line.",
+   "fix": "rashi[10].en: through this. \"Is acquired by money\" - as is written, \"from the money of; rashi[14].en: for him to release her with a get without chalitzah, as is derived",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "נקנית בכסף. כדכתיב מכסף"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en",
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "from it, as is derived above: there is money for another",
+   "problem": "The English of Rashi 23 and Rashi 30 is exchanged; line 23 says she redeems herself within six, line 30 says 'from it, as derived above, there is money for another master'.",
+   "fix": "rashi[23].en: with money\" - for she redeems herself within six; rashi[30].en: from it, as is derived above: there is money for another",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "שפודה את עצמה בתוך שש"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "So the Mishnah says, \"when a man takes\"",
+   "problem": "The words are תלמוד לומר, the verse (Deuteronomy 24:1) says; no Mishnah says this here.",
+   "fix": "So the verse says, \"when a man takes\".",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "ת\"ל כי יקח איש"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.hint",
+    "sugyot[2].learning.learnerQuestion"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three verses",
+   "problem": "The page discusses two verses, ויצאה חנם and כי יקח איש, not three (the topic's own coreTension says two).",
+   "fix": "\"only one of the two verses about betrothal money\" and \"What does each of the two verses add\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "ואיצטריך למיכתב ויצאה חנם ואיצטריך למיכתב כי יקח"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 adds a rule the page does not say",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "problem": "Nothing on the page speaks of doubt or of stringency; the Gemara only excludes a woman taking a man.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "כתב רחמנא כי יקח ולא כי תקח"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 adds later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "problem": "The page says nothing about later practice.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "כתב רחמנא כי יקח ולא כי תקח"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer: Rashi credited to the Gemara",
+   "quote": "The Gemara states: to learn from it that there is money for another master.",
+   "problem": "These are Rashi's words (entries 29-31); the Gemara on this amud does not say them.",
+   "fix": "Rashi explains: to learn from it that there is money for another master.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "כדיליף לעיל יש כסף לאדון"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The topic is a derivation discussion; its lines state no halachic ruling in so many words and never say the halacha follows anything.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "ובעלה ולמה לי קרא"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Gemara",
+   "problem": "This counterexample is part of the baraita's own back-and-forth (between the kal vachomer and תלמוד לומר ובעלה), as the next step, labelled Baraita, and the parallel step in the money topic show.",
+   "fix": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "אמה העבריה תוכיח שנקנית בכסף ואין"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-004b-l29].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 layer named loosely",
+   "quote": "The Gemara counters: The case of",
+   "problem": "The shown English gives this move to the Gemara; it is a continuation of the baraita.",
+   "fix": "The baraita counters",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-004b-l29",
+    "quote": "אָמָה הָעִבְרִיָּה תּוֹכִיחַ"
+   },
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 42,
+  "segmentsChecked": 13
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna scan",
+  "Visual rendering/layout"
+ ]
+}

@@ -1,0 +1,285 @@
+{
+ "reviewId": "mc1-27a-c8",
+ "daf": "27a",
+ "pageReading": "Lines 1-5: Rabban Gamliel's words continued from 26b: the tenth to Yehoshua with its place rented, another tenth to Akiva ben Yosef for the poor with its place rented; infer goods must be piled; rejected: to spare them trouble. Lines 5-9: Rava bar Yitzchak in Rav's name, two documents (write him the document; on condition you write). Lines 9-14: Rav Chiyya bar Avin in Rav Huna's name, three documents; the third, seller wrote first, document acquired wherever it is once land is possessed. Lines 14-19: infer no piling; document is the bridle of the land; but it was taught with it the Mishnah of property without guarantee; conclude no piling. Lines 19-23: must he say agav; proof from silence rejected by 'acquire'; halakha: no piling, agav and acquire required. Lines 23-26: field sold and goods gift, proven from Yehoshua. Lines 26-31: field to one, goods to another; Akiva proof turned aside (rented for tithe, or hand of the poor). Lines 31-33: Rava, only if he paid for all. Lines 33-42: baraita in support: powers of money, document, possession. Line 43: catchword, next sentence begins.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "a teaching of Rav about three kinds of documents",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "שני שטרות הן"
+   },
+   "problem": "Rav's teaching, reported by Rava bar Yitzchak, is about two documents. The three belong to Rav Huna, so the sentence also makes no sense beside 'Rav Huna's teaching that there are three'.",
+   "fix": "a teaching of Rav about two kinds of documents"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "There are three documents.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "שני שטרות הן"
+   },
+   "problem": "This step reports Rav, who says there are two documents, not three.",
+   "fix": "There are two documents."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states: the trouble of taking the tithes out from there.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "ולהוציא משם"
+   },
+   "problem": "The Gemara says only that he did it so as not to trouble them. The explanation of taking the tithes out from there is Rashi's.",
+   "fix": "Rashi explains: the trouble of taking the tithes out from there."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "The Gemara rejects the proof from Yehoshua for a sale together with a gift.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "ומקומו מושכר לו ש\"מ"
+   },
+   "problem": "The Gemara accepts this proof ('learn from it'); it is the proof from Akiva ben Yosef that is turned aside. It also contradicts the resolution field.",
+   "fix": "The Gemara accepts the proof from Yehoshua for a sale together with a gift."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "תניא כוותיה דרבא"
+   },
+   "problem": "The statement that a baraita was taught in accordance with Rava is the anonymous Gemara citing a baraita. Rava does not say it.",
+   "fix": "Gemara, citing a baraita"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "יפה כח הכסף שהכסף פודין בו"
+   },
+   "problem": "This explanation of what money can do is the baraita's text, not Rava's words.",
+   "fix": "Baraita"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "תניא כוותיה דרבא"
+   },
+   "problem": "Nothing on the page or in its Rashi says anything about the Rambam's ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38
+    ],
+    "quote": "כח שניהם מכח חזקה וכח חזקה מכח שניהם"
+   },
+   "problem": "The lines state no ruling that the halacha follows. The field turns the baraita's comparison into a derived halachic bottom line.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation (line exchanged)",
+   "quote": "before the giving of the money, or",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "בהגפת דלתות אמר לו חזור בך"
+   },
+   "problem": "The English belongs to another line (entry 31). This line is about closing the doors and Rabbi Yochanan telling him to turn back.",
+   "fix": "in closing the doors. He said to him, \"Turn back, for you are one of the singers and I am one of the gatekeepers.\""
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation (line exchanged)",
+   "quote": "in closing the doors [of the Temple]",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "אם קדם. קודם נתינת הכסף או"
+   },
+   "problem": "The English belongs to entry 3. This line explains 'if he went ahead' as before the giving of the money.",
+   "fix": "\"If he went ahead\" - before the giving of the money, or"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation (line exchanged)",
+   "quote": "Rav Chiyya bar Avin said this, and it is not part of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "נקנין עם הקרקע בכסף והכי מסקנא"
+   },
+   "problem": "The English belongs to entry 37. This line says the goods are acquired with the land by money, and so is the conclusion.",
+   "fix": "are acquired with the land by money. And this is the conclusion"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation (line exchanged)",
+   "quote": "are acquired with land by money. And this is the conclusion",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "ר' חייא בר אבין אמר לה ואינה מן"
+   },
+   "problem": "The English belongs to entry 10. This line says Rav Chiyya bar Avin said it and it is not from the Mishnah.",
+   "fix": "Rav Chiyya bar Avin said it, and it is not part of"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "for it is permitted for chaverim",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "שאסור לשהות לחברים"
+   },
+   "problem": "The Hebrew says it is forbidden for chaverim to keep something that is not tithed, not permitted.",
+   "fix": "for it is forbidden for chaverim [those who are careful about tithes] to keep something that is not"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 line translation",
+   "quote": "for he made them agents to acquire it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "שהרי לא עשאן שלוחין לזכות"
+   },
+   "problem": "The line says he did not make them agents; the 'not ... except' is folded into 'only' on the next line, so this line alone reads with the negation missing.",
+   "fix": "for he did not make them agents to acquire it",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 632,
+  "rashiLinesChecked": 64,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "The Tosefta Ketubot 2:3 reference in the shown English of segment l33 cannot be verified from the packet.",
+  "The Bava Batra 167b and Arakhin 11b references were not checked against those pages."
+ ]
+}

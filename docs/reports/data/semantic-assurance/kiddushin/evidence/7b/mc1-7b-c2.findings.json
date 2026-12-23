@@ -1,0 +1,264 @@
+{
+ "reviewId": "mc1-7b-c2",
+ "daf": "7b",
+ "pageReading": "Lines 1-2: three conclusions continued from 7a (living animals are deferred; deferral from the start is deferral; there is deferral in value). Lines 2-16: Rava's chain on betrothal by halves (half a perutah each; a perutah each; today and tomorrow; two halves with one perutah), ending teiku. Lines 16-19: Rava, two daughters to two sons, teiku. Lines 19-23: Rav Pappa, daughter and cow, teiku. Lines 23-26: Rav Ashi, daughter and land, teiku. Lines 26-32: silk betrothal, Rabbah no appraisal, Rav Yosef appraisal; dispute only where he said fifty and it is worth fifty. Lines 32-34: another version, they disagree also for whatever it is worth; Rav Yosef's argument cut off; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Pappa asks about \"your two daughters to my two sons with a perutah\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "בעי רבא שתי בנותיך לשני בני"
+   },
+   "problem": "The two-daughters question is Rava's (line 16), not Rav Pappa's. The topic exchanges the two names in the text, speakers, learning fields and quiz; it contradicts the page summary and the shown English.",
+   "fix": "Rava asks about the two daughters and two sons."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava is asking whether half a perutah is enough to betroth a woman.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "בעי רב פפא בתך ופרתך בפרוטה"
+   },
+   "problem": "The daughter-and-cow question is Rav Pappa's (lines 19-20), not Rava's.",
+   "fix": "Rav Pappa asks about the daughter and the cow."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "an animal owned by three partners",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "ש\"מ בעלי חיים נדחים"
+   },
+   "problem": "The previous amud's lines in the packet say the animal belongs to two partners (בהמה של שני שותפין), not three. The hebrew field quotes this page's line 1, which draws the conclusion from that case.",
+   "fix": "an animal owned by two partners"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page; wrong number",
+   "quote": "views that disagree with the first three conclusions",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "ולא אמרינן אין דיחוי אלא בדבר שהוקדש לגופו"
+   },
+   "problem": "Rashi names a dissenting view only for the first two conclusions (entries 1-2 and 4-5). For deferral in value Rashi only says 'we do not say', with no one who holds otherwise.",
+   "fix": "views that disagree with the first two conclusions"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "Rashi mentions the other view as one that agrees.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "דפליג ואמר אין דיחוי אלא בנראה"
+   },
+   "problem": "Rashi says that view disagrees (דפליג).",
+   "fix": "Rashi mentions the other view as one that disagrees."
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 meaning reversed",
+   "quote": "who agrees and says",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "דפליג ואמר אין דיחוי"
+   },
+   "problem": "דפליג means 'who disagrees', not 'who agrees'.",
+   "fix": "who disagrees and says, that there is deferral only in what was fit"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en",
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "your daughter with a perutah\" - for he surely knows that with less",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "לדמיה שתמכר ויקדשו דמי חציה"
+   },
+   "problem": "The English of entries 9 and 24 is exchanged: entry 9 shows the daughter-and-perutah text and entry 24 (בתך בפרוטה. דמידע ידע דבבציר) shows the text about the animal's value being holy.",
+   "fix": "rashi[9]: for its value, that it be sold and the value of half of it be holy; rashi[24]: \"your daughter with a perutah\" - for he surely knows that with less"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en",
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "[a betrothal] in halves, for half a perutah is not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "שהרי ליקרב לחצאין לא היתה ראויה"
+   },
+   "problem": "The English of entries 10 and 17 is exchanged: entry 10 is about the animal not being fit to be offered in halves, entry 17 (לחצאין הוא דהא חצי פרוטה לאו) about the betrothal not being in halves.",
+   "fix": "rashi[10]: for it was not fit to be offered in halves; rashi[17]: [a betrothal] in halves, for half a perutah is not"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "מתקדשת לחצאין כלל תיקו"
+   },
+   "problem": "Nothing on the page or in Rashi says anything about later practice; the question ends in teiku.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S2",
+   "rule": "wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "בעי רבא חצייך בחצי פרוטה"
+   },
+   "problem": "The question is Rava's (בעי רבא); every following question step of the chain is labelled Rava.",
+   "fix": "Rava",
+   "doubt": true
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states the second side: he surely knows that she is not betrothed with less than a perutah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "דמידע ידע דבבציר מפרוטה לא מקדשה"
+   },
+   "problem": "The reasoning that he surely knows she is not betrothed with less than a perutah is Rashi's, not the Gemara's.",
+   "fix": "Rashi explains the second side: ..."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "רב יוסף אמר צריכי שומא"
+   },
+   "problem": "The amud does not decide between Rabbah and Rav Yosef, and the topic's own resolution says so. No halachic ruling is stated.",
+   "fix": "Leave finalRuling empty."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 130,
+  "rashiLinesChecked": 37,
+  "segmentsChecked": 13
+ },
+ "notChecked": [
+  "Yoma 64a and Sukkah 33b citations in Rashi against those pages"
+ ]
+}

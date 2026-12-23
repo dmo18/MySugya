@@ -1,0 +1,327 @@
+{
+ "reviewId": "mc1-4a-d1",
+ "daf": "4a",
+ "pageReading": "L1-6: the amud opens mid-statement (from 3b): the verse excludes a departure like it. Objection: from the master she leaves entirely, while here she still lacks handing over to the chuppah. Answer: for annulment of vows she has left; a Mishnah on the betrothed na'arah is cited. L6-9: but the verse is needed for the baraita (bagrut / na'arut). L9-11 Ravina: \"en\" could have been written; \"ein\" teaches money for another master, the father.\nL11-21: source for expounding the yod: baraita on \"vezera ein lah\": her offspring's offspring, and invalid offspring. Objection that it was already used; answer: grandchildren need no verse, the verse is for invalid offspring. The tanna knows from two verses, \"me'en Bilam\" and \"me'en yevami\", written without a yod.\nL21-28: both betrothal and handiwork had to be written as the father's (toil / fed by him / comes from elsewhere).\nL28-44: back to the baraita: write na'arut alone. Rabbah: one teaches about the other, as with toshav and sachir; the baraita on these runs L32-38, question and answer both its own. Abaye: there two persons, here one.\nL44-47: Abaye: needed for bagrut of an ailonit. L47-51: Mar bar Rav Ashi objects by kal vachomer, and says it is needed for the validity of the sale of an ailonit. L52 kamashma lan is the catchword; his statement is unfinished here.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.title",
+    "sugyot[4].display.whats",
+    "sugyot[4].learning.coreTension",
+    "sugyot[4].learning.coreMove",
+    "sugyot[4].learning.resolution",
+    "sugyot[4].learning.takeaway.text",
+    "sugyot[4].learning.memoryAnchor",
+    "sugyot[4].argumentFlow[2].speaker",
+    "sugyot[4].argumentFlow[4].speaker",
+    "sugyot[4].misconceptions[0].misconception",
+    "sugyot[4].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Mar bar Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47
+    ],
+    "quote": "מתקיף לה מר בר רב אשי"
+   },
+   "problem": "The objection and the second explanation are by Mar bar Rav Ashi. No \"Mar bar Abaye\" is on the page; the summary and the related-topic note name him correctly, so the screen also contradicts itself.",
+   "fix": "Mar bar Rav Ashi"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.title",
+    "sugyot[4].display.whats",
+    "sugyot[4].learning.coreMove",
+    "sugyot[4].learning.resolution",
+    "sugyot[4].learning.takeaway.text",
+    "sugyot[4].learning.memoryAnchor",
+    "sugyot[4].argumentFlow[0].speaker",
+    "sugyot[4].argumentFlow[1].speaker",
+    "sugyot[4].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45
+    ],
+    "quote": "אמר אביי לא נצרכה אלא לבגר דאילונית"
+   },
+   "problem": "The first answer, that adulthood is needed for the adulthood of an ailonit, is Abaye's, not Rav Ashi's.",
+   "fix": "Abaye"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.learnerQuestion"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "the Mishnah about adulthood",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "ויצאה חנם אלו ימי בגרות"
+   },
+   "problem": "What is asked about is why the verse had to write adulthood. No Mishnah about adulthood is on the page.",
+   "fix": "In what case could the verse about adulthood be needed?"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "אילו כן הייתי אומר תושב זה קנוי קנין שנים"
+   },
+   "problem": "These lines are the continuation of the baraita (introduced by דתניא on line 32), answering its own question in the previous step. They are not Rabbah's words.",
+   "fix": "Baraita"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "אמר רבינא אם כן לימא קרא אן כסף"
+   },
+   "problem": "The page states no halachic ruling here. Ravina gives a derivation from spelling; that the halacha follows it is added.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "The verse was needed for valid offspring.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "כי איצטריך קרא לזרע פסול"
+   },
+   "problem": "The Gemara says the verse was needed for invalid offspring; the step says the opposite.",
+   "fix": "The verse was needed for invalid offspring."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "לדרשא הוא דאתא"
+   },
+   "problem": "The Rambam and later practice are not on this page.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three verses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "מאן בלעם ומאן יבמי דלא כתיב בהו יו\"ד"
+   },
+   "problem": "Only two verses are brought: \"Bilam refuses\" and \"my yavam refuses\".",
+   "fix": "two verses"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three other verses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "מאן בלעם ומאן יבמי דלא כתיב בהו יו\"ד"
+   },
+   "problem": "Only two verses with \"me'en\" are brought, not three.",
+   "fix": "two other verses"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "used for three teachings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     15
+    ],
+    "quote": "זרעה זרע זרעה מנין ת\"ל זרע אין לה עיין לה ואין לי אלא זרע כשר זרע פסול"
+   },
+   "problem": "The baraita uses the phrase for two teachings: her offspring's offspring and invalid offspring.",
+   "fix": "used for two teachings"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong Rashi translation (P7)",
+   "quote": "with a permanent acquisition\" - a Hebrew slave who was pierced [in his ear], in the hands of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "ולקמיה פריך מכי נפקא לה בנערות"
+   },
+   "problem": "The English belongs to Rashi line 48 (the pierced Hebrew slave). This line says that further on the Gemara objects: once she has left in young womanhood.",
+   "fix": "And further on he objects: once she has left in young womanhood,"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong Rashi translation (P7)",
+   "quote": "And further on he objects: once she has left in young womanhood,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48
+    ],
+    "quote": "קנין עולם. עבד עברי הנרצע ביד"
+   },
+   "problem": "The English belongs to Rashi line 16. This line explains the permanent acquisition as a pierced Hebrew slave in the hands of a kohen.",
+   "fix": "with a permanent acquisition\" - a Hebrew slave who was pierced [in his ear], in the hands of"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong Rashi translation (P7)",
+   "quote": "of years\" - one who has not yet reached six years.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "בגרות מאי עבידתיה: אן כסף"
+   },
+   "problem": "The English belongs to Rashi line 51. This line ends the question about adulthood and opens the comment on \"en kasef\".",
+   "fix": "what is adulthood doing here? \"En kasef\" -"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong Rashi translation (P7)",
+   "quote": "what is adulthood doing here? \"En kasef\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "שנים. שלא הגיע לו עדיין שש שנים"
+   },
+   "problem": "The English belongs to Rashi line 17. This line explains \"an acquisition of years\" as one who has not yet reached six years.",
+   "fix": "of years\" - one who has not yet reached six years."
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong Rashi translation (P7)",
+   "quote": "a child of certain permitted unions",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "זרע פסול. כגון ממזר"
+   },
+   "problem": "A mamzer is the child of forbidden unions, not permitted ones; the bracketed gloss is reversed, contradicts \"invalid offspring\", and contradicts the gloss in the write-up.",
+   "fix": "[a child of certain forbidden unions]"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 572,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 22
+ },
+ "notChecked": [
+  "Glosses in the shown English that go beyond the Hebrew and Rashi on this page (for example the age and physical signs of an ailonit at l44) were checked only for contradiction with the page.",
+  "Printed page breaks against a scan of the Vilna page: no scan in the packet."
+ ]
+}

@@ -1,0 +1,339 @@
+{
+ "reviewId": "mc1-5a-c1",
+ "daf": "5a",
+ "pageReading": "Lines 1-5: the baraita begun on 4b asks for the source of betrothal by document, tries an argument from money and refutes it (money redeems hekdesh and second tithe). 5-8: the verse ויצאה והיתה compares betrothal to divorce; then let divorce be by money. 8-14: Abaye: a defender would become an accuser; the same is asked of a document; the texts differ, but the coin is one. 14-20: Rava: וכתב לה, by writing and not by money; why not exclude betrothal by writing? The comparison, and a verse on divorce excludes divorce. 20-24: R. Yosei HaGelili uses that verse otherwise and learns it from ספר כריתות. 24-30: the Rabbis use כריתות for a thing that severs, with a baraita on conditions (forever is not severance, thirty days is); R. Yosei learns that from כרת/כריתות, which the Rabbis do not expound. 31-37: learn one way from two? Document: the others have great benefit; intercourse: the others acquire much; money: the others work against her will, and money does not do so in marriage. 37-39: Rav Huna: chuppah acquires a fortiori from money, which does not let her eat terumah. 39-42: objection from Ulla, by Torah law she eats; the bar is a decree about a cup in her father's house. 42-43: restated, money does not finish and yet acquires; cut off, with the catchword חופה.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].argumentFlow[5].speaker",
+    "sugyot[0].argumentFlow[10].speaker",
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "אמר אביי יאמרו כסף מכניס"
+   },
+   "problem": "Abaye and Rava are exchanged through the whole topic. The defender/accuser answer is Abaye's (lines 8-9); the answer from \"and he writes for her\" is Rava's (lines 14-15).",
+   "fix": "Exchange the names in every listed field: Abaye gives the defender/accuser reason, Rava the verse \"and he writes for her\"; the quiz question says \"Abaye's concern\"."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[10].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "רבא אמר אמר קרא וכתב לה"
+   },
+   "problem": "The step on lines 14-16 is said by Rava, as its own source note also says.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "The Gemara raises this reading and accepts it.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "הא כתיב ויצאה והיתה מקיש"
+   },
+   "problem": "The Gemara rejects this reading, from the comparison and because a verse about divorce excludes divorce, not betrothal. The next sentences of the correction say so too.",
+   "fix": "The Gemara raises this reading and rejects it."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "uses the Mishnah \"and he writes\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "דאפיק ליה להאי קרא לדרשא אחרינא"
+   },
+   "problem": "\"And he writes\" is a verse (האי קרא), not a Mishnah.",
+   "fix": "uses the verse \"and he writes\""
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "אין זה כריתות כל שלשים יום הרי זה כריתות"
+   },
+   "problem": "Nothing on the page speaks of later practice; the baraita only states the two cases.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title",
+    "sugyot[2].display.whats",
+    "sugyot[2].display.hint",
+    "sugyot[2].learning.learnerQuestion",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].argumentFlow[0].label",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "תיתי חדא מתרתי"
+   },
+   "problem": "The Gemara suggests learning one way from two (מתרתי), not from three. There are only three ways in all. The number is wrong through the whole topic.",
+   "fix": "Write \"two\" for the source ways: \"learned from the other two\", \"learning one from two\", \"two of the three ways\", \"and not two of them\", \"the shared side of two of them\", \"the other two share\", \"Let one come from two!\", \"the other two ways\"."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Huna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "והאמר עולא דבר תורה ארוסה"
+   },
+   "problem": "The reason for the decree belongs to the objection brought from Ulla against Rav Huna. Rav Huna does not say it. The topic's own learningBlocker credits Ulla.",
+   "fix": "Gemara, citing Ulla"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42
+    ],
+    "quote": "אלא פריך הכי ומה כסף שאינו גומר קונה"
+   },
+   "problem": "No line states a halachic ruling here. Ulla's statement is quoted as an objection, and the topic's resolution says the discussion is not finished on this amud, so the field must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "\"For a thing that severs\" - that the scroll should separate them,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "הקדש אין הקדישו פדוי דבעינן ונתן הכסף"
+   },
+   "problem": "The English translates Rashi line 10, not this line about redeeming consecrated property.",
+   "fix": "of consecrated property, what he consecrated is not redeemed, for we require \"and he gives the money and it becomes his\". \"This document is separate"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "what he consecrated is not redeemed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "לדבר הכורת שיהא הספר מבדילן"
+   },
+   "problem": "The English translates Rashi line 2, not this line about a thing that severs.",
+   "fix": "\"For a thing that severs\" - that the scroll should separate them,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "against her will, as we derive in Yevamot (daf 54a)",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "ושטר קונה באמה העבריה כדלקמן"
+   },
+   "problem": "The English translates Rashi line 35. This line says that a document acquires with a Hebrew maidservant.",
+   "fix": "and a document acquire with a Hebrew maidservant, as [is said] below"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "and a document acquire with a Hebrew maidservant, as [is said] below",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "דנפקא לן ביבמות"
+   },
+   "problem": "The English translates Rashi line 28. This line says \"against her will, as we derive in Yevamot (54a)\".",
+   "fix": "against her will, as we derive in Yevamot (daf 54a)"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "of her father's domain for her handiwork and for her inheritance.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "ביאה קונה ביבמה"
+   },
+   "problem": "The English translates Rashi line 43. This line says that intercourse acquires with a yevamah and opens the next comment.",
+   "fix": "(daf 14b), [and] intercourse acquires with a yevamah. \"Money"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "(daf 14b), [and] intercourse acquires with a yevamah. \"Money",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43
+    ],
+    "quote": "מרשות אביה למעשה ידיה ולירושתה"
+   },
+   "problem": "The English translates Rashi line 29. This line ends the comment on money not finishing.",
+   "fix": "of her father's domain for her handiwork and for her inheritance."
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-005a-l01].en"
+   ],
+   "severity": "S3",
+   "rule": "wrong layer in an added gloss, P10",
+   "quote": "The Gemara answers: This",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-005a-l01",
+    "quote": "ודין הוא ומה כסף"
+   },
+   "problem": "The added words give the logical argument to the Gemara. Rashi lines 20-22 give it to \"this tanna above\" who argues והלא דין הוא and then needs a verse, and the write-up labels it Baraita. The gloss \"The Gemara refutes this claim\" on the next segment has the same issue.",
+   "fix": "The baraita continues: This is a logical derivation",
+   "doubt": true
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].sourceRefs[1].note",
+    "sugyot[3].quizSeeds[1].sourceRefs[1].note"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "Her brother and her sister",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42
+    ],
+    "quote": "לאחיה ולאחותיה"
+   },
+   "problem": "The note has one sister; the pointed text (לַאֲחוֹתָיהּ) and the topic's own text have \"her sisters\".",
+   "fix": "Her brother and her sisters",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 517,
+  "rashiLinesChecked": 44,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "The Tosefta reference in the shown English of segment l25, and Rashi's daf references: the packet does not hold those texts.",
+  "Letter accuracy of the Hebrew against a scan of the printed page."
+ ]
+}

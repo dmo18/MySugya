@@ -1,0 +1,273 @@
+{
+ "reviewId": "mc1-42b-c6",
+ "daf": "42b",
+ "pageReading": "L1-2: continuation from 42a: one ruling where they erred, one where not; if not, protest is about locations. L2-5: Rav Nachman: brothers who divide are like purchasers: under a sixth stands, over void, exactly a sixth stands and overcharge returned. L5-20: Rava limits each (agent; agreed court appraisal, per mishna and Rabban Shimon ben Gamliel; only movables, land has no overcharge only if divided by value, else as Rabba's measure/weight/number rule). L20-26: mishna on sending fire; why not agent like himself: no agent for transgression. L26-35: baraita on misuse; learned from teruma; not generalized since misuse and misappropriation are two verses as one. L36-44: baraita of Beit Shammai and Beit Hillel on 'every matter of trespass'. L44-46: fine for Beit Hillel, for Beit Shammai the question is cut off; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].argumentFlow[5].speaker",
+    "sugyot[1].argumentFlow[6].speaker",
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P8",
+   "quote": "Rabba then limits each rule",
+   "problem": "Rava and Rabba are exchanged throughout the topic. Rava (רבא) gives the three limits on Rav Nachman; Rabba (רבה, line 18) states the rule about measure, weight and number.",
+   "fix": "Rava for the limits (title, whats, coreMove, resolution, blocker, steps 2 to 6, correction's first name); Rabba for the measure rule (step 7 speaker, whats and correction's second name).",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "אמר רבא הא דאמרן"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added fact beyond the page",
+   "quote": "The Rambam rules in accordance with this view",
+   "problem": "Nothing on the page or in Rashi says how the Rambam rules.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "האחין שחלקו הרי הן כלקוחות"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The lines only explain what a protest would be about; they state no ruling that the halakha follows it.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "יכולים למחות ברוחות"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / wrong layer",
+   "quote": "Baraita: Beit Shammai and Beit Hillel",
+   "problem": "The fire case is a mishna (דתנן), and Beit Shammai and Beit Hillel say nothing in it.",
+   "fix": "Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "והא דתנן השולח את הבעירה"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "says that he is exempt in the law of Heaven",
+   "problem": "The mishna says he is liable in the law of Heaven, not exempt.",
+   "fix": "The mishna exempts him in human law but says that he is liable in the law of Heaven.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     22
+    ],
+    "quote": "וחייב בדיני שמים"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].argumentFlow[6].text",
+    "sugyot[2].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three verses that come as one",
+   "problem": "The Gemara speaks of two verses (misuse and misappropriating a deposit), not three.",
+   "fix": "two verses that come as one; agency for a transgression taught in two places.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "שני כתובים הבאים כאחד"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[8].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Beit Hillel's use of the Mishnah",
+   "problem": "The step is about why the verse 'for every matter of trespass' is needed, inside a baraita; no Mishnah is used.",
+   "fix": "Beit Hillel's use of the verse",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     42
+    ],
+    "quote": "על כל דבר פשע למה לי"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en",
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English exchanged between lines)",
+   "quote": "for a matter of transgression, so that the one who sent him would be liable",
+   "problem": "The English of Rashi lines 3 and 30 is exchanged: line 3 is about the mother's field and the law of purchasers, line 30 about agency for transgression.",
+   "fix": "Swap the two English lines.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     3
+    ],
+    "quote": "כך דינן של לקוחות קצוב"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en",
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English exchanged between lines)",
+   "quote": "non-sacred, and handed it to an agent to buy with it",
+   "problem": "The English of Rashi lines 9 and 34 is exchanged: line 9 is about appraisal by three who are a court, line 34 about non-sacred money given to an agent.",
+   "fix": "Swap the two English lines.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9,
+     9
+    ],
+    "quote": "הנכסים בשלשה שהן ב\"ד אבל קבלו"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "to be exempt for all accidents that happen to it",
+   "problem": "Rashi says he becomes liable for all accidents, not exempt.",
+   "fix": "to become liable for all accidents that happen to it,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52,
+     52
+    ],
+    "quote": "להתחייב בכל אונסין"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S3",
+   "rule": "P6 spelling of a name",
+   "quote": "Ravan Shimon ben Gamliel",
+   "problem": "The title is Rabban; 'Ravan' is a misspelling, used twice in this step.",
+   "fix": "Rabban Shimon ben Gamliel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     13
+    ],
+    "quote": "רשב\"ג"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "glossary[1].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "returned when it is exactly a sixth",
+   "problem": "The definition of ona'ah mentions only the exact sixth and does not say that it depends on the case (less stands, more voids).",
+   "fix": "An error in price; at exactly a sixth the sale stands and it is returned.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "בטל מקח שתות קנה ומחזיר אונאה"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 110,
+  "rashiLinesChecked": 57,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Tractate folio references cited in the Sefaria English and in Rashi (Ketubot 99b, Bava Kamma 59b, Bava Metzia 49b, Me'ila 18b) were not verified against those pages",
+  "Related sugya ids on 42a and 43a beyond the context lines shown"
+ ]
+}

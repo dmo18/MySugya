@@ -1,0 +1,276 @@
+{
+ "reviewId": "mc1-5b-c1",
+ "daf": "5b",
+ "pageReading": "Lines 1-14: end of the a fortiori begun on 5a: chuppah, which completes, should acquire. Money is special (redeems hekdesh and second tithe); intercourse answers; it is special (acquires a yevamah); money answers; the shared side is acquiring elsewhere and here, so chuppah too. Objection: their benefit is great; a document answers; it releases a Jewish woman; money and intercourse answer; shared side again. Objection: all exist against her will. Rav Huna: money in marriage is not found against her will (Rashi: still it acquires, even against her will when a father accepts for a minor daughter).\n15-24: Rava, two refutations: we learned three, not four; and chuppah completes only by way of kiddushin. Abaye answers: the tanna teaches only what is explicit; Rav Huna means that money does not complete after money and acquires, so chuppah, which completes after money, surely does.\n24-39: Baraita: he gave and he spoke, betrothed; she gave and she spoke, not. Rav Pappa: the two clauses imply opposite things when he gave and she spoke. Reisha exact, seifa for no purpose; rejected, since it would contradict. Reading 1: that case is as if she gave and spoke, no betrothal. Reading 2: uncertain, rabbinic concern. Not decided.\n39-48: Shmuel: words about her work in betrothal and divorce; words about himself leave no room for concern. Rav Pappa to Abaye: does Shmuel hold that unclear handles are handles? But Shmuel required a nazir passing by for \"I will be\". Answer: he said \"to me\". If so, what does he teach? \"These\" - cut off; line 48 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.title",
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.learnerQuestion",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].argumentFlow[0].speaker",
+    "sugyot[3].argumentFlow[1].speaker",
+    "sugyot[3].argumentFlow[2].speaker",
+    "sugyot[3].argumentFlow[3].speaker",
+    "sugyot[3].argumentFlow[3].text",
+    "sugyot[3].argumentFlow[4].speaker",
+    "sugyot[3].argumentFlow[4].text",
+    "sugyot[3].misconceptions[0].misconception",
+    "sugyot[3].misconceptions[0].correction",
+    "sugyot[3].quizSeeds[0].question",
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Pappa lists what a man can say when he gives money or something worth money",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "אמר ליה רב פפא לאביי למימרא דסבר שמואל"
+   },
+   "problem": "Shmuel and Rav Pappa are exchanged through the whole topic. Line 39 (אמר שמואל בקידושין) gives the lists to Shmuel, line 46 (ואמר שמואל) gives him the nazir statement, and lines 43-44 have Rav Pappa asking Abaye about Shmuel. The summary has it right.",
+   "fix": "Exchange the names back in every listed field: Shmuel lists the wordings and made the nazir statement; Rav Pappa puts the question and the objection to Abaye."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: If Shmuel speaks of a man who said \"to me\", what is he teaching us?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "אי הכי מאי קמ\"ל הני לישני"
+   },
+   "problem": "A bottom line is given although the topic ends in an open question cut off at the foot of the amud. No halachic conclusion stands on these lines, and the resolution field says the question is still open.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: a single case turned into a general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "ספיקא היא וחיישינן מדרבנן"
+   },
+   "problem": "The lines say only that this one case is uncertain and that there is a rabbinic concern. They state no general rule about doubts.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "ואב\"א נתן הוא ואמר הוא מקודשת"
+   },
+   "problem": "ואיבעית אימא is the Gemara offering a second reading of the baraita, not the baraita speaking.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].argumentFlow[2].label",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three clauses point in opposite directions ... There are three questions in each case ... The three clauses conflict ... Neither of the Gemara's three readings ... How do the Gemara's three readings differ",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "רישא דוקא סיפא כדי נסבה"
+   },
+   "problem": "The number is two each time: the baraita has a first and a second clause (reisha and seifa), the Gemara gives two readings (הכי קאמר and ואיבעית אימא), and the questions listed are who gave and who spoke.",
+   "fix": "Change \"three\" to \"two\" in each of these places."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that it is the view that chuppah acquires without money.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "להא דאמרת חופה קונה בלא כסף"
+   },
+   "problem": "The Gemara says only \"two refutations of the matter\". It is Rashi who explains that the matter is the statement that chuppah acquires without money, as this topic's own first step says.",
+   "fix": "Rashi explains that it is the view that chuppah acquires without money."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[10].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "as when a father rejects betrothal for his minor daughter",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "כגון אב מקבל קידושין לבת קטנה"
+   },
+   "problem": "מקבל means accepts. Rashi's case is a father who accepts betrothal for his minor daughter, so that it takes effect even against her will; a rejection would show nothing.",
+   "fix": "as when a father accepts betrothal for his minor daughter"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew (P7)",
+   "quote": "as when a father rejects",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "כגון אב מקבל קידושין"
+   },
+   "problem": "מקבל means accepts, not rejects.",
+   "fix": "found elsewhere against her will\" - and even so it acquires here, and even against her will, as when a father accepts"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en",
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "nazir was passing before him\" - for certainly he is saying ... kiddushin? \"You are hereby betrothed [mekudeshet] to me\" - or",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12,
+     12
+    ],
+    "quote": "קידושין הרי את מקודשת לי או"
+   },
+   "problem": "The English of entries 12 and 41 is exchanged. Entry 12 is about \"you are hereby betrothed to me\"; entry 41 (נזיר עובר לפניו. דודאי אהיה אף) is about the nazir.",
+   "fix": "rashi[12]: kiddushin? \"You are hereby betrothed [mekudeshet] to me\" - or. rashi[41]: nazir was passing before him\" - for certainly he is saying, \"I will be, I too,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en",
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "a betrothal, and the betrothal of the second took effect; or ... something that contradicts the first clause",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14,
+     14
+    ],
+    "quote": "מילתא דסתרא לרישא בתמיה וכי"
+   },
+   "problem": "The English of entries 14 and 26 is exchanged. Entry 14 is about a second clause contradicting the first; entry 26 (הראשון קידושין וחלו קידושי שני או) is about the betrothals of the first and second man.",
+   "fix": "rashi[14]: something that contradicts the first clause\" - in astonishment. And when. rashi[26]: a betrothal, and the betrothal of the second took effect; or"
+  },
+  {
+   "id": "F11",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-005b-l01].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 added gloss, loosely worded",
+   "quote": "despite the fact that it is not a valid mode of acquisition in any other case",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-005b-l01",
+    "quote": "ביאה תוכיח"
+   },
+   "problem": "The added gloss says intercourse acquires in no other case, but the very next line (3) says that it acquires a yevamah (שכן קונה ביבמה).",
+   "fix": "despite the fact that consecrated property and second tithe cannot be redeemed with it",
+   "doubt": true
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-005b-l13].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 added gloss, loosely worded",
+   "quote": "all effect acquisition of a woman against her will",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-005b-l13",
+    "quote": "שכן ישנן בעל כרחה"
+   },
+   "problem": "The added gloss counts a bill of divorce among modes that acquire a woman. The Hebrew says only that they exist against her will, and Rashi names the document in divorce, which releases her.",
+   "fix": "all take effect with regard to a woman against her will",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 401,
+  "rashiLinesChecked": 43,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "Hebrew letters and Vilna line breaks against a printed page",
+  "The Tosefta and Nazir references in the shown English, which cannot be shown from the packet"
+ ]
+}

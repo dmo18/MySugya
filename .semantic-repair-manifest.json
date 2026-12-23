@@ -5,7 +5,7 @@
   "pages": [
     {
       "schemaVersion": "1.0",
-      "type": "semantic-daf-repair",
+      "type": "semantic-daf-certify",
       "module": "kiddushin",
       "daf": "42a",
       "sugyaIds": [
@@ -13,7 +13,45 @@
         "kiddushin-042a-s02",
         "kiddushin-042a-s03"
       ],
-      "firstReviewId": "mc1-42a-c3",
+      "firstReviewId": "mc1-42a-c7",
+      "policy": {
+        "sourceFirst": true,
+        "independentSecondPassRequired": true,
+        "rawSourceImmutable": true,
+        "rashiTranslationsImmutable": true,
+        "certificationRegistryRequired": true
+      }
+    },
+    {
+      "schemaVersion": "1.0",
+      "type": "semantic-daf-repair",
+      "module": "kiddushin",
+      "daf": "42b",
+      "sugyaIds": [
+        "kiddushin-042b-s01",
+        "kiddushin-042b-s02",
+        "kiddushin-042b-s03"
+      ],
+      "firstReviewId": "mc1-42b-c5",
+      "policy": {
+        "sourceFirst": true,
+        "independentSecondPassRequired": true,
+        "rawSourceImmutable": true,
+        "rashiTranslationsImmutable": true,
+        "certificationRegistryRequired": true
+      }
+    },
+    {
+      "schemaVersion": "1.0",
+      "type": "semantic-daf-certify",
+      "module": "kiddushin",
+      "daf": "44b",
+      "sugyaIds": [
+        "kiddushin-044b-s01",
+        "kiddushin-044b-s02",
+        "kiddushin-044b-s03"
+      ],
+      "firstReviewId": "mc1-44b-c3",
       "policy": {
         "sourceFirst": true,
         "independentSecondPassRequired": true,

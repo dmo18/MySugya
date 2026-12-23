@@ -1,0 +1,25 @@
+# English correction, Kiddushin 22b
+
+Correction of Sefaria's English, shown as an overlay marked "Corrected". Sefaria's text stays verbatim in the source layer.
+
+## kiddushin-022b-l38
+
+- Why: The old wording is a held reading, not a plain error; it clashes with the Rashi printed on this page. The current explanation (the first tanna also said lifting works) is a recognised reading: Rashbam on the parallel passage in Bava Batra 53b asks how Rabbi Shimon answers him, since at first glance he says the same as the first tanna, and the Steinsaltz Hebrew commentary says the same here. Rashi printed on Kiddushin 22b explains the question differently: what does ordinary lifting, where the buyer lifts the object, have to do with lifting here, where the slave lifts the buyer. The proposed sentence states that Rashi accurately and leads properly into Rav Ashi's answer.
+- Sefaria: § <b>The Sages taught</b> (<i>Tosefta</i> 1:5): <b>How</b> does one acquire a slave <b>through possession?</b> If the slave <b>removes</b> the master’s <b>shoe,</b> or <b>carries his garments after him to the bathhouse,</b> or <b>undresses him,</b> or <b>bathes him,</b> or <b>anoints him,</b> or <b>scrubs</b> the oil off him, or <b>dresses him,</b> or <b>puts on his shoes, or lifts him,</b> the master <b>acquires him. Rabbi Shimon says:</b> Acquisition through the mode of <b>possession should not be considered greater than</b> acquisition using the mode of <b>lifting, as lifting acquires</b> property <b>in any situation.</b> With regard to this last statement the Gemara asks: <b>What is</b> Rabbi Shimon <b>saying</b> here? The first <i>tanna</i> also said that a slave can be acquired by lifting.
+- Corrected: § <b>The Sages taught</b> (<i>Tosefta</i> 1:5): <b>How</b> does one acquire a slave <b>through possession?</b> If the slave <b>removes</b> the master’s <b>shoe,</b> or <b>carries his garments after him to the bathhouse,</b> or <b>undresses him,</b> or <b>bathes him,</b> or <b>anoints him,</b> or <b>scrubs</b> the oil off him, or <b>dresses him,</b> or <b>puts on his shoes, or lifts him,</b> the master <b>acquires him. Rabbi Shimon says:</b> Acquisition through the mode of <b>possession should not be considered greater than</b> acquisition using the mode of <b>lifting, as lifting acquires</b> property <b>in any situation.</b> With regard to this last statement the Gemara asks: <b>What is</b> Rabbi Shimon <b>saying</b> here? How is lifting in general, where the buyer lifts the item, relevant to lifting here, where the slave lifts the master?
+- Blind outside checker A (opus): IMPROVE. The current explanation (the first tanna also said lifting works) is a recognised reading: Rashbam on the parallel passage in Bava Batra 53b asks how Rabbi Shimon answers him, since at first glance he says the same as the first tanna, and the Steinsaltz Hebrew commentary says the same here. Rashi printed on Kiddushin 22b explains the question differently: what does ordinary lifting, where the buyer lifts the object, have to do with lifting here, where the slave lifts the buyer. The proposed sentence states that Rashi accurately and leads properly into Rav Ashi's answer. Its sources:
+  - Rashi: https://www.sefaria.org/api/v3/texts/Rashi_on_Kiddushin_22b%3A15
+  - Rashbam on Bava Batra 53b: https://www.sefaria.org/api/v3/texts/Rashbam_on_Bava_Batra.53b.9?version=hebrew
+  - Steinsaltz Hebrew commentary: https://www.sefaria.org/api/v3/texts/Steinsaltz_on_Kiddushin_22b%3A15
+  - Soncino English: https://www.halakhah.com/pdf/nashim/Kiddushin.pdf
+  - Goldschmidt German: https://www.sefaria.org/api/v3/texts/Kiddushin.22b.15?version=german
+  - Kollel Iyun Hadaf outline: https://www.dafyomi.co.il/kidushin/points/kd-ps-022.htm
+  - Ritva: https://www.sefaria.org/api/v3/texts/Ritva_on_Kiddushin_22b%3A8
+- Blind outside checker B (sonnet): IMPROVE. Steinsaltz's Hebrew commentary holds the current reading (the difficulty is that the first tanna also lets lifting acquire). Rashi on the page says the question is how ordinary lifting (buyer lifts the object) bears on this case (the slave lifts the buyer). The proposal states Rashi correctly and leads into Rav Ashi's answer. Its sources:
+  - Rashi 22b: https://www.sefaria.org/api/v3/texts/Rashi_on_Kiddushin.22b.15
+  - Steinsaltz Hebrew commentary: https://www.sefaria.org/api/v3/texts/Steinsaltz_on_Kiddushin.22b.15
+  - Soncino English: https://halakhah.com/pdf/nashim/Kiddushin.pdf
+  - Goldschmidt German: https://www.sefaria.org/api/texts/Kiddushin.22b?ven=Talmud%20Bavli.%20German%20trans.%20by%20Lazarus%20Goldschmidt%2C%201929%20%5Bde%5D&context=0
+  - Kollel Iyun Hadaf outline: https://www.dafyomi.co.il/kidushin/points/kd-ps-022.htm
+  - Ritva 22b: https://www.sefaria.org/api/v3/texts/Ritva_on_Kiddushin.22b.8
+- Approval: Standing approval of the owner (decision card 2026-12-09, docs/sefaria-english-corrections.md, held reading that clashes with the page's own Rashi, corrected while the page is being measured). Verdicts on 2026-12-22: opus IMPROVE, sonnet IMPROVE; each found the new wording right.

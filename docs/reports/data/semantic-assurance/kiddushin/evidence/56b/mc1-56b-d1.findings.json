@@ -1,0 +1,247 @@
+{
+ "reviewId": "mc1-56b-d1",
+ "daf": "56b",
+ "pageReading": "Lines 1-5: end of Shmuel's answer (where the seller fled); had he not fled, the seller would be penalized (Rashi: in wonder); why not the buyer; not the mouse but the hole stole; without the mouse what does the hole do; the penalty goes where the prohibited item is. Lines 5-9 Mishnah: nine forbidden things, not betrothed; with their sale money, betrothed. Lines 9-13: baraita, orla forbidden for eating, benefit, dyeing, lighting. Lines 14-18: vineyard mixtures, Chizkiyah 'be burned', Rav Ashi 'be holy', rejected because holy things pass status to their money; Chizkiyah preferred. Lines 18-26: baraita on the stoned ox: eating forbidden even if slaughtered after the verdict; benefit from 'the owner is clear', explained by Shimon ben Zoma. Lines 26-34: perhaps the verse forbids benefit from a stoned ox, as Rabbi Abbahu said in the name of Rabbi Elazar. Lines 35-39: two answers (it should say 'not benefit'; 'its flesh' teaches that even slaughtered like meat it is forbidden). Lines 40-44: Mar Zutra, perhaps only with a stone; no knife is written in the Torah, and a baraita allows any tool. Lines 44-51: 'the owner is clear' is for the hide; tannaim who use it for half ransom and offspring learn the hide from 'et'; 'and the other?' is left open. Line 52 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 wrong translation",
+   "quote": "\"But say that this applies\" - That the verse taught us that even",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "למוכר: אלא חורא גנב. אלמלא חור שהעכבר מצניע גניבתו שם"
+   },
+   "problem": "The English belongs to Rashi 55 (Mar Zutra's objection). This line finishes 'the seller' and explains the hole that stole.",
+   "fix": "the seller?\" \"But the hole stole\" - Were it not for a hole where the mouse hides what it stole,"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 wrong translation",
+   "quote": "\"But the hole stole\" - Were it not for a hole where the mouse hides what it stole,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55
+    ],
+    "quote": "ואימא ה\"מ. דאשמעינן קרא דאפילו"
+   },
+   "problem": "The English belongs to Rashi 2 (the mouse and the hole). This line opens Mar Zutra's objection.",
+   "fix": "\"But say that this applies\" - That the verse taught us that even"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed word",
+   "quote": "things permitted for benefit",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "דכולהו איסורי הנאה נינהו"
+   },
+   "problem": "Rashi says all of them are forbidden for benefit; the English says permitted.",
+   "fix": "For all of them are things forbidden for benefit, as is derived in the Gemara."
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 wrong translation",
+   "quote": "in the Torah\" - About slaughter; and since that is so,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "דמדאיצטריך לפרש בנבילה לגר אשר"
+   },
+   "problem": "The English belongs to Rashi 60. This line is about the verse having to spell out permission for a neveilah.",
+   "fix": "For since it was necessary to spell out about a neveilah, \"To the stranger who is"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 wrong translation",
+   "quote": "For since it was necessary to spell out about a neveilah, \"To the stranger who is",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60
+    ],
+    "quote": "באורייתא. אצל שחיטה וכיון דהכי"
+   },
+   "problem": "The English belongs to Rashi 30. This line finishes 'is a knife written in the Torah' and explains it as about slaughter.",
+   "fix": "in the Torah\" - About slaughter; and since that is so,"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[4].text",
+    "sugyot[3].argumentFlow[5].speaker",
+    "sugyot[3].misconceptions[1].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "in the name of Rabbi Abbahu",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "דא\"ר אבהו א\"ר אלעזר כל מקום"
+   },
+   "problem": "The two sages are exchanged. Rabbi Abbahu reports it in the name of Rabbi Elazar, not the reverse.",
+   "fix": "Rabbi Abbahu in the name of Rabbi Elazar, in every listed field (and 'Rabbi Abbahu's statement' in learning.ahaMoment for consistency)."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "even though he slaughtered it like meat, it is permitted",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "אע\"ג דשחטיה כעין בשר אסור"
+   },
+   "problem": "The Gemara says it is forbidden even when slaughtered like meat; the step says permitted. It also contradicts the topic's own memoryAnchor.",
+   "fix": "They teach that even though he slaughtered it like meat, it is forbidden."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "באכילה בהנאה מנין ת\"ל ובעל השור נקי"
+   },
+   "problem": "The question about benefit and its verse continue the baraita that began with דתניא on line 19 (as the shown English also says), but the step is credited to the Gemara.",
+   "fix": "Baraita"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line; beyond the page",
+   "quote": "The halacha follows this conclusion: Here the prohibition of eating is already known",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "הכא איסור אכילה מסקול יסקל נפקא"
+   },
+   "problem": "No line of this topic states that the halacha follows anything. This is an analytical derivation of a verse, presented as a halachic ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page, later practice added",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "אלא מחוורתא כדחזקיה"
+   },
+   "problem": "Neither the Gemara nor Rashi on this page mentions the Rambam or a later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Something holy does three things at once",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "מה קדש תופס את דמיו ויוצא לחולין"
+   },
+   "problem": "The Gemara names two effects, and the sentence itself lists only two: it takes hold of its money and it becomes ordinary.",
+   "fix": "Something holy does two things at once"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "One word, tikdash, with three paths",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15
+    ],
+    "quote": "פן תקדש פן תוקד אש רב אשי אמר פן יהיה"
+   },
+   "problem": "Only two readings of tikdash are given, Chizkiyah's and Rav Ashi's, and the item itself lists two.",
+   "fix": "One word, tikdash, with two paths"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 128,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Rashi's cross references to Pesachim 22a and Bava Kamma 41b: those pages are not in the packet.",
+  "The shown English gloss that the leper's birds are 'designated for his offering' (segment l05): nothing on this page confirms or contradicts it."
+ ]
+}

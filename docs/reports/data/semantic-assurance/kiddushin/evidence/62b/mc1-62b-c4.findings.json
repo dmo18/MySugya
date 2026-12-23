@@ -1,0 +1,243 @@
+{
+ "reviewId": "mc1-62b-c4",
+ "daf": "62b",
+ "pageReading": "Lines 1-2: (continuing R. Yochanan from 62a) a convert needs three, since 'mishpat' is written; who says three will attend. 2-6: R. Abba bar Memel objects from a man giving a perutah to his slave woman for after he frees her; answered: there she is first an animal, later another mind. 7-10: R. Oshaya's man who says to his wife 'after I divorce you' - not betrothed; for R. Yochanan? divorce is in his power, betrothal is not. 11-16: resolve Rav Oshaya's question of two perutot (today and after divorce); rejected: perhaps as it takes hold now it takes hold later. 16-28: baraita like R. Yochanan: no terumah from picked for attached; 'when they are picked' stands; R. Eliezer ben Yaakov: even 'when they reach a third and are picked'. 28-32: Rabba: only shachat, not agam; Rav Yosef: even agam; R. Elazar cites a verse for agam. 33-38: baraita on 'if your wife bears a girl', R. Chanina: only if not pregnant; per Rabba noticeable, per Rav Yosef even not. 38-46: second version: bei kivsha vs bei shakya; baraita then with noticeable fetus, according to all. 46-50: Abaye: R. Eliezer ben Yaakov, Rabbi, R. Meir hold one can transfer what is not yet in the world; sources begin, Rabbi's baraita cut off; 'lo' catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].argumentFlow[6].label",
+    "sugyot[0].argumentFlow[6].text",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].misconceptions[1].misconception",
+    "sugyot[0].visualizableElements[2].item",
+    "sugyot[0].quizSeeds[1].question",
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "הנותן שתי פרוטות"
+   },
+   "problem": "The page says two perutot (שתי פרוטות), one for today and one for after divorce; these fields say three (or 'separates the three'). This contradicts the page summary.",
+   "fix": "two perutot (and 'the two' in the misconception correction)"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 direction reversed",
+   "quote": "Yet it rejects words about the same produce when they are set for the time it is picked",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "אבל אמר לכשיתלשו ונתלשו דבריו"
+   },
+   "problem": "The baraita accepts such words: if he said 'when they are picked' and they were picked, his words stand.",
+   "fix": "Yet it accepts words about the same produce when they are set for the time it is picked."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.learnerQuestion",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].argumentFlow[6].text",
+    "sugyot[2].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name",
+   "quote": "Rabbi Elazar ben Yaakov",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "לא א\"ר אליעזר בן יעקב"
+   },
+   "problem": "The Sage is Rabbi Eliezer ben Yaakov, not Rabbi Elazar ben Yaakov.",
+   "fix": "Rabbi Eliezer ben Yaakov"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Eliezer",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-062b-l28",
+    "quote": "אָמַר רַבִּי אֶלְעָזָר"
+   },
+   "problem": "The verse about agam is brought by Rabbi Elazar, not Rabbi Eliezer.",
+   "fix": "Rabbi Elazar"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Elazar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "ואיכא דאמרי אמר"
+   },
+   "problem": "The second version of the dispute is reported as 'some say: Rabba said ... Rav Yosef said'; Rabbi Elazar does not speak here.",
+   "fix": "Some say (Rabba and Rav Yosef)"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46
+    ],
+    "quote": "כשהוכר עוברה ודברי הכל"
+   },
+   "problem": "The page states nothing about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "כמאן אי כרבה כשהוכר עוברה"
+   },
+   "problem": "The topic is an analytical dispute with no stated ruling; the field declares a halacha and fills it with the takeaway.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.resolution"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Mishnah for Rabbi is introduced",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49
+    ],
+    "quote": "רבי דתניא"
+   },
+   "problem": "The source introduced for Rabbi is a baraita (דתניא), not a Mishnah.",
+   "fix": "The baraita for Rabbi is introduced"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en",
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English wrong",
+   "quote": "If like Rabba",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "תניא כוותיה דרבי יוחנן"
+   },
+   "problem": "The English of Rashi 24 and 51 is exchanged: 24 is 'It was taught in accordance with Rabbi Yochanan - That whatever is in his power', 51 is 'If like Rabba - he holds, who set the words of Rabbi'.",
+   "fix": "Swap the two English lines."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en",
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English wrong",
+   "quote": "that it is something that has not come into the world at all that one cannot",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "ואין בידו לתלוש ולהפריש"
+   },
+   "problem": "The English of Rashi 31 and 49 is exchanged.",
+   "fix": "Swap the two English lines."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en",
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English wrong",
+   "quote": "kind, which needs to be watered, he did not say it,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53
+    ],
+    "quote": "בשהוכר עוברה וכדרבי אליעזר"
+   },
+   "problem": "The English of Rashi 53 and 62 is exchanged.",
+   "fix": "Swap the two English lines."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 473,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Rashi's cited passages in Yevamot, Rosh HaShanah and Eruvin, which are not in the packet"
+ ]
+}

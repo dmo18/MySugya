@@ -1,0 +1,301 @@
+{
+ "reviewId": "mc1-8a-d2",
+ "daf": "8a",
+ "pageReading": "L1-17: end of Rav Yosef's view that an item worth money must be set; baraita on a Hebrew slave (money, not grain and vessels); he rules out 'no acquisition at all' and 'less than a perutah', leaving worth a perutah but not set; the other view reads it as excluding chalipin; Rav Nachman (produce not usable for chalipin) forces the less-than-a-perutah reading, with 'not only money' reasoning. L18-31: Rav Yosef's second baraita, calf or cloak for redeeming a son; answered as not worth five but the priest accepted it; Rav Kahana; Rav Ashi limits it; Mar bar Rav Ashi bought a cloth worth ten for thirteen. L31-47: Rabbi Elazar: maneh said, dinar given, betrothed and completes, as on condition; Rav Huna in Rav's name: on condition is from now; objection from the counting-out baraita; answer 'this maneh'; challenge from the later clause; it explains the first; support offered and rejected; Rav Ashi: counting out differs. L47-50: copper dinar (night or mixed in), bad dinar (Rav Pappa: passes with difficulty); Rava in Rav Nachman's name: collateral, not betrothed; L51 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[9].speaker",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].misconceptions[1].misconception",
+    "sugyot[2].misconceptions[1].correction",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, two sages exchanged",
+   "quote": "Rav Ashi says that if a man says",
+   "problem": "Throughout the topic Rabbi Elazar and Rav Ashi are exchanged. Rabbi Elazar states the ruling about the maneh and one dinar (line 31); Rav Ashi gives the answer that counting out is different (line 47).",
+   "fix": "Put Rabbi Elazar for the opening ruling and Rav Ashi for the counting-out answer in every listed field.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "אמר רבי אלעזר"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "explained here in four ways",
+   "problem": "Only three readings are given, both on the page and in this sentence: value not set, chalipin excluded, less than a perutah.",
+   "fix": "explained here in three ways",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "בתורת תבואה וכלים"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (accepts/rejects)",
+   "quote": "Rav Yosef accepts this from the verse",
+   "problem": "The misconception is that an item worth money can never be used; Rav Yosef rejects it from the verse, he does not accept it.",
+   "fix": "Rav Yosef rejects this from the verse \"he shall give back his redemption\"...",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "ישיב גאולתו אמר רחמנא לרבות שוה"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added sentence beyond the page (later practice)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "Neither the Gemara nor Rashi on the page says anything about the Rambam.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "לדידי חזי לי חמש סלעים"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Pappa",
+   "problem": "The answer about night or among the coins is the anonymous Gemara; Rav Pappa speaks only about the bad dinar on line 49.",
+   "fix": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48
+    ],
+    "quote": "לא צריכא דיהביה ניהליה בליליא"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The page states no halachic ruling here; Rav Pappa only explains the case of the baraita.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49,
+     50
+    ],
+    "quote": "כגון דנפיק על ידי"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states the objection: the betrothal does not take effect until she receives all of it",
+   "problem": "The Gemara only says מיתיבי and quotes the baraita. The spelled-out objection, that betrothal does not take effect until she receives all of it and you said she is betrothed, is Rashi's.",
+   "fix": "Rashi states the objection: ...",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "שאין הקידושין חלין"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English belongs to another Rashi line",
+   "quote": "at your valuation, silver of five shekels",
+   "problem": "This English is not the line's Hebrew (it is swapped with line 28).",
+   "fix": "for it could have written \"according to them his redemption\"; [it comes] to include an item worth money for the matter of redemption.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "דמצי למכתב לפיהן"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English belongs to another Rashi line",
+   "quote": "for it could have written",
+   "problem": "This English is not the line's Hebrew (swapped with line 4).",
+   "fix": "at your valuation, silver of five shekels\". \"He has not said",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "בערכך כסף חמשת"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English belongs to another Rashi line",
+   "quote": "it out, her mind is on all of it. But when he gave",
+   "problem": "This English is not the line's Hebrew (swapped with line 51).",
+   "fix": "\"That it is worth it\" - and even so the first clause teaches: he has not said",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "הכי קתני רישא"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English belongs to another Rashi line",
+   "quote": "and even so the first clause teaches: he has not said",
+   "problem": "This English is not the line's Hebrew (swapped with line 31).",
+   "fix": "it out, her mind is on all of it. But when he gave",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "והולך דעתה אכולה"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English belongs to another Rashi line",
+   "quote": "her only a dinar and she accepted it, certainly for the sake of",
+   "problem": "This English is not the line's Hebrew (swapped with line 52).",
+   "fix": "bareheaded. \"Of Kovei\" - the name of a place.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "בגילוי הראש"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English belongs to another Rashi line",
+   "quote": "bareheaded. \"Of Kovei\" - the name of a place.",
+   "problem": "This English is not the line's Hebrew (swapped with line 35).",
+   "fix": "her only a dinar and she accepted it, certainly for the sake of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52
+    ],
+    "quote": "לה אלא דינר"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 number",
+   "quote": "to acquire with it",
+   "problem": "בהן is plural.",
+   "fix": "to acquire with them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "לקנות בהן"
+   },
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 200,
+  "rashiLinesChecked": 57,
+  "segmentsChecked": 24
+ },
+ "notChecked": [
+  "Accuracy of 7b background beyond the context lines shown",
+  "Ruth 4:7 and Numbers 18:16 checked from memory only"
+ ]
+}

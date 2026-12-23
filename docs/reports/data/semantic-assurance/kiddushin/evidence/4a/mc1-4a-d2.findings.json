@@ -1,0 +1,253 @@
+{
+ "reviewId": "mc1-4a-d2",
+ "daf": "4a",
+ "pageReading": "Lines 1: the Gemara (continuing 3b) says the verse excludes a departure like it. 1-6: objection (the departures differ: there she leaves the master fully, here she lacks handing over to the chuppah), answer (she leaves for annulment of vows; Mishnah on the betrothed young woman). 6-11: Gemara asks that the verse is needed for the baraita (adulthood / young womanhood); Ravina: 'ein' with yod teaches no money for this master but money for another, the father. 11-21: how we know to expound the yod: baraita on 'zera ein lah' (grandchildren, invalid offspring); objection and answer; the tanna's source from 'me'en' without yod. 21-28: why both betrothal and handiwork had to be written. 28-44: why write adulthood if young womanhood suffices; Rabbah: one teaches about the other, like resident and hired worker (baraita); Abaye: there two persons, here one. 44-52: Abaye: needed for the adulthood of an ailonit; Mar bar Rav Ashi objects with a kal vachomer, then says it is needed for the ailonit's sale; cut off mid statement, line 52 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "that for him \"en\", without a yod, has that meaning. \"Refuses,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "והא לא דמיא"
+   },
+   "problem": "The English does not translate this line at all; it belongs to Rashi 29. The line reads: the father. 'But it is not like' - the departure of betrothal.",
+   "fix": "the father. \"But it is not like\" - the departure of betrothal"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "the father. \"But it is not like\" - the departure of betrothal",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "דמשמע ליה"
+   },
+   "problem": "The English is that of Rashi 5 swapped in. The line is about 'en' without a yod meaning refusal.",
+   "fix": "that for him \"en\", without a yod, has that meaning. \"Refuses,"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "that comes by a kal vachomer, the verse takes the trouble and writes it? \"It is needed only\" - the verse of adulthood is needed only to teach us that the ailonit is sold in her minority like other girls.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "ואפשר להיות שניהם"
+   },
+   "problem": "The English is unrelated to the Hebrew line (it is Rashi 69's content). The line says the two are persons and both can be in the house of a kohen.",
+   "fix": "and it is possible for both of them to be in the house of"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[69].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "and it is possible for both of them to be in the house of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     69
+    ],
+    "quote": "שהאילונית נמכרת בקטנותה"
+   },
+   "problem": "The English is unrelated to the Hebrew line (it is Rashi 58's). The line says the verse is needed to teach that the ailonit is sold in her minority.",
+   "fix": "that comes by a kal vachomer, the verse takes the trouble and writes it: \"It is needed only\" - the verse of adulthood, only to teach us that the ailonit is sold in her minority like other girls."
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 added and wrong",
+   "quote": "such as a mamzer [a child of certain permitted unions]",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "זרע פסול. כגון ממזר"
+   },
+   "problem": "A mamzer is the child of certain forbidden unions, not permitted ones; it is given as the case of invalid offspring, and the topic's own step says 'forbidden'.",
+   "fix": "such as a mamzer [a child of certain forbidden unions]."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Ravina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "הוא דאתא הא מבעי ליה"
+   },
+   "problem": "The question that the verse is needed for the baraita is the Gemara's anonymous question; Ravina only begins on line 9 ('אמר רבינא').",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "לדרשא הוא דאתא"
+   },
+   "problem": "Nothing on the page speaks of later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion: The yod in \"she has no offspring\" is there to be expounded",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "לדרשא הוא דאתא"
+   },
+   "problem": "The lines state no halachic ruling; this is an analytical derivation presented as halacha.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].argumentFlow[6].label",
+    "sugyot[3].argumentFlow[6].text",
+    "sugyot[3].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "התם תרי גופי נינהו"
+   },
+   "problem": "Abaye says there they are two persons (תרי גופי), a resident and a hired worker; the text says three.",
+   "fix": "two persons / those two"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "ומילתא דאתיא בק\"ו טרח"
+   },
+   "problem": "Nothing on the page is about treating doubts stringently.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that she has no signs of young womanhood",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45
+    ],
+    "quote": "לבגר דאילונית"
+   },
+   "problem": "The Gemara only names the ailonit's adulthood; that she has no signs of young womanhood, and the age of twenty, are Rashi's (the topic's own step 1 says 'Rashi explains').",
+   "fix": "Rashi explains that she has no signs of young womanhood, and that ... she goes out in adulthood, when she is twenty years old."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 same screen contradicts itself; contradicts the Hebrew",
+   "quote": "Mar bar Rav Ashi disagrees that the verse is about her",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50
+    ],
+    "quote": "לעיקר זבינא דאילונית"
+   },
+   "problem": "Mar bar Rav Ashi also says the verse is about the ailonit (her sale); he disagrees only about what it teaches regarding her.",
+   "fix": "Mar bar Rav Ashi disagrees that the verse is needed for her going out, and moves its teaching to whether she can be sold at all.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 683,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 22
+ },
+ "notChecked": [
+  "Verse chapter and verse numbers checked from memory only, no text of the verses in the packet",
+  "Printed line breaks and layout against the printed page",
+  "Text of 4b beyond the context lines"
+ ]
+}

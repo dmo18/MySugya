@@ -1,0 +1,327 @@
+{
+ "reviewId": "mc1-26b-c1",
+ "daf": "26b",
+ "pageReading": "Lines 1-3: the end of Rabbi Akiva's statement, begun on 26a and cited by Rav Yosef: on land of any size a prosbul can be written and movables acquired with it. If goods must be piled, what is it fit for? Lines 3-7: Rav Shmuel bar Bisna before Rav Yosef: a needle was stuck in it. Rav Yosef objects, all that for a needle? Rav Ashi: perhaps a pearl worth a thousand zuz hung on it. Lines 7-14: Rabbi Elazar tells of a man from Madon in Jerusalem who was told he could give his movables only by means of land, bought a beit sela, gave the northern part with 100 sheep and 100 barrels, and died; his words were fulfilled. Lines 14-17: if piling is needed, what is a beit sela fit for? Rejected: it was very large, and called sela because hard as rock. Rashi: two versions of the question (a coin, or a pointed rock); not fit for sowing, bought cheaply. Lines 17-25: Rav Yehuda in Rav's name, a man who was sick (as Rabbi Eliezer) or healthy (as the Rabbis), bought a beit rova and gave a square handbreadth with 100 sheep and 100 barrels. What is a handbreadth fit for? Lines 25-30: it was their value in money. Support: real goods could go by exchange. Turned back: money could go by pulling, so the recipient was absent, and that explains real goods too. Lines 30-34: why not through another person? He did not rely on that, fearing they would be snatched and consumed. 'No remedy' means given that he does not rely on others. Lines 34-37: come and hear, Rabban Gamliel and the Elders on a ship: 'the tithe that I am going to measure out', cut off; the catchword is 'given'. The question of piling is not settled on this amud.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "land: \"And he bought himself one beit sela\" - this is the reading,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "כמה מטלטלין יצבור בה"
+   },
+   "problem": "The English belongs to Rashi line 14. This line asks how many movable goods one could pile on the land and then opens the comment on the needle.",
+   "fix": "how many movable goods could he pile on it: \"That he stuck in it"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "how many movable goods could he pile on it: \"That he stuck in it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "ולקח לו בית סלע אחד"
+   },
+   "problem": "The English belongs to Rashi line 5. This line ends the comment that he had no land and gives the reading 'and he bought himself one beit sela'.",
+   "fix": "land: \"And he bought himself one beit sela\" - this is the reading,"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "healthy\" - but if he was sick he did not need this,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "עם הקרקע: קבסתן. ציערתני"
+   },
+   "problem": "The English belongs to Rashi line 28. This line says 'along with the land' and explains kevastan as 'you have pained me'.",
+   "fix": "along with the land: \"Kevastan\" - you have pained me:"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "along with the land: \"Kevastan\" - you have pained me:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "אבל חלה לא אצטריך להכי"
+   },
+   "problem": "The English belongs to Rashi line 7. This line comments on 'he was healthy': had he been sick he would not have needed this.",
+   "fix": "healthy\" - but if he was sick he did not need this,"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "for the words of a person on his deathbed are as if written and handed over,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "ולהשמיע קנייני מחטין"
+   },
+   "problem": "The English belongs to Rashi line 29. This line ends the comment about teaching the acquisition of needles and opens the comment on Madoni.",
+   "fix": "and teach about acquiring needles: \"Madoni\" -"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "and teach about acquiring needles: \"Madoni\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "דדברי שכיב מרע ככתובין וכמסורין"
+   },
+   "problem": "The English belongs to Rashi line 9. This line says that the words of a person on his deathbed are as if written and handed over.",
+   "fix": "for the words of a person on his deathbed are as if written and handed over,"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rashi gives three versions of what the questioner had in mind",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15,
+     17
+    ],
+    "quote": "מטבע ל\"א סלע ממש"
+   },
+   "problem": "Rashi gives two versions, a plot the width of a sela coin and, in another version, an actual pointed rock. The sentence itself then lists only two.",
+   "fix": "Rashi gives two versions of what the questioner had in mind"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "אמר ר' אלעזר מעשה במדוני אחד"
+   },
+   "problem": "The incident is told by Rabbi Elazar, as the page says and as the next two steps label it. It is not the Gemara's own statement.",
+   "fix": "Rabbi Elazar"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that it was not fit for sowing, and he bought it cheaply.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "דאינה בת זריעה"
+   },
+   "problem": "The Gemara says only that the land was hard as a rock. That it was not fit for sowing and was bought cheaply is Rashi's explanation.",
+   "fix": "Rashi explains that it was not fit for sowing, and he bought it cheaply."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "The Gemara accepts that.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "מי סברת בית סלע סלע ממש מאי סלע דנפיש טובא"
+   },
+   "problem": "The Gemara rejects the idea of a coin sized plot: 'Do you think it is an actual sela?' The sentence says the opposite and contradicts the one after it.",
+   "fix": "The Gemara rejects that."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: In this incident the name \"beit sela\" tells how hard the land was, not how small it was.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "ואמאי קרו ליה סלע דקשי כסלע"
+   },
+   "problem": "These lines explain a name in order to turn back a proof. They state no ruling, and nothing on the page says that the halacha follows anything here.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Eliezer says in the name of Rav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "דאמר רב יהודה א\"ר מעשה"
+   },
+   "problem": "The one who reports this in Rav's name is Rav Yehuda. Rabbi Eliezer is the tanna whose view the 'sick' version follows.",
+   "fix": "Rav Yehuda says in the name of Rav"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Eliezer, in the name of Rav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "דאמר רב יהודה א\"ר מעשה"
+   },
+   "problem": "The speaker on both steps is Rav Yehuda in the name of Rav, not Rabbi Eliezer. The first step's own source note also names Rav Yehuda.",
+   "fix": "Rav Yehuda, in the name of Rav"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name, P8",
+   "quote": "This follows Rav Yehuda.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "שחלה בירושלים כרבי אליעזר"
+   },
+   "problem": "The version that he was sick follows Rabbi Eliezer. The same mistake is repeated in 'for Rav Yehuda even a dangerously sick person's words', where Rashi explains Rabbi Eliezer's view.",
+   "fix": "This follows Rabbi Eliezer. ... Rashi explains that for Rabbi Eliezer even a dangerously sick person's words take effect only with an act of acquisition"
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "עישור שאני עתיד למוד"
+   },
+   "problem": "Nothing on the page speaks of later practice. The amud stops in the middle of Rabban Gamliel's sentence, before any act is stated.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F16",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-026b-l03].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording, P10",
+   "quote": "You disgust me",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-026b-l03",
+    "quote": "קְבַסְתַּן"
+   },
+   "problem": "Rashi line 7 explains the word as 'you have pained me', and our text gives that sense. The shown English chooses a different sense. The thrust of the complaint is the same.",
+   "fix": "You have pained me",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 525,
+  "rashiLinesChecked": 50,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Rashi's citations of Gittin 37a, Bava Batra and Bava Metzia 46a, and the mishna reference in the shown English, were not looked up, since only the packet may be opened.",
+  "Whether linked topic ids on 26a and 27a exist.",
+  "The Hebrew letters against a printed Vilna page."
+ ]
+}

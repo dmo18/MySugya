@@ -1,0 +1,222 @@
+{
+ "reviewId": "mc1-60b-d2",
+ "daf": "60b",
+ "pageReading": "L1-3: torn or lost get is the difference between Rav Huna and Rav Yehuda. L3-9: tzrikha for betrothal and divorce. L9-19: two baraitot against Rav Yehuda (torn get; husband died, RSBG gives to relatives), all agree it is a condition. L19-22: Rav Yehuda answers it is Rabbi's view, the Rabbis disagree. L22-30: Rav Huna's statement; Rabbi Zeira: in Babylonia we said the Rabbis disagree; he went up and found Rabbi Asi saying in Rabbi Yochanan's name that all agree on al menat, dispute only mehayom ul'achar mitah. L31-37: baraita; why not al menat according to Rav Yehuda; strength of leniency preferred. L38-44: Gemara on the money clauses: urging; perhaps he has it, definite vs doubtful; own money, business money. L44-47: Mishnah on land. L47-53: Gemara: definite/doubtful, why land and money, named place, own land, sharecropper; L53-54 begins a Mishnah on hekdesh.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[2].label",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].visualizableElements[0].item",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker: two sages exchanged",
+   "quote": "Rabbi Zeira, in the name of Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     30
+    ],
+    "quote": "אמר רבי זירא כי"
+   },
+   "problem": "Rabbi Zeira and Rabbi Asi are swapped. Rabbi Zeira says 'when we were in Babylonia', went up, and found Rabbi Asi sitting and saying Rabbi Yochanan's ruling (line 28).",
+   "fix": "Exchange the names: Rabbi Zeira reports the Babylonian view and found Rabbi Asi saying it in the name of Rabbi Yochanan."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three reports",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     30
+    ],
+    "quote": "כי סלקי להתם"
+   },
+   "problem": "The unit brings two reports (the Babylonian one and Rabbi Yochanan's); the takeaway itself lists only two and the title says two.",
+   "fix": "two reports"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     31
+    ],
+    "quote": "לא נחלקו אלא מהיום"
+   },
+   "problem": "The Gemara states no halakhic ruling here; the field fills in a ruling over two open reports.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added statement about later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31,
+     33
+    ],
+    "quote": "דשמא לא היו הראשונים"
+   },
+   "problem": "Neither the Gemara nor Rashi on the page says anything about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement (permits / forbids)",
+   "quote": "Rav Huna too permits her to marry before she pays",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "לרב הונא נמי אסורה לינשא עד שתתן"
+   },
+   "problem": "Rashi says that according to Rav Huna too she is forbidden to marry until she gives the money.",
+   "fix": "Rashi explains that Rav Huna too forbids her to marry before she pays..."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The baraita says that she is betrothed if he has it in that place",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     46
+    ],
+    "quote": "אם יש לו באותו מקום"
+   },
+   "problem": "This rule is stated by the Mishnah, not by a baraita.",
+   "fix": "The Mishnah says that she is betrothed if he has it in that place..."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "וניחוש שמא יש"
+   },
+   "problem": "The question 'let us be concerned' is the Gemara's own; the baraita is cited only afterwards with 'and furthermore it was taught'.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "liable from chalitzah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "ופטורה מן החליצה"
+   },
+   "problem": "The Hebrew says she is exempt from chalitzah.",
+   "fix": "exempt from chalitzah"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en",
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says something other than the line (two lines exchanged)",
+   "quote": "handbreadths, and a small amount more.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "ואינה מותרת לאחר ומיהו צריכה"
+   },
+   "problem": "The English of Rashi 32 and 47 is exchanged.",
+   "fix": "32: and she is not permitted to another man. However, she needs; 47: handbreadths, and a small amount more. 'And if he showed it to her"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en",
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says something other than the line (two lines exchanged)",
+   "quote": "It is money that people tend to hide",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "וחשבינן לכל סאתים מאה על חמשים"
+   },
+   "problem": "The English of Rashi 41 and 50 is exchanged.",
+   "fix": "41: And we reckon every two se'ah as one hundred by fifty [cubits]; 50: Gemara. 'It is money that people tend to hide' -"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 610,
+  "rashiLinesChecked": 61,
+  "segmentsChecked": 22
+ },
+ "notChecked": [
+  "Tosefta and Arakhin citations in the shown English (not on the page)."
+ ]
+}

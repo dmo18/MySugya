@@ -1,0 +1,101 @@
+{
+ "schemaVersion": "1.1",
+ "standardVersion": "1.2",
+ "module": "kiddushin",
+ "daf": "3b",
+ "candidateFingerprint": "c6b8e79fa0c4bede692af21a05a1499b45b184f6b5653892f4d7d47773e3d206",
+ "layerFingerprints": {
+  "writeup": "f03ce448e22cf2972c40a41ae61f2e42b15a05ecdf307e0dec814fa6edbb0e8f",
+  "rashiEn": "f8cfbc7a33ce5938ff227ede1751ec976e78a25ac87a10f8f0e2e5fd8c5359e6",
+  "rashiLink": "1756ca938774736885fc6b04b579e35937172c41dc4d287a166d13ca97232944",
+  "segmentEn": "42924941ff46b487426372cc8f2c8cb2406a2a504c5f20e7b4727301eb698d9b",
+  "layout": "026bae4a32d835e0deda0b9905a3498f520cba53b6d8e8552af47fb4970e4083",
+  "rashiHe": "e34de20c6dc655591a012352b74fc411c62756a0576a0c2a0e258146717d01d6"
+ },
+ "reviews": [
+  {
+   "reviewId": "mc1-3b-d1",
+   "contextId": "a5a278efa3e033523",
+   "role": "confirmation",
+   "candidateFingerprint": "c6b8e79fa0c4bede692af21a05a1499b45b184f6b5653892f4d7d47773e3d206",
+   "reviewerModel": "opus",
+   "agentId": "a5a278efa3e033523",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "192f4ceb1c14d923bee8ec795d448ecb7bb286dc579e0826dbdd508f52bcfc2f",
+    "handback": "2e9305ba12554be4f01e0c0f0745a08b113d15721be1ca522c1d8ec09f127db0",
+    "key": "16a181176d39b84c58756b0c95c2fd494aa849cae305642e8a0b068d59e4db0c"
+   }
+  },
+  {
+   "reviewId": "mc1-3b-d2",
+   "contextId": "a1ed721410d255f3d",
+   "role": "confirmation",
+   "candidateFingerprint": "c6b8e79fa0c4bede692af21a05a1499b45b184f6b5653892f4d7d47773e3d206",
+   "reviewerModel": "sonnet",
+   "agentId": "a1ed721410d255f3d",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "a30d7b971bf012d59ec8a9e60e4622b3ca4de01807ddd46218320ebc2ae21cd7",
+    "handback": "357efeeee3b8d2dad5deb438abf7867fcd2f59d1b8ad1ef3290dd569eb64278c",
+    "key": "3156b36a718ea568a135885b9ef6b57e2e0d3bf19560efc32790332f15c4ebed"
+   }
+  },
+  {
+   "reviewId": "mc1-3b-l2",
+   "contextId": "ac90990a4b1e7843f",
+   "role": "ledger",
+   "candidateFingerprint": "c6b8e79fa0c4bede692af21a05a1499b45b184f6b5653892f4d7d47773e3d206",
+   "reviewerModel": "sonnet",
+   "agentId": "ac90990a4b1e7843f",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "058b849074b800838dca9a64d62490a349af3002204aa638497a79126d3285c4",
+    "handback": "86f1ec69f5c72df296bf1d25050c33726bc244822329dcb5c89c086de91e1854"
+   },
+   "ledgerEntries": 240,
+   "ledgerClaims": 317,
+   "ledgerCheck": "PASS"
+  }
+ ],
+ "adjudicationSha256": "40e4b68f2b3e46d79bfda0c19e826181054526d1b9b76f58de9ee6935544531b",
+ "independentRulingsSha256": "4c1b9e9590ca293ae27a728df2b347a58874e33e3436325c636911f5fc1d60a9",
+ "openFindings": {
+  "S1": 0,
+  "S2": 0,
+  "S3": 0
+ },
+ "ownerLayerFlags": [],
+ "limitations": [
+  "New page: written from the Hebrew, then read in full a second time by another reader before the first measured version.",
+  "The Hebrew letters were compared with one scan of the Vilna page by program and by eye at the flagged spots, not letter by letter by a person.",
+  "Planted errors are mechanical, so recall on real errors is lower than recall on planted ones.",
+  "S3 (minor) findings left on the page are logged; they do not fail a page under the standard.",
+  "The claim ledger of the final version was made twice. The first (no defect found) came with a closing report shorter than the rules ask for, so a new auditor did the whole ledger again; only the second is counted here."
+ ],
+ "notes": []
+}

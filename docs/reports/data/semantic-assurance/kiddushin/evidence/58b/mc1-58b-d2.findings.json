@@ -1,0 +1,267 @@
+{
+ "reviewId": "mc1-58b-d2",
+ "daf": "58b",
+ "pageReading": "L1-3: Rav Huna (continuing 58a) tells R. Chiyya bar Avin 'hutzaa att'; he is embarrassed, thinking it is about the teaching; Rav Huna explains Rav Asi of Hutzal holds like him. L3-8: suggestion it is like the tannaim: stolen tevel, Rabbi: pays value of tevel; R. Yosei b. R. Yehuda: only the chullin in it; perhaps over tovat hanaah. L8-20: No, four explanations (inherited tevel and unseparated gifts; Shmuel's one grain; penalty on thief; penalty on owner). L20-25: mishnah of betrothal with terumot, mei chatat, ashes vs Bekhorot (payment to sprinkle/sanctify); Abaye: bringing and filling vs sprinkling and sanctifying; wording supports. L26: hadran. L27-31: Mishnah: agent betroths for himself; after thirty days; from now and after thirty days (betrothed and not betrothed, terumah). L31-33: Gemara: tanna: done but deceitful; 'halakh'; question why 'lachaveiro' here, cut off (catchword).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].argumentFlow[7].text",
+    "sugyot[1].argumentFlow[8].text",
+    "sugyot[1].argumentFlow[9].text",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].visualizableElements[0].item",
+    "sugyot[1].quizSeeds[0].answer",
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / wrong name",
+   "quote": "Rabbi Yosei HaNasi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "דברי רבי ר' יוסי בר' יהודה אומר"
+   },
+   "problem": "The two sages' names are garbled throughout the topic: the first opinion is Rabbi (Yehuda HaNasi) and the second is Rabbi Yosei son of Rabbi Yehuda. The write-up says 'Rabbi Yosei HaNasi' and 'Rabbi Yehuda son of Rabbi Yosei'.",
+   "fix": "Rabbi Yehuda HaNasi ... Rabbi Yosei son of Rabbi Yehuda, in every listed field."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehuda HaNasi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "לא דכולי עלמא טובת הנאה"
+   },
+   "problem": "The rejection 'No, everyone holds...' is the anonymous Gemara, not Rabbi Yehuda HaNasi.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     20
+    ],
+    "quote": "דקנסוהו רבנן לבעל הבית דלא איבעי ליה לשהויה לטיבליה"
+   },
+   "problem": "The page states no halachic ruling; the Gemara only offers alternative explanations and chooses none.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "דקנסוהו רבנן לבעל הבית"
+   },
+   "problem": "Nothing on the page or in Rashi says either penalty became accepted practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction",
+   "quote": "who disagrees with him",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "רב אסי דהוצל קאי כותיך"
+   },
+   "problem": "The Gemara says Rav Asi of Hutzal stands in accordance with the listener, the opposite of disagreeing.",
+   "fix": "... about Rav Asi of Hutzal, who agrees with him."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.learnerQuestion",
+    "sugyot[3].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the first three cases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "וקדשה לעצמו מקודשת לשני"
+   },
+   "problem": "There are three cases in all: the first two give 'betrothed to the second man' and the third is uncertain. Each case involves two men, not three ('When three men are involved').",
+   "fix": "'When two men are involved'; 'a clear result in the first two cases'."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "the first case of the baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "ותנא דידן הלך נמי דקתני"
+   },
+   "problem": "The case of one who sends another to betroth for him is the first case of the Mishnah, not of a baraita.",
+   "fix": "the first case of the Mishnah"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "a get. And in the Gemara they disagree about it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11,
+     11
+    ],
+    "quote": "שנפל לו טבל זה מבית אבי אמו כהן"
+   },
+   "problem": "The English belongs to another Rashi line; this line says the untithed produce came to him from his maternal grandfather, a priest.",
+   "fix": "where this untithed produce came to him from the house of his mother's father, a priest."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "where this untithed produce came to him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54,
+     54
+    ],
+    "quote": "גט ובגמרא פליגי בה ומפרש טעמא"
+   },
+   "problem": "The English belongs to Rashi line 11; this line is about the get and terumah in the Mishnah.",
+   "fix": "a get. And in the Gemara they disagree about it, and the reason is explained: 'An Israelite's daughter to a priest may not eat terumah' - perhaps it is not a betrothal. And a priest's daughter to an Israelite, too,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "may not eat the terumah of her father's house",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46,
+     46
+    ],
+    "quote": "שאין לו תובעים ונמצא חוטא נשכר"
+   },
+   "problem": "The English belongs to another Rashi line; this line is about money with no claimants and the Bekhorot mishnah.",
+   "fix": "that has no claimants, with the sinner ending up gaining: 'To sprinkle and to sanctify' - this is a Mishnah in Bekhorot: ..."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "that has no claimants, with the sinner ending up gaining",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55,
+     55
+    ],
+    "quote": "לא תאכל בתרומת בית אביה"
+   },
+   "problem": "The English belongs to Rashi line 46; this line says the priest's daughter may not eat her father's terumah because perhaps it is a betrothal.",
+   "fix": "may not eat the terumah of her father's house, for perhaps it is a betrothal, and a non-priest disqualifies a priest's daughter from terumah by betrothal:"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed meaning",
+   "quote": "he is forbidden to take a wage",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49,
+     49
+    ],
+    "quote": "ושרי למשקל אגרא"
+   },
+   "problem": "ושרי means he is permitted to take a wage, the opposite of forbidden.",
+   "fix": "on him, and he is permitted to take a wage, and she is betrothed."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 250,
+  "rashiLinesChecked": 56,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Letters of the Hebrew against a printed Vilna page",
+  "The identification of the Bekhorot folio (29a) in the Sefaria English; only Rashi's naming of the tractate is on the page"
+ ]
+}

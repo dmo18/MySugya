@@ -1,0 +1,292 @@
+{
+ "reviewId": "mc1-6a-d2",
+ "daf": "6a",
+ "pageReading": "L1-3: answer continued from 5b: the last wordings are the novelty; 'ki yikach' not that he takes himself, 'veshilchah' not that he sends himself. L3-7: baraita of two sets of three wordings, each mekudeshet; why not together, the tanna heard them in threes. L7-10: ten wordings asked. L10-12: baraita resolves lekuchati from the verse. L13-20: charufati; baraita from Judean usage; is Judea most of the world; verse plus Judea; objection to Judea after a verse; final reading: says it in Judea. L20-32: what case; if not speaking of get/kiddushin she cannot know; if speaking, silence suffices (mishnah, R. Yosei vs R. Yehuda; Rav Huna in Shmuel's name, halacha like R. Yosei); case is giving while saying these words: betrothal or work, teiku. L32-47: the mishnah itself; Rav Yehuda/Shmuel and R. Elazar/R. Oshaya: only while on that subject; tannaim Rabbi vs R. Elazar b. R. Shimon; how would she know, Abaye: from matter to matter within the subject; Rav Huna/Shmuel halacha like R. Yosei; Rav Yeimar to Rav Ashi on one who never heard it: yes. L48-51: in divorce, three wordings, divorced; obvious: says to wife 'you are a free woman', cut off; L52 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The reason comes from the words of the Mishnahs.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "הכא כתיב כי יקח ולא"
+   },
+   "problem": "The reason is drawn from Torah verses ('it is written'), not from any Mishnah.",
+   "fix": "The reason comes from the words of the verses."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (baraita credited to the Gemara)",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "ת\"ר הרי את אשתי"
+   },
+   "problem": "The first three wordings are the words of a baraita (ת\"ר), as the next step also says; this step credits them to the Gemara.",
+   "fix": "Baraita"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged)",
+   "quote": "Shmuel says that it is enough, and Rabbi Yosei says that the halacha follows Shmuel.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "ואמר רב הונא אמר שמואל הלכה כר' יוסי"
+   },
+   "problem": "Rabbi Yosei and Shmuel are exchanged: Rabbi Yosei says it is enough, and Shmuel (through Rav Huna) says the halacha is like Rabbi Yosei.",
+   "fix": "Rabbi Yosei says that it is enough, and Shmuel says that the halacha follows Rabbi Yosei."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Shmuel says: it is enough for him.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "ר' יוסי אומר דיו"
+   },
+   "problem": "In the mishnah it is Rabbi Yosei who says it is enough, not Shmuel.",
+   "fix": "Rabbi Yosei says: it is enough for him."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged)",
+   "quote": "Rav Huna, in the name of Rabbi Yosei",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "ואמר רב הונא אמר שמואל הלכה כר' יוסי"
+   },
+   "problem": "Rav Huna speaks in the name of Shmuel, and the halacha is like Rabbi Yosei; the step says the reverse (in the name of Rabbi Yosei, halacha like Shmuel).",
+   "fix": "Speaker: Rav Huna, in the name of Shmuel. Text: The halacha is like Rabbi Yosei."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.coreMove",
+    "sugyot[4].learning.resolution",
+    "sugyot[4].learning.ahaMoment",
+    "sugyot[4].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "four wordings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "הרי את מגורשת הרי את מותרת"
+   },
+   "problem": "The statement has three wordings of divorce (sent away, divorced, permitted to any man), not four.",
+   "fix": "three wordings"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "forbidden to any man",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49,
+     50
+    ],
+    "quote": "הרי את מותרת לכל אדם"
+   },
+   "problem": "The wording is 'permitted to any man', the opposite of what the anchor says.",
+   "fix": "Sent away, divorced, permitted to any man."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50,
+     51
+    ],
+    "quote": "פשיטא נתן לה גיטה"
+   },
+   "problem": "Nothing on the amud says anything about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 ruling the lines do not state",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50
+    ],
+    "quote": "לכל אדם הרי היא מגורשת"
+   },
+   "problem": "The lines state that with these wordings she is divorced; they do not say that the halacha follows a conclusion.",
+   "fix": "State the quoted statement's rule, named as its own: The quoted statement rules that if he gave her her get and said one of these wordings, she is divorced."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says something else (P7)",
+   "quote": "about which we are asking whether they are betrothal",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "טהורים: ויהודה ועוד לקרא. וכי"
+   },
+   "problem": "The English belongs to line 24; this Hebrew line says 'pure. \"Judea, and furthermore to a verse?\" - does'.",
+   "fix": "pure\". \"Judea, as an 'and furthermore' to a verse?\" - does"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says something else (P7)",
+   "quote": "Judea, as an 'and furthermore' to a verse?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "דקא מיבעיא לן אי הוו קידושין"
+   },
+   "problem": "The English belongs to line 14; this Hebrew line says 'about which we are asking whether they are betrothal'.",
+   "fix": "about which we are asking whether they are betrothal"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says something else (P7)",
+   "quote": "that they stopped speaking of betrothal itself and were",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "הן נתקדשה ואם לשון לבוא לעשות"
+   },
+   "problem": "The English belongs to line 52; this line says 'they are, she is betrothed, and if they are an expression of coming to do'.",
+   "fix": "she is betrothed, and if they are an expression of coming to do"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says something else (P7)",
+   "quote": "she is betrothed, and if they are an expression of coming to do",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52
+    ],
+    "quote": "שפסקו מלדבר בקידושין ממש והיו"
+   },
+   "problem": "The English belongs to line 41; this line says 'that they stopped speaking of betrothal itself and were'.",
+   "fix": "that they stopped speaking of betrothal itself and were"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (permitted / forbidden)",
+   "quote": "lest he permit a permitted relation",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "דיין בדבר שמא יתיר איסור ערוה"
+   },
+   "problem": "Rashi says איסור ערוה, a forbidden relation; the English says permitted.",
+   "fix": "a judge in the matter, lest he permit a forbidden relation,"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 200,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Verse wording against a Tanakh text beyond what the page and Rashi quote",
+  "The Mishnah source (Ma'aser Sheni) cited in the shown English; not on the page"
+ ]
+}

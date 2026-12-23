@@ -1,0 +1,282 @@
+{
+ "reviewId": "mc1-10b-c2",
+ "daf": "10b",
+ "pageReading": "Lines 1-5: end of the teaching Rava quoted on 10a (bedding impurity; if married to a kohen she eats terumah; a forbidden man is put to death and she is exempt; an unfit man disqualifies her). Lines 5-7: it teaches relations and 'married'; answer: if these relations are marriage to a kohen she eats. Lines 7-18: Yochanan ben Bag Bag's message to R. Yehuda ben Beteira in Netzivin and the reply: kal vachomer from a Canaanite maidservant, but the Sages said a betrothed Israelite woman does not eat until the chuppah. Lines 18-27: Gemara asks which case (both with chuppah; one with; neither) and argues relations effect marriage, else why is relations obvious and money doubtful. Lines 27-38: Rav Nachman bar Yitzchak: relations with chuppah, money without; restated kal vachomer; Sages' rule because of Ulla. Lines 38-39: ben Bag Bag: nothing left over in the maidservant's acquisition, something left here. Lines 39-52: Ravina: by Torah law obvious she eats; question is rabbinic, about simfon; message and reply restated; reply cut off at 'until'.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].display.title",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P8",
+   "quote": "Ulla",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "אמר רב נחמן בר יצחק"
+   },
+   "problem": "The answer that the case is relations with a chuppah and money without one, and the restated kal vachomer, are said by Rav Nachman bar Yitzchak, not Ulla.",
+   "fix": "Rav Nachman bar Yitzchak"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[3].label",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name",
+   "quote": "Rav Nachman bar Yitzchak's reason",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38
+    ],
+    "quote": "משום דעולא ובן"
+   },
+   "problem": "The Gemara says the Sages' rule is because of Ulla's reason (Ulla, taught at 5a), not Rav Nachman bar Yitzchak's.",
+   "fix": "Ulla's reason / because of what Ulla said"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "relations and marriage are three different things",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "קתני ביאה וקתני נישאת"
+   },
+   "problem": "The teaching sets two expressions against each other, relations and 'marries', not three acts or stages.",
+   "fix": "two different things / two separate acts / two expressions"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "a man permitted to her",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "מכל עריות שבתורה"
+   },
+   "problem": "The man in this clause is one of those forbidden to her by the Torah, not one permitted to her.",
+   "fix": "when a man forbidden to her has relations with her"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong speaker or layer; same-screen contradiction",
+   "quote": "Rava, citing a teaching",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "קתני ביאה וקתני נישאת"
+   },
+   "problem": "The step 'It teaches relations, and it teaches marries' is analysis of the teaching, not part of the teaching Rava quotes; the topic's own summary credits it to the Gemara.",
+   "fix": "Gemara",
+   "doubt": true
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "קדושין עושה מאי שנא"
+   },
+   "problem": "Nothing on the amud or its Rashi says how the Rambam rules.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that a chuppah does not help the maidservant because marriage does not apply to her.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "דהא לאו בת נישואין היא"
+   },
+   "problem": "The Gemara gives no such reason; it is Rashi's explanation.",
+   "fix": "Rashi explains that a chuppah does not help the maidservant because marriage does not apply to her."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "ומדרבנן הוא דשלח ליה"
+   },
+   "problem": "The page states no halachic decision here; this is Ravina's reading of the exchange, and the reply is cut off at the foot of the amud.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (pure for impure); P7",
+   "quote": "bedding beneath him pure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "לטמא משכב תחתון כעליון"
+   },
+   "problem": "לטמא means to make impure.",
+   "fix": "\"To make the bedding beneath him impure like the cover above\""
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "Here he left something over in her acquisition",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "שאין ביאתה מאכילתה"
+   },
+   "problem": "This is the English of another line (entry 41); entry 13 reads 'terumah. Whose relations do not allow her to eat'.",
+   "fix": "terumah. \"Whose relations do not allow her to eat\" -"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "Whose relations do not allow her to eat",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "הכא שייר בקנינה"
+   },
+   "problem": "This is the English of entry 13; entry 41 reads 'Here he left something over in her acquisition, for she still lacks'.",
+   "fix": "\"Here he left something over in her acquisition\" - for she still lacks"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "a receipt is the simfon of a document",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43
+    ],
+    "quote": "רבינא אמר. מהכא ליכא"
+   },
+   "problem": "This is the English of entry 52; entry 43 reads 'for her. Ravina said: from here one cannot'.",
+   "fix": "for her. \"Ravina said\" - from here one cannot"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "\"Ravina said\" - from here one cannot",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52
+    ],
+    "quote": "כגון שובר הוי סימפון"
+   },
+   "problem": "This is the English of entry 43; entry 52 reads 'its simfon; for example, a receipt is the simfon of a document'.",
+   "fix": "simfon; for example, a receipt is the simfon of a document,"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 170,
+  "rashiLinesChecked": 62,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Rashi's Sifrei and Bava Metzia 20a citations and the Niddah 32b and 5a references were not looked up outside the packet."
+ ]
+}

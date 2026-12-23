@@ -1,0 +1,253 @@
+{
+ "reviewId": "mc1-5a-d1",
+ "daf": "5a",
+ "pageReading": "Lines 1-8: the baraita from 4b continues. From where is it that a woman is acquired also by a document? A kal vachomer from money (does not take out, yet brings in; a document takes out) is refuted: money redeems hekdesh and maaser sheni, a document does not ('and he gives the money'). The verse 'and she leaves', 'and she becomes' compares becoming to leaving, so a document betroths. Lines 7-8: the Gemara asks to compare the other way, so that money should divorce. Lines 8-14: Abaye: people would say money brings in and takes out, a defender becomes an accuser. The same is asked of a document; the words of each document are separate; so is each payment; but the coin is one. Lines 14-20: Rava: 'and he writes for her', divorced by writing and not by money. Perhaps it excludes betrothal by writing? No, the comparison is written; and a verse about divorce excludes a way of divorce, not of betrothal. Lines 20-23: for Rabbi Yosei HaGelili, who uses that verse otherwise, the source is 'a scroll of severance', a scroll and nothing else. Lines 24-28: the Rabbis need 'severance' for a thing that severs between him and her, as in a baraita: a condition forever is not severance, thirty days is. Lines 29-30: Rabbi Yosei HaGelili learns that from karet/keritut; the Rabbis do not learn from the difference. Lines 31-37: let one way come from two. Not a document (the benefit of money and intercourse is great), not intercourse (the acquisition of money and document is great), not money (intercourse and document work against her will; money does so with a Hebrew maidservant, but not in marriage). Lines 37-38: Rav Huna: chuppah acquires, kal vachomer from money, which does not let her eat terumah. Lines 39-42: objection from Ulla: by Torah law a betrothed woman eats terumah, and her not eating is a decree about a cup in her father's house. Lines 42-43: the argument is restated: money, which does not finish, acquires; cut off at the catchword 'chuppah'.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.title",
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].argumentFlow[0].speaker",
+    "sugyot[3].argumentFlow[1].speaker",
+    "sugyot[3].argumentFlow[1].text",
+    "sugyot[3].argumentFlow[2].speaker",
+    "sugyot[3].misconceptions[0].misconception",
+    "sugyot[3].misconceptions[0].correction",
+    "sugyot[3].quizSeeds[0].question",
+    "sugyot[3].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Ulla says that chuppah (the wedding canopy) acquires a woman ... The Gemara objects from Rav Huna, who said that by Torah law",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     39
+    ],
+    "quote": "אמר רב הונא חופה קונה מקל וחומר"
+   },
+   "problem": "The two sages are exchanged through the whole topic. Rav Huna says that chuppah acquires (line 37); the objection is from Ulla, והאמר עולא דבר תורה (line 39). The topic also contradicts the page summary, which has the names right.",
+   "fix": "Exchange the names throughout the topic: Rav Huna gives the chuppah argument (title, step 1 speaker, 'Rav Huna's argument'), and Ulla says that by Torah law a betrothed daughter of an Israelite eats terumah (steps 2 and 3: 'Gemara, citing Ulla')."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: later ruling added",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     20
+    ],
+    "quote": "מסתברא קאי בגירושין ממעט גירושין"
+   },
+   "problem": "Neither the Gemara nor Rashi on this page mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "The Gemara raises this reading and accepts it.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     20
+    ],
+    "quote": "ואינה מתקדשת בכתיבה הא כתיב ויצאה והיתה מקיש"
+   },
+   "problem": "The Gemara raises the reading (ואימא) and rejects it from the comparison of 'and she leaves' and 'and she becomes'. The rest of the correction and step 12 say so too.",
+   "fix": "The Gemara raises this reading and rejects it."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three forms of the word ... is asked to teach three things ... The three sides seem to argue ... The three forms karet and keritut",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "מכרת כריתות קא נפקא ליה ורבנן"
+   },
+   "problem": "There are two forms (karet, keritut), two teachings and two sides (Rabbi Yosei HaGelili and the Rabbis), not three. Each sentence itself lists only two.",
+   "fix": "Change 'three' to 'two' in all four fields."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "מנא ליה אמר קרא ספר כריתות ספר כורתה"
+   },
+   "problem": "This is the Gemara's own answer to its question מנא ליה, given for Rabbi Yosei HaGelili. No baraita formula introduces it; the baraita (כדתניא) begins only on line 25.",
+   "fix": "Gemara, for Rabbi Yosei HaGelili"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that the scroll should separate them, and that it should not have a condition in it that binds them together.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "שיהא הספר מבדילן ולא שיהא בו תנאי האוגדן"
+   },
+   "problem": "These are Rashi's words explaining לדבר הכורת. The Gemara says only 'a thing that severs between him and her'.",
+   "fix": "Rashi explains that the scroll should separate them, and that it should not have a condition in it that binds them together."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     28
+    ],
+    "quote": "כדתניא הרי זה גיטיך"
+   },
+   "problem": "The page never says that the halacha follows anything here. These lines are a baraita cited to explain what the Rabbis do with the word 'severance'.",
+   "fix": "Leave the field empty, or name it only as the baraita's rule without 'The halacha follows this conclusion'."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en",
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 English of another line",
+   "quote": "from \"and he performs yibum with her\"; and so too a document takes a woman out ... it is\" - there is no mention in it whether it is to take out",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "אינו נזכר בתוכו אם להוציא"
+   },
+   "problem": "The English of lines 5 and 36 is exchanged. Line 5 is about the coin (nothing is mentioned in it whether to take out); line 36 (מויבמה וכן שטר מוציא את האשה) is about yibum and a document of divorce.",
+   "fix": "rashi[5]: 'it is\" - there is no mention in it whether it is to take out'. rashi[36]: 'from \"and he performs yibum with her\"; and so too a document takes a woman out'."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en",
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 English of another line",
+   "quote": "and slaves. \"Against her will\" - intercourse acquires a yevamah ... who uses this [verse]\" - \"and he writes\" - \"for a teaching",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8,
+     8
+    ],
+    "quote": "דמפיק ליה להאי וכתב לדרשא"
+   },
+   "problem": "The English of lines 8 and 34 is exchanged. Line 8 is about Rabbi Yosei HaGelili's use of 'and he writes'; line 34 (ועבדים: בע\"כ. ביאה קונה ביבמה) is about slaves and acquiring a yevamah.",
+   "fix": "rashi[8]: 'who uses this [verse]\" - \"and he writes\" - \"for a teaching'. rashi[34]: 'and slaves. \"Against her will\" - intercourse acquires a yevamah'."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en",
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 English of another line",
+   "quote": "to me\". \"Their acquisition is great\" - for they acquire land ... and then [finds] that they do not come from a logical argument, and requires a verse for it:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22,
+     22
+    ],
+    "quote": "והדר דלא אתו מדינא ואצרכיה קרא"
+   },
+   "problem": "The English of lines 22 and 33 is exchanged. Line 22 says they do not come from a logical argument and need a verse; line 33 (לי: קנינן מרובה. שקונין קרקעות) is about acquiring land.",
+   "fix": "rashi[22]: 'and then [finds] that they do not come from a logical argument, and requires a verse for it:'. rashi[33]: 'to me\". \"Their acquisition is great\" - for they acquire land'."
+  },
+  {
+   "id": "F11",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-005a-l01].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 loose layer label in an added gloss, P10",
+   "quote": "The Gemara answers: This is a logical derivation,",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-005a-l01",
+    "quote": "ודין הוא ומה כסף"
+   },
+   "problem": "The added words credit the Gemara, though the same English opens with 'The baraita continues' and the question, argument, refutation and verse are one run in the baraita's pattern seen on 4b. The write-up (steps 1 to 4: Baraita) is the better reading.",
+   "fix": "The baraita continues: This is a logical derivation,",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 592,
+  "rashiLinesChecked": 44,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Rashi's cross references to Gittin 21b, Yevamot 54a, Ketubot 57b and Kiddushin 14b, and the Tosefta reference in the shown English: those texts are not in the packet.",
+  "The Hebrew letters against a printed Vilna page."
+ ]
+}

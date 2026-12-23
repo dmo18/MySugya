@@ -1,0 +1,249 @@
+{
+ "reviewId": "mc1-55b-d2",
+ "daf": "55b",
+ "pageReading": "L1-4: Rabbi Yochanan wonders (on R. Oshaya's explanation): do we tell someone to sin to gain? Rather he waits until blemished, brings two animals and stipulates. L4-12: 'males are burnt offerings': perhaps thanks (bring it, with bread), guilt (second year vs found first year; leper/nazir uncommon), pesach (careful in its time, else peace offering), firstborn/tithe (eaten with blemish anyway). L12-21: 'females are peace offerings': perhaps thanks (bring it, with bread), sin offering (first year vs found second year; year-passed uncommon); if first year found, baraita of Chananya ben Chachinai 'goat in first year for a sin offering', Abaye: like a sin offering, into a cell to die. L21-23: baraita: no animal bought with second tithe money; 'and if' begins next clause, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1/P7 reversed meaning",
+   "quote": "to become exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "לימלך ולחוב"
+   },
+   "problem": "ולחוב means to become liable (for its value, as Rashi 5 continues), not to become exempt.",
+   "fix": "and to become liable"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1/P7 English of a different line",
+   "quote": "year it is, he offers it as a sin offering. \"Can it enter your mind that it is a sin offering?\" - perhaps not a sin offering",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "ומתנה: ודילמא אשם הוא"
+   },
+   "problem": "The English belongs to Rashi line 38; line 17 says 'and he stipulates. And perhaps it is a guilt offering - and one cannot'.",
+   "fix": "and he stipulates. \"And perhaps it is a guilt offering\" - and one cannot"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "S1/P7 English of a different line",
+   "quote": "and he stipulates. \"And perhaps it is a guilt offering\" - and one cannot",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "חטאת סלקא דעתך"
+   },
+   "problem": "The English belongs to Rashi line 17; line 38 speaks of offering it as a sin offering and asks 'can it enter your mind'.",
+   "fix": "year it is, he offers it as a sin offering. \"Can it enter your mind that it is a sin offering?\" - perhaps not a sin offering"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "S1/P7 English of a different line",
+   "quote": "and he eats them under the law of a firstborn and a tithe, that they are not slaughtered in the meat market and are not weighed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "שספק בכור וספק מעשר נאכלין"
+   },
+   "problem": "The English belongs to Rashi line 33; line 30 says that a doubtful firstborn and a doubtful tithe are eaten.",
+   "fix": "for a doubtful firstborn and a doubtful tithe are eaten"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "S1/P7 English of a different line",
+   "quote": "for a doubtful firstborn and a doubtful tithe are eaten",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "ואוכלן בתורת בכור ומעשר"
+   },
+   "problem": "The English belongs to Rashi line 30; line 33 says he eats them under the law of firstborn and tithe, not slaughtered in the meat market nor weighed.",
+   "fix": "and he eats them under the law of a firstborn and a tithe, that they are not slaughtered in the meat market and are not weighed"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "ומייתי שתי בהמות ומתנה"
+   },
+   "problem": "Nothing on the page or in Rashi states any general rule about doubt or says this passage is its source.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (permitted/forbidden)",
+   "quote": "desacralizing it on purpose while it is unblemished is permitted",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "אסור לחללה תמימה"
+   },
+   "problem": "Rashi says it is forbidden to desacralize an altar animal while unblemished; this is the whole point of the objection.",
+   "fix": "... desacralizing it on purpose while it is unblemished is forbidden."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: In Rabbi Yochanan's explanation",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "אלא א\"ר יוחנן ממתין לה"
+   },
+   "problem": "The page gives Rabbi Yochanan's explanation but never says that the halacha follows it.",
+   "fix": "Leave finalRuling empty, or state it only as Rabbi Yochanan's rule."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited to the Gemara)",
+   "quote": "The Gemara states that this would not work for a guilt offering, because a guilt offering is not brought as a voluntary offering",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "למימר דנייתי נמי אשם דאין אשם"
+   },
+   "problem": "The reason that a guilt offering is not brought voluntarily is Rashi's; the Gemara answers from the animal's age and from what is uncommon.",
+   "fix": "Rashi explains that this would not work for a guilt offering, because ..."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[10].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "תניא חנניא בן חכינאי אומר"
+   },
+   "problem": "The statement 'a goat in its first year is for a sin offering' is Chananya ben Chachinai's, in a baraita; Abaye only explains it afterwards.",
+   "fix": "Chananya ben Chachinai (baraita)"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: In Abaye's explanation",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "אלא אמר אביי כחטאת כונסה"
+   },
+   "problem": "The page gives Abaye's reading of the baraita but never says that the halacha follows it.",
+   "fix": "Leave finalRuling empty, or state it only as Abaye's ruling."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rashi gives three grounds",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "ועוד שמא תכחיש בטורח"
+   },
+   "problem": "Rashi gives two grounds: the verse about binding the money in your hand, and the concern that the animal grows thin; the sentence itself lists only two.",
+   "fix": "Rashi gives two grounds"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 200,
+  "rashiLinesChecked": 45,
+  "segmentsChecked": 9
+ },
+ "notChecked": [
+  "Tosefta citation (Ma'aser Sheni 1:15) in the Sefaria English: not on the page",
+  "Temurah 16a reference: copied from Rashi, not checked against that page"
+ ]
+}

@@ -1,0 +1,288 @@
+{
+ "reviewId": "mc1-23b-c1",
+ "daf": "23b",
+ "pageReading": "Lines 1-3: continuing Rabba's question from 23a, for Rabbi Shimon ben Elazar may a Canaanite slave appoint an agent to receive his bill from his master? Since he learns lah lah from a woman, he is like a woman. Lines 3-6: or perhaps a woman, who can receive her own bill, can appoint an agent, but a slave, who cannot, cannot. Lines 6-7: after asking, he resolved it: like a woman. Lines 7-11: difficulty from Rav Huna son of Rav Yehoshua: priests are agents of the Merciful One, for can our agents do what we cannot? Rashi: relevant to one forbidden by vow to benefit from a priest. Lines 11-12: but a slave cannot receive his bill and can appoint an agent. Lines 12-16: not so, Israelites have no connection to offerings, a slave has one to bills, as a baraita teaches that he receives his fellow's bill from the fellow's master but not from his own master (Rashi: both slaves of one man). Lines 16-20: Mishnah lemma \"provided the money is of others\"; suggestion that Rabbi Meir holds a slave and a woman have no acquisition without master or husband, and the Rabbis hold they do. Lines 20-28: Rabba in the name of Rav Sheshet: all agree there is none; the case is a maneh given on condition that the master has no rights in it; Rabbi Meir: the condition is nothing; the Rabbis: it is effective. Lines 28-36: Rabbi Elazar: in that case all agree the master acquires; the case is on condition that you go free with it; Rabbi Meir: nothing; the Rabbis: he did not transfer it even to the slave. Line 36: contradiction raised within Rabbi Meir and within the Rabbis, from a baraita that is cut off. Line 37: catchword. Left open: the dispute between the explanations, and the contradiction.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer credited",
+   "quote": "since a Mishnah teaches that he can receive",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "דתניא נראין הדברים שהעבד"
+   },
+   "problem": "The source is introduced with דתניא, so it is a baraita, not a Mishnah. Step-08 and the misconception correction on the same screen both call it a baraita.",
+   "fix": "since a baraita teaches that he can receive"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice added)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "ישראל לא שייכי בתורת קרבנות כלל עבד"
+   },
+   "problem": "Neither the Gemara nor Rashi on this page mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     14
+    ],
+    "quote": "ולא היא ישראל לא שייכי בתורת קרבנות כלל עבד שייך בגיטין"
+   },
+   "problem": "The bottom line states a halachic ruling the lines do not state. These words are the Gemara's analytic answer to a difficulty, not a practical ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P15",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     6
+    ],
+    "quote": "או דילמא אשה דאיהי מצי"
+   },
+   "problem": "The \"or perhaps\" side is the second half of the question Rabba asks (בעי רבה at the foot of 23a), and בתר דבעיא הדר פשטא on line 6 says that the one who asked it then resolved it. Steps 1, 2 and 4 name Rabba, so labelling this half \"Gemara\" splits one question between two speakers.",
+   "fix": "Rabba (continued from 23a)"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "it matters for someone permitted by a vow to benefit from a priest",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "למודר הנאה מכהן"
+   },
+   "problem": "מודר הנאה is one who is forbidden by a vow to benefit. The text says the opposite, and then there would be no question whether the priest may bring his offerings.",
+   "fix": "it matters for someone forbidden by a vow to benefit from a priest"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "על מנת שתצא בו לחירות"
+   },
+   "problem": "Only two explanations by named sages (Rav Sheshet and Rabbi Elazar) and only two conditions appear: \"that your master has no rights in it\" and \"that you go free with it\". Each of these sentences says three and then lists two; the memory anchor says \"Two conditions\".",
+   "fix": "two explanations; The two conditions sound alike; The two conditions side by side"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice added)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "ורמי דרבי מאיר אדרבי מאיר ורמי דרבנן אדרבנן"
+   },
+   "problem": "No ruling of the Rambam is on the page. The Gemara does not choose between the explanations and goes on to raise a contradiction, so a ruling also claims a resolution the page does not reach.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "one who is permitted by a vow to benefit from a priest",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "למודר הנאה מכהן"
+   },
+   "problem": "מודר הנאה means forbidden by a vow to benefit. Rashi 13 and 15 translate the same term correctly as forbidden.",
+   "fix": "The practical difference is for one who is forbidden by a vow to benefit from a priest:"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "both of them belonged to one man. \"That Rabbi Meir\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "שהכהן מותר להקריב קרבנותיו והא"
+   },
+   "problem": "The English is that of Rashi 23. The Hebrew here says that the priest is permitted to bring his offerings.",
+   "fix": "that the priest is permitted to bring his offerings. And this"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "that the priest is permitted to bring his offerings. And this",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "היו שניהם של איש אחד"
+   },
+   "problem": "The English is that of Rashi 11. The Hebrew here says that both slaves belonged to one man, and then opens the comment on Rabbi Meir.",
+   "fix": "both of them belonged to one man. \"That Rabbi Meir\" -"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "acquisition for a slave without his master. If they gave it to him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "מילתא איבעיא לן בנדרים בפרק"
+   },
+   "problem": "The English is that of Rashi 25. The Hebrew here says that the matter was asked in Nedarim, in the chapter.",
+   "fix": "matter was asked in Nedarim, in the chapter"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "matter was asked in Nedarim, in the chapter",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "קנין לעבד בלא רבו אם נתנו לו"
+   },
+   "problem": "The English is that of Rashi 12. The Hebrew here is the end of \"there is no acquisition for a slave without his master\" and the start of \"if they gave it to him\".",
+   "fix": "acquisition for a slave without his master. If they gave it to him"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].text"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "someone who vowed not to benefit from him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "למודר הנאה"
+   },
+   "problem": "Rashi says only \"one forbidden by a vow to benefit\". The Hebrew does not say who made the vow; it can also be the priest who vowed.",
+   "fix": "someone forbidden by a vow to benefit from him",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-023b-l01].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 imprecise gloss",
+   "quote": "which teaches that a slave can be freed with a document",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-023b-l01",
+    "quote": "כֵּיוָן דְּגָמַר"
+   },
+   "problem": "The added gloss gives a different lesson from the one Rabba draws for Rabbi Shimon ben Elazar in the last lines of 23a: that the slave is not freed until the bill goes out to a domain that is not the master's. It does not contradict this line.",
+   "fix": "which teaches that a slave, like a woman, is freed only when the document reaches a domain other than the master's",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 408,
+  "rashiLinesChecked": 43,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Whether the Hebrew letters match a printed Vilna page: no scan in the packet.",
+  "Whether the topic ids on 23a and 24a hold what the related-topic fields say: only the Hebrew context lines of those amudim are in the packet."
+ ]
+}

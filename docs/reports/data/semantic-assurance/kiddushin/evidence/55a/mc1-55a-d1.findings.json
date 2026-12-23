@@ -1,0 +1,228 @@
+{
+ "reviewId": "mc1-55a-d1",
+ "daf": "55a",
+ "pageReading": "Lines 1-3: a Mishnah (tenan hatam) on an animal found between Jerusalem and Migdal Eder, or that distance in any direction: males are burnt offerings, females peace offerings. 3-4: the Gemara asks whether males cannot be peace offerings. 4-7: Rabbi Oshaya: it concerns one who comes to be obligated for their value; we are concerned they may be burnt offerings, and it follows Rabbi Meir, that hekdesh is desacralized intentionally. Rashi: two sums of money and a condition. 7-13: the Gemara asks whether kedushat haguf can be desacralized, from a Mishnah that misuse after misuse applies only to an animal and service vessels, with three riders and three drinkers all committing misuse. 13-14: that is Rabbi Yehuda, this is Rabbi Meir. 14-18: objection: as for Rabbi Yehuda unwitting use does not desacralize kedushat haguf, so for Rabbi Meir intentional use should not. 18-19: there he does not intend to take it out to chullin, here he does. 19-21: challenge to Rabbi Oshaya: Rabbi Meir was heard on kodshei kodashim, was he heard on kodashim kalim? 21-23: Rabbi Yaakov: kal vachomer. 24-28: supporting report, Rabbi Chama bar Rabbi Akiva in the name of Rabbi Yosei bar Rabbi Chanina, that Rabbi Meir applied it to both, with the same kal vachomer. 29: catchword tehi.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].argumentFlow[2].speaker",
+    "sugyot[0].argumentFlow[3].speaker",
+    "sugyot[0].argumentFlow[3].label",
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].quizSeeds[1].question",
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rabbi Meir answers that the Mishnah deals with someone",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     6
+    ],
+    "quote": "אמר ר' אושעיא הכא בבא לחוב בדמיהן עסקינן והכי קאמר חיישינן שמא עולות ורבי מאיר היא"
+   },
+   "problem": "The two sages are exchanged through the whole topic. Rabbi Oshaya gives the explanation about value, and he says the Mishnah follows Rabbi Meir, who holds that hekdesh becomes non-sacred intentionally. The summary, topic 3 and the shown English have it right, so the screen also contradicts itself.",
+   "fix": "Exchange the names in every listed field: Rabbi Oshaya explains; the Mishnah follows Rabbi Meir, who says that consecrated property becomes non-sacred when this is done intentionally."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Oshaya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "אלא זכרים עולות הוא דהוו זבחי שלמים לא הוו אמר ר' אושעיא"
+   },
+   "problem": "The question about the males is the unnamed Gemara's. Rabbi Oshaya speaks only after it, to answer it.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18,
+     20
+    ],
+    "quote": "ועל ידי תנאי יביא שני דמים אחד לעולה ואחד לשלמים"
+   },
+   "problem": "Rashi describes the condition with two sums of money. Nothing on the page says anything about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "as three acts of misuse, one after the other",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "אין שתי מעילות זו אחר זו"
+   },
+   "problem": "Rashi speaks of two acts of misuse, not three. In the same way the Gemara separates two views and two cases (there and here, Rabbi Yehuda and Rabbi Meir), not \"three views\" (coreMove) or \"three cases\" (takeaway).",
+   "fix": "\"as two acts of misuse, one after the other\"; \"separates the two views by intention\"; \"the difference between the two cases\"."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: later ruling added",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "בא חבירו ורכב כולם מעלו"
+   },
+   "problem": "The page contains no ruling by the Rambam, and none is indicated by the Gemara or Rashi here.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "baraita, cited by the Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     10
+    ],
+    "quote": "והתנן אין מועל אחר מועל במוקדשין אלא בבהמה ובכלי שרת בלבד כיצד היה רוכב"
+   },
+   "problem": "The riders and drinkers are the continuation (כיצד) of the Mishnah introduced by והתנן, not a baraita. The summary also calls it a Mishnah.",
+   "fix": "Mishnah, cited by the Gemara"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "התם לא קא מכוין לאפוקינהו לחולין הכא קא מכוין לאפוקינהו לחולין"
+   },
+   "problem": "The lines give an analytical distinction between two views. No halachic ruling is stated.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en",
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7: English belongs to a different line",
+   "quote": "room for doubt. \"Are they not peace offerings?\" - this is a question:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "זכרים עולות. משום דחיישינן שמא מירושלים יצאת ורוב בהמות"
+   },
+   "problem": "The English of Rashi 2 and Rashi 6 is exchanged. Rashi 2 explains why males are burnt offerings; Rashi 6 (לספוקי: שלמים לא הוו. בתמיה) ends the previous comment and marks the question.",
+   "fix": "Rashi 2: \"\"males are burnt offerings\" - because we are concerned that perhaps it came out of Jerusalem, and most animals\". Rashi 6: \"room for doubt. \"Are they not peace offerings?\" - this is a question:\""
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en",
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7: English belongs to a different line",
+   "quote": "inherent holiness also becomes non-sacred. \"Say that you have heard Rabbi Meir\" etc. - it is against Rabbi",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "תמימה וכן כלי שרת: ההיא ר'"
+   },
+   "problem": "The English of Rashi 31 and Rashi 51 is exchanged. As shown, Rashi 31 says inherent holiness becomes non-sacred exactly where Rashi says an unblemished animal and service vessels do not. Rashi 51 (קדושת הגוף נמי מיתחלא) gets the English about service vessels.",
+   "fix": "Rashi 31: \"unblemished. And so too service vessels. \"That one is Rabbi\". Rashi 51: \"inherent holiness also becomes non-sacred. \"Say that you have heard Rabbi Meir\" etc. - it is against Rabbi\""
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7: reversed meaning",
+   "quote": "since the Torah exempt him to bring an offering for misuse",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49
+    ],
+    "quote": "דמחייביה רחמנא קרבן מעילה"
+   },
+   "problem": "מחייביה means the Torah obligates him to bring the offering. The English says the opposite.",
+   "fix": "of the verse, since the Torah obligated him to bring an offering for misuse. Therefore inherent holiness does not"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 364,
+  "rashiLinesChecked": 57,
+  "segmentsChecked": 8
+ },
+ "notChecked": [
+  "The tractate page numbers cited in the shown English (Shekalim 20a, Me'ila 19b) and in Rashi 16 (52b), because the cited pages are not in the packet.",
+  "The Hebrew letters against a printed Vilna page."
+ ]
+}

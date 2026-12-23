@@ -1,0 +1,320 @@
+{
+ "reviewId": "mc1-8a-c1",
+ "daf": "8a",
+ "pageReading": "Line 1 finishes the statement of Rav Yosef (named on 7b): an item worth money must be set, like money. Lines 1-8: Rav Yosef proves it from a baraita on Leviticus 25:51: a Hebrew slave is acquired with money, not with grain and vessels. Not that they never work (the verse includes an item worth money), nor that they lack a perutah's worth (even money would fail), so they are worth a perutah but not set. Lines 9-10: the other side (Rabbah) reads it as excluding chalipin. Lines 11-17: for Rav Nachman, who holds that produce cannot effect chalipin, it is about less than a perutah, and the novelty is that their ready benefit does not make him agree. Lines 18-24: Rav Yosef's second proof, calf or cloak for redemption of the son. Lines 24-27: rejected: not worth five sela, and the priest accepted it, like Rav Kahana. Lines 27-31: Rav Ashi limits this to a great man who needs the cloth; Mar bar Rav Ashi paid thirteen for one worth ten. Lines 31-36: Rabbi Elazar: maneh named, dinar given, betrothed and he completes; like \"on condition\", which Rav Huna in Rav's name equates with \"from now\". Lines 36-38: objection from a baraita on counting out. Lines 38-39: it is \"this maneh\". Lines 39-41: difficulty from the later clause. Lines 41-43: the baraita explains itself. Lines 43-44: support; lines 44-47: the support is rejected. Line 47: Rav Ashi: counting out is different. Lines 47-49: the copper dinar, given at night or mixed in. Lines 49-50: the bad dinar, Rav Pappa: passes with difficulty. Line 50: Rava in Rav Nachman's name: maneh named and collateral left, not betrothed. Line 51 is only the word \"maneh\"; the sentence continues on 8b.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].argumentFlow[0].speaker",
+    "sugyot[0].argumentFlow[1].speaker",
+    "sugyot[0].argumentFlow[2].speaker",
+    "sugyot[0].argumentFlow[3].speaker",
+    "sugyot[0].argumentFlow[4].speaker",
+    "sugyot[0].prerequisiteKnowledge[0]",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8, P15",
+   "quote": "Rav Nachman",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אמר רב יוסף מנא אמינא לה"
+   },
+   "problem": "The view that an item worth money must have a set value, and the proof from the grain and vessels baraita, are Rav Yosef's. The topic gives them to Rav Nachman throughout. 7b lines 27 and 33 also name Rav Yosef, and the summary and the related topic say Rav Yosef.",
+   "fix": "Rav Yosef in every one of these places (first step: \"Rav Yosef (continued from 7b)\")."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[6].label",
+    "sugyot[0].argumentFlow[6].text",
+    "sugyot[0].misconceptions[1].correction",
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Yosef",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "ולרב נחמן דאמר פירות לא עבדי חליפין"
+   },
+   "problem": "The one who says that produce cannot be used for chalipin is Rav Nachman. The topic gives this to Rav Yosef.",
+   "fix": "Rav Nachman in every one of these places."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "explained here in four ways",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "לעולם דלית בהו שוה פרוטה"
+   },
+   "problem": "The page gives three explanations of \"not with grain and vessels\": not set (line 8), chalipin (lines 9 to 10), not worth a perutah (lines 12 to 13). The sentence itself lists only three.",
+   "fix": "explained here in three ways"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "לא אמרן אלא כגון רב כהנא"
+   },
+   "problem": "Neither the Gemara nor Rashi on this page mentions the Rambam or a later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara makes the Mishnah a different case.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "מיתיבי התקדשי לי במנה והיה מונה והולך"
+   },
+   "problem": "The text raised against Rabbi Elazar is a baraita, as the rest of the topic says. There is no Mishnah on this page.",
+   "fix": "The Gemara makes the baraita a different case."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "and then accepts the support",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "אי משום הא לא איריא תנא סיפא לגלוי רישא"
+   },
+   "problem": "The Gemara rejects the support (\"if because of that, there is no proof\"). The next sentence of the same field also says that the proof is rejected.",
+   "fix": "and then rejects the support"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Huna, in the name of Rav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "הא מדסיפא במנה זו רישא במנה סתם"
+   },
+   "problem": "The difficulty from the later clause is the anonymous Gemara's, citing the baraita. Rav Huna in the name of Rav speaks only on lines 35 to 36.",
+   "fix": "Gemara, citing the baraita"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: A dinar that passes with difficulty is not the same as a copper dinar.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49,
+     50
+    ],
+    "quote": "אמר רב פפא כגון דנפיק על ידי הדחק"
+   },
+   "problem": "The page states no halachic conclusion here. Rav Pappa only identifies the case of the bad dinar, and the topic's resolution says that the collateral discussion continues past the amud.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "for that. \"Who is a great man\" - and he does not go",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "וכיון דמיפרוק ביה איקנויי נמי מקנה"
+   },
+   "problem": "The English does not translate this Hebrew line. It is the translation of another Rashi line on the page (5 and 34, 10 and 51, 15 and 43 are exchanged).",
+   "fix": "And since he is redeemed with it, he is also acquired"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "And since he is redeemed with it, he is also acquired",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "בכך: דגברא רבה הוא. ולא אזיל"
+   },
+   "problem": "The English does not translate this Hebrew line. It is the translation of another Rashi line on the page (5 and 34, 10 and 51, 15 and 43 are exchanged).",
+   "fix": "for that. \"Who is a great man\" - and he does not go"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "it out, her mind is on all of it. But when he gave",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "נקנה בין שנותנין עליו כסף בין שוה"
+   },
+   "problem": "The English does not translate this Hebrew line. It is the translation of another Rashi line on the page (5 and 34, 10 and 51, 15 and 43 are exchanged).",
+   "fix": "acquired, whether one gives money for him or an item worth"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "acquired, whether one gives money for him or an item worth",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "והולך דעתה אכולה אבל כי לא נתן"
+   },
+   "problem": "The English does not translate this Hebrew line. It is the translation of another Rashi line on the page (5 and 34, 10 and 51, 15 and 43 are exchanged).",
+   "fix": "it out, her mind is on all of it. But when he gave"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "betrothed. And this is what it says: if one of them wanted",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "דבר: ולרב נחמן דאמר. בפרק הזהב"
+   },
+   "problem": "The English does not translate this Hebrew line. It is the translation of another Rashi line on the page (5 and 34, 10 and 51, 15 and 43 are exchanged).",
+   "fix": "thing\". \"And according to Rav Nachman, who said\" - in the chapter HaZahav [of Bava Metzia]:"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "thing\". \"And according to Rav Nachman, who said\" - in the chapter HaZahav [of Bava Metzia]:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43
+    ],
+    "quote": "מקודשת והיינו דקאמר רצה אחד"
+   },
+   "problem": "The English does not translate this Hebrew line. It is the translation of another Rashi line on the page (5 and 34, 10 and 51, 15 and 43 are exchanged).",
+   "fix": "betrothed. And this is what it says: if one of them wanted"
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-008a-l47b].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "one of them one was copper",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-008a-l47b",
+    "quote": "דְּאִשְׁתְּכַח לַיהּ בֵּינֵי"
+   },
+   "problem": "A doubled word in the added explanation; the meaning is clear.",
+   "fix": "one of them was copper"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 511,
+  "rashiLinesChecked": 57,
+  "segmentsChecked": 24
+ },
+ "notChecked": [
+  "Tosefta chapter and paragraph numbers cited in the shown English: the Tosefta is not in the packet.",
+  "Verse citations (Leviticus 25:51, Numbers 18, Ruth 4) were checked from memory only, no Bible text is in the packet."
+ ]
+}

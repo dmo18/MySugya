@@ -1,0 +1,255 @@
+{
+ "reviewId": "mc1-63b-d1",
+ "daf": "63b",
+ "pageReading": "1-4: the Gemara, continuing from 63a, tries 'that my father be silent'; the last clause (son died) refutes it, since he was already silent, so the condition is 'that he not object'. 4-5: then the first clause has one explanation and the middle and last another; Rabbi Yannai: yes. 5-8: Reish Lakish infers that for Rabbi Yannai we prefer two explanations with one tanna to two tannaim with one explanation. 8-11: Rav Yosef bar Ami: one explanation, no objection for thirty days. 11-15 Mishnah: father does not know to whom he betrothed his daughter; one claimant is believed; two both give a get, or one gives a get and one marries. 16-18 Rav: believed for a get, not to marry. 18-21 Rav Asi: even to marry, but not when the woman says it. 22-24: Mishnah against Rav, answered: with a rival he is afraid. 24-31: baraita like Rav Asi, with the later claimant and the woman who covers for him. 31-37: stoning on the father's word: Rav no, Rav Asi yes, but not on her own word. 37-42: Rav Asi's teachings break roofs; a fortiori question; answered, the Torah believed the father and not her. 42-46: Rav Chisda: neither, as in his ruling on a child's age (offering, not lashes or punishments). 46-49: baraita like Rav Chisda, 13 and 12 years, cut off; line 49 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].argumentFlow[4].speaker",
+    "sugyot[0].argumentFlow[5].text",
+    "sugyot[0].argumentFlow[6].speaker",
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].visualizableElements[1].item",
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Yosef bar Ami accepts",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "א\"ר ינאי אין"
+   },
+   "problem": "The two sages are exchanged through the whole topic. Rabbi Yannai is the one who says \"yes\" (two explanations), and Reish Lakish draws his inference about Rabbi Yannai. Rav Yosef bar Ami (lines 8-11) says it is all one explanation, not objecting for thirty days. The summary has them the right way round.",
+   "fix": "Exchange the names back in every listed field: Rabbi Yannai accepts two explanations; Rav Yosef bar Ami holds one explanation with a thirty-day limit."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Reish Lakish",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "אימא סיפא מת הבן"
+   },
+   "problem": "The objection from the last clause is the anonymous Gemara. Reish Lakish speaks only from line 5, on Rabbi Yannai's answer.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "אמר לעולם חד טעמא הוא"
+   },
+   "problem": "The page states no halacha here. Two explanations are left standing, as the topic's own resolution says, so the bottom line must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "Rashi explains that this forbids her to others.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "להתירה לאחרים"
+   },
+   "problem": "Rashi says the two gittin are to permit her to others, the opposite. Step 3 and the glossary have it right.",
+   "fix": "Rashi explains that this permits her to others."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states: afraid that the father may recognize",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "שמא יכיר האב"
+   },
+   "problem": "The Gemara says only that he is afraid because another man is with him. The reason, that the father may recognize the other man, is Rashi's.",
+   "fix": "Rashi explains: afraid that the father may recognize that the other man betrothed her and not he."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "כי הימניה רחמנא לאב לאיסורא לקטלא לא הימניה"
+   },
+   "problem": "Nothing on the page states or derives a general rule about doubts. The dispute is about how far the Torah believed the father.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "this is no difficulty for one who understands the reasons of my teaching",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "מלמדין וכו': ולא מוקמינן בתרי"
+   },
+   "problem": "The English belongs to Rashi line 66. This line ends the comment on the son's death and opens the lemma \"and we do not explain it with two\".",
+   "fix": "we teach, etc. \"And we do not explain it with two"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[66].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "we teach, etc. \"And we do not explain it with two",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     66
+    ],
+    "quote": "אין זו קושיא למבין בטעמי שמועתי"
+   },
+   "problem": "The English belongs to Rashi line 14. This line says it is no difficulty for one who understands the reasons, that we stone on the father's word and not on hers.",
+   "fix": "not so; this is no difficulty for one who understands the reasons of my teaching. \"He believed the father\" - therefore we stone. \"He did not believe her\" - and we do not stone. As for capital cases, we do not put to death"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "herself, before the adultery, as one who is presumed betrothed.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "שלשים ולא מיחה הרי זו מקודשת"
+   },
+   "problem": "The English belongs to Rashi line 61. The Hebrew says that thirty days passed without objection and she is betrothed.",
+   "fix": "thirty [days] passed and he did not object, she is betrothed;"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "thirty [days] passed and he did not object, she is betrothed;",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61
+    ],
+    "quote": "עצמה קודם הזנות בחזקת ארוסה"
+   },
+   "problem": "The English belongs to Rashi line 24. The Hebrew says that she had established herself, before the adultery, as presumed betrothed.",
+   "fix": "herself, before the adultery, as one who is presumed betrothed."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[68].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed meaning",
+   "quote": "to make one of the women forbidden to him exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     68
+    ],
+    "quote": "ביאתו ביאה לחייב אחת מן העריות"
+   },
+   "problem": "לחייב means to make liable. The English says exempt, which also makes no sense with the next line, \"to death and an offering\".",
+   "fix": "to make one of the women forbidden to him liable"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove"
+   ],
+   "severity": "S3",
+   "rule": "S3 minor, count not on the page",
+   "quote": "his own three teachings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "הני שמעתתא דידי"
+   },
+   "problem": "Rav Asi says only \"these teachings of mine\" and gives no number. His difficulty in fact draws on both the marrying rulings and the stoning rulings.",
+   "fix": "Rav Asi raises a problem with his own teachings",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 553,
+  "rashiLinesChecked": 73,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page",
+  "Statements about 63a and 64a beyond the context lines in the packet"
+ ]
+}

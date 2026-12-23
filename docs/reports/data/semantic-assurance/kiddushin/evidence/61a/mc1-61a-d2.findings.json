@@ -1,0 +1,232 @@
+{
+ "reviewId": "mc1-61a-d2",
+ "daf": "61a",
+ "pageReading": "Lines 1-5: the Mishnah on consecrating a field (quoted from the end of 60b): 50 shekels per chomer of barley; crevices 10 deep and rocks 10 high not measured, less are. 5-7: Gemara asks why they are not consecrated by themselves; if under a beit kor is insignificant, a baraita contradicts. 8-11: baraita includes even a rova from 'field'. 12-15: Mar Ukva bar Chama: crevices full of water, not for sowing; supported by the comparison to rocks, accepted. 15-16: less than ten are basins and spines of the ground. 16-22: Mishnah on a sale, Mar Ukva: even without water. 22-24: Rav Pappa's reason. 24-27: betrothal, compared to consecration since he can sow. 27-33: Mishnah, Rabbi Meir vs Rabbi Chanina ben Gamliel on the condition of Gad and Reuven, undecided. 33-37: Gemara: Chanina's point is good; answer for Meir begins (shorter verse would do, 'in the land of Canaan'), cut off; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / layer",
+   "quote": "Mishnah (continued from 60b)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "לפי שנאמר זרע חומר"
+   },
+   "problem": "The exposition of the word 'field' is the baraita the Gemara raises against its proposal (ורמינהו), not the Mishnah about consecrated property.",
+   "fix": "Baraita"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of the argument",
+   "quote": "The Gemara rejects this proof",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "דומיא דסלעים גבוהים ש\"מ"
+   },
+   "problem": "The Gemara accepts the proof and concludes שמע מינה; it does not reject it.",
+   "fix": "The Gemara accepts this proof: learn from it."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].quizSeeds[1].question",
+    "sugyot[2].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three hundred zuz",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "שתתני לי מאתים"
+   },
+   "problem": "Rashi's example is two hundred zuz (מאתים), not three hundred.",
+   "fix": "two hundred zuz"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "records the three opinions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "חנינא בן גמליאל אומר"
+   },
+   "problem": "The Mishnah has two opinions only, Rabbi Meir and Rabbi Chanina ben Gamliel.",
+   "fix": "The Mishnah records the two opinions and does not decide between them."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "צריך הדבר לאומרו"
+   },
+   "problem": "The Mishnah states a dispute and no ruling; the field claims a halachic conclusion.",
+   "fix": "(empty)"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "צריך הדבר לאומרו"
+   },
+   "problem": "Nothing on the amud or its Rashi speaks of a rule about treating doubts stringently.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].visualizableElements[0].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "as The Gemara states for Rabbi Chanina ben Gamliel",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56
+    ],
+    "quote": "ויטלו כאן וכאן על פי הגורל"
+   },
+   "problem": "That they would take a share here and there by lot is stated by Rashi on the Mishnah, not by the Gemara.",
+   "fix": "as Rashi explains for Rabbi Chanina ben Gamliel"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that I would have had to understand from this",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     65
+    ],
+    "quote": "הייתי מפרשו שאם לא יעברו"
+   },
+   "problem": "The Gemara only says the verse should have written the shorter wording; that one would then understand they do not lose their share is Rashi's explanation.",
+   "fix": "Rashi explains that I would have had to understand from this"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en",
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 helper English of another line",
+   "quote": "well to him\" - this is a challenge",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "כמין גומות"
+   },
+   "problem": "The English of Rashi lines 3 and 57 is exchanged: line 3 (crevices, redeemed at their worth) shows the challenge to Rabbi Meir, and line 57 shows the text about crevices.",
+   "fix": "Swap the two translations back."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en",
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 helper English of another line",
+   "quote": "if they do not cross, they will be penalized",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "אשה אם היו בו סלעים"
+   },
+   "problem": "The English of Rashi lines 24 and 54 is exchanged: line 24 (the betrothal of a woman) and line 54 (Gad and Reuven penalised) show each other's translation.",
+   "fix": "Swap the two translations back."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "he agrees only about a doubled condition",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48
+    ],
+    "quote": "אתנאי כפול לחודיה פליג"
+   },
+   "problem": "פליג means he disagrees; the English says he agrees.",
+   "fix": "he disagrees only about a doubled condition"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 521,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Bava Batra 102b daf citation in the shown English is not verifiable from the page",
+  "Catchword line's next-amud continuation beyond the context lines"
+ ]
+}

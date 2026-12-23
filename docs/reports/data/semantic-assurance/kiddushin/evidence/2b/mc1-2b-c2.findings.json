@@ -1,0 +1,250 @@
+{
+ "reviewId": "mc1-2b-c2",
+ "daf": "2b",
+ "pageReading": "L1 (continuing 'i' from 2a): verse 'fields with money' as another source, hence 'the woman is acquired'. L2-4: why not 'the man acquires' there; Torah language first, Sages' language later (forbids her to all like hekdesh). L4-7: why not 'the man acquires' here; because of the seifa about her. L7-9: why not 'acquires and gives over'; husband's death, Heaven. L9-11: alternatively, to teach her consent is needed. L11-14: why feminine shalosh; derekh feminine (Exodus). L14-19: zav baraita has shivah; derekh also masculine (Deuteronomy); verses and teachings contradict. L19-25: Torah feminine, war masculine. L25-28: woman vs man examined. L28-31: why not 'things'; intercourse is called derekh; money and document because of intercourse; two because of one? they serve intercourse. L32-36: alternatively Rabbi Shimon's way of a man, lost item parable. L36-38: zav mishnah why not things: excess food and drink lead to ziva. L38-39: etrog three ways: because of the seifa; seifa too should say davar (open). L40 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "from the Mishnah \"fields they shall acquire with money\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "שדות בכסף יקנו"
+   },
+   "problem": "The words are a verse (Jeremiah 32:44), not a Mishnah; the topic's own overview calls it a verse.",
+   "fix": "Alternatively, from the verse \"fields they shall acquire with money\"."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Gemara gives three explanations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "ואב\"א אי תנא קונה"
+   },
+   "problem": "For the question about \"the man acquires\" here the Gemara gives two explanations (the end of the Mishnah, and consent), and the field itself lists only \"one\" and \"the other\". The same count appears as \"The three questions\" in learningBlocker, which says the question is asked twice.",
+   "fix": "The Gemara gives two explanations. / The two questions get different answers."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number, contradicts Rashi",
+   "quote": "gives her over to herself in three ways",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "אותה לעצמה בשתי"
+   },
+   "problem": "Rashi says he gives her over to herself in two ways (get and death), not three.",
+   "fix": "he acquires her in three ways, and gives her over to herself in two ways."
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (P7)",
+   "quote": "a woman becomes pure even through something beyond her control",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "באונס נמי מטמאה"
+   },
+   "problem": "מטמאה means she becomes impure, not pure.",
+   "fix": "And a woman becomes impure even through something beyond her control, as it says"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "a woman becomes pure even through something beyond her control",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "באונס מיטמאה"
+   },
+   "problem": "The Gemara says a woman becomes impure even through something beyond her control.",
+   "fix": "Because a woman becomes impure even through something beyond her control."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "קתני לה בלשון נקבה"
+   },
+   "problem": "The topic is a grammatical analysis with no ruling; the page states no halacha here.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "ר\"ש היא דתניא"
+   },
+   "problem": "Nothing on the page or in its Rashi mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Shimon, in a baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "הנך נמי צורך ביאה"
+   },
+   "problem": "\"These too are for the sake of intercourse\" is the Gemara's own answer; Rabbi Shimon's baraita is only introduced afterwards with ואב\"א.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "The Gemara states the three",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "ערלה ורבעי נוהג בו כאילן"
+   },
+   "problem": "The Gemara on this amud does not list the three ways; Rashi does (entries 20-22).",
+   "fix": "Rashi lists the three: ..."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en",
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation: English exchanged between lines",
+   "quote": "in the third, first tithe and the tithe of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "שלישית מעשר ראשון ומעשר"
+   },
+   "problem": "The English of entries 24 and 30 is exchanged: entry 24 (שאין הולכין בו) shows entry 30's translation and the reverse.",
+   "fix": "24: that with it one does not go, for the matter of tithes, by; 30: in the third, first tithe and the tithe of"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en",
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation: English exchanged between lines",
+   "quote": "and with an etrog, by the picking, as with a vegetable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "ובאתרוג אחר לקיטה כירק"
+   },
+   "problem": "The English of entries 28 and 33 is exchanged: entry 28 (השנים שנה ראשונה של שמיטה) shows entry 33's translation and the reverse.",
+   "fix": "28: the years: in the first year of the Sabbatical cycle; 33: and with an etrog, by the picking, as with a vegetable."
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-002b-l14].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wrong layer in shown English",
+   "quote": "that which is taught</b> in a mishna",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-002b-l14",
+    "quote": "הָא דְּתַנְיָא"
+   },
+   "problem": "The Gemara introduces this with דתניא (a baraita formula), while the English calls it a mishna; the same words do appear in a Mishnah (Nazir).",
+   "fix": "that which is taught in a baraita",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 521,
+  "rashiLinesChecked": 34,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Rambam reference beyond the fact it is not on the page",
+  "Printed-page letter accuracy and layout"
+ ]
+}

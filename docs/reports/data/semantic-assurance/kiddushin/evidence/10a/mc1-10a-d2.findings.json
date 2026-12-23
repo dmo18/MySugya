@@ -1,0 +1,215 @@
+{
+ "reviewId": "mc1-10a-d2",
+ "daf": "10a",
+ "pageReading": "L1-3: Rabbi Zeira: Rabbi concedes that for the fine all pay; the death penalty differs because of 'he alone'. L3-7: the Rabbis use 'alone' for the baraita: R' Oshaya expounds 'both of them shall die' (until both are equal), R' Yonatan cites 'he alone'. L7-9: Rabbi Yochanan's source: the verse could have said be'ulat ish but says be'ulat ba'al, learn two things. L9-14: does the beginning or end of intercourse acquire (other man's betrothal; High Priest); Ameimar in Rava's name: the man has completion in mind. L14-20: marriage or betrothal (inheritance, impurity, vows). L20-26: Abaye's proof from the father's rights teaching, answered: 'married' refers to the other modes. L26-29: Rava's proof from the girl of three years and a day; cut off (catchword).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].argumentFlow[5].label",
+    "sugyot[0].argumentFlow[5].text",
+    "sugyot[0].argumentFlow[8].text",
+    "sugyot[0].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Learn three things from it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     9
+    ],
+    "quote": "ש\"מ תרתי"
+   },
+   "problem": "The number two is given as three throughout the topic: the Gemara says learn two things (תרתי), the baraita requires both (שניהם) to be equal, not three, and there are two matters and two uses.",
+   "fix": "two things; \"until both are equal\"; two matters; two uses of \"alone\"; the two phrases"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Rabbi Oshaya, in the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     6
+    ],
+    "quote": "לכדתני' ומתו גם שניהם"
+   },
+   "problem": "Rabbi Oshaya's exposition is quoted from a baraita (כדתניא), not from a Mishnah.",
+   "fix": "Rabbi Oshaya, in the baraita"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "שאני התם דאמר קרא"
+   },
+   "problem": "Nothing on the page says anything about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "אמר אמימר משמיה דרבא כל הבועל"
+   },
+   "problem": "The answer is Ameimar's, in the name of Rava, not the anonymous Gemara's.",
+   "fix": "Ameimar, in the name of Rava"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "and is permitted to him",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "לכהן גדול דקא קני בתולה בביאה"
+   },
+   "problem": "If the end acquires she is a non-virgin before the betrothal and is forbidden to the High Priest (Rashi lines 9-11, ואסירה ליה); the text says permitted.",
+   "fix": "and is forbidden to him"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "אמר אמימר משמיה דרבא"
+   },
+   "problem": "The page records Ameimar's statement but nowhere says the halacha follows it; the bottom line is added.",
+   "fix": "Leave empty, or name it only as Ameimar's statement in the name of Rava."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].argumentFlow[5].speaker",
+    "sugyot[2].argumentFlow[7].speaker",
+    "sugyot[2].argumentFlow[8].speaker",
+    "sugyot[2].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava brings a teaching about a father's rights",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     20
+    ],
+    "quote": "אמר אביי ת\"ש האב זכאי בבתו"
+   },
+   "problem": "Abaye and Rava are exchanged: Abaye brings the father's-rights teaching (line 20) and Rava brings the teaching about the girl of three years and one day (line 26).",
+   "fix": "Abaye for the father's-rights proof (steps 4-6); Rava for the three-years-and-one-day teaching (steps 8-9)."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en",
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "when she is a niddah, for seven days, as it is written",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7,
+     7
+    ],
+    "quote": "נמי לכהן גדול"
+   },
+   "problem": "The English of Rashi lines 7 and 33 is exchanged: line 7 is about the High Priest and line 33 about her being a niddah.",
+   "fix": "Line 7: \"else, for a High Priest - whether it is permitted to betroth\". Line 33: \"when she is a niddah, for seven days, as it is written\"."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en",
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "is what it makes. \"Can be betrothed through intercourse\" - with the consent of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17,
+     17
+    ],
+    "quote": "לא אונן ולא מיטמא לה"
+   },
+   "problem": "The English of Rashi lines 17 and 27 is exchanged: line 17 is about not being an onen or becoming impure for her, line 27 about the consent of the father.",
+   "fix": "Line 17: \"he is not an onen and does not become impure for her; if she died, he does not\". Line 27: \"is what it makes. 'Can be betrothed through intercourse' - with the consent of\"."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 110,
+  "rashiLinesChecked": 35,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "Vilna line positions inside multi-line segments beyond the unpointed line list"
+ ]
+}

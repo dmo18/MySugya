@@ -346,7 +346,10 @@ added here in the same pull request, and applies to all later pages.
 - **Stop rule for a page that does not settle, with automated escalation
   (amended 2026-12-16).** At most four versions of one page go in front of
   reviewers on the normal path: the page as found and three repaired
-  candidates. If the third repaired candidate still has a confirmed S1 or
+  candidates. A version is a text of the page: the same page read again
+  with other lines of a neighbouring amud in the packet is not one more
+  version (Kiddushin 42a, 2026-12-22), though each such review still counts
+  toward the limit of four reviews of one version. If the third repaired candidate still has a confirmed S1 or
   S2, the page is escalated instead of waiting for the owner: one
   independent blind adjudicator, on a different model than every reviewer
   of the page, gets the packet of that version, this standard and the open
@@ -637,6 +640,17 @@ confirmed S1 or S2 is fixed and its page re-measured before its record is
 built. The first sweep (2a to 15b, 1,276 lines) confirmed 8a Rashi 11 and 18
 (S1) and 8b Rashi 19 (S2), all on pages measured before the rule, and found
 none on 11a to 15b.
+
+## Rashi negation check (from 2026-12-22)
+
+Every Rashi comment with a negative is read whole, across its printed lines,
+by two readers on two different models before a page gets its record, and a
+measured page fails `validate:rashi-negation` while one is unread in its
+present wording. Steps, brief and the first run: `docs/rashi-negation-check.md`.
+It was added after the owner's spot-check found Yoma 51b saying "not ... only
+one curtain" for "only one curtain" on a page two final reviewers had passed.
+Planted errors now include a "not" dropped from a Rashi line or added before
+"only" (seed scheme 2); keys made earlier keep scheme 1.
 
 ## Every reviewer S3 is ruled independently (from 2026-12-17)
 

@@ -1,0 +1,221 @@
+{
+ "reviewId": "mc1-5a-c3",
+ "daf": "5a",
+ "pageReading": "Lines 1-5: the baraita begun earlier asks for the source that a document also betroths; a logical argument from money (does not take out, yet brings in) is refuted because money redeems consecrated property and second tithe. Lines 5-7: the verse 'and she leaves, and she becomes' compares betrothal to divorce, so a document works. Lines 7-8: Gemara: compare the other way, and let money divorce. Lines 8-10: Abaye: people will say money brings in and takes out; a defender becomes an accuser. Lines 10-14: Gemara: the same for a document? Each document has its own words. Money too is separate? The coin is one. Lines 14-16: Rava: 'and he writes for her', divorced by writing and not by money. Lines 16-20: perhaps it excludes betrothal by writing? No, the comparison; and a verse on divorce excludes a way of divorce. Lines 20-23: Rabbi Yosei HaGelili, who uses that verse otherwise, learns it from 'a scroll of severance'. Lines 24-28: the Rabbis need 'severance' for a thing that severs between them; baraita on conditions: forever is not severance, thirty days is. Lines 29-30: Rabbi Yosei HaGelili learns that from karet/keritut; the Rabbis do not. Lines 31-37: learn one of three from the other two? Document: the others have great benefit; intercourse: the others acquire much; money: the others work against her will; money with a Hebrew maidservant is not in marriage. Lines 37-38: Rav Huna: chuppah acquires a fortiori from money, which does not permit terumah. Lines 39-42: objection from Ulla: by Torah law a betrothed woman eats; not eating is a decree. Lines 42-43: restated: money does not finish yet acquires, chuppah... cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].speaker",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].argumentFlow[10].speaker",
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "אמר אביי יאמרו כסף מכניס כסף מוציא"
+   },
+   "problem": "Abaye and Rava are exchanged through the whole topic. Abaye gives the 'money brings in, money takes out' reason (lines 8-10); Rava gives the verse 'and he writes for her' (lines 14-16, רבא אמר אמר קרא וכתב לה).",
+   "fix": "Name Abaye for the defender/accuser reason (step 6, whats, coreMove, resolution, quiz 2) and Rava for the verse 'and he writes for her' (step 11, whats, coreMove, resolution)."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "אי הכי שטר נמי יאמרו שטר מוציא"
+   },
+   "problem": "The objection 'if so, a document too' is the Gemara's reply to the amora Abaye, not part of the baraita.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "The Gemara raises this reading and accepts it.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "הא כתיב ויצאה והיתה מקיש"
+   },
+   "problem": "The Gemara raises 'she is not betrothed by writing' and rejects it from the comparison, and then because a verse about divorce would not exclude betrothal.",
+   "fix": "The Gemara raises this reading and rejects it."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "מסתברא קאי בגירושין ממעט גירושין"
+   },
+   "problem": "The lines give a reason for how to read the verse, not a halachic ruling. No line says that the halacha follows anything; the topic is analytical.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].display.whats",
+    "sugyot[1].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "מכרת כריתות קא נפקא ליה"
+   },
+   "problem": "The number is wrong throughout the topic. There are two teachings (nothing else severs her; it must sever between him and her), two sides (Rabbi Yosei HaGelili and the Rabbis), and two forms of the word (karet and keritut).",
+   "fix": "Use 'two' in each place: two things, two sides, two forms."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that the verse is \"and he writes\".",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "דמפיק ליה להאי וכתב לדרשא"
+   },
+   "problem": "The Gemara here says only 'this verse' (להאי קרא). It is Rashi who identifies it as 'and he writes'.",
+   "fix": "Rashi explains that the verse is \"and he writes\"."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "ומה טעם אמרו אינה אוכלת גזירה"
+   },
+   "problem": "Nothing on the page speaks of later practice. The page says the reverse of what this suggests: the Sages decreed that she does not eat.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en",
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "and slaves. \"Against her will\" - intercourse acquires a yevamah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "אם להכניס: קאי בגירושין וממעט"
+   },
+   "problem": "The English of entries 6 and 34 is exchanged. Entry 6 reads 'or to bring in. It is dealing with divorce and excludes'; entry 34 reads ועבדים: בע\"כ. ביאה קונה ביבמה.",
+   "fix": "Entry 6: or to bring in. \"It is dealing with divorce and excludes. Entry 34: and slaves. \"Against her will\" - intercourse acquires a yevamah"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en",
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "come\", etc. - this is what is difficult for him: this tanna",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "דהוה מצי למיכתב ספר כרת דמשמע"
+   },
+   "problem": "The English of entries 17 and 20 is exchanged. Entry 17 says the verse could have written 'a scroll of karet'; entry 20 reads אתיא כו'. הכי קשיא ליה האי תנא.",
+   "fix": "Entry 17: for it could have written \"a scroll of karet\", which means. Entry 20: come\", etc. - this is what is difficult for him: this tanna"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en",
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "of her father's domain for her handiwork and for her inheritance.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "והדר דלא אתו מדינא ואצרכיה קרא"
+   },
+   "problem": "The English of entries 22 and 43 is exchanged. Entry 22 says they do not come by logical argument and a verse is required; entry 43 reads מרשות אביה למעשה ידיה ולירושתה.",
+   "fix": "Entry 22: and then [finds] that they do not come from a logical argument, and requires a verse for it. Entry 43: of her father's domain for her handiwork and for her inheritance."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 599,
+  "rashiLinesChecked": 44,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Rashi's cross references (Gittin 21b, Yevamot 54a, Ketubot 57b, Kiddushin 14b) and the Tosefta reference in the shown English: the sources are not in the packet."
+ ]
+}

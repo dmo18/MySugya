@@ -1,0 +1,269 @@
+{
+ "reviewId": "mc1-22a-c1",
+ "daf": "22a",
+ "pageReading": "Lines 1-3: end of a comparison begun on 21b (meat of dying animals that were slaughtered, not carcasses), then the captive woman verses: 'and you desire', even if not pretty; 'her', not her and her friend. Lines 3-6: 'and you shall take', marriage takes hold; 'for yourself as a wife', not two women, one for him and one for his father or son; 'and you shall bring her', no pressing her in the war.\nLines 6-12: baraita on the pierced slave: he must say it and repeat it; only at the beginning of six fails from 'I will not go out free' (time of leaving); only at the end fails from 'the slave' (while a slave). Lines 12-19: the Gemara asks why that verse is needed when 'I love my master, my wife and my children' is missing anyway, and whether he is not a slave at the end of six. Lines 19-21: Rava: the beginning and end of the last peruta. Rashi gives his reading and rejects another common one.\nLines 21-31: baraita: not pierced where only one side has wife and children, only one loves, or only one is ill, each with its words. Lines 31-33: Rav Bivi bar Abaye asks about both being ill; teiku.\nLines 34-39: baraita: with you in food and drink; three pairs (bread, wine, bedding); one who buys a Hebrew slave is like one who buys a master for himself.\nLines 39-45: Rabbi Shimon in a baraita: the master must feed the slave's children and wife, from the two 'go out' verses. Lines 45-50: the Gemara explains why both are needed. Line 50: a new baraita opens and is cut off. Line 51: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "מלמד שלא ילחצנה במלחמה"
+   },
+   "problem": "The baraita ends with not pressing her during the war. Neither the Gemara nor Rashi here mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: In this baraita each phrase of the passage has its own teaching",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "נבילות וחשקת אע\"פ שאינה נאה בה ולא"
+   },
+   "problem": "The page never says that the halacha follows this baraita. The lines are a phrase by phrase derivation, and the field presents the write-up's own takeaway as a halachic decision.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that at that time he does not yet have a wife and children",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25,
+     27
+    ],
+    "quote": "אין לו אשה ובנים שלא מסרו"
+   },
+   "problem": "The Gemara says only וליכא (that is not so here). The explanation that at the beginning of six he has no wife and children yet is Rashi's, as step-11 of the same topic says.",
+   "fix": "Rashi explains that at that time he does not yet have a wife and children"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     21
+    ],
+    "quote": "בתחילת פרוטה אחרונה"
+   },
+   "problem": "The page gives Rava's explanation only. No ruling of the Rambam is on the page.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "בעי רב ביבי בר אביי"
+   },
+   "problem": "The question about both being ill is asked by Rav Bivi bar Abaye by name, not by the anonymous Gemara. The topic's whats and quiz also name him.",
+   "fix": "Rav Bivi bar Abaye"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "the scene the baraita permits",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "שלא תהא אתה אוכל פת נקיה"
+   },
+   "problem": "The baraita says this must not happen: you should not eat clean bread while he eats coarse bread. The item says it is permitted.",
+   "fix": "the scene the baraita rules out"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "What four comparisons does the baraita give",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     38
+    ],
+    "quote": "והוא ישן על גבי תבן"
+   },
+   "problem": "The baraita gives three comparisons: bread, wine and bedding. The answer to this question also lists only three.",
+   "fix": "What three comparisons does the baraita give between the master and the slave?"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "Catchword: 'If' - printed at the foot of the page to show how the next amud begins",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "העבד עד שיאמר כשהוא עבד"
+   },
+   "problem": "This is a full line of Rashi's comment, not a catchword. The English belongs to line 69, and the English of the two lines is exchanged.",
+   "fix": "until he says it while he is a slave. And this is"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[69].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, P1",
+   "quote": "until he says it while he is a slave. And this is",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     69
+    ],
+    "quote": "אילו"
+   },
+   "problem": "The line is only the catchword אילו. The English is the translation of line 12.",
+   "fix": "Catchword: 'If' - printed at the foot of the page to show how the next amud begins; it is not a comment of its own."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "six, not a slave?\" And this is its explanation:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "בתחילת שש ולא אמר בסוף שש אינו"
+   },
+   "problem": "The Hebrew says: at the beginning of six, and did not say it at the end of six, he is not. The English is that of line 22.",
+   "fix": "at the beginning of six, and did not say it at the end of six, he is not"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "at the beginning of six, and did not say it at the end of six, he is not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "שש לאו עבד הוא. והכי פירושה"
+   },
+   "problem": "The Hebrew says: six, is he not a slave? And this is its explanation. The English is that of line 14.",
+   "fix": "six, not a slave?\" And this is its explanation:"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "at the end of six and did not say it at the beginning of six, he is not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "קודם פרוטה אחרונה דכבר יש לו"
+   },
+   "problem": "The Hebrew says: before the last peruta, when he already has (a wife and children). The English is that of line 61 and reverses the case Rashi explains here.",
+   "fix": "before the last peruta, when he already has"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "before the last peruta, when he already has",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61
+    ],
+    "quote": "בסוף שש ולא אמר בתחילת שש אינו"
+   },
+   "problem": "The Hebrew says: at the end of six and did not say it at the beginning of six, he is not. The English is that of line 40.",
+   "fix": "at the end of six and did not say it at the beginning of six, he is not"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 689,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page: no scan in the packet.",
+  "Whether the Rambam or later codes rule this way: not on the page, filed only as beyond the page.",
+  "Rest of the 22b baraita beyond the context lines."
+ ]
+}

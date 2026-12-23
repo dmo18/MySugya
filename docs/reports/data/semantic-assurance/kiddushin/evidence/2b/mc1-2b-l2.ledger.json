@@ -1,0 +1,7746 @@
+{
+ "module": "kiddushin",
+ "daf": "2b",
+ "candidateFingerprint": "c6fed5d800d14fdd6e7d67cd795af01c8bd6a61907750f2d74521015b54bfdc6",
+ "topics": [
+  {
+   "sugyaId": "kiddushin-002b-s01",
+   "lineRange": {
+    "startVilnaLine": 1,
+    "endVilnaLine": 11
+   },
+   "dafEndState": "COMPLETE",
+   "continuity": {
+    "continuesFromPreviousAmud": true,
+    "previousAmud": "2a",
+    "startVilnaLine": 2,
+    "endVilnaLine": 16,
+    "justification": "The amud opens with an alternative proof that continues the Gemara discussion at the foot of 2a, used only for the background item and the continued speaker label."
+   },
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Topic 1: Read every field of the topic against the Vilna lines and found no leftover wrong statement."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Topic 1: Checked each speaker field against the formulas on the lines; anonymous steps are called Gemara and named ones match."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Topic 1: Compared speakers across steps, text and summaries; no field assigns the same words to another voice."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Topic 1: Compared takeaway, resolution, ahaMoment and memory anchor with the step list; they agree."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "Topic 1: Looked at resolution and takeaway for closure the lines do not reach; none found."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Topic 1: Searched all fields for the answer or content that stands only on the next amud; none stated."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Topic 1: Matched every claim to a Gemara line or a Rashi entry shown under this topic."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Topic 1: Read each quiz question and answer against its source lines; both fit."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "Topic 1: This topic has no finalRuling field in the template, and no ruling is asserted elsewhere."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "Topic 1: Compared display.whats and title with the lines in order; the sequence matches."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Topic 1: Read all learning fields against the lines; none describes an older reading."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Topic 1: Checked the misconception and its correction against the objection and answers on the lines."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "Topic 1: Checked each related reason against what that neighbouring topic asks on its own lines."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Topic 1: Checked the pictured items against the wording and verses on the lines."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Topic 1: Read each source reference note against the line words it names; all support their step."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "Topic 1: Every quote for a topic field comes from within the topic line range, apart from marked previous-amud background."
+    }
+   ],
+   "entries": [
+    {
+     "path": "dafLevel.glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "The language of the Torah.",
+     "claims": [
+      {
+       "claim": "the term means the Torah's language",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "תני לישנא דאורייתא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "לישנא דאורייתא",
+     "claims": [
+      {
+       "claim": "term lishana de-orayta is on the page",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "לישנא דאורייתא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "lishana de'orayta",
+     "claims": [
+      {
+       "claim": "lishana de-orayta transliterates these words",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "לישנא דאורייתא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].en",
+     "class": "SEMANTIC",
+     "value": "The language of the Sages.",
+     "claims": [
+      {
+       "claim": "the term means the Sages' language",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "תני לישנא דרבנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].he",
+     "class": "SEMANTIC",
+     "value": "לישנא דרבנן",
+     "claims": [
+      {
+       "claim": "term lishana derabanan is on the page",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "לישנא דרבנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].translit",
+     "class": "SEMANTIC",
+     "value": "lishana derabanan",
+     "claims": [
+      {
+       "claim": "transliterates lishana derabanan",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "לישנא דרבנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].en",
+     "class": "SEMANTIC",
+     "value": "Consecrated property, which is forbidden to everyone.",
+     "claims": [
+      {
+       "claim": "consecrated property is forbidden to all",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "דאסר לה אכ\"ע כהקדש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].he",
+     "class": "SEMANTIC",
+     "value": "הקדש",
+     "claims": [
+      {
+       "claim": "hekdesh appears in the simile",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "אכ\"ע כהקדש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].translit",
+     "class": "SEMANTIC",
+     "value": "hekdesh",
+     "claims": [
+      {
+       "claim": "hekdesh transliterates the word",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "כהקדש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].en",
+     "class": "SEMANTIC",
+     "value": "A way. The Gemara finds it both as a feminine and as a masculine word.",
+     "claims": [
+      {
+       "claim": "derekh is found feminine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "דרך לשון נקבה הוא"
+       }
+      },
+      {
+       "claim": "derekh is found masculine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "ואשכחן דרך דאיקרי לשון זכר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].he",
+     "class": "SEMANTIC",
+     "value": "דרך",
+     "claims": [
+      {
+       "claim": "the word derekh is discussed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "ודרך לשון נקבה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].translit",
+     "class": "SEMANTIC",
+     "value": "derekh",
+     "claims": [
+      {
+       "claim": "derekh transliterates the word",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "ודרך לשון"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].en",
+     "class": "SEMANTIC",
+     "value": "A man with a certain discharge that can make him impure.",
+     "claims": [
+      {
+       "claim": "a zav is one with a discharge",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "לידי זיבה"
+       }
+      },
+      {
+       "claim": "the discharge brings impurity unless beyond his control",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "שמא מחמת אחד מהן ראה ואנוס"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].he",
+     "class": "SEMANTIC",
+     "value": "זב",
+     "claims": [
+      {
+       "claim": "the zav is examined",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "בודקין את הזב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].translit",
+     "class": "SEMANTIC",
+     "value": "zav",
+     "claims": [
+      {
+       "claim": "zav transliterates the word",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "את הזב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[5].en",
+     "class": "SEMANTIC",
+     "value": "The end, or later part, of a teaching. The beginning is the reisha.",
+     "claims": [
+      {
+       "claim": "seifa is the later part of a teaching",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "מתני סיפא ולירק בדרך אחד"
+       }
+      },
+      {
+       "claim": "the beginning is the reisha",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "תנא נמי רישא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[5].he",
+     "class": "SEMANTIC",
+     "value": "סיפא",
+     "claims": [
+      {
+       "claim": "the word seifa is used",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "סיפא וקונה את עצמה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[5].translit",
+     "class": "SEMANTIC",
+     "value": "seifa",
+     "claims": [
+      {
+       "claim": "seifa transliterates the word",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "מתני סיפא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.summary",
+     "class": "SEMANTIC",
+     "value": "The amud studies the wording of the Mishnah \"the woman is acquired\". The Gemara asks why it does not say \"the man acquires\", and one of its explanations is that the wording teaches that she is acquired with her consent and not without it. It then asks why \"three\" is in the feminine form, and answers from the word \"way\", which a verse uses in the feminine. Another verse uses it in the masculine. The verses, and the teachings about a woman and about a zav, are explained by what each one speaks about. Next the Gemara asks why the Mishnah says \"ways\" and not \"things\", and explains it from intercourse, which a verse calls a \"way\", or from the words of Rabbi Shimon. At the end it asks the same about the seven ways of examining a zav and the three ways in which an etrog is like a tree, and the discussion of the etrog is cut off at the foot of the amud.",
+     "claims": [
+      {
+       "claim": "the amud studies the wording the woman is acquired",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "תני האשה נקנית"
+       }
+      },
+      {
+       "claim": "asks why not the man acquires",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "וניתני התם האיש קונה"
+       }
+      },
+      {
+       "claim": "one explanation: with her consent only",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "תנא האשה נקנית דמדעתה"
+       }
+      },
+      {
+       "claim": "asks why three is feminine and answers from way",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "ומאי איריא דתני"
+       }
+      },
+      {
+       "claim": "a verse uses way in the feminine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "דכתיב והודעת להם את הדרך"
+       }
+      },
+      {
+       "claim": "another verse uses it masculine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "דרך דאיקרי לשון זכר דכתיב בדרך אחד"
+       }
+      },
+      {
+       "claim": "verses explained by subject",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "הכא דבתורה קאי"
+       }
+      },
+      {
+       "claim": "teachings about woman and zav explained by subject",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "הכא דלגבי אשה קאי"
+       }
+      },
+      {
+       "claim": "asks why ways and not things",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "משום דרכים ניתני דברים"
+       }
+      },
+      {
+       "claim": "explains from intercourse called a way",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "משום דקבעי למיתני ביאה וביאה"
+       }
+      },
+      {
+       "claim": "or from Rabbi Shimon",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "הא מני ר\"ש היא"
+       }
+      },
+      {
+       "claim": "asks the same about the seven ways of the zav",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "בז' דרכים בודקין את הזב ליתני דברים"
+       }
+      },
+      {
+       "claim": "and the etrog's three ways",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "אתרוג שוה לאילן בג' דרכים ליתני דברים"
+       }
+      },
+      {
+       "claim": "etrog discussion cut off at the foot",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "סיפא נמי ניתני דבר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-01].label",
+     "class": "SEMANTIC",
+     "value": "Fields acquired with money",
+     "claims": [
+      {
+       "claim": "fields acquired with money",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "שדות בכסף יקנו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-01].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "\"Fields they shall acquire with money\"",
+     "claims": [
+      {
+       "claim": "verse quotation",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "שדות בכסף יקנו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-01].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara (continued from 2a)",
+     "claims": [
+      {
+       "claim": "unnamed Gemara continuing with an alternative",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "אי נמי שדות בכסף"
+       }
+      },
+      {
+       "claim": "statement began on 2a",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "אי"
+       },
+       "previousAmudContext": true
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-01].text",
+     "class": "SEMANTIC",
+     "value": "Alternatively, from the verse \"fields they shall acquire with money\". So the Mishnah taught \"the woman is acquired\".",
+     "claims": [
+      {
+       "claim": "alternative from the verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "אי נמי שדות בכסף יקנו"
+       }
+      },
+      {
+       "claim": "so the Mishnah taught the woman is acquired",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "תני האשה נקנית"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-01].type",
+     "class": "METADATA",
+     "value": "quotation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Line 1 brings a verse from Scripture as an alternative proof, so quotation describes the step."
+    },
+    {
+     "path": "argumentFlow[s01-step-02].label",
+     "class": "SEMANTIC",
+     "value": "Say \"the man acquires\" there",
+     "claims": [
+      {
+       "claim": "say the man acquires there",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "וניתני התם האיש קונה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-02].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Let it teach there",
+     "claims": [
+      {
+       "claim": "let it teach there",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "וניתני התם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-02].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous question",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "וניתני התם האיש קונה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-02].text",
+     "class": "SEMANTIC",
+     "value": "Let the Mishnah teach there \"the man acquires\".",
+     "claims": [
+      {
+       "claim": "asks why not the man acquires there",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "וניתני התם האיש קונה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-02].type",
+     "class": "METADATA",
+     "value": "question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Line 2 asks why the other Mishnah did not use a different wording, which is a question."
+    },
+    {
+     "path": "argumentFlow[s01-step-03].label",
+     "class": "SEMANTIC",
+     "value": "The Torah's language, then the Sages' language",
+     "claims": [
+      {
+       "claim": "Torah language then Sages language",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "מעיקרא תני לישנא דאורייתא ולבסוף תני לישנא דרבנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-03].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "At first",
+     "claims": [
+      {
+       "claim": "at first",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "מעיקרא תני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-03].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "The Torah's language and the Sages'",
+     "claims": [
+      {
+       "claim": "Torah and Sages language",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "דאורייתא ולבסוף תני לישנא דרבנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-03].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous answer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "מעיקרא תני לישנא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-03].text",
+     "class": "SEMANTIC",
+     "value": "At first it teaches the language of the Torah, and in the end it teaches the language of the Sages.",
+     "claims": [
+      {
+       "claim": "first Torah language, later Sages language",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "מעיקרא תני לישנא דאורייתא ולבסוף תני לישנא דרבנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-03].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 2 to 3 resolve the question about the other wording, so this is an answer."
+    },
+    {
+     "path": "argumentFlow[s01-step-04].label",
+     "class": "SEMANTIC",
+     "value": "What is the language of the Sages?",
+     "claims": [
+      {
+       "claim": "what is the Sages language",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "ומאי לישנא דרבנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-04].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "And what is",
+     "claims": [
+      {
+       "claim": "and what is",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "ומאי לישנא דרבנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-04].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Forbidden like consecrated property",
+     "claims": [
+      {
+       "claim": "forbidden like consecrated property",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "דאסר לה אכ\"ע כהקדש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-04].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous clarification",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "ומאי לישנא דרבנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-04].text",
+     "class": "SEMANTIC",
+     "value": "What does the Sages' language mean? That he makes her forbidden to everyone, like consecrated property.",
+     "claims": [
+      {
+       "claim": "asks what the Sages language means",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "ומאי לישנא דרבנן"
+       }
+      },
+      {
+       "claim": "he forbids her to everyone like consecrated property",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "דאסר לה אכ\"ע כהקדש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-04].type",
+     "class": "METADATA",
+     "value": "clarification",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 3 to 4 explain what the Sages meant by their term, which is a clarification."
+    },
+    {
+     "path": "argumentFlow[s01-step-05].label",
+     "class": "SEMANTIC",
+     "value": "Say \"the man acquires\" here",
+     "claims": [
+      {
+       "claim": "say the man acquires here",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "וניתני הכא האיש קונה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-05].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Here: \"the man acquires\"",
+     "claims": [
+      {
+       "claim": "here the man acquires",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "הכא האיש קונה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-05].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous question",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "וניתני הכא האיש קונה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-05].text",
+     "class": "SEMANTIC",
+     "value": "Let the Mishnah teach here \"the man acquires\". Rashi explains: just as it taught, in the language of the Sages, \"the man betroths\".",
+     "claims": [
+      {
+       "claim": "asks why not the man acquires here",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "וניתני הכא האיש קונה"
+       }
+      },
+      {
+       "claim": "Rashi: just as it taught the man betroths",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "כי היכי דתני בלישנא דרבנן האיש מקדש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-05].type",
+     "class": "METADATA",
+     "value": "question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 4 to 5 ask why this Mishnah was not worded about the man, so it is a question."
+    },
+    {
+     "path": "argumentFlow[s01-step-06].label",
+     "class": "SEMANTIC",
+     "value": "The beginning matches the end",
+     "claims": [
+      {
+       "claim": "the beginning matches the end",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         7
+        ],
+        "quote": "משום דקא בעי למיתנא סיפא וקונה את עצמה בדידה תנא נמי רישא בדידה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-06].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "\"And she acquires herself\"",
+     "claims": [
+      {
+       "claim": "and she acquires herself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "וקונה את עצמה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-06].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "About her",
+     "claims": [
+      {
+       "claim": "about her",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "בדידה תנא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-06].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous answer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "משום דקא בעי למיתנא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-06].text",
+     "class": "SEMANTIC",
+     "value": "It wants to teach the end, \"and she acquires herself\", which is worded about her, so it also taught the beginning about her.",
+     "claims": [
+      {
+       "claim": "wants to teach the end, and she acquires herself, worded about her",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "משום דקא בעי למיתנא סיפא וקונה את עצמה בדידה"
+       }
+      },
+      {
+       "claim": "so the beginning was also worded about her",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "תנא נמי רישא בדידה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-06].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 5 to 7 give the reason for the wording in reply to the question, so it is an answer."
+    },
+    {
+     "path": "argumentFlow[s01-step-07].label",
+     "class": "SEMANTIC",
+     "value": "Word both parts about the man",
+     "claims": [
+      {
+       "claim": "word both parts about the man",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "וניתני האיש קונה ומקנה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-07].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "\"The man acquires and gives over\"",
+     "claims": [
+      {
+       "claim": "the man acquires and gives over",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "האיש קונה ומקנה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-07].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous objection",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "וניתני האיש קונה ומקנה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-07].text",
+     "class": "SEMANTIC",
+     "value": "Let it teach \"the man acquires and gives over\". Rashi explains: he acquires her in three ways, and gives her over to herself in two ways.",
+     "claims": [
+      {
+       "claim": "let it teach the man acquires and gives over",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "וניתני האיש קונה ומקנה"
+       }
+      },
+      {
+       "claim": "Rashi: acquires in three ways and gives her to herself in two",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "האיש קונה בג' דרכים: ומקנה. אותה לעצמה בשתי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-07].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Line 7 presses the previous answer with a wording that would fit it, so it is an objection."
+    },
+    {
+     "path": "argumentFlow[s01-step-08].label",
+     "class": "SEMANTIC",
+     "value": "The husband's death",
+     "claims": [
+      {
+       "claim": "the husband's death",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "משום דאיכא מיתת הבעל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-08].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "The husband's death; from Heaven",
+     "claims": [
+      {
+       "claim": "husband death, from Heaven",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "מיתת הבעל דלאו איהו קא מקני מן שמיא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-08].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "That gives her over to herself",
+     "claims": [
+      {
+       "claim": "gives her over to herself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "הוא דמקני לה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-08].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous answer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "משום דאיכא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-08].text",
+     "class": "SEMANTIC",
+     "value": "There is the husband's death, where it is not he who gives her over. It is from Heaven that she is given over to herself.",
+     "claims": [
+      {
+       "claim": "husband death is a case where he does not give her over",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "מיתת הבעל דלאו איהו קא מקני"
+       }
+      },
+      {
+       "claim": "Heaven gives her over to herself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "מן שמיא הוא דמקני לה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-08].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 7 to 9 meet the objection by pointing to the case of death, which makes it an answer."
+    },
+    {
+     "path": "argumentFlow[s01-step-09].label",
+     "class": "SEMANTIC",
+     "value": "With her consent",
+     "claims": [
+      {
+       "claim": "with her consent",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "האשה נקנית דמדעתה אין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-09].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Had it taught \"acquires\"",
+     "claims": [
+      {
+       "claim": "had it taught acquires",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "אי תנא קונה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-09].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Even against her will",
+     "claims": [
+      {
+       "claim": "even against her will",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "אפילו בע\"כ"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-09].sourceRefs[2].note",
+     "class": "SEMANTIC",
+     "value": "Without her consent, no",
+     "claims": [
+      {
+       "claim": "without her consent no",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "שלא מדעתה לא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-09].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous alternative",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "ואב\"א אי תנא קונה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-09].text",
+     "class": "SEMANTIC",
+     "value": "If you wish, say: had it taught \"acquires\", I would have said even against her will. It taught \"the woman is acquired\": with her consent, yes; without her consent, no.",
+     "claims": [
+      {
+       "claim": "had it taught acquires one would say even against her will",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "ואב\"א אי תנא קונה ה\"א אפילו בע\"כ"
+       }
+      },
+      {
+       "claim": "it taught the woman is acquired: with consent yes, without no",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "תנא האשה נקנית דמדעתה אין שלא מדעתה לא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-09].type",
+     "class": "METADATA",
+     "value": "alternative",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Line 9 opens with a second explanation introduced by iv'eit eima, so alternative is exact."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intermediate",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 1 to 11 run a short chain of wording questions and two explanations, a moderate load for a learner."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "What would we have thought if the Mishnah had said \"the man acquires\" instead of \"the woman is acquired\"?",
+     "claims": [
+      {
+       "claim": "what if it had said the man acquires",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "אי תנא קונה ה\"א אפילו בע\"כ"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "Why the Mishnah says \"the woman is acquired\"",
+     "claims": [
+      {
+       "claim": "why the woman is acquired",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "תנא האשה נקנית"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "The amud opens with a verse in which fields are acquired with money, given as another source for the Mishnah's wording \"the woman is acquired\". The Gemara then asks why the other Mishnah, the one \"there\", does not say \"the man acquires\". It answers that the Mishnah first uses the Torah's language and later the language of the Sages, which means that the man makes the woman forbidden to everyone like consecrated property. Next it asks why the Mishnah here does not say \"the man acquires\". One answer is that the end of the Mishnah, \"and she acquires herself\", is worded about her, so the beginning is worded about her too. The Gemara asks why both parts could not be worded about the man, and answers that when the husband dies it is Heaven, not he, that gives her over to herself. A second explanation is that \"the man acquires\" might have sounded as if it works even against her will, and \"the woman is acquired\" teaches that it is only with her consent.",
+     "claims": [
+      {
+       "claim": "opens with the verse on fields acquired with money as another source",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "אי נמי שדות בכסף יקנו תני האשה נקנית"
+       }
+      },
+      {
+       "claim": "asks why the other Mishnah does not say the man acquires",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "וניתני התם האיש קונה"
+       }
+      },
+      {
+       "claim": "first Torah language then Sages language",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "מעיקרא תני לישנא דאורייתא ולבסוף תני לישנא דרבנן"
+       }
+      },
+      {
+       "claim": "Sages term means he forbids her to all like consecrated property",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "דאסר לה אכ\"ע כהקדש"
+       }
+      },
+      {
+       "claim": "asks why not the man acquires here",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "וניתני הכא האיש קונה"
+       }
+      },
+      {
+       "claim": "one answer: the end is about her so the beginning is too",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "סיפא וקונה את עצמה בדידה תנא נמי רישא בדידה"
+       }
+      },
+      {
+       "claim": "could both parts be about the man",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "וניתני האיש קונה ומקנה"
+       }
+      },
+      {
+       "claim": "at husband death Heaven gives her over",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "מיתת הבעל דלאו איהו קא מקני מן שמיא"
+       }
+      },
+      {
+       "claim": "the man acquires might sound like even against her will",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "אי תנא קונה ה\"א אפילו בע\"כ"
+       }
+      },
+      {
+       "claim": "woman is acquired teaches only with consent",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "תנא האשה נקנית דמדעתה אין שלא מדעתה לא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "The wording \"the man acquires and gives over\" fails because of one case: when the husband dies, it is not he who gives her over to herself, but Heaven.",
+     "claims": [
+      {
+       "claim": "the wording fails because of husband death where Heaven gives her over",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "משום דאיכא מיתת הבעל דלאו איהו קא מקני מן שמיא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "The Gemara tests other wordings, \"the man acquires\" and \"the man acquires and gives over\", and gives a reason why the Mishnah did not use each one.",
+     "claims": [
+      {
+       "claim": "tests the man acquires",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "האיש קונה מעיקרא"
+       }
+      },
+      {
+       "claim": "tests the man acquires and gives over with a reason",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "וניתני האיש קונה ומקנה משום דאיכא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "\"The man acquires\" seems to be a possible way to word the same rule, so the Gemara looks for a reason why the Mishnah did not choose it.",
+     "claims": [
+      {
+       "claim": "the man acquires looks possible and a reason is sought",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "וניתני הכא האיש קונה משום"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "Why is the Mishnah worded about the woman, \"the woman is acquired\", and not about the man, \"the man acquires\"?",
+     "claims": [
+      {
+       "claim": "why about the woman and not the man",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "וניתני הכא האיש קונה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "The Gemara asks about \"the man acquires\" twice, first about the Mishnah \"there\" and then about the Mishnah \"here\". The two questions get different answers.",
+     "claims": [
+      {
+       "claim": "first asked about there",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "וניתני התם האיש קונה"
+       }
+      },
+      {
+       "claim": "then about here",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "וניתני הכא האיש קונה"
+       }
+      },
+      {
+       "claim": "answer there is two languages",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "מעיקרא תני לישנא דאורייתא"
+       }
+      },
+      {
+       "claim": "answer here concerns the end of the Mishnah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "משום דקא בעי למיתנא סיפא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "\"The woman is acquired\": with her consent, yes; without her consent, no.",
+     "claims": [
+      {
+       "claim": "with consent yes, without no",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "האשה נקנית דמדעתה אין שלא מדעתה לא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "The Gemara gives two explanations. In one, the beginning of the Mishnah matches its end, \"and she acquires herself\". In the other, the wording teaches that she is acquired with her consent and not without it.",
+     "claims": [
+      {
+       "claim": "first explanation: beginning matches end",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "סיפא וקונה את עצמה בדידה תנא נמי רישא בדידה"
+       }
+      },
+      {
+       "claim": "second: consent",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "תנא האשה נקנית דמדעתה אין שלא מדעתה לא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "In the Gemara's second explanation, the words \"the woman is acquired\" teach that with her consent, yes, and without her consent, no.",
+     "claims": [
+      {
+       "claim": "second explanation teaches consent",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "ואב\"א אי תנא קונה"
+       }
+      },
+      {
+       "claim": "with consent yes, without no",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "דמדעתה אין שלא מדעתה לא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "legal_principle",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Line 10 to 11 derive a rule that acquisition needs her consent, which is a legal principle."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "The Gemara's second explanation says the opposite: the Mishnah chose \"the woman is acquired\" to teach that without her consent, she is not.",
+     "claims": [
+      {
+       "claim": "second explanation: without her consent she is not",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "תנא האשה נקנית דמדעתה אין שלא מדעתה לא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "The word \"acquired\" means that a man can acquire a woman whether or not she agrees.",
+     "claims": [
+      {
+       "claim": "the feared reading: even against her will",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "אי תנא קונה ה\"א אפילו בע\"כ"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[0]",
+     "class": "SEMANTIC",
+     "value": "Background from the previous amud (2a): the Mishnah teaches that a woman is acquired with money, with a document or with intercourse, and that she acquires herself with a get or with the husband's death. The Gemara asked why it says here \"the woman is acquired\" while there it says \"the man betroths\". It answered that the Mishnah wants to teach \"money\", which is learned from the field of Ephron through the word \"taking\", and that taking is called acquiring, as in \"the field that Abraham acquired\".",
+     "claims": [
+      {
+       "claim": "woman acquired with money, document or intercourse",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "נקנית בשלש דרכים וקונה את עצמה בשתי"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "the three ways",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "נקנית בכסף בשטר ובביאה"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "acquires herself by get or husband death",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "וקונה את עצמה בגט ובמיתת הבעל"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "Gemara asked why here the woman is acquired and there the man betroths",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "שנא הכא דתני האשה נקנית ומ\"ש התם דתני האיש מקדש"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "answer: wants to teach money",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "משום דקא בעי למיתני כסף"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "learned from Ephron field by taking",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "וכסף מנ\"ל גמר קיחה קיחה משדה עפרון"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "taking is called acquiring as in the field Abraham acquired",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "וקיחה איקרי קנין דכתיב השדה אשר קנה אברהם"
+       },
+       "previousAmudContext": true
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "Because one of the ways is the husband's death, and there it is not he who gives her over to herself, but Heaven.",
+     "claims": [
+      {
+       "claim": "husband death: not he who gives her over but Heaven",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "משום דאיכא מיתת הבעל דלאו איהו קא מקני מן שמיא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "Why could the Mishnah not say \"the man acquires and gives over\"?",
+     "claims": [
+      {
+       "claim": "why not the man acquires and gives over",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "וניתני האיש קונה ומקנה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "The husband's death; from Heaven",
+     "claims": [
+      {
+       "claim": "husband death, from Heaven",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "מיתת הבעל דלאו איהו קא מקני מן שמיא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "That gives her over to herself",
+     "claims": [
+      {
+       "claim": "gives her over to herself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "הוא דמקני לה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "That he can acquire her even against her will. \"The woman is acquired\" teaches that this works with her consent and not without it.",
+     "claims": [
+      {
+       "claim": "he could acquire her against her will",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "אפילו בע\"כ"
+       }
+      },
+      {
+       "claim": "works with consent only",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "תנא האשה נקנית דמדעתה אין שלא מדעתה לא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "In the second explanation, what mistake could the wording \"the man acquires\" have led to?",
+     "claims": [
+      {
+       "claim": "second explanation about the man acquires",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "ואב\"א אי תנא קונה ה\"א"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Even against her will",
+     "claims": [
+      {
+       "claim": "even against her will",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "אפילו בע\"כ"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Without her consent, no",
+     "claims": [
+      {
+       "claim": "without consent no",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "שלא מדעתה לא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "relatedSugyot[0].reason",
+     "class": "SEMANTIC",
+     "value": "It asks about another word of the same Mishnah, \"three\".",
+     "claims": [
+      {
+       "claim": "next topic opens by asking about another word of the Mishnah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "ומאי איריא דתני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "Three wordings side by side: \"the woman is acquired\", \"the man acquires\", and \"the man acquires and gives over\"",
+     "claims": [
+      {
+       "claim": "the woman is acquired",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "האשה נקנית"
+       }
+      },
+      {
+       "claim": "the man acquires",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "האיש קונה"
+       }
+      },
+      {
+       "claim": "the man acquires and gives over",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "האיש קונה ומקנה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The item sets three wordings of lines 1, 2 and 7 against each other, a contrast."
+    }
+   ]
+  },
+  {
+   "sugyaId": "kiddushin-002b-s02",
+   "lineRange": {
+    "startVilnaLine": 11,
+    "endVilnaLine": 28
+   },
+   "dafEndState": "COMPLETE",
+   "continuity": null,
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Topic 2: Read every field of the topic against the Vilna lines and found no leftover wrong statement."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Topic 2: Checked each speaker field against the formulas on the lines; anonymous steps are called Gemara and named ones match."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Topic 2: Compared speakers across steps, text and summaries; no field assigns the same words to another voice."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Topic 2: Compared takeaway, resolution, ahaMoment and memory anchor with the step list; they agree."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "Topic 2: Looked at resolution and takeaway for closure the lines do not reach; none found."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Topic 2: Searched all fields for the answer or content that stands only on the next amud; none stated."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Topic 2: Matched every claim to a Gemara line or a Rashi entry shown under this topic."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Topic 2: Read each quiz question and answer against its source lines; both fit."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "Topic 2: This topic has no finalRuling field in the template, and no ruling is asserted elsewhere."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "Topic 2: Compared display.whats and title with the lines in order; the sequence matches."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Topic 2: Read all learning fields against the lines; none describes an older reading."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Topic 2: Checked the misconception and its correction against the objection and answers on the lines."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "Topic 2: Checked each related reason against what that neighbouring topic asks on its own lines."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Topic 2: Checked the pictured items against the wording and verses on the lines."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Topic 2: Read each source reference note against the line words it names; all support their step."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "Topic 2: Every quote for a topic field comes from within the topic line range, apart from marked previous-amud background."
+    }
+   ],
+   "entries": [
+    {
+     "path": "argumentFlow[s02-step-01].label",
+     "class": "SEMANTIC",
+     "value": "Why the feminine \"three\"?",
+     "claims": [
+      {
+       "claim": "why the feminine three",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "ומאי איריא דתני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-01].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Why does it teach",
+     "claims": [
+      {
+       "claim": "why does it teach",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "ומאי איריא דתני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-01].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Shalosh or sheloshah",
+     "claims": [
+      {
+       "claim": "shalosh or sheloshah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "שלש ליתני שלשה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-01].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous question",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "ומאי איריא דתני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-01].text",
+     "class": "SEMANTIC",
+     "value": "Why does it teach shalosh, the feminine \"three\"? Let it teach sheloshah, the masculine.",
+     "claims": [
+      {
+       "claim": "why the feminine shalosh, let it teach masculine sheloshah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "שלש ליתני שלשה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-01].type",
+     "class": "METADATA",
+     "value": "question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 11 to 12 ask why the feminine numeral was chosen, a question."
+    },
+    {
+     "path": "argumentFlow[s02-step-02].label",
+     "class": "SEMANTIC",
+     "value": "\"Way\" is feminine",
+     "claims": [
+      {
+       "claim": "way is feminine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "ודרך לשון נקבה הוא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-02].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Derekh is feminine",
+     "claims": [
+      {
+       "claim": "derekh is feminine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "דרך לשון נקבה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-02].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "\"The way they shall walk in it\"",
+     "claims": [
+      {
+       "claim": "the way they shall walk in it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "את הדרך ילכו בה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-02].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous answer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "משום דקא בעי למיתני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-02].text",
+     "class": "SEMANTIC",
+     "value": "It wants to teach derekh, \"way\", and derekh is feminine, as it is written, \"and you shall make known to them the way they shall walk in it\".",
+     "claims": [
+      {
+       "claim": "wants to teach derekh which is feminine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "משום דקא בעי למיתני דרך ודרך לשון נקבה הוא"
+       }
+      },
+      {
+       "claim": "verse shows it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "דכתיב והודעת להם את הדרך ילכו בה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-02].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 12 to 14 reply with a reason and a verse, so it is an answer."
+    },
+    {
+     "path": "argumentFlow[s02-step-03].label",
+     "class": "SEMANTIC",
+     "value": "Seven ways of examining a zav",
+     "claims": [
+      {
+       "claim": "seven ways of examining a zav",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "בשבעה דרכים בודקין את הזב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-03].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "In seven ways one examines the zav",
+     "claims": [
+      {
+       "claim": "in seven ways one examines the zav",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "בשבעה דרכים בודקין את הזב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-03].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Sheva",
+     "claims": [
+      {
+       "claim": "sheva",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "שבע משום"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-03].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous objection",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "ואלא הא דתניא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-03].text",
+     "class": "SEMANTIC",
+     "value": "But there is the teaching \"in seven ways one examines the zav\", with the masculine \"seven\", shivah. Let it teach sheva, the feminine. Rashi lists the seven: food, drink, illness, a load, jumping, a sight and a thought.",
+     "claims": [
+      {
+       "claim": "but the teaching uses masculine seven",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "ואלא הא דתניא בשבעה דרכים בודקין את הזב"
+       }
+      },
+      {
+       "claim": "let it teach sheva",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "ניתני שבע"
+       }
+      },
+      {
+       "claim": "Rashi lists food, drink, illness, load, jumping, sight and thought",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "את הזב. במאכל ובמשתה בחולי במשא בקפיצה ומראה והרהור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-03].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 14 to 16 bring a teaching that uses the other gender against the answer, an objection."
+    },
+    {
+     "path": "argumentFlow[s02-step-04].label",
+     "class": "SEMANTIC",
+     "value": "\"Way\" is also masculine",
+     "claims": [
+      {
+       "claim": "way is also masculine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "דרך דאיקרי לשון זכר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-04].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Derekh called masculine",
+     "claims": [
+      {
+       "claim": "derekh called masculine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "דאיקרי לשון זכר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-04].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "\"On seven ways they shall flee\"",
+     "claims": [
+      {
+       "claim": "on seven ways they shall flee",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "ובשבעה דרכים ינוסו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-04].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous answer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "משום דקא בעי למיתני דרך ואשכחן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-04].text",
+     "class": "SEMANTIC",
+     "value": "It wants to teach derekh, and we find that derekh is called masculine, as it is written, \"on one way they shall go out to you, and on seven ways they shall flee before you\".",
+     "claims": [
+      {
+       "claim": "wants to teach derekh and we find it called masculine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "משום דקא בעי למיתני דרך ואשכחן דרך דאיקרי לשון זכר"
+       }
+      },
+      {
+       "claim": "verse of seven ways fleeing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "דכתיב בדרך אחד יצאו אליך ובשבעה דרכים ינוסו לפניך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-04].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 16 to 18 reply to the objection with a verse showing masculine usage, an answer."
+    },
+    {
+     "path": "argumentFlow[s02-step-05].label",
+     "class": "SEMANTIC",
+     "value": "Two contradictions",
+     "claims": [
+      {
+       "claim": "two contradictions",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "קשו קראי אהדדי וקשיא נמי מתני'"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-05].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "The verses",
+     "claims": [
+      {
+       "claim": "the verses",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "קשו קראי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-05].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Each other",
+     "claims": [
+      {
+       "claim": "each other",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "אהדדי קראי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-05].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous challenge",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "אי הכי קשו קראי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-05].text",
+     "class": "SEMANTIC",
+     "value": "If so, the verses contradict each other, and the teachings also contradict each other.",
+     "claims": [
+      {
+       "claim": "if so verses and teachings contradict each other",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         20
+        ],
+        "quote": "אי הכי קשו קראי אהדדי וקשיא נמי מתני' אהדדי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-05].type",
+     "class": "METADATA",
+     "value": "challenge",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 18 to 20 raise a contradiction that the two answers create, a challenge."
+    },
+    {
+     "path": "argumentFlow[s02-step-06].label",
+     "class": "SEMANTIC",
+     "value": "The verse about the Torah",
+     "claims": [
+      {
+       "claim": "the verse about the Torah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "הכא דבתורה קאי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-06].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Here it is about the Torah",
+     "claims": [
+      {
+       "claim": "here it is about the Torah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "הכא דבתורה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-06].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Torah is called feminine",
+     "claims": [
+      {
+       "claim": "Torah is called feminine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "ותורה איקרי לשון נקבה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-06].sourceRefs[2].note",
+     "class": "SEMANTIC",
+     "value": "\"Perfect, restoring the soul\"",
+     "claims": [
+      {
+       "claim": "perfect restoring the soul",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "תמימה משיבת נפש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-06].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous answer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "קראי אהדדי לא קשיין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-06].text",
+     "class": "SEMANTIC",
+     "value": "The verses do not contradict each other. Here it speaks about the Torah, and Torah is called feminine, as it is written, \"the Torah of the Lord is perfect, restoring the soul\". So it wrote it in the feminine.",
+     "claims": [
+      {
+       "claim": "verses do not contradict",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "קראי אהדדי לא קשיין"
+       }
+      },
+      {
+       "claim": "here about the Torah, called feminine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "הכא דבתורה קאי ותורה איקרי לשון נקבה"
+       }
+      },
+      {
+       "claim": "verse Torah is perfect",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "דכתיב תורת ה' תמימה משיבת נפש"
+       }
+      },
+      {
+       "claim": "so written in feminine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "כתב לה בלשון נקבה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-06].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 20 to 23 resolve the verses' conflict for the first verse, an answer."
+    },
+    {
+     "path": "argumentFlow[s02-step-07].label",
+     "class": "SEMANTIC",
+     "value": "The verse about war",
+     "claims": [
+      {
+       "claim": "the verse about war",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "התם דבמלחמה קאי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-07].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "There it is about war",
+     "claims": [
+      {
+       "claim": "there it is about war",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "התם דבמלחמה קאי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-07].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Not the way of a woman",
+     "claims": [
+      {
+       "claim": "not the way of a woman",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "ואין דרכה של אשה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-07].sourceRefs[2].note",
+     "class": "SEMANTIC",
+     "value": "In the masculine",
+     "claims": [
+      {
+       "claim": "in masculine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "כתב לה בלשון זכר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-07].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous continuation of the answer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "התם דבמלחמה קאי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-07].text",
+     "class": "SEMANTIC",
+     "value": "There it speaks about war. It is the way of a man to make war and not the way of a woman to make war, so it wrote it in the masculine.",
+     "claims": [
+      {
+       "claim": "there it speaks about war",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "התם דבמלחמה קאי"
+       }
+      },
+      {
+       "claim": "man makes war, not woman",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         25
+        ],
+        "quote": "דדרכו של איש לעשות מלחמה ואין דרכה של אשה לעשות מלחמה"
+       }
+      },
+      {
+       "claim": "so written in masculine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "כתב לה בלשון זכר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-07].type",
+     "class": "METADATA",
+     "value": "distinction",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 23 to 25 separate the war verse from the Torah verse by subject, a distinction."
+    },
+    {
+     "path": "argumentFlow[s02-step-08].label",
+     "class": "SEMANTIC",
+     "value": "The Mishnah about a woman",
+     "claims": [
+      {
+       "claim": "the Mishnah about a woman",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "הכא דלגבי אשה קאי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-08].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Here it is about a woman",
+     "claims": [
+      {
+       "claim": "here about a woman",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "הכא דלגבי אשה קאי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-08].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "In the feminine",
+     "claims": [
+      {
+       "claim": "in feminine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "בלשון נקבה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-08].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous answer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "מתני' אהדדי לא קשיין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-08].text",
+     "class": "SEMANTIC",
+     "value": "The teachings do not contradict each other. Here, where it speaks about a woman, it teaches it in the feminine.",
+     "claims": [
+      {
+       "claim": "teachings do not contradict",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "מתני' אהדדי לא קשיין"
+       }
+      },
+      {
+       "claim": "here about a woman, taught in feminine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         27
+        ],
+        "quote": "הכא דלגבי אשה קאי קתני לה בלשון נקבה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-08].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 25 to 27 resolve the teachings' conflict for the woman's Mishnah, an answer."
+    },
+    {
+     "path": "argumentFlow[s02-step-09].label",
+     "class": "SEMANTIC",
+     "value": "The teaching about a man",
+     "claims": [
+      {
+       "claim": "the teaching about a man",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "התם דלגבי איש קאי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-09].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "The way of a man to be examined",
+     "claims": [
+      {
+       "claim": "way of a man to be examined",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "דדרכו של איש ליבדק"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-09].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "A woman, beyond her control",
+     "claims": [
+      {
+       "claim": "a woman beyond her control",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "אשה נמי באונס מיטמאה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-09].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous continuation",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "התם דלגבי איש קאי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-09].text",
+     "class": "SEMANTIC",
+     "value": "There it speaks about a man. It is the way of a man to be examined and not the way of a woman, since a woman becomes impure even through something beyond her control. So it taught it in the masculine. Rashi explains that a man whose discharge was caused by one of the things he is examined about is pure.",
+     "claims": [
+      {
+       "claim": "there about a man",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "התם דלגבי איש קאי"
+       }
+      },
+      {
+       "claim": "man is examined, woman not",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         28
+        ],
+        "quote": "דדרכו של איש ליבדק ואין דרכה של אשה ליבדק"
+       }
+      },
+      {
+       "claim": "she is impure even beyond her control",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "דהא אשה נמי באונס מיטמאה"
+       }
+      },
+      {
+       "claim": "so taught in masculine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "תני לשון זכר"
+       }
+      },
+      {
+       "claim": "Rashi: discharge caused by one of these leaves him pure",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "שמא מחמת אחד מהן ראה ואנוס הוא וטהור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-09].type",
+     "class": "METADATA",
+     "value": "distinction",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 27 to 28 separate the zav teaching from the woman teaching, a distinction."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intermediate",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 11 to 28 chain gender forms, two verses and two teachings, which needs some Hebrew grammar."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "How can the same word, \"way\", be feminine in one verse and masculine in another?",
+     "claims": [
+      {
+       "claim": "same word feminine in one verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "ודרך לשון נקבה הוא"
+       }
+      },
+      {
+       "claim": "masculine in another",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "דרך דאיקרי לשון זכר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "\"Three\" in the feminine: is a \"way\" masculine or feminine?",
+     "claims": [
+      {
+       "claim": "three in the feminine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "שלש ליתני שלשה"
+       }
+      },
+      {
+       "claim": "is way masculine or feminine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "ואשכחן דרך דאיקרי לשון זכר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "The Gemara asks why the Mishnah uses the feminine form of \"three\", shalosh, and not the masculine form, sheloshah. It answers that the Mishnah wants to use the word derekh, \"way\", which is feminine, as a verse shows. But another teaching says that a zav, a man with a certain discharge, is examined in seven ways, with \"seven\" in the masculine form. The Gemara answers that derekh is also found in the masculine, as another verse shows. Now the two verses seem to contradict each other, and so do the two teachings. The Gemara answers that each one follows its subject: Torah is called feminine and war is the way of a man, and in the same way one Mishnah speaks about a woman and the other about a man.",
+     "claims": [
+      {
+       "claim": "asks why feminine shalosh and not sheloshah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "שלש ליתני שלשה"
+       }
+      },
+      {
+       "claim": "wants to use derekh, feminine, verse shows",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "דרך ודרך לשון נקבה הוא דכתיב"
+       }
+      },
+      {
+       "claim": "zav examined in seven ways, masculine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "בשבעה דרכים בודקין את הזב"
+       }
+      },
+      {
+       "claim": "derekh also masculine, another verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "דאיקרי לשון זכר דכתיב בדרך אחד"
+       }
+      },
+      {
+       "claim": "verses and teachings contradict",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "קשו קראי אהדדי וקשיא נמי מתני'"
+       }
+      },
+      {
+       "claim": "Torah called feminine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "ותורה איקרי לשון נקבה"
+       }
+      },
+      {
+       "claim": "war is the way of a man",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "דדרכו של איש לעשות מלחמה"
+       }
+      },
+      {
+       "claim": "one Mishnah about a woman",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "הכא דלגבי אשה קאי"
+       }
+      },
+      {
+       "claim": "the other about a man",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "התם דלגבי איש קאי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "One verse has \"seven ways\" in the masculine, and the teaching about a zav has \"seven ways\" in the masculine too.",
+     "claims": [
+      {
+       "claim": "verse has masculine seven ways",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "ובשבעה דרכים ינוסו"
+       }
+      },
+      {
+       "claim": "zav teaching too",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "בשבעה דרכים בודקין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "The Gemara looks at what each passage is about: the Torah or war, a woman or a man.",
+     "claims": [
+      {
+       "claim": "subject Torah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "הכא דבתורה קאי"
+       }
+      },
+      {
+       "claim": "or war",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "התם דבמלחמה קאי"
+       }
+      },
+      {
+       "claim": "woman or man",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "הכא דלגבי אשה קאי"
+       }
+      },
+      {
+       "claim": "man",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "התם דלגבי איש קאי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "One verse uses \"way\" in the feminine and another uses it in the masculine, and the two teachings differ in the same manner.",
+     "claims": [
+      {
+       "claim": "one verse feminine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "ודרך לשון נקבה הוא"
+       }
+      },
+      {
+       "claim": "another masculine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "דרך דאיקרי לשון זכר"
+       }
+      },
+      {
+       "claim": "the two teachings differ likewise",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "וקשיא נמי מתני' אהדדי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "Why does the Mishnah about a woman say \"three\" in the feminine, when the teaching about a zav says \"seven\" in the masculine, if both count \"ways\"?",
+     "claims": [
+      {
+       "claim": "three feminine in the woman Mishnah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "שלש ליתני שלשה"
+       }
+      },
+      {
+       "claim": "seven masculine for the zav",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "בשבעה דרכים בודקין את הזב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "The Gemara asks two separate questions at once, one about the verses and one about the teachings. It then answers them one after the other.",
+     "claims": [
+      {
+       "claim": "two questions at once",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "קשו קראי אהדדי וקשיא נמי מתני'"
+       }
+      },
+      {
+       "claim": "answers verses first",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "קראי אהדדי לא קשיין"
+       }
+      },
+      {
+       "claim": "then teachings",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "מתני' אהדדי לא קשיין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "The Torah and a woman: feminine. War and a zav: masculine.",
+     "claims": [
+      {
+       "claim": "Torah feminine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "ותורה איקרי לשון נקבה"
+       }
+      },
+      {
+       "claim": "woman feminine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         27
+        ],
+        "quote": "דלגבי אשה קאי קתני לה בלשון נקבה"
+       }
+      },
+      {
+       "claim": "war masculine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "דבמלחמה קאי"
+       }
+      },
+      {
+       "claim": "zav masculine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "התם דלגבי איש קאי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "Neither the verses nor the teachings contradict each other. The feminine is used about the Torah and about a woman, and the masculine is used about war and about the man who is examined.",
+     "claims": [
+      {
+       "claim": "verses do not conflict",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "קראי אהדדי לא קשיין"
+       }
+      },
+      {
+       "claim": "teachings do not conflict",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "מתני' אהדדי לא קשיין"
+       }
+      },
+      {
+       "claim": "feminine for Torah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "כתב לה בלשון נקבה"
+       }
+      },
+      {
+       "claim": "masculine for war",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "כתב לה בלשון זכר"
+       }
+      },
+      {
+       "claim": "man examined masculine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "תני לשון זכר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "In the passages discussed here, \"way\" is feminine or masculine according to what the passage speaks about.",
+     "claims": [
+      {
+       "claim": "gender follows subject",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "הכא דבתורה קאי"
+       }
+      },
+      {
+       "claim": "and in teachings",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         27
+        ],
+        "quote": "הכא דלגבי אשה קאי קתני לה בלשון נקבה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "conceptual",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 20 to 28 explain a feature of language by subject, a conceptual point rather than a ruling."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "The Gemara brings a verse in which derekh is masculine, \"on seven ways they shall flee before you\", and explains why each passage uses the form it does.",
+     "claims": [
+      {
+       "claim": "verse with masculine derekh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "דכתיב בדרך אחד יצאו אליך ובשבעה דרכים ינוסו לפניך"
+       }
+      },
+      {
+       "claim": "explains each form by subject",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "הכא דבתורה קאי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "The word derekh is always feminine, so the masculine \"seven ways\" of the zav is a mistake.",
+     "claims": [
+      {
+       "claim": "the zav teaching has masculine seven, which the Gemara accounts for",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "דרך דאיקרי לשון זכר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[0]",
+     "class": "SEMANTIC",
+     "value": "In Hebrew, numbers have a feminine form and a masculine form. Shalosh and sheva are the feminine \"three\" and \"seven\", and sheloshah and shivah are the masculine.",
+     "claims": [
+      {
+       "claim": "shalosh and sheloshah are the two forms of three",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "שלש ליתני שלשה"
+       }
+      },
+      {
+       "claim": "sheva is the feminine seven",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "שבע משום"
+       }
+      },
+      {
+       "claim": "shivah is the masculine seven",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "בשבעה דרכים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "Because it is the way of a man to make war and not the way of a woman.",
+     "claims": [
+      {
+       "claim": "war is the way of a man, not a woman",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         25
+        ],
+        "quote": "דדרכו של איש לעשות מלחמה ואין דרכה של אשה לעשות מלחמה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "Why does the verse about war use \"way\" in the masculine?",
+     "claims": [
+      {
+       "claim": "war verse written masculine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "מלחמה כתב לה בלשון זכר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "There it is about war",
+     "claims": [
+      {
+       "claim": "there it is about war",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "התם דבמלחמה קאי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Not the way of a woman",
+     "claims": [
+      {
+       "claim": "not the way of a woman",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "ואין דרכה של אשה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "Because a woman becomes impure even through something beyond her control.",
+     "claims": [
+      {
+       "claim": "a woman is impure even beyond her control",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "דהא אשה נמי באונס מיטמאה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "Why is it not the way of a woman to be examined as a zav is?",
+     "claims": [
+      {
+       "claim": "not the way of a woman to be examined",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         28
+        ],
+        "quote": "ואין דרכה של אשה ליבדק"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "A woman, beyond her control",
+     "claims": [
+      {
+       "claim": "a woman beyond her control",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "אשה נמי באונס"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "relatedSugyot[0].reason",
+     "class": "SEMANTIC",
+     "value": "It asks why the Mishnah uses the word \"ways\" at all.",
+     "claims": [
+      {
+       "claim": "next topic asks why ways",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "מ\"ט תני שלש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "Two verses side by side: the way of the Torah in the feminine, and the ways of war in the masculine",
+     "claims": [
+      {
+       "claim": "way of Torah in feminine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "ותורה איקרי לשון נקבה"
+       }
+      },
+      {
+       "claim": "ways of war in masculine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "מלחמה כתב לה בלשון זכר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The two verses are placed side by side to show opposite genders, a contrast."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "The feminine numbers shalosh and sheva beside the masculine numbers sheloshah and shivah",
+     "claims": [
+      {
+       "claim": "shalosh and sheloshah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "שלש ליתני שלשה"
+       }
+      },
+      {
+       "claim": "sheva",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "שבע משום"
+       }
+      },
+      {
+       "claim": "shivah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "בשבעה דרכים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "text",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The item is a set of Hebrew word forms, which is textual material."
+    }
+   ]
+  },
+  {
+   "sugyaId": "kiddushin-002b-s03",
+   "lineRange": {
+    "startVilnaLine": 28,
+    "endVilnaLine": 36
+   },
+   "dafEndState": "COMPLETE",
+   "continuity": null,
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Topic 3: Read every field of the topic against the Vilna lines and found no leftover wrong statement."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Topic 3: Checked each speaker field against the formulas on the lines; anonymous steps are called Gemara and named ones match."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Topic 3: Compared speakers across steps, text and summaries; no field assigns the same words to another voice."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Topic 3: Compared takeaway, resolution, ahaMoment and memory anchor with the step list; they agree."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "Topic 3: Looked at resolution and takeaway for closure the lines do not reach; none found."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Topic 3: Searched all fields for the answer or content that stands only on the next amud; none stated."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Topic 3: Matched every claim to a Gemara line or a Rashi entry shown under this topic."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Topic 3: Read each quiz question and answer against its source lines; both fit."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "Topic 3: This topic has no finalRuling field in the template, and no ruling is asserted elsewhere."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "Topic 3: Compared display.whats and title with the lines in order; the sequence matches."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Topic 3: Read all learning fields against the lines; none describes an older reading."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Topic 3: Checked the misconception and its correction against the objection and answers on the lines."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "Topic 3: Checked each related reason against what that neighbouring topic asks on its own lines."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Topic 3: Checked the pictured items against the wording and verses on the lines."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Topic 3: Read each source reference note against the line words it names; all support their step."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "Topic 3: Every quote for a topic field comes from within the topic line range, apart from marked previous-amud background."
+    }
+   ],
+   "entries": [
+    {
+     "path": "argumentFlow[s03-step-01].label",
+     "class": "SEMANTIC",
+     "value": "Say \"things\"",
+     "claims": [
+      {
+       "claim": "say things",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ניתני דברים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-01].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Why does it teach shalosh",
+     "claims": [
+      {
+       "claim": "why does it teach shalosh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "מ\"ט תני שלש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-01].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "\"Things\" and sheloshah",
+     "claims": [
+      {
+       "claim": "things and sheloshah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ניתני דברים וניתני שלשה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-01].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous question",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "מ\"ט תני שלש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-01].text",
+     "class": "SEMANTIC",
+     "value": "What is the reason it teaches shalosh, the feminine \"three\"? Because of \"ways\". Let it teach \"things\", and let it teach sheloshah, the masculine \"three\".",
+     "claims": [
+      {
+       "claim": "why feminine three",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "מ\"ט תני שלש"
+       }
+      },
+      {
+       "claim": "because of ways",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "משום דרכים"
+       }
+      },
+      {
+       "claim": "let it teach things and sheloshah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ניתני דברים וניתני שלשה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-01].type",
+     "class": "METADATA",
+     "value": "question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 28 to 29 ask why the Mishnah did not choose the word things, a question."
+    },
+    {
+     "path": "argumentFlow[s03-step-02].label",
+     "class": "SEMANTIC",
+     "value": "Intercourse is called a \"way\"",
+     "claims": [
+      {
+       "claim": "intercourse is called a way",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "ביאה וביאה איקרי דרך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-02].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "It wants to teach intercourse",
+     "claims": [
+      {
+       "claim": "wants to teach intercourse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "משום דקבעי למיתני ביאה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-02].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "\"The way of a man\"",
+     "claims": [
+      {
+       "claim": "the way of a man",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "ודרך גבר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-02].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous answer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "משום דקבעי למיתני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-02].text",
+     "class": "SEMANTIC",
+     "value": "It wants to teach intercourse, and intercourse is called a \"way\", as it is written, \"and the way of a man with a young woman, so is the way of an adulterous woman\".",
+     "claims": [
+      {
+       "claim": "wants to teach intercourse called a way",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "משום דקבעי למיתני ביאה וביאה איקרי דרך"
+       }
+      },
+      {
+       "claim": "verse way of a man with young woman",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "דכתיב ודרך גבר בעלמה כן דרך אשה מנאפת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-02].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 29 to 30 give the reason for the word ways with a verse, an answer."
+    },
+    {
+     "path": "argumentFlow[s03-step-03].label",
+     "class": "SEMANTIC",
+     "value": "What about money and a document?",
+     "claims": [
+      {
+       "claim": "what about money and document",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "כסף ושטר מאי איכא למימר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-03].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "This is fine",
+     "claims": [
+      {
+       "claim": "this is fine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "הא תינח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-03].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Money and a document",
+     "claims": [
+      {
+       "claim": "money and a document",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "כסף ושטר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-03].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous objection",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "הא תינח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-03].text",
+     "class": "SEMANTIC",
+     "value": "This is fine for intercourse. What is there to say about money and a document?",
+     "claims": [
+      {
+       "claim": "fine for intercourse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "הא תינח ביאה"
+       }
+      },
+      {
+       "claim": "what about money and document",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "כסף ושטר מאי איכא למימר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-03].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 30 to 31 say the answer covers only one of the three ways, an objection."
+    },
+    {
+     "path": "argumentFlow[s03-step-04].label",
+     "class": "SEMANTIC",
+     "value": "Because of intercourse",
+     "claims": [
+      {
+       "claim": "because of intercourse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "משום ביאה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-04].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Because of intercourse",
+     "claims": [
+      {
+       "claim": "because of intercourse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "משום ביאה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-04].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous answer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "מאי איכא למימר משום ביאה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-04].text",
+     "class": "SEMANTIC",
+     "value": "It is because of intercourse.",
+     "claims": [
+      {
+       "claim": "because of intercourse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "משום ביאה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-04].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Line 31 replies to the difficulty about the other two ways, an answer."
+    },
+    {
+     "path": "argumentFlow[s03-step-05].label",
+     "class": "SEMANTIC",
+     "value": "Two because of one?",
+     "claims": [
+      {
+       "claim": "two because of one",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "ותני תרתי אטו חדא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-05].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Two because of one",
+     "claims": [
+      {
+       "claim": "two because of one",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "תרתי אטו חדא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-05].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous challenge",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "ותני תרתי אטו חדא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-05].text",
+     "class": "SEMANTIC",
+     "value": "Does it teach two because of one? Rashi explains that the Gemara asks this in surprise: it should have followed the majority.",
+     "claims": [
+      {
+       "claim": "does it teach two because of one",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "ותני תרתי אטו חדא"
+       }
+      },
+      {
+       "claim": "Rashi: asked in surprise; it should have followed the majority",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         14,
+         16
+        ],
+        "quote": "בתמיה שינה לשון כסף ושטר משום ביאה היה לו לילך אחרי הרוב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-05].type",
+     "class": "METADATA",
+     "value": "challenge",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Line 31 presses the reply by noting two ways would follow one, a challenge."
+    },
+    {
+     "path": "argumentFlow[s03-step-06].label",
+     "class": "SEMANTIC",
+     "value": "These too are for its sake",
+     "claims": [
+      {
+       "claim": "these too are for its sake",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "הנך נמי צורך ביאה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-06].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "For the sake of intercourse",
+     "claims": [
+      {
+       "claim": "for the sake of intercourse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "צורך ביאה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-06].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous answer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "הנך נמי צורך ביאה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-06].text",
+     "class": "SEMANTIC",
+     "value": "These too are for the sake of intercourse.",
+     "claims": [
+      {
+       "claim": "these too are for the sake of intercourse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "הנך נמי צורך ביאה נינהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-06].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 31 to 32 answer the challenge by tying money and document to intercourse, an answer."
+    },
+    {
+     "path": "argumentFlow[s03-step-07].label",
+     "class": "SEMANTIC",
+     "value": "The Mishnah follows Rabbi Shimon",
+     "claims": [
+      {
+       "claim": "Mishnah follows Rabbi Shimon",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "הא מני ר\"ש היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-07].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "It is Rabbi Shimon's",
+     "claims": [
+      {
+       "claim": "it is Rabbi Shimon's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "ר\"ש היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-07].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous alternative",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "ואב\"א הא מני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-07].text",
+     "class": "SEMANTIC",
+     "value": "If you wish, say: whose view is this? It is Rabbi Shimon's. Rashi explains that the one who used the word \"way\" for the betrothal of a woman is Rabbi Shimon.",
+     "claims": [
+      {
+       "claim": "alternatively whose view is it, Rabbi Shimon",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "ואב\"א הא מני ר\"ש היא"
+       }
+      },
+      {
+       "claim": "Rashi: the word way about a woman's betrothal is his",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "לשון דרך בקדושי אשה ר\"ש היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-07].type",
+     "class": "METADATA",
+     "value": "alternative",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Line 32 opens a second explanation with iv'eit eima, an alternative."
+    },
+    {
+     "path": "argumentFlow[s03-step-08].label",
+     "class": "SEMANTIC",
+     "value": "Why \"when a man takes a woman\"?",
+     "claims": [
+      {
+       "claim": "why when a man takes a woman",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "כי יקח איש אשה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-08].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "\"When a man takes a woman\"",
+     "claims": [
+      {
+       "claim": "when a man takes a woman",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "כי יקח איש אשה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-08].speaker",
+     "class": "SEMANTIC",
+     "value": "Rabbi Shimon, in a baraita",
+     "claims": [
+      {
+       "claim": "Rabbi Shimon in a baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "דתניא ר\"ש אומר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-08].text",
+     "class": "SEMANTIC",
+     "value": "Why did the Torah say \"when a man takes a woman\", and not write \"when a woman is taken to a man\"?",
+     "claims": [
+      {
+       "claim": "why the Torah wrote man takes and not woman is taken",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "מה אמרה תורה כי יקח איש אשה ולא כתב כי תלקח אשה לאיש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-08].type",
+     "class": "METADATA",
+     "value": "question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Line 33 has Rabbi Shimon pose why the Torah chose that wording, a question."
+    },
+    {
+     "path": "argumentFlow[s03-step-09].label",
+     "class": "SEMANTIC",
+     "value": "The way of a man",
+     "claims": [
+      {
+       "claim": "the way of a man",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "שדרכו של איש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-09].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "The way of a man",
+     "claims": [
+      {
+       "claim": "the way of a man",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "שדרכו של איש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-09].speaker",
+     "class": "SEMANTIC",
+     "value": "Rabbi Shimon, in a baraita",
+     "claims": [
+      {
+       "claim": "Rabbi Shimon in a baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "דתניא ר\"ש אומר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-09].text",
+     "class": "SEMANTIC",
+     "value": "Because it is the way of a man to go looking for a woman, and it is not the way of a woman to go looking for a man.",
+     "claims": [
+      {
+       "claim": "man goes looking for a woman, not the reverse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "מפני שדרכו של איש לחזר על אשה ואין דרכה של אשה לחזר על איש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-09].type",
+     "class": "METADATA",
+     "value": "reason",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Line 34 opens with mipnei and gives the reason for the wording, a reason."
+    },
+    {
+     "path": "argumentFlow[s03-step-10].label",
+     "class": "SEMANTIC",
+     "value": "The lost item",
+     "claims": [
+      {
+       "claim": "the lost item",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "לאדם שאבדה לו אבידה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-10].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "A person who lost something",
+     "claims": [
+      {
+       "claim": "a person who lost something",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "לאדם שאבדה לו אבידה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-10].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "For his lost item",
+     "claims": [
+      {
+       "claim": "for his lost item",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "על אבידתו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-10].speaker",
+     "class": "SEMANTIC",
+     "value": "Rabbi Shimon, in a baraita",
+     "claims": [
+      {
+       "claim": "parable within the baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "משל לאדם שאבדה לו אבידה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-10].text",
+     "class": "SEMANTIC",
+     "value": "It is like a person who lost something. Who goes looking for whom? The owner of the lost item goes looking for his lost item. Rashi explains that the lost item is one of the man's ribs.",
+     "claims": [
+      {
+       "claim": "like a person who lost something",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "משל לאדם שאבדה לו אבידה"
+       }
+      },
+      {
+       "claim": "who looks for whom; owner looks for his item",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "מי חוזר על מי בעל אבידה מחזר על אבידתו"
+       }
+      },
+      {
+       "claim": "Rashi: the lost item is one of his ribs",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "אבידה. אחת מצלעותיו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-10].type",
+     "class": "METADATA",
+     "value": "support",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 35 to 36 offer a parable that backs the reason, so support fits."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intermediate",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 28 to 36 follow a short question and answer chain plus a parable, a moderate load."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "If it is intercourse that the verse calls a \"way\", why does the Mishnah count money and a document as \"ways\" too?",
+     "claims": [
+      {
+       "claim": "verse calls intercourse a way",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "ביאה איקרי דרך"
+       }
+      },
+      {
+       "claim": "why money and document count as ways",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "כסף ושטר מאי איכא למימר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "Why \"ways\" and not \"things\"",
+     "claims": [
+      {
+       "claim": "ways and not things",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "דרכים ניתני דברים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "The feminine \"three\" was needed because of the word \"ways\". So the Gemara asks why the Mishnah did not say \"things\", with the masculine \"three\". It answers that the Mishnah wants to teach intercourse, and a verse calls intercourse a \"way\". That fits intercourse, but what about money and a document? The Gemara answers that they are worded this way because of intercourse, and that they too are for the sake of intercourse. A second explanation is that the Mishnah follows Rabbi Shimon. He says that the Torah wrote \"when a man takes a woman\" because it is the way of a man to go looking for a woman, like an owner who looks for what he lost.",
+     "claims": [
+      {
+       "claim": "feminine three was for ways",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "מ\"ט תני שלש משום דרכים"
+       }
+      },
+      {
+       "claim": "asks why not things with sheloshah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ניתני דברים וניתני שלשה"
+       }
+      },
+      {
+       "claim": "wants to teach intercourse, called a way",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "ביאה וביאה איקרי דרך"
+       }
+      },
+      {
+       "claim": "what about money and document",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "כסף ושטר מאי איכא למימר"
+       }
+      },
+      {
+       "claim": "worded because of intercourse, for its sake",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "משום ביאה ותני תרתי אטו חדא הנך נמי צורך ביאה"
+       }
+      },
+      {
+       "claim": "second: follows Rabbi Shimon",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "הא מני ר\"ש היא"
+       }
+      },
+      {
+       "claim": "man takes a woman because man goes looking",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         34
+        ],
+        "quote": "כי יקח איש אשה"
+       }
+      },
+      {
+       "claim": "like an owner who looks for what he lost",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "בעל אבידה מחזר על אבידתו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "Rabbi Shimon compares the man to someone who lost something. Rashi explains that the lost item is one of the man's ribs.",
+     "claims": [
+      {
+       "claim": "Rabbi Shimon compares to one who lost something",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "משל לאדם שאבדה לו אבידה"
+       }
+      },
+      {
+       "claim": "Rashi: one of his ribs",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "אחת מצלעותיו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "The Gemara ties money and a document to intercourse, since they are for its sake. It then offers another source for the word \"way\", in the words of Rabbi Shimon.",
+     "claims": [
+      {
+       "claim": "money and document tied to intercourse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "הנך נמי צורך ביאה"
+       }
+      },
+      {
+       "claim": "another source from Rabbi Shimon",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "הא מני ר\"ש היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "The verse calls intercourse a \"way\", but money and a document are two out of the three, and the verse does not speak of them.",
+     "claims": [
+      {
+       "claim": "verse calls intercourse a way",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "ביאה איקרי דרך"
+       }
+      },
+      {
+       "claim": "money and document are not covered",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "כסף ושטר מאי איכא למימר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "Why does the Mishnah speak of three \"ways\" and not of three \"things\"?",
+     "claims": [
+      {
+       "claim": "ways and not things",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "משום דרכים ניתני דברים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "The Gemara first says that money and a document are worded because of intercourse, and then objects: two because of one? The answer is that these two are also for the sake of intercourse.",
+     "claims": [
+      {
+       "claim": "first because of intercourse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "מאי איכא למימר משום ביאה"
+       }
+      },
+      {
+       "claim": "then objects two because of one",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "ותני תרתי אטו חדא"
+       }
+      },
+      {
+       "claim": "answer: these too are for its sake",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "הנך נמי צורך ביאה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "The owner of a lost item goes looking for what he lost.",
+     "claims": [
+      {
+       "claim": "owner looks for what he lost",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "בעל אבידה מחזר על אבידתו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "The Gemara gives two explanations: \"ways\" is used because of intercourse, or the Mishnah follows Rabbi Shimon, who speaks of the \"way\" of a man to go looking for a woman.",
+     "claims": [
+      {
+       "claim": "because of intercourse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "משום ביאה ותני תרתי"
+       }
+      },
+      {
+       "claim": "or Rabbi Shimon on man's way",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "ואב\"א הא מני ר\"ש היא"
+       }
+      },
+      {
+       "claim": "man goes looking for woman",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "שדרכו של איש לחזר על אשה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "The Mishnah's word \"ways\" is explained either from the verse that calls intercourse a \"way\" or from Rabbi Shimon's words about the \"way\" of a man.",
+     "claims": [
+      {
+       "claim": "from the verse calling intercourse a way",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "איקרי דרך דכתיב ודרך גבר"
+       }
+      },
+      {
+       "claim": "or from Rabbi Shimon's way of a man",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "שדרכו של איש לחזר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "conceptual",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 28 to 36 explain a word choice two ways without ruling, a conceptual takeaway."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "The verse is brought for intercourse. The Gemara asks what to say about money and a document, and answers that they too are for the sake of intercourse.",
+     "claims": [
+      {
+       "claim": "verse is brought for intercourse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "ביאה וביאה איקרי דרך"
+       }
+      },
+      {
+       "claim": "asks about money and document",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "כסף ושטר מאי איכא למימר"
+       }
+      },
+      {
+       "claim": "they too are for its sake",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "הנך נמי צורך ביאה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "The verse from which the Gemara learns the word \"way\" speaks about money and a document as well.",
+     "claims": [
+      {
+       "claim": "the verse covers only intercourse, hence the objection",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "הא תינח ביאה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "They are worded this way because of intercourse, since they too are for the sake of intercourse.",
+     "claims": [
+      {
+       "claim": "because of intercourse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "משום ביאה"
+       }
+      },
+      {
+       "claim": "they are for the sake of intercourse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "הנך נמי צורך ביאה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "How does the Gemara explain the word \"ways\" for money and a document, which the verse does not call a \"way\"?",
+     "claims": [
+      {
+       "claim": "how money and document are explained",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "כסף ושטר מאי איכא למימר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Because of intercourse",
+     "claims": [
+      {
+       "claim": "because of intercourse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "משום ביאה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "For the sake of intercourse",
+     "claims": [
+      {
+       "claim": "for the sake of intercourse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "צורך ביאה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "Because it is the way of a man to go looking for a woman, and not the way of a woman to go looking for a man.",
+     "claims": [
+      {
+       "claim": "man goes looking, not woman",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "שדרכו של איש לחזר על אשה ואין דרכה של אשה לחזר על איש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "According to Rabbi Shimon, why does the Torah say \"when a man takes a woman\" and not \"when a woman is taken to a man\"?",
+     "claims": [
+      {
+       "claim": "why man takes and not woman taken",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "כי יקח איש אשה ולא כתב כי תלקח אשה לאיש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "The way of a man",
+     "claims": [
+      {
+       "claim": "the way of a man",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "שדרכו של איש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "relatedSugyot[0].reason",
+     "class": "SEMANTIC",
+     "value": "It explains the feminine form of \"three\" through the word \"way\".",
+     "claims": [
+      {
+       "claim": "earlier topic explains feminine three by way",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "תני שלש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "relatedSugyot[1].reason",
+     "class": "SEMANTIC",
+     "value": "It asks the same question, \"ways\" or \"things\", about two other teachings.",
+     "claims": [
+      {
+       "claim": "next topic asks ways or things about two other teachings",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "והא דתנן בז' דרכים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "A person searching for something he lost",
+     "claims": [
+      {
+       "claim": "a person searching for a lost item",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "שאבדה לו אבידה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "person",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The image is of the owner in the parable of line 35, a person."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "The verse \"and the way of a man with a young woman\", with the word \"way\" marked",
+     "claims": [
+      {
+       "claim": "verse way of a man with a young woman",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "ודרך גבר בעלמה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "text",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The item is the verse text of line 30 with a word marked."
+    }
+   ]
+  },
+  {
+   "sugyaId": "kiddushin-002b-s04",
+   "lineRange": {
+    "startVilnaLine": 36,
+    "endVilnaLine": 40
+   },
+   "dafEndState": "MID_ARGUMENT",
+   "continuity": null,
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Topic 4: Read every field of the topic against the Vilna lines and found no leftover wrong statement."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Topic 4: Checked each speaker field against the formulas on the lines; anonymous steps are called Gemara and named ones match."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Topic 4: Compared speakers across steps, text and summaries; no field assigns the same words to another voice."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Topic 4: Compared takeaway, resolution, ahaMoment and memory anchor with the step list; they agree."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "Topic 4: Looked at resolution and takeaway for closure the lines do not reach; none found."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Topic 4: Searched all fields for the answer or content that stands only on the next amud; none stated."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Topic 4: Matched every claim to a Gemara line or a Rashi entry shown under this topic."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Topic 4: Read each quiz question and answer against its source lines; both fit."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "Topic 4: This topic has no finalRuling field in the template, and no ruling is asserted elsewhere."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "Topic 4: Compared display.whats and title with the lines in order; the sequence matches."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Topic 4: Read all learning fields against the lines; none describes an older reading."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Topic 4: Checked the misconception and its correction against the objection and answers on the lines."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "Topic 4: Checked each related reason against what that neighbouring topic asks on its own lines."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Topic 4: Checked the pictured items against the wording and verses on the lines."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Topic 4: Read each source reference note against the line words it names; all support their step."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "Topic 4: Every quote for a topic field comes from within the topic line range, apart from marked previous-amud background."
+    }
+   ],
+   "entries": [
+    {
+     "path": "argumentFlow[s04-step-01].label",
+     "class": "SEMANTIC",
+     "value": "Seven ways of examining a zav",
+     "claims": [
+      {
+       "claim": "seven ways of examining a zav",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "בז' דרכים בודקין את הזב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s04-step-01].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Seven ways, or \"things\"",
+     "claims": [
+      {
+       "claim": "seven ways or things",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "בז' דרכים בודקין את הזב ליתני דברים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s04-step-01].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous question",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "והא דתנן בז' דרכים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s04-step-01].text",
+     "class": "SEMANTIC",
+     "value": "We learned: \"in seven ways one examines the zav\". Let it teach \"things\".",
+     "claims": [
+      {
+       "claim": "we learned seven ways; let it teach things",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "והא דתנן בז' דרכים בודקין את הזב ליתני דברים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s04-step-01].type",
+     "class": "METADATA",
+     "value": "question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Line 36 asks why the zav teaching did not say things, a question."
+    },
+    {
+     "path": "argumentFlow[s04-step-02].label",
+     "class": "SEMANTIC",
+     "value": "The way of too much food and drink",
+     "claims": [
+      {
+       "claim": "way of excess food and drink",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "דדרכא דמיכלא יתירא לאתויי לידי זיבה ודרכא דמישתיא יתירא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s04-step-02].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "The way of too much food",
+     "claims": [
+      {
+       "claim": "way of too much food",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "דדרכא דמיכלא יתירא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s04-step-02].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "To bring on the discharge",
+     "claims": [
+      {
+       "claim": "to bring on the discharge",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "לאתויי לידי זיבה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s04-step-02].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous answer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "התם הא קמ\"ל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s04-step-02].text",
+     "class": "SEMANTIC",
+     "value": "There it teaches us this: it is the way of too much food to bring on a zav's discharge, and it is the way of too much drink to bring on a zav's discharge.",
+     "claims": [
+      {
+       "claim": "there it teaches: excess food brings discharge",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "הא קמ\"ל דדרכא דמיכלא יתירא לאתויי לידי זיבה"
+       }
+      },
+      {
+       "claim": "and excess drink",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "ודרכא דמישתיא יתירא לאתויי לידי זיבה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s04-step-02].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 36 to 38 give what the word ways teaches in reply, an answer."
+    },
+    {
+     "path": "argumentFlow[s04-step-03].label",
+     "class": "SEMANTIC",
+     "value": "The etrog is like a tree in three ways",
+     "claims": [
+      {
+       "claim": "etrog like a tree in three ways",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "אתרוג שוה לאילן בג' דרכים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s04-step-03].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Like a tree in three ways",
+     "claims": [
+      {
+       "claim": "like a tree in three ways",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "אתרוג שוה לאילן בג' דרכים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s04-step-03].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous question",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "והא דתנן אתרוג"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s04-step-03].text",
+     "class": "SEMANTIC",
+     "value": "We learned: \"an etrog is like a tree in three ways\". Let it teach \"things\". Rashi explains the three: orlah and fourth-year fruit apply to it as to a tree, and for the Sabbatical year its fruit goes by when the fruit forms, as with a tree, and not by when it is picked.",
+     "claims": [
+      {
+       "claim": "we learned etrog is like a tree in three ways; let it teach things",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "אתרוג שוה לאילן בג' דרכים ליתני דברים"
+       }
+      },
+      {
+       "claim": "Rashi: orlah and fourth-year fruit apply",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "ערלה ורבעי נוהג בו כאילן"
+       }
+      },
+      {
+       "claim": "Rashi: Sabbatical year goes by fruit forming, not picking",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "שביעית הולכין בפירותיו אחר החנטה כאילן ולא אחר לקיטה כירק"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s04-step-03].type",
+     "class": "METADATA",
+     "value": "question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Line 38 applies the same why not things question to the etrog, a question."
+    },
+    {
+     "path": "argumentFlow[s04-step-04].label",
+     "class": "SEMANTIC",
+     "value": "The end of the teaching",
+     "claims": [
+      {
+       "claim": "end of the teaching",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "מתני סיפא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s04-step-04].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Like a vegetable in one way",
+     "claims": [
+      {
+       "claim": "like a vegetable in one way",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "ולירק בדרך אחד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s04-step-04].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous answer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "משום דבעינן מתני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s04-step-04].text",
+     "class": "SEMANTIC",
+     "value": "Because it wants to teach the end: \"and like a vegetable in one way\". Rashi explains the one way: for tithes, an etrog goes by the year in which it was picked, as with a vegetable.",
+     "claims": [
+      {
+       "claim": "wants to teach the end like a vegetable in one way",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "משום דבעינן מתני סיפא ולירק בדרך אחד"
+       }
+      },
+      {
+       "claim": "Rashi: tithes follow the year of picking",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         23,
+         26
+        ],
+        "quote": "שבשעת לקיטתו עישורו שאין הולכין בו לענין מעשרות אחר חנטה כשאר אילנות אלא אחר שנה שנלקט בו כירק"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s04-step-04].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Line 39 explains the word ways by the end clause, an answer."
+    },
+    {
+     "path": "argumentFlow[s04-step-05].label",
+     "class": "SEMANTIC",
+     "value": "The end could also say \"thing\"",
+     "claims": [
+      {
+       "claim": "the end could say thing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "סיפא נמי ניתני דבר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s04-step-05].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Let it teach \"thing\"",
+     "claims": [
+      {
+       "claim": "let it teach thing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "ניתני דבר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s04-step-05].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous objection",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "סיפא נמי ניתני דבר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s04-step-05].text",
+     "class": "SEMANTIC",
+     "value": "In the end too, let it teach \"thing\". The discussion is cut off here at the foot of the amud.",
+     "claims": [
+      {
+       "claim": "end too let it teach thing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "סיפא נמי ניתני דבר"
+       }
+      },
+      {
+       "claim": "discussion cut off at the foot",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "התם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s04-step-05].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Line 39 turns the answer back on the end clause itself, an objection."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intermediate",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 36 to 40 repeat one question on two teachings and need Rashi for the etrog laws."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "What does the word \"ways\" teach us about a zav that the word \"things\" would not?",
+     "claims": [
+      {
+       "claim": "what ways teaches about a zav rather than things",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "בודקין את הזב ליתני דברים התם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "\"Ways\" in two other teachings: the zav and the etrog",
+     "claims": [
+      {
+       "claim": "ways in the zav teaching",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "בז' דרכים בודקין את הזב"
+       }
+      },
+      {
+       "claim": "and the etrog teaching",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "אתרוג שוה לאילן בג' דרכים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "The Gemara asks the same question about two other places where the word \"ways\" is used. For the seven ways of examining a zav, why not say \"things\"? The answer is that the word teaches something: it is the way of too much food, and the way of too much drink, to bring on a zav's discharge. For the etrog, which is like a tree in three ways, the Gemara answers that the end of that teaching says \"and like a vegetable in one way\". It then objects that the end, too, could say \"thing\". The discussion is cut off at the foot of the amud.",
+     "claims": [
+      {
+       "claim": "same question about two other places",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "והא דתנן אתרוג שוה לאילן בג' דרכים ליתני דברים"
+       }
+      },
+      {
+       "claim": "zav: why not things",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "בודקין את הזב ליתני דברים"
+       }
+      },
+      {
+       "claim": "excess food and drink bring on discharge",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "דמיכלא יתירא לאתויי לידי זיבה ודרכא דמישתיא יתירא"
+       }
+      },
+      {
+       "claim": "etrog: end says like a vegetable in one way",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "מתני סיפא ולירק בדרך אחד"
+       }
+      },
+      {
+       "claim": "objects end could say thing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "סיפא נמי ניתני דבר"
+       }
+      },
+      {
+       "claim": "cut off at the foot",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "התם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "Pointing to the end of the etrog teaching does not settle the question, because the same question can be asked about the end.",
+     "claims": [
+      {
+       "claim": "pointing to the end does not finish since same question applies to it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "סיפא ולירק בדרך אחד סיפא נמי ניתני דבר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "For the zav, the Gemara takes \"way\" to mean what too much food and too much drink usually lead to. For the etrog, it points to the end of the teaching, and then asks about that end.",
+     "claims": [
+      {
+       "claim": "zav: way is what excess food and drink lead to",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "דדרכא דמיכלא יתירא לאתויי לידי זיבה ודרכא דמישתיא יתירא"
+       }
+      },
+      {
+       "claim": "etrog: points to the end",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "מתני סיפא"
+       }
+      },
+      {
+       "claim": "then asks about it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "סיפא נמי ניתני דבר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "The teachings about the zav and the etrog say \"ways\" too, and the Gemara wants a reason for the word in each of them.",
+     "claims": [
+      {
+       "claim": "zav teaching says ways",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "בז' דרכים בודקין את הזב ליתני דברים"
+       }
+      },
+      {
+       "claim": "etrog teaching says ways",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "בג' דרכים ליתני דברים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "Why do the teachings about the zav and about the etrog say \"ways\" when they could have said \"things\"?",
+     "claims": [
+      {
+       "claim": "why zav teaching says ways not things",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "בודקין את הזב ליתני דברים"
+       }
+      },
+      {
+       "claim": "and etrog teaching",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "אתרוג שוה לאילן בג' דרכים ליתני דברים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "The Gemara does not say here what the three ways and the one way of the etrog are. Rashi lists them: like a tree for orlah (the fruit of a tree's first three years), for fourth-year fruit and for the Sabbatical year, and like a vegetable for tithes.",
+     "claims": [
+      {
+       "claim": "page does not list the etrog ways",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "אתרוג שוה לאילן בג' דרכים"
+       }
+      },
+      {
+       "claim": "Rashi: orlah and fourth-year fruit",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "ערלה ורבעי נוהג בו כאילן"
+       }
+      },
+      {
+       "claim": "Rashi: Sabbatical year",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "שביעית הולכין בפירותיו אחר החנטה"
+       }
+      },
+      {
+       "claim": "Rashi: like a vegetable for tithes",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "לענין מעשרות אחר חנטה כשאר אילנות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "An etrog: like a tree in three ways, like a vegetable in one way.",
+     "claims": [
+      {
+       "claim": "like a tree in three",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "אתרוג שוה לאילן בג' דרכים"
+       }
+      },
+      {
+       "claim": "like a vegetable in one",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "ולירק בדרך אחד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "The question about the zav is answered. The question about the etrog is still open when the amud ends.",
+     "claims": [
+      {
+       "claim": "zav question answered",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "התם הא קמ\"ל דדרכא דמיכלא"
+       }
+      },
+      {
+       "claim": "etrog question open at end",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "סיפא נמי ניתני דבר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "In the teaching about the zav, \"ways\" shows that too much food and too much drink tend to bring on the discharge. Why the teaching about the etrog says \"way\" is still being asked at the foot of the amud.",
+     "claims": [
+      {
+       "claim": "ways shows excess food and drink bring discharge",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "דדרכא דמיכלא יתירא לאתויי לידי זיבה ודרכא דמישתיא יתירא"
+       }
+      },
+      {
+       "claim": "etrog way question still being asked",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "סיפא נמי ניתני דבר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "open_question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The amud ends on line 39 to 40 with the etrog question unanswered, an open question."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "For the zav the word teaches what too much food and drink lead to. For the etrog the Gemara points to the end of the teaching, and then questions that.",
+     "claims": [
+      {
+       "claim": "zav: what excess food and drink lead to",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "דדרכא דמיכלא יתירא לאתויי לידי זיבה"
+       }
+      },
+      {
+       "claim": "etrog: points to end then questions it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "מתני סיפא ולירק בדרך אחד סיפא נמי ניתני דבר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "The Gemara explains the word \"ways\" about the zav by the same reason it gives for the etrog.",
+     "claims": [
+      {
+       "claim": "the zav reason differs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "התם הא קמ\"ל"
+       }
+      },
+      {
+       "claim": "from the etrog reason",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "משום דבעינן מתני סיפא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[0]",
+     "class": "SEMANTIC",
+     "value": "A zav is a man with a certain discharge that can make him impure.",
+     "claims": [
+      {
+       "claim": "zav is a man with a discharge",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "לידי זיבה"
+       }
+      },
+      {
+       "claim": "the man with this discharge is examined as a zav",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "בודקין את הזב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "That it is the way of too much food, and of too much drink, to bring on the discharge.",
+     "claims": [
+      {
+       "claim": "excess food and drink lead to discharge",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "דדרכא דמיכלא יתירא לאתויי לידי זיבה ודרכא דמישתיא יתירא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "What does the word \"ways\" teach in the case of the zav?",
+     "claims": [
+      {
+       "claim": "what ways teaches for the zav",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "בז' דרכים בודקין את הזב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "The way of too much food",
+     "claims": [
+      {
+       "claim": "way of too much food",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "דדרכא דמיכלא יתירא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "To bring on the discharge",
+     "claims": [
+      {
+       "claim": "to bring on the discharge",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "לאתויי לידי זיבה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "The end could also have used the word \"thing\" and not \"way\".",
+     "claims": [
+      {
+       "claim": "the end could say thing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "סיפא נמי ניתני דבר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "How does the Gemara object to the answer that \"ways\" is used for the etrog because of the end of that teaching?",
+     "claims": [
+      {
+       "claim": "objection to the end-clause answer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "מתני סיפא ולירק בדרך אחד סיפא נמי ניתני דבר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Let it teach \"thing\"",
+     "claims": [
+      {
+       "claim": "let it teach thing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "ניתני דבר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "relatedSugyot[0].reason",
+     "class": "SEMANTIC",
+     "value": "It asks the same question, \"ways\" or \"things\", about the ways a woman is acquired.",
+     "claims": [
+      {
+       "claim": "same question ways or things; line 36 refers back",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "ליתני דברים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "An etrog between a tree, marked \"three ways\", and a vegetable, marked \"one way\"",
+     "claims": [
+      {
+       "claim": "etrog like a tree in three ways",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "אתרוג שוה לאילן בג' דרכים"
+       }
+      },
+      {
+       "claim": "like a vegetable in one",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "ולירק בדרך אחד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The etrog is compared against a tree and a vegetable, a contrast."
+    }
+   ]
+  }
+ ]
+}

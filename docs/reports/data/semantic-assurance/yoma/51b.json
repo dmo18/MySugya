@@ -3,10 +3,10 @@
  "standardVersion": "1.2",
  "module": "yoma",
  "daf": "51b",
- "candidateFingerprint": "32032180ff0c24848e36143302802e747bb4ca3994cb9088e9e405927cd1bf1a",
+ "candidateFingerprint": "c6f217c05b68421fd31d865af04eb63b243463c5151e4b58ca8e0f5e20414464",
  "layerFingerprints": {
   "writeup": "7ef00b7040d29188223322c1a2ae8e51ce61c1194e8fb7c19628bdb8f6b91b23",
-  "rashiEn": "e8283c61dc761e4ebb6669b66e45c90bd02fceeb5bcdd6d9fbb19b047cf5acaf",
+  "rashiEn": "2d12d744bb03eab82e6e6a29bed2d95e5288dc277237549851a02a4bf598a2b7",
   "rashiLink": "911fa509edc97e45367fdca769f3f0a40e52ea675fef3a8ed074fab9221996c7",
   "segmentEn": "fc295f57f4e398c068faf3aed7b26d5f764ab4b2722d510d4da8258bc4fbfb2b",
   "layout": "4d4841230276ed2fb1009eafafb15eacb057345069b1da198b9fbdbc2059385c",
@@ -60,7 +60,7 @@
   {
    "reviewId": "mc1-51b-c1",
    "contextId": "a07a26d8a07ef1f63",
-   "role": "confirmation",
+   "role": "discovery",
    "candidateFingerprint": "32032180ff0c24848e36143302802e747bb4ca3994cb9088e9e405927cd1bf1a",
    "reviewerModel": "opus",
    "agentId": "a07a26d8a07ef1f63",
@@ -82,7 +82,7 @@
   {
    "reviewId": "mc1-51b-c2",
    "contextId": "af6ad51c1b3810d73",
-   "role": "confirmation",
+   "role": "discovery",
    "candidateFingerprint": "32032180ff0c24848e36143302802e747bb4ca3994cb9088e9e405927cd1bf1a",
    "reviewerModel": "sonnet",
    "agentId": "af6ad51c1b3810d73",
@@ -122,12 +122,123 @@
     "handback": "d3b070e6377316aff0b3d1f05ba261b460f179f61f629d5de6e7b7d520fc5e3b"
    },
    "ledgerEntries": 169,
-   "ledgerClaims": 359,
+   "ledgerClaims": 359
+  },
+  {
+   "reviewId": "mc1-51b-c3",
+   "contextId": "a458fa7c680eaf75d",
+   "role": "confirmation",
+   "candidateFingerprint": "c6f217c05b68421fd31d865af04eb63b243463c5151e4b58ca8e0f5e20414464",
+   "reviewerModel": "opus",
+   "agentId": "a458fa7c680eaf75d",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "a8568c2c4d94c0403817bd05d6ab500ea217dc01e10f5d6459175e625524fbf4",
+    "handback": "6c004f21ad9374a5461903281198f6e72f3b94a2c53611732087bad78561d382",
+    "key": "c3f09818b89dbe456004019467379fb51641a18016cb70b6d6dc3ad3460eb089"
+   }
+  },
+  {
+   "reviewId": "mc1-51b-c4",
+   "contextId": "a4d5d1aab36c1bc3b",
+   "role": "confirmation",
+   "candidateFingerprint": "c6f217c05b68421fd31d865af04eb63b243463c5151e4b58ca8e0f5e20414464",
+   "reviewerModel": "sonnet",
+   "agentId": "a4d5d1aab36c1bc3b",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "71fe21c3a34e081ca0661a04af1f5aff104f702d432cbf31db9a071b9b590dae",
+    "handback": "1ccd5dac736debec4a6a02c39460fc21d7737b5d8bd4aa9f3430695fd02b0970",
+    "key": "d93103bd02974fe1cc29c383f92714715c3cfd5cbbc8b51b9f4901dea7a15344"
+   }
+  },
+  {
+   "reviewId": "mc1-51b-c5",
+   "contextId": "acf36a21a368f9c26",
+   "role": "confirmation",
+   "candidateFingerprint": "c6f217c05b68421fd31d865af04eb63b243463c5151e4b58ca8e0f5e20414464",
+   "reviewerModel": "opus",
+   "agentId": "acf36a21a368f9c26",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "ee4ac4d9bb1faeedf1e0a8a6315df0a976ffdc0078785fd1c4ae5270234aedbf",
+    "handback": "9fd7450e5c067fe49b1c7ff921794c765578b8aae0a87a9827f081ef9edd6c88",
+    "key": "be61f05653e2152fdc6f7fae664bb10fc243b2b554e0509a6197ac363f1fcfea"
+   }
+  },
+  {
+   "reviewId": "mc1-51b-c6",
+   "contextId": "a5d3b97b1b4f4f53b",
+   "role": "confirmation",
+   "candidateFingerprint": "c6f217c05b68421fd31d865af04eb63b243463c5151e4b58ca8e0f5e20414464",
+   "reviewerModel": "sonnet",
+   "agentId": "a5d3b97b1b4f4f53b",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "46ad24ae0764bc2817b76bde40173349e981d02bbb2a5e91af720df36caaa7ee",
+    "handback": "6662563b5633133b7e6ed6875286f80254fc4c81f1d51a139712b681b21f135e",
+    "key": "406add500f71718902e509c853230371b29d39a9010d8e434f13e34f61f3228e"
+   }
+  },
+  {
+   "reviewId": "mc1-51b-l2",
+   "contextId": "a9cb387ec50252ed3",
+   "role": "ledger",
+   "candidateFingerprint": "c6f217c05b68421fd31d865af04eb63b243463c5151e4b58ca8e0f5e20414464",
+   "reviewerModel": "sonnet",
+   "agentId": "a9cb387ec50252ed3",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "9f9840dfa1feb7f40ff29c14c0326f7abbb09ad3e80949ca1ab9cd3ec5115e14",
+    "handback": "cbceb81c98a5d2e6692cbd4033647fd84d8c1cfb0a6f6d0db47ecd99c7123b1a"
+   },
+   "ledgerEntries": 169,
+   "ledgerClaims": 389,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "0eed6bb170bf48015b6cdceb0730bb4bd9b0411ce0bd735206d8fa93f684cac6",
- "independentRulingsSha256": "13bdcc6851e6e0da64aa0c1030abde14157a2520f520b938bf3b423f0a921d3f",
+ "adjudicationSha256": "2d684e15d2b88111c3686f5ab91f8945c6e611ccb2fb323f162432c78ffef4e3",
+ "independentRulingsSha256": "73a1432dc35221e63ee4147f4ad9ede04784adeef4a565b2c65ddea46f30faa9",
  "openFindings": {
   "S1": 0,
   "S2": 0,
@@ -142,6 +253,8 @@
   "S3 (minor) findings that are left on the page are logged here; they do not fail a page under the standard."
  ],
  "notes": [
-  "The Rashi helper English of this page was corrected first in a batch pull request for 51a to 60b (docs/reports/rashi-step6-batch-measured-51a-60b-report.md); every reviewed version after the page as found carries it."
+  "The Rashi helper English of this page was corrected first in a batch pull request for 51a to 60b (docs/reports/rashi-step6-batch-measured-51a-60b-report.md); every reviewed version after the page as found carries it.",
+  "Measured again on 2026-12-22 after the owner's spot-check with an outside model found an S1 that mc1-51b-c1 and mc1-51b-c2 had both missed: the Rashi English of printed lines 27 and 28 said the opposite of Rashi across the two lines. The line is corrected, and the page's Rashi comments with a negative were also read whole by two models (docs/rashi-negation-check.md).",
+  "Four reviews read the final version. mc1-51b-c3 reported that text from the lead's session, with the spot-check result on lines 27 and 28, had reached it before it opened its packet, and mc1-51b-c4 ran the same way. Because they may not have been fully blind, mc1-51b-c5 and mc1-51b-c6 were run from another session that had not seen the result; each caught 10 of 10 planted errors and found nothing else on the page."
  ]
 }

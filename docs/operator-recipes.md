@@ -343,6 +343,8 @@ suite is not waited for.
 
 ## Lessons from 51a to 60b (2026-12-22)
 
+- Run the Rashi negation check (`docs/rashi-negation-check.md`) on the drafts too, and put
+  `negation-check.json` in each work folder. The batch refuses a page without it.
 - Do the Rashi grammar sweep and the Sefaria English outside check on the
   DRAFTS, before the final reviews. Every later change to a Rashi line or a
   corrected English line costs that page a new version.

@@ -1,0 +1,159 @@
+{
+ "schemaVersion": "1.1",
+ "standardVersion": "1.2",
+ "module": "kiddushin",
+ "daf": "11b",
+ "candidateFingerprint": "4b5c1f20a8d77be302da71b9d086bb20371be3eb75859a3362054dc6f7d4b92f",
+ "layerFingerprints": {
+  "writeup": "7c8da609f13b7c6bdc6a2359a5e8dd3eb82169bb50568fb350d57d6261a6e1a2",
+  "rashiEn": "a1303902b8e92ce324e224b6422340a60224aaaeaea22d59fff7ec7d68c26fe0",
+  "rashiLink": "45ba48f9600eaf843bf5521ed0aa459f585f576b5e9efe0ee4d3c76a0250b686",
+  "segmentEn": "e29d238d9ae4a2a7896c82d95cd96a8eceecaaeeac0d5d96ec8b43caf97cec3f",
+  "layout": "6c399e7ba042c9860524a0cf321911a324e50182416154bc52ffc3c10b5b5296",
+  "rashiHe": "9901c865ba53b4667900e735fa5dd78d452fb77b497514efbd6d771e5be9160c"
+ },
+ "reviews": [
+  {
+   "reviewId": "mc1-11b-d1",
+   "contextId": "af47dc8dc53ef70e8",
+   "role": "discovery",
+   "candidateFingerprint": "7a95ffcb8371771068768f83ca665e01e5158eb4a64077a4ac7cfa478951909f",
+   "reviewerModel": "opus",
+   "agentId": "af47dc8dc53ef70e8",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 2,
+    "ownerFlagged": 1,
+    "ownerFlaggedIds": [
+     "F15"
+    ]
+   },
+   "evidence": {
+    "findings": "91c8417a4252022252f03a5936f8fbb1801f01b6150b363a6d0e1c6dcbea8849",
+    "handback": "c0ecf1703cd927cd983d6c351e6ab829e676547980d99a94ee66122134b11472",
+    "key": "f4ae20bf878952f9df5cd65dab0753f37a842776d5827b9ed62aafacc97936b5"
+   }
+  },
+  {
+   "reviewId": "mc1-11b-d2",
+   "contextId": "a0c658f855fd8bc9a",
+   "role": "discovery",
+   "candidateFingerprint": "7a95ffcb8371771068768f83ca665e01e5158eb4a64077a4ac7cfa478951909f",
+   "reviewerModel": "sonnet",
+   "agentId": "a0c658f855fd8bc9a",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0,
+    "ownerFlagged": 1,
+    "ownerFlaggedIds": [
+     "F13"
+    ]
+   },
+   "evidence": {
+    "findings": "086c4fbdc6a90247d0a05e119d99e31394e61257c0dda304ccffe517dd0cb6b8",
+    "handback": "3acd6ff528f6c75b0fe3183d558fe6e9ad6c850bbfb92b0c3aa45cab059eeb0c",
+    "key": "0a771dfb5f3c76348185a9bc630b042b9394949da64564f694059d64547ffbfb"
+   }
+  },
+  {
+   "reviewId": "mc1-11b-c1",
+   "contextId": "af12ea80e0ccd930b",
+   "role": "confirmation",
+   "candidateFingerprint": "4b5c1f20a8d77be302da71b9d086bb20371be3eb75859a3362054dc6f7d4b92f",
+   "reviewerModel": "opus",
+   "agentId": "af12ea80e0ccd930b",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "22bde5188cf2457f06ba38d82a25b9ec8a532fdbd524902e3bb6e7ddbf7516cc",
+    "handback": "b4432bf65069fede42d41d4e9d6da7fda7771158ed77be22fcd1ce8ef9fe2c99",
+    "key": "cc49e130e258ab6c6a31b38e91b2af2ea7f52f6552b2d2b4b810034718a5bf17"
+   }
+  },
+  {
+   "reviewId": "mc1-11b-c2",
+   "contextId": "a36d8d1cb77cf2020",
+   "role": "confirmation",
+   "candidateFingerprint": "4b5c1f20a8d77be302da71b9d086bb20371be3eb75859a3362054dc6f7d4b92f",
+   "reviewerModel": "sonnet",
+   "agentId": "a36d8d1cb77cf2020",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "845705127fdc17a6291728444fcef919aaa71b4e4524c634435a89e6159b9577",
+    "handback": "ae629f6a60ee738265535dd42b5d5a4a21ee4b59f3df6419aaf547b880122089",
+    "key": "994cac71a9267196b41e567b62c6438b49e33250284e76defc104afdec3b51a3"
+   }
+  },
+  {
+   "reviewId": "mc1-11b-l1",
+   "contextId": "a62b6f184071c9510",
+   "role": "ledger",
+   "candidateFingerprint": "4b5c1f20a8d77be302da71b9d086bb20371be3eb75859a3362054dc6f7d4b92f",
+   "reviewerModel": "sonnet",
+   "agentId": "a62b6f184071c9510",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "ledger": "f55776d4d0f5fe726b1b88a7d5be37e329e4e48370e838f079377dfdd4d75be6",
+    "handback": "60eb59fac70165872952fed2d932465b52f09f48e15d0c1c05104308a2be115c"
+   },
+   "ledgerEntries": 232,
+   "ledgerClaims": 356,
+   "ledgerCheck": "PASS"
+  }
+ ],
+ "adjudicationSha256": "5d6b47dde2fec8d65f1138ea8508559aea695414a3d1c8ac737b1c9d40fd6a2b",
+ "independentRulingsSha256": "be550309a1018683ee6700f5c45c2d320672e471e6b1ba2f6f4839a028c6a6b4",
+ "openFindings": {
+  "S1": 0,
+  "S2": 0,
+  "S3": 1
+ },
+ "ownerFlaggedFindings": [
+  "mc1-11b-d1 F15",
+  "mc1-11b-d2 F13"
+ ],
+ "ownerLayerFlags": [
+  "mc1-11b-d1 F15: segments[kiddushin-011b-l18].en: The added words 'which is' make one sacred shekel equal a hundred dinars. Rashi (entries 53-54) says twenty-five holy shekels make a Tyrian maneh, so a shekel is four dinars. (corrected in a later version of the page)",
+  "mc1-11b-d2 F13: segments[kiddushin-011b-l18].en: The English says the sacred shekel is one hundred dinars. במנה צורי reckons the shekel by the Tyrian maneh; Rashi (lines 53-54) says twenty-five holy shekels make a Tyrian maneh. (corrected in a later version of the page)"
+ ],
+ "limitations": [
+  "New page: written from the Hebrew, then read in full a second time by another reader before the first measured version.",
+  "The Hebrew letters were compared with one scan of the Vilna page by program and by eye at the flagged spots, not letter by letter by a person.",
+  "Planted errors are mechanical, so recall on real errors is lower than recall on planted ones.",
+  "S3 (minor) findings left on the page are logged; they do not fail a page under the standard."
+ ],
+ "notes": []
+}

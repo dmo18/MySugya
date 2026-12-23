@@ -1,0 +1,263 @@
+{
+ "reviewId": "mc1-62b-d2",
+ "daf": "62b",
+ "pageReading": "L1-2: (R. Yochanan, continued from 62a) a convert needs three, since 'mishpat' is written; who says they will attend him. L2-6: R. Abba bar Memel objects from a slave woman betrothed for after emancipation; answer: first an animal, now another mind. L7-10: R. Oshaya's wife-after-divorce case against R. Yochanan; he can divorce her but not betroth her. L11-16: proposal to resolve Rav Oshaya's two-perutot question; deflected with 'perhaps'. L16-23: baraita like R. Yochanan: no terumah from detached for attached; 'when picked' stands. L23-28: R. Eliezer ben Yaakov: even 'when they reach a third and are picked'. L28-33: Rabba only fodder, Rav Yosef even agam; R. Elazar's verse. L33-38: baraita and R. Chanina on a pregnant wife, according to Rabba (noticeable) or Rav Yosef (not). L38-46: second version (rain-fed vs irrigated fodder); R. Chanina's case is noticeable, all agree. L46-50: Abaye: R. Eliezer b. Yaakov, Rabbi, R. Meir hold one transfers what is not yet in the world; Rabbi's baraita begins, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[0].label",
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "in accordance with Rabbi Eliezer",
+   "problem": "The baraita is brought in support of Rabbi Yochanan, not Rabbi Eliezer. The Rashi view quoted as 'his view' is also Rabbi Yochanan's.",
+   "fix": "A baraita is brought in accordance with Rabbi Yochanan (label: A baraita like Rabbi Yochanan).",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     16
+    ],
+    "quote": "תניא כותיה דרבי יוחנן"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].misconceptions[1].misconception",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yochanan ben Yaakov",
+   "problem": "The further ruling is Rabbi Eliezer ben Yaakov's; the topic names him Rabbi Yochanan ben Yaakov throughout, against the summary and topic 3.",
+   "fix": "Rabbi Eliezer ben Yaakov",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     23
+    ],
+    "quote": "א\"ר אליעזר בן יעקב"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Gemara",
+   "problem": "'How so? ... he has said nothing' is part of the baraita, not the Gemara's own words; steps 2 and 4 and the summary of the case credit the baraita.",
+   "fix": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "כיצד אמר פירות ערוגה"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "Yet it rejects words about the same produce when they are set for the time it is picked.",
+   "problem": "The baraita upholds words set for the time the produce is picked; it does not reject them.",
+   "fix": "Yet it accepts words about the same produce when they are set for the time it is picked.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "לכשיתלשו ונתלשו דבריו קיימין"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited as Gemara)",
+   "quote": "which The Gemara states as soft plants",
+   "problem": "Only Rashi says agam means soft plants; the Gemara does not state it.",
+   "fix": "which Rashi explains as soft plants",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "שאינה אלא צמחים רכים"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The page states no halachic ruling on this; the field turns an analytic correlation in an unresolved dispute into a halacha.",
+   "fix": "(empty)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     46
+    ],
+    "quote": "כמאן כשהוכר עוברה ודברי הכל"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The sources that follow on this amud begin with three of them.",
+   "problem": "Only two sources appear on this amud, for Rabbi Eliezer ben Yaakov and for Rabbi; none for Rabbi Meir.",
+   "fix": "The sources that follow on this amud begin with two of them.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49,
+     49
+    ],
+    "quote": "אליעזר בן יעקב הא דאמרן רבי דתניא"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "Nothing on the page or in its Rashi says how the Rambam rules.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "כולהו סבירא להו"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en",
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (two lines' English exchanged)",
+   "quote": "ben Yaakov. And if he holds like Rav Yosef,",
+   "problem": "The English of Rashi 13 and 54 is exchanged.",
+   "fix": "13: 'that we said, that because it is not in his power to betroth her'; 54: 'ben Yaakov. And if he holds like Rav Yosef,'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     13
+    ],
+    "quote": "דאמרן דמשום דאין בידו לקדשה"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en",
+    "rashi[67].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (two lines' English exchanged)",
+   "quote": "A complete coming, as here, where it has not reached a third",
+   "problem": "The English of Rashi 32 and 67 is exchanged.",
+   "fix": "32: 'for produce that has not reached a third is not [called] produce,'; 67: '\"That has not come into the world\" - A complete coming, as here, where it has not reached a third:'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32,
+     32
+    ],
+    "quote": "דתבואה שלא הביאה שליש לאו תבואה"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en",
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (two lines' English exchanged)",
+   "quote": "And we hold like Rabbi Eliezer ben Yaakov, for his teaching",
+   "problem": "The English of Rashi 36 and 58 is exchanged.",
+   "fix": "36: 'the kernels have not ripened to a third, or even if'; 58: 'And we hold like Rabbi Eliezer ben Yaakov, for his teaching'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36,
+     36
+    ],
+    "quote": "נתבשלו הגרעינין שליש"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-062b-l07].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction (added gloss contradicts the Hebrew)",
+   "quote": "as once she has divorced him",
+   "problem": "The shown English says the woman divorces the man; the Hebrew has the man divorcing her.",
+   "fix": "as once he has divorced her",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-062b-l07",
+    "quote": "נְהִי דִּבְיָדוֹ לְגָרְשָׁהּ"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "The Yevamot, Rosh HaShanah and Eruvin citations in Rashi were not looked up in those tractates."
+ ]
+}

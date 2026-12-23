@@ -1,0 +1,260 @@
+{
+ "reviewId": "mc1-60b-d1",
+ "daf": "60b",
+ "pageReading": "1-3: difference between Rav Huna and Rav Yehuda (from 60a): get torn or lost; a get for Rav Huna, not for Rav Yehuda. 3-9: both disputes needed: in betrothal he comes to draw her close, in divorce to distance her; in divorce he is not ashamed to demand, in betrothal she is; in each missing case one would say Rav Huna concedes to Rav Yehuda. 9-12: objection from a baraita, torn or lost yet divorced, may not marry until she gives. 12-16: second baraita, husband died; first view against Rabban Shimon ben Gamliel. 16-19: they dispute only 'to me and not my heirs'; all agree it is a condition; refutation of Rav Yehuda. 19-22: reply, that is Rabbi, reported by Rav Huna; the Rabbis disagree and Rav Yehuda follows them. 22-27: the statement itself; Rabbi Zeira: in Babylonia we said the Rabbis disagree. 27-31: in Eretz Yisrael he found Rabbi Asi in the name of Rabbi Yochanan: all agree on 'al menat', dispute only on 'from today and after death'. 31-33: baraita of that dispute (Rashi: said calmly). 33-37: for Rav Yehuda, why not dispute 'al menat'? To show Rabbi's strength; the strength of leniency is preferable. 38-40: 'from now until': obvious; one might say not a condition, only to urge him. 40-41: perhaps he has it, and a baraita; definite against doubtful betrothal. 42-44: he must show his own; table clause needed for money held in iska. 44-47: Mishnah, land: beit kor, named place, showing, valley. 47-48: same question and answer. 49-50: why both land and money. 51-52: named place, 'I will take the trouble'. 52-53: showing his own; valley clause needed for a sharecropper. 53-54: opens a Mishnah on consecrated property, cut off; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].argumentFlow[2].label",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].visualizableElements[0].item",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "he found Rav Yehuda saying in the name of Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "אשכחיה לרבי אסי דיתיב וקאמר לה משמיה דרבי יוחנן"
+   },
+   "problem": "Rabbi Asi and Rav Yehuda are exchanged through the whole topic. Rabbi Zeira found Rabbi Asi teaching in the name of Rabbi Yochanan that all agree about \"on condition that\" (lines 28-30). The one who says they also disagree about \"on condition that\", and against whom the question is asked, is Rav Yehuda (line 33: ולרב יהודה דאמר בעל מנת נמי פליגי). This also contradicts the English shown and the topic's own source notes.",
+   "fix": "Exchange the two names in every listed field: Rabbi Asi reports in the name of Rabbi Yochanan; \"According to Rav Yehuda, who said that they also disagree about 'on condition that'...\""
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "הכל מודים באומר על מנת כאומר מעכשיו דמי"
+   },
+   "problem": "The page states no halachic ruling here. The field presents two undecided reports as a halachic conclusion, against the topic's own resolution, which says the Gemara does not decide between them.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "one could say that he disagrees with Rav Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "אימא מודי ליה לרב יהודה"
+   },
+   "problem": "The Hebrew says that in betrothal one could say Rav Huna concedes to (agrees with) Rav Yehuda. The text says the opposite, which also destroys the reason why both cases are needed.",
+   "fix": "one could say that he agrees with Rav Yehuda"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / wrong layer",
+   "quote": "baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47
+    ],
+    "quote": "ואם הראה בבקעה אינה מקודשת"
+   },
+   "problem": "The line about the valley is the last clause of the Mishnah that opens at line 44, before גמ' on line 47. It is not a baraita.",
+   "fix": "Mishnah"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].visualizableElements[2].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "a little more than three hundred and seventy-three cubits and five handbreadths on each side",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "מאתים ושבעים ושלשה וה' טפחים"
+   },
+   "problem": "Rashi gives the side of the square as two hundred and seventy-three cubits and five handbreadths, not three hundred and seventy-three.",
+   "fix": "a little more than two hundred and seventy-three cubits and five handbreadths on each side"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48
+    ],
+    "quote": "הא בקידושי ודאי הא בקידושי ספק"
+   },
+   "problem": "Nothing on the page speaks of later practice. The Gemara only distinguishes definite from doubtful betrothal.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / wrong layer",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     51,
+     52
+    ],
+    "quote": "מהו דתימא אמר לה מאי נפקא לך מינה אנא טרחנא ומייתינא קמשמע לן"
+   },
+   "problem": "This is the Gemara's own answer to \"it is obvious\" (מהו דתימא ... קמשמע לן). No baraita is quoted here; the baraita comes only later on line 52 (תאנא).",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "a person does not hurry to distance his wife",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "מאי בינייהו על כרחיך לרב הונא נמי אסורה לינשא עד שתתן שמא"
+   },
+   "problem": "The English does not translate this line. It is the English of Rashi line 5; the two are exchanged.",
+   "fix": "\"What is between them\" - perforce, according to Rav Huna too she is forbidden to marry until she gives [the money], lest"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "perforce, according to Rav Huna too she is forbidden to marry until she gives",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "אדם ממהר לרחק את אשתו"
+   },
+   "problem": "The English does not translate this line. It is the English of Rashi line 1; the two are exchanged.",
+   "fix": "a person does not hurry to distance his wife. \"In that"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 opposite of the Hebrew",
+   "quote": "is obligated from chalitzah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "ליורשיו ופטורה מן החליצה"
+   },
+   "problem": "ופטורה means exempt. Since the get works retroactively she does not need chalitzah; the English says the opposite.",
+   "fix": "to his heirs and is exempt from chalitzah, for it is"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "if we see that he has it, it is definite",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "שלו אינה מקודשת"
+   },
+   "problem": "The English does not translate this line. It is the English of Rashi line 51; the two are exchanged.",
+   "fix": "his, she is not betrothed. \"In a business arrangement\" -"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "his, she is not betrothed. \"In a business arrangement\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "והתם הוא דחזינא אי יש לו הוו קידושי"
+   },
+   "problem": "The English does not translate this line. It is the English of Rashi line 37; the two are exchanged. It makes Rashi say \"not betrothed\" where he says the betrothal is definite if we see that he has the money.",
+   "fix": "and it is there that, if we see that he has it, it is definite"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 689,
+  "rashiLinesChecked": 61,
+  "segmentsChecked": 23
+ },
+ "notChecked": [
+  "Tosefta references in the shown English (Gittin 5:5; Kiddushin 3:6): the Tosefta is not in the packet.",
+  "Hebrew letters against a printed Vilna page."
+ ]
+}

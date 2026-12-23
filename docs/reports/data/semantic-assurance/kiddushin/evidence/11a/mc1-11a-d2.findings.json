@@ -1,0 +1,273 @@
+{
+ "reviewId": "mc1-11a-d2",
+ "daf": "11a",
+ "pageReading": "Line 1: end of the reply begun on 10b (she does not eat until the chuppah, because of Ulla), then 'and Ben Bag Bag?'. Lines 2-7: he holds no simfon with slaves: exposed defects are seen; hidden ones do not matter for labour; thief or kuvyustus has come to the buyer; armed robber or one marked for the government is publicly known. Lines 8-9: both say she does not eat, so what is between them: accepted, handed over, went. Lines 10-12: Beit Shammai's dinar; R. Zeira: a woman is particular about herself. Lines 12-16: Abaye objects from R. Yannai's daughters. Lines 16-18: R. Zeira: not where she accepted herself, but at night or by agent. Lines 18-22: Rav Yosef: per Rav Yehuda in Rav Asi's name, Torah kesef is Tyrian, the Sages' is provincial. Lines 22-24: the statement itself; is it a rule? Line 25: catchword, objection continues on 11b.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].argumentFlow[0].label",
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].argumentFlow[9].text",
+    "sugyot[0].quizSeeds[1].answer",
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name; P8",
+   "quote": "Rabbi Yehudah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "משום דעולא"
+   },
+   "problem": "The reason on the page (and in Rashi's cases) is Ulla's, not Rabbi Yehudah's. The same screen's summary and source note say Ulla.",
+   "fix": "Replace 'Rabbi Yehudah' with 'Ulla' in these fields."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker",
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name; P8",
+   "quote": "Ulla ben Beteira",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "משום דעולא"
+   },
+   "problem": "The Sage Yochanan ben Bag Bag wrote to is Rabbi Yehudah ben Beteira (10b context lines: אצל רבי יהודה בן בתירה לנציבין). Ulla is a different person, named on this line only as the source of the reason.",
+   "fix": "Rabbi Yehudah ben Beteira"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later ruling added)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "מכדי בין למר ובין למר לא אכלה"
+   },
+   "problem": "Nothing on the page or in its Rashi says how the Rambam rules.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "כי קאמינא"
+   },
+   "problem": "'When I said it' is the continuation of Rabbi Zeira's answer to Abaye (אמר ליה), not Abaye speaking.",
+   "fix": "Rabbi Zeira"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "אומרים בדינר"
+   },
+   "problem": "The page states no halachic ruling; this is an explanation of Beit Shammai's view within a dispute with Beit Hillel.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states how this leads to a dinar",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "ובצורי מטבע של נחושת ליכא"
+   },
+   "problem": "The reasoning about the copper perutah and setting a dinar is Rashi's, not stated by the Gemara.",
+   "fix": "Rashi explains how this leads to a dinar"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / layer",
+   "quote": "Rashi, on Rav Asi's statement",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "וכללא הוא"
+   },
+   "problem": "The question 'And is it a rule?' is asked by the Gemara itself; Rashi only explains it.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "Yannai too, if they appointed an agent, it is not kiddushin",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "סימפון בעבדים ליכא"
+   },
+   "problem": "The English belongs to another Rashi line; this line says there is no simfon with slaves, to cancel the purchase.",
+   "fix": "\"Simfon with slaves there is not\" - to cancel the purchase. \"He sees them\" - and he considered"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "\"Simfon with slaves there is not\" - to cancel the purchase.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "אי שוו שליח לא הוו קדושין"
+   },
+   "problem": "The English belongs to Rashi line 1; this line is about Rabbi Yannai's daughters appointing an agent.",
+   "fix": "Yannai too, if they appointed an agent, it is not kiddushin"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "except with a tarkeva of dinars.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "ונמצא גנב או קוביוסטוס הגיעו"
+   },
+   "problem": "The English belongs to another Rashi line; this line is about a slave found to be a thief or kuvyustus, a baraita in Bava Batra.",
+   "fix": "and he is found to be a thief or a kuvyustus, he has come to him. And it is a baraita [in Bava Batra, ch. HaMocher Peirot]"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "And it is a baraita, [in Bava Batra, in the chapter",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "אלא בתרקבא דדינרי"
+   },
+   "problem": "The English belongs to Rashi line 3; this line says 'except with a tarkeva of dinars' and begins 'All kesef'.",
+   "fix": "except with a tarkeva of dinars. \"All kesef [silver money]"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "that he became exempt to death to the king.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "שנתחייב מיתה למלך"
+   },
+   "problem": "נתחייב means became liable, not exempt.",
+   "fix": "that he became liable to death to the king."
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-011a-l05].en"
+   ],
+   "severity": "S2",
+   "rule": "gloss contradicting Rashi; P10",
+   "quote": "a thief or a gambler",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-011a-l05",
+    "quote": "אוֹ קוּבְיוּסְטוּס"
+   },
+   "problem": "Rashi on this page explains kuvyustus as one who steals people (גונב נפשות), and the write-up follows Rashi, so the two parts of the screen disagree.",
+   "fix": "a thief or a kidnapper [kuvyustus]",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 36,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "Printed Hebrew letters against a Vilna scan",
+  "Verse or external references such as Bava Batra 92b"
+ ]
+}

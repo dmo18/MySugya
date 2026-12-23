@@ -3,10 +3,10 @@
  "standardVersion": "1.2",
  "module": "kiddushin",
  "daf": "42b",
- "candidateFingerprint": "bd0ea067988414584f03eb5f6196d6ebdcdd1b8d68883936ebac7dff04301c29",
+ "candidateFingerprint": "1da403a3907814fcdea5f7b10924974a0565068faf9ca1586a4b4763fae9554d",
  "layerFingerprints": {
-  "writeup": "3bb11b437a6a6744263059e0234eb0e4b13dfe01d6d85cc4ef5befed9c5a6063",
-  "rashiEn": "ad61715e7827ca7f6480c6a9d1727c07cd396d5c57a8c492ac79432ae38a259a",
+  "writeup": "30955fc377b3335cc6250ad84872bdd1137d08604df21850400a5c11940b6dca",
+  "rashiEn": "14b1420733b5ccf4b404d3e10e99484d8b14491f6a26fabf826ce84e23d72624",
   "rashiLink": "393b72627198d1aa48075998e88913ac57891af6e56af805f0c1bf2e5be446e7",
   "segmentEn": "560ac8761ea2c7cb863a6be1611266111c416b5daa44d0324427529ff581c1aa",
   "layout": "a45541a583e95d7035e009f3fc1999e053b572d0c171163187d5a6d57c32e85d",
@@ -127,7 +127,7 @@
   {
    "reviewId": "mc1-42b-c3",
    "contextId": "a700f00166c3cf5ca",
-   "role": "confirmation",
+   "role": "discovery",
    "candidateFingerprint": "bd0ea067988414584f03eb5f6196d6ebdcdd1b8d68883936ebac7dff04301c29",
    "reviewerModel": "opus",
    "agentId": "a700f00166c3cf5ca",
@@ -149,7 +149,7 @@
   {
    "reviewId": "mc1-42b-c4",
    "contextId": "a8db91513be8e8657",
-   "role": "confirmation",
+   "role": "discovery",
    "candidateFingerprint": "bd0ea067988414584f03eb5f6196d6ebdcdd1b8d68883936ebac7dff04301c29",
    "reviewerModel": "sonnet",
    "agentId": "a8db91513be8e8657",
@@ -189,16 +189,83 @@
     "handback": "538aed30b89d665a52921fe8c1b0a21b05c5c76e09efe1e776dc8964e05794e7"
    },
    "ledgerEntries": 208,
-   "ledgerClaims": 345,
+   "ledgerClaims": 345
+  },
+  {
+   "reviewId": "mc1-42b-c5",
+   "contextId": "a70f84c0e00a75aee",
+   "role": "confirmation",
+   "candidateFingerprint": "1da403a3907814fcdea5f7b10924974a0565068faf9ca1586a4b4763fae9554d",
+   "reviewerModel": "opus",
+   "agentId": "a70f84c0e00a75aee",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "858f31f17c74c13dcdd6f6a08b94360f1c05302677aa4267fbb3581910a5bf3c",
+    "handback": "0e4f7d64ae8e66bc3c04d0107c7dd5aec1096a3d573c5fa9a48d65ee04842827",
+    "key": "8e1efacedb1155ea6f3ab185e63d583f350295994715def1308fa43902ce38db"
+   }
+  },
+  {
+   "reviewId": "mc1-42b-c6",
+   "contextId": "ae5febd0266472433",
+   "role": "confirmation",
+   "candidateFingerprint": "1da403a3907814fcdea5f7b10924974a0565068faf9ca1586a4b4763fae9554d",
+   "reviewerModel": "sonnet",
+   "agentId": "ae5febd0266472433",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "cbbaf1b42ff27012f7912534843f5ccc854541ed7f186e9a4c51d9ef47c5301f",
+    "handback": "a1d4bd1ddf46afce11c2372ac77171418a3154136591fefdf51bb78b1e839239",
+    "key": "88ddea94f3afe0e169e14ef0eba5a5a51b9a56f2ec1b40adffdffe56dd769539"
+   }
+  },
+  {
+   "reviewId": "mc1-42b-l3",
+   "contextId": "ad9a9e1cbf5f18925",
+   "role": "ledger",
+   "candidateFingerprint": "1da403a3907814fcdea5f7b10924974a0565068faf9ca1586a4b4763fae9554d",
+   "reviewerModel": "opus",
+   "agentId": "ad9a9e1cbf5f18925",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "aac023012a44b6235dcfea466605b04c052fe0013924663aa93835655476327a",
+    "handback": "d6e47c6931a454279c74bf2d6c341c9aa117f3573b352ad4b338ec7d640f07c6"
+   },
+   "ledgerEntries": 208,
+   "ledgerClaims": 322,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "d6ed1df92804e4b031e17d78ed67817e948d0d9ef6b53747ef0fc7f33764982b",
- "independentRulingsSha256": "392067fa00bcc602fc4e7af3fcdb77fbaaf13b547510d065998ba2391054d078",
+ "adjudicationSha256": "444fa0c9db778e7fda6cd6efe3d83eff296ca20b64c40be5970766fb6fdfd442",
+ "independentRulingsSha256": "d2b0e27c41c104d62b0c9b29a3f4b7b7aaca7eefd7ba2f2bfcb0d42ba7e741e1",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 4
+  "S3": 2
  },
  "ownerLayerFlags": [],
  "limitations": [
@@ -209,6 +276,7 @@
   "S3 (minor) findings that are left on the page are logged here; they do not fail a page under the standard."
  ],
  "notes": [
-  "No Rashi helper English of this page was changed."
+  "No Rashi helper English of this page was changed in the first three versions.",
+  "2026-12-22, fourth version: a check of every Rashi comment with a negative, read as a whole across its printed lines (run by the merge thread after the owner's spot-check of Yoma 51b), found that the English of Rashi lines 54 to 56 said the opposite of אין לי שנתחייב באונסין בשליחות יד אלא בזמן ששלח בה יד הוא עצמו. Line 56 was corrected in its own Rashi pull request. The four S3 points logged on the third version were fixed in the same pass (two source links, one sentence of step 10 of the third topic, one phrase of the first topic's ahaMoment). The page was then measured again in full. Lead rulings of this version were written on fable; leadModel is kept as first recorded."
  ]
 }

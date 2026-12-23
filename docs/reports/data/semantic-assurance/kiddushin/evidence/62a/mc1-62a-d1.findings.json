@@ -1,0 +1,365 @@
+{
+ "reviewId": "mc1-62a-d1",
+ "daf": "62a",
+ "pageReading": "Lines 1-4: Rava explains 'sword' (Isaiah 1:20) as coarse salt, hard barley bread and onions, supported by a saying of the Master. 4-8: the sotah verse fits R. Chanina b. Gamliel; for R. Meir it should say chinki; R. Tanchum: it is written hnky (Rashi: without a yud, read both ways). 8-11: that suits R. Meir; R. Chanina needs it so one would not say the bad case is only a prohibition. 12-17: Num 19:12 suits R. Meir; R. Chanina needs it so that one sprinkling does not count. 17-22: 'the pure shall sprinkle' excludes third and eighth (Rashi: asked according to all). 22-24: 've-chito' includes terumah. 25-38 Mishnah: mistaken about lineage or wealth, betrothed since she did not mislead him; betrothal for after conversion, freedom, death, chalitzah is not valid; unborn girl only if the pregnancy was noticeable. 38-40: Mishnah, no terumah from detached for attached. 40-45: Rav Asi asks R. Yochanan about 'when they are detached'; whatever is in his power is not lacking an act. 46-51: objection from our Mishnah, a convert is in his power. 51-53: a convert is also not in his power, as R. Chiyya bar Abba said in R. Yochanan's name; cut off, line 53 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "אמר רבא מילחא גללניתא"
+   },
+   "problem": "Nothing on the page speaks of any practice or of later generations. Rava only explains a verse.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learnerQuestion"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "each of the three sages",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "בשלמא לר' מאיר היינו דכתיב הנקי אלא לרבי חנינא ב\"ג למה לי"
+   },
+   "problem": "Only two views are tested, Rabbi Meir and Rabbi Chanina ben Gamliel. Rabbi Tanchum supplies an answer for Rabbi Meir and is not a third view.",
+   "fix": "each of the two sages"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three Hebrew words",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "חנקי מיבעי ליה אמר ר' תנחום הנקי כתיב"
+   },
+   "problem": "Two words are in play, hinnaki and chinki, and the sentence itself lists only two.",
+   "fix": "two Hebrew words"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "with three arrows",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "חנקי מיבעי ליה אמר ר' תנחום הנקי כתיב"
+   },
+   "problem": "The word has two readings and the item names only two outcomes, so there are two arrows.",
+   "fix": "with two arrows"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: The Gemara explains the written form of this one word according to both Rabbi Meir and Rabbi Chanina ben Gamliel.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "ואם שכב לא הנקי ולא חנקי אלא איסורא בעלמא קמ\"ל"
+   },
+   "problem": "No halacha is stated here. The topic is analytical and explains the verse for both views without deciding between them.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / names exchanged",
+   "quote": "suits Rabbi Chanina, but why does Rabbi Meir ben Gamliel need it?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "בשלמא לרבי מאיר היינו דכתיב"
+   },
+   "problem": "The views are reversed. The verse with both sides suits Rabbi Meir, and the question is for Rabbi Chanina ben Gamliel (lines 14-15). There is no Rabbi Meir ben Gamliel.",
+   "fix": "suits Rabbi Meir, but why does Rabbi Chanina ben Gamliel need it?"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 names exchanged",
+   "quote": "according to Rabbi Meir ben Gamliel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "אלא לרבי חנינא ב\"ג למה לי"
+   },
+   "problem": "The first question is asked according to Rabbi Chanina ben Gamliel.",
+   "fix": "according to Rabbi Chanina ben Gamliel"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].label",
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 names exchanged",
+   "quote": "Rabbi Chanina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "בשלמא לרבי מאיר היינו דכתיב"
+   },
+   "problem": "The Gemara says the verse fits Rabbi Meir, who requires a doubled condition.",
+   "fix": "The verse fits Rabbi Meir / For Rabbi Meir, this is why it is written ..."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].label",
+    "sugyot[2].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 names exchanged",
+   "quote": "Rabbi Meir ben Gamliel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "אלא לרבי חנינא ב\"ג למה לי"
+   },
+   "problem": "The question is for Rabbi Chanina ben Gamliel.",
+   "fix": "The question for Rabbi Chanina ben Gamliel / But why does Rabbi Chanina ben Gamliel need this?"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer, P3",
+   "quote": "The baraita rules",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "מתני' המקדש את האשה"
+   },
+   "problem": "These lines are a Mishnah, not a baraita, as the rest of the topic says.",
+   "fix": "The Mishnah rules"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "attached produce is not exempt in terumah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52
+    ],
+    "quote": "מחובר אינו חייב בתרומה"
+   },
+   "problem": "Rashi says attached produce is not obligated in terumah. The text says the opposite.",
+   "fix": "attached produce is not obligated in terumah"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "בעא מיניה רב אסי מר' יוחנן"
+   },
+   "problem": "The question is asked by Rav Asi, who is named on the line and in this topic's own summary.",
+   "fix": "Rav Asi"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "that is to say, or if he said: \"The attached produce of this garden bed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "למידרשיה הכי והכי נכתוב תחיה או"
+   },
+   "problem": "This is the English of Rashi line 60. Line 19 says: be expounded this way and that way? Let it write \"she shall live\" or",
+   "fix": "be expounded this way and that way? Let it write \"she shall live\" or"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "be expounded this way and that way? Let it write \"she shall live\" or",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60
+    ],
+    "quote": "כלומר או שאמר פירות ערוגה זו"
+   },
+   "problem": "This is the English of Rashi line 19. Line 60 explains the second form of Rav Asi's case.",
+   "fix": "that is to say, or if he said: \"The attached produce of this garden bed"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "he shall not be impure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "הא אם לא יתחטא לא יטהר"
+   },
+   "problem": "לא יטהר means he shall not be pure. The English says the opposite.",
+   "fix": "he shall not be pure"
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "betrothal by an outsider takes hold on a yevamah [a widow tied to a yavam]. \"She is not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "בשלישי ובשמיני דקא מפיש בימי"
+   },
+   "problem": "This is the English of Rashi line 49. Line 31 is about the third and eighth days.",
+   "fix": "on the third and on the eighth, so that he adds to the days of"
+  },
+  {
+   "id": "F17",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "on the third and on the eighth, so that he adds to the days of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49
+    ],
+    "quote": "קידושין תופסין ביבמה לשוק"
+   },
+   "problem": "This is the English of Rashi line 31. Line 49 is about betrothal of a yevamah by an outsider.",
+   "fix": "betrothal by an outsider takes hold on a yevamah [a widow tied to a yavam]. \"She is not"
+  },
+  {
+   "id": "F18",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-062a-l12].en"
+   ],
+   "severity": "S3",
+   "rule": "verse reference",
+   "quote": "he shall not be pure” (Numbers 19:11–12)",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-062a-l12",
+    "quote": "יִתְחַטָּא בוֹ בַּיּוֹם הַשְּׁלִישִׁי"
+   },
+   "problem": "All the quoted words are in Numbers 19:12. Verse 11 (one who touches a corpse is impure seven days) is not quoted. The range is loose, not false.",
+   "fix": "(Numbers 19:12)",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 672,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "Verse and Mishnah references were checked from memory only, no outside text was opened"
+ ]
+}

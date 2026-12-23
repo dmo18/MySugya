@@ -1,0 +1,267 @@
+{
+ "reviewId": "mc1-11b-c1",
+ "daf": "11b",
+ "pageReading": "Lines 1-6: continuing 11a, a challenge from a claim (verse on money or vessels; Mishnah: claim two silver, admission a peruta); answer: money is compared to vessels, two, and vessels to money, important. 6-8: second tithe; \"the money\" amplifies. 8-11: consecrated property, Shmuel; learned from tithe by \"money, money\". 11-15: betrothal, taking from the field of Ephron, Mishnah: Beit Hillel, a peruta; shall we say Rav Asi spoke like Beit Shammai? 15-18: restated, Rav Yehuda in the name of Rav Asi: every FIXED sum in the Torah is Tyrian, that of the Sages is provincial. 18-22: what is new, a Mishnah lists the payments in Tyrian maneh. 22-26: the rabbinic half was needed; baraita: one who strikes gives a sela, half a zuz, called isteira. 27-29: Resh Lakish: Beit Shammai follow Chizkiyah, she deducts from her redemption. 29-32: this fits a dinar, not a peruta. 32-34: objection: perhaps deduction applies only where he gave a dinar. 35: catchword; the matter is left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title",
+    "sugyot[0].display.whats",
+    "sugyot[0].display.hint",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].argumentFlow[8].label",
+    "sugyot[0].argumentFlow[8].text",
+    "sugyot[0].argumentFlow[9].label",
+    "sugyot[0].argumentFlow[9].speaker",
+    "sugyot[0].argumentFlow[9].text",
+    "sugyot[0].prerequisiteKnowledge[0]",
+    "sugyot[0].misconceptions[1].misconception",
+    "sugyot[0].misconceptions[1].correction",
+    "sugyot[0].quizSeeds[1].question",
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "אמר רב יהודה אמר רב אסי"
+   },
+   "problem": "The two sages are exchanged through the topic. Rav Yehuda reports the statement in the name of Rav Asi, and line 15 asks whether Rav Asi spoke like Beit Shammai. The page summary and topic 2 name Rav Asi, so the screen also contradicts itself.",
+   "fix": "Name Rav Asi as the author everywhere; \"Rav Yehuda in the name of Rav Asi\" in the step 10 speaker, the background item and the bottom line."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1/S2 wrong layer",
+   "quote": "we learned in a baraita that Beit Hillel say",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "ותנן בית הלל אומרים"
+   },
+   "problem": "The Hebrew says \"and we learned\" (tenan), which cites the Mishnah, not a baraita.",
+   "fix": "And we learned in the Mishnah that Beit Hillel say"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "אלא מאי סלע פלגא דזוזא"
+   },
+   "problem": "Nothing on the page states or derives a rule about doubts being treated stringently. The sela here is in fact explained as the smaller amount.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The baraita's list",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "תנינא חמש סלעים של בן"
+   },
+   "problem": "The list is cited with \"we have learned\" (tenina) as a Mishnah; the same step's speaker and the rest of the topic call it a Mishnah, and the contrast with what was not learned there depends on it.",
+   "fix": "The Mishnah's list"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rashi brings three explanations of the act",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56,
+     57
+    ],
+    "quote": "באזנו לשון רבינו הלוי ורבינו הזקן למדנו שהכהו אצל האוזן"
+   },
+   "problem": "Rashi brings two explanations: into his ear, and that he hit him beside the ear. The sentence itself lists only two.",
+   "fix": "Rashi brings two explanations of the act"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Chizkiyah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "רבי שמעון בן לקיש אומר טעמייהו דבית שמאי כדחזקיה"
+   },
+   "problem": "The dinar or peruta argument is one argument by Rabbi Shimon ben Lakish, who uses Chizkiyah's teaching to explain Beit Shammai. Its first half (step 3) is credited to him. Chizkiyah only says that she deducts and leaves.",
+   "fix": "Rabbi Shimon ben Lakish"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "ודלמא ה\"ק רחמנא"
+   },
+   "problem": "The topic ends in an open objection and its resolution says the discussion continues. No halachic conclusion is stated, and the text after the colon is itself a question.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "from second tithe money\" - the conclusion [of the Mishnah is]: Beit Shammai",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "שבצורי ופירכא מדקתני שתי כסף"
+   },
+   "problem": "This is the English of Rashi line 39. The Hebrew here says: of Tyre, and the challenge is from its teaching two silver.",
+   "fix": "of Tyre, and the challenge is from its teaching \"two silver\","
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "of Tyre, and the challenge is from its teaching \"two silver\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39
+    ],
+    "quote": "ממעות מעשר שני. מסקנא ב\"ש"
+   },
+   "problem": "This is the English of Rashi line 24. The Hebrew here speaks of second tithe money and Beit Shammai.",
+   "fix": "from second tithe money\" - the conclusion [of the Mishnah is]: Beit Shammai"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "that she should still give him anything",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "חדא דא\"כ דכל כסף האמור בתורה"
+   },
+   "problem": "This is the English of Rashi line 68. The Hebrew here opens Rashi's first difficulty with his teachers' explanation.",
+   "fix": "One [difficulty] is that if so, that all money stated in the Torah"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[68].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "One [difficulty] is that if so, that all money stated in the Torah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     68
+    ],
+    "quote": "שתתן לו שוב כלום ולקמיה מסיק מילתיה"
+   },
+   "problem": "This is the English of Rashi line 28. The Hebrew here says that nothing is left for her to give him, and that he later completes his words about betrothal and the Hebrew maidservant but the Gemara interrupts.",
+   "fix": "that she should still give him anything. And further on he concludes his words and says: and the betrothal of a woman, according to Beit Shammai, he derives from the Hebrew maidservant, etc.; but the Gemara objects and does not let him finish his words."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, added words that are wrong",
+   "quote": "[to be exempt] for whatever they are",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "לכך יצאו כלים למה שהן כלומ' שיתחייב בכלים בכל שהו"
+   },
+   "problem": "The bracket reverses the sense. In the view Rashi cites, vessels were singled out so that one is liable for them whatever they are worth, as lines 20 and 22 say.",
+   "fix": "one of them; this is why vessels were singled out, [to be liable] for whatever they are,"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 381,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "Wording of sources cited but not printed in the packet (Shevuot 38b, Maaser Sheni 2:8, Bekhorot 49b, Bava Kamma 107a)"
+ ]
+}

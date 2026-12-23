@@ -1,0 +1,321 @@
+{
+ "reviewId": "mc1-56a-d2",
+ "daf": "56a",
+ "pageReading": "L1-2: baraita continued from 55b: unwitting purchase, money returns; intentional, brought up and eaten in the place. L2-6: Rabbi Yehuda: that applies to one who bought from the start for a peace offering; if the intent was to make the second tithe money ordinary, unwitting or intentional, it returns. L6-7: objection from the Mishnah where Rabbi Yehuda says intentionally he has betrothed. L7-9: Rabbi Elazar: a woman knows the money is not made ordinary through her and goes up and eats it in Jerusalem. L9-14: Rabbi Yirmeya objects from a non-kosher animal, slaves, land, and the Mishnah that one who bought eats the equivalent. L14-15: rather, the woman is a chaverah who knows. L15-16: the Master said he eats the equivalent; why not return the money as there? L16: Shmuel said; L17 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "במזיד תעלה ותאכל במקום אמר רבי יהודה"
+   },
+   "problem": "The rule that an intentional purchase is brought up and eaten is the baraita's anonymous ruling; Rabbi Yehuda speaks only after it, to limit it.",
+   "fix": "Baraita"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[0].label",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (names exchanged)",
+   "quote": "Rabbi Yirmeya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "רבי יהודה אומר במזיד"
+   },
+   "problem": "The Mishnah statement 'intentionally, he has betrothed' is Rabbi Yehuda's, not Rabbi Yirmeya's; the objection from it is against Rabbi Yehuda's statement.",
+   "fix": "Rabbi Yehuda"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].quizSeeds[1].question",
+    "sugyot[1].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (names exchanged)",
+   "quote": "Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "מתקיף לה ר' ירמיה"
+   },
+   "problem": "The objection from a non-kosher animal, slaves and land is Rabbi Yirmeya's, not Rabbi Yehuda's.",
+   "fix": "Rabbi Yirmeya"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "אלא הכא באשה חבירה עסקינן"
+   },
+   "problem": "The page states no halachic ruling here; this is an answer to an objection, and the bottom line is derived by the write-up.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "בין שוגג בין מזיד יחזרו דמים"
+   },
+   "problem": "Nothing on the page speaks of doubt or a general rule of stringency.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "בין שוגג בין מזיד יחזרו דמים"
+   },
+   "problem": "The page says nothing about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.hint",
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three outcomes",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "יאכל כנגדן ואמאי"
+   },
+   "problem": "The Gemara compares two outcomes: eating the equivalent here and the money returning there.",
+   "fix": "two outcomes"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three words \"Shmuel said\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "אמר שמואל"
+   },
+   "problem": "'Shmuel said' is two words in the Hebrew.",
+   "fix": "The two words \"Shmuel said\""
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that it means",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "כדאמרן גבי לוקח בהמה"
+   },
+   "problem": "The Gemara says only 'as there'; it is Rashi who identifies 'there' as the intentional purchase of a kosher animal.",
+   "fix": "Rashi explains that it means ..."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate its line",
+   "quote": "to be offered as peace offerings, as we derive it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "לא היה לוקחה"
+   },
+   "problem": "Line 3 carries the English of line 8.",
+   "fix": "he would not have bought it, because it is a bother for him to take it to Jerusalem, whereas with money it would be"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate its line",
+   "quote": "he would not have bought it [the animal]",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "ליקרב שלמים כדילפינן"
+   },
+   "problem": "Line 8 carries the English of line 3.",
+   "fix": "to be offered as peace offerings, as we derive it in (Menachot"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate its line",
+   "quote": "[from the words] \"there\" and \"there\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "בירושלים דכתיב"
+   },
+   "problem": "Line 4 carries the English of line 9.",
+   "fix": "easier for him to bring it. \"In the place\" - in Jerusalem, as it is written (Deuteronomy 12): \"To"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate its line",
+   "quote": "easier for him to bring it.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "שם שם וזבחת שלמים"
+   },
+   "problem": "Line 9 carries the English of line 4.",
+   "fix": "folio 82a) [from the words] \"there\" and \"there\": \"And you shall slaughter peace offerings"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate its line",
+   "quote": "and she goes up and eats them [the coins].",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "ולא נתכוונה להוציאו"
+   },
+   "problem": "Line 25 carries the English of line 33.",
+   "fix": "knows, etc.\", and she did not intend to take it out"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate its line",
+   "quote": "knows, etc.\", and she did not intend to take it out",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "ועולה ואוכלתן"
+   },
+   "problem": "Line 33 carries the English of line 25.",
+   "fix": "and she goes up and eats them. But an ordinary seller does not know that tithe does not become ordinary through a non-kosher"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 200,
+  "rashiLinesChecked": 35,
+  "segmentsChecked": 7
+ },
+ "notChecked": [
+  "Menachot 82a and Deuteronomy citations checked from memory only"
+ ]
+}

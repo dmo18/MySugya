@@ -1,0 +1,320 @@
+{
+ "reviewId": "mc1-23a-c2",
+ "daf": "23a",
+ "pageReading": "Lines 1: end of the adult-slave version of the 22b story (one departed to death, one to life). Lines 1-6: some say he was a minor, not like Abba Shaul; baraita on a dead convert's slaves: first opinion all free; Abba Shaul adults free, minors go to whoever takes hold. Lines 7-14: Mishnah clause, money through others; without consent is hard for R. Meir (detriment), so with consent, teaching a slave has no acquisition without his master. Lines 15-20: then bill through others should work; 'even through himself' rejected by baraita of R. Meir. Lines 21-27: Abaye (without consent, money differs; bill and money distinctions, coin is one); Rava (master's receiving versus others' receiving). Lines 27-32: Rabbis, money through himself; why not others, freedom is a benefit. Lines 32-44: 'even through himself' then latter clause problem; 'even through others' then they should be combined; so money both ways, bill clause is R. Shimon ben Elazar; three disputes. Lines 45-48: Rabba derives R. Shimon ben Elazar from a woman (lah lah), bill must go to a domain not his. Line 48: Rabba asks; cut off; line 49 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the baraita's three opinions disagree about minors",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     6
+    ],
+    "quote": "אבא שאול אומר גדולים קנו עצמן"
+   },
+   "problem": "The baraita has two opinions (the first tanna and Abba Shaul), not three.",
+   "fix": "because the baraita's two opinions disagree about minors."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "אבא שאול אומר גדולים קנו עצמן"
+   },
+   "problem": "This step is Abba Shaul's statement in the baraita, not the Gemara's own words.",
+   "fix": "Abba Shaul, in the baraita"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "and accepts this from a baraita that says \"and not through others\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "והא לא תני הכי דתניא בשטר"
+   },
+   "problem": "The Gemara rejects the suggestion because of the baraita; it does not accept it.",
+   "fix": "but rejects this because of a baraita that says \"and not through others\""
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[10].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited to the Gemara)",
+   "quote": "The Gemara states that one is given for a purchase and the other for freeing.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "לחוד והאי כספא לחוד. זה ניתן"
+   },
+   "problem": "The Gemara only says this money is one thing and that money another; the purchase and freeing explanation is Rashi's.",
+   "fix": "Rashi explains that one is given for a purchase and the other for freeing."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title",
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].argumentFlow[6].text",
+    "sugyot[2].argumentFlow[7].speaker",
+    "sugyot[2].argumentFlow[8].text",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].visualizableElements[0].item",
+    "sugyot[2].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Meir ben Elazar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "שמעון בן אלעזר אומר אף בשטר"
+   },
+   "problem": "The sage is Rabbi Shimon ben Elazar, not Rabbi Meir ben Elazar, throughout this topic.",
+   "fix": "Rabbi Shimon ben Elazar"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "would we leave the Rabbis and follow Rabbi Shimon?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "פליגי עלה דמילתא מי שבקינן רבנן ועבדינן כר\"מ"
+   },
+   "problem": "Rashi says Rabbi Meir, not Rabbi Shimon.",
+   "fix": "would we leave the Rabbis and follow Rabbi Meir?"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[8].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Shimon: money through others and not through himself",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "רבי מאיר אית ליה בכסף על ידי"
+   },
+   "problem": "The first of the three opinions Rashi sets out is Rabbi Meir's, not Rabbi Shimon's.",
+   "fix": "Rabbi Meir: money through others and not through himself"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice added)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "מ\"ט דר' שמעון בן אלעזר גמר לה"
+   },
+   "problem": "Nothing on the page mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "מ\"ט דר' שמעון בן אלעזר גמר לה"
+   },
+   "problem": "The lines state no ruling; they explain the reason of one tanna, and Rashi shows the Rabbis learn differently.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says the opposite",
+   "quote": "he makes him permitted to a slave woman",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "ואי עבד ישראל אוסרו בשפחה"
+   },
+   "problem": "אוסרו means he forbids him, not permits him.",
+   "fix": "he makes him forbidden to a slave woman"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 P7 mistranslation",
+   "quote": "and all the more so with money. So in both of them he holds",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "מתניתין דנפדה על ידי אחרים שלא"
+   },
+   "problem": "The helper English belongs to a different Rashi line and does not translate this one.",
+   "fix": "[teach in] our Mishnah that he is redeemed through others without"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 P7 mistranslation",
+   "quote": "teach that he is redeemed through others without",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "וכ\"ש בכסף אלמא בתרוייהו אית ליה"
+   },
+   "problem": "The helper English belongs to a different Rashi line and does not translate this one.",
+   "fix": "and all the more so with money. So in both of them he holds"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 P7 mistranslation",
+   "quote": "for a purchase, and that one is given for freeing.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "פשיטא הא איצטריך לאשמועינן דע\"י"
+   },
+   "problem": "The helper English belongs to a different Rashi line and does not translate this one.",
+   "fix": "this is obvious! It was needed to teach us that through"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 P7 mistranslation",
+   "quote": "this is obvious! It was needed to teach us that through",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "לקניה וזה ניתן לשחרור"
+   },
+   "problem": "The helper English belongs to a different Rashi line and does not translate this one.",
+   "fix": "for a purchase, and that one is given for freeing. \"The coin,"
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S3",
+   "rule": "S3 emphasis",
+   "quote": "The amud opens at the end of a story, with a version that the slave in it was a minor.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "זה פירש למיתה וזה פירש לחיים"
+   },
+   "problem": "The amud opens with the end of the version that he was an adult; the minor version follows mid line.",
+   "fix": "The amud opens at the end of a story, and then brings a version that the slave was a minor."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 72,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Who is meant by each 'this one' in line 1 as glossed in the shown English (Rabbi Yehuda, Mar Zutra): depends on 22b and its Rashi.",
+  "Source link placement checked against the printed lines only."
+ ]
+}

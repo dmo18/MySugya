@@ -1,0 +1,279 @@
+{
+ "reviewId": "mc1-25a-c2",
+ "daf": "25a",
+ "pageReading": "Lines 1-2: end of the statement begun on 24b (Rav Chiyya bar Ashi in the name of Rav): a slave goes free for an extra finger cut off; Rav Huna: when counted on the back of the hand. 2-12: the elders of Nezonya, Rav Hamnuna, their question about castration of the testicles; he cannot answer (Karnuna). 12-20: Rav Chisda: a baraita on the mishna of 24 limb tips; Rabbi adds castration, ben Azzai the tongue; castration must be of testicles. 20-27: Rabbi and the tongue: sprinkling on the mouth, lips answer, rejected by baraitot; reread: Rabbi castration and all the more tongue, ben Azzai tongue only; order of the text. 27-36: Ulla: tongue exposed for impurity, hidden for immersion, dispute only on sprinkling; the verse; why each does not compare the other way. 36-40: challenge from Rabbi's maidservant with a bone in her teeth; answer: entry not needed, fitness is (Rabbi Zeira). 41: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].learning.coreTension",
+    "sugyot[4].argumentFlow[0].text",
+    "sugyot[4].argumentFlow[1].text",
+    "sugyot[4].misconceptions[0].misconception",
+    "sugyot[4].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8",
+   "quote": "Rav Adda HaNasi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "בשפחה של בית רבי"
+   },
+   "problem": "Throughout the topic the authority whose maidservant immersed and who required another immersion is called Rav Adda HaNasi; the Hebrew says Rabbi (Yehuda HaNasi). Rav Adda is only a link in the chain of transmission.",
+   "fix": "Rabbi Yehuda HaNasi"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[1].speaker",
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "in the name of Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "רב אדא אמר רבי יצחק"
+   },
+   "problem": "The chain is Ravin, in the name of Rav Adda, in the name of Rabbi Yitzchak, not Rabbi Yehuda.",
+   "fix": "Ravin, in the name of Rav Adda, in the name of Rabbi Yitzchak"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Chiyya bar Ashi, in the name of Rav (continued from 24b)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "רב הונא והוא שנספרת"
+   },
+   "problem": "The condition that the finger is counted on the back of the hand is Rav Huna's statement, not part of the continued statement from 24b.",
+   "fix": "Rav Huna"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "והוא שנספרת על גב היד"
+   },
+   "problem": "The page says nothing about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (pure for impure)",
+   "quote": "the pure person.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "על פיו. של טמא"
+   },
+   "problem": "Rashi says the mouth is that of the impure person (the Rashi word is tamei).",
+   "fix": "the impure person."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "this is the mouth of the pure person",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "על פיו. של טמא"
+   },
+   "problem": "Rashi says it is the mouth of the impure person.",
+   "fix": "this is the mouth of the impure person"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "does not make pure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "בית הסתרים אינו מטמא"
+   },
+   "problem": "Rashi says touching of a concealed part does not impart impurity; the English says it does not make pure.",
+   "fix": "does not impart impurity"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "always hidden in the pouch. \"And there is no need to mention",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48
+    ],
+    "quote": "ולמעלה קרי מדבר"
+   },
+   "problem": "The English belongs to another line. This line says: and upward he calls the speaking part, even though speech.",
+   "fix": "and upward he calls \"the speaking part\". Even though speech"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "and upward he calls \"the speaking part\". Even though speech",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52
+    ],
+    "quote": "טמונין בכיס לעולם"
+   },
+   "problem": "The English belongs to another line. This line says: always hidden in the pouch. 'And there is no need to mention'.",
+   "fix": "always hidden in the pouch. \"And there is no need to mention"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Ulla sets out three matters in which all agree",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     31
+    ],
+    "quote": "לא נחלקו אלא לענין הזאה"
+   },
+   "problem": "All agree in only two matters (impurity and immersion); the third, sprinkling, is the dispute.",
+   "fix": "Ulla sets out two matters in which all agree, and places the dispute in a third"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer; claim outside the topic's lines",
+   "quote": "The Gemara states that the water does not need to come inside the mouth.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61
+    ],
+    "quote": "ואין צריך ביאת מים"
+   },
+   "problem": "On these lines the Gemara says only that the tongue is like something hidden; the explanation that water need not enter the mouth here is Rashi's. The Gemara says it only on line 38, in the next topic.",
+   "fix": "Rashi explains that the water does not need to come inside the mouth."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "מקום הראוי לבוא בו מים"
+   },
+   "problem": "The page does not state that the halacha follows this answer; it is a defence of one opinion.",
+   "fix": "Name it as the Gemara's answer, or leave the field empty."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker",
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S3",
+   "rule": "P8 names and titles",
+   "quote": "Rabbi Chiyya bar Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אמר רב הונא"
+   },
+   "problem": "The amora of the previous amud's foot is usually Rav Chiyya bar Ashi; the printed abbreviation does not require the title Rabbi.",
+   "fix": "Rav Chiyya bar Ashi",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 629,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 21
+ },
+ "notChecked": [
+  "Rashi cross-references to other tractates were not checked against those tractates.",
+  "Layout and Vilna line breaks were not checked against a printed page scan."
+ ]
+}

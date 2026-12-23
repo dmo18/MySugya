@@ -1,0 +1,246 @@
+{
+ "reviewId": "mc1-62a-d2",
+ "daf": "62a",
+ "pageReading": "Lines 1-4: Rava explains 'you shall be devoured by the sword' as coarse salt, hard barley bread and onions, with the Master's saying. Lines 4-11: the verse 'be cleared' suits R. Chanina b. Gamliel; for R. Meir it should say 'choke'; R. Tanchum says hnky is written; then for R. Chanina why is it needed: lest one think it only a prohibition. Lines 12-24: Numbers 19:12 suits R. Meir; for R. Chanina it shows one sprinkling is not enough; 19:19 excludes third and eighth; 'he shall purify him' teaches that terumah too needs both. Lines 25-38: Mishnah: mistake about lineage or wealth still betrothed; 'after' conditions not betrothed; unborn girl only if pregnancy noticeable. Lines 38-52: Gemara: detached for attached; Rav Asi asks R. Yochanan; 'whatever is in his power'; objection from conversion; answered that conversion is not in his power, with a statement of R. Chiyya bar Abba cut off; line 53 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].argumentFlow[1].label",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (the two sages exchanged)",
+   "quote": "Rabbi Meir answers that the word is written hnky",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "לרבי מאיר חנקי מיבעי ליה אמר ר' תנחום"
+   },
+   "problem": "Throughout this topic Rabbi Meir and Rabbi Tanchum are exchanged: the question 'it should have said choke' is asked about Rabbi Meir's view, and it is Rabbi Tanchum who answers that hnky is written. The write-up says the reverse.",
+   "fix": "The question is for Rabbi Meir; Rabbi Tanchum answers that the word is written hnky; Rabbi Meir is the one it then suits."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The words of the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "חרב תאכלו"
+   },
+   "problem": "The words being explained are a verse (Isaiah 1:20), not words of a Mishnah.",
+   "fix": "The words of the verse"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation reversing the sense (pure/impure)",
+   "quote": "he shall be impure; and if he does not purify himself",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "וביום השביעי יטהר"
+   },
+   "problem": "The verse says יטהר, he shall be pure, not impure.",
+   "fix": "he shall be pure"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "מקודשת מפני שלא הטעתו"
+   },
+   "problem": "The Mishnah states no rule about doubts, and none of its cases here is a doubt.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.learningBlocker"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "The three groups of cases are different",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "וכן האומר לחבירו אם ילדה אשתך נקבה"
+   },
+   "problem": "The sentence announces three groups but describes only two; the unborn girl case is missing.",
+   "fix": "Add the third group, a girl not yet born, or say two."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker and layer",
+   "quote": "Mishnah, cited by the Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50,
+     51
+    ],
+    "quote": "כולהו לאו בידו אלא גר הוי בידו"
+   },
+   "problem": "The words 'all the others are not in his power, but conversion is' are the Gemara's explanation of Rav Asi's objection, not the Mishnah.",
+   "fix": "Rav Asi (the Gemara explaining the objection)"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line not stated by the page",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     51,
+     52
+    ],
+    "quote": "גר נמי לאו בידו"
+   },
+   "problem": "The page states no halachic ruling, and the discussion is cut off at the end of the amud.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong actor",
+   "quote": "And the impure one shall sprinkle",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26,
+     26
+    ],
+    "quote": "והזה הטהור"
+   },
+   "problem": "The Hebrew is הטהור, the pure one.",
+   "fix": "that it is merely the language of a command. \"And the pure one shall sprinkle"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en",
+    "rashi[59].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of two Rashi lines exchanged",
+   "quote": "separate terumah. \"The attached produce of this garden bed\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32,
+     32
+    ],
+    "quote": "טהרה אימא שפיר דמי ולא גריס"
+   },
+   "problem": "The English of Rashi 32 and Rashi 59 is exchanged: line 32 shows line 59's text and line 59 shows 'purity, I would say it is fine. And we do not read'.",
+   "fix": "Swap the two English entries back."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en",
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of two Rashi lines exchanged",
+   "quote": "shall be terumah\", etc. \"And they were detached, what is the law\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41,
+     41
+    ],
+    "quote": "או יותר הוא ואי גרסי' הכי לענין"
+   },
+   "problem": "The English of Rashi 41 and Rashi 61 is exchanged.",
+   "fix": "Swap the two English entries back."
+  },
+  {
+   "id": "F11",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-062a-l12].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 verse number loose",
+   "quote": "and he shall be pure; but if he does not purify himself</b> on the third day and on the seventh day he shall not be pure” (Numbers 19:11–12)",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-062a-l12",
+    "quote": "הוּא\nיִתְחַטָּא בוֹ"
+   },
+   "problem": "The quoted words are all from Numbers 19:12; 19:11 is not part of the quotation.",
+   "fix": "(Numbers 19:12)"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 180,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "The Mishnah Terumot 1:5 citation number in the Sefaria English is not on the page."
+ ]
+}

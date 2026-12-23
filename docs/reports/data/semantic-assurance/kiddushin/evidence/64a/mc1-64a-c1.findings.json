@@ -1,0 +1,287 @@
+{
+ "reviewId": "mc1-64a-c1",
+ "daf": "64a",
+ "pageReading": "1-2: end of a baraita begun on 63b: he is believed for vows, dedications, consecrated property and valuations, not for lashes and punishments. 2-7: Mishnah: a father who says he betrothed, or betrothed and divorced, his daughter as a minor is believed if she is a minor now, not if grown; about captivity he is not believed at either age. 7-8: Gemara: first clause is in his power, last is not. 8-12: he could marry her to a chalal; like R. Dostai ben Yehuda, who says this does not disqualify. 12-14: to a mamzer; like R. Akiva, betrothal does not take hold. 14-18: a widow to a High Priest, per R. Simai's exception in R. Akiva; 18-20: like R. Yeshevav's version, with no exception. 21-23: good if R. Yeshevav states his own reasoning; if he only excludes R. Simai, those liable for a positive commandment remain. 23-25: Rav Ashi asks two questions: can he divorce her, and can he betroth her to an unwilling man. 25-28: rather the Torah believed him, like Rav Huna in the name of Rav from \"I gave my daughter to this man\"; for marriage, not for a captive. 28-29: Mishnah: a dying man is believed about children, not about brothers. 29-33: is this not like R. Natan; baraita of Rabbi and R. Natan. 33-34: Rava: there he went back on his words. 34-36: Abaye: all the more so in the Mishnah. 36-38: Abaye: in the Mishnah nothing is established about brothers or children. 38-39: his words on the baraita are cut off; line 39 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three lists",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אבל לא למכות ולעונשין"
+   },
+   "problem": "The baraita has two lists, not three: four matters where he is believed and two where he is not. The field itself then sets out only two sides.",
+   "fix": "two lists"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "which three are not?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "אבל לא למכות ולעונשין"
+   },
+   "problem": "Only two matters are on the not-believed list: lashes and punishments.",
+   "fix": "Which matters are on the believed list, and which two are not?"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, contradicts Rashi",
+   "quote": "Rashi adds that she is then forbidden to a priest.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "אינו נאמן ומותרת לכהן"
+   },
+   "problem": "Rashi says the reverse: he is not believed and she is permitted to a priest. It also contradicts step 2 of the same topic.",
+   "fix": "Rashi adds that she is then permitted to a priest."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The baraita says he is not believed about this",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "בין שהיא קטנה בין שהיא"
+   },
+   "problem": "The line is in the Mishnah (from מתני' on line 2), not in a baraita.",
+   "fix": "No. The Mishnah says he is not believed about this whether she is a minor or grown."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "בשבוייה לא הימניה"
+   },
+   "problem": "Nothing on the page speaks of later practice; the unit ends with Rav Ashi's distinction.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Huna, in the name of Rav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "אמר רב אשי ותסברא"
+   },
+   "problem": "The second question (ועוד אילו אמר האי) continues Rav Ashi's objection. Rav Huna is first cited on line 26. The quiz of the same topic credits both questions to Rav Ashi.",
+   "fix": "Rav Ashi"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3, beyond the page",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "אלא אמר רב אשי רישא"
+   },
+   "problem": "No line says that the halacha follows Rav Ashi. The field presents an explanation of the Mishnah as decided halacha.",
+   "fix": "Leave empty, or give only Rav's statement in his name, without a claim that the halacha follows it."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].display.whats",
+    "sugyot[5].learning.coreMove",
+    "sugyot[5].learning.resolution",
+    "sugyot[5].learning.ahaMoment",
+    "sugyot[5].learning.learningBlocker",
+    "sugyot[5].learning.memoryAnchor",
+    "sugyot[5].learning.takeaway.text",
+    "sugyot[5].argumentFlow[6].speaker",
+    "sugyot[5].argumentFlow[7].speaker",
+    "sugyot[5].argumentFlow[8].speaker",
+    "sugyot[5].argumentFlow[8].text",
+    "sugyot[5].misconceptions[0].misconception",
+    "sugyot[5].misconceptions[0].correction",
+    "sugyot[5].visualizableElements[1].item",
+    "sugyot[5].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "אמר ליה אביי"
+   },
+   "problem": "The one who objects to Rava and explains the Mishnah is Abaye (lines 34 and 36), not Rabbi Yehuda. The summary, the glossary and the topic tag rava-and-abaye name Abaye.",
+   "fix": "Abaye"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].display.whats",
+    "sugyot[5].argumentFlow[3].speaker",
+    "sugyot[5].visualizableElements[2].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye HaNasi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "דברי רבי"
+   },
+   "problem": "The first opinion in the baraita is that of Rabbi, that is Rabbi Yehuda HaNasi. There is no \"Abaye HaNasi\"; Abaye is the amora who speaks later.",
+   "fix": "Rabbi Yehuda HaNasi"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "\"But it is in his power\" - when she is a minor. \"To marry her",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "רישא בידו. בעודנה קטנה בידו"
+   },
+   "problem": "This is the English of Rashi line 16. Line 10 explains \"the first clause is in his power\", which leads into line 11 (to betroth her to another).",
+   "fix": "Gemara. \"The first clause is in his power\" - while she is a minor it is in his power"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "\"The first clause is in his power\" - while she is a minor it is in his power",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "והרי בידו. כשהיא קטנה: להשיאה"
+   },
+   "problem": "This is the English of Rashi line 10. Line 16 explains the objection \"but it is in his power\" and opens the heading \"to marry her to a chalal\".",
+   "fix": "\"But it is in his power\" - when she is a minor. \"To marry her"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "those exempt for a prohibition",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "תופסין בחייבי לאוין"
+   },
+   "problem": "חייבי לאוין means those liable for a prohibition, the opposite of exempt.",
+   "fix": "takes hold with those liable for a prohibition, and it is in the father's power"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "those exempt for a prohibition of the priesthood",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52
+    ],
+    "quote": "תופסין בחייבי לאוין דכהונה"
+   },
+   "problem": "חייבי לאוין דכהונה means those liable for a prohibition of the priesthood, the opposite of exempt.",
+   "fix": "takes hold with those liable for a prohibition of the priesthood."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 357,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page.",
+  "Rashi's references to other folios (68a, 74b, 77a, 66b): checked only against the reference printed in Rashi, not the folios themselves.",
+  "The previous amud beyond the lines shown in the packet."
+ ]
+}

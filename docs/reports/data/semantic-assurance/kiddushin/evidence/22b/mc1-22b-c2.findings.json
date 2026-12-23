@@ -1,0 +1,266 @@
+{
+ "reviewId": "mc1-22b-c2",
+ "daf": "22b",
+ "pageReading": "Lines 1-9 baraita on piercing: 'ear in the door' alone would mean piercing the door only; verse 'pierce his ear' rejects that; restated (pierce outside then place on door); 'in his ear and in the door' means pierce until the door; 'doorpost' teaches the door is upright. 9-14 Rabban Yochanan ben Zakkai: why the ear (heard at Sinai). 14-19 R. Shimon bar Rabbi: why door and doorpost (witnesses in Egypt, lintel and two doorposts). 19-22 Mishnah: Canaanite slave acquired by money, document, chazaka; R. Meir and Sages on self-acquisition. 22-26 Gemara: source from ancestral field; no return at Jubilee ('forever'). 26-32 baraita adds chalifin; why mishnah omits; Shmuel: meshichah; why baraita omits pulling. 32-38 challenge from animal baraita (R. Asi / R. Acha); animal goes by owner's will, slave by his own; Rav Ashi: minor like animal. 38-41 baraita on chazaka, R. Shimon on lifting. 41-47 Rav Ashi explains; maidservant by relations rejected; atypical manner answered by Rav Achai bar Adda. 47-50 R. Yehuda of India, Mar Zutra takes the slave; some say he was an adult; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].argumentFlow[5].text",
+    "sugyot[2].argumentFlow[10].speaker",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].finalRuling",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged)",
+   "quote": "Rav Ashi says that a slave can also be acquired by pulling",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "אמר שמואל עבד כנעני נקנה"
+   },
+   "problem": "Shmuel states that a slave is acquired by pulling (lines 27-28) and Rav Ashi states that a minor slave is like an animal (lines 37-38). The whole topic exchanges the two names.",
+   "fix": "Shmuel says pulling (and is the one challenged); Rav Ashi says a slave who is a minor is like an animal."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added later practice",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "עבד אדעתיה דנפשיה קאזיל"
+   },
+   "problem": "Nothing on the page or in its Rashi mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].text",
+    "sugyot[0].quizSeeds[1].answer",
+    "sugyot[0].visualizableElements[2].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three doorposts",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     17
+    ],
+    "quote": "ועל שתי המזוזות"
+   },
+   "problem": "The Hebrew says two doorposts, not three.",
+   "fix": "the lintel and the two doorposts"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three expositions quote the same words of God",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "היה דורש את המקרא הזה כמין חומר"
+   },
+   "problem": "Only two expositions (Rabban Yochanan ben Zakkai and Rabbi Shimon son of Rabbi) quote these words, one at Sinai and the other in Egypt.",
+   "fix": "The two expositions quote the same words of God"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of the argument",
+   "quote": "The Gemara accepts it from a verse",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "ואזן לא והכתיב ורצע אדוניו"
+   },
+   "problem": "The verse is brought to reject the suggestion that the ear is not pierced, not to accept it.",
+   "fix": "The Gemara rejects it from a verse"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Mishnah raises that possibility only to exclude it.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "וידקור כנגד אזנו בדלת תלמוד לומר"
+   },
+   "problem": "The possibility is raised and excluded in the baraita and Gemara discussion, not in a Mishnah.",
+   "fix": "The baraita raises that possibility only to exclude it."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "כי קאמרינן זה נהנה וזה מצטער"
+   },
+   "problem": "The page states no halachic ruling here; this is an answer in the Gemara turned into a bottom line.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "אמר רב אחיי בר אדא דמן אחא מאן לימא לן"
+   },
+   "problem": "The reply \"who will tell us\" is said by Rav Achai bar Adda of Acha; the step labels it as the Gemara.",
+   "fix": "Rav Achai bar Adda of Acha"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en",
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (two lines exchanged)",
+   "quote": "are called by the name of Canaan because it is written",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     3
+    ],
+    "quote": "אזנו והדר יתן אזנו בדלת"
+   },
+   "problem": "The English of Rashi lines 3 and 27 is exchanged; line 3 is about putting the ear on the door and line 27 about the name Canaan.",
+   "fix": "Swap the two English lines back."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en",
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (two lines exchanged)",
+   "quote": "to movable goods\" - such as exchange, he joined and taught",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15,
+     15
+    ],
+    "quote": "דקסבר אין קנין לעבד בלא רבו"
+   },
+   "problem": "The English of Rashi lines 15 and 43 is exchanged.",
+   "fix": "Swap the two English lines back."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en",
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (two lines exchanged)",
+   "quote": "the will of the one who calls it, because it has no",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44,
+     44
+    ],
+    "quote": "עם השאר דאיתנהו במקרקעי"
+   },
+   "problem": "The English of Rashi lines 44 and 51 is exchanged.",
+   "fix": "Swap the two English lines back."
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-022b-l34].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "or he if hits it with a stick",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-022b-l34",
+    "quote": "אוֹ שֶׁהִכִּישָׁהּ בְּמַקֵּל"
+   },
+   "problem": "Garbled word order in the shown English.",
+   "fix": "or if he hits it with a stick"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 190,
+  "rashiLinesChecked": 67,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Deuteronomy, Exodus and Leviticus verse numbers were checked from memory, not from a source text",
+  "Layout and line breaks against a printed scan"
+ ]
+}

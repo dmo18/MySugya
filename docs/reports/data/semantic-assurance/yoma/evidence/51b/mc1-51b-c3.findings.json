@@ -1,0 +1,254 @@
+{
+ "reviewId": "mc1-51b-c3",
+ "daf": "51b",
+ "pageReading": "Lines 1-12: The Gemara suggests settling the dilemma (Rashi: R. Elazar's, whether the priests are atoned for through the Yom Kippur bull only incidentally) from 'asher lo', he brings it from his own. Lines 2-8, baraita: not from the community, who are not atoned for; one might allow his fellow priests' property, since they are atoned for, so the verse says 'asher lo'; one might say it is valid if brought, so the phrase is repeated to make it indispensable. Lines 8-12: the Gemara turns the proof back: if the priests did not acquire a share, how does it atone for them? Aaron's treasury is different, the Merciful One made it ownerless for them, and so too regarding temura. The dilemma is not decided here. Lines 13-18, Mishnah: he walks in the Sanctuary until between the two curtains, a cubit apart; R. Yosei: only one curtain, from the verse. Lines 18-23, Gemara: R. Yosei speaks well to the Rabbis; they reply that the verse is about the Tabernacle, while in the Second Temple there was no amma teraksin (there was in the First), its sanctity was in doubt, and two curtains were made. Lines 23-26, baraita: between altar and menorah (R. Yehuda), between table and altar (R. Meir), between table and wall (some say). Lines 26-28: Rav Chisda says 'some say' is R. Yosei, who puts the entrance in the north. Lines 28-29: R. Yehuda puts it in the south. Lines 29-34: whom does R. Meir follow? R. Yosei, but the tables stood north to south and the table blocks him. Lines 34-35: or the tables stood east to west, and because of the Divine Presence it is not proper conduct; the sentence is cut off, and line 36 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].display.hint",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].argumentFlow[1].label",
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].argumentFlow[4].label",
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].misconceptions[1].correction",
+    "sugyot[2].visualizableElements[0].item",
+    "sugyot[2].quizSeeds[0].answer",
+    "sugyot[2].glossary[0].en",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "R. Yosei said: it is Rav Chisda, who says the entrance stands in the north",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "אמר רב חסדא רבי יוסי היא דאמר פיתחא בצפון"
+   },
+   "problem": "Rav Chisda and R. Yosei are exchanged through the whole topic. On the page the amora Rav Chisda is the one who identifies 'some say', and the tanna he identifies is R. Yosei, who says the entrance is in the north. The Gemara then asks whether R. Meir holds like R. Yosei, never like Rav Chisda. The page summary has it right, so the screen also contradicts itself.",
+   "fix": "Exchange the two names back in every listed field: Rav Chisda said, it is R. Yosei, who says the entrance stands in the north; R. Meir holds like R. Yosei; 'some say' is R. Yosei."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "לעולם כרבי יוסי סבירא ליה"
+   },
+   "problem": "The page states no halacha here. The Gemara only explains how R. Meir's view works, the dispute over the path is not decided, and the second answer is cut off at the foot of the amud.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "נמי שאני בי גזא דאהרן דאפקריה רחמנא"
+   },
+   "problem": "Nothing on the page speaks of later practice. The unit ends with the answer about Aaron's treasury.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "אלא שאני בי גזא דאהרן דאפקריה רחמנא"
+   },
+   "problem": "The lines say nothing about a rule for doubts or stringency. They only say that Aaron's treasury was made ownerless with regard to his fellow priests.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].glossary[0].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction (reversed term)",
+   "quote": "a bull not brought from his own is not invalid even after the fact",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     8
+    ],
+    "quote": "ואם הביא כשר ת\"ל שוב אשר לו שנה הכתוב עליו לעכב"
+   },
+   "problem": "Reversed. The baraita raises the thought that it is valid if he did bring it, and rejects it: the phrase is repeated to make the requirement indispensable, so such a bull is not valid even after the fact. The second misconception's correction in the same topic says this correctly.",
+   "fix": "so that a bull not brought from his own is invalid even after the fact."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "S2 number does not match the page or the sentence itself",
+   "quote": "The baraita says three things that pull apart",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     6
+    ],
+    "quote": "אבל יביא משל אחיו הכהנים שהרי אחיו הכהנים מתכפרים בו"
+   },
+   "problem": "The sentence says three things but gives two, and the two in tension in the baraita are only these: the bull may not come from the fellow priests, and they are atoned for through it.",
+   "fix": "The baraita says two things that pull apart",
+   "doubt": true
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 false statement, wrong layer (Mishnah for verse)",
+   "quote": "the Mishnah applies to the Tabernacle",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "ורבנן אמרי לך הני מילי במשכן"
+   },
+   "problem": "The Rabbis answer R. Yosei's verse: it is the verse 'and the curtain shall divide' that applies to the Tabernacle. The Mishnah describes the Temple, and the Rabbis' own two curtains there are in the Second Temple.",
+   "fix": "the verse applies to the Tabernacle"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en",
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "it is' - who says in the Mishnah that there was",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "קראי והקריב אהרן וגו' והקריב תניינא ושחט את פר החטאת"
+   },
+   "problem": "The English of Rashi 4 and Rashi 27 is exchanged. Rashi 4 lists the verses about the bull but shows the comment on R. Yosei; Rashi 27 (דאמר במתני' לא היתה שם) shows the verses about the bull.",
+   "fix": "rashi[4]: \"verses: 'and Aharon shall bring, etc.' and a second time, 'and he shall bring': 'and he shall slaughter the bull of the sin-offering which\". rashi[27]: \"it is' - who says in the Mishnah that there was\"."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en",
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "of the entrance and five to the left of the entrance, for if",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "אבל במקדש שני שהיה גבוה"
+   },
+   "problem": "The English of Rashi 13 and Rashi 44 is exchanged. Rashi 13 speaks of the Second Temple's height but shows the tables to the left of the entrance; Rashi 44 (הפתח וחמש משמאל הפתח שאם) shows the Second Temple's height.",
+   "fix": "rashi[13]: \"but in the Second Temple, which was a hundred\". rashi[44]: \"of the entrance and five to the left of the entrance, for if\"."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en",
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "rather, Moshe's table was in the middle, five to its right and five to its left",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "אמה לא עשאוהו לפי שלא היו עוביה"
+   },
+   "problem": "The English of Rashi 14 and Rashi 47 is exchanged. Rashi 14 says the wall was not made because of its thickness but shows Moshe's table; Rashi 47 (אלא של משה באמצע חמש מימינו וחמש משמאלו) shows the thickness of the wall.",
+   "fix": "rashi[14]: \"cubits high, they did not make it, since its thickness was only\". rashi[47]: \"of the north' (Exodus 26) - rather, Moshe's table was in the middle, five to its right and five to its left,\"."
+  },
+  {
+   "id": "F11",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-051b-l31].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 loose added gloss",
+   "quote": "in a direct line, as the space was too narrow",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-051b-l31",
+    "quote": "וּמַפְסְקָא לֵיהּ שֻׁלְחָן"
+   },
+   "problem": "The added reason suggests a narrow gap by the wall. Rashi 52 to 56 says the northern table had to abut the wall, so there was no gap at all between the table and the wall.",
+   "fix": "as the table stood against the wall and left no way through",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 206,
+  "rashiLinesChecked": 60,
+  "segmentsChecked": 10
+ },
+ "notChecked": [
+  "Cross references outside the packet (Menachot 98b, Yoma 33b) and the full text of 51a and 52a.",
+  "docs/terminology.md is not in my folder, so terms were judged only by the examples in P18.",
+  "Independence note: background text copied into my session at start, before I opened the packet, included an earlier outside spot-check of this page that reported one finding on the English of Rashi 27 and 28 (the 'only one curtain' wording). I did not seek it. The current English of those lines does not have that wording, and my finding on Rashi 4 and 27 is a different one, shown by the Hebrew."
+ ]
+}

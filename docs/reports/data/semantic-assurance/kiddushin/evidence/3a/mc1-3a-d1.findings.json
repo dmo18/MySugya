@@ -1,0 +1,271 @@
+{
+ "reviewId": "mc1-3a-d1",
+ "daf": "3a",
+ "pageReading": "Lines 1-4: the answer begun at the foot of 2b: 'ways' teaches that an etrog's way is like a vegetable's, growing by all water and tithed at picking. Rashi 1-14 contrasts grain, wine and trees, which grow by rain and are tithed by the past year. Lines 4-8: objection from the mishnah on the koy; Rashi: a doubt, so treated stringently, blood covered, fat forbidden, slaughter required, mating with either kind forbidden. Lines 8-10: a second objection from the mishnah on bills of divorce and freeing slaves. Lines 10-12: rather, where there is a distinction (Rashi: chiluk) it teaches 'ways', where none 'matters'. Lines 12-13: supported by the latter clause, Rabbi Eliezer's 'for every matter'; learn from this. Lines 13-15: what do the numbers of the first clause (three ways) and latter clause (two ways) exclude? Line 15: the first excludes chuppah. Lines 15-17: for Rav Huna, who says chuppah acquires by kal vachomer, it excludes exchange. Lines 17-19: one might have learned from the field of Ephron that exchange works for a woman; it teaches us not. Lines 20-22: say it is indeed so? Exchange works with less than a perutah, and a woman with less than a perutah - cut off, catchword 'not'. The latter clause's number is left unanswered.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 false / P7",
+   "quote": "it was written and in my presence it was signed\", in the first chapter of Gittin.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "במים שאובין כירק דהיינו טעמא דירק"
+   },
+   "problem": "The English is that of Rashi line 24 (the get brought from overseas). This line speaks of drawn water, the vegetable and Rosh Hashanah 14a. Lines 3 and 24 are exchanged.",
+   "fix": "with drawn water, like a vegetable, for this is the reason for a vegetable, as it says in Rosh Hashanah (14a): \"Threshing floor"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 false / P7",
+   "quote": "with drawn water, like a vegetable, for this is the reason for a vegetable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "נכתב ובפני נחתם בפ\"ק דגיטין"
+   },
+   "problem": "The English is that of Rashi line 3. This line finishes the declaration \"it was written and in my presence it was signed\" and cites the first chapter of Gittin.",
+   "fix": "it was written and in my presence it was signed\", in the first chapter of Gittin."
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 false / P7",
+   "quote": "of the blood. \"And like a domestic animal\" - its fat is forbidden.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "כל שגדלין על רוב מים דהיינו אילנות"
+   },
+   "problem": "The English is that of Rashi line 18 (the koy). This line speaks of everything that grows by most water, meaning trees. Lines 10 and 18 are exchanged.",
+   "fix": "everything that grows by most water, which means trees,"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 false / P7",
+   "quote": "everything that grows by most water, which means trees,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "ולבהמה. חלבו אסור"
+   },
+   "problem": "The English is that of Rashi line 10. This line completes the covering of the blood and says that the koy's fat is forbidden, like a domestic animal's.",
+   "fix": "of the blood. \"And like a domestic animal\" - its fat is forbidden. \"And like"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term / P7",
+   "quote": "it is permitted",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "אסור הרבעה עם בהמה וחיה"
+   },
+   "problem": "Rashi says it is forbidden to mate the koy with either kind; the English says permitted.",
+   "fix": "like a wild animal nor like a domestic animal\" - it is forbidden"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "because of the doubt we are lenient with it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "ניזיל ביה לחומרא"
+   },
+   "problem": "Rashi says that because of the doubt we treat the koy stringently, not leniently.",
+   "fix": "because of the doubt we are stringent with it"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Gemara then brings three more mishnahs",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "ותו הא דתנן זו אחת מן הדרכים"
+   },
+   "problem": "The Gemara brings two more mishnahs here, the koy (line 4) and bills of divorce (lines 8 to 9), as the rest of the sentence itself lists.",
+   "fix": "The Gemara then brings two more mishnahs"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "כל היכא דאיכא פלוגתא תני דרכים"
+   },
+   "problem": "The Gemara's rule concerns only the wording of a mishnah. Nothing on the page makes it a source for a rule about doubts; Rashi's stringency is about the koy alone.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: later practice",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "ר\"א אומר אתרוג שוה לאילן לכל דבר"
+   },
+   "problem": "Neither the Gemara nor Rashi here mentions the Rambam or a ruling; Rabbi Eliezer is quoted only as proof of wording.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "acquires herself in three ways",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "וקונה את עצמה בשתי דרכים"
+   },
+   "problem": "Rashi identifies the number in the latter clause as two ways, not three.",
+   "fix": "acquires herself in two ways"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three ways in which a woman acquires herself",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "וקונה את עצמה בשתי דרכים"
+   },
+   "problem": "The same wrong number: Rashi says a woman acquires herself in two ways.",
+   "fix": "the two ways in which a woman acquires herself"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[1].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "from the Mishnah Rashi brings",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "דכתיב (רות ד) וישלוף נעלו"
+   },
+   "problem": "Rashi brings a verse, Ruth 4, introduced by \"as it is written\", not a Mishnah.",
+   "fix": "from the verse Rashi brings"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: The number in the first clause is read as excluding something",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "ואימא הכי נמי חליפין איתנהו בפחות משוה פרוטה"
+   },
+   "problem": "The lines state no halachic ruling. The topic explains the wording of the mishnah, gives alternatives for two views, and is cut off at the foot of the amud, so the field must be empty.",
+   "fix": "Leave finalRuling empty."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 288,
+  "rashiLinesChecked": 40,
+  "segmentsChecked": 8
+ },
+ "notChecked": [
+  "The Hebrew letters against a scan of the printed page.",
+  "Verses and tractates cited by Rashi were checked from general knowledge only, as no other source may be opened."
+ ]
+}

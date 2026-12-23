@@ -1,0 +1,280 @@
+{
+ "reviewId": "mc1-31a-c1",
+ "daf": "31a",
+ "pageReading": "Read from the Hebrew first. Lines 1-5: end of Rabbi's statement from 30b: the mother wins the son over with words, so God put the father's honor first; the son fears his father more because he teaches him Torah, so God put fear of the mother first. 5-9: a tanna before Rav Nachman: when one distresses his parents God says I did well not to dwell among them. 9-12: Rabbi Yitzchak: one who sins in secret is as if he pushes the feet of the Shechinah (Isaiah 66:1). 12-14: Rabbi Yehoshua ben Levi forbids walking four cubits with an upright posture. 14-16: Rav Huna son of Rav Yehoshua did not walk four cubits bareheaded. 16-21: a widow's son asks Rabbi Eliezer who comes first; the father, since son and mother both owe him honor; Rabbi Yehoshua says the same. 21-24: he asks Rabbi Yehoshua about a divorced mother; the reply is that his eyelashes show he is a widow's son, and to pour water in a basin and cluck; Rashi: both are equal, and the reply is playful. 24-31: Ulla the Great on Psalms 138:4: the nations first said He teaches for His own honor, then on hearing Honor your father they acknowledged the first sayings. 31-33: Rava derives it from Psalms 119:160. 33-38: Rav Ulla is asked how far honor goes: Dama ben Netina, goods, 600,000, key under his father's head. 38-43: Rav Yehuda in the name of Shmuel: Rabbi Eliezer was asked; stones for the ephod, 600,000, Rav Kahana 800,000. 43-45: next year a red heifer; he asks only for what he lost. 45-46: Rabbi Chanina: commanded and acts is greater. 46-49: Rav Yosef (blind, Rashi) first would celebrate the ruling that the blind are exempt, now the ruling that they are not. 49-51: Rav Dimi: a man in a golden garment, whom Rashi names as Dama, did not embarrass his mother. 51: Avimi: one feeds his father pheasants and is driven from the world, one has him grind with a mill; cut off. 52: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].argumentFlow[5].speaker",
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].visualizableElements[2].item",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehoshua",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     21
+    ],
+    "quote": "את ר' אליעזר אבא אומר"
+   },
+   "problem": "Rabbi Eliezer and Rabbi Yehoshua are exchanged through the whole topic. The widow's son asks Rabbi Eliezer first (line 17), who gives the reason (lines 19 to 20). He then comes before Rabbi Yehoshua (line 21), who repeats that ruling and gives the divorce, eyelashes and basin reply (lines 22 to 24). Rashi 5 to 7 confirms that Rabbi Yehoshua answered as Rabbi Eliezer had.",
+   "fix": "Exchange the two names in every listed field: Rabbi Eliezer is asked first and gives the reason; Rabbi Yehoshua says the same and gives the eyelashes and basin reply."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Ulla the Great",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "רבא אמר מהכא"
+   },
+   "problem": "The step on lines 31 to 32 is Rava's derivation, as its own text says, not Ulla the Great's.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "the ruling that a blind person is liable from mitzvot",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47
+    ],
+    "quote": "סומא פטור מן המצות"
+   },
+   "problem": "Rav Yosef's first celebration was for Rabbi Yehuda's ruling that a blind person is exempt. The text says liable, which reverses both rulings.",
+   "fix": "First it was for the ruling that a blind person is exempt from mitzvot, and after hearing Rabbi Chanina it was for the ruling that he is not."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page, P3",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46
+    ],
+    "quote": "גדול מצווה ועושה ממי שאינו מצווה ועושה"
+   },
+   "problem": "The lines give Rabbi Chanina's statement only. Nothing on the page says that the halacha follows it.",
+   "fix": "Rabbi Chanina teaches that one who is commanded and acts is greater than one who is not commanded and acts."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.title",
+    "sugyot[4].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     51
+    ],
+    "quote": "יש מאכיל לאביו פסיוני וטורדו מן העולם ויש מטחינו בריחים"
+   },
+   "problem": "Avimi's words here have two cases, the one who feeds pheasants and the one who has his father grind. The title says three ways and the core move says three sons while listing two; the summary says two.",
+   "fix": "A son whose mother shamed him, and two ways to treat a father; Avimi son of Rabbi Abbahu speaks of two sons"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     51
+    ],
+    "quote": "יש מאכיל לאביו פסיוני"
+   },
+   "problem": "A statement about later halachic practice that appears nowhere in the Gemara or Rashi on this page.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that this is Dama ben Netina.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "פעם אחת היה לבוש. דמא בן"
+   },
+   "problem": "The Gemara says only that he was wearing the garment, without a name. Rashi identifies him as Dama ben Netina, and the topic's own opening text credits Rashi.",
+   "fix": "Rashi explains that this is Dama ben Netina."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "has him grind with a mill\" - which is hard work:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "הוא נסתר לומר אין יודע נמצא כדוחק רגליו"
+   },
+   "problem": "The English belongs to Rashi 45. This line says that the sinner hides, as if to say that no one knows, and so is like one who pushes His feet.",
+   "fix": "he hides, as if to say, \"No one knows\". So he is like one who pushes His feet and cuts Him short, saying, \"He is not"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "he hides, as if to say, \"No one knows\".",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "מטחינו בריחיים. שהיא מלאכה קשה"
+   },
+   "problem": "The English belongs to Rashi 3. This line explains grinding with a mill as hard work.",
+   "fix": "has him grind with a mill\" - which is hard work:"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "one who is not commanded and acts is so\" - the Holy One, Blessed be He, paid",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "אחר דבריו הראשונים לומר לכבודו"
+   },
+   "problem": "The English belongs to Rashi 33. This line says that the nations complained about His first words, saying that they were for His own honor.",
+   "fix": "about His first words, saying, \"For His own honor"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "about His first words, saying, \"For His own honor",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "מי שאינו מצווה ועושה כך. שילם"
+   },
+   "problem": "The English belongs to Rashi 27. This line quotes Rabbi Chanina's words and begins to explain that God paid him his reward.",
+   "fix": "one who is not commanded and acts is so\" - the Holy One, Blessed be He, paid"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "all the more so is a person exempt in His honor",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "כ\"ש שחייב אדם בכבודו"
+   },
+   "problem": "The Hebrew says that a person is obligated in God's honor. Exempt is the opposite.",
+   "fix": "first sayings\" - all the more so is a person obligated in His honor,"
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-031a-l49].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording, bold words not in the Hebrew",
+   "quote": "his mother came to him and tore",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-031a-l49",
+    "quote": "וּבָאתָה אִמּוֹ וּקְרָעַתּוּ מִמֶּנּוּ"
+   },
+   "problem": "The bold words include \"to him\", which the Hebrew does not have after \"his mother came\". The meaning is not affected.",
+   "fix": "his mother came and tore, with \"to him\" outside the bold"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 731,
+  "rashiLinesChecked": 46,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Whether the topic ids named for 30b and 31b exist and match their descriptions: those pages' topics are not in the packet.",
+  "The verse numbering of the Ten Commandments in the shown English (Exodus 20:2, 'in the same verse', and 20:11): editions number these verses differently, so it was not filed.",
+  "Rashi's citations of Sanhedrin 104b and Bava Kamma 87a against those pages, which are not in the packet.",
+  "writeupFieldsChecked is a program count of the stored values in the write-up, ids and line numbers included."
+ ]
+}

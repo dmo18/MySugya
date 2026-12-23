@@ -1,0 +1,278 @@
+{
+ "reviewId": "mc1-7b-d2",
+ "daf": "7b",
+ "pageReading": "Lines 1-2: the Gemara (continuing from 7a) concludes three things: living animals can be deferred, deferral from the outset is deferral, and there is deferral in value. Lines 2-16: Rava asks about half a perutah for each half (2-5); if counting on, a perutah for each (5-9); if anything within the day counts, today and tomorrow (9-14); 'your two halves with a perutah' (14-16); teiku. Lines 16-19: Rava asks about two daughters to two sons with a perutah; teiku. Lines 19-23: Rav Pappa asks about daughter and cow; teiku. Lines 23-26: Rav Ashi asks about daughter and land; teiku. Lines 26-32: a man betrothed with silk; Rabbah says no appraisal needed, Rav Yosef says needed; with 'whatever it is worth' all agree none needed; fifty and not worth fifty, it is not; they differ on fifty worth fifty (Rav Yosef: woman not expert, does not rely). Lines 32-34: another version: they differ even on 'whatever it is worth'; Rav Yosef: what is worth money is like money, just as money is fixed, so too (cut off).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "בעי רבא"
+   },
+   "problem": "The question about two daughters and two sons is Rava's (line 16); these fields give it to Rav Ashi.",
+   "fix": "Rava (for the two daughters question)."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[6].speaker",
+    "sugyot[2].argumentFlow[7].speaker",
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "תיקו בעי רב אשי בתך וקרקעך"
+   },
+   "problem": "The question about the daughter and the land is Rav Ashi's; these fields give it to Rava.",
+   "fix": "Rav Ashi."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim about later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "בתך בפרוטה וקרקעך בחזקה תיקו"
+   },
+   "problem": "The page leaves the questions standing and says nothing about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "רבה אמר לא צריכי שומא דהא שוו חמשין רב יוסף אמר צריכי שומא"
+   },
+   "problem": "The page records an undecided dispute between Rabbah and Rav Yosef and states no halacha; the sentence also gives both opposing views as one conclusion.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "רב יוסף אמר צריכי שומא כיון"
+   },
+   "problem": "The reason that a woman is not expert in appraisal is Rav Yosef's statement, not the anonymous Gemara's.",
+   "fix": "Rav Yosef"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "There are three versions of where they disagree.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "איכא דאמרי בכל דהו נמי פליגי"
+   },
+   "problem": "The page gives two versions: the first and one introduced by איכא דאמרי.",
+   "fix": "There are two versions of where they disagree."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states the second side: he has in mind to finish it today.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "הואיל ובדעתיה לגומרו היום"
+   },
+   "problem": "The explanation that he has in mind to finish it today is Rashi's; the Gemara only says כל ביומיה מונה והולך הוא.",
+   "fix": "Rashi explains the second side: he has in mind to finish it today."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "Rashi mentions the other view as one that agrees.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "ואיכא למ\"ד (בסוכה דף לג:) דפליג ואמר"
+   },
+   "problem": "Rashi presents the other view as one that disagrees (דפליג).",
+   "fix": "Rashi mentions the other view as one that disagrees."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed meaning",
+   "quote": "who agrees and says",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "דפליג ואמר"
+   },
+   "problem": "דפליג means 'who disagrees', not 'who agrees'.",
+   "fix": "who disagrees and says, that there is deferral only in what was fit"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate its line",
+   "quote": "It does not need an appraisal",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "מונה והולך הוא. ורישא"
+   },
+   "problem": "Line 15 reads 'in halves. He is counting on - and the beginning'; it shows the English of line 28.",
+   "fix": "in halves. \"He is counting on\" - and the beginning"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate its line",
+   "quote": "He is counting on",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "לא צריכי שומא. שישומו אותן"
+   },
+   "problem": "Line 28 is about not needing an appraisal; it shows the English of line 15.",
+   "fix": "\"It does not need an appraisal\" - that appraisers should appraise it"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate its line",
+   "quote": "as for the cow, he did not say",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "בר תפיסה הוא: כיון דאמר בפרוטה"
+   },
+   "problem": "Line 18 reads 'able to take hold. Since he said with a perutah'; it shows the English of line 25.",
+   "fix": "able to take hold. \"Since he said 'with a perutah',"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate its line",
+   "quote": "able to take hold.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "מפרוטה לא מקדשה ופרתו לא אמר"
+   },
+   "problem": "Line 25 reads 'than a perutah she is not betrothed, and his cow he did not say'; it shows the English of line 18.",
+   "fix": "than a perutah she is not betrothed, and as for the cow, he did not say"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 530,
+  "rashiLinesChecked": 37,
+  "segmentsChecked": 13
+ },
+ "notChecked": [
+  "Rashi's cited passages (Yoma 64a, Sukkah 33b) are not in the packet, so the references themselves were not looked up."
+ ]
+}
