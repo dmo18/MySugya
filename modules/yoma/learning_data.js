@@ -220574,7 +220574,7 @@ const DAF_CONTENT = {
         daf: "76a",
         vilnaLine: 38,
         he: "ואך בעשור דשור או כשב שבת",
-        en: "and 'but on the tenth' from the ox-or-sheep passage, 'a sabbath",
+        en: "and 'but on the tenth' from the ox-or-sheep passage, 'a Shabbat",
         enSource: "ai_helper_translation",
         source: "talmud.dev",
         confidence: "helper",
