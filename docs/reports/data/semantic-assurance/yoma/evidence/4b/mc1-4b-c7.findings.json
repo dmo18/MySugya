@@ -1,0 +1,275 @@
+{
+ "reviewId": "mc1-4b-c7",
+ "daf": "4b",
+ "pageReading": "Lines 1-3: end of R. Akiva's statement from 4a: the cloud covered the mountain; Moses was called while all Israel stood, only to honor him. 3-5: R. Natan: to purge the food and drink in his innards, like the ministering angels. 5-10: R. Matya ben Charash: to put awe on him so the Torah be given in awe (Psalms 2:11); Rav Adda bar Mattana in the name of Rav: in the place of joy there shall be trembling. 10-16: R. Yosi HaGalili and R. Akiva differ as in a baraita: Torah given on the sixth (first tanna) or the seventh (R. Yosi); on both views Moses ascended on the seventh. 16-21: R. Yosi HaGalili holds like the first tanna, so the six days of cloud covering Moses came after the Ten Commandments. 21-25: R. Akiva holds like R. Yosi; 24 days of Sivan and 16 of Tammuz make forty, tablets broken on 17 Tammuz. 25-27: for R. Yosi HaGalili six plus forty gives 23 Tammuz; he answers that the forty include the six. 27-31: the baraita supports R. Elazar; objection from 'voice to him, voice unto him'; two alternative answers (Sinai / Tent of Meeting; calling / speaking). 31-34: contradiction of verses about the cloud, by R. Zerika or R. Elazar: God took hold of Moses and brought him in. 34-36: school of R. Yishmael: a path, as in the sea. 36-39: calling before speaking, support for R. Chanina. 39-41: R. Musya, grandson of R. Masya, in the name of R. Musya the Great: one may not repeat until told 'go, say'. 41-46: by implication both (Rashi: Reish Lakish and R. Yochanan) hold that all written of the inauguration is indispensable; dispute of R. Yochanan and R. Chanina; R. Yochanan identified from his silence to Reish Lakish. 46-47: what is the difference between them; the page breaks off open at the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P15",
+   "quote": "R. Matya ben Charash",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "ויקרא אל משה [משה] וכל ישראל עומדין"
+   },
+   "problem": "Lines 1 to 3 are the rest of R. Akiva's statement, begun at the foot of 4a; R. Matya ben Charash first speaks on line 5. The step's own label says R. Akiva.",
+   "fix": "R. Akiva (continued from 4a)"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "לא בא הכתוב אלא למרק אכילה ושתיה שבמעיו"
+   },
+   "problem": "R. Natan's words concern purging the food and drink in Moses's innards. Nothing on the page speaks of doubts or derives any such rule.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three sides of a baraita's dispute",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "בששה בחודש ניתנה תורה לישראל רבי יוסי אומר בשבעה בו"
+   },
+   "problem": "The baraita has two sides, the sixth (first tanna) and the seventh (R. Yosi).",
+   "fix": "the two sides of a baraita's dispute"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "one side of the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "דהני תנאי דתניא"
+   },
+   "problem": "The dispute is introduced with דתניא, a baraita. No Mishnah is cited here.",
+   "fix": "one side of the baraita"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.oneLine",
+    "sugyot[2].display.shortSummary",
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].argumentFlow[7].text",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].visualizableElements[1].item",
+    "sugyot[2].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "R. Masya, grandson of R. Musya, in the name of R. Masya the Great",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "מוסיא בר בריה דרבי מסיא משמיה דר' מוסיא"
+   },
+   "problem": "The two names are exchanged through the topic. The Hebrew names R. Musya, grandson of R. Masya, in the name of R. Musya the Great; the page summary and glossary have it right, so the screen also contradicts itself.",
+   "fix": "R. Musya, grandson of R. Masya, in the name of R. Musya the Great"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "R. Masya, in the name of R. Masya the Great",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "מוסיא בר בריה דרבי מסיא משמיה דר' מוסיא"
+   },
+   "problem": "Same exchange of names in the speaker field: the speaker is R. Musya, in the name of R. Musya the Great.",
+   "fix": "R. Musya, in the name of R. Musya the Great"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "everything written is dispensable",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "דר' יוחנן הוא דאמר כל הכתוב בהן מעכב בהן"
+   },
+   "problem": "מעכב means indispensable. The label says the opposite of the Hebrew and of the step's own text.",
+   "fix": "everything written is indispensable"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46
+    ],
+    "quote": "תסתיים מאי בינייהו"
+   },
+   "problem": "The Gemara only identifies which sage holds which view. No line rules like R. Yochanan, and the discussion continues.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning, P7",
+   "quote": "that it should trouble you below",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "כי היכי דלא תיקשי לך"
+   },
+   "problem": "Rashi says the explanation was put in the books so that the count should NOT trouble you below. The negative דלא is missing.",
+   "fix": "that it should not trouble you below: how were completed"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation, P7",
+   "quote": "complete. \"'A voice to him', 'a voice unto him'\" - 'and he heard",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "התם מ' יום הוא ולא יותר ושלמו"
+   },
+   "problem": "This is the English of entry 43. Entry 38 says that there it is forty days and no more, and they were completed.",
+   "fix": "there; it is forty days and no more, and they were completed"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation, P7",
+   "quote": "there; it is forty days and no more, and they were completed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43
+    ],
+    "quote": "שלימין: קול לו קול אליו. וישמע"
+   },
+   "problem": "This is the English of entry 38. Entry 43 ends the count ('complete') and opens the comment on 'a voice to him, a voice unto him'.",
+   "fix": "complete. \"'A voice to him', 'a voice unto him'\" - 'and he heard"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "all that is written concerning them is dispensable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60
+    ],
+    "quote": "כל הכתוב בהן מעכבא בהן"
+   },
+   "problem": "מעכבא means indispensable; the English says the opposite.",
+   "fix": "all that is written concerning them is indispensable"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[61].en"
+   ],
+   "severity": "S3",
+   "rule": "P12 (P1 on an entry shown nowhere)",
+   "quote": "the daf ends mid-word here; Rashi's comment continues on 5a",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61
+    ],
+    "quote": "דבר"
+   },
+   "problem": "The entry is only the catchword; the previous comment closes with a colon. The English says a comment is cut off and gives its continuation from 5a. The entry has no links, so I take it as the boundary entry of P12.",
+   "fix": "'Something' - the catchword, the first word of the next amud's Rashi."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 466,
+  "rashiLinesChecked": 61,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Whether topic ids on other amudim (yoma-003b-s04, yoma-004a-s02) are the right links: those topics are not in the packet.",
+  "Whether Rashi entry 61 is on the authorized boundary list: judged from its empty links and the standard's P12 only."
+ ]
+}

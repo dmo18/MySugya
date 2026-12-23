@@ -1,0 +1,329 @@
+{
+ "reviewId": "mc1-4b-c8",
+ "daf": "4b",
+ "pageReading": "Lines 1-5: end of R. Akiva's statement (cloud covered the mountain; call to Moses while all Israel stood, to honor him); R. Natan (purge food and drink). 5-10: R. Matya ben Charash (awe), Rav Adda b. Mattana citing Rav on 'rejoice with trembling'. 10-27: R. Yosi HaGalili and R. Akiva tied to the baraita on sixth or seventh of Sivan; 17 Tammuz count; six days counted within forty. 27-31: support for R. Elazar, objection, two answers. 31-36: R. Zerika/R. Elazar contradiction, school of R. Yishmael path. 36-41: calling before speaking (R. Chanina), lemor (R. Musya). 41-47: inauguration indispensability, R. Yochanan identified, 'what is between them' left open, catchword amar.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.oneLine",
+    "sugyot[1].display.shortSummary",
+    "sugyot[1].display.whats",
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].argumentFlow[0].label",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[2].label",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[3].label",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[4].label",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].argumentFlow[5].label",
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].argumentFlow[6].speaker",
+    "sugyot[1].argumentFlow[6].text",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].visualizableElements[0].item",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker: two sages exchanged through the topic",
+   "quote": "R. Akiva HaGalili follows the first tanna",
+   "problem": "Throughout the topic the names are exchanged: it has 'R. Akiva HaGalili' for R. Yosi HaGalili, 'R. Yosi' for R. Akiva (count to 17 Tammuz), and 'R. Akiva says on the seventh' in the baraita where R. Yosi says it.",
+   "fix": "R. Yosi HaGalili follows the first tanna (sixth) and has the 23 Tammuz difficulty; R. Akiva follows R. Yosi (seventh) and reaches 17 Tammuz; in the baraita it is R. Yosi who says the seventh.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "רבי יוסי הגלילי סבר לה כתנא קמא"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added claim about later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "problem": "Nothing on the page or in Rashi says anything about later practice.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "שהוא בבל יאמר עד שיאמר לו לך אמור"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line filled in for a derivational, aggadic topic",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The lines teach proper conduct and give no statement that the halacha follows; the write-up derives a ruling itself.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "לימדה תורה דרך ארץ"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "School of R. Yishmael",
+   "problem": "The contradiction between the verses is raised by R. Zerika before R. Elazar (or by R. Elazar as R. Zerika reports), not by the school of R. Yishmael, whose teaching comes afterwards.",
+   "fix": "R. Zerika (some say: R. Zerika citing R. Elazar)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "ר' זריקא רמי קראי קמיה דר' אלעזר"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "everything written in it is dispensable",
+   "problem": "The first view is that everything written in the inauguration is indispensable.",
+   "fix": "everything written in it is indispensable",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "הכתוב בהן מעכב בהן"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "states three positions on inauguration invalidation",
+   "problem": "The dispute states two positions (one said, and one said), not three.",
+   "fix": "states two positions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "חד אמר כל"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer: Rashi credited to the Gemara",
+   "quote": "The Gemara states that it refers back to Reish Lakish's challenge",
+   "problem": "The Gemara says only 'by inference both of them'; that it refers back to Reish Lakish's challenge is Rashi's explanation.",
+   "fix": "Rashi explains that it refers back to Reish Lakish's challenge to R. Yochanan",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55
+    ],
+    "quote": "מהדר לעיל"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English of another line",
+   "quote": "'On the seventh he ascended' - to receive the tablets, and he remained",
+   "problem": "The English belongs to line 29; line 18 says 'of the Divine Presence in awe. In the place of joy - the giving'.",
+   "fix": "of the Divine Presence in awe. 'In the place of joy' - the giving",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "שכינה באימה: במקום גילה"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English of another line",
+   "quote": "of the Divine Presence in awe. 'In the place of joy' - the giving",
+   "problem": "The English belongs to line 18; line 29 is 'On the seventh he ascended - to receive the tablets, and he remained'.",
+   "fix": "'On the seventh he ascended' - to receive the tablets, and he remained",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "בשבעה עלה. לקבל הלוחות ושהה"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning (dropped negation)",
+   "quote": "that it should trouble you below",
+   "problem": "Rashi says so that it should NOT trouble you below; the negation is dropped.",
+   "fix": "that it should not trouble you below: how were completed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "היכי דלא תיקשי לך לקמן"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "all that is written concerning them is dispensable",
+   "problem": "מעכבא means indispensable.",
+   "fix": "all that is written concerning them is indispensable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60
+    ],
+    "quote": "הכתוב בהן מעכבא בהן"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[61].en"
+   ],
+   "severity": "S3",
+   "rule": "P12 unshown boundary entry, P1",
+   "quote": "the daf ends mid-word here",
+   "problem": "The catchword is a whole word, not a word cut in the middle, and the entry states what stands on 5a. The entry is linked to no line, so no reader sees it.",
+   "fix": "'Something' - catchword.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61
+    ],
+    "quote": "דבר"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 wrong subject of נכנס",
+   "quote": "of the seventh he entered when he ascended",
+   "problem": "What had 'entered into the seventh' is the portion of the day that had passed, not Moses.",
+   "fix": "of the seventh day had gone by when he ascended, he was delayed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "שנכנס בתוך השביעי כשעלה"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-004b-l34].en"
+   ],
+   "severity": "S3",
+   "rule": "Added gloss against the Hebrew",
+   "quote": "but Moses did not actually enter the cloud",
+   "problem": "The Gemara says there was a path in the cloud; the verse and the previous lines say Moses came and was brought into the cloud. The gloss denies that he entered it.",
+   "fix": "there was a path within the cloud, by which Moses entered it",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-004b-l34",
+    "quote": "אַף כָּאן שְׁבִיל"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-004b-l01].en"
+   ],
+   "severity": "S3",
+   "rule": "Added gloss against Rashi",
+   "quote": "his entrance was not for the purpose of sequestering and purifying him",
+   "problem": "Rashi 6-12 says R. Natan holds the separation was for Moses and that the purging was what that separation did; the gloss denies it was for sequestering and purifying him.",
+   "fix": "Remove the added clause.",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-004b-l01",
+    "quote": "לְמָרֵק אֲכִילָה וּשְׁתִיָּה"
+   },
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 170,
+  "rashiLinesChecked": 61,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Parentheses and verse citations in other editions; only the packet was used."
+ ]
+}

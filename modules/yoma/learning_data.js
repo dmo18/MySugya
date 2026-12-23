@@ -8311,7 +8311,7 @@ const DAF_CONTENT = {
   "4b": {
     canonicalRef: "Yoma 4b",
     daf: "4b",
-    summary: "4b continues a baraita begun on the previous amud. R. Akiva reads 'and the cloud covered it' as the mountain, and says that 'He called to Moses' was said while Moses and all Israel stood, the verse coming only to give honor to Moses. R. Natan says the verse comes only to purge the food and drink in Moses's innards, to make him like the ministering angels. R. Matya ben Charash says it comes only to put awe on him, so that the Torah would be given with awe, dread and trembling, citing 'Serve the Lord with fear and rejoice with trembling'; Rav Adda bar Mattana, in the name of Rav, explains 'rejoice with trembling': in the place of joy, there shall be trembling. The Gemara then ties the dispute of R. Yosi HaGalili and R. Akiva to a baraita's dispute over whether the Torah was given on the sixth or the seventh of the month (R. Yosi HaGalili follows the first tanna, R. Akiva follows R. Yosi). R. Akiva's dating fits the tablets being broken on 17 Tammuz after forty days; for R. Yosi HaGalili, six days of separation plus forty would reach 23 Tammuz, and he answers that the forty include the six. The baraita's 'Moses and all Israel were standing' is said to support R. Elazar. An objection follows from 'a voice to him, a voice unto him' (Moses heard, all Israel did not), answered either as Sinai versus the Tent of Meeting or as the calling versus the speaking. A contradiction between Moses being unable to enter the Tent because of the cloud and Moses coming into the cloud teaches that the Holy One took hold of Moses and brought him in; the school of R. Yishmael reads 'into the midst' as a path, as in the sea. From 'He called... and spoke' the Torah teaches that a person should not say something to another unless he calls him first, supporting R. Chanina, and from 'lemor' R. Musya, grandson of R. Masya, in the name of R. Musya the Great (the printed text sets most of this name in parentheses) derives that one who is told something may not repeat it until told 'go, say it.' The amud ends on the inauguration: by inference both hold that everything written in the inauguration is indispensable; a dispute of R. Yochanan and R. Chanina is cited, and R. Yochanan is identified as the one who says everything written is indispensable, since he gave no answer to Reish Lakish's challenge. The Gemara asks what the difference between them is; the amud ends on the word 'amar' (said) with the question still open; the discussion continues on the next amud.",
+    summary: "In a baraita, R. Akiva reads 'and the cloud covered it' as the mountain, and says that 'He called to Moses' was said while Moses and all Israel stood, the verse coming only to give honor to Moses. R. Natan says the verse comes only to purge the food and drink in Moses's innards, to make him like the ministering angels. R. Matya ben Charash says it comes only to put awe on him, so that the Torah would be given with awe, dread and trembling, citing 'Serve the Lord with fear and rejoice with trembling'; Rav Adda bar Mattana, in the name of Rav, explains 'rejoice with trembling': in the place of joy, there shall be trembling. The Gemara then ties the dispute of R. Yosi HaGalili and R. Akiva to a baraita's dispute over whether the Torah was given on the sixth or the seventh of the month (R. Yosi HaGalili follows the first tanna, R. Akiva follows R. Yosi). R. Akiva's dating fits the tablets being broken on 17 Tammuz after forty days; for R. Yosi HaGalili, six days of separation plus forty would reach 23 Tammuz, and he answers that the forty include the six. The baraita's 'Moses and all Israel were standing' is said to support R. Elazar. An objection follows from 'a voice to him, a voice unto him' (Moses heard, all Israel did not), answered either as Sinai versus the Tent of Meeting or as the calling versus the speaking. A contradiction between Moses being unable to enter the Tent because of the cloud and Moses coming into the cloud teaches that the Holy One took hold of Moses and brought him in; the school of R. Yishmael reads 'into the midst' as a path, as in the sea. From 'He called... and spoke' the Torah teaches that a person should not say something to another unless he calls him first, supporting R. Chanina, and from 'lemor' R. Musya, grandson of R. Masya, in the name of R. Musya the Great (the printed text sets most of this name in parentheses) derives that one who is told something may not repeat it until told 'go, say it.' The amud ends on the inauguration: by inference both hold that everything written in the inauguration is indispensable; a dispute of R. Yochanan and R. Chanina is cited, and R. Yochanan is identified as the one who says everything written is indispensable, since he gave no answer to Reish Lakish's challenge. The Gemara asks what the difference between them is; the amud ends on the word 'amar' (said) with the question still open; the discussion continues on the next amud.",
     sugyot: [
       {
         id: "yoma-004b-s01",
@@ -8327,8 +8327,8 @@ const DAF_CONTENT = {
         display: {
           title: "R. Akiva, R. Natan and R. Matya ben Charash on the cloud and the call to Moses",
           oneLine: "R. Akiva: the cloud covered the mountain, and 'He called to Moses' was said while Moses and all Israel stood, only to give Moses honor. R. Natan: the verse comes only to purge the food and drink in Moses's innards, to make him like the ministering angels. R. Matya ben Charash: it comes only to put awe on him, so the Torah would be given with awe, dread and trembling. Rav Adda bar Mattana, in the name of Rav: in the place of joy, there shall be trembling.",
-          shortSummary: "Continuing a baraita, three tannaim explain the verses of the cloud and the call to Moses. R. Akiva reads 'and the cloud covered it' as the mountain, and says Moses was called while Moses and all Israel stood, the verse coming only to give honor to Moses. R. Natan says the verse comes only to purge the food and drink in Moses's innards and make him like the ministering angels. R. Matya ben Charash says it comes only to put awe on Moses so that the Torah would be given with awe, dread and trembling, citing 'Serve the Lord with fear and rejoice with trembling.' Asked what 'rejoice with trembling' means, Rav Adda bar Mattana says in the name of Rav: in the place of joy, there shall be trembling.",
-          whats: "The amud opens in the middle of a baraita that began on the previous amud. R. Akiva reads 'and the cloud covered it' as the mountain, and 'and He called to Moses' as said while Moses and all Israel were standing: the verse came only to give honor to Moses. Rashi explains that the cloud covered the mountain and not Moses, since throughout those six days Moses went up and came down early each morning, and that the verse said 'He called to Moses' alone only to give him honor. R. Natan says the verse came only to purge the food and drink in Moses's innards, to make him like the ministering angels. R. Matya ben Charash says it came only to put awe on him, so that the Torah would be given with awe, dread and trembling, as it says 'Serve the Lord with fear and rejoice with trembling.' Rashi explains that both R. Natan and R. Matya hold like R. Yosi HaGalili that the separation was for Moses: for R. Natan, during those six days the food in his innards was purged so he would be like the ministering angels (Rashi adds that this is not a model for others entering the camp of the Shechina); for R. Matya, Moses was set apart from people so that awe would fall on him and, being alone, he would set his heart to enter the camp of the Shechina with awe. The Gemara then asks what 'rejoice with trembling' means, and Rav Adda bar Mattana says in the name of Rav: in the place of joy, there shall be trembling. Rashi identifies the place of joy as the giving of the Torah of the tablets, citing 'The precepts of the Lord are upright, rejoicing the heart.'",
+          shortSummary: "In a baraita, three tannaim explain the verses of the cloud and the call to Moses. R. Akiva reads 'and the cloud covered it' as the mountain, and says Moses was called while Moses and all Israel stood, the verse coming only to give honor to Moses. R. Natan says the verse comes only to purge the food and drink in Moses's innards and make him like the ministering angels. R. Matya ben Charash says it comes only to put awe on Moses so that the Torah would be given with awe, dread and trembling, citing 'Serve the Lord with fear and rejoice with trembling.' Asked what 'rejoice with trembling' means, Rav Adda bar Mattana says in the name of Rav: in the place of joy, there shall be trembling.",
+          whats: "In a baraita, R. Akiva reads 'and the cloud covered it' as the mountain, and 'and He called to Moses' as said while Moses and all Israel were standing: the verse came only to give honor to Moses. Rashi explains that the cloud covered the mountain and not Moses, since throughout those six days Moses went up and came down early each morning, and that the verse does not come to say that He called to Moses alone, but to give him honor. R. Natan says the verse came only to purge the food and drink in Moses's innards, to make him like the ministering angels. R. Matya ben Charash says it came only to put awe on him, so that the Torah would be given with awe, dread and trembling, as it says 'Serve the Lord with fear and rejoice with trembling.' Rashi explains that both R. Natan and R. Matya hold like R. Yosi HaGalili that the separation was for Moses: for R. Natan, during those six days the food in his innards was purged so he would be like the ministering angels (Rashi adds that this is not a model for others entering the camp of the Shechina); for R. Matya, Moses was set apart from people so that awe would fall on him and, being alone, he would set his heart to enter the camp of the Shechina with awe. The Gemara then asks what 'rejoice with trembling' means, and Rav Adda bar Mattana says in the name of Rav: in the place of joy, there shall be trembling. Rashi identifies the place of joy as the giving of the Torah of the tablets, citing 'The precepts of the Lord are upright, rejoicing the heart.'",
           hint: "What does each of R. Akiva, R. Natan and R. Matya ben Charash say the verse came to do?"
         },
         learning: {
@@ -8362,7 +8362,7 @@ const DAF_CONTENT = {
             id: "step-01",
             type: "interpretation",
             label: "R. Akiva: the cloud covered the mountain; the call was to give Moses honor",
-            speaker: "R. Akiva",
+            speaker: "R. Akiva (continued from 4a)",
             text: "'And the cloud covered it' means the mountain. 'And He called to Moses': Moses and all Israel were standing, and the verse came only to give honor to Moses. Rashi explains that the cloud was not on Moses, since throughout those six days he went up and came down early each morning.",
             sourceRefs: [
               {
@@ -8445,7 +8445,7 @@ const DAF_CONTENT = {
           "yoma-004a-s02"
         ],
         prerequisiteKnowledge: [
-          "Background only (previous amud): the baraita begins on 4a, where R. Yosi HaGalili places 'the glory of the Lord abode on Mount Sinai' after the Ten Commandments and R. Akiva begins it from Rosh Chodesh."
+          "Background only (previous amud): the baraita begins on 4a, where R. Yosi HaGalili places 'the glory of the Lord abode on Mount Sinai' after the Ten Commandments and R. Akiva begins it from Rosh Chodesh. The words that open this amud are the rest of R. Akiva's statement."
         ],
         misconceptions: [
           {
@@ -8776,7 +8776,7 @@ const DAF_CONTENT = {
           coreMove: "The Gemara offers two alternative answers to the objection: either all Israel standing was at Sinai and the voice to Moses alone was at the Tent of Meeting, or all Israel standing was at the calling and the voice to Moses alone was at the speaking. The cloud contradiction is resolved by the Holy One taking hold of Moses and bringing him in, and the school of R. Yishmael reads 'into the midst' as a path.",
           resolution: "The support for R. Elazar stands with two alternative answers to the objection: all Israel stood at Sinai and the voice to Moses alone was at the Tent of Meeting, or all Israel stood at the calling and the voice to Moses alone was at the speaking. Moses came into the cloud because the Holy One took hold of him and brought him in; the school of R. Yishmael taught that there was a path, as in the sea. The sugya then derives calling before speaking, and from 'lemor' that repeating what one was told requires permission.",
           takeaway: {
-            type: "legal_principle",
+            type: "conceptual",
             text: "From 'He called to Moses and spoke' the Torah teaches etiquette: a person should not say something to another unless he calls him, as R. Chanina also said. From 'lemor', R. Musya, grandson of R. Masya, in the name of R. Musya the Great (the printed text sets most of this name in parentheses) derives that one who is told something is under 'do not say' until the speaker tells him 'go, say it.'"
           },
           reasoningPattern: {
@@ -9123,9 +9123,9 @@ const DAF_CONTENT = {
               },
               {
                 sourceType: "gemara",
-                lineId: "yoma-004b-l46",
-                vilnaLine: 46,
-                note: "'It is concluded', just before the question"
+                lineId: "yoma-004b-l44",
+                vilnaLine: 45,
+                note: "Reish Lakish's words to R. Yochanan, which he left unanswered"
               }
             ]
           },
@@ -44372,7 +44372,7 @@ const DAF_CONTENT = {
   "19a": {
     canonicalRef: "Yoma 19a",
     daf: "19a",
-    summary: "A tanna explains the Mishnah's House of Avtinas: they brought the High Priest there to teach him the taking of handfuls. Rav Pappa says the High Priest had two chambers, the Parhedrin chamber and the Chamber of the House of Avtinas, one in the north and one in the south. The northern one is shown from the mishna of the six chambers of the courtyard, where Abba Shaul places the High Priest's chamber behind the Chamber of the Exile and the Chamber of Hewn Stone. The southern one is shown from the mishna of the seven gates, which puts the Water Gate in the south, and a baraita: of the High Priest's five immersions on that day, all were on the roof of the Parva chamber except one, which was on top of the Water Gate beside his chamber. The Gemara does not know which chamber stood where. It says it stands to reason that Parhedrin was in the south, to spare him walking, then answers: why not burden him? We burden him even more, so that a Sadducee will withdraw, or so that he not become haughty; otherwise both chambers would be side by side, or one would suffice. The page ends as the Gemara asks whether the Mishnah refutes Rav Huna son of Rav Yehoshua, who said the priests are agents of the Merciful One; the reasoning for his statement breaks off at the foot of the amud.",
+    summary: "A tanna explains the Mishnah's House of Avtinas: they brought the High Priest there to teach him the taking of handfuls. Rav Pappa says the High Priest had two chambers, the Parhedrin chamber and the Chamber of the House of Avtinas, one in the north and one in the south. The northern one is shown from the mishna of the six chambers of the courtyard, where Abba Shaul places the High Priest's chamber behind two of the northern chambers (Rashi: the Chamber of the Exile and the Chamber of Hewn Stone). The southern one is shown from the mishna of the seven gates, which puts the Water Gate in the south, and a baraita: of the High Priest's five immersions on that day, all were on the roof of the Parva chamber except one, which was on top of the Water Gate beside his chamber. The Gemara does not know which chamber stood where. It says it stands to reason that Parhedrin was in the south, to spare him walking, then answers: why not burden him? We burden him even more, so that a Sadducee will withdraw, or so that he not become haughty; otherwise both chambers would be side by side, or one would suffice. The page ends as the Gemara asks whether the Mishnah refutes Rav Huna son of Rav Yehoshua, who said the priests are agents of the Merciful One; the reasoning for his statement breaks off at the foot of the amud.",
     sugyot: [
       {
         id: "yoma-19a-s01",
@@ -44387,21 +44387,21 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Rav Pappa: the High Priest's two chambers, one in the north and one in the south",
-          whats: "A tanna explains that the High Priest was brought to the House of Avtinas to learn the taking of handfuls. Rav Pappa says he had two chambers, the Parhedrin chamber and the Chamber of the House of Avtinas, one in the north and one in the south. The mishna of the six chambers of the courtyard shows the northern one: Abba Shaul says the High Priest's chamber was behind the Chamber of the Exile and the Chamber of Hewn Stone. The mishna of the seven gates and a baraita on his five immersions show the southern one: one immersion was on top of the Water Gate, a southern gate, beside his chamber.",
+          whats: "A tanna explains that the High Priest was brought to the House of Avtinas to learn the taking of handfuls. Rav Pappa says he had two chambers, the Parhedrin chamber and the Chamber of the House of Avtinas, one in the north and one in the south. The mishna of the six chambers of the courtyard shows the northern one: Abba Shaul says the High Priest's chamber was behind two of the northern chambers (Rashi: the Chamber of the Exile and the Chamber of Hewn Stone). The mishna of the seven gates and a baraita on his five immersions show the southern one: one immersion was on top of the Water Gate, a southern gate, beside his chamber.",
           hint: "How does the Gemara show from two mishnayot and a baraita that the High Priest had one chamber in the north and one in the south?"
         },
         learning: {
           learnerQuestion: "Where does the Gemara find that the High Priest had a chamber in the north and another in the south?",
           coreTension: "Rav Pappa says the High Priest's two chambers stood one in the north and one in the south, and the Gemara has to show a source for each side.",
-          coreMove: "For the north the Gemara cites the mishna of the six chambers, where Abba Shaul says the High Priest's chamber was behind the Chamber of the Exile and the Chamber of Hewn Stone, two of the northern chambers. For the south it cites the mishna of the seven gates, which lists the Water Gate among the southern gates, and a baraita that one of his five immersions was on top of the Water Gate and that it was beside his chamber.",
+          coreMove: "For the north the Gemara cites the mishna of the six chambers, where Abba Shaul says the High Priest's chamber was behind two of the northern chambers (Rashi: the Chamber of the Exile and the Chamber of Hewn Stone). For the south it cites the mishna of the seven gates, which lists the Water Gate among the southern gates, and a baraita that one of his five immersions was on top of the Water Gate and that it was beside his chamber.",
           resolution: "Both halves of Rav Pappa's statement are shown: a chamber in the north from Abba Shaul, and a chamber in the south from the baraita read with the gates mishna (Rashi: so he has a chamber in the south). Which of the two chambers stood on which side is not decided in this topic.",
           takeaway: {
             type: "derivation_principle",
-            text: "Rav Pappa's statement that the High Priest had one chamber in the north and one in the south rests on two sources: Abba Shaul's words in the mishna of the chambers, and the baraita that places one immersion on the Water Gate beside his chamber."
+            text: "Rav Pappa's statement that the High Priest had one chamber in the north and one in the south rests, for the north, on Abba Shaul's words in the mishna of the chambers, and for the south, on the mishna of the gates together with the baraita that places one immersion on the Water Gate, beside his chamber."
           },
           ahaMoment: "The southern chamber is never named outright: it comes from putting the gates mishna, which lists the Water Gate in the south, together with the baraita's remark that the immersion on top of the Water Gate was beside his chamber, as Rashi draws out.",
           learningBlocker: "The long lists of chambers and gates can look like the point of the topic, but the Gemara cites them for two details: Abba Shaul's placement of the High Priest's chamber in the north, and the Water Gate in the south.",
-          memoryAnchor: "North: behind the Exile and Hewn Stone chambers (Abba Shaul). South: beside the Water Gate, where one of the five immersions took place."
+          memoryAnchor: "North: behind the Exile and Hewn Stone chambers (Abba Shaul, as Rashi explains). South: beside the Water Gate, where one of the five immersions took place."
         },
         lines: [
           { id: "yoma-019a-l01", kind: "gemara", he: "גְּמָ׳ תָּנָא: לְלַמְּדוֹ חֲפִינָה. אָמַר רַב פָּפָּא: שְׁתֵּי\nלְשָׁכוֹת הָיוּ לוֹ לְכֹהֵן גָּדוֹל, אַחַת לִשְׁכַּת פַּרְהֶדְרִין\nוְאַחַת לִשְׁכַּת בֵּית אַבְטִינָס. אַחַת בַּצָּפוֹן וְאַחַת\nבַּדָּרוֹם. אַחַת בַּצָּפוֹן, דִּתְנַן: שֵׁשׁ לְשָׁכוֹת הָיוּ\nבָּעֲזָרָה, שָׁלֹשׁ בַּצָּפוֹן וְשָׁלֹשׁ בַּדָּרוֹם,",
@@ -44431,7 +44431,7 @@ const DAF_CONTENT = {
             id: "step-01",
             type: "statement",
             label: "A tanna and Rav Pappa: two chambers, one north and one south",
-            speaker: "Rav Pappa",
+            speaker: "A tanna, then Rav Pappa",
             text: "A tanna teaches that the High Priest was brought to the House of Avtinas to teach him the taking of handfuls. Rav Pappa says: the High Priest had two chambers, the Parhedrin chamber and the Chamber of the House of Avtinas, one in the north and one in the south. (Rashi: he slept in the Parhedrin chamber and learned the taking of handfuls in the Avtinas chamber.)",
             sourceRefs: [
               {
@@ -44602,7 +44602,7 @@ const DAF_CONTENT = {
         quizSeeds: [
           {
             question: "Which source does the Gemara use to show that the High Priest had a chamber in the north?",
-            answer: "The mishna of the six chambers of the courtyard: Abba Shaul says the High Priest's chamber was behind the two northern chambers, the Chamber of the Exile and the Chamber of Hewn Stone, and the roof of all three was level."
+            answer: "The mishna of the six chambers of the courtyard: Abba Shaul says the High Priest's chamber was behind two of the northern chambers (Rashi: the Chamber of the Exile and the Chamber of Hewn Stone), and the roof of all three was level."
           },
           {
             question: "Of the High Priest's five immersions on that day, which one was not on the roof of the Parva chamber, and what does it show?",
@@ -44842,7 +44842,7 @@ const DAF_CONTENT = {
         },
         learning: {
           learnerQuestion: "Do the Mishnah's words 'you are our agent' refute Rav Huna son of Rav Yehoshua, who said the priests are agents of the Merciful One?",
-          coreTension: "In the Mishnah the elders call the High Priest their agent (Rashi: 'you are our agent'), while Rav Huna son of Rav Yehoshua says the priests are agents of the Merciful One.",
+          coreTension: "The Mishnah's words to the High Priest, as Rashi explains them, include 'you are our agent', while Rav Huna son of Rav Yehoshua says the priests are agents of the Merciful One.",
           coreMove: "The Gemara suggests the Mishnah is a refutation of Rav Huna son of Rav Yehoshua, quotes his statement, and begins his reasoning: 'for if you say they are our agents'. Rashi adds the practical difference: if a person is forbidden by vow to benefit from a priest, the priest may still offer his sacrifices.",
           takeaway: {
             type: "open_question",

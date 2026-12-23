@@ -1,19 +1,20 @@
 {
   "schemaVersion": "1.0",
   "type": "measured-batch",
-  "module": "kiddushin",
+  "module": "yoma",
   "pages": [
     {
       "schemaVersion": "1.0",
-      "type": "semantic-daf-certify",
-      "module": "kiddushin",
-      "daf": "42a",
+      "type": "semantic-daf-repair",
+      "module": "yoma",
+      "daf": "4b",
       "sugyaIds": [
-        "kiddushin-042a-s01",
-        "kiddushin-042a-s02",
-        "kiddushin-042a-s03"
+        "yoma-004b-s01",
+        "yoma-004b-s02",
+        "yoma-004b-s03",
+        "yoma-004b-s04"
       ],
-      "firstReviewId": "mc1-42a-c7",
+      "firstReviewId": "mc1-4b-c5",
       "policy": {
         "sourceFirst": true,
         "independentSecondPassRequired": true,
@@ -25,33 +26,14 @@
     {
       "schemaVersion": "1.0",
       "type": "semantic-daf-repair",
-      "module": "kiddushin",
-      "daf": "42b",
+      "module": "yoma",
+      "daf": "19a",
       "sugyaIds": [
-        "kiddushin-042b-s01",
-        "kiddushin-042b-s02",
-        "kiddushin-042b-s03"
+        "yoma-19a-s01",
+        "yoma-19a-s02",
+        "yoma-19a-s03"
       ],
-      "firstReviewId": "mc1-42b-c5",
-      "policy": {
-        "sourceFirst": true,
-        "independentSecondPassRequired": true,
-        "rawSourceImmutable": true,
-        "rashiTranslationsImmutable": true,
-        "certificationRegistryRequired": true
-      }
-    },
-    {
-      "schemaVersion": "1.0",
-      "type": "semantic-daf-certify",
-      "module": "kiddushin",
-      "daf": "44b",
-      "sugyaIds": [
-        "kiddushin-044b-s01",
-        "kiddushin-044b-s02",
-        "kiddushin-044b-s03"
-      ],
-      "firstReviewId": "mc1-44b-c3",
+      "firstReviewId": "mc1-19a-c8",
       "policy": {
         "sourceFirst": true,
         "independentSecondPassRequired": true,

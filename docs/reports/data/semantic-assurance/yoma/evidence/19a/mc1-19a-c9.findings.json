@@ -1,0 +1,226 @@
+{
+ "reviewId": "mc1-19a-c9",
+ "daf": "19a",
+ "pageReading": "Lines 1-4: a tanna says (on the Mishnah's House of Avtinas) it was to teach him the taking of handfuls; Rav Pappa: the High Priest had two chambers, Parhedrin and Avtinas, one north, one south. Lines 4-19: the north is shown from the mishna of six courtyard chambers (southern Salt, Parva, Rinsers; northern Wood, Exile, Hewn Stone; Abba Shaul: the High Priest's chamber behind two of them). Lines 19-27: the south is shown from the mishna of seven gates (southern Kindling, Offering, Water; eastern Nicanor; northern Spark, Offering, Hearth) and a baraita: five immersions, ten sanctifications, all on the Parva roof except one on the Water Gate beside his chamber. Lines 28-38: it is not known which chamber was where; it stands to reason Parhedrin was south to spare walking; rejected: he is burdened on purpose (a Sadducee will withdraw, or he will not grow haughty), else both would be together or one would do. Lines 38-41: is the Mishnah a refutation of Rav Huna son of Rav Yehoshua, who said priests are agents of the Merciful One, for if they are our agents... (cut off; catchword).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].display.hint",
+    "sugyot[2].learning.learnerQuestion",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].argumentFlow[0].label",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].visualizableElements[0].item",
+    "sugyot[2].quizSeeds[0].answer",
+    "sugyot[2].glossary[0].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8 name",
+   "quote": "Rav Yehoshua son of Rav Huna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "דאמר רב הונא בריה דרב"
+   },
+   "problem": "The sage is Rav Huna son of Rav Yehoshua; the topic reverses the two names throughout, and even says the page names him so twice. It also contradicts the summary and the page glossary.",
+   "fix": "Rav Huna son of Rav Yehoshua (and in the misconception: the page names him Rav Huna son of Rav Yehoshua)."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line on an unresolved, cut-off discussion",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "לימא תהוי תיובתא דרב הונא"
+   },
+   "problem": "The amud only raises a possible refutation and breaks off; no ruling is stated, and the takeaway itself says the question stays open.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].prerequisiteKnowledge[1]"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "a person permitted by vow to benefit from another",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57
+    ],
+    "quote": "מודר הנאה ממנו"
+   },
+   "problem": "A mudar hanaah is one forbidden by vow to benefit from another, not permitted.",
+   "fix": "A vow forbidding benefit (mudar hanaah): a person forbidden by vow to benefit from another."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "לשכות היו לו"
+   },
+   "problem": "The High Priest had two chambers, not three.",
+   "fix": "two separate chambers; two chambers side by side; The High Priest's two chambers."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "What three reasons does the Gemara give",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "דאי צדוקי הוא ליפרוש אי נמי"
+   },
+   "problem": "The Gemara gives two reasons for burdening him (a Sadducee will withdraw; he should not become haughty), as the answer itself shows.",
+   "fix": "What two reasons does the Gemara give for burdening the High Priest even more?"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong speaker or layer",
+   "quote": "A tanna, then Rav Pappa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "דתנן שבעה שערים היו"
+   },
+   "problem": "The list of northern gates is the Gemara quoting the mishna of the seven gates; neither a tanna's opening remark nor Rav Pappa says it.",
+   "fix": "Gemara, citing a mishna"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "ולא ידענא אי לשכת פרהדרין"
+   },
+   "problem": "Nothing on the amud states or derives any rule about treating doubts stringently.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The baraita on the previous amud",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "תנא ללמדו חפינה"
+   },
+   "problem": "The statement that the elders of the priesthood brought him up to the House of Avtinas is the Mishnah on 18b (previous-amud context, line 24, under מתני'), not a baraita; line 1 here glosses that Mishnah.",
+   "fix": "The Mishnah on the previous amud: the elders of the priesthood brought the High Priest up to the House of Avtinas"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en",
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English of two lines exchanged)",
+   "quote": "named after a cistern that the returnees from exile dug there",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "על שם בור שכרו"
+   },
+   "problem": "The helper English of Rashi lines 2 and 7 is exchanged: line 2 speaks of the Parhedrin and Avtinas chambers, line 7 of the cistern dug by the returning exiles.",
+   "fix": "Swap the two English lines."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed meaning (pure/impure)",
+   "quote": "becomes pure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "טמאתו: ונייח"
+   },
+   "problem": "Rashi says that according to Rabbi Akiva sprinkling water falling on a pure person makes him impure.",
+   "fix": "makes him impure. 'And rests' - he goes and lies down in the chamber"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 110,
+  "rashiLinesChecked": 58,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Rashi's cross-references (Shekalim 9b, 32a, 30b, 28a, 14a, Nedarim 35b) were not looked up: only this page's text is available."
+ ]
+}

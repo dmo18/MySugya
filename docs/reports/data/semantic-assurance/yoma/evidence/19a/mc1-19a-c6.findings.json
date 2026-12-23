@@ -1,0 +1,236 @@
+{
+ "reviewId": "mc1-19a-c6",
+ "daf": "19a",
+ "pageReading": "Lines 1-4: a tanna says (they took him to the House of Avtinas) to teach him the taking of handfuls; Rav Pappa: the High Priest had two chambers, Parhedrin and Beit Avtinas, one north and one south. Lines 4-19: the north is sourced from the mishna of six courtyard chambers (south: Salt, Parva with his Yom Kippur immersion room on the roof, Rinsers with a winding stair; north: Wood, Exile, Hewn Stone; Abba Shaul: the High Priest's chamber behind two of them, roofs level; well of the exile; Sanhedrin judging priests, black or white). Lines 19-27: the south from the mishna of seven gates (Kindling, Offering, Water in the south; Nicanor east with two chambers; Spark, Offering, Beit HaMoked north) and a baraita: five immersions and ten sanctifications, all on the Parva roof except one, non-sacred, on the Water Gate beside his chamber. Lines 28-38: it is not known which chamber was where; it stands to reason Parhedrin was south, since otherwise he walks back north to rest; answer: we burden him even more, so that a Sadducee withdraws or he not grow haughty, else the chambers would be adjacent or one would do. Lines 38-40: on the mishna's 'my master High Priest', is this a refutation of Rav Huna son of Rav Yehoshua (priests are agents of the Merciful One)? 'If you say they are our agents' breaks off. Line 41 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning; P7",
+   "quote": "I do know why they were called by these names",
+   "problem": "Rashi says he does not know why; the English drops the negation.",
+   "fix": "I do not know why they were called by these names. 'The Gate",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "לא ידעתי למה"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en",
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7 (the two lines' English is exchanged)",
+   "quote": "a chamber for him in the south. 'And it stands to reason the chamber of Parhedrin' -",
+   "problem": "The English of Rashi lines 21 and 27 is swapped: line 21 says 'we learned in chapter three (30b): a person may not enter', and line 27 says 'a chamber for him in the south'.",
+   "fix": "rashi[21]: we learned in the third chapter (30b): a person may not enter. rashi[27]: a chamber for him in the south. 'And it stands to reason the chamber of Parhedrin' -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "אין אדם נכנס"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling; P7",
+   "quote": "it is forbidden for that other person to offer his sacrifices",
+   "problem": "Rashi says that where a person is under a vow not to benefit from the priest, the priest is permitted to offer his sacrifices; the English says forbidden, and it contradicts topic 3.",
+   "fix": "it is permitted for that other person (the priest) to offer his sacrifices",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57
+    ],
+    "quote": "מותר לו שיקריב עליו"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line filled in with no stated ruling",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The page states no halachic ruling here; it is a description of Temple chambers, and the write-up presents a derivation as halacha.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "לשכות היו לו לכ\"ג אחת לשכת פרהדרין"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Pappa",
+   "problem": "The step cites the mishna of the seven gates as proof for the south; Rav Pappa's words end at 'one in the north and one in the south' and the citation is the Gemara's.",
+   "fix": "Gemara, citing a mishna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "אחת בדרום דתנן שבעה שערים"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "problem": "The High Priest had two chambers, not three (and prerequisiteKnowledge names only two).",
+   "fix": "two separate chambers / both chambers side by side, or one / The High Priest's two chambers",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "שתי לשכות היו לו"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "What three reasons does the Gemara give",
+   "problem": "The Gemara gives two reasons (a Sadducee will withdraw; or so he not become haughty), as the answer itself shows.",
+   "fix": "What two reasons does the Gemara give for burdening the High Priest?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "דאי צדוקי הוא ליפרוש אי נמי"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that the Mishnah teaches 'you are our agent'",
+   "problem": "The Gemara only quotes 'and they said to him: my master, High Priest, etc.'; it is Rashi who says the Mishnah teaches 'you are our agent'. The next sentence ('Rashi, not the Gemara, also gives') shows the clash.",
+   "fix": "Rashi says the point is the Mishnah's words 'you are our agent'.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38
+    ],
+    "quote": "ואמרו לו אישי כהן גדול וכו'"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "problem": "Nothing on the page or in Rashi says anything about later practice, and the takeaway calls the question open in the same sentence.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "לימא תהוי תיובתא דרב הונא"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].prerequisiteKnowledge[1]"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (forbidden / permitted)",
+   "quote": "a person permitted by vow to benefit from another",
+   "problem": "Mudar hanaah is a person forbidden by vow to benefit from another, as Rashi's case and the quiz answer say.",
+   "fix": "a person forbidden by vow to benefit from another",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57
+    ],
+    "quote": "מודר הנאה ממנו"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker"
+   ],
+   "severity": "S3",
+   "rule": "speaker label: first sentence of the step is the tanna's, not Rav Pappa's",
+   "quote": "Rav Pappa",
+   "problem": "The step opens with the tanna's teaching (to teach him the handfuls), which is not Rav Pappa's.",
+   "fix": "A tanna; Rav Pappa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "תנא ללמדו חפינה"
+   },
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 110,
+  "rashiLinesChecked": 58,
+  "segmentsChecked": 13
+ },
+ "notChecked": [
+  "The Mishnah Middot wording and Rashi's cross references (9b, 14a, 28a, 30b, 32a, 35b) were not looked up; only the page and the given context were used.",
+  "The catchword Gemara row (line 41) is not among the packet segments; its on-screen placement was not checked.",
+  "conceptRefs values were not judged."
+ ]
+}
