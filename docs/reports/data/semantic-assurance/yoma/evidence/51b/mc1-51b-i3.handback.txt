@@ -1,0 +1,12 @@
+Adjudicator id: mc1-51b-i3 (model claude-sonnet-5-6).
+
+I ruled on all 50 findings from the four reviews (mc1-51b-c3, c4, c5, c6) and wrote them to `/tmp/adj51/rulings.json`, with `ledgerRulings: {}`.
+
+Rulings by verdict:
+- REJECTED: 49
+- CONFIRMED: 1
+- SPILLOVER: 0
+
+The one confirmed finding is mc1-51b-c3 F11, at S3 with `"ownerLayer": true`. Sefaria's English on `yoma-051b-l31` adds "as the space was too narrow". The Hebrew says only that the table blocks him, and Rashi says the northern table abutted the wall, so there was no space at all. It is a loose added gloss and does not change the point that he could not pass there.
+
+The 49 rejections are findings that describe only planted changes: the clean text at those paths does not have the error described.

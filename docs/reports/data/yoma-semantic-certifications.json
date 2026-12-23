@@ -586545,12 +586545,12 @@
    "sugyaId": "yoma-051a-s02"
   },
   "yoma-051b-s01": {
-   "certifiedAtCommit": "8ef91458d8fd905fdeeef50ce759d7f51b06f744",
+   "certifiedAtCommit": "40b6cf0d8baea784c9af239c6058ab82e7aba53a",
    "daf": "51b",
    "finalAudit": {
     "auditedSemanticFingerprint": "946d4e3cc4a7d3a656f7db799d79de561f0d9c64f9f5622b4a912f343ec4ca7f",
     "auditedSourceFingerprint": "7edd8335a9c4ffa3d23532167eee07bd40a2480478f1ab81624e9a105caf47c0",
-    "auditorContextId": "a7a3f614dfcab50ba",
+    "auditorContextId": "a9cb387ec50252ed3",
     "boundaryLeakageSweep": [
      {
       "importsNextDafConclusion": false,
@@ -586674,7 +586674,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "'proposal' fits because lines 1 and 2 put forward deriving an answer from 'which is his' (ותיפוק לי).",
+      "note": "Lines 1 and 2 put forward a possible proof from asher lo, which the Gemara then tests, so proposal fits.",
       "path": "argumentFlow[yoma-051b-l01].type"
      },
      {
@@ -586689,7 +586689,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "'derivation' fits because the baraita on lines 2 to 6 learns from the verse which property the bull may come from.",
+      "note": "The baraita on lines 2 to 6 draws exclusions of community and priests' property from the verse's words.",
       "path": "argumentFlow[yoma-051b-l02].type"
      },
      {
@@ -586704,7 +586704,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "'derivation' fits because lines 6 to 8 learn indispensability from the repeated phrase.",
+      "note": "Lines 6 to 8 learn from the repeated phrase that the requirement is indispensable.",
       "path": "argumentFlow[yoma-051b-l06].type"
      },
      {
@@ -586719,7 +586719,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "'challenge' fits because וליטעמיך on line 8 attacks the reasoning of the proposed proof.",
+      "note": "Lines 8 and 9 object to the suggestion by asking how the bull could otherwise atone for the priests.",
       "path": "argumentFlow[yoma-051b-l08].type"
      },
      {
@@ -586734,7 +586734,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "'explanation' fits because אלא שאני בי גזא on lines 9 and 10 explains how the bull can atone for them.",
+      "note": "Lines 9 and 10 explain how the priests are atoned through it, by Aaron's treasury being made ownerless to them.",
       "path": "argumentFlow[yoma-051b-l09].type"
      },
      {
@@ -586749,12 +586749,12 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "'rejection' fits because הכא נמי on lines 11 and 12 applies the same answer here and so removes the proof.",
+      "note": "Lines 11 and 12 apply that answer to substitution and so defeat the proposed proof.",
       "path": "argumentFlow[yoma-051b-l11].type"
      },
      {
       "importsNextDafConclusion": false,
-      "note": "'advanced' fits a proof that rests on a two-step baraita and is then turned back by an argument about acquisition.",
+      "note": "The topic needs Rashi's account of the earlier dilemma and a two-step turning back of a proof, so advanced is reasonable.",
       "path": "difficulty"
      },
      {
@@ -586844,7 +586844,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "'conceptual' fits because lines 8 to 12 turn on the idea of Aaron's treasury being made ownerless, not on a practical ruling.",
+      "note": "The point is how ownership of the bull relates to the priests' atonement, an idea and not a practical ruling.",
       "path": "learning.takeaway.type"
      },
      {
@@ -586899,7 +586899,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "'comparison' fits because the baraita weighs the High Priest's, the community's and the priests' property against each other.",
+      "note": "It sets three possible owners side by side, which is a comparison.",
       "path": "visualizableElements[0].type"
      },
      {
@@ -586909,14 +586909,14 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "'concept' fits because Aaron's treasury being made ownerless is a single abstract idea.",
+      "note": "Aaron's treasury being ownerless to the priests is a legal idea, so concept fits.",
       "path": "visualizableElements[1].type"
      }
     ],
     "continuity": {
      "continuesFromPreviousAmud": true,
-     "endVilnaLine": 7,
-     "justification": "The amud opens with a suggestion (ותיפוק לי) on the question left from 51a, and Rashi ties it to R. Elazar's dilemma above; 51a lines 3 to 7 carry the substitution background.",
+     "endVilnaLine": 22,
+     "justification": "The topic opens at line 1 in the middle of a discussion: the catchword at the foot of 51a is the first word of line 1, and the background item rests on 51a lines 3 to 7.",
      "previousAmud": "51a",
      "startVilnaLine": 3
     },
@@ -586945,23 +586945,28 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: אשר לו אמר רחמנא משלו הוא מביא | משלו הוא מביא ולא משל ציבור | מתכפרים בו ת\"ל אשר לו | אשר לו כתב ביה תלתא זימני למעוטי ציבור | תלתא אשר לו כתיבי ביה בתרי קראי",
+      "note": "Verified Hebrew: דאשר לו אמר רחמנא | אשר לו משלו הוא מביא | ולא משל ציבור | אבל יביא משל אחיו הכהנים | אשר לו כתב ביה תלתא זימני | תלתא אשר לו כתיבי ביה בתרי",
       "path": "dafLevel.glossary[0].en",
       "supportingLines": [
        {
         "daf": "51b",
-        "endVilnaLine": 2,
+        "endVilnaLine": 1,
         "startVilnaLine": 1
        },
        {
         "daf": "51b",
-        "endVilnaLine": 3,
+        "endVilnaLine": 2,
         "startVilnaLine": 2
        },
        {
         "daf": "51b",
-        "endVilnaLine": 6,
-        "startVilnaLine": 5
+        "endVilnaLine": 3,
+        "startVilnaLine": 3
+       },
+       {
+        "daf": "51b",
+        "endVilnaLine": 5,
+        "startVilnaLine": 4
        },
        {
         "daf": "51b",
@@ -586979,7 +586984,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: אשר לו",
+      "note": "Verified Hebrew: דאשר לו אמר רחמנא",
       "path": "dafLevel.glossary[0].he",
       "supportingLines": [
        {
@@ -587007,13 +587012,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: אלא שאני בי גזא דאהרן דאפקריה רחמנא גבי אחיו הכהנים | אפקוריה אפקריה. לגבי הך כפרה",
+      "note": "Verified Hebrew: שאני בי גזא דאהרן | דאפקריה רחמנא גבי אחיו הכהנים | לגבי הך כפרה",
       "path": "dafLevel.glossary[1].en",
       "supportingLines": [
        {
         "daf": "51b",
         "endVilnaLine": 10,
         "startVilnaLine": 9
+       },
+       {
+        "daf": "51b",
+        "endVilnaLine": 10,
+        "startVilnaLine": 10
        },
        {
         "daf": "51b",
@@ -587045,8 +587055,8 @@
       "supportingLines": [
        {
         "daf": "51b",
-        "endVilnaLine": 10,
-        "startVilnaLine": 9
+        "endVilnaLine": 11,
+        "startVilnaLine": 11
        }
       ],
       "verdict": "SUPPORTED"
@@ -587054,7 +587064,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: הכא [גבי תמורה] נמי | הכא [גבי תמורה] נמי שאני בי גזא דאהרן דאפקריה רחמנא גבי אחיו הכהנים",
+      "note": "Verified Hebrew: הכא [גבי תמורה] נמי | נמי שאני בי גזא דאהרן",
       "path": "dafLevel.glossary[2].en",
       "supportingLines": [
        {
@@ -587064,7 +587074,7 @@
        },
        {
         "daf": "51b",
-        "endVilnaLine": 12,
+        "endVilnaLine": 11,
         "startVilnaLine": 11
        }
       ],
@@ -587101,18 +587111,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: המבדילות בין הקדש ובין קדש הקדשים | היה מהלך בהיכל עד שמגיע לבין שתי הפרוכת | וביניהן אמה | ר' יוסי אומר לא היתה שם אלא פרוכת אחת בלבד",
+      "note": "Verified Hebrew: המבדילות בין הקדש ובין | וביניהן אמה | היתה שם אלא פרוכת אחת בלבד",
       "path": "dafLevel.glossary[3].en",
       "supportingLines": [
        {
         "daf": "51b",
-        "endVilnaLine": 15,
-        "startVilnaLine": 14
-       },
-       {
-        "daf": "51b",
         "endVilnaLine": 14,
-        "startVilnaLine": 13
+        "startVilnaLine": 14
        },
        {
         "daf": "51b",
@@ -587122,7 +587127,7 @@
        {
         "daf": "51b",
         "endVilnaLine": 16,
-        "startVilnaLine": 15
+        "startVilnaLine": 16
        }
       ],
       "verdict": "SUPPORTED"
@@ -587130,22 +587135,8 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: והבדילה הפרוכת",
+      "note": "Verified Hebrew: פרוכת אחת",
       "path": "dafLevel.glossary[3].he",
-      "supportingLines": [
-       {
-        "daf": "51b",
-        "endVilnaLine": 17,
-        "startVilnaLine": 17
-       }
-      ],
-      "verdict": "SUPPORTED"
-     },
-     {
-      "boundarySafe": true,
-      "crossReference": false,
-      "note": "Verified Hebrew: אלא פרוכת אחת",
-      "path": "dafLevel.glossary[3].translit",
       "supportingLines": [
        {
         "daf": "51b",
@@ -587158,7 +587149,21 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ובמקדש ראשון הוא דהואי | אבל במקדש שני כיון דלא הואי אמה טרקסין | כך נקראת כותל מחיצה שהפסיק במקדש ראשון",
+      "note": "Verified Hebrew: והבדילה הפרוכת",
+      "path": "dafLevel.glossary[3].translit",
+      "supportingLines": [
+       {
+        "daf": "51b",
+        "endVilnaLine": 17,
+        "startVilnaLine": 17
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: ובמקדש ראשון הוא דהואי | אבל במקדש שני כיון דלא הואי אמה | כך נקראת כותל מחיצה שהפסיק במקדש ראשון",
       "path": "dafLevel.glossary[4].en",
       "supportingLines": [
        {
@@ -587168,7 +587173,7 @@
        },
        {
         "daf": "51b",
-        "endVilnaLine": 21,
+        "endVilnaLine": 20,
         "startVilnaLine": 20
        },
        {
@@ -587201,8 +587206,8 @@
       "supportingLines": [
        {
         "daf": "51b",
-        "endVilnaLine": 21,
-        "startVilnaLine": 20
+        "endVilnaLine": 18,
+        "startVilnaLine": 18
        }
       ],
       "verdict": "SUPPORTED"
@@ -587210,12 +587215,17 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: מאן יש אומרים אמר רב חסדא רבי יוסי היא דאמר פיתחא בצפון קאי | ורבי יהודה אמר לך פיתחא בדרום קאי",
+      "note": "Verified Hebrew: רבי יוסי היא דאמר פיתחא בצפון קאי | אמר רב חסדא רבי יוסי היא | ורבי יהודה אמר לך פיתחא בדרום קאי",
       "path": "dafLevel.glossary[5].en",
       "supportingLines": [
        {
         "daf": "51b",
         "endVilnaLine": 28,
+        "startVilnaLine": 27
+       },
+       {
+        "daf": "51b",
+        "endVilnaLine": 27,
         "startVilnaLine": 26
        },
        {
@@ -587229,7 +587239,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: דאמר פיתחא",
+      "note": "Verified Hebrew: פיתחא בצפון",
       "path": "dafLevel.glossary[5].he",
       "supportingLines": [
        {
@@ -587257,7 +587267,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ומשום שכינה לאו אורח ארעא | ואיבעית אימא לעולם מזרח ומערב מונחין | לאו אורח ארעא",
+      "note": "Verified Hebrew: ומשום שכינה לאו אורח ארעא | ואיבעית אימא לעולם מזרח ומערב מונחין | למיעל",
       "path": "dafLevel.glossary[6].en",
       "supportingLines": [
        {
@@ -587272,8 +587282,8 @@
        },
        {
         "daf": "51b",
-        "endVilnaLine": 35,
-        "startVilnaLine": 35
+        "endVilnaLine": 36,
+        "startVilnaLine": 36
        }
       ],
       "verdict": "SUPPORTED"
@@ -587295,7 +587305,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: לאו אורח ארעא",
+      "note": "Verified Hebrew: אורח ארעא",
       "path": "dafLevel.glossary[6].translit",
       "supportingLines": [
        {
@@ -587309,12 +587319,12 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: אשר לו אמר רחמנא משלו הוא מביא | בעיא דרבי אלעזר דלעיל דפר יוה\"כ | דהכהנים בקופיא הוא דמתכפרי ביה | משלו הוא מביא ולא משל ציבור | מתכפרים בו ת\"ל אשר לו | שנה הכתוב עליו לעכב | וליטעמיך אחיו הכהנים אי לאו דקנו בגויה היכי מכפר להו | אלא שאני בי גזא דאהרן דאפקריה רחמנא גבי אחיו הכהנים | הכא [גבי תמורה] נמי שאני בי גזא דאהרן דאפקריה רחמנא גבי אחיו הכהנים | היה מהלך בהיכל עד שמגיע לבין שתי הפרוכת | וביניהן אמה | ר' יוסי אומר לא היתה שם אלא פרוכת אחת בלבד | שנאמר והבדילה הפרוכת לכם בין הקדש ובין קדש הקדשים | שפיר קאמר להו רבי יוסי לרבנן | ורבנן אמרי לך הני מילי במשכן | אבל במקדש שני כיון דלא הואי אמה טרקסין | ואיסתפקא להו לרבנן בקדושתיה אי כלפנים אי כלחוץ | ועבוד שתי פרוכת | בין המזבח למנורה היה מהלך דברי ר\"י | ר\"מ אומר בין שלחן למזבח | ויש אומרים בין שלחן לכותל | מאן יש אומרים אמר רב חסדא רבי יוסי היא דאמר פיתחא בצפון קאי | ורבי יהודה אמר לך פיתחא בדרום קאי | לעולם כרבי יוסי סבירא ליה | שולחנות צפון ודרום מונחין ומפסקא ליה שלחן ולא מתעייל ליה | ואיבעית אימא לעולם מזרח ומערב מונחין | ומשום שכינה לאו אורח ארעא | לאו אורח ארעא",
+      "note": "Verified Hebrew: אמר רחמנא משלו | בעיא דרבי אלעזר דלעיל | דהכהנים בקופיא | ולא משל ציבור | אבל יביא משל אחיו הכהנים | שנה הכתוב עליו לעכב | בגויה היכי מכפר להו | דאפקריה רחמנא גבי אחיו הכהנים | הכא [גבי תמורה] נמי | עד שמגיע לבין שתי הפרוכת | וביניהן אמה | היתה שם אלא פרוכת אחת בלבד | והבדילה הפרוכת לכם בין הקדש ובין | שפיר קאמר להו רבי יוסי לרבנן | הני מילי במשכן | דלא הואי אמה טרקסין | אי כלפנים אי כלחוץ | ועבוד שתי פרוכת | בין המזבח למנורה היה מהלך | ר\"מ אומר בין שלחן למזבח | ויש אומרים בין שלחן לכותל | אמר רב חסדא רבי יוסי היא | רבי יוסי היא דאמר פיתחא בצפון קאי | ורבי יהודה אמר לך פיתחא בדרום קאי | לעולם כרבי יוסי סבירא ליה | שולחנות צפון ודרום מונחין | ומפסקא ליה שלחן ולא מתעייל ליה | ואיבעית אימא לעולם מזרח ומערב מונחין | ומשום שכינה לאו אורח ארעא | למיעל",
       "path": "dafLevel.summary",
       "supportingLines": [
        {
         "daf": "51b",
-        "endVilnaLine": 2,
+        "endVilnaLine": 1,
         "startVilnaLine": 1
        },
        {
@@ -587330,12 +587340,12 @@
        {
         "daf": "51b",
         "endVilnaLine": 3,
-        "startVilnaLine": 2
+        "startVilnaLine": 3
        },
        {
         "daf": "51b",
-        "endVilnaLine": 6,
-        "startVilnaLine": 5
+        "endVilnaLine": 5,
+        "startVilnaLine": 4
        },
        {
         "daf": "51b",
@@ -587345,16 +587355,16 @@
        {
         "daf": "51b",
         "endVilnaLine": 9,
-        "startVilnaLine": 8
-       },
-       {
-        "daf": "51b",
-        "endVilnaLine": 10,
         "startVilnaLine": 9
        },
        {
         "daf": "51b",
-        "endVilnaLine": 12,
+        "endVilnaLine": 10,
+        "startVilnaLine": 10
+       },
+       {
+        "daf": "51b",
+        "endVilnaLine": 11,
         "startVilnaLine": 11
        },
        {
@@ -587370,12 +587380,12 @@
        {
         "daf": "51b",
         "endVilnaLine": 16,
-        "startVilnaLine": 15
+        "startVilnaLine": 16
        },
        {
         "daf": "51b",
-        "endVilnaLine": 18,
-        "startVilnaLine": 16
+        "endVilnaLine": 17,
+        "startVilnaLine": 17
        },
        {
         "daf": "51b",
@@ -587419,8 +587429,13 @@
        },
        {
         "daf": "51b",
-        "endVilnaLine": 28,
+        "endVilnaLine": 27,
         "startVilnaLine": 26
+       },
+       {
+        "daf": "51b",
+        "endVilnaLine": 28,
+        "startVilnaLine": 27
        },
        {
         "daf": "51b",
@@ -587434,8 +587449,13 @@
        },
        {
         "daf": "51b",
-        "endVilnaLine": 34,
+        "endVilnaLine": 33,
         "startVilnaLine": 32
+       },
+       {
+        "daf": "51b",
+        "endVilnaLine": 34,
+        "startVilnaLine": 33
        },
        {
         "daf": "51b",
@@ -587449,8 +587469,8 @@
        },
        {
         "daf": "51b",
-        "endVilnaLine": 35,
-        "startVilnaLine": 35
+        "endVilnaLine": 36,
+        "startVilnaLine": 36
        }
       ],
       "verdict": "SUPPORTED"
@@ -587528,9 +587548,14 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ותיפוק לי דאשר לו אמר רחמנא משלו הוא מביא | בעיא דרבי אלעזר דלעיל דפר יוה\"כ | דהכהנים בקופיא הוא דמתכפרי ביה | אשר לו כתב ביה תלתא זימני למעוטי ציבור | ואחיו הכהנים דלא מדידהו אתי",
+      "note": "Verified Hebrew: דאשר לו אמר רחמנא | משלו הוא מביא | בעיא דרבי אלעזר דלעיל | הוא דמתכפרי ביה | אשר לו כתב ביה תלתא זימני למעוטי ציבור | ואחיו הכהנים דלא מדידהו אתי",
       "path": "argumentFlow[yoma-051b-l01].text",
       "supportingLines": [
+       {
+        "daf": "51b",
+        "endVilnaLine": 1,
+        "startVilnaLine": 1
+       },
        {
         "daf": "51b",
         "endVilnaLine": 2,
@@ -587562,7 +587587,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "'proposal' fits because lines 1 and 2 put forward deriving an answer from 'which is his' (ותיפוק לי).",
+      "note": "Lines 1 and 2 put forward a possible proof from asher lo, which the Gemara then tests, so proposal fits.",
       "path": "argumentFlow[yoma-051b-l01].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -587578,18 +587603,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: משלו הוא מביא ולא משל ציבור | מתכפרים בו ת\"ל אשר לו",
+      "note": "Verified Hebrew: ולא משל ציבור | אבל יביא משל אחיו הכהנים",
       "path": "argumentFlow[yoma-051b-l02].label",
       "supportingLines": [
        {
         "daf": "51b",
         "endVilnaLine": 3,
-        "startVilnaLine": 2
+        "startVilnaLine": 3
        },
        {
         "daf": "51b",
-        "endVilnaLine": 6,
-        "startVilnaLine": 5
+        "endVilnaLine": 5,
+        "startVilnaLine": 4
        }
       ],
       "verdict": "SUPPORTED"
@@ -587717,28 +587742,38 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: דתניא אשר לו משלו הוא מביא ולא משל ציבור | יכול לא יביא משל ציבור שאין הציבור מתכפרין בו | אבל יביא משל אחיו הכהנים שהרי אחיו הכהנים מתכפרים בו | מתכפרים בו ת\"ל אשר לו",
+      "note": "Verified Hebrew: אשר לו משלו הוא מביא | ולא משל ציבור | שאין הציבור מתכפרין בו | אבל יביא משל אחיו הכהנים | שהרי אחיו הכהנים מתכפרים | בו ת\"ל אשר לו",
       "path": "argumentFlow[yoma-051b-l02].text",
       "supportingLines": [
        {
         "daf": "51b",
-        "endVilnaLine": 3,
+        "endVilnaLine": 2,
         "startVilnaLine": 2
        },
        {
         "daf": "51b",
-        "endVilnaLine": 4,
+        "endVilnaLine": 3,
         "startVilnaLine": 3
        },
        {
         "daf": "51b",
-        "endVilnaLine": 6,
+        "endVilnaLine": 4,
         "startVilnaLine": 4
        },
        {
         "daf": "51b",
-        "endVilnaLine": 6,
+        "endVilnaLine": 5,
+        "startVilnaLine": 4
+       },
+       {
+        "daf": "51b",
+        "endVilnaLine": 5,
         "startVilnaLine": 5
+       },
+       {
+        "daf": "51b",
+        "endVilnaLine": 6,
+        "startVilnaLine": 6
        }
       ],
       "verdict": "SUPPORTED"
@@ -587746,7 +587781,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "'derivation' fits because the baraita on lines 2 to 6 learns from the verse which property the bull may come from.",
+      "note": "The baraita on lines 2 to 6 draws exclusions of community and priests' property from the verse's words.",
       "path": "argumentFlow[yoma-051b-l02].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -587762,7 +587797,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ת\"ל שוב אשר לו שנה הכתוב עליו לעכב",
+      "note": "Verified Hebrew: שנה הכתוב עליו לעכב",
       "path": "argumentFlow[yoma-051b-l06].label",
       "supportingLines": [
        {
@@ -587848,13 +587883,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: יכול לא יביא ואם הביא כשר ת\"ל שוב אשר לו | שנה הכתוב עליו לעכב",
+      "note": "Verified Hebrew: ואם הביא כשר | ת\"ל שוב אשר לו | שנה הכתוב עליו לעכב",
       "path": "argumentFlow[yoma-051b-l06].text",
       "supportingLines": [
        {
         "daf": "51b",
         "endVilnaLine": 7,
         "startVilnaLine": 6
+       },
+       {
+        "daf": "51b",
+        "endVilnaLine": 7,
+        "startVilnaLine": 7
        },
        {
         "daf": "51b",
@@ -587867,7 +587907,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "'derivation' fits because lines 6 to 8 learn indispensability from the repeated phrase.",
+      "note": "Lines 6 to 8 learn from the repeated phrase that the requirement is indispensable.",
       "path": "argumentFlow[yoma-051b-l06].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -587883,13 +587923,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: וליטעמיך אחיו הכהנים אי לאו דקנו בגויה היכי מכפר להו",
+      "note": "Verified Hebrew: בגויה היכי מכפר להו",
       "path": "argumentFlow[yoma-051b-l08].label",
       "supportingLines": [
        {
         "daf": "51b",
         "endVilnaLine": 9,
-        "startVilnaLine": 8
+        "startVilnaLine": 9
        }
       ],
       "verdict": "SUPPORTED"
@@ -587945,13 +587985,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: וליטעמיך אחיו הכהנים אי לאו דקנו בגויה היכי מכפר להו",
+      "note": "Verified Hebrew: וליטעמיך אחיו הכהנים אי לאו דקנו | בגויה היכי מכפר להו",
       "path": "argumentFlow[yoma-051b-l08].text",
       "supportingLines": [
        {
         "daf": "51b",
-        "endVilnaLine": 9,
+        "endVilnaLine": 8,
         "startVilnaLine": 8
+       },
+       {
+        "daf": "51b",
+        "endVilnaLine": 9,
+        "startVilnaLine": 9
        }
       ],
       "verdict": "SUPPORTED"
@@ -587959,7 +588004,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "'challenge' fits because וליטעמיך on line 8 attacks the reasoning of the proposed proof.",
+      "note": "Lines 8 and 9 object to the suggestion by asking how the bull could otherwise atone for the priests.",
       "path": "argumentFlow[yoma-051b-l08].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -587975,7 +588020,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: אלא שאני בי גזא דאהרן",
+      "note": "Verified Hebrew: שאני בי גזא דאהרן",
       "path": "argumentFlow[yoma-051b-l09].label",
       "supportingLines": [
        {
@@ -588037,13 +588082,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: אלא שאני בי גזא דאהרן דאפקריה רחמנא גבי אחיו הכהנים | אפקוריה אפקריה. לגבי הך כפרה",
+      "note": "Verified Hebrew: שאני בי גזא דאהרן | דאפקריה רחמנא גבי אחיו הכהנים | לגבי הך כפרה",
       "path": "argumentFlow[yoma-051b-l09].text",
       "supportingLines": [
        {
         "daf": "51b",
         "endVilnaLine": 10,
         "startVilnaLine": 9
+       },
+       {
+        "daf": "51b",
+        "endVilnaLine": 10,
+        "startVilnaLine": 10
        },
        {
         "daf": "51b",
@@ -588056,7 +588106,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "'explanation' fits because אלא שאני בי גזא on lines 9 and 10 explains how the bull can atone for them.",
+      "note": "Lines 9 and 10 explain how the priests are atoned through it, by Aaron's treasury being made ownerless to them.",
       "path": "argumentFlow[yoma-051b-l09].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -588072,12 +588122,12 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: הכא [גבי תמורה] נמי שאני בי גזא דאהרן דאפקריה רחמנא גבי אחיו הכהנים",
+      "note": "Verified Hebrew: הכא [גבי תמורה] נמי",
       "path": "argumentFlow[yoma-051b-l11].label",
       "supportingLines": [
        {
         "daf": "51b",
-        "endVilnaLine": 12,
+        "endVilnaLine": 11,
         "startVilnaLine": 11
        }
       ],
@@ -588134,18 +588184,23 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: הכא [גבי תמורה] נמי שאני בי גזא דאהרן דאפקריה רחמנא גבי אחיו הכהנים | וליטעמיך אחיו הכהנים אי לאו דקנו בגויה היכי מכפר להו",
+      "note": "Verified Hebrew: נמי שאני בי גזא דאהרן | דאפקריה רחמנא גבי אחיו הכהנים | הכא [גבי תמורה] נמי",
       "path": "argumentFlow[yoma-051b-l11].text",
       "supportingLines": [
        {
         "daf": "51b",
-        "endVilnaLine": 12,
+        "endVilnaLine": 11,
         "startVilnaLine": 11
        },
        {
         "daf": "51b",
-        "endVilnaLine": 9,
-        "startVilnaLine": 8
+        "endVilnaLine": 12,
+        "startVilnaLine": 12
+       },
+       {
+        "daf": "51b",
+        "endVilnaLine": 11,
+        "startVilnaLine": 11
        }
       ],
       "verdict": "SUPPORTED"
@@ -588153,7 +588208,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "'rejection' fits because הכא נמי on lines 11 and 12 applies the same answer here and so removes the proof.",
+      "note": "Lines 11 and 12 apply that answer to substitution and so defeat the proposed proof.",
       "path": "argumentFlow[yoma-051b-l11].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -588161,7 +588216,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "'advanced' fits a proof that rests on a two-step baraita and is then turned back by an argument about acquisition.",
+      "note": "The topic needs Rashi's account of the earlier dilemma and a two-step turning back of a proof, so advanced is reasonable.",
       "path": "difficulty",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -588169,18 +588224,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: אשר לו אמר רחמנא משלו הוא מביא | אבל יביא משל אחיו הכהנים שהרי אחיו הכהנים מתכפרים בו",
+      "note": "Verified Hebrew: אשר לו משלו הוא מביא | שהרי אחיו הכהנים מתכפרים",
       "path": "display.hint",
       "supportingLines": [
        {
         "daf": "51b",
         "endVilnaLine": 2,
-        "startVilnaLine": 1
+        "startVilnaLine": 2
        },
        {
         "daf": "51b",
-        "endVilnaLine": 6,
-        "startVilnaLine": 4
+        "endVilnaLine": 5,
+        "startVilnaLine": 5
        }
       ],
       "verdict": "SUPPORTED"
@@ -588188,7 +588243,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ותיפוק לי דאשר לו | בעיא דרבי אלעזר דלעיל דפר יוה\"כ",
+      "note": "Verified Hebrew: דאשר לו אמר רחמנא | הכא [גבי תמורה] נמי",
       "path": "display.title",
       "supportingLines": [
        {
@@ -588198,8 +588253,8 @@
        },
        {
         "daf": "51b",
-        "endVilnaLine": 1,
-        "startVilnaLine": 1
+        "endVilnaLine": 11,
+        "startVilnaLine": 11
        }
       ],
       "verdict": "SUPPORTED"
@@ -588207,12 +588262,12 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: אשר לו אמר רחמנא משלו הוא מביא | בעיא דרבי אלעזר דלעיל דפר יוה\"כ | דהכהנים בקופיא הוא דמתכפרי ביה | משלו הוא מביא ולא משל ציבור | אבל יביא משל אחיו הכהנים שהרי אחיו הכהנים מתכפרים בו | שנה הכתוב עליו לעכב | וליטעמיך אחיו הכהנים אי לאו דקנו בגויה היכי מכפר להו | אלא שאני בי גזא דאהרן דאפקריה רחמנא גבי אחיו הכהנים | הכא [גבי תמורה] נמי שאני בי גזא דאהרן דאפקריה רחמנא גבי אחיו הכהנים",
+      "note": "Verified Hebrew: אמר רחמנא משלו | בעיא דרבי אלעזר דלעיל | דהכהנים בקופיא | ולא משל ציבור | אבל יביא משל אחיו הכהנים | שהרי אחיו הכהנים מתכפרים | שנה הכתוב עליו לעכב | וליטעמיך אחיו הכהנים אי לאו דקנו | בגויה היכי מכפר להו | דאפקריה רחמנא גבי אחיו הכהנים | נמי שאני בי גזא דאהרן",
       "path": "display.whats",
       "supportingLines": [
        {
         "daf": "51b",
-        "endVilnaLine": 2,
+        "endVilnaLine": 1,
         "startVilnaLine": 1
        },
        {
@@ -588228,12 +588283,17 @@
        {
         "daf": "51b",
         "endVilnaLine": 3,
-        "startVilnaLine": 2
+        "startVilnaLine": 3
        },
        {
         "daf": "51b",
-        "endVilnaLine": 6,
+        "endVilnaLine": 5,
         "startVilnaLine": 4
+       },
+       {
+        "daf": "51b",
+        "endVilnaLine": 5,
+        "startVilnaLine": 5
        },
        {
         "daf": "51b",
@@ -588242,17 +588302,22 @@
        },
        {
         "daf": "51b",
-        "endVilnaLine": 9,
+        "endVilnaLine": 8,
         "startVilnaLine": 8
        },
        {
         "daf": "51b",
-        "endVilnaLine": 10,
+        "endVilnaLine": 9,
         "startVilnaLine": 9
        },
        {
         "daf": "51b",
-        "endVilnaLine": 12,
+        "endVilnaLine": 10,
+        "startVilnaLine": 10
+       },
+       {
+        "daf": "51b",
+        "endVilnaLine": 11,
         "startVilnaLine": 11
        }
       ],
@@ -588261,12 +588326,17 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: שנה הכתוב עליו לעכב | יכול לא יביא ואם הביא כשר ת\"ל שוב אשר לו",
+      "note": "Verified Hebrew: שנה הכתוב עליו לעכב | ת\"ל שוב אשר לו | ואם הביא כשר",
       "path": "glossary[0].en",
       "supportingLines": [
        {
         "daf": "51b",
         "endVilnaLine": 8,
+        "startVilnaLine": 7
+       },
+       {
+        "daf": "51b",
+        "endVilnaLine": 7,
         "startVilnaLine": 7
        },
        {
@@ -588308,13 +588378,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: אלא שאני בי גזא דאהרן דאפקריה רחמנא גבי אחיו הכהנים",
+      "note": "Verified Hebrew: שאני בי גזא דאהרן | דאפקריה רחמנא גבי אחיו הכהנים",
       "path": "glossary[1].en",
       "supportingLines": [
        {
         "daf": "51b",
         "endVilnaLine": 10,
         "startVilnaLine": 9
+       },
+       {
+        "daf": "51b",
+        "endVilnaLine": 10,
+        "startVilnaLine": 10
        }
       ],
       "verdict": "SUPPORTED"
@@ -588322,12 +588397,12 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: בי גזא דאהרן",
+      "note": "Verified Hebrew: בי גזא",
       "path": "glossary[1].he",
       "supportingLines": [
        {
         "daf": "51b",
-        "endVilnaLine": 10,
+        "endVilnaLine": 9,
         "startVilnaLine": 9
        }
       ],
@@ -588350,23 +588425,23 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: מתכפרים בו ת\"ל אשר לו | אבל יביא משל אחיו הכהנים שהרי אחיו הכהנים מתכפרים בו | אלא שאני בי גזא דאהרן דאפקריה רחמנא גבי אחיו הכהנים | אפקוריה אפקריה. לגבי הך כפרה",
+      "note": "Verified Hebrew: דאשר לו אמר רחמנא | שהרי אחיו הכהנים מתכפרים | דאפקריה רחמנא גבי אחיו הכהנים | לגבי הך כפרה",
       "path": "learning.ahaMoment",
       "supportingLines": [
        {
         "daf": "51b",
-        "endVilnaLine": 6,
+        "endVilnaLine": 1,
+        "startVilnaLine": 1
+       },
+       {
+        "daf": "51b",
+        "endVilnaLine": 5,
         "startVilnaLine": 5
        },
        {
         "daf": "51b",
-        "endVilnaLine": 6,
-        "startVilnaLine": 4
-       },
-       {
-        "daf": "51b",
         "endVilnaLine": 10,
-        "startVilnaLine": 9
+        "startVilnaLine": 10
        },
        {
         "daf": "51b",
@@ -588379,13 +588454,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: וליטעמיך אחיו הכהנים אי לאו דקנו בגויה היכי מכפר להו | אלא שאני בי גזא דאהרן דאפקריה רחמנא גבי אחיו הכהנים | הכא [גבי תמורה] נמי שאני בי גזא דאהרן דאפקריה רחמנא גבי אחיו הכהנים",
+      "note": "Verified Hebrew: וליטעמיך אחיו הכהנים אי לאו דקנו | בגויה היכי מכפר להו | שאני בי גזא דאהרן | דאפקריה רחמנא גבי אחיו הכהנים | הכא [גבי תמורה] נמי",
       "path": "learning.coreMove",
       "supportingLines": [
        {
         "daf": "51b",
-        "endVilnaLine": 9,
+        "endVilnaLine": 8,
         "startVilnaLine": 8
+       },
+       {
+        "daf": "51b",
+        "endVilnaLine": 9,
+        "startVilnaLine": 9
        },
        {
         "daf": "51b",
@@ -588394,7 +588474,12 @@
        },
        {
         "daf": "51b",
-        "endVilnaLine": 12,
+        "endVilnaLine": 10,
+        "startVilnaLine": 10
+       },
+       {
+        "daf": "51b",
+        "endVilnaLine": 11,
         "startVilnaLine": 11
        }
       ],
@@ -588403,18 +588488,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: מתכפרים בו ת\"ל אשר לו | אבל יביא משל אחיו הכהנים שהרי אחיו הכהנים מתכפרים בו",
+      "note": "Verified Hebrew: בו ת\"ל אשר לו | שהרי אחיו הכהנים מתכפרים",
       "path": "learning.coreTension",
       "supportingLines": [
        {
         "daf": "51b",
         "endVilnaLine": 6,
-        "startVilnaLine": 5
+        "startVilnaLine": 6
        },
        {
         "daf": "51b",
-        "endVilnaLine": 6,
-        "startVilnaLine": 4
+        "endVilnaLine": 5,
+        "startVilnaLine": 5
        }
       ],
       "verdict": "SUPPORTED"
@@ -588422,17 +588507,12 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ותיפוק לי דאשר לו אמר רחמנא משלו | וליטעמיך אחיו הכהנים אי לאו דקנו בגויה היכי מכפר להו",
+      "note": "Verified Hebrew: וליטעמיך אחיו הכהנים אי לאו דקנו",
       "path": "learning.learnerQuestion",
       "supportingLines": [
        {
         "daf": "51b",
-        "endVilnaLine": 2,
-        "startVilnaLine": 1
-       },
-       {
-        "daf": "51b",
-        "endVilnaLine": 9,
+        "endVilnaLine": 8,
         "startVilnaLine": 8
        }
       ],
@@ -588441,17 +588521,17 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ותיפוק לי | וליטעמיך אחיו הכהנים אי לאו דקנו בגויה היכי מכפר להו",
+      "note": "Verified Hebrew: אשר לו משלו הוא מביא | וליטעמיך אחיו הכהנים אי לאו דקנו",
       "path": "learning.learningBlocker",
       "supportingLines": [
        {
         "daf": "51b",
-        "endVilnaLine": 1,
-        "startVilnaLine": 1
+        "endVilnaLine": 2,
+        "startVilnaLine": 2
        },
        {
         "daf": "51b",
-        "endVilnaLine": 9,
+        "endVilnaLine": 8,
         "startVilnaLine": 8
        }
       ],
@@ -588460,23 +588540,23 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: מתכפרים בו ת\"ל אשר לו | אבל יביא משל אחיו הכהנים שהרי אחיו הכהנים מתכפרים בו | אלא שאני בי גזא דאהרן דאפקריה רחמנא גבי אחיו הכהנים",
+      "note": "Verified Hebrew: אבל יביא משל אחיו הכהנים | שהרי אחיו הכהנים מתכפרים | דאפקריה רחמנא גבי אחיו הכהנים",
       "path": "learning.memoryAnchor",
       "supportingLines": [
        {
         "daf": "51b",
-        "endVilnaLine": 6,
-        "startVilnaLine": 5
-       },
-       {
-        "daf": "51b",
-        "endVilnaLine": 6,
+        "endVilnaLine": 5,
         "startVilnaLine": 4
        },
        {
         "daf": "51b",
+        "endVilnaLine": 5,
+        "startVilnaLine": 5
+       },
+       {
+        "daf": "51b",
         "endVilnaLine": 10,
-        "startVilnaLine": 9
+        "startVilnaLine": 10
        }
       ],
       "verdict": "SUPPORTED"
@@ -588484,17 +588564,12 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: וליטעמיך אחיו הכהנים אי לאו דקנו בגויה היכי מכפר להו | הכא [גבי תמורה] נמי שאני בי גזא דאהרן דאפקריה רחמנא גבי אחיו הכהנים | גבי אחיו הכהנים",
+      "note": "Verified Hebrew: נמי שאני בי גזא דאהרן | דאפקריה רחמנא גבי אחיו הכהנים",
       "path": "learning.resolution",
       "supportingLines": [
        {
         "daf": "51b",
-        "endVilnaLine": 9,
-        "startVilnaLine": 8
-       },
-       {
-        "daf": "51b",
-        "endVilnaLine": 12,
+        "endVilnaLine": 11,
         "startVilnaLine": 11
        },
        {
@@ -588508,23 +588583,23 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: אשר לו אמר רחמנא משלו הוא מביא | וליטעמיך אחיו הכהנים אי לאו דקנו בגויה היכי מכפר להו | אלא שאני בי גזא דאהרן דאפקריה רחמנא גבי אחיו הכהנים",
+      "note": "Verified Hebrew: אשר לו משלו הוא מביא | הכא [גבי תמורה] נמי | דאפקריה רחמנא גבי אחיו הכהנים",
       "path": "learning.takeaway.text",
       "supportingLines": [
        {
         "daf": "51b",
         "endVilnaLine": 2,
-        "startVilnaLine": 1
+        "startVilnaLine": 2
        },
        {
         "daf": "51b",
-        "endVilnaLine": 9,
-        "startVilnaLine": 8
+        "endVilnaLine": 11,
+        "startVilnaLine": 11
        },
        {
         "daf": "51b",
         "endVilnaLine": 10,
-        "startVilnaLine": 9
+        "startVilnaLine": 10
        }
       ],
       "verdict": "SUPPORTED"
@@ -588532,7 +588607,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "'conceptual' fits because lines 8 to 12 turn on the idea of Aaron's treasury being made ownerless, not on a practical ruling.",
+      "note": "The point is how ownership of the bull relates to the priests' atonement, an idea and not a practical ruling.",
       "path": "learning.takeaway.type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -588540,18 +588615,23 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: וליטעמיך אחיו הכהנים אי לאו דקנו בגויה היכי מכפר להו | אלא שאני בי גזא דאהרן דאפקריה רחמנא גבי אחיו הכהנים",
+      "note": "Verified Hebrew: הכא [גבי תמורה] נמי | בגויה היכי מכפר להו | דאפקריה רחמנא גבי אחיו הכהנים",
       "path": "misconceptions[0].correction",
       "supportingLines": [
        {
         "daf": "51b",
+        "endVilnaLine": 11,
+        "startVilnaLine": 11
+       },
+       {
+        "daf": "51b",
         "endVilnaLine": 9,
-        "startVilnaLine": 8
+        "startVilnaLine": 9
        },
        {
         "daf": "51b",
         "endVilnaLine": 10,
-        "startVilnaLine": 9
+        "startVilnaLine": 10
        }
       ],
       "verdict": "SUPPORTED"
@@ -588559,13 +588639,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ותיפוק לי דאשר לו אמר רחמנא משלו",
+      "note": "Verified Hebrew: וליטעמיך אחיו הכהנים אי לאו דקנו",
       "path": "misconceptions[0].misconception",
       "supportingLines": [
        {
         "daf": "51b",
-        "endVilnaLine": 2,
-        "startVilnaLine": 1
+        "endVilnaLine": 8,
+        "startVilnaLine": 8
        }
       ],
       "verdict": "SUPPORTED"
@@ -588573,18 +588653,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: אבל יביא משל אחיו הכהנים שהרי אחיו הכהנים מתכפרים בו | מתכפרים בו ת\"ל אשר לו | שנה הכתוב עליו לעכב | יכול לא יביא ואם הביא כשר ת\"ל שוב אשר לו",
+      "note": "Verified Hebrew: אבל יביא משל אחיו הכהנים | שנה הכתוב עליו לעכב | ואם הביא כשר",
       "path": "misconceptions[1].correction",
       "supportingLines": [
        {
         "daf": "51b",
-        "endVilnaLine": 6,
+        "endVilnaLine": 5,
         "startVilnaLine": 4
-       },
-       {
-        "daf": "51b",
-        "endVilnaLine": 6,
-        "startVilnaLine": 5
        },
        {
         "daf": "51b",
@@ -588602,13 +588677,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: אבל יביא משל אחיו הכהנים שהרי אחיו הכהנים מתכפרים בו",
+      "note": "Verified Hebrew: שהרי אחיו הכהנים מתכפרים",
       "path": "misconceptions[1].misconception",
       "supportingLines": [
        {
         "daf": "51b",
-        "endVilnaLine": 6,
-        "startVilnaLine": 4
+        "endVilnaLine": 5,
+        "startVilnaLine": 5
        }
       ],
       "verdict": "SUPPORTED"
@@ -588617,19 +588692,24 @@
       "backgroundOnly": true,
       "boundarySafe": true,
       "crossReference": true,
-      "note": "Verified Hebrew: ומאי שנא תמורה | לוקמה בפסח דדוחה את השבת ואת הטומאה ועושה תמורה | דקרבן יחיד הוא",
+      "note": "Verified Hebrew: ומאי שנא תמורה שם תמורה אחת | לוקמה בפסח | בפסח דדוחה את השבת ואת הטומאה | ועושה תמורה דקרבן יחיד הוא",
       "path": "prerequisiteKnowledge[0]",
       "supportRole": "background",
       "supportingLines": [
        {
         "daf": "51a",
-        "endVilnaLine": 5,
+        "endVilnaLine": 3,
         "startVilnaLine": 3
        },
        {
         "daf": "51a",
-        "endVilnaLine": 7,
+        "endVilnaLine": 6,
         "startVilnaLine": 5
+       },
+       {
+        "daf": "51a",
+        "endVilnaLine": 6,
+        "startVilnaLine": 6
        },
        {
         "daf": "51a",
@@ -588642,23 +588722,23 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: אבל יביא משל אחיו הכהנים שהרי אחיו הכהנים מתכפרים בו | יכול לא יביא משל ציבור שאין הציבור מתכפרין בו | מתכפרים בו ת\"ל אשר לו",
+      "note": "Verified Hebrew: שהרי אחיו הכהנים מתכפרים | שאין הציבור מתכפרין בו | בו ת\"ל אשר לו",
       "path": "quizSeeds[0].answer",
       "supportingLines": [
        {
         "daf": "51b",
-        "endVilnaLine": 6,
-        "startVilnaLine": 4
+        "endVilnaLine": 5,
+        "startVilnaLine": 5
        },
        {
         "daf": "51b",
         "endVilnaLine": 4,
-        "startVilnaLine": 3
+        "startVilnaLine": 4
        },
        {
         "daf": "51b",
         "endVilnaLine": 6,
-        "startVilnaLine": 5
+        "startVilnaLine": 6
        }
       ],
       "verdict": "SUPPORTED"
@@ -588666,17 +588746,12 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: יכול לא יביא משל ציבור שאין הציבור מתכפרין בו | אבל יביא משל אחיו הכהנים שהרי אחיו הכהנים מתכפרים בו",
+      "note": "Verified Hebrew: אבל יביא משל אחיו הכהנים",
       "path": "quizSeeds[0].question",
       "supportingLines": [
        {
         "daf": "51b",
-        "endVilnaLine": 4,
-        "startVilnaLine": 3
-       },
-       {
-        "daf": "51b",
-        "endVilnaLine": 6,
+        "endVilnaLine": 5,
         "startVilnaLine": 4
        }
       ],
@@ -588781,22 +588856,22 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: וליטעמיך אחיו הכהנים אי לאו דקנו בגויה היכי מכפר להו | אלא שאני בי גזא דאהרן דאפקריה רחמנא גבי אחיו הכהנים | הכא [גבי תמורה] נמי שאני בי גזא דאהרן דאפקריה רחמנא גבי אחיו הכהנים",
+      "note": "Verified Hebrew: וליטעמיך אחיו הכהנים אי לאו דקנו | דאפקריה רחמנא גבי אחיו הכהנים | נמי שאני בי גזא דאהרן",
       "path": "quizSeeds[1].answer",
       "supportingLines": [
        {
         "daf": "51b",
-        "endVilnaLine": 9,
+        "endVilnaLine": 8,
         "startVilnaLine": 8
        },
        {
         "daf": "51b",
         "endVilnaLine": 10,
-        "startVilnaLine": 9
+        "startVilnaLine": 10
        },
        {
         "daf": "51b",
-        "endVilnaLine": 12,
+        "endVilnaLine": 11,
         "startVilnaLine": 11
        }
       ],
@@ -588805,12 +588880,12 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: וליטעמיך אחיו הכהנים אי לאו דקנו בגויה היכי מכפר להו",
+      "note": "Verified Hebrew: וליטעמיך אחיו הכהנים אי לאו דקנו",
       "path": "quizSeeds[1].question",
       "supportingLines": [
        {
         "daf": "51b",
-        "endVilnaLine": 9,
+        "endVilnaLine": 8,
         "startVilnaLine": 8
        }
       ],
@@ -588987,27 +589062,27 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: אשר לו אמר רחמנא משלו הוא מביא | משלו הוא מביא ולא משל ציבור | אבל יביא משל אחיו הכהנים שהרי אחיו הכהנים מתכפרים בו | מתכפרים בו ת\"ל אשר לו",
+      "note": "Verified Hebrew: אשר לו משלו הוא מביא | ולא משל ציבור | אבל יביא משל אחיו הכהנים | שהרי אחיו הכהנים מתכפרים",
       "path": "visualizableElements[0].item",
       "supportingLines": [
        {
         "daf": "51b",
         "endVilnaLine": 2,
-        "startVilnaLine": 1
-       },
-       {
-        "daf": "51b",
-        "endVilnaLine": 3,
         "startVilnaLine": 2
        },
        {
         "daf": "51b",
-        "endVilnaLine": 6,
+        "endVilnaLine": 3,
+        "startVilnaLine": 3
+       },
+       {
+        "daf": "51b",
+        "endVilnaLine": 5,
         "startVilnaLine": 4
        },
        {
         "daf": "51b",
-        "endVilnaLine": 6,
+        "endVilnaLine": 5,
         "startVilnaLine": 5
        }
       ],
@@ -589016,7 +589091,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "'comparison' fits because the baraita weighs the High Priest's, the community's and the priests' property against each other.",
+      "note": "It sets three possible owners side by side, which is a comparison.",
       "path": "visualizableElements[0].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -589024,13 +589099,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: אלא שאני בי גזא דאהרן דאפקריה רחמנא גבי אחיו הכהנים",
+      "note": "Verified Hebrew: דאפקריה רחמנא גבי אחיו הכהנים",
       "path": "visualizableElements[1].item",
       "supportingLines": [
        {
         "daf": "51b",
         "endVilnaLine": 10,
-        "startVilnaLine": 9
+        "startVilnaLine": 10
        }
       ],
       "verdict": "SUPPORTED"
@@ -589038,120 +589113,119 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "'concept' fits because Aaron's treasury being made ownerless is a single abstract idea.",
+      "note": "Aaron's treasury being ownerless to the priests is a legal idea, so concept fits.",
       "path": "visualizableElements[1].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
      }
     ],
-    "reviewId": "mc1-51b-l1",
+    "reviewId": "mc1-51b-l2",
     "staleContentSweep": {
      "entries": [
       {
        "category": "stale_original_error",
        "found": false,
-       "note": "Compared every authored field of this topic with the Hebrew on lines 1 to 12; found no leftover error."
+       "note": "Read every s01 field against lines 1 to 12; no leftover wrong reading of asher lo or of the treasury answer found."
       },
       {
        "category": "stale_speaker_or_attribution",
        "found": false,
-       "note": "Checked speakers named in the steps, glossary and quiz against lines 1 to 12."
+       "note": "Speakers checked: Gemara suggestion, baraita and Rashi additions are each labelled as such."
       },
       {
        "category": "contradictory_speaker_attribution",
        "found": false,
-       "note": "Compared attributions across summary, steps, learning fields and quiz; they agree."
+       "note": "Summary, steps, learning fields and quizzes give the same sources for the proof and its reversal."
       },
       {
        "category": "old_conclusion_in_secondary_field",
        "found": false,
-       "note": "Read hint, takeaway, memory anchor and misconceptions against the resolution; same conclusion."
+       "note": "Aha moment, memory anchor and takeaway all keep the dilemma open, matching the resolution field."
       },
       {
        "category": "false_closure",
        "found": false,
-       "note": "Checked resolution, takeaway and empty finalRuling; no open point is presented as decided."
+       "note": "The resolution field says the dilemma is not answered in these lines; finalRuling is empty."
       },
       {
        "category": "next_daf_content_leaked_backward",
        "found": false,
-       "note": "Checked closing claims against lines 1 to 12 and the next-amud lines; nothing from 52a is stated."
+       "note": "No s01 field draws on 52a; the topic ends at line 12 before the Mishnah."
       },
       {
        "category": "claim_unsupported_by_physical_daf",
        "found": false,
-       "note": "Each claim has a Gemara or Rashi quote on this amud, apart from marked background from 51a where present."
+       "note": "Rashi-based claims (dilemma, three mentions, this atonement) are on Rashi 1 to 6; the 51a background is marked as background."
       },
       {
        "category": "stale_quiz_question_or_answer",
        "found": false,
-       "note": "Read both quiz questions and answers against lines 1 to 12."
+       "note": "Both s01 quiz answers match lines 3 to 6 and 8 to 12."
       },
       {
        "category": "stale_final_ruling",
        "found": false,
-       "note": "finalRuling is empty, which suits a discussion with no stated ruling."
+       "note": "finalRuling is empty, as fits an open analytical passage."
       },
       {
        "category": "stale_summary",
        "found": false,
-       "note": "Compared the whats text (and page summary where it covers this topic) with the Hebrew in order."
+       "note": "The page summary's first part and the whats field follow lines 1 to 12 in order."
       },
       {
        "category": "stale_learning_field",
        "found": false,
-       "note": "Read all learning fields against lines 1 to 12."
+       "note": "All learning fields of s01 compared with lines 1 to 12; consistent."
       },
       {
        "category": "stale_misconception",
        "found": false,
-       "note": "Checked both misconceptions and their corrections against the lines."
+       "note": "Both s01 misconceptions are corrected in line with the baraita and the reversal."
       },
       {
        "category": "stale_related_sugya_description",
        "found": false,
-       "note": "Checked relatedSugyot and requiresUnderstanding ids; they carry no descriptive prose."
+       "note": "s01 lists no related sugyot."
       },
       {
        "category": "stale_visualizable_element_prose",
        "found": false,
-       "note": "Checked both visualizable element items against the lines."
+       "note": "The two visual items name the three owners and the treasury as on the page."
       },
       {
        "category": "source_refs_no_longer_supporting_claim",
        "found": false,
-       "note": "Compared each step and quiz source line list with the words it rests on."
+       "note": "Step and quiz source links for s01 point to lines carrying the cited words."
       },
       {
        "category": "reference_outside_declared_line_range",
        "found": false,
-       "note": "Checked that quotes and source lines stay within lines 1 to 12."
+       "note": "No s01 field rests on lines past 12 except the marked background from 51a."
       }
      ]
     }
    },
    "firstPass": {
     "evidence": {
-     "reviewId": "mc1-51b-d1",
-     "summary": "First source-first pass under the measured process. Blind reviewer mc1-51b-d1 (opus) and mc1-51b-d2 (sonnet) read the Hebrew first from seeded packets of the page as found; agent ids, findings and verbatim hand-backs are kept in the assurance record evidence. The page needs repair: see the lead's and the independent adjudicators' rulings in that evidence. Every topic is re-reviewed."
-    },
-    "reviewId": "mc1-51b-d1",
-    "reviewedSemanticFingerprint": "1c06837e82cf12e92b7c6300f01d01de218a1843dffc7b01e492c4b66507126c",
-    "reviewedSourceFingerprint": "d449de4d4762a6df907a077cd3ca158552dc04be38de728002b2d50c7852aff6",
-    "reviewerContextId": "ae0d5fc0cb905c30d",
-    "sourceFirst": true,
-    "verdict": "REPAIR_REQUIRED"
-   },
-   "repairRef": "61b3fee3f6dd536e219c2930cde8bef79e3cbd92",
-   "secondPass": {
-    "evidence": {
      "reviewId": "mc1-51b-c1",
-     "summary": "Second source-first pass on the final page under the measured process. Blind reviewer mc1-51b-c1 (opus) read the Hebrew first from a seeded packet of this exact page and reported no S1 or S2 against the page as it stands; mc1-51b-c2 (sonnet) did the same. Planted-error scores and the independent rulings are in the assurance record."
+     "summary": "First source-first pass under the measured process. Blind reviewer mc1-51b-c1 (opus) read the Hebrew first from a seeded packet of the page as found. No S1 or S2 was confirmed on this topic and the repair of the page does not change it; rulings and hand-backs are in the assurance record evidence."
     },
     "reviewId": "mc1-51b-c1",
     "reviewedSemanticFingerprint": "946d4e3cc4a7d3a656f7db799d79de561f0d9c64f9f5622b4a912f343ec4ca7f",
     "reviewedSourceFingerprint": "7edd8335a9c4ffa3d23532167eee07bd40a2480478f1ab81624e9a105caf47c0",
     "reviewerContextId": "a07a26d8a07ef1f63",
+    "sourceFirst": true,
+    "verdict": "VERIFIED"
+   },
+   "secondPass": {
+    "evidence": {
+     "reviewId": "mc1-51b-c5",
+     "summary": "Second source-first pass on the final page under the measured process. Blind reviewer mc1-51b-c5 (opus) read the Hebrew first from a seeded packet of this exact page and reported no S1 or S2 against the page as it stands; mc1-51b-c3 (opus), mc1-51b-c4 (sonnet), mc1-51b-c6 (sonnet) did the same. Planted-error scores and the independent rulings are in the assurance record."
+    },
+    "reviewId": "mc1-51b-c5",
+    "reviewedSemanticFingerprint": "946d4e3cc4a7d3a656f7db799d79de561f0d9c64f9f5622b4a912f343ec4ca7f",
+    "reviewedSourceFingerprint": "7edd8335a9c4ffa3d23532167eee07bd40a2480478f1ab81624e9a105caf47c0",
+    "reviewerContextId": "acf36a21a368f9c26",
     "sourceFirst": true,
     "verdict": "CONFIRMED"
    },
@@ -589161,12 +589235,12 @@
    "sugyaId": "yoma-051b-s01"
   },
   "yoma-051b-s02": {
-   "certifiedAtCommit": "8ef91458d8fd905fdeeef50ce759d7f51b06f744",
+   "certifiedAtCommit": "40b6cf0d8baea784c9af239c6058ab82e7aba53a",
    "daf": "51b",
    "finalAudit": {
     "auditedSemanticFingerprint": "89ffc38757c0e5ff04638f206a9c8d5f470adf6f1b4ff5be854d4b32057bfea5",
     "auditedSourceFingerprint": "33c7bc80233fcbf505f8fb98affcec77d3b9427d5895df28a315d09c3e395c99",
-    "auditorContextId": "a7a3f614dfcab50ba",
+    "auditorContextId": "a9cb387ec50252ed3",
     "boundaryLeakageSweep": [
      {
       "importsNextDafConclusion": false,
@@ -589290,7 +589364,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "'ruling' fits because lines 13 to 15 are the Mishnah stating the High Priest's procedure.",
+      "note": "The Mishnah on lines 13 to 15 states how the High Priest proceeds, which is a ruling of procedure.",
       "path": "argumentFlow[yoma-051b-l13].type"
      },
      {
@@ -589305,7 +589379,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "'dispute' fits because R. Yosei on lines 15 to 18 disagrees with the first view about the number of curtains.",
+      "note": "R. Yosei on lines 15 to 18 disagrees with the first view's two curtains.",
       "path": "argumentFlow[yoma-051b-l15].type"
      },
      {
@@ -589320,7 +589394,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "'challenge' fits because שפיר קאמר on line 18 presses R. Yosei's case against the Rabbis.",
+      "note": "Lines 18 and 19 press the Rabbis with the strength of R. Yosei's verse.",
       "path": "argumentFlow[yoma-051b-l18].type"
      },
      {
@@ -589335,7 +589409,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "'answer' fits because ורבנן אמרי לך on line 19 is the Rabbis' reply.",
+      "note": "Line 19 is the Rabbis' reply that the verse speaks of the Tabernacle.",
       "path": "argumentFlow[yoma-051b-l19].type"
      },
      {
@@ -589350,12 +589424,12 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "'explanation' fits because lines 20 to 23 explain why the Second Temple differed.",
+      "note": "Lines 20 to 23 explain why the Second Temple differed and needed two curtains.",
       "path": "argumentFlow[yoma-051b-l20].type"
      },
      {
       "importsNextDafConclusion": false,
-      "note": "'intermediate' fits a single question and answer that needs knowledge of three sanctuaries.",
+      "note": "One objection and one historical answer about three structures make this an intermediate topic.",
       "path": "difficulty"
      },
      {
@@ -589445,7 +589519,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "'conceptual' fits because lines 20 to 23 trace the two curtains to a doubt about sanctity.",
+      "note": "The takeaway is about the reason for two curtains, an idea rather than a ruling.",
       "path": "learning.takeaway.type"
      },
      {
@@ -589500,7 +589574,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "'contrast' fits because lines 13 to 18 set two curtains against one.",
+      "note": "Two curtains set against one curtain is a contrast.",
       "path": "visualizableElements[0].type"
      },
      {
@@ -589510,7 +589584,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "'comparison' fits because it lines up what divided the space in the Tabernacle, First Temple and Second Temple.",
+      "note": "It lines up the divider in three structures, which is a comparison.",
       "path": "visualizableElements[1].type"
      }
     ],
@@ -589539,23 +589613,28 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: אשר לו אמר רחמנא משלו הוא מביא | משלו הוא מביא ולא משל ציבור | מתכפרים בו ת\"ל אשר לו | אשר לו כתב ביה תלתא זימני למעוטי ציבור | תלתא אשר לו כתיבי ביה בתרי קראי",
+      "note": "Verified Hebrew: דאשר לו אמר רחמנא | אשר לו משלו הוא מביא | ולא משל ציבור | אבל יביא משל אחיו הכהנים | אשר לו כתב ביה תלתא זימני | תלתא אשר לו כתיבי ביה בתרי",
       "path": "dafLevel.glossary[0].en",
       "supportingLines": [
        {
         "daf": "51b",
-        "endVilnaLine": 2,
+        "endVilnaLine": 1,
         "startVilnaLine": 1
        },
        {
         "daf": "51b",
-        "endVilnaLine": 3,
+        "endVilnaLine": 2,
         "startVilnaLine": 2
        },
        {
         "daf": "51b",
-        "endVilnaLine": 6,
-        "startVilnaLine": 5
+        "endVilnaLine": 3,
+        "startVilnaLine": 3
+       },
+       {
+        "daf": "51b",
+        "endVilnaLine": 5,
+        "startVilnaLine": 4
        },
        {
         "daf": "51b",
@@ -589573,7 +589652,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: אשר לו",
+      "note": "Verified Hebrew: דאשר לו אמר רחמנא",
       "path": "dafLevel.glossary[0].he",
       "supportingLines": [
        {
@@ -589601,13 +589680,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: אלא שאני בי גזא דאהרן דאפקריה רחמנא גבי אחיו הכהנים | אפקוריה אפקריה. לגבי הך כפרה",
+      "note": "Verified Hebrew: שאני בי גזא דאהרן | דאפקריה רחמנא גבי אחיו הכהנים | לגבי הך כפרה",
       "path": "dafLevel.glossary[1].en",
       "supportingLines": [
        {
         "daf": "51b",
         "endVilnaLine": 10,
         "startVilnaLine": 9
+       },
+       {
+        "daf": "51b",
+        "endVilnaLine": 10,
+        "startVilnaLine": 10
        },
        {
         "daf": "51b",
@@ -589639,8 +589723,8 @@
       "supportingLines": [
        {
         "daf": "51b",
-        "endVilnaLine": 10,
-        "startVilnaLine": 9
+        "endVilnaLine": 11,
+        "startVilnaLine": 11
        }
       ],
       "verdict": "SUPPORTED"
@@ -589648,7 +589732,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: הכא [גבי תמורה] נמי | הכא [גבי תמורה] נמי שאני בי גזא דאהרן דאפקריה רחמנא גבי אחיו הכהנים",
+      "note": "Verified Hebrew: הכא [גבי תמורה] נמי | נמי שאני בי גזא דאהרן",
       "path": "dafLevel.glossary[2].en",
       "supportingLines": [
        {
@@ -589658,7 +589742,7 @@
        },
        {
         "daf": "51b",
-        "endVilnaLine": 12,
+        "endVilnaLine": 11,
         "startVilnaLine": 11
        }
       ],
@@ -589695,18 +589779,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: המבדילות בין הקדש ובין קדש הקדשים | היה מהלך בהיכל עד שמגיע לבין שתי הפרוכת | וביניהן אמה | ר' יוסי אומר לא היתה שם אלא פרוכת אחת בלבד",
+      "note": "Verified Hebrew: המבדילות בין הקדש ובין | וביניהן אמה | היתה שם אלא פרוכת אחת בלבד",
       "path": "dafLevel.glossary[3].en",
       "supportingLines": [
        {
         "daf": "51b",
-        "endVilnaLine": 15,
-        "startVilnaLine": 14
-       },
-       {
-        "daf": "51b",
         "endVilnaLine": 14,
-        "startVilnaLine": 13
+        "startVilnaLine": 14
        },
        {
         "daf": "51b",
@@ -589716,7 +589795,7 @@
        {
         "daf": "51b",
         "endVilnaLine": 16,
-        "startVilnaLine": 15
+        "startVilnaLine": 16
        }
       ],
       "verdict": "SUPPORTED"
@@ -589724,22 +589803,8 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: והבדילה הפרוכת",
+      "note": "Verified Hebrew: פרוכת אחת",
       "path": "dafLevel.glossary[3].he",
-      "supportingLines": [
-       {
-        "daf": "51b",
-        "endVilnaLine": 17,
-        "startVilnaLine": 17
-       }
-      ],
-      "verdict": "SUPPORTED"
-     },
-     {
-      "boundarySafe": true,
-      "crossReference": false,
-      "note": "Verified Hebrew: אלא פרוכת אחת",
-      "path": "dafLevel.glossary[3].translit",
       "supportingLines": [
        {
         "daf": "51b",
@@ -589752,7 +589817,21 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ובמקדש ראשון הוא דהואי | אבל במקדש שני כיון דלא הואי אמה טרקסין | כך נקראת כותל מחיצה שהפסיק במקדש ראשון",
+      "note": "Verified Hebrew: והבדילה הפרוכת",
+      "path": "dafLevel.glossary[3].translit",
+      "supportingLines": [
+       {
+        "daf": "51b",
+        "endVilnaLine": 17,
+        "startVilnaLine": 17
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: ובמקדש ראשון הוא דהואי | אבל במקדש שני כיון דלא הואי אמה | כך נקראת כותל מחיצה שהפסיק במקדש ראשון",
       "path": "dafLevel.glossary[4].en",
       "supportingLines": [
        {
@@ -589762,7 +589841,7 @@
        },
        {
         "daf": "51b",
-        "endVilnaLine": 21,
+        "endVilnaLine": 20,
         "startVilnaLine": 20
        },
        {
@@ -589795,8 +589874,8 @@
       "supportingLines": [
        {
         "daf": "51b",
-        "endVilnaLine": 21,
-        "startVilnaLine": 20
+        "endVilnaLine": 18,
+        "startVilnaLine": 18
        }
       ],
       "verdict": "SUPPORTED"
@@ -589804,12 +589883,17 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: מאן יש אומרים אמר רב חסדא רבי יוסי היא דאמר פיתחא בצפון קאי | ורבי יהודה אמר לך פיתחא בדרום קאי",
+      "note": "Verified Hebrew: רבי יוסי היא דאמר פיתחא בצפון קאי | אמר רב חסדא רבי יוסי היא | ורבי יהודה אמר לך פיתחא בדרום קאי",
       "path": "dafLevel.glossary[5].en",
       "supportingLines": [
        {
         "daf": "51b",
         "endVilnaLine": 28,
+        "startVilnaLine": 27
+       },
+       {
+        "daf": "51b",
+        "endVilnaLine": 27,
         "startVilnaLine": 26
        },
        {
@@ -589823,7 +589907,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: דאמר פיתחא",
+      "note": "Verified Hebrew: פיתחא בצפון",
       "path": "dafLevel.glossary[5].he",
       "supportingLines": [
        {
@@ -589851,7 +589935,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ומשום שכינה לאו אורח ארעא | ואיבעית אימא לעולם מזרח ומערב מונחין | לאו אורח ארעא",
+      "note": "Verified Hebrew: ומשום שכינה לאו אורח ארעא | ואיבעית אימא לעולם מזרח ומערב מונחין | למיעל",
       "path": "dafLevel.glossary[6].en",
       "supportingLines": [
        {
@@ -589866,8 +589950,8 @@
        },
        {
         "daf": "51b",
-        "endVilnaLine": 35,
-        "startVilnaLine": 35
+        "endVilnaLine": 36,
+        "startVilnaLine": 36
        }
       ],
       "verdict": "SUPPORTED"
@@ -589889,7 +589973,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: לאו אורח ארעא",
+      "note": "Verified Hebrew: אורח ארעא",
       "path": "dafLevel.glossary[6].translit",
       "supportingLines": [
        {
@@ -589903,12 +589987,12 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: אשר לו אמר רחמנא משלו הוא מביא | בעיא דרבי אלעזר דלעיל דפר יוה\"כ | דהכהנים בקופיא הוא דמתכפרי ביה | משלו הוא מביא ולא משל ציבור | מתכפרים בו ת\"ל אשר לו | שנה הכתוב עליו לעכב | וליטעמיך אחיו הכהנים אי לאו דקנו בגויה היכי מכפר להו | אלא שאני בי גזא דאהרן דאפקריה רחמנא גבי אחיו הכהנים | הכא [גבי תמורה] נמי שאני בי גזא דאהרן דאפקריה רחמנא גבי אחיו הכהנים | היה מהלך בהיכל עד שמגיע לבין שתי הפרוכת | וביניהן אמה | ר' יוסי אומר לא היתה שם אלא פרוכת אחת בלבד | שנאמר והבדילה הפרוכת לכם בין הקדש ובין קדש הקדשים | שפיר קאמר להו רבי יוסי לרבנן | ורבנן אמרי לך הני מילי במשכן | אבל במקדש שני כיון דלא הואי אמה טרקסין | ואיסתפקא להו לרבנן בקדושתיה אי כלפנים אי כלחוץ | ועבוד שתי פרוכת | בין המזבח למנורה היה מהלך דברי ר\"י | ר\"מ אומר בין שלחן למזבח | ויש אומרים בין שלחן לכותל | מאן יש אומרים אמר רב חסדא רבי יוסי היא דאמר פיתחא בצפון קאי | ורבי יהודה אמר לך פיתחא בדרום קאי | לעולם כרבי יוסי סבירא ליה | שולחנות צפון ודרום מונחין ומפסקא ליה שלחן ולא מתעייל ליה | ואיבעית אימא לעולם מזרח ומערב מונחין | ומשום שכינה לאו אורח ארעא | לאו אורח ארעא",
+      "note": "Verified Hebrew: אמר רחמנא משלו | בעיא דרבי אלעזר דלעיל | דהכהנים בקופיא | ולא משל ציבור | אבל יביא משל אחיו הכהנים | שנה הכתוב עליו לעכב | בגויה היכי מכפר להו | דאפקריה רחמנא גבי אחיו הכהנים | הכא [גבי תמורה] נמי | עד שמגיע לבין שתי הפרוכת | וביניהן אמה | היתה שם אלא פרוכת אחת בלבד | והבדילה הפרוכת לכם בין הקדש ובין | שפיר קאמר להו רבי יוסי לרבנן | הני מילי במשכן | דלא הואי אמה טרקסין | אי כלפנים אי כלחוץ | ועבוד שתי פרוכת | בין המזבח למנורה היה מהלך | ר\"מ אומר בין שלחן למזבח | ויש אומרים בין שלחן לכותל | אמר רב חסדא רבי יוסי היא | רבי יוסי היא דאמר פיתחא בצפון קאי | ורבי יהודה אמר לך פיתחא בדרום קאי | לעולם כרבי יוסי סבירא ליה | שולחנות צפון ודרום מונחין | ומפסקא ליה שלחן ולא מתעייל ליה | ואיבעית אימא לעולם מזרח ומערב מונחין | ומשום שכינה לאו אורח ארעא | למיעל",
       "path": "dafLevel.summary",
       "supportingLines": [
        {
         "daf": "51b",
-        "endVilnaLine": 2,
+        "endVilnaLine": 1,
         "startVilnaLine": 1
        },
        {
@@ -589924,12 +590008,12 @@
        {
         "daf": "51b",
         "endVilnaLine": 3,
-        "startVilnaLine": 2
+        "startVilnaLine": 3
        },
        {
         "daf": "51b",
-        "endVilnaLine": 6,
-        "startVilnaLine": 5
+        "endVilnaLine": 5,
+        "startVilnaLine": 4
        },
        {
         "daf": "51b",
@@ -589939,16 +590023,16 @@
        {
         "daf": "51b",
         "endVilnaLine": 9,
-        "startVilnaLine": 8
-       },
-       {
-        "daf": "51b",
-        "endVilnaLine": 10,
         "startVilnaLine": 9
        },
        {
         "daf": "51b",
-        "endVilnaLine": 12,
+        "endVilnaLine": 10,
+        "startVilnaLine": 10
+       },
+       {
+        "daf": "51b",
+        "endVilnaLine": 11,
         "startVilnaLine": 11
        },
        {
@@ -589964,12 +590048,12 @@
        {
         "daf": "51b",
         "endVilnaLine": 16,
-        "startVilnaLine": 15
+        "startVilnaLine": 16
        },
        {
         "daf": "51b",
-        "endVilnaLine": 18,
-        "startVilnaLine": 16
+        "endVilnaLine": 17,
+        "startVilnaLine": 17
        },
        {
         "daf": "51b",
@@ -590013,8 +590097,13 @@
        },
        {
         "daf": "51b",
-        "endVilnaLine": 28,
+        "endVilnaLine": 27,
         "startVilnaLine": 26
+       },
+       {
+        "daf": "51b",
+        "endVilnaLine": 28,
+        "startVilnaLine": 27
        },
        {
         "daf": "51b",
@@ -590028,8 +590117,13 @@
        },
        {
         "daf": "51b",
-        "endVilnaLine": 34,
+        "endVilnaLine": 33,
         "startVilnaLine": 32
+       },
+       {
+        "daf": "51b",
+        "endVilnaLine": 34,
+        "startVilnaLine": 33
        },
        {
         "daf": "51b",
@@ -590043,8 +590137,8 @@
        },
        {
         "daf": "51b",
-        "endVilnaLine": 35,
-        "startVilnaLine": 35
+        "endVilnaLine": 36,
+        "startVilnaLine": 36
        }
       ],
       "verdict": "SUPPORTED"
@@ -590060,7 +590154,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: היה מהלך בהיכל עד שמגיע לבין שתי הפרוכת",
+      "note": "Verified Hebrew: עד שמגיע לבין שתי הפרוכת",
       "path": "argumentFlow[yoma-051b-l13].label",
       "supportingLines": [
        {
@@ -590146,9 +590240,14 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: היה מהלך בהיכל עד שמגיע לבין שתי הפרוכת | המבדילות בין הקדש ובין קדש הקדשים | וביניהן אמה | נכנס ומהלך לתוכו למערב | אחת חיצונה ואחת פנימית: וביניהן. אויר אמה",
+      "note": "Verified Hebrew: היה מהלך בהיכל | עד שמגיע לבין שתי הפרוכת | המבדילות בין הקדש ובין | וביניהן אמה | נכנס ומהלך | אחת חיצונה | וביניהן. אויר אמה",
       "path": "argumentFlow[yoma-051b-l13].text",
       "supportingLines": [
+       {
+        "daf": "51b",
+        "endVilnaLine": 13,
+        "startVilnaLine": 13
+       },
        {
         "daf": "51b",
         "endVilnaLine": 14,
@@ -590156,13 +590255,18 @@
        },
        {
         "daf": "51b",
-        "endVilnaLine": 15,
+        "endVilnaLine": 14,
         "startVilnaLine": 14
        },
        {
         "daf": "51b",
         "endVilnaLine": 15,
         "startVilnaLine": 15
+       },
+       {
+        "daf": "51b",
+        "endVilnaLine": 13,
+        "startVilnaLine": 13
        },
        {
         "daf": "51b",
@@ -590180,7 +590284,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "'ruling' fits because lines 13 to 15 are the Mishnah stating the High Priest's procedure.",
+      "note": "The Mishnah on lines 13 to 15 states how the High Priest proceeds, which is a ruling of procedure.",
       "path": "argumentFlow[yoma-051b-l13].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -590196,13 +590300,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ר' יוסי אומר לא היתה שם אלא פרוכת אחת בלבד",
+      "note": "Verified Hebrew: היתה שם אלא פרוכת אחת בלבד",
       "path": "argumentFlow[yoma-051b-l15].label",
       "supportingLines": [
        {
         "daf": "51b",
         "endVilnaLine": 16,
-        "startVilnaLine": 15
+        "startVilnaLine": 16
        }
       ],
       "verdict": "SUPPORTED"
@@ -590306,18 +590410,28 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ר' יוסי אומר לא היתה שם אלא פרוכת אחת בלבד | שנאמר והבדילה הפרוכת לכם בין הקדש ובין קדש הקדשים",
+      "note": "Verified Hebrew: היתה שם אלא פרוכת אחת בלבד | בלבד שנאמר | והבדילה הפרוכת לכם בין הקדש ובין | קדש הקדשים",
       "path": "argumentFlow[yoma-051b-l15].text",
       "supportingLines": [
        {
         "daf": "51b",
         "endVilnaLine": 16,
-        "startVilnaLine": 15
+        "startVilnaLine": 16
+       },
+       {
+        "daf": "51b",
+        "endVilnaLine": 16,
+        "startVilnaLine": 16
+       },
+       {
+        "daf": "51b",
+        "endVilnaLine": 17,
+        "startVilnaLine": 17
        },
        {
         "daf": "51b",
         "endVilnaLine": 18,
-        "startVilnaLine": 16
+        "startVilnaLine": 18
        }
       ],
       "verdict": "SUPPORTED"
@@ -590325,7 +590439,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "'dispute' fits because R. Yosei on lines 15 to 18 disagrees with the first view about the number of curtains.",
+      "note": "R. Yosei on lines 15 to 18 disagrees with the first view's two curtains.",
       "path": "argumentFlow[yoma-051b-l15].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -590417,7 +590531,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "'challenge' fits because שפיר קאמר on line 18 presses R. Yosei's case against the Rabbis.",
+      "note": "Lines 18 and 19 press the Rabbis with the strength of R. Yosei's verse.",
       "path": "argumentFlow[yoma-051b-l18].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -590433,7 +590547,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ורבנן אמרי לך הני מילי במשכן",
+      "note": "Verified Hebrew: הני מילי במשכן",
       "path": "argumentFlow[yoma-051b-l19].label",
       "supportingLines": [
        {
@@ -590471,9 +590585,14 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ורבנן אמרי לך הני מילי במשכן",
+      "note": "Verified Hebrew: ורבנן אמרי לך | הני מילי במשכן",
       "path": "argumentFlow[yoma-051b-l19].text",
       "supportingLines": [
+       {
+        "daf": "51b",
+        "endVilnaLine": 19,
+        "startVilnaLine": 19
+       },
        {
         "daf": "51b",
         "endVilnaLine": 19,
@@ -590485,7 +590604,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "'answer' fits because ורבנן אמרי לך on line 19 is the Rabbis' reply.",
+      "note": "Line 19 is the Rabbis' reply that the verse speaks of the Tabernacle.",
       "path": "argumentFlow[yoma-051b-l19].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -590501,17 +590620,17 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: אבל במקדש שני כיון דלא הואי אמה טרקסין | ואיסתפקא להו לרבנן בקדושתיה אי כלפנים אי כלחוץ | ועבוד שתי פרוכת",
+      "note": "Verified Hebrew: אבל במקדש שני כיון דלא הואי אמה | ואיסתפקא להו לרבנן בקדושתיה | ועבוד שתי פרוכת",
       "path": "argumentFlow[yoma-051b-l20].label",
       "supportingLines": [
        {
         "daf": "51b",
-        "endVilnaLine": 21,
+        "endVilnaLine": 20,
         "startVilnaLine": 20
        },
        {
         "daf": "51b",
-        "endVilnaLine": 23,
+        "endVilnaLine": 22,
         "startVilnaLine": 22
        },
        {
@@ -590621,7 +590740,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: אבל במקדש שני כיון דלא הואי אמה טרקסין | ובמקדש ראשון הוא דהואי | ואיסתפקא להו לרבנן בקדושתיה אי כלפנים אי כלחוץ | ועבוד שתי פרוכת | כך נקראת כותל מחיצה שהפסיק במקדש ראשון | שהיה גבוה (מאה) אמה לא עשאוהו לפי שלא היו עוביה אלא אמה ואינה יכולה לעמוד בגובה | ולהוסיף על עוביה אי אפשר דכתיב הכל בכתב מיד ה' עלי",
+      "note": "Verified Hebrew: דלא הואי אמה טרקסין | ובמקדש ראשון הוא דהואי | ואיסתפקא להו לרבנן בקדושתיה | אי כלפנים אי כלחוץ | ועבוד שתי פרוכת | כך נקראת כותל מחיצה שהפסיק במקדש ראשון | אבל במקדש שני שהיה גבוה | לפי שלא היו עוביה אלא אמה ואינה יכולה לעמוד בגובה | ולהוסיף על עוביה אי אפשר | דכתיב הכל בכתב מיד ה' עלי",
       "path": "argumentFlow[yoma-051b-l20].text",
       "supportingLines": [
        {
@@ -590633,6 +590752,11 @@
         "daf": "51b",
         "endVilnaLine": 21,
         "startVilnaLine": 21
+       },
+       {
+        "daf": "51b",
+        "endVilnaLine": 22,
+        "startVilnaLine": 22
        },
        {
         "daf": "51b",
@@ -590658,6 +590782,16 @@
         "daf": "51b",
         "endVilnaLine": 18,
         "startVilnaLine": 18
+       },
+       {
+        "daf": "51b",
+        "endVilnaLine": 18,
+        "startVilnaLine": 18
+       },
+       {
+        "daf": "51b",
+        "endVilnaLine": 18,
+        "startVilnaLine": 18
        }
       ],
       "verdict": "SUPPORTED"
@@ -590665,7 +590799,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "'explanation' fits because lines 20 to 23 explain why the Second Temple differed.",
+      "note": "Lines 20 to 23 explain why the Second Temple differed and needed two curtains.",
       "path": "argumentFlow[yoma-051b-l20].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -590673,7 +590807,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "'intermediate' fits a single question and answer that needs knowledge of three sanctuaries.",
+      "note": "One objection and one historical answer about three structures make this an intermediate topic.",
       "path": "difficulty",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -590681,18 +590815,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: שנאמר והבדילה הפרוכת לכם בין הקדש ובין קדש הקדשים | היה מהלך בהיכל עד שמגיע לבין שתי הפרוכת",
+      "note": "Verified Hebrew: והבדילה הפרוכת לכם בין הקדש ובין | ועבוד שתי פרוכת",
       "path": "display.hint",
       "supportingLines": [
        {
         "daf": "51b",
-        "endVilnaLine": 18,
-        "startVilnaLine": 16
+        "endVilnaLine": 17,
+        "startVilnaLine": 17
        },
        {
         "daf": "51b",
-        "endVilnaLine": 14,
-        "startVilnaLine": 13
+        "endVilnaLine": 23,
+        "startVilnaLine": 23
        }
       ],
       "verdict": "SUPPORTED"
@@ -590700,18 +590834,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: היה מהלך בהיכל עד שמגיע לבין שתי הפרוכת | ר' יוסי אומר לא היתה שם אלא פרוכת אחת בלבד",
+      "note": "Verified Hebrew: היתה שם אלא פרוכת אחת בלבד",
       "path": "display.title",
       "supportingLines": [
        {
         "daf": "51b",
-        "endVilnaLine": 14,
-        "startVilnaLine": 13
-       },
-       {
-        "daf": "51b",
         "endVilnaLine": 16,
-        "startVilnaLine": 15
+        "startVilnaLine": 16
        }
       ],
       "verdict": "SUPPORTED"
@@ -590719,7 +590848,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: היה מהלך בהיכל עד שמגיע לבין שתי הפרוכת | המבדילות בין הקדש ובין קדש הקדשים | וביניהן אמה | ר' יוסי אומר לא היתה שם אלא פרוכת אחת בלבד | שנאמר והבדילה הפרוכת לכם בין הקדש ובין קדש הקדשים | שפיר קאמר להו רבי יוסי לרבנן | ורבנן אמרי לך הני מילי במשכן | אבל במקדש שני כיון דלא הואי אמה טרקסין | ובמקדש ראשון הוא דהואי | ואיסתפקא להו לרבנן בקדושתיה אי כלפנים אי כלחוץ | ועבוד שתי פרוכת",
+      "note": "Verified Hebrew: עד שמגיע לבין שתי הפרוכת | וביניהן אמה | היתה שם אלא פרוכת אחת בלבד | והבדילה הפרוכת לכם בין הקדש ובין | שפיר קאמר להו רבי יוסי לרבנן | הני מילי במשכן | דלא הואי אמה טרקסין | ובמקדש ראשון הוא דהואי | אי כלפנים אי כלחוץ | ועבוד שתי פרוכת",
       "path": "display.whats",
       "supportingLines": [
        {
@@ -590730,22 +590859,17 @@
        {
         "daf": "51b",
         "endVilnaLine": 15,
-        "startVilnaLine": 14
-       },
-       {
-        "daf": "51b",
-        "endVilnaLine": 15,
         "startVilnaLine": 15
        },
        {
         "daf": "51b",
         "endVilnaLine": 16,
-        "startVilnaLine": 15
+        "startVilnaLine": 16
        },
        {
         "daf": "51b",
-        "endVilnaLine": 18,
-        "startVilnaLine": 16
+        "endVilnaLine": 17,
+        "startVilnaLine": 17
        },
        {
         "daf": "51b",
@@ -590783,12 +590907,12 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: המבדילות בין הקדש ובין קדש הקדשים | היה מהלך בהיכל עד שמגיע לבין שתי הפרוכת | ר' יוסי אומר לא היתה שם אלא פרוכת אחת בלבד",
+      "note": "Verified Hebrew: המבדילות בין הקדש ובין | עד שמגיע לבין שתי הפרוכת | היתה שם אלא פרוכת אחת בלבד",
       "path": "glossary[0].en",
       "supportingLines": [
        {
         "daf": "51b",
-        "endVilnaLine": 15,
+        "endVilnaLine": 14,
         "startVilnaLine": 14
        },
        {
@@ -590799,7 +590923,21 @@
        {
         "daf": "51b",
         "endVilnaLine": 16,
-        "startVilnaLine": 15
+        "startVilnaLine": 16
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: פרוכת אחת",
+      "path": "glossary[0].he",
+      "supportingLines": [
+       {
+        "daf": "51b",
+        "endVilnaLine": 16,
+        "startVilnaLine": 16
        }
       ],
       "verdict": "SUPPORTED"
@@ -590808,26 +590946,12 @@
       "boundarySafe": true,
       "crossReference": false,
       "note": "Verified Hebrew: והבדילה הפרוכת",
-      "path": "glossary[0].he",
+      "path": "glossary[0].translit",
       "supportingLines": [
        {
         "daf": "51b",
         "endVilnaLine": 17,
         "startVilnaLine": 17
-       }
-      ],
-      "verdict": "SUPPORTED"
-     },
-     {
-      "boundarySafe": true,
-      "crossReference": false,
-      "note": "Verified Hebrew: אלא פרוכת אחת",
-      "path": "glossary[0].translit",
-      "supportingLines": [
-       {
-        "daf": "51b",
-        "endVilnaLine": 16,
-        "startVilnaLine": 16
        }
       ],
       "verdict": "SUPPORTED"
@@ -590882,12 +591006,17 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ואיסתפקא להו לרבנן בקדושתיה אי כלפנים אי כלחוץ | לקלוט ביניהן אויר מקום המחיצה",
+      "note": "Verified Hebrew: וביניהן אמה | ואיסתפקא להו לרבנן בקדושתיה | לקלוט ביניהן אויר מקום המחיצה",
       "path": "learning.ahaMoment",
       "supportingLines": [
        {
         "daf": "51b",
-        "endVilnaLine": 23,
+        "endVilnaLine": 15,
+        "startVilnaLine": 15
+       },
+       {
+        "daf": "51b",
+        "endVilnaLine": 22,
         "startVilnaLine": 22
        },
        {
@@ -590901,7 +591030,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ורבנן אמרי לך הני מילי במשכן | אבל במקדש שני כיון דלא הואי אמה טרקסין | ואיסתפקא להו לרבנן בקדושתיה אי כלפנים אי כלחוץ | ועבוד שתי פרוכת | לקלוט ביניהן אויר מקום המחיצה",
+      "note": "Verified Hebrew: הני מילי במשכן | דלא הואי אמה טרקסין | אי כלפנים אי כלחוץ | ועבוד שתי פרוכת | לקלוט ביניהן אויר מקום המחיצה",
       "path": "learning.coreMove",
       "supportingLines": [
        {
@@ -590935,23 +591064,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: שנאמר והבדילה הפרוכת לכם בין הקדש ובין קדש הקדשים | שפיר קאמר להו רבי יוסי לרבנן | היה מהלך בהיכל עד שמגיע לבין שתי הפרוכת | וביניהן אמה",
+      "note": "Verified Hebrew: והבדילה הפרוכת לכם בין הקדש ובין | שפיר קאמר להו רבי יוסי לרבנן | וביניהן אמה",
       "path": "learning.coreTension",
       "supportingLines": [
        {
         "daf": "51b",
-        "endVilnaLine": 18,
-        "startVilnaLine": 16
+        "endVilnaLine": 17,
+        "startVilnaLine": 17
        },
        {
         "daf": "51b",
         "endVilnaLine": 19,
         "startVilnaLine": 18
-       },
-       {
-        "daf": "51b",
-        "endVilnaLine": 14,
-        "startVilnaLine": 13
        },
        {
         "daf": "51b",
@@ -590964,18 +591088,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: היה מהלך בהיכל עד שמגיע לבין שתי הפרוכת | שנאמר והבדילה הפרוכת לכם בין הקדש ובין קדש הקדשים | ורבנן אמרי לך הני מילי במשכן",
+      "note": "Verified Hebrew: עד שמגיע לבין שתי הפרוכת | ורבנן אמרי לך",
       "path": "learning.learnerQuestion",
       "supportingLines": [
        {
         "daf": "51b",
         "endVilnaLine": 14,
         "startVilnaLine": 13
-       },
-       {
-        "daf": "51b",
-        "endVilnaLine": 18,
-        "startVilnaLine": 16
        },
        {
         "daf": "51b",
@@ -590988,7 +591107,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ורבנן אמרי לך הני מילי במשכן",
+      "note": "Verified Hebrew: הני מילי במשכן",
       "path": "learning.learningBlocker",
       "supportingLines": [
        {
@@ -591002,7 +591121,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ורבנן אמרי לך הני מילי במשכן | ובמקדש ראשון הוא דהואי | ואיסתפקא להו לרבנן בקדושתיה אי כלפנים אי כלחוץ | ועבוד שתי פרוכת",
+      "note": "Verified Hebrew: הני מילי במשכן | ובמקדש ראשון הוא דהואי | ואיסתפקא להו לרבנן בקדושתיה | ועבוד שתי פרוכת",
       "path": "learning.memoryAnchor",
       "supportingLines": [
        {
@@ -591017,7 +591136,7 @@
        },
        {
         "daf": "51b",
-        "endVilnaLine": 23,
+        "endVilnaLine": 22,
         "startVilnaLine": 22
        },
        {
@@ -591031,7 +591150,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ורבנן אמרי לך הני מילי במשכן | ועבוד שתי פרוכת תנו רבנן",
+      "note": "Verified Hebrew: ורבנן אמרי לך | ועבוד שתי פרוכת",
       "path": "learning.resolution",
       "supportingLines": [
        {
@@ -591050,23 +591169,23 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: אבל במקדש שני כיון דלא הואי אמה טרקסין | ואיסתפקא להו לרבנן בקדושתיה אי כלפנים אי כלחוץ | ועבוד שתי פרוכת",
+      "note": "Verified Hebrew: ואיסתפקא להו לרבנן בקדושתיה | ובמקדש ראשון הוא דהואי | אי כלפנים אי כלחוץ",
       "path": "learning.takeaway.text",
       "supportingLines": [
        {
         "daf": "51b",
+        "endVilnaLine": 22,
+        "startVilnaLine": 22
+       },
+       {
+        "daf": "51b",
         "endVilnaLine": 21,
-        "startVilnaLine": 20
+        "startVilnaLine": 21
        },
        {
         "daf": "51b",
         "endVilnaLine": 23,
         "startVilnaLine": 22
-       },
-       {
-        "daf": "51b",
-        "endVilnaLine": 23,
-        "startVilnaLine": 23
        }
       ],
       "verdict": "SUPPORTED"
@@ -591074,7 +591193,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "'conceptual' fits because lines 20 to 23 trace the two curtains to a doubt about sanctity.",
+      "note": "The takeaway is about the reason for two curtains, an idea rather than a ruling.",
       "path": "learning.takeaway.type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -591082,7 +591201,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ורבנן אמרי לך הני מילי במשכן | אבל במקדש שני כיון דלא הואי אמה טרקסין | ואיסתפקא להו לרבנן בקדושתיה אי כלפנים אי כלחוץ | ועבוד שתי פרוכת",
+      "note": "Verified Hebrew: הני מילי במשכן | דלא הואי אמה טרקסין | ואיסתפקא להו לרבנן בקדושתיה | ועבוד שתי פרוכת",
       "path": "misconceptions[0].correction",
       "supportingLines": [
        {
@@ -591097,7 +591216,7 @@
        },
        {
         "daf": "51b",
-        "endVilnaLine": 23,
+        "endVilnaLine": 22,
         "startVilnaLine": 22
        },
        {
@@ -591111,13 +591230,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: שפיר קאמר להו רבי יוסי לרבנן",
+      "note": "Verified Hebrew: ורבנן אמרי לך",
       "path": "misconceptions[0].misconception",
       "supportingLines": [
        {
         "daf": "51b",
         "endVilnaLine": 19,
-        "startVilnaLine": 18
+        "startVilnaLine": 19
        }
       ],
       "verdict": "SUPPORTED"
@@ -591125,7 +591244,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ובמקדש ראשון הוא דהואי | אבל במקדש שני כיון דלא הואי אמה טרקסין | שהיה גבוה (מאה) אמה לא עשאוהו לפי שלא היו עוביה אלא אמה ואינה יכולה לעמוד בגובה",
+      "note": "Verified Hebrew: ובמקדש ראשון הוא דהואי | אבל במקדש שני כיון דלא הואי אמה | ואינה יכולה לעמוד בגובה",
       "path": "misconceptions[1].correction",
       "supportingLines": [
        {
@@ -591135,7 +591254,7 @@
        },
        {
         "daf": "51b",
-        "endVilnaLine": 21,
+        "endVilnaLine": 20,
         "startVilnaLine": 20
        },
        {
@@ -591149,7 +591268,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: אבל במקדש שני כיון דלא הואי אמה טרקסין",
+      "note": "Verified Hebrew: דלא הואי אמה טרקסין",
       "path": "misconceptions[1].misconception",
       "supportingLines": [
        {
@@ -591163,7 +591282,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ורבנן אמרי לך הני מילי במשכן | אבל במקדש שני כיון דלא הואי אמה טרקסין | ובמקדש ראשון הוא דהואי",
+      "note": "Verified Hebrew: הני מילי במשכן | אבל במקדש שני כיון דלא הואי אמה | ובמקדש ראשון הוא דהואי",
       "path": "prerequisiteKnowledge[0]",
       "supportingLines": [
        {
@@ -591173,7 +591292,7 @@
        },
        {
         "daf": "51b",
-        "endVilnaLine": 21,
+        "endVilnaLine": 20,
         "startVilnaLine": 20
        },
        {
@@ -591187,7 +591306,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ורבנן אמרי לך הני מילי במשכן | אבל במקדש שני כיון דלא הואי אמה טרקסין | ואיסתפקא להו לרבנן בקדושתיה אי כלפנים אי כלחוץ | ועבוד שתי פרוכת",
+      "note": "Verified Hebrew: הני מילי במשכן | דלא הואי אמה טרקסין | ואיסתפקא להו לרבנן בקדושתיה | ועבוד שתי פרוכת",
       "path": "quizSeeds[0].answer",
       "supportingLines": [
        {
@@ -591202,7 +591321,7 @@
        },
        {
         "daf": "51b",
-        "endVilnaLine": 23,
+        "endVilnaLine": 22,
         "startVilnaLine": 22
        },
        {
@@ -591216,18 +591335,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: שנאמר והבדילה הפרוכת לכם בין הקדש ובין קדש הקדשים | ורבנן אמרי לך הני מילי במשכן",
+      "note": "Verified Hebrew: והבדילה הפרוכת לכם בין הקדש ובין",
       "path": "quizSeeds[0].question",
       "supportingLines": [
        {
         "daf": "51b",
-        "endVilnaLine": 18,
-        "startVilnaLine": 16
-       },
-       {
-        "daf": "51b",
-        "endVilnaLine": 19,
-        "startVilnaLine": 19
+        "endVilnaLine": 17,
+        "startVilnaLine": 17
        }
       ],
       "verdict": "SUPPORTED"
@@ -591355,9 +591469,14 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ואיסתפקא להו לרבנן בקדושתיה אי כלפנים אי כלחוץ | ואיסתפקא להו. במקום המחיצה",
+      "note": "Verified Hebrew: ואיסתפקא להו לרבנן בקדושתיה | אי כלפנים אי כלחוץ | במקום המחיצה",
       "path": "quizSeeds[1].answer",
       "supportingLines": [
+       {
+        "daf": "51b",
+        "endVilnaLine": 22,
+        "startVilnaLine": 22
+       },
        {
         "daf": "51b",
         "endVilnaLine": 23,
@@ -591374,12 +591493,12 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ואיסתפקא להו לרבנן בקדושתיה אי כלפנים אי כלחוץ",
+      "note": "Verified Hebrew: ואיסתפקא להו לרבנן בקדושתיה",
       "path": "quizSeeds[1].question",
       "supportingLines": [
        {
         "daf": "51b",
-        "endVilnaLine": 23,
+        "endVilnaLine": 22,
         "startVilnaLine": 22
        }
       ],
@@ -591508,14 +591627,9 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: היה מהלך בהיכל עד שמגיע לבין שתי הפרוכת | וביניהן אמה | ר' יוסי אומר לא היתה שם אלא פרוכת אחת בלבד",
+      "note": "Verified Hebrew: וביניהן אמה | היתה שם אלא פרוכת אחת בלבד",
       "path": "visualizableElements[0].item",
       "supportingLines": [
-       {
-        "daf": "51b",
-        "endVilnaLine": 14,
-        "startVilnaLine": 13
-       },
        {
         "daf": "51b",
         "endVilnaLine": 15,
@@ -591524,7 +591638,7 @@
        {
         "daf": "51b",
         "endVilnaLine": 16,
-        "startVilnaLine": 15
+        "startVilnaLine": 16
        }
       ],
       "verdict": "SUPPORTED"
@@ -591532,7 +591646,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "'contrast' fits because lines 13 to 18 set two curtains against one.",
+      "note": "Two curtains set against one curtain is a contrast.",
       "path": "visualizableElements[0].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -591540,7 +591654,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ורבנן אמרי לך הני מילי במשכן | ובמקדש ראשון הוא דהואי | ועבוד שתי פרוכת",
+      "note": "Verified Hebrew: הני מילי במשכן | ובמקדש ראשון הוא דהואי | ועבוד שתי פרוכת",
       "path": "visualizableElements[1].item",
       "supportingLines": [
        {
@@ -591564,120 +591678,119 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "'comparison' fits because it lines up what divided the space in the Tabernacle, First Temple and Second Temple.",
+      "note": "It lines up the divider in three structures, which is a comparison.",
       "path": "visualizableElements[1].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
      }
     ],
-    "reviewId": "mc1-51b-l1",
+    "reviewId": "mc1-51b-l2",
     "staleContentSweep": {
      "entries": [
       {
        "category": "stale_original_error",
        "found": false,
-       "note": "Compared every authored field of this topic with the Hebrew on lines 13 to 23; found no leftover error."
+       "note": "Checked s02 fields against lines 13 to 23; curtain count, temples and the doubt all agree with the Hebrew."
       },
       {
        "category": "stale_speaker_or_attribution",
        "found": false,
-       "note": "Checked speakers named in the steps, glossary and quiz against lines 13 to 23."
+       "note": "Speakers checked: Mishnah first view, R. Yosei, Gemara and the Rabbis' reply are credited as on lines 13 to 23."
       },
       {
        "category": "contradictory_speaker_attribution",
        "found": false,
-       "note": "Compared attributions across summary, steps, learning fields and quiz; they agree."
+       "note": "Title, steps, takeaway and quizzes consistently give one curtain to R. Yosei and two to the first view."
       },
       {
        "category": "old_conclusion_in_secondary_field",
        "found": false,
-       "note": "Read hint, takeaway, memory anchor and misconceptions against the resolution; same conclusion."
+       "note": "Takeaway and memory anchor repeat the doubt explanation and claim no decision between the views."
       },
       {
        "category": "false_closure",
        "found": false,
-       "note": "Checked resolution, takeaway and empty finalRuling; no open point is presented as decided."
+       "note": "Resolution says the Gemara does not decide between Rabbis and R. Yosei; finalRuling is empty."
       },
       {
        "category": "next_daf_content_leaked_backward",
        "found": false,
-       "note": "Checked closing claims against lines 13 to 23 and the next-amud lines; nothing from 52a is stated."
+       "note": "Fields stop at the two curtains and do not use the 52a discussion of the cubit's doubt by R. Natan."
       },
       {
        "category": "claim_unsupported_by_physical_daf",
        "found": false,
-       "note": "Each claim has a Gemara or Rashi quote on this amud, apart from marked background from 51a where present."
+       "note": "Rashi claims on height, thickness, verse and enclosing are on Rashi 13 to 21."
       },
       {
        "category": "stale_quiz_question_or_answer",
        "found": false,
-       "note": "Read both quiz questions and answers against lines 13 to 23."
+       "note": "Both s02 quiz answers match lines 19 to 23."
       },
       {
        "category": "stale_final_ruling",
        "found": false,
-       "note": "finalRuling is empty, which suits a discussion with no stated ruling."
+       "note": "finalRuling is empty; the Mishnah dispute is not ruled on here."
       },
       {
        "category": "stale_summary",
        "found": false,
-       "note": "Compared the whats text (and page summary where it covers this topic) with the Hebrew in order."
+       "note": "The page summary's Mishnah and curtain part and the whats field follow lines 13 to 23."
       },
       {
        "category": "stale_learning_field",
        "found": false,
-       "note": "Read all learning fields against lines 13 to 23."
+       "note": "All learning fields of s02 compared with lines 13 to 23; consistent."
       },
       {
        "category": "stale_misconception",
        "found": false,
-       "note": "Checked both misconceptions and their corrections against the lines."
+       "note": "Both s02 misconceptions are corrected in line with lines 19 to 22."
       },
       {
        "category": "stale_related_sugya_description",
        "found": false,
-       "note": "Checked relatedSugyot and requiresUnderstanding ids; they carry no descriptive prose."
+       "note": "s02 links only to the path topic on this amud, which depends on the curtain count."
       },
       {
        "category": "stale_visualizable_element_prose",
        "found": false,
-       "note": "Checked both visualizable element items against the lines."
+       "note": "The two visual items give the two views and the three structures as on the page."
       },
       {
        "category": "source_refs_no_longer_supporting_claim",
        "found": false,
-       "note": "Compared each step and quiz source line list with the words it rests on."
+       "note": "Step and quiz source links for s02 point to lines 13 to 23 carrying the cited words."
       },
       {
        "category": "reference_outside_declared_line_range",
        "found": false,
-       "note": "Checked that quotes and source lines stay within lines 13 to 23."
+       "note": "No s02 field rests on lines outside 13 to 23."
       }
      ]
     }
    },
    "firstPass": {
     "evidence": {
-     "reviewId": "mc1-51b-d1",
-     "summary": "First source-first pass under the measured process. Blind reviewer mc1-51b-d1 (opus) and mc1-51b-d2 (sonnet) read the Hebrew first from seeded packets of the page as found; agent ids, findings and verbatim hand-backs are kept in the assurance record evidence. The page needs repair: see the lead's and the independent adjudicators' rulings in that evidence. Every topic is re-reviewed."
-    },
-    "reviewId": "mc1-51b-d1",
-    "reviewedSemanticFingerprint": "c4c99a88f28f20315d8b72bdc8e40da9764cfa7ca6b7725c517ccbd2fbb34662",
-    "reviewedSourceFingerprint": "b2be95f3c93f6de379d7cf7c5584cf341482dd7f48e3a6a044a92b86255d1c4b",
-    "reviewerContextId": "ae0d5fc0cb905c30d",
-    "sourceFirst": true,
-    "verdict": "REPAIR_REQUIRED"
-   },
-   "repairRef": "61b3fee3f6dd536e219c2930cde8bef79e3cbd92",
-   "secondPass": {
-    "evidence": {
      "reviewId": "mc1-51b-c1",
-     "summary": "Second source-first pass on the final page under the measured process. Blind reviewer mc1-51b-c1 (opus) read the Hebrew first from a seeded packet of this exact page and reported no S1 or S2 against the page as it stands; mc1-51b-c2 (sonnet) did the same. Planted-error scores and the independent rulings are in the assurance record."
+     "summary": "First source-first pass under the measured process. Blind reviewer mc1-51b-c1 (opus) read the Hebrew first from a seeded packet of the page as found. No S1 or S2 was confirmed on this topic and the repair of the page does not change it; rulings and hand-backs are in the assurance record evidence."
     },
     "reviewId": "mc1-51b-c1",
     "reviewedSemanticFingerprint": "89ffc38757c0e5ff04638f206a9c8d5f470adf6f1b4ff5be854d4b32057bfea5",
     "reviewedSourceFingerprint": "33c7bc80233fcbf505f8fb98affcec77d3b9427d5895df28a315d09c3e395c99",
     "reviewerContextId": "a07a26d8a07ef1f63",
+    "sourceFirst": true,
+    "verdict": "VERIFIED"
+   },
+   "secondPass": {
+    "evidence": {
+     "reviewId": "mc1-51b-c5",
+     "summary": "Second source-first pass on the final page under the measured process. Blind reviewer mc1-51b-c5 (opus) read the Hebrew first from a seeded packet of this exact page and reported no S1 or S2 against the page as it stands; mc1-51b-c3 (opus), mc1-51b-c4 (sonnet), mc1-51b-c6 (sonnet) did the same. Planted-error scores and the independent rulings are in the assurance record."
+    },
+    "reviewId": "mc1-51b-c5",
+    "reviewedSemanticFingerprint": "89ffc38757c0e5ff04638f206a9c8d5f470adf6f1b4ff5be854d4b32057bfea5",
+    "reviewedSourceFingerprint": "33c7bc80233fcbf505f8fb98affcec77d3b9427d5895df28a315d09c3e395c99",
+    "reviewerContextId": "acf36a21a368f9c26",
     "sourceFirst": true,
     "verdict": "CONFIRMED"
    },
@@ -591687,12 +591800,12 @@
    "sugyaId": "yoma-051b-s02"
   },
   "yoma-051b-s03": {
-   "certifiedAtCommit": "8ef91458d8fd905fdeeef50ce759d7f51b06f744",
+   "certifiedAtCommit": "40b6cf0d8baea784c9af239c6058ab82e7aba53a",
    "daf": "51b",
    "finalAudit": {
     "auditedSemanticFingerprint": "eec923b917ad4663b3b6eda86bcf831a59e56ac7ad62ed0aba21fb201fdf915b",
     "auditedSourceFingerprint": "90605a2f7789cfd435fcf32e6a0f42fd250ac597a75a5fbc8d1308b80d4584ed",
-    "auditorContextId": "a7a3f614dfcab50ba",
+    "auditorContextId": "a9cb387ec50252ed3",
     "boundaryLeakageSweep": [
      {
       "importsNextDafConclusion": false,
@@ -591816,7 +591929,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "'dispute' fits because lines 23 to 26 give three differing paths in a baraita.",
+      "note": "The baraita on lines 23 to 26 records three differing opinions about the path.",
       "path": "argumentFlow[yoma-051b-l23].type"
      },
      {
@@ -591831,7 +591944,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "'explanation' fits because lines 26 to 28 identify the holder of 'some say'.",
+      "note": "Lines 26 to 28 identify and account for the anonymous third view.",
       "path": "argumentFlow[yoma-051b-l26].type"
      },
      {
@@ -591846,7 +591959,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "'explanation' fits because lines 28 and 29 give the premise behind R. Yehuda's path.",
+      "note": "Lines 28 and 29 give the ground of R. Yehuda's path, the southern entrance.",
       "path": "argumentFlow[yoma-051b-l28].type"
      },
      {
@@ -591861,7 +591974,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "'question' fits because lines 29 to 31 ask whose view of the entrance R. Meir follows.",
+      "note": "Lines 29 to 31 ask whom R. Meir follows and press both options.",
       "path": "argumentFlow[yoma-051b-l29].type"
      },
      {
@@ -591876,7 +591989,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "'answer' fits because לעולם on line 31 opens the reply to the question about R. Meir.",
+      "note": "Lines 31 to 34 open with leolam and resolve the question about R. Meir.",
       "path": "argumentFlow[yoma-051b-l31].type"
      },
      {
@@ -591891,12 +592004,12 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "'answer' fits because ואיבעית אימא on line 34 opens an alternative reply.",
+      "note": "Lines 34 and 35 open an alternative resolution with ibaeit eima.",
       "path": "argumentFlow[yoma-051b-l34].type"
      },
      {
       "importsNextDafConclusion": false,
-      "note": "'intermediate' fits a path dispute resolved by the position of the entrance and the tables.",
+      "note": "Following three paths, two entrance positions and a table arrangement is of middling difficulty.",
       "path": "difficulty"
      },
      {
@@ -591986,7 +592099,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "'conceptual' fits because the lines explain the paths by entrance and layout rather than ruling on practice.",
+      "note": "The takeaway explains what underlies the paths, a conceptual point and not a ruling.",
       "path": "learning.takeaway.type"
      },
      {
@@ -592041,7 +592154,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "'diagram' fits because the three paths are spatial positions among altar, menorah, table and wall.",
+      "note": "Routes through a floor plan are best drawn as a diagram.",
       "path": "visualizableElements[0].type"
      },
      {
@@ -592051,7 +592164,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "'contrast' fits because lines 32 to 35 give two opposite table orientations.",
+      "note": "North to south against east to west is a contrast of two arrangements.",
       "path": "visualizableElements[1].type"
      }
     ],
@@ -592080,23 +592193,28 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: אשר לו אמר רחמנא משלו הוא מביא | משלו הוא מביא ולא משל ציבור | מתכפרים בו ת\"ל אשר לו | אשר לו כתב ביה תלתא זימני למעוטי ציבור | תלתא אשר לו כתיבי ביה בתרי קראי",
+      "note": "Verified Hebrew: דאשר לו אמר רחמנא | אשר לו משלו הוא מביא | ולא משל ציבור | אבל יביא משל אחיו הכהנים | אשר לו כתב ביה תלתא זימני | תלתא אשר לו כתיבי ביה בתרי",
       "path": "dafLevel.glossary[0].en",
       "supportingLines": [
        {
         "daf": "51b",
-        "endVilnaLine": 2,
+        "endVilnaLine": 1,
         "startVilnaLine": 1
        },
        {
         "daf": "51b",
-        "endVilnaLine": 3,
+        "endVilnaLine": 2,
         "startVilnaLine": 2
        },
        {
         "daf": "51b",
-        "endVilnaLine": 6,
-        "startVilnaLine": 5
+        "endVilnaLine": 3,
+        "startVilnaLine": 3
+       },
+       {
+        "daf": "51b",
+        "endVilnaLine": 5,
+        "startVilnaLine": 4
        },
        {
         "daf": "51b",
@@ -592114,7 +592232,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: אשר לו",
+      "note": "Verified Hebrew: דאשר לו אמר רחמנא",
       "path": "dafLevel.glossary[0].he",
       "supportingLines": [
        {
@@ -592142,13 +592260,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: אלא שאני בי גזא דאהרן דאפקריה רחמנא גבי אחיו הכהנים | אפקוריה אפקריה. לגבי הך כפרה",
+      "note": "Verified Hebrew: שאני בי גזא דאהרן | דאפקריה רחמנא גבי אחיו הכהנים | לגבי הך כפרה",
       "path": "dafLevel.glossary[1].en",
       "supportingLines": [
        {
         "daf": "51b",
         "endVilnaLine": 10,
         "startVilnaLine": 9
+       },
+       {
+        "daf": "51b",
+        "endVilnaLine": 10,
+        "startVilnaLine": 10
        },
        {
         "daf": "51b",
@@ -592180,8 +592303,8 @@
       "supportingLines": [
        {
         "daf": "51b",
-        "endVilnaLine": 10,
-        "startVilnaLine": 9
+        "endVilnaLine": 11,
+        "startVilnaLine": 11
        }
       ],
       "verdict": "SUPPORTED"
@@ -592189,7 +592312,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: הכא [גבי תמורה] נמי | הכא [גבי תמורה] נמי שאני בי גזא דאהרן דאפקריה רחמנא גבי אחיו הכהנים",
+      "note": "Verified Hebrew: הכא [גבי תמורה] נמי | נמי שאני בי גזא דאהרן",
       "path": "dafLevel.glossary[2].en",
       "supportingLines": [
        {
@@ -592199,7 +592322,7 @@
        },
        {
         "daf": "51b",
-        "endVilnaLine": 12,
+        "endVilnaLine": 11,
         "startVilnaLine": 11
        }
       ],
@@ -592236,18 +592359,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: המבדילות בין הקדש ובין קדש הקדשים | היה מהלך בהיכל עד שמגיע לבין שתי הפרוכת | וביניהן אמה | ר' יוסי אומר לא היתה שם אלא פרוכת אחת בלבד",
+      "note": "Verified Hebrew: המבדילות בין הקדש ובין | וביניהן אמה | היתה שם אלא פרוכת אחת בלבד",
       "path": "dafLevel.glossary[3].en",
       "supportingLines": [
        {
         "daf": "51b",
-        "endVilnaLine": 15,
-        "startVilnaLine": 14
-       },
-       {
-        "daf": "51b",
         "endVilnaLine": 14,
-        "startVilnaLine": 13
+        "startVilnaLine": 14
        },
        {
         "daf": "51b",
@@ -592257,7 +592375,7 @@
        {
         "daf": "51b",
         "endVilnaLine": 16,
-        "startVilnaLine": 15
+        "startVilnaLine": 16
        }
       ],
       "verdict": "SUPPORTED"
@@ -592265,22 +592383,8 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: והבדילה הפרוכת",
+      "note": "Verified Hebrew: פרוכת אחת",
       "path": "dafLevel.glossary[3].he",
-      "supportingLines": [
-       {
-        "daf": "51b",
-        "endVilnaLine": 17,
-        "startVilnaLine": 17
-       }
-      ],
-      "verdict": "SUPPORTED"
-     },
-     {
-      "boundarySafe": true,
-      "crossReference": false,
-      "note": "Verified Hebrew: אלא פרוכת אחת",
-      "path": "dafLevel.glossary[3].translit",
       "supportingLines": [
        {
         "daf": "51b",
@@ -592293,7 +592397,21 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ובמקדש ראשון הוא דהואי | אבל במקדש שני כיון דלא הואי אמה טרקסין | כך נקראת כותל מחיצה שהפסיק במקדש ראשון",
+      "note": "Verified Hebrew: והבדילה הפרוכת",
+      "path": "dafLevel.glossary[3].translit",
+      "supportingLines": [
+       {
+        "daf": "51b",
+        "endVilnaLine": 17,
+        "startVilnaLine": 17
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: ובמקדש ראשון הוא דהואי | אבל במקדש שני כיון דלא הואי אמה | כך נקראת כותל מחיצה שהפסיק במקדש ראשון",
       "path": "dafLevel.glossary[4].en",
       "supportingLines": [
        {
@@ -592303,7 +592421,7 @@
        },
        {
         "daf": "51b",
-        "endVilnaLine": 21,
+        "endVilnaLine": 20,
         "startVilnaLine": 20
        },
        {
@@ -592336,8 +592454,8 @@
       "supportingLines": [
        {
         "daf": "51b",
-        "endVilnaLine": 21,
-        "startVilnaLine": 20
+        "endVilnaLine": 18,
+        "startVilnaLine": 18
        }
       ],
       "verdict": "SUPPORTED"
@@ -592345,12 +592463,17 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: מאן יש אומרים אמר רב חסדא רבי יוסי היא דאמר פיתחא בצפון קאי | ורבי יהודה אמר לך פיתחא בדרום קאי",
+      "note": "Verified Hebrew: רבי יוסי היא דאמר פיתחא בצפון קאי | אמר רב חסדא רבי יוסי היא | ורבי יהודה אמר לך פיתחא בדרום קאי",
       "path": "dafLevel.glossary[5].en",
       "supportingLines": [
        {
         "daf": "51b",
         "endVilnaLine": 28,
+        "startVilnaLine": 27
+       },
+       {
+        "daf": "51b",
+        "endVilnaLine": 27,
         "startVilnaLine": 26
        },
        {
@@ -592364,7 +592487,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: דאמר פיתחא",
+      "note": "Verified Hebrew: פיתחא בצפון",
       "path": "dafLevel.glossary[5].he",
       "supportingLines": [
        {
@@ -592392,7 +592515,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ומשום שכינה לאו אורח ארעא | ואיבעית אימא לעולם מזרח ומערב מונחין | לאו אורח ארעא",
+      "note": "Verified Hebrew: ומשום שכינה לאו אורח ארעא | ואיבעית אימא לעולם מזרח ומערב מונחין | למיעל",
       "path": "dafLevel.glossary[6].en",
       "supportingLines": [
        {
@@ -592407,8 +592530,8 @@
        },
        {
         "daf": "51b",
-        "endVilnaLine": 35,
-        "startVilnaLine": 35
+        "endVilnaLine": 36,
+        "startVilnaLine": 36
        }
       ],
       "verdict": "SUPPORTED"
@@ -592430,7 +592553,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: לאו אורח ארעא",
+      "note": "Verified Hebrew: אורח ארעא",
       "path": "dafLevel.glossary[6].translit",
       "supportingLines": [
        {
@@ -592444,12 +592567,12 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: אשר לו אמר רחמנא משלו הוא מביא | בעיא דרבי אלעזר דלעיל דפר יוה\"כ | דהכהנים בקופיא הוא דמתכפרי ביה | משלו הוא מביא ולא משל ציבור | מתכפרים בו ת\"ל אשר לו | שנה הכתוב עליו לעכב | וליטעמיך אחיו הכהנים אי לאו דקנו בגויה היכי מכפר להו | אלא שאני בי גזא דאהרן דאפקריה רחמנא גבי אחיו הכהנים | הכא [גבי תמורה] נמי שאני בי גזא דאהרן דאפקריה רחמנא גבי אחיו הכהנים | היה מהלך בהיכל עד שמגיע לבין שתי הפרוכת | וביניהן אמה | ר' יוסי אומר לא היתה שם אלא פרוכת אחת בלבד | שנאמר והבדילה הפרוכת לכם בין הקדש ובין קדש הקדשים | שפיר קאמר להו רבי יוסי לרבנן | ורבנן אמרי לך הני מילי במשכן | אבל במקדש שני כיון דלא הואי אמה טרקסין | ואיסתפקא להו לרבנן בקדושתיה אי כלפנים אי כלחוץ | ועבוד שתי פרוכת | בין המזבח למנורה היה מהלך דברי ר\"י | ר\"מ אומר בין שלחן למזבח | ויש אומרים בין שלחן לכותל | מאן יש אומרים אמר רב חסדא רבי יוסי היא דאמר פיתחא בצפון קאי | ורבי יהודה אמר לך פיתחא בדרום קאי | לעולם כרבי יוסי סבירא ליה | שולחנות צפון ודרום מונחין ומפסקא ליה שלחן ולא מתעייל ליה | ואיבעית אימא לעולם מזרח ומערב מונחין | ומשום שכינה לאו אורח ארעא | לאו אורח ארעא",
+      "note": "Verified Hebrew: אמר רחמנא משלו | בעיא דרבי אלעזר דלעיל | דהכהנים בקופיא | ולא משל ציבור | אבל יביא משל אחיו הכהנים | שנה הכתוב עליו לעכב | בגויה היכי מכפר להו | דאפקריה רחמנא גבי אחיו הכהנים | הכא [גבי תמורה] נמי | עד שמגיע לבין שתי הפרוכת | וביניהן אמה | היתה שם אלא פרוכת אחת בלבד | והבדילה הפרוכת לכם בין הקדש ובין | שפיר קאמר להו רבי יוסי לרבנן | הני מילי במשכן | דלא הואי אמה טרקסין | אי כלפנים אי כלחוץ | ועבוד שתי פרוכת | בין המזבח למנורה היה מהלך | ר\"מ אומר בין שלחן למזבח | ויש אומרים בין שלחן לכותל | אמר רב חסדא רבי יוסי היא | רבי יוסי היא דאמר פיתחא בצפון קאי | ורבי יהודה אמר לך פיתחא בדרום קאי | לעולם כרבי יוסי סבירא ליה | שולחנות צפון ודרום מונחין | ומפסקא ליה שלחן ולא מתעייל ליה | ואיבעית אימא לעולם מזרח ומערב מונחין | ומשום שכינה לאו אורח ארעא | למיעל",
       "path": "dafLevel.summary",
       "supportingLines": [
        {
         "daf": "51b",
-        "endVilnaLine": 2,
+        "endVilnaLine": 1,
         "startVilnaLine": 1
        },
        {
@@ -592465,12 +592588,12 @@
        {
         "daf": "51b",
         "endVilnaLine": 3,
-        "startVilnaLine": 2
+        "startVilnaLine": 3
        },
        {
         "daf": "51b",
-        "endVilnaLine": 6,
-        "startVilnaLine": 5
+        "endVilnaLine": 5,
+        "startVilnaLine": 4
        },
        {
         "daf": "51b",
@@ -592480,16 +592603,16 @@
        {
         "daf": "51b",
         "endVilnaLine": 9,
-        "startVilnaLine": 8
-       },
-       {
-        "daf": "51b",
-        "endVilnaLine": 10,
         "startVilnaLine": 9
        },
        {
         "daf": "51b",
-        "endVilnaLine": 12,
+        "endVilnaLine": 10,
+        "startVilnaLine": 10
+       },
+       {
+        "daf": "51b",
+        "endVilnaLine": 11,
         "startVilnaLine": 11
        },
        {
@@ -592505,12 +592628,12 @@
        {
         "daf": "51b",
         "endVilnaLine": 16,
-        "startVilnaLine": 15
+        "startVilnaLine": 16
        },
        {
         "daf": "51b",
-        "endVilnaLine": 18,
-        "startVilnaLine": 16
+        "endVilnaLine": 17,
+        "startVilnaLine": 17
        },
        {
         "daf": "51b",
@@ -592554,8 +592677,13 @@
        },
        {
         "daf": "51b",
-        "endVilnaLine": 28,
+        "endVilnaLine": 27,
         "startVilnaLine": 26
+       },
+       {
+        "daf": "51b",
+        "endVilnaLine": 28,
+        "startVilnaLine": 27
        },
        {
         "daf": "51b",
@@ -592569,8 +592697,13 @@
        },
        {
         "daf": "51b",
-        "endVilnaLine": 34,
+        "endVilnaLine": 33,
         "startVilnaLine": 32
+       },
+       {
+        "daf": "51b",
+        "endVilnaLine": 34,
+        "startVilnaLine": 33
        },
        {
         "daf": "51b",
@@ -592584,8 +592717,8 @@
        },
        {
         "daf": "51b",
-        "endVilnaLine": 35,
-        "startVilnaLine": 35
+        "endVilnaLine": 36,
+        "startVilnaLine": 36
        }
       ],
       "verdict": "SUPPORTED"
@@ -592601,23 +592734,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: בין המזבח למנורה היה מהלך דברי ר\"י | ר\"מ אומר בין שלחן למזבח | ויש אומרים בין שלחן לכותל",
+      "note": "Verified Hebrew: תנו רבנן בין",
       "path": "argumentFlow[yoma-051b-l23].label",
       "supportingLines": [
        {
         "daf": "51b",
-        "endVilnaLine": 24,
+        "endVilnaLine": 23,
         "startVilnaLine": 23
-       },
-       {
-        "daf": "51b",
-        "endVilnaLine": 25,
-        "startVilnaLine": 24
-       },
-       {
-        "daf": "51b",
-        "endVilnaLine": 26,
-        "startVilnaLine": 25
        }
       ],
       "verdict": "SUPPORTED"
@@ -592721,7 +592844,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: תנו רבנן בין | בין המזבח למנורה היה מהלך דברי ר\"י | ר\"מ אומר בין שלחן למזבח | ויש אומרים בין שלחן לכותל | היה בוקע בהיכל דרך הדרום להלך בין מזבח הפנימי ולמנורה שהיא בדרום והולך עד הפרוכת | בין שולחן ולמזבח. דרך הצפון",
+      "note": "Verified Hebrew: תנו רבנן בין | בין המזבח למנורה היה מהלך | היה מהלך דברי ר\"י | ר\"מ אומר בין שלחן למזבח | ויש אומרים בין שלחן לכותל | דרך הדרום להלך | בין מזבח הפנימי ולמנורה שהיא בדרום והולך עד הפרוכת | ולמזבח. דרך הצפון",
       "path": "argumentFlow[yoma-051b-l23].text",
       "supportingLines": [
        {
@@ -592733,6 +592856,11 @@
         "daf": "51b",
         "endVilnaLine": 24,
         "startVilnaLine": 23
+       },
+       {
+        "daf": "51b",
+        "endVilnaLine": 24,
+        "startVilnaLine": 24
        },
        {
         "daf": "51b",
@@ -592753,6 +592881,11 @@
         "daf": "51b",
         "endVilnaLine": 23,
         "startVilnaLine": 23
+       },
+       {
+        "daf": "51b",
+        "endVilnaLine": 23,
+        "startVilnaLine": 23
        }
       ],
       "verdict": "SUPPORTED"
@@ -592760,7 +592893,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "'dispute' fits because lines 23 to 26 give three differing paths in a baraita.",
+      "note": "The baraita on lines 23 to 26 records three differing opinions about the path.",
       "path": "argumentFlow[yoma-051b-l23].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -592776,12 +592909,12 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: מאן יש אומרים אמר רב חסדא רבי יוסי היא דאמר פיתחא בצפון קאי",
+      "note": "Verified Hebrew: אמר רב חסדא רבי יוסי היא",
       "path": "argumentFlow[yoma-051b-l26].label",
       "supportingLines": [
        {
         "daf": "51b",
-        "endVilnaLine": 28,
+        "endVilnaLine": 27,
         "startVilnaLine": 26
        }
       ],
@@ -592862,13 +592995,28 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: מאן יש אומרים אמר רב חסדא רבי יוסי היא דאמר פיתחא בצפון קאי | דאמר במתני' לא היתה שם אלא פרוכת אחת | ואצל הכותל הצפוני היה ראשה כפול ופרופה בקרס זהב כלפי החוץ ובו נכנסין",
+      "note": "Verified Hebrew: מאן יש אומרים | אמר רב חסדא רבי יוסי היא | רבי יוסי היא דאמר פיתחא בצפון קאי | דאמר במתני' לא היתה שם אלא פרוכת אחת | ואצל הכותל הצפוני היה ראשה כפול ופרופה בקרס זהב | ובו נכנסין לפני ולפנים",
       "path": "argumentFlow[yoma-051b-l26].text",
       "supportingLines": [
        {
         "daf": "51b",
-        "endVilnaLine": 28,
+        "endVilnaLine": 26,
         "startVilnaLine": 26
+       },
+       {
+        "daf": "51b",
+        "endVilnaLine": 27,
+        "startVilnaLine": 26
+       },
+       {
+        "daf": "51b",
+        "endVilnaLine": 28,
+        "startVilnaLine": 27
+       },
+       {
+        "daf": "51b",
+        "endVilnaLine": 23,
+        "startVilnaLine": 23
        },
        {
         "daf": "51b",
@@ -592886,7 +593034,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "'explanation' fits because lines 26 to 28 identify the holder of 'some say'.",
+      "note": "Lines 26 to 28 identify and account for the anonymous third view.",
       "path": "argumentFlow[yoma-051b-l26].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -592983,7 +593131,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "'explanation' fits because lines 28 and 29 give the premise behind R. Yehuda's path.",
+      "note": "Lines 28 and 29 give the ground of R. Yehuda's path, the southern entrance.",
       "path": "argumentFlow[yoma-051b-l28].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -593085,7 +593233,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ורבי מאיר כמאן סבירא ליה | אי כרבי יהודה סבירא ליה ניעול כרבי יהודה אי כרבי יוסי סבירא ליה ניעול כר' יוסי",
+      "note": "Verified Hebrew: ורבי מאיר כמאן סבירא ליה | אי כרבי יהודה סבירא ליה ניעול כרבי יהודה | אי כרבי יוסי סבירא ליה ניעול כר' יוסי",
       "path": "argumentFlow[yoma-051b-l29].text",
       "supportingLines": [
        {
@@ -593095,8 +593243,13 @@
        },
        {
         "daf": "51b",
-        "endVilnaLine": 31,
+        "endVilnaLine": 30,
         "startVilnaLine": 29
+       },
+       {
+        "daf": "51b",
+        "endVilnaLine": 31,
+        "startVilnaLine": 30
        }
       ],
       "verdict": "SUPPORTED"
@@ -593104,7 +593257,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "'question' fits because lines 29 to 31 ask whose view of the entrance R. Meir follows.",
+      "note": "Lines 29 to 31 ask whom R. Meir follows and press both options.",
       "path": "argumentFlow[yoma-051b-l29].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -593120,7 +593273,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: לעולם כרבי יוסי סבירא ליה | שולחנות צפון ודרום מונחין ומפסקא ליה שלחן ולא מתעייל ליה",
+      "note": "Verified Hebrew: לעולם כרבי יוסי סבירא ליה | ומפסקא ליה שלחן ולא מתעייל ליה",
       "path": "argumentFlow[yoma-051b-l31].label",
       "supportingLines": [
        {
@@ -593131,7 +593284,7 @@
        {
         "daf": "51b",
         "endVilnaLine": 34,
-        "startVilnaLine": 32
+        "startVilnaLine": 33
        }
       ],
       "verdict": "SUPPORTED"
@@ -593235,7 +593388,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: לעולם כרבי יוסי סבירא ליה | שולחנות צפון ודרום מונחין ומפסקא ליה שלחן ולא מתעייל ליה | חמש בשורה אחת פונות ראשה של זו לראשה של זו והשולחן אמתים ארכו הרי עשר אמות | שההיכל רחבו עשרים אמה נמצא צפון שלו עשר אמה | ועל כרחך צריך היה לסמוך ראש השולחן הצפוני לכותל | מפסקי שולחנות את הדרך ולא מתעייל ליה בין שולחן לכותל",
+      "note": "Verified Hebrew: לעולם כרבי יוסי סבירא ליה | שולחנות צפון ודרום מונחין | ומפסקא ליה שלחן ולא מתעייל ליה | מן הצפון לדרום היו חמש בשורה אחת | והשולחן אמתים ארכו הרי עשר אמות | שההיכל רחבו עשרים אמה נמצא צפון שלו עשר אמה | צריך היה לסמוך ראש השולחן הצפוני לכותל | ולא מתעייל ליה בין שולחן לכותל",
       "path": "argumentFlow[yoma-051b-l31].text",
       "supportingLines": [
        {
@@ -593245,8 +593398,18 @@
        },
        {
         "daf": "51b",
-        "endVilnaLine": 34,
+        "endVilnaLine": 33,
         "startVilnaLine": 32
+       },
+       {
+        "daf": "51b",
+        "endVilnaLine": 34,
+        "startVilnaLine": 33
+       },
+       {
+        "daf": "51b",
+        "endVilnaLine": 31,
+        "startVilnaLine": 31
        },
        {
         "daf": "51b",
@@ -593274,7 +593437,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "'answer' fits because לעולם on line 31 opens the reply to the question about R. Meir.",
+      "note": "Lines 31 to 34 open with leolam and resolve the question about R. Meir.",
       "path": "argumentFlow[yoma-051b-l31].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -593290,18 +593453,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ומשום שכינה לאו אורח ארעא | ואיבעית אימא",
+      "note": "Verified Hebrew: ומשום שכינה לאו אורח ארעא",
       "path": "argumentFlow[yoma-051b-l34].label",
       "supportingLines": [
        {
         "daf": "51b",
         "endVilnaLine": 35,
         "startVilnaLine": 35
-       },
-       {
-        "daf": "51b",
-        "endVilnaLine": 34,
-        "startVilnaLine": 34
        }
       ],
       "verdict": "SUPPORTED"
@@ -593357,7 +593515,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ואיבעית אימא לעולם מזרח ומערב מונחין | ומשום שכינה לאו אורח ארעא | לאו אורח ארעא",
+      "note": "Verified Hebrew: ואיבעית אימא לעולם מזרח ומערב מונחין | ומשום שכינה לאו אורח ארעא | ומשום שכינה לאו אורח ארעא",
       "path": "argumentFlow[yoma-051b-l34].text",
       "supportingLines": [
        {
@@ -593381,7 +593539,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "'answer' fits because ואיבעית אימא on line 34 opens an alternative reply.",
+      "note": "Lines 34 and 35 open an alternative resolution with ibaeit eima.",
       "path": "argumentFlow[yoma-051b-l34].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -593389,7 +593547,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "'intermediate' fits a path dispute resolved by the position of the entrance and the tables.",
+      "note": "Following three paths, two entrance positions and a table arrangement is of middling difficulty.",
       "path": "difficulty",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -593397,7 +593555,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: לעולם כרבי יוסי סבירא ליה | אי כרבי יהודה סבירא ליה ניעול כרבי יהודה אי כרבי יוסי סבירא ליה ניעול כר' יוסי",
+      "note": "Verified Hebrew: לעולם כרבי יוסי סבירא ליה | ר\"מ אומר בין שלחן למזבח",
       "path": "display.hint",
       "supportingLines": [
        {
@@ -593407,8 +593565,8 @@
        },
        {
         "daf": "51b",
-        "endVilnaLine": 31,
-        "startVilnaLine": 29
+        "endVilnaLine": 25,
+        "startVilnaLine": 24
        }
       ],
       "verdict": "SUPPORTED"
@@ -593416,7 +593574,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: בין המזבח למנורה היה מהלך דברי ר\"י | ר\"מ אומר בין שלחן למזבח | ויש אומרים בין שלחן לכותל",
+      "note": "Verified Hebrew: בין המזבח למנורה היה מהלך | ויש אומרים בין שלחן לכותל",
       "path": "display.title",
       "supportingLines": [
        {
@@ -593426,11 +593584,6 @@
        },
        {
         "daf": "51b",
-        "endVilnaLine": 25,
-        "startVilnaLine": 24
-       },
-       {
-        "daf": "51b",
         "endVilnaLine": 26,
         "startVilnaLine": 25
        }
@@ -593440,13 +593593,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: בין המזבח למנורה היה מהלך דברי ר\"י | ר\"מ אומר בין שלחן למזבח | ויש אומרים בין שלחן לכותל | מאן יש אומרים אמר רב חסדא רבי יוסי היא דאמר פיתחא בצפון קאי | ורבי יהודה אמר לך פיתחא בדרום קאי | ורבי מאיר כמאן סבירא ליה | לעולם כרבי יוסי סבירא ליה | שולחנות צפון ודרום מונחין ומפסקא ליה שלחן ולא מתעייל ליה | ואיבעית אימא לעולם מזרח ומערב מונחין | ומשום שכינה לאו אורח ארעא | לאו אורח ארעא",
+      "note": "Verified Hebrew: בין המזבח למנורה היה מהלך | היה מהלך דברי ר\"י | ר\"מ אומר בין שלחן למזבח | ויש אומרים בין שלחן לכותל | אמר רב חסדא רבי יוסי היא | רבי יוסי היא דאמר פיתחא בצפון קאי | ורבי יהודה אמר לך פיתחא בדרום קאי | ורבי מאיר כמאן סבירא ליה | לעולם כרבי יוסי סבירא ליה | שולחנות צפון ודרום מונחין | ומפסקא ליה שלחן ולא מתעייל ליה | ואיבעית אימא לעולם מזרח ומערב מונחין | ומשום שכינה לאו אורח ארעא",
       "path": "display.whats",
       "supportingLines": [
        {
         "daf": "51b",
         "endVilnaLine": 24,
         "startVilnaLine": 23
+       },
+       {
+        "daf": "51b",
+        "endVilnaLine": 24,
+        "startVilnaLine": 24
        },
        {
         "daf": "51b",
@@ -593460,8 +593618,13 @@
        },
        {
         "daf": "51b",
-        "endVilnaLine": 28,
+        "endVilnaLine": 27,
         "startVilnaLine": 26
+       },
+       {
+        "daf": "51b",
+        "endVilnaLine": 28,
+        "startVilnaLine": 27
        },
        {
         "daf": "51b",
@@ -593480,8 +593643,13 @@
        },
        {
         "daf": "51b",
-        "endVilnaLine": 34,
+        "endVilnaLine": 33,
         "startVilnaLine": 32
+       },
+       {
+        "daf": "51b",
+        "endVilnaLine": 34,
+        "startVilnaLine": 33
        },
        {
         "daf": "51b",
@@ -593492,11 +593660,6 @@
         "daf": "51b",
         "endVilnaLine": 35,
         "startVilnaLine": 35
-       },
-       {
-        "daf": "51b",
-        "endVilnaLine": 35,
-        "startVilnaLine": 35
        }
       ],
       "verdict": "SUPPORTED"
@@ -593504,12 +593667,17 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: מאן יש אומרים אמר רב חסדא רבי יוסי היא דאמר פיתחא בצפון קאי | ורבי יהודה אמר לך פיתחא בדרום קאי",
+      "note": "Verified Hebrew: רבי יוסי היא דאמר פיתחא בצפון קאי | אמר רב חסדא רבי יוסי היא | ורבי יהודה אמר לך פיתחא בדרום קאי",
       "path": "glossary[0].en",
       "supportingLines": [
        {
         "daf": "51b",
         "endVilnaLine": 28,
+        "startVilnaLine": 27
+       },
+       {
+        "daf": "51b",
+        "endVilnaLine": 27,
         "startVilnaLine": 26
        },
        {
@@ -593523,7 +593691,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: דאמר פיתחא",
+      "note": "Verified Hebrew: פיתחא בצפון",
       "path": "glossary[0].he",
       "supportingLines": [
        {
@@ -593551,12 +593719,17 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: שולחנות צפון ודרום מונחין ומפסקא ליה שלחן ולא מתעייל ליה",
+      "note": "Verified Hebrew: ומפסקא ליה שלחן ולא מתעייל ליה | שולחנות צפון ודרום מונחין",
       "path": "glossary[1].en",
       "supportingLines": [
        {
         "daf": "51b",
         "endVilnaLine": 34,
+        "startVilnaLine": 33
+       },
+       {
+        "daf": "51b",
+        "endVilnaLine": 33,
         "startVilnaLine": 32
        }
       ],
@@ -593593,7 +593766,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: לעולם כרבי יוסי סבירא ליה | שולחנות צפון ודרום מונחין ומפסקא ליה שלחן ולא מתעייל ליה",
+      "note": "Verified Hebrew: לעולם כרבי יוסי סבירא ליה | שולחנות צפון ודרום מונחין | ומפסקא ליה שלחן ולא מתעייל ליה",
       "path": "learning.ahaMoment",
       "supportingLines": [
        {
@@ -593603,8 +593776,13 @@
        },
        {
         "daf": "51b",
-        "endVilnaLine": 34,
+        "endVilnaLine": 33,
         "startVilnaLine": 32
+       },
+       {
+        "daf": "51b",
+        "endVilnaLine": 34,
+        "startVilnaLine": 33
        }
       ],
       "verdict": "SUPPORTED"
@@ -593612,7 +593790,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: לעולם כרבי יוסי סבירא ליה | שולחנות צפון ודרום מונחין ומפסקא ליה שלחן ולא מתעייל ליה | ואיבעית אימא לעולם מזרח ומערב מונחין | ומשום שכינה לאו אורח ארעא | לאו אורח ארעא",
+      "note": "Verified Hebrew: לעולם כרבי יוסי סבירא ליה | שולחנות צפון ודרום מונחין | ומפסקא ליה שלחן ולא מתעייל ליה | ואיבעית אימא לעולם מזרח ומערב מונחין | ומשום שכינה לאו אורח ארעא",
       "path": "learning.coreMove",
       "supportingLines": [
        {
@@ -593622,8 +593800,13 @@
        },
        {
         "daf": "51b",
-        "endVilnaLine": 34,
+        "endVilnaLine": 33,
         "startVilnaLine": 32
+       },
+       {
+        "daf": "51b",
+        "endVilnaLine": 34,
+        "startVilnaLine": 33
        },
        {
         "daf": "51b",
@@ -593634,11 +593817,6 @@
         "daf": "51b",
         "endVilnaLine": 35,
         "startVilnaLine": 35
-       },
-       {
-        "daf": "51b",
-        "endVilnaLine": 35,
-        "startVilnaLine": 35
        }
       ],
       "verdict": "SUPPORTED"
@@ -593646,13 +593824,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: מאן יש אומרים אמר רב חסדא רבי יוסי היא דאמר פיתחא בצפון קאי | ורבי יהודה אמר לך פיתחא בדרום קאי | אי כרבי יהודה סבירא ליה ניעול כרבי יהודה אי כרבי יוסי סבירא ליה ניעול כר' יוסי",
+      "note": "Verified Hebrew: רבי יוסי היא דאמר פיתחא בצפון קאי | ורבי יהודה אמר לך פיתחא בדרום קאי | אי כרבי יהודה סבירא ליה ניעול כרבי יהודה | אי כרבי יוסי סבירא ליה ניעול כר' יוסי",
       "path": "learning.coreTension",
       "supportingLines": [
        {
         "daf": "51b",
         "endVilnaLine": 28,
-        "startVilnaLine": 26
+        "startVilnaLine": 27
        },
        {
         "daf": "51b",
@@ -593661,8 +593839,13 @@
        },
        {
         "daf": "51b",
-        "endVilnaLine": 31,
+        "endVilnaLine": 30,
         "startVilnaLine": 29
+       },
+       {
+        "daf": "51b",
+        "endVilnaLine": 31,
+        "startVilnaLine": 30
        }
       ],
       "verdict": "SUPPORTED"
@@ -593670,19 +593853,9 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: בין המזבח למנורה היה מהלך דברי ר\"י | ר\"מ אומר בין שלחן למזבח | ויש אומרים בין שלחן לכותל",
+      "note": "Verified Hebrew: ויש אומרים בין שלחן לכותל",
       "path": "learning.learnerQuestion",
       "supportingLines": [
-       {
-        "daf": "51b",
-        "endVilnaLine": 24,
-        "startVilnaLine": 23
-       },
-       {
-        "daf": "51b",
-        "endVilnaLine": 25,
-        "startVilnaLine": 24
-       },
        {
         "daf": "51b",
         "endVilnaLine": 26,
@@ -593694,13 +593867,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: מאן יש אומרים אמר רב חסדא רבי יוסי היא דאמר פיתחא בצפון קאי | ורבי יהודה אמר לך פיתחא בדרום קאי | לעולם כרבי יוסי סבירא ליה",
+      "note": "Verified Hebrew: רבי יוסי היא דאמר פיתחא בצפון קאי | ורבי יהודה אמר לך פיתחא בדרום קאי | לעולם כרבי יוסי סבירא ליה",
       "path": "learning.learningBlocker",
       "supportingLines": [
        {
         "daf": "51b",
         "endVilnaLine": 28,
-        "startVilnaLine": 26
+        "startVilnaLine": 27
        },
        {
         "daf": "51b",
@@ -593718,7 +593891,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: בין המזבח למנורה היה מהלך דברי ר\"י | ורבי יהודה אמר לך פיתחא בדרום קאי | ויש אומרים בין שלחן לכותל | מאן יש אומרים אמר רב חסדא רבי יוסי היא דאמר פיתחא בצפון קאי | ר\"מ אומר בין שלחן למזבח | לעולם כרבי יוסי סבירא ליה | שולחנות צפון ודרום מונחין ומפסקא ליה שלחן ולא מתעייל ליה",
+      "note": "Verified Hebrew: בין המזבח למנורה היה מהלך | ורבי יהודה אמר לך פיתחא בדרום קאי | ויש אומרים בין שלחן לכותל | רבי יוסי היא דאמר פיתחא בצפון קאי | ר\"מ אומר בין שלחן למזבח | לעולם כרבי יוסי סבירא ליה | ומפסקא ליה שלחן ולא מתעייל ליה",
       "path": "learning.memoryAnchor",
       "supportingLines": [
        {
@@ -593739,7 +593912,7 @@
        {
         "daf": "51b",
         "endVilnaLine": 28,
-        "startVilnaLine": 26
+        "startVilnaLine": 27
        },
        {
         "daf": "51b",
@@ -593754,7 +593927,7 @@
        {
         "daf": "51b",
         "endVilnaLine": 34,
-        "startVilnaLine": 32
+        "startVilnaLine": 33
        }
       ],
       "verdict": "SUPPORTED"
@@ -593762,7 +593935,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: לעולם כרבי יוסי סבירא ליה | שולחנות צפון ודרום מונחין ומפסקא ליה שלחן ולא מתעייל ליה | ואיבעית אימא לעולם מזרח ומערב מונחין | לאו אורח ארעא | אי כרבי יהודה סבירא ליה ניעול כרבי יהודה אי כרבי יוסי סבירא ליה ניעול כר' יוסי",
+      "note": "Verified Hebrew: לעולם כרבי יוסי סבירא ליה | ומפסקא ליה שלחן ולא מתעייל ליה | ומשום שכינה לאו אורח ארעא | ואיבעית אימא לעולם מזרח ומערב מונחין",
       "path": "learning.resolution",
       "supportingLines": [
        {
@@ -593773,12 +593946,7 @@
        {
         "daf": "51b",
         "endVilnaLine": 34,
-        "startVilnaLine": 32
-       },
-       {
-        "daf": "51b",
-        "endVilnaLine": 35,
-        "startVilnaLine": 34
+        "startVilnaLine": 33
        },
        {
         "daf": "51b",
@@ -593787,8 +593955,8 @@
        },
        {
         "daf": "51b",
-        "endVilnaLine": 31,
-        "startVilnaLine": 29
+        "endVilnaLine": 35,
+        "startVilnaLine": 34
        }
       ],
       "verdict": "SUPPORTED"
@@ -593796,13 +593964,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: מאן יש אומרים אמר רב חסדא רבי יוסי היא דאמר פיתחא בצפון קאי | ורבי יהודה אמר לך פיתחא בדרום קאי | לעולם כרבי יוסי סבירא ליה | שולחנות צפון ודרום מונחין ומפסקא ליה שלחן ולא מתעייל ליה",
+      "note": "Verified Hebrew: רבי יוסי היא דאמר פיתחא בצפון קאי | ורבי יהודה אמר לך פיתחא בדרום קאי | לעולם כרבי יוסי סבירא ליה | ומפסקא ליה שלחן ולא מתעייל ליה",
       "path": "learning.takeaway.text",
       "supportingLines": [
        {
         "daf": "51b",
         "endVilnaLine": 28,
-        "startVilnaLine": 26
+        "startVilnaLine": 27
        },
        {
         "daf": "51b",
@@ -593817,7 +593985,7 @@
        {
         "daf": "51b",
         "endVilnaLine": 34,
-        "startVilnaLine": 32
+        "startVilnaLine": 33
        }
       ],
       "verdict": "SUPPORTED"
@@ -593825,7 +593993,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "'conceptual' fits because the lines explain the paths by entrance and layout rather than ruling on practice.",
+      "note": "The takeaway explains what underlies the paths, a conceptual point and not a ruling.",
       "path": "learning.takeaway.type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -593833,7 +594001,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: לעולם כרבי יוסי סבירא ליה | שולחנות צפון ודרום מונחין ומפסקא ליה שלחן ולא מתעייל ליה",
+      "note": "Verified Hebrew: לעולם כרבי יוסי סבירא ליה | שולחנות צפון ודרום מונחין | ומפסקא ליה שלחן ולא מתעייל ליה",
       "path": "misconceptions[0].correction",
       "supportingLines": [
        {
@@ -593843,8 +594011,13 @@
        },
        {
         "daf": "51b",
-        "endVilnaLine": 34,
+        "endVilnaLine": 33,
         "startVilnaLine": 32
+       },
+       {
+        "daf": "51b",
+        "endVilnaLine": 34,
+        "startVilnaLine": 33
        }
       ],
       "verdict": "SUPPORTED"
@@ -593852,13 +594025,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ורבי מאיר כמאן סבירא ליה",
+      "note": "Verified Hebrew: לעולם כרבי יוסי סבירא ליה",
       "path": "misconceptions[0].misconception",
       "supportingLines": [
        {
         "daf": "51b",
-        "endVilnaLine": 29,
-        "startVilnaLine": 29
+        "endVilnaLine": 32,
+        "startVilnaLine": 31
        }
       ],
       "verdict": "SUPPORTED"
@@ -593866,13 +594039,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: מאן יש אומרים אמר רב חסדא רבי יוסי היא דאמר פיתחא בצפון קאי",
+      "note": "Verified Hebrew: אמר רב חסדא רבי יוסי היא | רבי יוסי היא דאמר פיתחא בצפון קאי",
       "path": "misconceptions[1].correction",
       "supportingLines": [
        {
         "daf": "51b",
-        "endVilnaLine": 28,
+        "endVilnaLine": 27,
         "startVilnaLine": 26
+       },
+       {
+        "daf": "51b",
+        "endVilnaLine": 28,
+        "startVilnaLine": 27
        }
       ],
       "verdict": "SUPPORTED"
@@ -593894,7 +594072,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ולמנורה שהיא בדרום | המזבח באמצע ההיכל | אלא משוך קימעא כלפי חוץ | והתורה אמרה והשולחן תתן על צלע צפון",
+      "note": "Verified Hebrew: ולמנורה שהיא בדרום | שהרי המזבח באמצע ההיכל | אלא משוך קימעא כלפי חוץ | והשולחן תתן על צלע צפון",
       "path": "prerequisiteKnowledge[0]",
       "supportingLines": [
        {
@@ -593923,13 +594101,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: מאן יש אומרים אמר רב חסדא רבי יוסי היא דאמר פיתחא בצפון קאי | ויש אומרים בין שלחן לכותל",
+      "note": "Verified Hebrew: אמר רב חסדא רבי יוסי היא | רבי יוסי היא דאמר פיתחא בצפון קאי | ויש אומרים בין שלחן לכותל",
       "path": "quizSeeds[0].answer",
       "supportingLines": [
        {
         "daf": "51b",
-        "endVilnaLine": 28,
+        "endVilnaLine": 27,
         "startVilnaLine": 26
+       },
+       {
+        "daf": "51b",
+        "endVilnaLine": 28,
+        "startVilnaLine": 27
        },
        {
         "daf": "51b",
@@ -593942,12 +594125,12 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: מאן יש אומרים אמר רב חסדא רבי יוסי היא דאמר פיתחא בצפון קאי",
+      "note": "Verified Hebrew: מאן יש אומרים",
       "path": "quizSeeds[0].question",
       "supportingLines": [
        {
         "daf": "51b",
-        "endVilnaLine": 28,
+        "endVilnaLine": 26,
         "startVilnaLine": 26
        }
       ],
@@ -594052,13 +594235,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: שולחנות צפון ודרום מונחין ומפסקא ליה שלחן ולא מתעייל ליה",
+      "note": "Verified Hebrew: שולחנות צפון ודרום מונחין | ומפסקא ליה שלחן ולא מתעייל ליה",
       "path": "quizSeeds[1].answer",
       "supportingLines": [
        {
         "daf": "51b",
-        "endVilnaLine": 34,
+        "endVilnaLine": 33,
         "startVilnaLine": 32
+       },
+       {
+        "daf": "51b",
+        "endVilnaLine": 34,
+        "startVilnaLine": 33
        }
       ],
       "verdict": "SUPPORTED"
@@ -594066,14 +594254,9 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ויש אומרים בין שלחן לכותל | לעולם כרבי יוסי סבירא ליה",
+      "note": "Verified Hebrew: לעולם כרבי יוסי סבירא ליה",
       "path": "quizSeeds[1].question",
       "supportingLines": [
-       {
-        "daf": "51b",
-        "endVilnaLine": 26,
-        "startVilnaLine": 25
-       },
        {
         "daf": "51b",
         "endVilnaLine": 32,
@@ -594285,7 +594468,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: בין המזבח למנורה היה מהלך דברי ר\"י | ר\"מ אומר בין שלחן למזבח | ויש אומרים בין שלחן לכותל | מאן יש אומרים אמר רב חסדא רבי יוסי היא דאמר פיתחא בצפון קאי",
+      "note": "Verified Hebrew: בין המזבח למנורה היה מהלך | ר\"מ אומר בין שלחן למזבח | ויש אומרים בין שלחן לכותל | אמר רב חסדא רבי יוסי היא",
       "path": "visualizableElements[0].item",
       "supportingLines": [
        {
@@ -594305,7 +594488,7 @@
        },
        {
         "daf": "51b",
-        "endVilnaLine": 28,
+        "endVilnaLine": 27,
         "startVilnaLine": 26
        }
       ],
@@ -594314,7 +594497,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "'diagram' fits because the three paths are spatial positions among altar, menorah, table and wall.",
+      "note": "Routes through a floor plan are best drawn as a diagram.",
       "path": "visualizableElements[0].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -594322,13 +594505,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: שולחנות צפון ודרום מונחין ומפסקא ליה שלחן ולא מתעייל ליה | ואיבעית אימא לעולם מזרח ומערב מונחין",
+      "note": "Verified Hebrew: שולחנות צפון ודרום מונחין | ומפסקא ליה שלחן ולא מתעייל ליה | ואיבעית אימא לעולם מזרח ומערב מונחין",
       "path": "visualizableElements[1].item",
       "supportingLines": [
        {
         "daf": "51b",
-        "endVilnaLine": 34,
+        "endVilnaLine": 33,
         "startVilnaLine": 32
+       },
+       {
+        "daf": "51b",
+        "endVilnaLine": 34,
+        "startVilnaLine": 33
        },
        {
         "daf": "51b",
@@ -594341,120 +594529,119 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "'contrast' fits because lines 32 to 35 give two opposite table orientations.",
+      "note": "North to south against east to west is a contrast of two arrangements.",
       "path": "visualizableElements[1].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
      }
     ],
-    "reviewId": "mc1-51b-l1",
+    "reviewId": "mc1-51b-l2",
     "staleContentSweep": {
      "entries": [
       {
        "category": "stale_original_error",
        "found": false,
-       "note": "Compared every authored field of this topic with the Hebrew on lines 23 to 35; found no leftover error."
+       "note": "Checked s03 fields against lines 23 to 35; paths, entrance sides and both answers agree with the Hebrew."
       },
       {
        "category": "stale_speaker_or_attribution",
        "found": false,
-       "note": "Checked speakers named in the steps, glossary and quiz against lines 23 to 35."
+       "note": "Speakers checked: R. Yehuda, R. Meir, some say, Rav Chisda and Rashi additions match lines 23 to 35."
       },
       {
        "category": "contradictory_speaker_attribution",
        "found": false,
-       "note": "Compared attributions across summary, steps, learning fields and quiz; they agree."
+       "note": "R. Yosei is the some-say view and the north entrance in every field; no field assigns it elsewhere."
       },
       {
        "category": "old_conclusion_in_secondary_field",
        "found": false,
-       "note": "Read hint, takeaway, memory anchor and misconceptions against the resolution; same conclusion."
+       "note": "Memory anchor and takeaway match the first answer and do not claim a ruling on the path."
       },
       {
        "category": "false_closure",
        "found": false,
-       "note": "Checked resolution, takeaway and empty finalRuling; no open point is presented as decided."
+       "note": "Resolution says the path dispute is undecided and the second answer cut off; finalRuling is empty."
       },
       {
        "category": "next_daf_content_leaked_backward",
        "found": false,
-       "note": "Checked closing claims against lines 23 to 35 and the next-amud lines; nothing from 52a is stated."
+       "note": "The east-to-west answer is left unfinished; nothing from 52a about friendship or the Divine Presence conclusion is stated."
       },
       {
        "category": "claim_unsupported_by_physical_daf",
        "found": false,
-       "note": "Each claim has a Gemara or Rashi quote on this amud, apart from marked background from 51a where present."
+       "note": "Rashi claims on tables, menorah, altar position and hook are on Rashi 22 to 59."
       },
       {
        "category": "stale_quiz_question_or_answer",
        "found": false,
-       "note": "Read both quiz questions and answers against lines 23 to 35."
+       "note": "Both s03 quiz answers match lines 25 to 28 and 31 to 34."
       },
       {
        "category": "stale_final_ruling",
        "found": false,
-       "note": "finalRuling is empty, which suits a discussion with no stated ruling."
+       "note": "finalRuling is empty; no path is ruled on."
       },
       {
        "category": "stale_summary",
        "found": false,
-       "note": "Compared the whats text (and page summary where it covers this topic) with the Hebrew in order."
+       "note": "The page summary's path part and the whats field follow lines 23 to 35 including the cut-off."
       },
       {
        "category": "stale_learning_field",
        "found": false,
-       "note": "Read all learning fields against lines 23 to 35."
+       "note": "All learning fields of s03 compared with lines 23 to 35; consistent."
       },
       {
        "category": "stale_misconception",
        "found": false,
-       "note": "Checked both misconceptions and their corrections against the lines."
+       "note": "Both s03 misconceptions are corrected in line with lines 26 to 34."
       },
       {
        "category": "stale_related_sugya_description",
        "found": false,
-       "note": "Checked relatedSugyot and requiresUnderstanding ids; they carry no descriptive prose."
+       "note": "s03 links only to the curtain topic on this amud, which supplies the curtain views."
       },
       {
        "category": "stale_visualizable_element_prose",
        "found": false,
-       "note": "Checked both visualizable element items against the lines."
+       "note": "The two visual items give the three paths and two table layouts as on the page."
       },
       {
        "category": "source_refs_no_longer_supporting_claim",
        "found": false,
-       "note": "Compared each step and quiz source line list with the words it rests on."
+       "note": "Step and quiz source links for s03 point to lines 23 to 35 carrying the cited words."
       },
       {
        "category": "reference_outside_declared_line_range",
        "found": false,
-       "note": "Checked that quotes and source lines stay within lines 23 to 35."
+       "note": "No s03 field rests on Gemara lines outside 23 to 35."
       }
      ]
     }
    },
    "firstPass": {
     "evidence": {
-     "reviewId": "mc1-51b-d1",
-     "summary": "First source-first pass under the measured process. Blind reviewer mc1-51b-d1 (opus) and mc1-51b-d2 (sonnet) read the Hebrew first from seeded packets of the page as found; agent ids, findings and verbatim hand-backs are kept in the assurance record evidence. The page needs repair: see the lead's and the independent adjudicators' rulings in that evidence. Every topic is re-reviewed."
-    },
-    "reviewId": "mc1-51b-d1",
-    "reviewedSemanticFingerprint": "865c999f978d12f8a030073decf6ae8d4e672b1d55eb27eef0ccbf6fb3062f0e",
-    "reviewedSourceFingerprint": "9c94cdcf383c479ae8e19c4de4f832d22780a74fe4e8ff9900088edf90e1c53c",
-    "reviewerContextId": "ae0d5fc0cb905c30d",
-    "sourceFirst": true,
-    "verdict": "REPAIR_REQUIRED"
-   },
-   "repairRef": "61b3fee3f6dd536e219c2930cde8bef79e3cbd92",
-   "secondPass": {
-    "evidence": {
      "reviewId": "mc1-51b-c1",
-     "summary": "Second source-first pass on the final page under the measured process. Blind reviewer mc1-51b-c1 (opus) read the Hebrew first from a seeded packet of this exact page and reported no S1 or S2 against the page as it stands; mc1-51b-c2 (sonnet) did the same. Planted-error scores and the independent rulings are in the assurance record."
+     "summary": "First source-first pass under the measured process. Blind reviewer mc1-51b-c1 (opus) read the Hebrew first from a seeded packet of the page as found. No S1 or S2 was confirmed on this topic and the repair of the page does not change it; rulings and hand-backs are in the assurance record evidence."
     },
     "reviewId": "mc1-51b-c1",
     "reviewedSemanticFingerprint": "eec923b917ad4663b3b6eda86bcf831a59e56ac7ad62ed0aba21fb201fdf915b",
     "reviewedSourceFingerprint": "90605a2f7789cfd435fcf32e6a0f42fd250ac597a75a5fbc8d1308b80d4584ed",
     "reviewerContextId": "a07a26d8a07ef1f63",
+    "sourceFirst": true,
+    "verdict": "VERIFIED"
+   },
+   "secondPass": {
+    "evidence": {
+     "reviewId": "mc1-51b-c5",
+     "summary": "Second source-first pass on the final page under the measured process. Blind reviewer mc1-51b-c5 (opus) read the Hebrew first from a seeded packet of this exact page and reported no S1 or S2 against the page as it stands; mc1-51b-c3 (opus), mc1-51b-c4 (sonnet), mc1-51b-c6 (sonnet) did the same. Planted-error scores and the independent rulings are in the assurance record."
+    },
+    "reviewId": "mc1-51b-c5",
+    "reviewedSemanticFingerprint": "eec923b917ad4663b3b6eda86bcf831a59e56ac7ad62ed0aba21fb201fdf915b",
+    "reviewedSourceFingerprint": "90605a2f7789cfd435fcf32e6a0f42fd250ac597a75a5fbc8d1308b80d4584ed",
+    "reviewerContextId": "acf36a21a368f9c26",
     "sourceFirst": true,
     "verdict": "CONFIRMED"
    },
