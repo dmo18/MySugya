@@ -220717,7 +220717,7 @@ const DAF_CONTENT = {
   "76b": {
     canonicalRef: "Yoma 76b",
     daf: "76b",
-    summary: "The amud opens with the word 'liable', which Rashi connects to the verse 'shekhar, do not drink' (Leviticus 10). The Gemara then derives shekhar from the shekhar of the nazirite: just as there it is wine, so here it is wine. It asks whether tirosh is wine, since a baraita teaches that one who vows off tirosh is forbidden all kinds of sweet things and permitted wine. Two verses that suggest tirosh is wine are explained as speaking of what comes from tirosh, but after a third verse, 'harlotry and wine and tirosh take the heart', the Gemara concludes that according to everyone tirosh is wine, and in vows one follows the way people speak. It explains the names yayin (it brings wailing to the world) and tirosh (whoever indulges in it becomes poor), and brings Rav Kahana and Rava, who each read a word as it is written and as it is read: one who merits becomes a head and is gladdened, one who does not becomes poor and desolate. The second topic asks from where we know that refraining from bathing and anointing is called affliction. Anointing is found in Daniel's words 'and anointing I did not anoint', which another verse in Daniel calls afflicting himself. For bathing, Rav Zutra son of Rabbi Toviya cites 'and it came like water within him and like oil in his bones'; the Gemara objects that the tanna used that verse the opposite way, and Rav Ashi derives bathing from the Daniel verse itself. The Gemara then asks what 'and I have come because of your words' means and begins to answer with verses from Ezekiel; the amud ends in the middle of the quotation.",
+    summary: "The amud opens with the word 'liable', which Rashi connects to the verse 'shekhar, do not drink' (Leviticus 10). The Gemara then derives shekhar from the shekhar of the nazir: just as there it is wine, so here it is wine. It asks whether tirosh is wine, since a baraita teaches that one who vows off tirosh is forbidden all kinds of sweet things and permitted wine. Two verses that suggest tirosh is wine are explained as speaking of what comes from tirosh, but after a third verse, 'harlotry and wine and tirosh take the heart', the Gemara concludes that according to everyone tirosh is wine, and in vows one follows the way people speak. It explains the names yayin (it brings wailing to the world) and tirosh (whoever indulges in it becomes poor), and brings Rav Kahana and Rava, who each read a word as it is written and as it is read: one who merits becomes a head and is gladdened, one who does not becomes poor and desolate. The second topic asks from where we know that refraining from bathing and anointing is called affliction. Anointing is found in Daniel's words 'and anointing I did not anoint', which another verse in Daniel calls afflicting himself. For bathing, Rav Zutra son of Rabbi Toviya cites 'and it came like water within him and like oil in his bones'; the Gemara objects that the tanna used that verse the opposite way, and Rav Ashi derives bathing from the Daniel verse itself. The Gemara then asks what 'and I have come because of your words' means and begins to answer with verses from Ezekiel; the amud ends in the middle of the quotation.",
     sugyot: [
       {
         id: "yoma-076b-s01",
@@ -220732,7 +220732,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Is tirosh wine? Verses, vows, and what wine does to the one who drinks it",
-          whats: "The Gemara derives shekhar from the shekhar of the nazirite: there it is wine, and here too it is wine. Is tirosh wine? A baraita says that one who vows off tirosh is forbidden all kinds of sweet things and permitted wine. Yet verses suggest that it is wine. 'Tirosh makes maidens speak' and 'your vats will overflow with tirosh' are explained as speaking of something that comes from tirosh (Rashi: tirosh here means the grapes). After 'harlotry and wine and tirosh take the heart', the Gemara concludes: according to everyone tirosh is wine, and in vows follow the way people speak. Why the two names? Yayin, because it brings wailing to the world; tirosh, because whoever indulges in it becomes poor (rash). Rav Kahana: it is written tirash and we read tirosh; if he merits he becomes a head (rosh), if he does not merit he becomes poor (rash). Rava: it is written with a shin and we read 'gladdens'; if he merits it gladdens him, if he does not merit it makes him desolate. This is what Rava said: wine and fragrant scents made me perceptive.",
+          whats: "The Gemara derives shekhar from the shekhar of the nazir: there it is wine, and here too it is wine. Is tirosh wine? A baraita says that one who vows off tirosh is forbidden all kinds of sweet things and permitted wine. Yet verses suggest that it is wine. 'Tirosh makes maidens speak' and 'your vats will overflow with tirosh' are explained as speaking of something that comes from tirosh (Rashi: tirosh here means the grapes). After 'harlotry and wine and tirosh take the heart', the Gemara concludes: according to everyone tirosh is wine, and in vows follow the way people speak. Why the two names? Yayin, because it brings wailing to the world; tirosh, because whoever indulges in it becomes poor (rash). Rav Kahana: it is written tirash and we read tirosh; if he merits he becomes a head (rosh), if he does not merit he becomes poor (rash). Rava: it is written with a shin and we read 'gladdens'; if he merits it gladdens him, if he does not merit it makes him desolate. This is what Rava said: wine and fragrant scents made me perceptive.",
           hint: "If one who vows off tirosh may still drink wine, how can the Gemara conclude that according to everyone tirosh is wine?"
         },
         learning: {
@@ -220789,9 +220789,9 @@ const DAF_CONTENT = {
           {
             id: "yoma-076b-l01b",
             type: "answer",
-            label: "Shekhar is derived from the nazirite",
+            label: "Shekhar is derived from the nazir",
             speaker: "Gemara",
-            text: "Rather, derive shekhar from the shekhar of the nazirite: just as there it is wine, here too it is wine. Rashi: with wine there is no intoxication except through drinking it.",
+            text: "Rather, derive shekhar from the shekhar of the nazir: just as there it is wine, here too it is wine. Rashi: with wine there is no intoxication except through drinking it.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -221088,7 +221088,7 @@ const DAF_CONTENT = {
           "tirosh",
           "shekhar",
           "wine",
-          "nazirite",
+          "nazir",
           "vows",
           "language-of-people",
           "written-and-read",
@@ -221483,7 +221483,7 @@ const DAF_CONTENT = {
       {
         he: "שֵׁכָר",
         translit: "shekhar",
-        en: "A word the Gemara explains here as wine, deriving it from the shekhar of the nazirite."
+        en: "A word the Gemara explains here as wine, deriving it from the shekhar of the nazir."
       },
       {
         he: "סִיכָה",
