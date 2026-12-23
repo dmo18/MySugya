@@ -309,6 +309,7 @@ Playwright specs run:
 - `tests/browser/phone-reading.spec.js` - Reading on a phone: Back steps one daf at a time, the header names the tractate, sugya buttons, the Rashi button and the Show all Rashi switch.
 - `tests/browser/tap-size.spec.js` - On a phone every main control answers to at least 40px of touch height, the settings panel follows the dark theme, and the recap closes the daf.
 - `tests/browser/one-daf.spec.js` - The reader loads only the index and the daf files it needs, shows exactly what the complete file shows, and recovers from a failed or mismatched download.
+- `tests/browser/text-size.spec.js` - The text size settings: notes, labels, tabs, quiz, recap and glossary grow with the larger of the two text sizes, never shrink below normal, and still fit a phone.
 - `tests/browser/daf-search.spec.js` - The daf picker: grid, tractate buttons, Back and Escape, and search by daf, topic, title or Hebrew word.
 - `tests/browser/home.spec.js` - The home page for new and returning learners, light and dark.
 - `tests/browser/learning-aids.spec.js` - Argument labels stand above the exact line each step names first, and the end-of-daf recap, questions and finish button.
