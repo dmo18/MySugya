@@ -1,0 +1,45 @@
+# English correction, Kiddushin 18b
+
+Corrections of Sefaria's English, shown as an overlay marked "Corrected". Sefaria's text stays verbatim in the source layer.
+
+## kiddushin-018b-l23
+
+- Why: Added text not in the Hebrew, and Rashi on this page says the opposite: בעבדות שיש לו עליה מייעד לה, the master designates her with the service she owes him, not with new money. The old wording is a reading a recognised commentator holds or an imprecise one; the new wording states Rashi, printed on the same screen, correctly.
+- Sefaria: <b>And Rav Amram says</b> that <b>Rabbi Yitzḥak says: Here,</b> it is referring <b>to</b> a woman widowed from <b>betrothal of designation, and</b> this is <b>in accordance with</b> the opinion of <b>Rabbi Yosei, son of Rabbi Yehuda, who says: The original money</b> of the sale of the maidservant <b>was not given for</b> the purpose of <b>betrothal</b> but as payment for her work, and if the master wishes to designate her he must give her additional money for that purpose. The relevance of this assertion will be clarified below. The Gemara explains the proof from this <i>baraita</i>: <b>And if you say</b> that designation <b>effects marriage, once she is married her father no longer has authority over her.</b> How can he sell her a second time after the death of her first husband?
+- Corrected: <b>And Rav Amram says</b> that <b>Rabbi Yitzḥak says: Here,</b> it is referring <b>to</b> a woman widowed from <b>betrothal of designation, and</b> this is <b>in accordance with</b> the opinion of <b>Rabbi Yosei, son of Rabbi Yehuda, who says: The original money</b> of the sale of the maidservant <b>was not given for</b> the purpose of <b>betrothal</b> but as payment for her work; when the master designates her, he does so with the service that she still owes him. The relevance of this assertion will be clarified below. The Gemara explains the proof from this <i>baraita</i>: <b>And if you say</b> that designation <b>effects marriage, once she is married her father no longer has authority over her.</b> How can he sell her a second time after the death of her first husband?
+- Blind outside checker A (opus) on "but as payment for her work, and if the master wishes to designate her he must give her additional money for that purpose.": IMPROVE. Rashi here says that on this view the master designates her with the service she owes him, and the Gemara on 19a and 19b says so too (a perutah's worth of work left). Meiri, Soncino and the Kollel outline agree. Steinsaltz's Hebrew commentary and Daf Shevui do say that he must give new money, so the wording now shown has a recognised holder, but it clashes with the Rashi on the page. The proposal states Rashi correctly.
+  - Rashi 18b:8:2: https://www.sefaria.org/api/links/Kiddushin.18b.8?with_text=1
+  - Meiri 18b:3: https://www.sefaria.org/api/v3/texts/Meiri_on_Kiddushin.18b
+  - Soncino English 18b, note 17: https://halakhah.com/pdf/nashim/Kiddushin.pdf
+  - Rashi 19b:1:2: https://www.sefaria.org/api/v3/texts/Rashi_on_Kiddushin.19b
+  - Kollel Iyun Hadaf outline, 19a: https://www.dafyomi.co.il/kidushin/points/kd-ps-019.htm
+  - Steinsaltz Hebrew commentary 18b:8: https://www.sefaria.org/api/links/Kiddushin.18b.8?with_text=1
+  - Daf Shevui 18b:10: https://www.sefaria.org/api/links/Kiddushin.18b.8?with_text=1
+- Blind outside checker B (sonnet) on "but as payment for her work, and if the master wishes to designate her he must give her additional money for that purpose.": CONFIRMED. On R. Yose b. R. Yehuda's view the master designates her with the value of the service she still owes, which is why a peruta's worth of work must remain (19a, 19b). The requirement of additional money contradicts that and contradicts Rashi on this page. Steinsaltz's gloss here does say other money, but Steinsaltz at 19a explains the betrothal as made with the owed service.
+  - Rashi on Kiddushin 18b: https://www.sefaria.org/api/v3/texts/Rashi_on_Kiddushin.18b
+  - Steinsaltz Hebrew on Kiddushin 18b: https://www.sefaria.org/api/v3/texts/Steinsaltz_on_Kiddushin.18b
+  - Steinsaltz Hebrew on Kiddushin 19a: https://www.sefaria.org/api/v3/texts/Steinsaltz_on_Kiddushin.19a
+  - Rashi on Kiddushin 19a: https://www.sefaria.org/api/v3/texts/Rashi_on_Kiddushin.19a
+  - Soncino English (halakhah.com PDF): https://halakhah.com/pdf/nashim/Kiddushin.pdf
+  - Kollel Iyun Hadaf outline, Kiddushin 19: https://www.dafyomi.co.il/kidushin/points/kd-ps-019.htm
+
+## kiddushin-018b-l27
+
+- Why: Same error: no additional money. Rashi: her father did not make this betrothal (דהוא לא קידשה), and the master designates with the service owed to him. The old wording is a reading a recognised commentator holds or an imprecise one; the new wording states Rashi, printed on the same screen, correctly.
+- Sefaria: The Gemara asks from the other perspective: <b>Rather, what</b> will you say, that designation <b>effects</b> only <b>betrothal?</b> If so, why does the <i>baraita</i> state: <b>And they agree that he can sell her?</b> After all, <b>a person cannot sell his daughter into slavery after matrimony.</b> This <i>baraita</i> also refers to a case where a woman was betrothed but the marriage was not consummated. <b>Rather, what have you to say? Betrothal</b> effected <b>by her is different from betrothal</b> effected <b>by her father.</b> Since the marriage was not performed through her father but by the master giving her additional money, as held by Rabbi Yosei, son of Rabbi Yehuda, the principle that one cannot sell his daughter into slavery after betrothal does not apply. But by the same reasoning, <b>even</b> if <b>you say</b> that designation <b>effects marriage,</b> you can argue that <b>marriage</b> effected <b>by her is different from marriage</b> effected <b>by her father.</b>
+- Corrected: The Gemara asks from the other perspective: <b>Rather, what</b> will you say, that designation <b>effects</b> only <b>betrothal?</b> If so, why does the <i>baraita</i> state: <b>And they agree that he can sell her?</b> After all, <b>a person cannot sell his daughter into slavery after matrimony.</b> This <i>baraita</i> also refers to a case where a woman was betrothed but the marriage was not consummated. <b>Rather, what have you to say? Betrothal</b> effected <b>by her is different from betrothal</b> effected <b>by her father.</b> Since this betrothal was not performed by her father but by the master, using the service that she still owes him, as held by Rabbi Yosei, son of Rabbi Yehuda, the principle that one cannot sell his daughter into slavery after betrothal does not apply. But by the same reasoning, <b>even</b> if <b>you say</b> that designation <b>effects marriage,</b> you can argue that <b>marriage</b> effected <b>by her is different from marriage</b> effected <b>by her father.</b>
+- Blind outside checker A (opus) on "Since the marriage was not performed through her father but by the master giving her additional money, as held by Rabbi Yosei, son of Rabbi Yehuda,": IMPROVE. This gloss repeats the idea of additional money. Rashi explains only that her father did not make this betrothal, and on the segment before he says that the master uses the service she owes. Soncino, Meiri and the Kollel outline agree with him. Because Steinsaltz and Daf Shevui hold the view of new money on the segment before, this is an improvement and not a plain error. The proposal states Rashi correctly.
+  - Rashi 18b:9:2: https://www.sefaria.org/api/links/Kiddushin.18b.9?with_text=1
+  - Rashi 18b:8:2: https://www.sefaria.org/api/links/Kiddushin.18b.8?with_text=1
+  - Soncino English 18b, note 18: https://halakhah.com/pdf/nashim/Kiddushin.pdf
+  - Meiri 18b:3: https://www.sefaria.org/api/v3/texts/Meiri_on_Kiddushin.18b
+  - Tosafot 18b:10:1: https://www.sefaria.org/api/v3/texts/Tosafot_on_Kiddushin.18b
+  - Kollel Iyun Hadaf outline, 18b: https://www.dafyomi.co.il/kidushin/points/kd-ps-018.htm
+  - Steinsaltz Hebrew commentary 18b:8-9: https://www.sefaria.org/api/links/Kiddushin.18b.8?with_text=1
+- Blind outside checker B (sonnet) on "Since the marriage was not performed through her father but by the master giving her additional money, as held by Rabbi Yosei, son of Rabbi Yehuda,": CONFIRMED. The distinction is that her father did not make this betrothal; the master does it with the service owed to him, with no additional money on the Bavli's account of R. Yose b. R. Yehuda. The shown text also says 'marriage' where betrothal is under discussion. The proposed wording is right.
+  - Rashi on Kiddushin 18b: https://www.sefaria.org/api/v3/texts/Rashi_on_Kiddushin.18b
+  - Rashi on Kiddushin 19a: https://www.sefaria.org/api/v3/texts/Rashi_on_Kiddushin.19a
+  - Goldschmidt German 18b: https://www.sefaria.org/api/v3/texts/Kiddushin.18b?version=german
+  - Soncino English (halakhah.com PDF): https://halakhah.com/pdf/nashim/Kiddushin.pdf
+  - Kollel Iyun Hadaf outline, Kiddushin 18: https://www.dafyomi.co.il/kidushin/points/kd-ps-018.htm
+  - Steinsaltz Hebrew on Kiddushin 19a: https://www.sefaria.org/api/v3/texts/Steinsaltz_on_Kiddushin.19a
