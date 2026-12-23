@@ -1,0 +1,248 @@
+{
+ "reviewId": "mc1-34a-c1",
+ "daf": "34a",
+ "pageReading": "Line 1: end of the baraita's list begun on 33b, tefillin (Rashi: night, or else Shabbat and Yom Tov, is not their time). 1-2: positive mitzvot not time-bound: mezuzah, parapet, lost item, sending the mother bird. 2-6: Gemara asks if it is a rule: matzah, rejoicing, hakhel are time-bound and women are obligated; Torah study, having children, redemption of the son are not time-bound and women are exempt. 6-8: Rabbi Yochanan: one does not learn from general statements even where 'except' is said. 8-11: support from the mishnah on eruv (all but water and salt, yet truffles and mushrooms too). 12-16: source of the exemption: from tefillin, and tefillin from Torah study. 17-20: why not compare tefillin to mezuzah? Tefillin and Torah study are together in both paragraphs, tefillin and mezuzah not in the second. 20-22: why not compare mezuzah to Torah study? 'That your days be increased': women need life too. 22-26: sukkah is time-bound (seven days), yet a word is needed to exclude women, so otherwise they would be obligated. 26-29: Abaye: needed, since 'dwell' as at home could suggest a man and his wife. 29-30: Rava's words begin and are cut off; line 30 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "women are liable from them",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "ונשים פטורות"
+   },
+   "problem": "The Gemara says women are exempt from Torah study, having children and redemption of the son. 'Liable' says the opposite.",
+   "fix": "women are exempt from them"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: Rabbi Yochanan says that one does not learn from general statements, even in a place where \"except\" is said.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "אלא אין למדין מן הכללות"
+   },
+   "problem": "The page never says that the halacha follows anything here. The topic is an analysis of how to read general statements, not a practical ruling, so the bottom line adds a ruling the page does not give.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "אף תפילין נשים פטורות"
+   },
+   "problem": "The lines only derive the exemption. Nothing on the page speaks of accepted practice in later generations.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (single case made a general rule)",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "סלקא דעתך אמינא הואיל דכתיב בסוכות תשבו"
+   },
+   "problem": "Abaye explains why one word was needed for sukkah. No rule about doubt appears on the page.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "in sukkot you shall dwell eight days",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "בסוכות תשבו שבעת ימים"
+   },
+   "problem": "The verse says seven days, not eight. The step's own source note also says seven.",
+   "fix": "in sukkot you shall dwell seven days"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer credited to Rashi's words",
+   "quote": "is a Mishnah in Tractate Sukkah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52
+    ],
+    "quote": "ברייתא היא במסכת סוכה"
+   },
+   "problem": "Rashi says it is a baraita, not a Mishnah.",
+   "fix": "is a baraita in Tractate Sukkah"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "אמר אביי איצטריך"
+   },
+   "problem": "This answer is Abaye's. Rava's statement only begins on line 29.",
+   "fix": "Abaye"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "for they are placed side by side: \"and you shall teach them to your sons\" (Deuteronomy 6[:7]), and after it is written, \"and you shall bind them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "ושמחת בחגך אתה ובנך ובתך"
+   },
+   "problem": "The English belongs to Rashi line 42. This line quotes the verse about rejoicing on the festival.",
+   "fix": "\"and you shall rejoice in your festival, you and your son and your daughter\":"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "\"and you shall rejoice in your festival, you and your son and your daughter\":",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "דאיתקוש להדדי ושננתם לבניך"
+   },
+   "problem": "The English belongs to Rashi line 15. This line explains that Torah study and tefillin are compared, quoting Deuteronomy 6.",
+   "fix": "for they are placed side by side: \"and you shall teach them to your sons\" (Deuteronomy 6[:7]), and after it is written, \"and you shall bind them"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "rather than learning from tefillin to obligated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "אדיליף מתפילין לפטור"
+   },
+   "problem": "Rashi says learning from tefillin to exempt, in contrast to matzah and hakhel, which would obligate.",
+   "fix": "rather than learning from tefillin to exempt"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "to liable women, since He made",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "לפטור נשים מדתלה מתן שכרה"
+   },
+   "problem": "The rejected thought is to exempt women from mezuzah. The English says the opposite.",
+   "fix": "to exempt women, since He made"
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-034a-l02].en"
+   ],
+   "severity": "S3",
+   "rule": "brief step 6, verse citation",
+   "quote": "on a Festival (Deuteronomy 16:9",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-034a-l02",
+    "quote": "שִׂמְחָה, הַקְהֵל"
+   },
+   "problem": "Rashi lines 14 and 15 source the rejoicing in 'you shall rejoice in your festival' (ושמחת בחגך), which is Deuteronomy 16:14. The shown English cites verses 9 to 11, which command rejoicing on Shavuot only.",
+   "fix": "Deuteronomy 16:14",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 429,
+  "rashiLinesChecked": 53,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "Cited passages in other tractates (Pesachim, Yevamot, Sukkah, Eruvin) were not opened"
+ ]
+}

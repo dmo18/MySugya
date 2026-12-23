@@ -1,0 +1,217 @@
+{
+ "reviewId": "mc1-38a-c2",
+ "daf": "38a",
+ "pageReading": "Lines 1-2: end of an inference from 37b (omer, then eating); question for the view 'after inheritance and settlement' why they did not eat at once; answer: they did not need to. Lines 3-11: verse Exodus 16:35, two end points reconciled: Moses died 7 Adar, manna stopped, vessels lasted to 16 Nisan. Lines 11-15: another baraita, forty years less thirty days, cakes from Egypt tasted of manna. Lines 15-33: baraita, Moses died (counting back 33 days from 10 Nisan) and was born (from 'today') on 7 Adar; God fills the years of the righteous. Lines 33-40: R. Shimon ben Yochai, three mitzvot apply in and outside the Land, a fortiori from chadash to kilayim, and to orlah in two points. Lines 40-41: R. Elazar son of R. Shimon begins; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].argumentFlow[3].label",
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].misconceptions[1].correction",
+    "sugyot[2].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "And the same is so for orlah, in three.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "לערלה בשתים"
+   },
+   "problem": "The Gemara says orlah follows with two points (בשתים), not three. The same wrong number is in the step label, the overview, the takeaway, the memory anchor, the correction and the quiz answer ('The other three hold').",
+   "fix": "Orlah is learned with two of the points ('in two'; 'the other two hold')."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Elazar son of Rabbi Shimon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "ר\"ש בן יוחי אומר שלש"
+   },
+   "problem": "The kilayim argument on lines 38 to 39 is still Rabbi Shimon ben Yochai's; Rabbi Elazar son of Rabbi Shimon begins only on line 40, after it.",
+   "fix": "Rabbi Shimon ben Yochai"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "kilayim (permitted mixtures of species)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "כלאים שאיסורן איסור עולם"
+   },
+   "problem": "Kilayim are forbidden mixtures; the text says permitted.",
+   "fix": "kilayim (forbidden mixtures of species)"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line not stated on the page",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "רבי אלעזר ברבי שמעון אומר"
+   },
+   "problem": "The page states no halachic ruling; it is a baraita with a dissenting opinion that only begins at the foot of the amud.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer (verse called Mishnah)",
+   "quote": "The two parts of the Mishnah sound like the same place.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "דכתיב ובני ישראל"
+   },
+   "problem": "The two phrases are from a verse (Exodus 16:35), not from a Mishnah.",
+   "fix": "The two parts of the verse sound like the same place."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "added later rule, beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "ליום ומחדש לחדש"
+   },
+   "problem": "Nothing on the page or in its Rashi speaks of doubts or a rule of stringency.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "and kilayim [forbidden mixtures of species]: \"When they entered the Land\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "הכינו להם צדה לדרך"
+   },
+   "problem": "The English belongs to Rashi line 24; line 16 says Joshua told them to prepare provisions for a three day journey.",
+   "fix": "they prepared provisions for themselves for the journey for three days, and on the third"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "they prepared provisions for themselves for the journey for three days",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "בכניסתן לארץ. שהרי במדבר"
+   },
+   "problem": "The English belongs to Rashi line 16; line 24 is about kilayim and entering the Land.",
+   "fix": "and kilayim: \"When they entered the Land\" - for in the wilderness"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "the vines are permitted",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "אסורים הגפנים"
+   },
+   "problem": "Rashi says the vines are forbidden (אסורים), not permitted.",
+   "fix": "the vines are forbidden"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction",
+   "quote": "he agrees with his father",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "פליג אדאבוה"
+   },
+   "problem": "פליג means he disagrees with his father.",
+   "fix": "he disagrees with his father, and holds that chadash does not"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 47,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Physical line breaks of the printed page beyond what the packet shows",
+  "Cross references to other tractates (Menachot 71a cited by Rashi) against their source"
+ ]
+}

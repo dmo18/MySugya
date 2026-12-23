@@ -1,0 +1,309 @@
+{
+ "reviewId": "mc1-40a-d1",
+ "daf": "40a",
+ "pageReading": "Lines 1-5: end of Rabbi Chanina bar Pappi's story: carriers of Caesar guarded him; the Sages infer that he was saved from a sin and cite a teaching that a miracle is done for such a person; the verse 'mighty in strength' is applied to Rabbi Tzadok and colleagues. 6-13: Rabbi Tzadok and the noblewoman, non-kosher food, the oven; she says had she known she would not have distressed him. 13-16: Rav Kahana sells baskets, falls from the roof, Elijah catches him, poverty, vessel of dinars. 16-25: Rava asks Rav Nachman from the Mishnah of fruits and principal, with a verse for each item (Rabbi Abbahu links the two 'pursue' verses); why not the mother bird; taught and left out; rejected from 'these are the things'. 25-30: Rava reports Rav Idi: good to Heaven and to people is a good tzaddik; the parallel for the wicked. 30-33: merit has principal and fruits, sin only principal unless it makes fruits. 34-41: good thought joined (Rav Asi), evil thought not joined unless it makes fruit. 41-45: the verse 'in their heart' is about idol worship (Rav Acha bar Yaakov); Ulla answers as Rav Huna: repeated sin becomes as if permitted. 45-47: Rabbi Abbahu in the name of Rabbi Chanina: better in secret than profaning in public. 47-49: Rabbi Ilai the Elder: go where unknown, wear black. 49-51: objection from a baraita, Rabbah the rainbow, Rav Yosef sin in secret; answer: can or cannot bend his inclination. 51-52: Mishnah on no credit for chillul Hashem; Mar Zutra storekeeper, Mar son of Ravna scales. 52-53: a new baraita opens and is cut off; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "יהב ליה שיפא"
+   },
+   "problem": "The topic is narrative and ends with Elijah's gift. Nothing on the page mentions the Rambam or a ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learnerQuestion"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "faced with permitted relations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "דבר ערוה"
+   },
+   "problem": "The teaching is about forbidden relations (dvar ervah), not permitted ones.",
+   "fix": "What does the Gemara say about a person who is faced with forbidden relations and is saved from them?"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "אמרה ליה אי ידעי כולי האי"
+   },
+   "problem": "The words 'If I had known, I would not have distressed you' are spoken by the noblewoman to Rabbi Tzadok, not by the Gemara.",
+   "fix": "The noblewoman"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "the baraita's opening words",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "תנן אלו דברים"
+   },
+   "problem": "The list is introduced with tenan: it is a Mishnah, as the rest of the topic says, not a baraita.",
+   "fix": "the Mishnah's opening words"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "as three qualities",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "אלא טוב לשמים ולבריות זהו צדיק טוב"
+   },
+   "problem": "Rav Idi reads two words, tzaddik and good, as two qualities: good to Heaven and good to people. There is no third.",
+   "fix": "as two qualities"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: A good thought is joined to an action, but an evil thought is joined to an action when it makes fruit.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "מחשבה שעושה פרי הקב\"ה מצרפה למעשה"
+   },
+   "problem": "The topic explains verses about reward and punishment. No line states a halachic ruling or says the halacha follows this.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[0].speaker",
+    "sugyot[3].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Ilai",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45
+    ],
+    "quote": "אמר רבי אבהו משום רבי חנינא"
+   },
+   "problem": "The statement in the name of Rabbi Chanina is said by Rabbi Abbahu, not Rabbi Ilai.",
+   "fix": "Rabbi Abbahu, in the name of Rabbi Chanina"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Abbahu",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47
+    ],
+    "quote": "אמר רבי אלעאי הזקן"
+   },
+   "problem": "The advice to go where he is not known and wear black is said by Rabbi Ilai the Elder, not Rabbi Abbahu.",
+   "fix": "Rabbi Ilai the Elder"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].speaker"
+   ],
+   "severity": "S3",
+   "rule": "S3 loose speaker label",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "ואת אמרת תנא"
+   },
+   "problem": "The retort 'and you say' continues Rava's exchange with Rav Nachman, so the speaker is the objector, Rava, as the shown English says. The Hebrew does not name the speaker, so this is minor.",
+   "fix": "Rava (not named in the line)",
+   "doubt": true
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 wrong translation",
+   "quote": "act for him like a storekeeper\" - who gives a person credit",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "להיות עסקי במלאכת נשים"
+   },
+   "problem": "The English belongs to Rashi line 44. This line ends Rav Kahana's words about women's work and opens the entry Shifa.",
+   "fix": "to have my business in women's work. \"Shifa\" -"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 wrong translation",
+   "quote": "to have my business in women's work. \"Shifa\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "עושין לו כחנווני"
+   },
+   "problem": "The English belongs to Rashi line 6. This line explains the storekeeper who gives a person credit.",
+   "fix": "act for him like a storekeeper\" - who gives a person credit"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 wrong translation",
+   "quote": "one who commits forbidden relations, one who degrades the festivals, one who eats forbidden fat.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "פרי מעלליו יאכל והלכך לא תנייה"
+   },
+   "problem": "The English belongs to Rashi line 24. This line ends the verse and says that therefore the tanna did not teach it.",
+   "fix": "the fruit of his deeds he shall eat\". Therefore he did not teach it"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 wrong translation",
+   "quote": "the fruit of his deeds he shall eat\". Therefore he did not teach it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "מגלה עריות מבזה מועדים אוכל חלב"
+   },
+   "problem": "The English belongs to Rashi line 20. This line gives the examples of one evil to Heaven and not evil to people.",
+   "fix": "one who commits forbidden relations, one who degrades the festivals, one who eats forbidden fat."
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 reversed",
+   "quote": "it becomes to him as if forbidden",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "נעשית לו כהיתר"
+   },
+   "problem": "Heter means permitted. The English says the opposite.",
+   "fix": "who said: it becomes to him as if permitted. \"And My holy"
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-040a-l19].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 added gloss contradicts Rashi",
+   "quote": "all of which apply in this world",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-040a-l19",
+    "quote": "ימצא חיים צדקה וכבוד"
+   },
+   "problem": "The added gloss puts life, prosperity and honor all in this world. Rashi lines 9 and 10 say that 'will find life' is in the World to Come and only tzedakah and honor are in this world; our step on this verse follows Rashi.",
+   "fix": "Life is in the World to Come; prosperity and honor are in this world."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 708,
+  "rashiLinesChecked": 54,
+  "segmentsChecked": 22
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "Verse references were checked from memory, not looked up in a text"
+ ]
+}

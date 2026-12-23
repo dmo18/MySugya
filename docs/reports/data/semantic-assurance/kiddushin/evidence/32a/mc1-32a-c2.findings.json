@@ -1,0 +1,272 @@
+{
+ "reviewId": "mc1-32a-c2",
+ "daf": "32a",
+ "pageReading": "1-3: from whose property; Rav Yehuda son's, Rav Natan bar Oshaya father's; Rabbis ruled to Rav Yirmeya (or his son) father's. 4-8: baraita comparison to 'with your wealth', answered by loss of work. 8-15: tithe baraita against son's view, answered by surplus; Rabbi Yehuda's curse, answered that it is degrading. 16-19: Rabbi Eliezer's purse, answered by a son fit to inherit. 19-26: Rav Huna tears silk; three questions, three answers. 26-37: Rav Yechezkel, Rami, Rav Yehuda on mixed death sentences. 37-43: Shmuel and the baraita on how to correct a father. 43-49: Elazar ben Matya, Isi ben Yehuda, Rav Mattana rules like Isi. 49-54: Rav Chisda vs Rav Yosef on a rabbi's honor; Rava's reply cut off; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name; P8",
+   "quote": "The Sages ruled for Rabbi Eliezer",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "אורו ליה רבנן לרב ירמיה"
+   },
+   "problem": "The Sages gave the ruling to Rav Yirmeya (some say to his son), not to Rabbi Eliezer.",
+   "fix": "The Sages ruled for Rav Yirmeya, and some say for the son of Rav Yirmeya."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[10].text",
+    "sugyot[0].argumentFlow[10].speaker",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P8",
+   "quote": "Rav Yirmeya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "שאלו את ר\"א עד היכן כיבוד אב"
+   },
+   "problem": "The question about how far honor goes, with the purse, was put to Rabbi Eliezer, not Rav Yirmeya.",
+   "fix": "Rabbi Eliezer"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Gemara questions this act four times",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "ודלמא רתח וקעבר אלפני"
+   },
+   "problem": "The Gemara raises three questions (stumbling block, do not destroy, perhaps that is why he was not angry), and the field itself lists only three. The resolution repeats it ('Each of the four questions').",
+   "fix": "The Gemara questions this act three times. Resolution: Each of the three questions."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "he tells him the Mishnah as it is written",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55
+    ],
+    "quote": "ואומר לו המקרא כמו שהוא כתוב"
+   },
+   "problem": "Rashi says the son tells him the verse (mikra) as written, not the Mishnah.",
+   "fix": "he tells him the verse as it is written"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "אלא אומר לו אבא מקרא כתוב"
+   },
+   "problem": "Nothing on the page says anything about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "he too is exempt in the mitzvah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46
+    ],
+    "quote": "שאני ואבא חייבים במצוה"
+   },
+   "problem": "Elazar ben Matya's reason is that the father too is obligated, not exempt.",
+   "fix": "he too is obligated in the mitzvah"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50
+    ],
+    "quote": "אמר רב חסדא האב שמחל על כבודו"
+   },
+   "problem": "The statement about a father's honor is Rav Chisda's, reported by Rav Mattana and Rav Yitzchak bar Sheila, not Rava's.",
+   "fix": "Rav Yitzchak bar Sheila, in the name of Rav Mattana, in the name of Rav Chisda"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     51,
+     52
+    ],
+    "quote": "ורב יוסף אמר אפי' הרב שמחל על"
+   },
+   "problem": "The dispute is undecided and cut off on this amud; no halachic conclusion is stated.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "who are saying to Rabbi Shimon",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "הרי הוא כגופו שהרי הוא אוהבו"
+   },
+   "problem": "This is the English of Rashi line 44; line 4 speaks of the son being like the father's own self.",
+   "fix": "say he is like his own person, since he loves him and his food is his responsibility, and he is not"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "say: he is like his own person, since he loves him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "דקאמרי ליה לרבי שמעון"
+   },
+   "problem": "This is the English of Rashi line 4; line 44 reads 'who are saying to Rabbi Shimon'.",
+   "fix": "who are saying to Rabbi Shimon, etc.\" - this"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "to do, such as burying the dead, or escorting:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "ידונו בסקילה. שהיא קלה דאית ליה"
+   },
+   "problem": "This is the English of Rashi line 58; line 32 says they are judged with stoning, which is lighter.",
+   "fix": "\"They are judged with stoning\" - which is lighter, for"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "They are judged with stoning\" - which is lighter, for",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "לעשות כגון לקבור את המת או לויה"
+   },
+   "problem": "This is the English of Rashi line 32; line 58 speaks of burying the dead or escorting.",
+   "fix": "to do, such as burying the dead, or escorting:"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "all those exempt to the death penalties",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "כל חייבי מיתות שבתורה שנתערבו"
+   },
+   "problem": "The Hebrew says those liable to death penalties, not exempt.",
+   "fix": "all those liable to the death penalties of the Torah who were mixed together"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 608,
+  "rashiLinesChecked": 59,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Verse numbering of Exodus 20 in the shown English (editions number it differently)",
+  "Sanhedrin references cited by Rashi, not on the page"
+ ]
+}

@@ -1,0 +1,315 @@
+{
+ "reviewId": "mc1-37a-c3",
+ "daf": "37a",
+ "pageReading": "Lines 1-2: end of the Mishnah begun on 36b: orla and kilayim are exceptions; Rabbi Eliezer adds the new crop. Lines 2-6: the Gemara asks what 'dependent' means; the test of 'coming' being written fails because of tefillin and the firstborn donkey. Lines 6-8: Rav Yehuda: obligation of the body applies everywhere, obligation of the land only in the land. Lines 8-20: source in a baraita on Deuteronomy 12:1: 'in the land' limits, 'all the days' extends, and the adjacent idol worship shows that obligations of the body apply everywhere. Lines 20-34: does Rabbi Eliezer disagree leniently or stringently; two readings, each turning on 'dwelling' (after inheritance and settlement, or wherever you dwell). Lines 34-41: Abaye identifies the disputant as Rabbi Yishmael, with a baraita in which Rabbi Akiva objects from Shabbat and Rabbi Yishmael answers with a kal vachomer. Lines 41-43: therefore Rabbi Eliezer is stringent. Lines 43-45: Rabbi Yishmael refers to libations; the next sentence is cut off, with the catchword on line 45.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker",
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].display.whats",
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yehuda says: ",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "ר\"א אומר אף"
+   },
+   "problem": "The Mishnah's opinion \"even the new crop\" is Rabbi Eliezer's. The topic gives it to Rav Yehuda.",
+   "fix": "Rabbi Eliezer says: even the new crop (speaker: Rabbi Eliezer)."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Eliezer explains what the Mishnah is saying",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "אמר רב יהודה ה\"ק"
+   },
+   "problem": "The explanation of the Mishnah (body or land) is Rav Yehuda's, not Rabbi Eliezer's.",
+   "fix": "Rav Yehuda explains what the Mishnah is saying"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].argumentFlow[5].speaker",
+    "sugyot[0].argumentFlow[6].speaker",
+    "sugyot[0].quizSeeds[1].question",
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Eliezer",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "אמר רב יהודה ה\"ק"
+   },
+   "problem": "The distinction between an obligation of the body and of the land is stated by Rav Yehuda. These fields credit it to Rabbi Eliezer, against the Hebrew, the summary and the step's own source note.",
+   "fix": "Rav Yehuda in each of these fields"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "והרי תפילין ופטר חמור"
+   },
+   "problem": "The objection from tefillin and the firstborn donkey is the Gemara's own, before Rav Yehuda speaks on line 6.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "if the Mishnah had said \"in the land\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "בארץ יכול כל המצות כולן לא יהו נוהגים אלא בארץ"
+   },
+   "problem": "\"In the land\" and \"all the days\" are phrases of the verse, expounded by the baraita. The Mishnah does not say them.",
+   "fix": "if the verse had said \"in the land\""
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three readings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "ר\"א לקולא פליג או לחומרא פליג"
+   },
+   "problem": "The Gemara offers two readings, lenient or stringent, not three. The same field then describes only a first and a second.",
+   "fix": "The two readings"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 general rule beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "ש\"מ רבי אליעזר לחומרא פליג"
+   },
+   "problem": "The page states no rule about doubts. It only concludes that Rabbi Eliezer's opinion is the stringent one.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "even in the land they were not exempt during the fourteen years",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "בארץ לא נתחייבו כל י\"ד שנה"
+   },
+   "problem": "Rashi says that they were not obligated during those fourteen years. The text says the opposite.",
+   "fix": "even in the land they were not obligated during the fourteen years"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "ש\"מ רבי אליעזר לחומרא פליג"
+   },
+   "problem": "The page gives no halachic ruling here. It only clarifies which way Rabbi Eliezer disagrees; the sentence that follows is a method, not a ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "from when they came to Shiloh, which is after inheritance and settlement, they were obligated in libations",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "ופטר חמור. כתיב בהו והיה כי"
+   },
+   "problem": "The English belongs to Rashi line 64. This line says that \"And it shall be, when\" is written about tefillin and the firstborn donkey.",
+   "fix": "and the firstborn donkey\" - it is written about them, \"And it shall be, when"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[64].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "and the firstborn donkey\" - it is written about them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     64
+    ],
+    "quote": "משבאו לשילה דהיינו לאחר ירושה וישיבה נתחייבו בנסכים"
+   },
+   "problem": "The English belongs to Rashi line 5. This line says that once they came to Shiloh they were obligated in libations.",
+   "fix": "from when they came to Shiloh, which is after inheritance and settlement, they were obligated in libations, and from then on"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, negation reversed",
+   "quote": "does imply \"wherever you dwell\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60,
+     61
+    ],
+    "quote": "לאו כ\"מ שאתם יושבים משמע"
+   },
+   "problem": "Rashi says that this \"your dwellings\" does not imply wherever you dwell, since a public bamah is in one place only.",
+   "fix": "does not imply \"wherever you dwell\""
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[69].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "when the bamot were permitted",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     69
+    ],
+    "quote": "הייתם במשכן שהבמות נאסרו"
+   },
+   "problem": "Rashi says that the bamot were forbidden while they were at the Mishkan. They became permitted only after they entered the land.",
+   "fix": "when the bamot were forbidden"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-037a-l37].en"
+   ],
+   "severity": "S3",
+   "rule": "brief step 6, added gloss against Rashi",
+   "quote": "It is a Shabbat to the Lord in all your",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-037a-l37",
+    "quote": "שֶׁנֶּאֱמַר בּוֹ ״מוֹשָׁבוֹת״"
+   },
+   "problem": "The gloss takes the verse to be Leviticus 23:3. Rashi (line 68) identifies it as \"You shall not kindle\" (Exodus 35:3). Both verses have the word \"dwellings\", so the argument is unchanged.",
+   "fix": "Cite \"You shall not kindle fire in all your dwellings\" (Exodus 35:3), as Rashi does.",
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-037a-l22].en"
+   ],
+   "severity": "S3",
+   "rule": "brief step 6, added gloss",
+   "quote": "transmitted to Moses from Sinai",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-037a-l22",
+    "quote": "דְּהִלְכְתָא גְּמִירִי לָהּ"
+   },
+   "problem": "The Hebrew says only that they learned it as a halakha. The Sinai gloss covers kilayim too, while Rashi on this amud (line 2) says that kilayim outside the land is from the words of the Sages.",
+   "fix": "Drop the gloss, or limit it to orla.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 130,
+  "rashiLinesChecked": 72,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Rashi's reference to Zevachim 111a and the discussion on 38b were not opened, because only the packet may be used.",
+  "Verse references were checked from memory only.",
+  "writeupFieldsChecked is an approximate count; every authored field was read."
+ ]
+}

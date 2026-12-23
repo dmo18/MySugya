@@ -1,0 +1,283 @@
+{
+ "reviewId": "mc1-35a-c2",
+ "daf": "35a",
+ "pageReading": "L1-5: on R. Yochanan b. Beroka, procreation was said to both; why not learn from Torah study: it and redemption of the son are two verses as one, which do not teach. L5-14: then fear and procreation are also two as one; both are necessary (conquer: man's way; able to do: man). L14-24: fine if two do not teach, but if they do? Rava: the people of Pafunya know, namely Rav Acha bar Yaakov: the verse compares the whole Torah to tefillin, so women are exempt from time-bound positive mitzvot and obligated in others. L24-30: if tefillin are not time-bound? That is R. Meir, who holds two do not teach. L30-34: for R. Yehuda, matzah, rejoicing, assembly are three, which do not teach. L34-43: source for prohibitions: Rav Yehuda in Rav's name and school of R. Yishmael (punishments), school of R. Eliezer (judgments), school of Chizkiyah (deaths). L43-48: why all are needed; cut off at ransom, with the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehuda says that the people of Pafunya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "אמר רבא פפונאי ידעי לה"
+   },
+   "problem": "The statement about the people of Pafunya is Rava's, not Rabbi Yehuda's. The step speaker 'Rabbi Yehuda' is wrong too.",
+   "fix": "Rava says that the people of Pafunya know the reason; step speaker: Rava."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[8].text",
+    "sugyot[1].argumentFlow[8].speaker",
+    "sugyot[1].argumentFlow[8].label",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "according to Rava, who says that two verses that come as one do teach",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "ולר' יהודה דאמר שני כתובים"
+   },
+   "problem": "The one who holds that two verses do teach and that tefillin are not time-bound is Rabbi Yehuda, not Rava. All these fields name Rava, and step 9 also gives him as speaker although the Gemara asks the question.",
+   "fix": "Replace Rava with Rabbi Yehuda in these fields; step 9 speaker: Gemara."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "the Mishnah compares the whole Torah to tefillin",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     20
+    ],
+    "quote": "בר יעקב אמר קרא והיה לך לאות על ידך"
+   },
+   "problem": "The comparison comes from a verse (Exodus 13:9) as expounded by Rav Acha bar Yaakov, not from the Mishnah.",
+   "fix": "the verse compares the whole Torah to tefillin"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     24
+    ],
+    "quote": "מכלל דמ\"ע שלא הזמן גרמא נשים חייבות"
+   },
+   "problem": "The page never says the halacha follows Rav Acha bar Yaakov, and the Gemara goes on to test the derivation against other views. This is an added ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This became the accepted practice in later generations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "ואין מלמדין צריכי דאי כתב רחמנא מורא"
+   },
+   "problem": "Nothing on the amud speaks of accepted practice in later generations.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "women are liable from redeeming their sons",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "ופדיון הבן. דילפינן לעיל בפירקין (דף כט.) נשים פטורות"
+   },
+   "problem": "Rashi says women are exempt from redeeming their sons, the opposite of liable.",
+   "fix": "Rashi explains that women are exempt from redeeming their sons."
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 opposite of the Hebrew",
+   "quote": "are exempt\" - since the comparison had to be written",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "חייבות. מדאיצטריך למיכתב היקישא"
+   },
+   "problem": "The Hebrew word is חייבות (obligated), not exempt.",
+   "fix": "are obligated\" - since the comparison had to be written"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 opposite of the Hebrew",
+   "quote": "to obligated them from what is time-bound",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "למיפטרינהו מזמן גרמא"
+   },
+   "problem": "למיפטרינהו means to exempt them, not to obligate them.",
+   "fix": "to exempt them from what is time-bound, it follows that in the other"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong text on the line",
+   "quote": "of the offering for an oath about a deposit, of robbing a convert, in the portion of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49
+    ],
+    "quote": "למצות עשה שהזמן גרמא: משום"
+   },
+   "problem": "This English belongs to Rashi line 60; line 49 speaks of time-bound positive mitzvot and opens 'Because'.",
+   "fix": "for time-bound positive mitzvot: \"Because"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong text on the line",
+   "quote": "for time-bound positive mitzvot: \"Because",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60
+    ],
+    "quote": "בקרבן שבועת הפקדון דגזל הגר"
+   },
+   "problem": "This English belongs to Rashi line 49; line 60 speaks of the offering for an oath about a deposit and robbing a convert.",
+   "fix": "of the offering for an oath about a deposit, of robbing a convert, in the portion of"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].visualizableElements[1].item"
+   ],
+   "severity": "S3",
+   "rule": "S3 detail not on the page",
+   "quote": "a business dealing between three people",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46
+    ],
+    "quote": "משא ומתן אין אשה לא"
+   },
+   "problem": "The page speaks of business dealings and gives no number of people.",
+   "fix": "beside a business dealing"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S3",
+   "rule": "S3 loose attribution",
+   "quote": "to show the source for monetary laws and for death",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54,
+     55,
+     56
+    ],
+    "quote": "מהיכא איתרבו לדיני ממון ומיתה"
+   },
+   "problem": "Rashi says this of the teachings brought along (Rabbi Eliezer for monetary laws and, with his 'etc.', Chizkiyah for death). Rabbi Eliezer's school alone gives only judgments.",
+   "fix": "Rashi says that the teachings of the schools of Rabbi Eliezer and Chizkiyah are brought along, to show the source for monetary laws and for death.",
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S3",
+   "rule": "S3 unclear wording",
+   "quote": "a woman, who is not able to carry it out, is not obligated at all",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "אשה דאין סיפק בידה לעשות לא"
+   },
+   "problem": "The word 'it' reads as procreation, but on the page and in Rashi what a woman is not able to carry out is fear of parents.",
+   "fix": "a woman, who is not able to carry out fear of parents, is not obligated in it at all",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 512,
+  "rashiLinesChecked": 64,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "The cross-references to other tractates cited by Rashi were not looked up",
+  "Verse numbers were checked from memory, not against a source text"
+ ]
+}

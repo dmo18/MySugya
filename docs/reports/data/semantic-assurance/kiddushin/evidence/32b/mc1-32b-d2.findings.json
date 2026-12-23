@@ -1,0 +1,407 @@
+{
+ "reviewId": "mc1-32b-d2",
+ "daf": "32b",
+ "pageReading": "L1-2: continuing Rava from 32a, 'here is the Torah his?'; Rava then says yes, it is his (Psalms). L3-7: challenge from Rava serving at his son's wedding; Rav Pappa and Rav Huna son of Rav Yehoshua stood, Rav Mari and Rav Pinchas son of Rav Chisda did not; he was angry. L8-11: Rav Pappa at Abba Mar's wedding, Rabbi Yitzchak son of Rav Yehuda did not stand; answer: still some honor is needed. L11-14: Rav Ashi, a Nasi cannot forgo. L14-32: incident of Rabban Gamliel: Eliezer refuses the cup, Yehoshua takes it; Eliezer objects, Yehoshua answers from Abraham; Tzadok from God. L32-36: restated, a king cannot forgo. L36-50: baraita on rising before an elder: ashmai, Yosei HaGelili, distance, money, lavatory, closing eyes, Shimon ben Elazar, Isi ben Yehuda. L50-54: difference is young and wise; reasons of each; the first tanna's proof is cut off at the foot (L55 catchword).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 who did what",
+   "quote": "Rabbi Yehoshua did not take the cup, and Rabbi Eliezer accepted it.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "אליעזר ולא נטלו נתנו לר' יהושע וקיבלו"
+   },
+   "problem": "Reversed: Rabbi Eliezer did not take the cup and Rabbi Yehoshua accepted it.",
+   "fix": "Rabbi Eliezer did not take the cup, and Rabbi Yehoshua accepted it."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 who did what",
+   "quote": "He gave the cup to Rabbi Yehoshua, who did not take it. He gave it to Rabbi Eliezer, who accepted it.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "אליעזר ולא נטלו נתנו לר' יהושע וקיבלו"
+   },
+   "problem": "The two sages are exchanged.",
+   "fix": "He gave the cup to Rabbi Eliezer, who did not take it. He gave it to Rabbi Yehoshua, who accepted it."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 who did what",
+   "quote": "Rabbi Yehoshua did not take it, but Rabbi Eliezer accepted it and defended this from Abraham.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "אליעזר ולא נטלו נתנו לר' יהושע וקיבלו"
+   },
+   "problem": "The two sages are exchanged.",
+   "fix": "Rabbi Eliezer did not take it, but Rabbi Yehoshua accepted it and defended this from Abraham."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Eliezer answered Rabbi Yehoshua from Abraham",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     21
+    ],
+    "quote": "אמר לו רבי אליעזר מה זה יהושע"
+   },
+   "problem": "Rabbi Eliezer asked; Rabbi Yehoshua answered him from Abraham.",
+   "fix": "Rabbi Yehoshua answered Rabbi Eliezer from Abraham"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehoshua",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "אמר לו רבי אליעזר"
+   },
+   "problem": "The one who says 'What is this, Yehoshua' is Rabbi Eliezer.",
+   "fix": "Rabbi Eliezer"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Eliezer",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     21
+    ],
+    "quote": "אמר לו רבי אליעזר מה זה יהושע"
+   },
+   "problem": "The reply from Abraham, including the point about the angels, is Rabbi Yehoshua's answer to Rabbi Eliezer.",
+   "fix": "Rabbi Yehoshua"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "from the Mishnah \"you shall set a king over you\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "שנאמר שום תשים"
+   },
+   "problem": "The quoted words are a verse of the Torah (Deuteronomy 17:15), not a Mishnah.",
+   "fix": "from the verse \"you shall set a king over you\""
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Gemara asks from three wedding celebrations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "ותו רב פפא הוה משקי בי הלולא"
+   },
+   "problem": "The page tells of two wedding celebrations, Rava's son's and Rav Pappa's son's.",
+   "fix": "The Gemara asks from two wedding celebrations."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "was angry at three Sages who did not stand before him",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "לרב מרי ולרב פנחס בריה דרב חסדא ולא קמו"
+   },
+   "problem": "Only two did not stand: Rav Mari and Rav Pinchas son of Rav Chisda.",
+   "fix": "was angry at two Sages who did not stand before him"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three Sages stand before him and three do not",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     6
+    ],
+    "quote": "כסא לרב פפא ולרב הונא"
+   },
+   "problem": "Two stood (Rav Pappa, Rav Huna) and two did not (Rav Mari, Rav Pinchas).",
+   "fix": "two Sages stand before him and two do not"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "רבי שמעון בן אלעזר אומר מנין לזקן שלא יטריח"
+   },
+   "problem": "The page says nothing about doubts being treated stringently.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Shimon ben Elazar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49
+    ],
+    "quote": "איסי בן יהודה אומר"
+   },
+   "problem": "The teaching that every hoary head is included is Isi ben Yehuda's.",
+   "fix": "Isi ben Yehuda"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed",
+   "quote": "The baraita accepts this from the words",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "ת\"ל תקום ויראת דבר המסור ללב"
+   },
+   "problem": "The baraita rejects closing one's eyes; it does not accept it.",
+   "fix": "The baraita rejects this from the words"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50,
+     51
+    ],
+    "quote": "איכא בינייהו יניק וחכים"
+   },
+   "problem": "The page states no halachic ruling; this is an undecided dispute between two tannaim.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "wise, let it write: \"Before a hoary head, an elder, you shall stand",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "בתחילה היא נקראת תורת השם"
+   },
+   "problem": "This English belongs to another line (it is exchanged with line 51).",
+   "fix": "of Hashem is his delight, and in his Torah he meditates\": at first it is called the Torah of Hashem, and once he has learned it"
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "at first it is called the Torah of Hashem, and once he has learned it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "נכתוב מפני שיבה זקן תקום"
+   },
+   "problem": "This English belongs to line 3.",
+   "fix": "wise, let it write: \"Before a hoary head, an elder, you shall stand"
+  },
+  {
+   "id": "F17",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "So they were old and known. \"And Rabbi Yosei",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "הבריות שלא יחזיקוהו כרשע ושידינוהו"
+   },
+   "problem": "This English belongs to line 45.",
+   "fix": "of people, so that they will not take him to be wicked, and they will judge him"
+  },
+  {
+   "id": "F18",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "of people, so that they will not take him to be wicked, and they will judge him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "אלמא זקנים וידועים הוו"
+   },
+   "problem": "This English belongs to line 31.",
+   "fix": "So they were old and known. \"And Rabbi Yosei"
+  },
+  {
+   "id": "F19",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed",
+   "quote": "Rabbi Yosei agrees about an ashmai elder too, for if",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "אזקן אשמאי נמי פליג"
+   },
+   "problem": "Rashi says it cannot be said that Rabbi Yosei disagrees (פליג) about an ashmai elder too; 'agrees' reverses it.",
+   "fix": "Rabbi Yosei disagrees about an ashmai elder too, for if"
+  },
+  {
+   "id": "F20",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-032b-l36].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 gloss against Rashi",
+   "quote": "have thought that it is obligatory to stand",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-032b-l36",
+    "quote": "אַשְׁמַאי? תַּלְמוּד לוֹמַר"
+   },
+   "problem": "The English renders ashmai elder as a 'simple' elder, while Rashi on the page explains it as guilty: wicked and ignorant.",
+   "fix": "a wicked and ignorant [ashmai] elder",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 582,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Verse chapter and verse numbers in the shown English were checked from memory only, not against a Tanakh.",
+  "Vilna page geometry and printed letters were not checked."
+ ]
+}

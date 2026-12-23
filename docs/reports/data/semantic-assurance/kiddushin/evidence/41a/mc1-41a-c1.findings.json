@@ -1,0 +1,324 @@
+{
+ "reviewId": "mc1-41a-c1",
+ "daf": "41a",
+ "pageReading": "Lines 1-5: end of Bar Kappara's teaching from 40b: the angry man is left only with anger; a good man tastes the fruit of his deeds; one with no Mikra, Mishnah or derech eretz, vow off benefit from him, with Psalms 1:1. Line 6: chapter ends. Lines 7-9: Mishnah: man and woman, self or agent; father betroths his daughter as a naarah. Lines 10-12: why say 'by himself'? Rav Yosef: greater mitzvah in person, like Rav Safra and Rava. Lines 13-18: some say there is also a prohibition for the man, per Rav Yehuda in the name of Rav (must see her first, love your fellow). Lines 18-24: in that version Rav Yosef spoke on the woman's clause, where there is a mitzvah but no prohibition, per Reish Lakish: better two bodies than widowhood. Lines 24-30: inference naarah yes, minor no, supports Rav (or Rabbi Elazar): forbidden until she grows up and says whom she wants. Lines 30-33: source of agency, baraita on veshilach and veshilchah: husband, wife, agent's agent, all in divorce. Lines 33-37: betrothal cannot be learned from divorce, which can be against her will; the verse compares becoming to leaving. Lines 37-38: a mishnah on an agent separating terumah by the owner's mind, or one in fifty; line 39 is the catchword and the citation is left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Gemara gives three versions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "איכא דאמרי"
+   },
+   "problem": "The Gemara gives two versions only: the first, and the one opened by 'some say'. The same field then lists just two, and the takeaway says 'both versions'.",
+   "fix": "The Gemara gives two versions"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The second version separates the three sides",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "אבל בהא איסורא לית בה"
+   },
+   "problem": "Only two sides are separated, the man's and the woman's.",
+   "fix": "The second version separates the two sides"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[11].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "It is better to sit as three bodies than to sit as a widow.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "טב למיתב טן דו"
+   },
+   "problem": "Tan du is two bodies; Rashi explains du as two. The step's own source note and the glossary say two.",
+   "fix": "It is better to sit as two bodies than to sit as a widow."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[11].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Better to sit as three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "למיתב טן דו"
+   },
+   "problem": "The saying is about two bodies, not three.",
+   "fix": "Better to sit as two"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara, citing the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "דאמר רב יהודה אמר רב ואיתימא רבי אלעזר אסור לאדם"
+   },
+   "problem": "The prohibition until she grows up is the statement of Rav (Rav Yehuda in his name), or some say Rabbi Elazar. It is not in the Mishnah, as this topic's misconception also says.",
+   "fix": "Rav Yehuda, in the name of Rav; some say Rabbi Elazar"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, wrong layer",
+   "quote": "Gemara, citing a Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "דתניא ושלח מלמד"
+   },
+   "problem": "The teaching on 'and he sends her' continues the source opened by detanya, which is a baraita. The steps before and after say baraita.",
+   "fix": "Gemara, citing a baraita"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38
+    ],
+    "quote": "ואם אינו יודע דעת בעל הבית תורם בבינונית"
+   },
+   "problem": "Nothing on the page states or derives a rule about doubts being treated stringently. The mishnah says a middle amount.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction of argument",
+   "quote": "The Gemara accepts that step, because divorce can be against her will.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "מה לגירושין שכן ישנן בעל כרחה"
+   },
+   "problem": "The Gemara rejects the step from divorce to betrothal because divorce can be against her will, and so needs a verse.",
+   "fix": "The Gemara rejects that step, because divorce can be against her will."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "ויצאה והיתה מקיש הויה ליציאה"
+   },
+   "problem": "The lines give a derivation from a verse and never say that the halacha follows it. The topic's resolution also says the discussion is cut off at the foot of the amud, so the bottom line must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "\"and he sends her\" - it is said twice in the passage:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "האיש מקדש בו ובשלוחו. בגמ'"
+   },
+   "problem": "The English belongs to Rashi line 37. This line quotes the Mishnah, 'A man betroths by himself or through his agent', and begins 'in the Gemara'.",
+   "fix": "\"A man betroths by himself or through his agent\" - in the Gemara"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "\"A man betroths by himself or through his agent\" - in the Gemara",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "ושלחה. שני פעמים נאמר בענין"
+   },
+   "problem": "The English belongs to Rashi line 5. This line says that the word is said twice in the passage.",
+   "fix": "\"and he sends her\" - it is said twice in the passage:"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "\"by herself\", it teaches us about a mitzvah, but a prohibition",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "איסורא אסיפא איתמר: אבל בהא"
+   },
+   "problem": "The English belongs to Rashi line 29. This line says 'a prohibition, it was said about the latter clause', then opens the comment on 'But in this'.",
+   "fix": "a prohibition, it was said about the latter clause. \"But in this\" -"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "a prohibition, it was said about the latter clause. \"But in this\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "בה למצוה אשמועינן אבל איסורא"
+   },
+   "problem": "The English belongs to Rashi line 18. This line says that 'by herself' teaches a mitzvah, but a prohibition (on her side there is not).",
+   "fix": "\"by herself\", it teaches us about a mitzvah, but a prohibition"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "indeed so. But our Mishnah speaks about her, that she",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "אלמנה: טן. גוף: דו. שנים ואי קשיא"
+   },
+   "problem": "The English belongs to Rashi line 27. This line ends 'as a widow' and explains tan as body and du as two.",
+   "fix": "as a widow. \"Tan\" - body. \"Du\" - two. And if you object:"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "as a widow. \"Tan\" - body. \"Du\" - two. And if you object:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "נמי ומיהו מתני' בדידה קאמר דהיא"
+   },
+   "problem": "The English belongs to Rashi line 24. This line says 'indeed so, but our Mishnah speaks about her, that she'.",
+   "fix": "indeed so. But our Mishnah speaks about her, that she"
+  },
+  {
+   "id": "F16",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-041a-l24].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 imprecise added gloss",
+   "quote": "he cannot betroth her. This statement",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-041a-l24",
+    "quote": "כְּשֶׁהִיא קְטַנָּה – לָא"
+   },
+   "problem": "The added gloss 'he cannot betroth her' can sound as if the betrothal is not valid. Rashi lines 7 to 9 say that a minor whose father accepted betrothal is betrothed, and that he should only not do so in the first place. The segment's next sentence does say 'prohibited'.",
+   "fix": "he should not betroth her",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 305,
+  "rashiLinesChecked": 46,
+  "segmentsChecked": 13
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna: outside the packet"
+ ]
+}

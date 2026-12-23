@@ -1,0 +1,266 @@
+{
+ "reviewId": "mc1-41b-d1",
+ "daf": "41b",
+ "pageReading": "1-4: end of the Mishnah on an agent who took off or added ten; source for an agent in terumah: not divorce (non-sacred), but 'you also'. 4-6: why not write only terumah? It can be done by thought. 6-10: Mishnah of the lost korban pesach. 10-18: source for offerings: not from the earlier cases (non-sacred compared to offerings), but Rabbi Yehoshua ben Korcha from 'the whole assembly shall slaughter it'. 18-20: why not write only offerings? Most of their acts are through an agent. 20-26: one from two: offerings no, divorce no, terumah yes ('indeed so'). 26-29: so 'you also' is for Rabbi Yannai: agents must be members of the covenant. 29-33: why a verse, given Rabbi Chiyya bar Abba in the name of Rabbi Yochanan on a slave and a bill of divorce? 33-38: a gentile has terumah of his own, so a verse is needed. 38-41: for Rabbi Shimon, who exempts, why 'you also'? 41-45: 'you' excludes sharecroppers, partners, a guardian and one who separates what is not his; agents might have been excluded too. 45-49: Rabbi Yonatan uses the verse for another teaching; his source is asked and his baraita is cut off, with a catchword on 49.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 false, P7",
+   "quote": "one who eats it unwittingly. \"And Rabbi Shimon exempts\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "אמדתיך: מנלן. דשליח תורם: גם אתם. כן תרימו גם אתם והאי"
+   },
+   "problem": "This English belongs to Rashi 46. The Hebrew here ends the 'this is how I estimated you' comment, then explains 'From where do we know this' and 'you also'.",
+   "fix": "I estimated you\". \"From where do we know this?\" - that an agent may separate. \"You also\" - so shall you separate, you also; and this"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 false, P7",
+   "quote": "I estimated you\". \"From where do we know this?\" - that an agent may separate. \"You also\" - so shall you separate, you also; and this",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46,
+     46
+    ],
+    "quote": "האוכלה בשוגג: ור' שמעון פוטר"
+   },
+   "problem": "This English belongs to Rashi 2. The Hebrew here is about one who eats the terumah unwittingly, and Rabbi Shimon's exemption.",
+   "fix": "one who eats it unwittingly. \"And Rabbi Shimon exempts\" -"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 false, reversed term, P7",
+   "quote": "it makes it permitted",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45,
+     45
+    ],
+    "quote": "לחולין אוסרתה"
+   },
+   "problem": "Rashi says that the terumah makes the non-sacred produce forbidden, not permitted.",
+   "fix": "into non-sacred produce, it makes it forbidden."
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 false, reversed term, P7",
+   "quote": "what a gentile smoothed into a pile is not exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "אין מירוח העובד כוכבים חייב בתרומה"
+   },
+   "problem": "Rashi says that for Rabbi Shimon produce smoothed into a pile by a gentile is not obligated in terumah. 'Not exempt' says the opposite.",
+   "fix": "for he holds that what a gentile smoothed into a pile is not obligated"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "אתם גם אתם לרבות את השליח"
+   },
+   "problem": "Nothing on these lines or in Rashi speaks about doubts. The words are read only to include the agent.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].display.whats",
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].argumentFlow[6].label",
+    "sugyot[1].argumentFlow[6].text",
+    "sugyot[1].argumentFlow[9].label",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Let one be learned from three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     21
+    ],
+    "quote": "תיתי חדא מתרתי"
+   },
+   "problem": "The Gemara asks about learning one case from two, not three. There are three cases in all, so only two remain to learn from. The wrong number is repeated through the topic and contradicts its own source note 'One from two'.",
+   "fix": "'Two' in every one of these places: learning one case from two; the other two; the remaining two; 'Let one be learned from two'; 'Because those two can be done by thought'."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[9].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehoshua ben Korcha",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "אלא לא לכתוב רחמנא בתרומה ותיתי מהנך ה\"נ"
+   },
+   "problem": "This step is the anonymous Gemara's. Rabbi Yehoshua ben Korcha's statement ended on line 18.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yochanan bar Abba, in the name of Rabbi Chiyya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "דא\"ר חייא בר אבא א\"ר יוחנן אין העבד"
+   },
+   "problem": "The names are exchanged. Rabbi Chiyya bar Abba reports the teaching of Rabbi Yochanan. The overview also credits the teaching to Rabbi Chiyya ('Rabbi Chiyya already taught that a slave').",
+   "fix": "Rabbi Chiyya bar Abba, in the name of Rabbi Yochanan; and in the overview: 'Rabbi Yochanan already taught that a slave'."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "Rabbi Yonatan uses the Mishnah about the korban pesach for something else",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "דמפיק ליה להאי קרא לדרשא אחרינא"
+   },
+   "problem": "Rabbi Yonatan uses the verse for another teaching, not the Mishnah.",
+   "fix": "Rabbi Yonatan uses the verse about the korban pesach for something else."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 false, reversed term",
+   "quote": "the terumah of a gentile makes a permitted mixture",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     39
+    ],
+    "quote": "תרומת עובד כוכבים מדמעת"
+   },
+   "problem": "Medama'at means that it makes a forbidden mixture; Rashi says it forbids the non-sacred produce. The glossary says so too.",
+   "fix": "the terumah of a gentile makes a forbidden mixture"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     45
+    ],
+    "quote": "אתם גם אתם למה לי איצטריך סד\"א"
+   },
+   "problem": "No halachic decision is stated here. The Gemara only explains the need for the words for Rabbi Shimon, whose exemption is one side of a dispute, and the topic ends with an open question about Rabbi Yonatan.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-041b-l38].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 imprecise gloss, P10",
+   "quote": "eats this mixture unwittingly",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-041b-l38",
+    "quote": "וְחַיָּיבִין עָלֶיהָ חוֹמֶשׁ"
+   },
+   "problem": "The added gloss ties the fifth to eating the mixture. The feminine 'aleha' refers to the terumah, and Rashi (45 to 46) explains it as one who eats the terumah unwittingly.",
+   "fix": "if a non-priest eats this teruma unwittingly",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 555,
+  "rashiLinesChecked": 61,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Whether Rashi's cross references (Shevuot 26b, Menachot 67a) and the Mishnah references in the shown English are exact, beyond general knowledge",
+  "Hebrew letters against a printed Vilna page"
+ ]
+}

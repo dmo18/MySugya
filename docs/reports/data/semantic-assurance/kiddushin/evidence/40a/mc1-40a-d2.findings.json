@@ -1,0 +1,217 @@
+{
+ "reviewId": "mc1-40a-d2",
+ "daf": "40a",
+ "pageReading": "Lines 1-16: end of a story (guarded by Caesar's bearers), the Sages' remark and teaching that one saved from a matter of forbidden relations gets a miracle, with Psalms 103:20 applied to Rabbi Tzadok; Rabbi Tzadok in the oven (6-13); Rav Kahana falls, Elijah catches him and gives dinars (13-16). Lines 16-30: Rava asks Rav Nachman on the Mishnah of fruits eaten in this world, verses for each, Rabbi Abbahu's analogy for peace, the mother bird question, 'taught and left out' rejected, Rav Idi's good tzaddik and evil wicked. Lines 30-45: merit has principal and fruits, sin has principal only unless it makes fruits; good thought joined to action (Rav Asi on prevented mitzva), evil thought only if it makes fruit; idol worship (Rav Acha bar Yaakov); Ulla via Rav Huna, repeated sin becomes as if permitted. Lines 45-52: Rabbi Abbahu in name of Rabbi Chanina on sinning secretly; Rabbi Ilai the Elder on going elsewhere in black; baraita objection, Rabba (rainbow) and Rav Yosef (secret sin), resolved by ability to control inclination; Mishnah on chillul Hashem with Mar Zutra and Mar son of Ravna; new baraita 'always' cut off, catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].argumentFlow[0].speaker",
+    "sugyot[3].argumentFlow[1].speaker",
+    "sugyot[3].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P8",
+   "quote": "Rabbi Chanina the Elder",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     47
+    ],
+    "quote": "משום רבי חנינא"
+   },
+   "problem": "Rabbi Ilai and Rabbi Chanina are exchanged. Rabbi Abbahu speaks in the name of Rabbi Chanina (line 45), and the advice to go where unknown is Rabbi Ilai the Elder's (line 47).",
+   "fix": "Rabbi Abbahu in the name of Rabbi Chanina; Rabbi Ilai the Elder for the teaching about going where he is not known."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "The noblewoman",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "אמר לה מאי"
+   },
+   "problem": "The words 'What difference does it make? One who does this eats this' are said by Rabbi Tzadok to the noblewoman.",
+   "fix": "Rabbi Tzadok"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[10].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "it is forbidden to him",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44
+    ],
+    "quote": "הותרה לו"
+   },
+   "problem": "Rav Huna says that once a person sins and repeats it, it is permitted to him; the text says forbidden, which also contradicts the next step.",
+   "fix": "it is permitted to him"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "מחשבה רעה אין הקדוש ברוך"
+   },
+   "problem": "The page states no halachic ruling; this is an aggadic discussion and the bottom line is added.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     51,
+     52
+    ],
+    "quote": "אין מקיפין"
+   },
+   "problem": "Nothing on the page or in Rashi says anything about a rule of treating doubts stringently.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[8].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that a storekeeper gives credit many times and collects it all together",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "פעמים רבות וגובה"
+   },
+   "problem": "The explanation of what a storekeeper does is Rashi's, not the Gemara's.",
+   "fix": "Rashi explains that a storekeeper gives credit many times..."
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en",
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "such as chillul Hashem, where an important person",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "ואורך ימים לעולם הבא"
+   },
+   "problem": "The English of Rashi lines 11 and 27 is exchanged: line 11 is about length of days and sending away, line 27 about fruits and chillul Hashem.",
+   "fix": "Swap the two English lines back."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en",
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "of the scales balanced, and among the sins there is",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "למעשה. ונפרעים ממנו"
+   },
+   "problem": "The English of Rashi lines 31 and 48 is exchanged.",
+   "fix": "Line 31: 'to an action - and they punish him also for'; line 48: 'of the scales balanced, and among the sins there is'."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term; P7",
+   "quote": "it becomes to him as if forbidden",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "נעשית לו כהיתר"
+   },
+   "problem": "Rashi says it becomes to him as if permitted, not forbidden.",
+   "fix": "it becomes to him as if permitted"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "used in three ways",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "עבירה שעושה פירות"
+   },
+   "problem": "The sentence announces three uses of 'fruits' but gives only two.",
+   "fix": "Name the third use (a thought that makes fruit) or say two."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 716,
+  "rashiLinesChecked": 54,
+  "segmentsChecked": 22
+ },
+ "notChecked": [
+  "Verse wording and chapter citations were checked from memory, not against a biblical text."
+ ]
+}

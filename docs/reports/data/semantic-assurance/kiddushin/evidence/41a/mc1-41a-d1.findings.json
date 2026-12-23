@@ -1,0 +1,312 @@
+{
+ "reviewId": "mc1-41a-d1",
+ "daf": "41a",
+ "pageReading": "Lines 1-5: end of Bar Kappara's teaching begun on 40b: the angry person is left only with anger; a good person is given a taste of the fruit of his deeds; one who has no Mikra, Mishnah or derech eretz, vow off benefit from him, since his seat is a seat of mockers. Line 6: the chapter closes. Lines 7-9: Mishnah: a man betroths, and a woman is betrothed, in person or by agent; a man betroths his daughter when a naarah. Lines 10-12: why say 'by himself'? Rav Yosef: a greater mitzvah in person, like Rav Safra who singed a head and Rava who salted a shibuta. Lines 13-18: some say there is also a prohibition for the man, per Rav Yehuda in the name of Rav, until he sees her. Lines 18-24: in that version Rav Yosef spoke on the woman's clause; for her there is no prohibition, per Reish Lakish: better to sit as two bodies than as a widow. Lines 24-30: naarah yes, minor no, which supports Rav (or Rabbi Elazar): forbidden until she grows up and says whom she wants. Lines 30-33: source of agency, a baraita on veshilach and veshilchah: husband, wife, agent's agent. Lines 33-37: betrothal is not learned from divorce, which can be against her will; the verse compares becoming married to leaving. Lines 37-38: mishnah on an agent separating terumah by the owner's mind, or one in fifty if unknown. Line 39: catchword; the citation is left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: A person without Mikra, Mishnah or derech eretz is described here as sitting in a seat of mockers.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "ובמושב לצים לא ישב מושבו מושב לצים"
+   },
+   "problem": "The page states no halacha here; these lines are an aggadic teaching with a verse. The bottom line presents it as a halachic conclusion.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "אבל בהא איסורא לית בה"
+   },
+   "problem": "Nothing on the page mentions the Rambam or later practice, and the Gemara does not decide between the versions.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Gemara gives three versions and does not choose between them.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "איכא דאמרי בהא איסורא נמי אית בה"
+   },
+   "problem": "There are two versions only: Rav Yosef on the man's clause, and the 'some say' version that moves him to the woman's clause. The same field then describes just two, and the takeaway says 'both versions'.",
+   "fix": "The Gemara gives two versions and does not choose between them."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The second version separates the three sides",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "אסיפא איתמר האשה מתקדשת בה ובשלוחה"
+   },
+   "problem": "The second version separates two sides, the man and the woman. There is no third side.",
+   "fix": "The second version separates the two sides: for the man there is also a prohibition, and for the woman there is not."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[11].text",
+    "sugyot[1].argumentFlow[11].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "sit as three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "טב למיתב טן דו"
+   },
+   "problem": "Tan du is two bodies (Rashi: du is two), not three. The step's own source note and the glossary say two bodies.",
+   "fix": "Label: Better to sit as two. Text: It is better to sit as two bodies than to sit as a widow."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[11].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "דאמר ר\"ל טב"
+   },
+   "problem": "The saying is quoted by name from Reish Lakish; it is not the Gemara's own statement.",
+   "fix": "Reish Lakish"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].argumentFlow[5].label",
+    "sugyot[1].argumentFlow[9].text",
+    "sugyot[1].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "דרב ספרא מחריך רישא רבא מלח שיבוטא"
+   },
+   "problem": "The two sages are exchanged. Rav Safra singed the head and Rava salted the shibuta. The glossary (the food that Rava salted) and the shown English have it right.",
+   "fix": "Rav Safra would singe a head, and Rava salted a shibuta (label: Rav Safra and Rava; same correction in step 10 and in the visual item)."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The baraita speaks of a father betrothing his daughter",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "האיש מקדש את בתו כשהיא נערה"
+   },
+   "problem": "The words are the Mishnah's clause (lines 7 to 9), quoted again here. No baraita is cited in this topic.",
+   "fix": "The Mishnah speaks of a father betrothing his daughter"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "permits a father to betroth his daughter until she grows up",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "אסור לאדם שיקדש את בתו כשהיא קטנה עד שתגדל"
+   },
+   "problem": "Rav's statement forbids it; 'permits' reverses the ruling.",
+   "fix": "forbids a father to betroth his daughter when she is a minor, until she grows up"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong Rashi translation, P7",
+   "quote": "write \"and he divorces her\", it comes to teach us that the man can appoint",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "בעצמו וקידש ע\"י שליח דמצוה שיראנה"
+   },
+   "problem": "This English translates Rashi 33 (the divorce verse), not this line about betrothing through an agent.",
+   "fix": "himself and he betrothed [her] through an agent, for it is a mitzvah that he see her,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong Rashi translation, P7",
+   "quote": "himself and he betrothed [her] through an agent, for it is a mitzvah that he see her,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "כתב וגירשה ללמדינו בא שהאיש עושה"
+   },
+   "problem": "This English translates Rashi 15, not this line about the verse's wording on divorce.",
+   "fix": "write \"and he divorces her\", it comes to teach us that the man can appoint"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong Rashi translation, P7",
+   "quote": "that the woman can appoint an agent\" - to receive her bill of divorce.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "איסורא אסיפא איתמר: אבל בהא"
+   },
+   "problem": "This English translates Rashi 35, not this line on Rav Yosef's statement about the latter clause.",
+   "fix": "a prohibition, it was said about the latter clause. \"But in this\" -"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong Rashi translation, P7",
+   "quote": "a prohibition, it was said about the latter clause. \"But in this\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "שהאשה עושה שליח. לקבל גיטה"
+   },
+   "problem": "This English translates Rashi 18, not this line about the woman's agent for receiving her bill of divorce.",
+   "fix": "that the woman can appoint an agent\" - to receive her bill of divorce."
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong Rashi translation, P7",
+   "quote": "of your grain\" (Deuteronomy 18 [:4]), and even any amount at all:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "בה למצוה אשמועינן אבל איסורא"
+   },
+   "problem": "This English translates Rashi 45 (terumah), not this line about the woman's clause.",
+   "fix": "\"by herself\", it teaches us about a mitzvah, but a prohibition"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong Rashi translation, P7",
+   "quote": "\"by herself\", it teaches us about a mitzvah, but a prohibition",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "דגנך (דברים יח) ואפילו כל שהוא"
+   },
+   "problem": "This English translates Rashi 29, not this line giving the verse on terumah and its lack of a minimum.",
+   "fix": "of your grain\" (Deuteronomy 18 [:4]), and even any amount at all:"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 589,
+  "rashiLinesChecked": 46,
+  "segmentsChecked": 13
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page",
+  "How Bar Kappara's teaching and the terumah mishnah relate to text outside the packet"
+ ]
+}

@@ -1,0 +1,264 @@
+{
+ "reviewId": "mc1-41b-c2",
+ "daf": "41b",
+ "pageReading": "Lines 1-6: end of the Mishnah ruling (ten less or more); source for agency in terumah, not from divorce (non-sacred), from 'you also'; why not write it for terumah (done by thought). Lines 6-26: Mishnah of the lost korban pesach; source for offerings is R. Yehoshua ben Korcha; one case cannot be learned from one; offerings and divorce cannot be learned from the other two, terumah can (hachi nami). Lines 26-38: 'you also' is for R. Yannai (agents must be members of the covenant); needed although a slave is excluded, since a gentile separates his own terumah. Lines 38-49: for R. Shimon (exempts) 'you also' stops agents being excluded by 'you'; for R. Yonatan, who reads the Pesach verse otherwise, a baraita begins and is cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.title",
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].argumentFlow[0].label",
+    "sugyot[3].argumentFlow[0].text",
+    "sugyot[3].argumentFlow[3].label",
+    "sugyot[3].argumentFlow[3].text",
+    "sugyot[3].argumentFlow[4].label",
+    "sugyot[3].argumentFlow[4].speaker",
+    "sugyot[3].misconceptions[0].misconception",
+    "sugyot[3].quizSeeds[0].question",
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged)",
+   "quote": "Rabbi Yonatan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     40
+    ],
+    "quote": "ולר' שמעון דפטר"
+   },
+   "problem": "Rabbi Shimon and Rabbi Yonatan are exchanged throughout the topic. It is Rabbi Shimon who exempts from the fifth (lines 38-40), and Rabbi Yonatan who reads the Pesach verse differently and whose baraita opens at line 47.",
+   "fix": "Swap the two names in all these fields: Rabbi Shimon exempts and needs 'you also' for agents; Rabbi Yonatan uses the verse for another teaching and speaks the baraita."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "נמי קמ\"ל"
+   },
+   "problem": "The page states no halachic ruling here; this is an analytical derivation for one opinion.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "and the Gemara rejects this",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "בתרומה ותיתי מהנך ה\"נ"
+   },
+   "problem": "The Gemara answers hachi nami (indeed so), accepting that terumah can be learned from the other two.",
+   "fix": "Of the three cases, terumah is the one that could be learned from the other two, and the Gemara accepts this."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer / speaker",
+   "quote": "Mishnah (continued from 41a)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "מנלן וכי תימא דיליף מגירושין"
+   },
+   "problem": "The words 'if you say it is learned from divorce' are the Gemara's, not the Mishnah's.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states: a person sets his eyes",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "נותן עיניו בצד זה ואוכל בצד זה"
+   },
+   "problem": "This explanation of separating by thought is Rashi's. The Gemara says only that terumah can be done by thought.",
+   "fix": "Rashi explains: a person sets his eyes on one side of the produce and eats from the other side."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "אף שלוחכם בני ברית"
+   },
+   "problem": "Nothing on the page or in Rashi mentions the Rambam.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Gemara separates three cases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "עבד דלאו בר היתירא הוא"
+   },
+   "problem": "The Gemara contrasts two cases only, the slave and the gentile.",
+   "fix": "The Gemara separates two cases."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed meaning",
+   "quote": "gentile it is valid",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "דבעובד כוכבים פסול"
+   },
+   "problem": "Rashi says that with a gentile it is invalid (pasul).",
+   "fix": "gentile it is invalid."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed meaning",
+   "quote": "makes it permitted",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "לחולין אוסרתה"
+   },
+   "problem": "Rashi says it makes the non-sacred produce forbidden.",
+   "fix": "into non-sacred produce, it makes it forbidden."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "to exclude sharecroppers from separating",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "גמר בלבו מנין"
+   },
+   "problem": "This English belongs to another line; the Hebrew asks about deciding in one's heart and cites 'all who were generous of heart'.",
+   "fix": "If he decided in his heart, from where do we know it? The verse says, \"all who were generous of heart,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "all who were generous of heart",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55
+    ],
+    "quote": "למעוטי אריסים מלתרום"
+   },
+   "problem": "This English belongs to rashi line 18; this line says 'you' is written to exclude sharecroppers from separating.",
+   "fix": "it is written \"you\", to exclude sharecroppers from separating"
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-041b-l33].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 added gloss contradicting Rashi",
+   "quote": "despite the fact that they are not obligated to do so",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-041b-l33",
+    "quote": "וְהַכּוּתִי שֶׁתָּרְמוּ"
+   },
+   "problem": "Rashi (lines 37 to 40) says their terumah counts because a gentile's ownership does not remove the obligation and a gentile's smoothing of the pile does not exempt. The added gloss says they are not obligated.",
+   "fix": "Delete 'despite the fact that they are not obligated to do so'.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 250,
+  "rashiLinesChecked": 61,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Daf citations in the Sefaria English (Pesachim 98b, Terumot 3:9) could not be checked from the packet."
+ ]
+}

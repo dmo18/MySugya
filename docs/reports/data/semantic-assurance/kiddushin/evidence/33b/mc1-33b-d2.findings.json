@@ -1,0 +1,261 @@
+{
+ "reviewId": "mc1-33b-d2",
+ "daf": "33b",
+ "pageReading": "Lines 1-3: (continuing 33a) a scholar stands before his teacher only morning and evening, so his honor is not above Heaven's. 3-8: objection from R. Shimon ben Elazar (an elder should not trouble); Gemara: even so he should not trouble where he can. 8-16: R. Elazar: a scholar who does not stand is wicked, short-lived, forgets; fear in Eccl. means standing, by penei/penei, not interest or weights. 16-23: does a son who is his father's teacher stand? Shmuel to Rav Yehuda; Rav Yechezkel differs; Shmuel meant not to mind his honor. 23-29: does the father stand? R. Yehoshua ben Levi; inference rejected: not even if the son is his teacher, only for the Nasi's house. 29-32: rider like walker, from the tree and afflicted stone teaching; Rav Nachman bar Kohen; concluded. 32-38: stand before a Torah scroll (kal vachomer); R. Shimon bar Abba and R. Elazar; Abaye cursed it. 38-44: and they looked after Moses, discredit or praise; R. Avdimi: sage, head of court, Nasi. 44-46: baraita on time-bound mitzvot: sukkah, lulav, shofar, tzitzit; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[2].label",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[6].speaker",
+    "sugyot[1].argumentFlow[6].text",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].misconceptions[1].misconception",
+    "sugyot[1].visualizableElements[0].item",
+    "sugyot[1].quizSeeds[0].answer",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name / speaker (P8)",
+   "quote": "Rabbi Yehoshua",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "שאני רב יחזקאל"
+   },
+   "problem": "The two sages are exchanged through the topic: Rav Yehuda's father, the man of good deeds, is Rav Yechezkel, and the one who said he need not stand before his son is Rabbi Yehoshua ben Levi (line 24-25).",
+   "fix": "Rav Yehuda's father is Rav Yechezkel; the speaker about the house of the Nasi is Rabbi Yehoshua ben Levi."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "אלא משום כבוד בית נשיא"
+   },
+   "problem": "The lines state no halakhic ruling; the field declares one and fills it with the write-up's own takeaway sentence.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Abaye, citing a Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "טמא יושב תחת האילן"
+   },
+   "problem": "The page introduces it only with ת\"ש and Rashi calls it a baraita of Torat Kohanim; the next two steps also call it a baraita.",
+   "fix": "Abaye, citing a baraita"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (exempt / obligated)",
+   "quote": "is one exempt to stand, or not?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "מי מיחייב למיקם"
+   },
+   "problem": "Rashi asks whether one is obligated to stand, not exempt.",
+   "fix": "Rashi explains: is one obligated to stand, or not?"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38
+    ],
+    "quote": "לייט עלה אביי"
+   },
+   "problem": "A later codifier's ruling is added; nothing on the page or in Rashi says it, and the page reports Abaye's curse against the view.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "four levels of standing",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     43
+    ],
+    "quote": "חכם עובר עומד"
+   },
+   "problem": "The teaching has three levels: a sage, the head of the court and the Nasi.",
+   "fix": "three levels of standing"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Chizkiyah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "אבדימי דמן חיפא"
+   },
+   "problem": "The rule for the head of the court is part of Rabbi Avdimi of Haifa's teaching; Chizkiyah only transmits it.",
+   "fix": "Rabbi Avdimi of Haifa"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en",
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English exchanged between lines",
+   "quote": "A rider is like someone walking\" - for it is not him himself",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "לפי שאינו ירא"
+   },
+   "problem": "The English of entries 7 and 52 is exchanged: entry 7 says 'because he does not fear before God, and this fear'; entry 52 is the rider comment.",
+   "fix": "Swap the two English texts."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en",
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English exchanged between lines",
+   "quote": "the stone itself, then even if its carrier did not sit",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "ואם ישב הטמא"
+   },
+   "problem": "The English of entries 37 and 56 is exchanged: entry 37 says 'and if the impure person sat, the pure person is impure, and so'.",
+   "fix": "Swap the two English texts."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (pure / impure)",
+   "quote": "a impure person sits, he is pure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "וטהור יושב טהור"
+   },
+   "problem": "The Hebrew says a pure person sits.",
+   "fix": "under the tree and a pure person sits, he is pure"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 wording",
+   "quote": "like someone walking, but rather like someone sitting",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "כמהלך דמי אלא כיושב"
+   },
+   "problem": "Without the negation carried from the lemma the English reads as self-contradictory.",
+   "fix": "'Or not' - [he is not] like someone walking, but rather like someone sitting,",
+   "doubt": true
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-033b-l31].en"
+   ],
+   "severity": "S3",
+   "rule": "Added gloss against Rashi",
+   "quote": "That mishna adds",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-033b-l31",
+    "quote": "וְכֵן בְּאֶבֶן הַמְנוּגַּעַת"
+   },
+   "problem": "Rashi (entry 34) reads this as a baraita from Torat Kohanim, not a mishna.",
+   "fix": "That baraita adds",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 250,
+  "rashiLinesChecked": 62,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Verse citations in the Sefaria English and Rashi were checked from memory only, no other source opened.",
+  "Rambam statement not checked against any outside source."
+ ]
+}

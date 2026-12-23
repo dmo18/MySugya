@@ -1,0 +1,307 @@
+{
+ "reviewId": "mc1-39b-c2",
+ "daf": "39b",
+ "pageReading": "Lines 1-3: Abaye (from 39a) says four kinds on the sides and one in the middle would be well, but here it is for beauty or the attendant's trouble. 3-7: Mishnah, one mitzvah brings good, long days, the land. 7-12: contradiction from Peah list. 12-16: Rav Yehuda reads one mitzvah beyond merits; Rav Shemaya: tips an even balance. 16-23: contradiction, merits more gets harm, sins more gets good. 23-24 Abaye: good day and bad day. 24-25 Rava: Rabbi Yaakov. 26-36: baraita of Rabbi Yaakov with the son who fell. 37-43: perhaps it did not happen, sin, idol worship; answered. 43-47: Rabbi Elazar, rickety ladder, Shmuel. 47-50: Rav Yosef on Acher; two reports. 50-55: Rav Tuvi to Rava; Rabbi Chanina bar Pappi story, cut off at 'two'. 56 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[6].speaker",
+    "sugyot[1].misconceptions[1].correction",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[1].question",
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged)",
+   "quote": "Abaye explains that the Mishnah speaks of one mitzvah beyond a person's merits",
+   "problem": "Rav Yehuda, not Abaye, answers the first contradiction (one mitzvah beyond his merits, line 12). Abaye, not Rav Yehuda, answers the second with the good day and bad day (lines 23-24). The two names are exchanged throughout the topic, and it contradicts the page summary and the shown English.",
+   "fix": "Exchange the names: Rav Yehuda for the first answer (one mitzvah beyond his merits, with Rav Shemaya), Abaye for the good day and bad day.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "אמר רב יהודה הכי קאמר כל העושה מצוה אחת יתירה"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yehuda",
+   "problem": "The statement that this is Rabbi Yaakov's view is Rava's (line 24), not Rav Yehuda's.",
+   "fix": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "רבא אמר הא מני רבי יעקב"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line filled in",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The page states no halachic ruling; this is an aggadic/analytical reading of the Mishnah and is challenged right after.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     14
+    ],
+    "quote": "הכי קאמר כל העושה מצוה אחת יתירה על זכיותיו מטיבים לו"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].quizSeeds[0].question",
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three other reasons are given",
+   "problem": "Only two reasons are given (beauty, or the attendant's trouble); the quiz asks for three and answers two. The whats likewise speaks of three ways of planting where the lines set two against each other.",
+   "fix": "Two reasons / two ways.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "משום נוי ואי נמי משום טרחא דשמעא היא"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "it is permitted to sow kilayim outside the Land",
+   "problem": "Rashi says we would learn that it is forbidden, not permitted.",
+   "fix": "we would learn from it that it is forbidden to sow kilayim outside the Land. But now that he sowed each",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     3
+    ],
+    "quote": "שאסור לזרוע כלאים בח\"ל"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "teaching which says \"harm is done to him\" is Rabbi Yaakov's",
+   "problem": "This English does not translate the line (it is exchanged with entry 38's).",
+   "fix": "and he inherits the land\". \"Does it follow that with those, even",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14,
+     14
+    ],
+    "quote": "ונוחל את הארץ: מכלל דהני אפילו"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "\"Does it follow that with those, even",
+   "problem": "This English does not translate the line (it is exchanged with entry 14's).",
+   "fix": "teaching which says \"harm is done to him\" is Rabbi Yaakov's",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38,
+     38
+    ],
+    "quote": "מתני' דקתני מריעין לו רבי יעקב"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "a pig. \"There, where a matter of sin came to his hand\"",
+   "problem": "This English does not translate the line (it is exchanged with entry 58's).",
+   "fix": "thought, when he did no deed, the Holy One, Blessed be He, does not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46,
+     46
+    ],
+    "quote": "רעה ומעשה לא עשה אין"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "thought, when he did no deed, the Holy One, Blessed be He, does not",
+   "problem": "This English does not translate the line (it is exchanged with entry 46's).",
+   "fix": "a pig. \"There, where a matter of sin came to his hand\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58,
+     58
+    ],
+    "quote": "חזיר: התם שבא דבר עבירה לידו"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "for permitted relations",
+   "problem": "Rashi says לזנות, forbidden relations; the Rashi English on the same screen says so too.",
+   "fix": "Rashi explains: for forbidden relations.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62,
+     62
+    ],
+    "quote": "תבעתיה. לזנות"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice added)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "Nothing on the page or in Rashi says anything about the Rambam's ruling.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     53,
+     53
+    ],
+    "quote": "כגון שבא דבר עבירה לידו וניצול הימנה"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].text"
+   ],
+   "severity": "S3",
+   "rule": "P10 same screen agreement",
+   "quote": "Rashi explains that God seized them for the thoughts of idol worship in their heart.",
+   "problem": "Rashi English entry 48 reads the same words as 'they held in their heart thoughts of idol worship', while the step reads them as God seizing them. The two should agree.",
+   "fix": "Use one reading in both places.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48,
+     48
+    ],
+    "quote": "למען תפוש. שתפשו בלבם"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S3",
+   "rule": "P5 Rashi's explanation put as the Gemara's words",
+   "quote": "The Gemara states the surprise: even if he did not keep other mitzvot, when most of what he has is sins?",
+   "problem": "The expansion about other mitzvot and mostly sins is Rashi's, not the Gemara's words.",
+   "fix": "Rashi explains the surprise: even if ...",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     15
+    ],
+    "quote": "דהנך אפילו בחדא נמי"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-039b-l23].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "rewarded for mitzvot only World-to-Come",
+   "problem": "Words are missing: 'only in the World-to-Come'.",
+   "fix": "rewarded for mitzvot only in the World-to-Come",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-039b-l23",
+    "quote": "שְׂכַר מִצְוָה בְּהַאי עָלְמָא לֵיכָּא"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 190,
+  "rashiLinesChecked": 64,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Verse references checked from memory, not from a text.",
+  "Catchword continuation on 40a only as shown in context."
+ ]
+}

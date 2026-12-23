@@ -1,0 +1,267 @@
+{
+ "reviewId": "mc1-37b-d1",
+ "daf": "37b",
+ "pageReading": "Lines 1-3: continuing 37a, the Gemara objects that both 'coming' and 'dwelling' are written about libations, and explains that Rabbi Yishmael's rule is that where both are stated the law is only after inheritance and settlement. 3-8: if so, he should have answered Rabbi Akiva about Shabbat that he speaks of both words; answer: he gave two answers, that one and the kal vachomer. 9-11: they disagree whether libations were offered in the wilderness: Rabbi Yishmael no (Rashi: an individual's; communal ones were), Rabbi Akiva yes. 11-16: Abaye: this tanna disagrees with another tanna of the same school, who learns from one specified 'coming' (Rashi: a king) that all are after inheritance and settlement. 16-18: the first tanna: king and first fruits are two verses that come as one and do not teach. 19-22: the second: both are needed (first fruits, one benefits; a king, his way is to conquer). 23-25: the first: write only a king and learn first fruits all the more so. 25-26: the second: one would have compared first fruits to challah. 27-31: why 'dwelling' for Shabbat: so that it not need sanctification like the festivals. 31-34: for fat and blood: forbidden also without offerings. 34-38: for matzah and bitter herbs: also without a korban pesach. 38-41: 'coming' for tefillin and firstborn donkey: the school of Rabbi Yishmael, do this mitzvah for the sake of which you will enter the land. 41-44: it is well for the view that 'dwelling' means wherever you dwell: the verse says they ate on the day after the Pesach, and not at first; 'apparently', cut off. 45: catchword. No ruling is stated and the last question is open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "what the three disagree about",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "ר' ישמעאל סבר לא קירבו נסכים"
+   },
+   "problem": "Only two sages disagree here, Rabbi Yishmael and Rabbi Akiva, not three.",
+   "fix": "what the two disagree about"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three answers",
+   "hebrew": {
+    "src": "g",
+    "lines": 6,
+    "quote": "חדא ועוד קאמר ליה"
+   },
+   "problem": "The Gemara gives Rabbi Yishmael exactly two answers, 'one, and another': he speaks of coming and dwelling, and Shabbat is a kal vachomer. The fields say three (and 'three opinions').",
+   "fix": "two answers (and in learningBlocker: does not mean two opinions; it means that Rabbi Yishmael gave Rabbi Akiva two answers)"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "individuals became exempt in them only after the land was inherited and settled",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     15
+    ],
+    "quote": "לא נתחייבו בנסכים אלא מביאת הארץ"
+   },
+   "problem": "Rashi says individuals were not OBLIGATED in libations until after the coming to the land, inheritance and settlement. 'Became exempt' says the opposite.",
+   "fix": "individuals became obligated in them only after the land was inherited and settled"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "The tanna who requires \"coming\" and \"dwelling\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     16
+    ],
+    "quote": "הואיל ונאמרו ביאות בתורה סתם"
+   },
+   "problem": "This baraita is the teaching of the other tanna, for whom 'coming' by itself is enough. The tanna who requires both words is the one who replies in the next step (line 16).",
+   "fix": "The tanna who learns from \"coming\" by itself"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong or misleading speaker",
+   "quote": "The school of Rabbi Yishmael",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     22
+    ],
+    "quote": "ואי כתב ביכורים ולא כתב"
+   },
+   "problem": "This is the second half of the 'both are needed' answer by the tanna who learns from 'coming' by itself, the speaker of the step before. Both disputing tannaim are of the school of Rabbi Yishmael, so this label credits the whole school with one side and hides who speaks.",
+   "fix": "The tanna who learns from \"coming\" by itself",
+   "doubt": true
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "הוה אמינא מידי דהוה אחלה קמ\"ל"
+   },
+   "problem": "Nothing on the page speaks of doubt or stringency. The unit ends with the comparison to challah.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     31
+    ],
+    "quote": "תיבעי קידוש כי מועדות"
+   },
+   "problem": "The lines explain why the word 'dwelling' is needed. They state no ruling and never say the halacha follows anything; the field turns the write-up's own takeaway into a ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.resolution"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara says that the Mishnah is well for one view",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     43
+    ],
+    "quote": "היינו דכתיב ויאכלו מעבור הארץ"
+   },
+   "problem": "What fits the view is the verse in Joshua ('this is what is written'), not the Mishnah. It also contradicts the topic's other fields, which say the verse.",
+   "fix": "The Gemara says that the verse is well for one view"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en",
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "S1/P7, English of two lines exchanged",
+   "quote": "that they were obligated in it at once, as it is written about it (Numbers 15),",
+   "hebrew": {
+    "src": "r",
+    "lines": 9,
+    "quote": "סבר לא קירבו נסכים"
+   },
+   "problem": "The English of Rashi lines 9 and 37 is exchanged. Line 9 quotes Rabbi Yishmael that libations were not offered; line 37 says they were obligated in challah at once (Numbers 15).",
+   "fix": "rashi[9]: \"Rabbi Yishmael holds: libations were not offered ; rashi[37]: that they were obligated in it at once, as it is written about it (Numbers 15),"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en",
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "S1/P7, English of two lines exchanged",
+   "quote": "and you inherit it and settle in it, and you say: I will set",
+   "hebrew": {
+    "src": "r",
+    "lines": 22,
+    "quote": "לגלגל כל י\"ד שנה ובא הכתוב להטעינם"
+   },
+   "problem": "The English of Rashi lines 22 and 31 is exchanged. Line 22 speaks of Gilgal, the fourteen years and the verse requiring libations; line 31 is the verse about a king.",
+   "fix": "rashi[22]: to Gilgal, all fourteen years, and the verse came to require ; rashi[31]: \"and you inherit it and settle in it, and you say: I will set"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "which was forbidden when they came",
+   "hebrew": {
+    "src": "r",
+    "lines": 21,
+    "quote": "במת יחיד שהותרה בביאתן"
+   },
+   "problem": "שהותרה means that the private altar was permitted when they came to Gilgal, not forbidden.",
+   "fix": "which was permitted when they came"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S3",
+   "rule": "S3 secondary detail left out",
+   "quote": "one brought without libations, as Rabbi Yishmael holds",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "בקרבן ציבור הוא דהוו אבל היחידים"
+   },
+   "problem": "On Rashi's reading Rabbi Yishmael agrees that communal offerings in the wilderness had libations; only an individual's offering did not. The item says 'an offering' without that limit.",
+   "fix": "An individual's offering in the wilderness brought with libations, as Rabbi Akiva holds, beside one brought without libations, as Rabbi Yishmael holds",
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-037b-l09].en"
+   ],
+   "severity": "S3",
+   "rule": "S3, gloss broader than Rashi",
+   "quote": "as the obligation to sacrifice libations came into effect only once they were living in Eretz Yisrael",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-037b-l09",
+    "quote": "לָא קֵירְבוּ נְסָכִים"
+   },
+   "problem": "The added gloss speaks of the obligation in general. Rashi lines 12 to 15 say communal offerings did have libations in the wilderness, and only individuals became obligated after the land was settled.",
+   "fix": "as an individual's obligation to bring libations came into effect only once they had settled Eretz Yisrael",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 326,
+  "rashiLinesChecked": 53,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page",
+  "Rashi's cited sources (Sifrei, Sanhedrin 11b) and verses were checked from memory only, since the packet does not hold them"
+ ]
+}

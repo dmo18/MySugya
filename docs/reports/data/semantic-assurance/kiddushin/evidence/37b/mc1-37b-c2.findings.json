@@ -1,0 +1,264 @@
+{
+ "reviewId": "mc1-37b-c2",
+ "daf": "37b",
+ "pageReading": "Lines 1-9: the Gemara objects that both coming and dwelling are written, and restates R. Yishmael: wherever both are stated, it is after inheritance and settlement. If so he could have answered R. Akiva's Shabbat question that way; he gave one answer and another (also kal vachomer). Lines 9-11: they dispute whether libations were offered in the wilderness (R. Yishmael no, R. Akiva yes). Lines 11-16: Abaye says this tanna of the school of R. Yishmael disagrees with another, who learns all comings from the verse that specifies. Lines 16-26: king and first fruits as two verses that come as one, versus both needed; learn from king; challah. Lines 27-38: why dwelling for Shabbat, fat and blood, matzah and maror. Lines 38-41: coming for tefillin and firstborn donkey, for the school of R. Yishmael. Lines 41-44: well for the one who says dwelling means everywhere: the verse of eating the produce; cut off at 'alma'. Line 45 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8",
+   "quote": "Rabbi Yishmael says that this tanna of the school of Abaye disagrees with another tanna of the school of Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "אביי האי תנא דבי ר' ישמעאל מפיק מאידך"
+   },
+   "problem": "The names are exchanged: Abaye is the speaker, and the two teachings are from the school of Rabbi Yishmael. The title, step speakers, aha moment and misconception repeat the exchange.",
+   "fix": "Abaye says that this tanna of the school of Rabbi Yishmael disagrees with another tanna of the school of Rabbi Yishmael (title: two teachings from the school of Rabbi Yishmael)."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer (verse called Mishnah)",
+   "quote": "the Mishnah specified for you in one of them",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "ופרט לך הכתוב באחד מהן"
+   },
+   "problem": "The Hebrew says the verse (הכתוב) specified it, not the Mishnah.",
+   "fix": "and the verse specified for you in one of them"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     19
+    ],
+    "quote": "ואידך צריכי"
+   },
+   "problem": "The page states no halachic ruling; the principle is one side of an undecided exchange, and the resolution field says the Gemara does not rule between the teachings.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rabbi Yishmael had three answers",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     6
+    ],
+    "quote": "חדא ועוד קאמר ליה"
+   },
+   "problem": "Rabbi Yishmael gives two answers (one, and another), and the dispute is between two tannaim, not 'the three'.",
+   "fix": "two answers; 'does not mean two opinions'; 'what the two disagree about'."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Akiva",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     6
+    ],
+    "quote": "ועוד קאמר ליה חדא דאנא"
+   },
+   "problem": "These words are the Gemara's account of what Rabbi Yishmael said to Rabbi Akiva; Rabbi Akiva does not speak them.",
+   "fix": "Gemara, explaining Rabbi Yishmael"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (forbidden to permitted)",
+   "quote": "permitted fat and blood",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "ניתסר חלב ודם"
+   },
+   "problem": "The subject is the prohibition of fat and blood.",
+   "fix": "forbidden fat and blood"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later ruling added)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "בשלמא למ\"ד מושב כל מקום שאתם יושבים"
+   },
+   "problem": "Nothing on the page or in Rashi says how the Rambam rules.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "were not exempt in libations",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14,
+     14
+    ],
+    "quote": "לא נתחייבו בנסכים אלא מביאת הארץ"
+   },
+   "problem": "לא נתחייבו means they were not obligated, the opposite of 'not exempt'.",
+   "fix": "did not become obligated in libations until the coming to the land"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation (English of another line)",
+   "quote": "for the one who says\" etc. - and the \"dwelling\" written about the new crop",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26,
+     26
+    ],
+    "quote": "מאידך תנא מוצא מדעתו של תנא"
+   },
+   "problem": "The English belongs to line 51; it does not translate this line.",
+   "fix": "\"from another tanna\" - he departs from the opinion of another"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation (English of another line)",
+   "quote": "with another tanna\" - he departs from the opinion of another",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51,
+     51
+    ],
+    "quote": "ומושב דכתיב גבי חדש"
+   },
+   "problem": "The English belongs to line 26; it does not translate this line.",
+   "fix": "\"for the one who says\" etc. - and the \"dwelling\" written about the new crop"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation (English of another line)",
+   "quote": "does not come for inheritance and settlement; \"this is what\" etc.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11,
+     11
+    ],
+    "quote": "וזה אשר תעשה על המזבח"
+   },
+   "problem": "The English belongs to line 52; this line quotes Exodus 29.",
+   "fix": "(Exodus 29), \"And this is what you shall do on the altar\","
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation (English of another line)",
+   "quote": "(Exodus 29), \"And this is what you shall do on the altar\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52,
+     52
+    ],
+    "quote": "לאו לירושה וישיבה אתא"
+   },
+   "problem": "The English belongs to line 11; it does not translate this line.",
+   "fix": "does not come for inheritance and settlement; \"this is what\" etc.:"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 512,
+  "rashiLinesChecked": 53,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Sanhedrin 11b and the Sifrei cited by Rashi, not in the packet",
+  "Verse references checked from memory of the text only"
+ ]
+}

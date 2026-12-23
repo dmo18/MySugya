@@ -1,0 +1,395 @@
+{
+ "reviewId": "mc1-39b-c1",
+ "daf": "39b",
+ "pageReading": "Lines 1-3: end of Abaye's reply from 39a: four on the sides and one in the middle would be a good proof, but here it was for beauty, or for the attendant's trouble. 3-7: Mishnah, one who does one mitzvah has good, long days and the land; one who does not, does not. 7-12: Gemara contrasts the list of mitzvot whose fruits are eaten here. 12-14 Rav Yehuda: one mitzvah beyond his merits. 14-15 question: with those, even one? 15-16 Rav Shemaya: it tips an even balance. 16-23: contradiction, more merits is dealt harm, more sins is dealt good. 23-24 Abaye: a good day and a bad day. 24-25 Rava: that is Rabbi Yaakov, no reward in this world. 26-36: baraita of Rabbi Yaakov, the two verses, the son who fell, a world all good and all long. 37-41: perhaps it did not happen, perhaps thoughts of sin, perhaps of idol worship; 41-43 the mitzvot should have protected him. 43-47: Rabbi Elazar on those sent for a mitzvah, going, then also returning; rickety ladder, established harm, verse of Shmuel. 47-50: Rav Yosef on Acher and his daughter's son Rabbi Yaakov; two anonymous reports of what he saw. 50-53: Rav Tuvi bar Rav Kisna asks Rava, Mishnah against 'sat and did not sin'; Rava: a sin came to his hand and he was saved. 53-56: Rabbi Chanina bar Pappi, the noblewoman, boils, healing, bathhouse, the Rabbis' question; his answer is cut off at 'two', then the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "because of permitted mixtures",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "שאסור לזרוע כלאים"
+   },
+   "problem": "The question is whether the beds show care about forbidden mixtures (kilayim). 'Permitted' reverses it.",
+   "fix": "because of forbidden mixtures"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "compare three ways of planting a garden",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "באמצע שפיר אלא הכא"
+   },
+   "problem": "Only two plantings are compared: four and one in one bed, and what was done here (each kind in its own bed).",
+   "fix": "compare two ways of planting a garden"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three other reasons are given",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "משום נוי ואי נמי"
+   },
+   "problem": "Only two reasons are given: beauty, or the attendant's trouble.",
+   "fix": "two other reasons are given"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "What three reasons are given",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "משום נוי ואי נמי"
+   },
+   "problem": "Only two reasons are given, and the quiz's own answer lists two.",
+   "fix": "What two reasons are given"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states: so that when he goes to bring a vegetable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "שלא להטריח השמש"
+   },
+   "problem": "The Gemara says only 'because of the attendant's trouble'. The explanation about searching for the kind is Rashi's.",
+   "fix": "Rashi explains: so that when he goes to bring a vegetable"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46
+    ],
+    "quote": "לא סמכינן אניסא"
+   },
+   "problem": "Nothing on the page mentions the Rambam or a later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yosef",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49
+    ],
+    "quote": "ואיכא דאמרי לישנא דחוצפית"
+   },
+   "problem": "This is the second anonymous report ('and some say'), not Rav Yosef's words.",
+   "fix": "Gemara, citing others who say"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].learning.coreMove",
+    "sugyot[4].learning.resolution",
+    "sugyot[4].learning.takeaway.text",
+    "sugyot[4].learning.learningBlocker",
+    "sugyot[4].argumentFlow[0].speaker",
+    "sugyot[4].argumentFlow[1].speaker",
+    "sugyot[4].argumentFlow[2].speaker",
+    "sugyot[4].misconceptions[0].correction",
+    "sugyot[4].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Chanina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50,
+     51
+    ],
+    "quote": "קיסנא לרבא תנן"
+   },
+   "problem": "The contradiction is put to Rava and Rava answers it. Rabbi Chanina bar Pappi is only the person in the story. The summary also says Rava.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].learning.resolution",
+    "sugyot[4].argumentFlow[3].text",
+    "sugyot[4].argumentFlow[6].speaker",
+    "sugyot[4].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name, P8",
+   "quote": "Rava bar Pappi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     53
+    ],
+    "quote": "דרבי חנינא בר פפי"
+   },
+   "problem": "The man in the story is Rabbi Chanina bar Pappi, not 'Rava bar Pappi'.",
+   "fix": "Rabbi Chanina bar Pappi"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: As Rava explains it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     52,
+     53
+    ],
+    "quote": "התם כגון שבא דבר עבירה לידו"
+   },
+   "problem": "No halachic ruling is stated. Rava explains a teaching about reward, and the topic's own resolution says its story is cut off on this amud, so the field must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "of harm that is to be expected. \"If Acher had explained",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "אלו דברים במחצה עונות ומחצה"
+   },
+   "problem": "The English belongs to Rashi 53. This line says that 'these are things' speaks of one who is half sins and half merits.",
+   "fix": "\"these are things\", speaks of one who is half sins and half"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "\"these are things\", speaks of one who is half sins and half",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53
+    ],
+    "quote": "מהזיקא דקביעא"
+   },
+   "problem": "The English belongs to Rashi 18. This line speaks of established harm and opens the comment on Acher.",
+   "fix": "of harm that is to be expected. \"If Acher had explained"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "join to a deed, and he should not have been punished.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "דקתני מטיבין ומריעין דעבדין ליה"
+   },
+   "problem": "The English belongs to Rashi 47. This line explains that 'good is done and harm is done' means that a day is made for him.",
+   "fix": "which teaches that good is done and harm is done, means that there is made for him"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "which teaches that good is done and harm is done, means that there is made for him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47
+    ],
+    "quote": "מצרפה למעשה ולא היה לו ללקות"
+   },
+   "problem": "The English belongs to Rashi 27. This line says God does not join the thought to a deed and he should not have been punished.",
+   "fix": "join to a deed, and he should not have been punished."
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "for permitted relations",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62
+    ],
+    "quote": "תבעתיה. לזנות"
+   },
+   "problem": "לזנות is illicit relations. 'Permitted' says the opposite, and contradicts the write-up's 'forbidden relations'.",
+   "fix": "for forbidden relations"
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].text"
+   ],
+   "severity": "S2",
+   "rule": "P7 / S2 two parts of the screen disagree",
+   "quote": "Rashi explains that God seized them for the thoughts of idol worship in their heart.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48
+    ],
+    "quote": "שתפשו בלבם הרהורי"
+   },
+   "problem": "Rashi's words read as 'that they held in their heart thoughts of idol worship', as the helper English for this line says. The write-up makes God the subject and credits that to Rashi, who does not name God here.",
+   "fix": "Rashi explains that they held thoughts of idol worship in their heart, for that is what the verse speaks about.",
+   "doubt": true
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "the person is paid for his sins here",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "שנפרעים ממנו"
+   },
+   "problem": "Rashi means that payment is exacted from him for his sins. 'Is paid for his sins' can sound as if he receives payment.",
+   "fix": "the person is made to pay for his sins here"
+  },
+  {
+   "id": "F18",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-039b-l23].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "as one is rewarded for mitzvot only World-to-Come",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-039b-l23",
+    "quote": "שְׂכַר מִצְוָה בְּהַאי עָלְמָא לֵיכָּא"
+   },
+   "problem": "Words are missing before 'World-to-Come'.",
+   "fix": "as one is rewarded for mitzvot only in the World-to-Come"
+  },
+  {
+   "id": "F19",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-039b-l43].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "Rabbi Elazar is referring those",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-039b-l43",
+    "quote": "הָתָם בַּהֲלִיכָתָן שָׁאנֵי"
+   },
+   "problem": "The word 'to' is missing.",
+   "fix": "Rabbi Elazar is referring to those"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 190,
+  "rashiLinesChecked": 64,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "writeupFieldsChecked is an approximate count; every write-up field was read",
+  "Cited verses were checked from memory, with no outside text open"
+ ]
+}

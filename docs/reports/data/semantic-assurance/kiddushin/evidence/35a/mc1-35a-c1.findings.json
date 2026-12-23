@@ -1,0 +1,235 @@
+{
+ "reviewId": "mc1-35a-c1",
+ "daf": "35a",
+ "pageReading": "Lines 1-5: the Gemara asks what there is to say for R. Yochanan ben Beroka, who holds that 'be fruitful and multiply' was said to both, and answers that Torah study and redemption of the son are two verses that come as one and do not teach. Lines 5-7: objection, then fear and procreation should also be such a pair. Lines 7-14: both are necessary; fear alone would leave procreation to a man because of 'and conquer it', and procreation alone would leave fear to a man, who is able to do it. Lines 14-17: what if two verses do teach? Rava: the people of Pafunya know. Lines 17-24: Rav Acha bar Yaakov, the whole Torah is compared to tefillin, time-bound and women exempt; by inference they are obligated in what is not time-bound. Lines 24-30: if tefillin are not time-bound? That is Rabbi Meir, who holds two verses do not teach. Lines 30-34: Rabbi Yehuda holds two do teach, but matzah, rejoicing and assembly are three, and three do not teach. Lines 34-39: source for prohibitions: Rav Yehuda in the name of Rav, and the school of R. Yishmael, 'a man or a woman', all punishments. Lines 39-41: school of R. Eliezer, all judgments. Lines 41-43: school of Chizkiyah, all deaths. Lines 43-47: the Gemara says they are necessary: the first alone, atonement; judgments alone, her very life; but ransom, say: cut off. Line 48: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "ושלשה כתובים הבאים כאחד אין מלמדין"
+   },
+   "problem": "Nothing on the page speaks of later practice. The topic ends with the answer for Rabbi Yehuda about three verses.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that one would then learn to exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16,
+     18
+    ],
+    "quote": "הבן שאר מצות עשה שלא הזמן גרמא"
+   },
+   "problem": "The Gemara only asks what there is to say. Rashi (14 to 18) is the one who spells out that one would learn an exemption from Torah study and redemption of the son.",
+   "fix": "Rashi explains that one would then learn to exempt"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "and women are liable",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "ונשים פטורות"
+   },
+   "problem": "The Hebrew says women are exempt from tefillin. 'Liable' reverses it and breaks the derivation.",
+   "fix": "and women are exempt"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yishmael",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "אמר רב יהודה אמר רב וכן תנא דבי ר' ישמעאל"
+   },
+   "problem": "The names are exchanged. Rav Yehuda speaks in the name of Rav, and it is the school of Rabbi Yishmael that taught the same.",
+   "fix": "Rav Yehuda, in the name of Rav; the school of Rabbi Yishmael (in display.whats: Rav Yehuda says in the name of Rav, and the school of Rabbi Yishmael taught the same)"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yehuda, in the name of Rav; the school of Rabbi Yishmael",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "וצריכא דאי אשמעינן הך קמייתא"
+   },
+   "problem": "'And it is necessary' is the anonymous Gemara weighing all three teachings, which come from different sources. It is not part of the statement of Rav Yehuda or of the school of Rabbi Yishmael.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "וצריכא דאי אשמעינן הך קמייתא"
+   },
+   "problem": "No line of the topic states a halachic ruling, and the topic's own resolution says the explanation is cut off on this amud. The field must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "for obligation\", Rabbi Meir holds that two verses that come",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "לפטור: פפונאי ידעי כו'. תלמידים"
+   },
+   "problem": "The English belongs to Rashi line 43. This line says 'to exempt' and then opens the comment on the people of Pafunya.",
+   "fix": "to exempt: \"The people of Pafunya know, etc.\" - the students"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "to exempt: \"The people of Pafunya know, etc.\" - the students",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43
+    ],
+    "quote": "לחיובא ר\"מ סבר שני כתובין הבאים"
+   },
+   "problem": "The English belongs to Rashi line 18. This line says 'for obligation' and that Rabbi Meir holds two verses that come as one do not teach.",
+   "fix": "for obligation\", Rabbi Meir holds that two verses that come"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "are liable, in those that are not time-bound women",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "פטורות שלא הזמן גרמא נשים"
+   },
+   "problem": "The Hebrew says women are exempt from time-bound positive mitzvot; the English says they are liable.",
+   "fix": "are exempt, in those that are not time-bound women"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "mitzvot they are exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "מצות חייבות"
+   },
+   "problem": "The Hebrew says that in the other mitzvot women are obligated; the English says exempt.",
+   "fix": "mitzvot they are obligated"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].visualizableElements[1].item"
+   ],
+   "severity": "S3",
+   "rule": "S3 invented detail",
+   "quote": "a business dealing between three people",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "דבר משא ומתן"
+   },
+   "problem": "The page gives no number of people for the business dealing; 'three' is invented and suggests a detail the text does not have.",
+   "fix": "a business dealing between two people (or simply: a business dealing)",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 512,
+  "rashiLinesChecked": 64,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "Rashi's cross references to other tractates, beyond comparing the English with the Hebrew citation",
+  "The view of what follows the cut-off ransom sentence, which is on the next amud"
+ ]
+}

@@ -1,0 +1,282 @@
+{
+ "reviewId": "mc1-37a-d1",
+ "daf": "37a",
+ "pageReading": "Lines 1-2: end of the Mishnah: apart from orla and kilayim; Rabbi Eliezer: even the new crop. 2-6: Gemara: what is dependent and not dependent? If it is whether 'coming' is written, tefillin and firstborn donkey have it and apply everywhere. 6-8: Rav Yehuda: the Mishnah means obligation of the body (everywhere) against obligation of the land (only in the land). 8-11: source, a baraita on Deuteronomy 12:1: statutes are expositions, ordinances are laws, keep is study, do is action. 11-14: 'in the land' alone would limit all mitzvot, 'all the days' alone would extend all. 14-20: having included and excluded, learn from the next matter, idol worship: obligation of the body, everywhere; so every obligation of the body. 20-22: does Rabbi Eliezer disagree leniently or stringently? 22-28: stringently: first tanna exempts the new crop outside the land (dwelling is after inheritance and settlement), Rabbi Eliezer applies it everywhere (wherever you dwell). 28-33: or leniently: first tanna applies it everywhere, Rabbi Eliezer only in the land, and 'even' refers to the first clause. 34-37: Abaye: the tanna who disagrees with Rabbi Eliezer is Rabbi Yishmael, whose baraita reads dwelling as after inheritance and settlement. 37-41: Rabbi Akiva objects from Shabbat; Rabbi Yishmael answers with a kal vachomer. 41-43: so Rabbi Eliezer is stringent. 43-45: Rabbi Yishmael speaks about libations; 'in libations' is cut off, catchword 'coming'.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The baraita means",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "אמר רב יהודה ה\"ק כל מצוה שהיא"
+   },
+   "problem": "Rav Yehuda says what the Mishnah is saying. No baraita is quoted in this topic; the baraita comes only in the next one (line 8, as the source of the rule).",
+   "fix": "The Mishnah means that an obligation of the body applies both in Eretz Yisrael and outside it, and an obligation of the land applies only in Eretz Yisrael."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[6].speaker",
+    "sugyot[2].argumentFlow[6].text",
+    "sugyot[2].argumentFlow[8].speaker",
+    "sugyot[2].argumentFlow[9].text",
+    "sugyot[2].argumentFlow[10].label",
+    "sugyot[2].argumentFlow[10].text",
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].misconceptions[1].misconception",
+    "sugyot[2].visualizableElements[1].item",
+    "sugyot[2].quizSeeds[1].question",
+    "sugyot[2].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "for Rabbi Yishmael said: who is the tanna who disagrees with Rabbi Eliezer? It is Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "דאמר אביי מאן תנא דפליג עליה דר\"א ר' ישמעאל היא"
+   },
+   "problem": "Abaye and Rabbi Yishmael are exchanged through the whole topic. Abaye is the one who says who disagrees; the tanna who disagrees, whose baraita on dwelling is quoted, who answers Rabbi Akiva about Shabbat and who speaks about libations is Rabbi Yishmael. The page summary and the shown English have it right.",
+   "fix": "Exchange the two names in every listed field: Abaye said that the tanna who disagrees with Rabbi Eliezer is Rabbi Yishmael; the speaker of step 7 is 'Abaye; Rabbi Yishmael in a baraita' and of step 9 'Rabbi Yishmael'."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three readings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "ר\"א לקולא פליג או לחומרא פליג"
+   },
+   "problem": "The Gemara offers two readings, lenient or stringent, and the same field goes on to describe only two.",
+   "fix": "The two readings"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "ש\"מ רבי אליעזר לחומרא פליג שמע מינה"
+   },
+   "problem": "The page only concludes how Rabbi Eliezer disagrees. It says nothing about accepted practice or later generations.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Akiva",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "ואתא ר\"א למימר אף חדש נוהג בין בארץ"
+   },
+   "problem": "This step is the Gemara setting out Rabbi Eliezer's view. Rabbi Akiva does not speak until line 37.",
+   "fix": "Gemara, for Rabbi Eliezer"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "Or perhaps he agrees leniently",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "או דלמא לקולא פליג"
+   },
+   "problem": "The Hebrew word means disagrees. The step says the opposite.",
+   "fix": "Or perhaps he disagrees leniently"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "ש\"מ רבי אליעזר לחומרא פליג שמע מינה"
+   },
+   "problem": "No line of this topic states a halacha. The Gemara only settles what Rabbi Eliezer holds, and it does not rule between him and the first tanna.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "and the new crop applies only in the land; and Rabbi Eliezer comes",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "על הקרקע ולא על גידוליו אלא על"
+   },
+   "problem": "The English belongs to a different Rashi line (entry 50). This line says that an obligation of the body does not rest on the ground or its growths.",
+   "fix": "not on the ground and not on its growths, but on"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "not on the ground and not on its growths, but on",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50
+    ],
+    "quote": "הוא ואין חדש נוהג אלא בארץ ואתא"
+   },
+   "problem": "The English belongs to entry 12. This line says that the new crop applies only in the land and that Rabbi Eliezer comes (to say).",
+   "fix": "and the new crop applies only in the land; and Rabbi Eliezer comes"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "for a public bamah is only in one place. Rather, this \"dwelling\" that is written:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "מעשה דכתיב תשמרון לעשות"
+   },
+   "problem": "The English belongs to entry 61. This line says that study brings to action, and opens the comment on 'that you live'.",
+   "fix": "action, as it is written, \"you shall keep to do\": \"That"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "action, as it is written, \"you shall keep to do\": \"That",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61
+    ],
+    "quote": "משמע דאין במת ציבור אלא במקום אחד"
+   },
+   "problem": "The English belongs to entry 22. This line gives the reason from the public bamah, which is only in one place.",
+   "fix": "for a public bamah is only in one place. Rather, this \"dwelling\" that is written:"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[63].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "they were not exempt in libations",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     63
+    ],
+    "quote": "לא נתחייבו בנסכים"
+   },
+   "problem": "Rashi says they were not obligated in libations during the fourteen years, and became obligated only from Shiloh (entry 64). The English says the opposite.",
+   "fix": "they were not obligated in libations"
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-037a-l37].en"
+   ],
+   "severity": "S3",
+   "rule": "shown English gloss cites another verse than Rashi",
+   "quote": "It is a Shabbat to the Lord in all your",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-037a-l37",
+    "quote": "שֶׁנֶּאֱמַר בּוֹ ״מוֹשָׁבוֹת״"
+   },
+   "problem": "The added gloss takes the Shabbat verse from Leviticus 23:3. Rashi on this line (entry 68) names the verse 'You shall not kindle' (Exodus 35:3), which also says 'in all your dwellings'. Both verses have the word, so the argument does not change.",
+   "fix": "Cite Exodus 35:3, as Rashi does.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 504,
+  "rashiLinesChecked": 72,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "Rashi's reference to Zevachim 111a and how the libations sentence continues on 37b, beyond the lines in the packet"
+ ]
+}

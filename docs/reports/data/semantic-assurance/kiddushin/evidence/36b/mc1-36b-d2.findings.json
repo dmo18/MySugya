@@ -1,0 +1,304 @@
+{
+ "reviewId": "mc1-36b-d2",
+ "daf": "36b",
+ "pageReading": "Line 1 ends the teaching begun on 36a: 'and they shall bring near' is receiving the blood; 'and the sprinklings'. Lines 1-4: the Gemara asks which sprinkling; not the heifer (Elazar is written), not the inner one (anointed priest is written), rather that of a bird. Lines 4-7: kal vachomer from a sheep (no priest for slaughter, priest for sprinkling; bird has a priest for melikah, so also for sprinkling). Lines 7-12: except the sotah and nazirite meal offerings; Rabbi Elazar (print: Eliezer) asks Rabbi Yoshiya of his generation for the source of waving; the Gemara objects it is in the verse, and restates: waving by the owner. Lines 12-16: hand/hand from the peace offering, priest from here and owner from there; the priest puts his hand under the owner's and waves. Lines 16-17: nazirite learned by palm/palm from sotah. Lines 18-20: Mishnah on mitzvot dependent on the land and not; line 21 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "problem": "The kal vachomer only concludes that a priest is assigned to sprinkle the bird's blood. Nothing on the amud or in its Rashi speaks of doubts or stringency.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "אינו דין שיקבע לו להזאתו"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three rejected cases are rejected",
+   "problem": "Only two cases are rejected: the heifer and the inner sprinkling.",
+   "fix": "The two rejected cases are rejected",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "אי דפרה אלעזר כתוב בה אי דפנים"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "compares three acts in each animal",
+   "problem": "Two acts are compared for each animal (slaughter or melikah, and sprinkling), as the field's own next sentence lists.",
+   "fix": "The kal vachomer compares two acts in each animal.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "קבע לו כהן להזאתו בן עוף שקבע לו כהן למליקתו"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line not stated in so many words",
+   "quote": "The halacha follows this conclusion: A sheep needs a priest",
+   "problem": "The lines give a derivation and state no halachic ruling that the law follows it.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "אינו דין שיקבע לו להזאתו"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion: The Mishnah ties the place",
+   "problem": "No line says that the halacha follows a conclusion, and the text given is a write-up summary rather than the Mishnah's ruling named as such.",
+   "fix": "Leave finalRuling empty, or state only the Mishnah's rule as the Mishnah's.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "כל מצוה שהיא תלויה בארץ אינה נוהגת אלא בארץ"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "The Gemara objects that the Mishnah says so openly",
+   "problem": "The words quoted are the Torah's verse in the sotah passage (Numbers 5:25), not the Mishnah.",
+   "fix": "The Gemara objects that the Torah says so openly in the sotah passage.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     11
+    ],
+    "quote": "בגופה כתיב והניף את המנחה"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Elazar, to Rabbi Yoshiya of his generation",
+   "problem": "This step is the Gemara's objection to Rabbi Elazar's question; Rabbi Elazar does not object to himself. The misconception correction also says the Gemara brings this verse.",
+   "fix": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "מנלן בגופה כתיב והניף את המנחה"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S3",
+   "rule": "S3 speaker label of the Gemara's reformulation",
+   "quote": "Rabbi Elazar, to Rabbi Yoshiya of his generation",
+   "problem": "The words 'Rather, the waving by the owner' are the Gemara's restatement of what Rabbi Elazar meant.",
+   "fix": "Gemara, restating Rabbi Elazar's question",
+   "doubt": true
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "\"and he shall slaughter the young bull, and the sons of Aaron shall bring near\":",
+   "problem": "The English belongs to line 13. This line says why the tanna needed to teach the sprinkling of a bird's blood.",
+   "fix": "tanna need to teach it? \"The sprinkling of the blood of a bird\" - as it is written",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6,
+     6
+    ],
+    "quote": "לתנא למיתנייה הזאת דם עוף"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "tanna need to teach it? \"The sprinkling of the blood of a bird\" - as it is written",
+   "problem": "The English belongs to line 6. This line is the verse about slaughtering the young bull.",
+   "fix": "\"and he shall slaughter the young bull, and the sons of Aaron shall bring near\":",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     13
+    ],
+    "quote": "ושחט את בן הבקר והקריבו בני אהרן"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "for the slaughter is invalid when done by a non-priest",
+   "problem": "Rashi says the slaughter is valid when done by a non-priest.",
+   "fix": "for the slaughter is valid when done by a non-priest",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12,
+     12
+    ],
+    "quote": "שהשחיטה כשרה בזר"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "the palms of the nazir\" (there 6[:19]). Mishnah:",
+   "problem": "The English belongs to line 32. This line says the sotah herself waves it, perhaps it speaks of the priest.",
+   "fix": "herself should wave it; perhaps it is of the priest that",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26,
+     26
+    ],
+    "quote": "עצמה מניפתה דלמא לכהן קאמר"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "herself should wave it; perhaps it is of the priest that",
+   "problem": "The English belongs to line 26. This line finishes the nazir verse and opens the Mishnah comment.",
+   "fix": "the palms of the nazir\" (there 6[:19]). Mishnah: \"Depends\" and \"does not depend\" - in the Gemara it explains them.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32,
+     32
+    ],
+    "quote": "כפי הנזיר"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-036b-l01b].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 added gloss contradicting Rashi",
+   "quote": "sprinkling of the ashes of the red heifer",
+   "problem": "Rashi says this is the sprinkling of the heifer's blood (Numbers 19:4, where Elazar is named), not of its ashes.",
+   "fix": "sprinkling of the blood of the red heifer",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-036b-l01b",
+    "quote": "אִי דְּפָרָה, ״אֶלְעָזָר״ כְּתִיב בַּהּ"
+   }
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-036b-l01b].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 added gloss contradicting Rashi",
+   "quote": "performed inside the Holy of Holies",
+   "problem": "Rashi gives the inner sprinklings as those toward the curtain and on the golden altar, which are in the Sanctuary and not inside the Holy of Holies.",
+   "fix": "performed inside the Sanctuary",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-036b-l01b",
+    "quote": "אִי דְּפָנִים,\nהַכֹּהֵן הַמָּשִׁיחַ"
+   },
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 190,
+  "rashiLinesChecked": 33,
+  "segmentsChecked": 9
+ },
+ "notChecked": [
+  "Printed Vilna line 8 reads Rabbi Eliezer while the pointed segment and English read Rabbi Elazar; which the print really has cannot be settled from the packet.",
+  "Wording of verses outside the page was checked from memory only."
+ ]
+}

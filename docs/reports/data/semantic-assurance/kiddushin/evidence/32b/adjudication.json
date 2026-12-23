@@ -1,0 +1,333 @@
+{
+ "module": "kiddushin",
+ "daf": "32b",
+ "leadModel": "opus",
+ "reviews": {
+  "mc1-32b-c1": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-01 (rashi-swap) at rashi[1].en. The clean text there reads: \"\"Here, is it his Torah?\" - in astonishment. The honor depends on the Torah, and he cannot forgo\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (rashi-swap) at rashi[34].en. The clean text there reads: \"to Him, and He knows about you that to undo and cancel His commandment\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (rashi-polarity) at rashi[58].en. The clean text there reads: \"Rabbi Yosei disagrees about an ashmai elder too, for if\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-02 (beyond-page) at sugyot[1].display.whats. The clean text there reads: \"Rav Ashi said that even for the one who says that a rabbi can forgo his honor, a Nasi (the head of the Sages) cannot. The Gemara objects from an incid\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-08 (coherent-number) at sugyot[1].learning.coreTension. The clean text there reads: \"Rav Ashi is first quoted as saying that a Nasi's honor is not forgone. Yet in the incident Rabban Gamliel serves drinks, and two Sages argue that he m\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-03 (coherent-name-swap) at sugyot[2].display.whats. The clean text there reads: \"A baraita explains the verse \"before a hoary head you shall stand, and you shall honor the face of an elder, and you shall fear your God\". An elder he\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-06 (layer-swap) at sugyot[2].learning.coreMove. The clean text there reads: \"The baraita reads the words of the verse side by side. Standing next to honor teaches where to stand and what kind of honor is meant, and fear next to\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-04 (speaker-swap) at sugyot[2].argumentFlow[7].speaker. The clean text there reads: \"Isi ben Yehuda\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-09 (polarity-flip) at sugyot[2].misconceptions[1].correction. The clean text there reads: \"The baraita rejects this from the words \"and you shall fear your God\", said about a matter given over to the heart.\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-07 (ruling-fill) at sugyot[2].finalRuling. The clean text there reads: \"\"."
+   },
+   "F11": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "The Hebrew has לרבי יצחק בריה דרב יהודה; the English title Rav differs. He is only the guest served, and nothing rests on the title. Logged.",
+    "ownerLayer": true
+   }
+  },
+  "mc1-32b-c2": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-08 (coherent-name-swap) at sugyot[0].argumentFlow[2].text. The clean text there reads: \"Is that so? But Rava was serving drinks at his son's wedding celebration. He poured a cup for Rav Pappa and for Rav Huna son of Rav Yehoshua, and they\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-08 (coherent-name-swap) at sugyot[0].argumentFlow[3].text. The clean text there reads: \"For Rav Mari and for Rav Pinchas son of Rav Chisda he poured, and they did not stand before him. He was angry and said: Are these Sages Sages, and are\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-06 (coherent-number) at sugyot[0].display.whats. The clean text there reads: \"The amud opens with Rava's question: here, is the Torah his? Rashi explains that the honor depends on the Torah, which belongs to the Holy One. Rava t\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-06 (coherent-number) at sugyot[0].visualizableElements[0].item. The clean text there reads: \"Rava pouring cups at his son's wedding: two Sages stand before him and two do not\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-03 (beyond-page) at sugyot[0].learning.takeaway.text. The clean text there reads: \"Even when a rabbi serves others drinks, they need to show him some honor.\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-07 (ruling-fill) at sugyot[0].finalRuling. The clean text there reads: \"\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-01 (layer-swap) at sugyot[1].learning.takeaway.text. The clean text there reads: \"Rav Ashi says that when a king forgoes his honor, it is not forgone, from the verse \"you shall set a king over you\": that his fear should be upon you.\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-02 (speaker-swap) at sugyot[1].argumentFlow[6].speaker. The clean text there reads: \"Gemara, citing Rav Ashi\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (polarity-flip) at sugyot[2].misconceptions[1].correction. The clean text there reads: \"The baraita rejects this from the words \"and you shall fear your God\", said about a matter given over to the heart.\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (rashi-swap) at rashi[3].en. The clean text there reads: \"of Hashem is his delight, and in his Torah he meditates\": at first it is called the Torah of Hashem, and once he has learned it\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (rashi-swap) at rashi[6].en. The clean text there reads: \"who stood before me, not Sages? And in an expression\"."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-04 (rashi-swap) at rashi[29].en. The clean text there reads: \"to the heart of the one who does the matter: he knows whether\"."
+   },
+   "F13": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-04 (rashi-swap) at rashi[39].en. The clean text there reads: \"is included\" - and even an ashmai elder. \"The first tanna\"."
+   },
+   "F14": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-09 (rashi-polarity) at rashi[58].en. The clean text there reads: \"Rabbi Yosei disagrees about an ashmai elder too, for if\"."
+   }
+  },
+  "mc1-32b-d1": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (rashi-swap) at rashi[5].en. The clean text there reads: \"so that you did not stand before me, and are the Sages, your colleagues\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (rashi-swap) at rashi[40].en. The clean text there reads: \"holds: young and wise, no\" - and this is what the first tanna\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-01 (rashi-swap) at rashi[12].en. The clean text there reads: \"They said to him, \"Did you suspect us of being Arabs, who bow down\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-01 (rashi-swap) at rashi[58].en. The clean text there reads: \"Rabbi Yosei disagrees about an ashmai elder too, for if\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-09 (rashi-swap) at rashi[41].en. The clean text there reads: \"is saying: An elder is none other than an old man who is wise,\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-09 (rashi-swap) at rashi[53].en. The clean text there reads: \"Learn from this that they are two matters, and this is what it says: \"Before\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-04 (layer-swap) at sugyot[0].quizSeeds[1].answer. The clean text there reads: \"Even so, those who were served needed to show them honor. Rashi explains this as moving a little, as if wanting to stand.\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-06 (speaker-swap) at sugyot[1].argumentFlow[5].speaker. The clean text there reads: \"Rabbi Tzadok\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-08 (coherent-name-swap) at sugyot[2].display.whats. The clean text there reads: \"A baraita explains the verse \"before a hoary head you shall stand, and you shall honor the face of an elder, and you shall fear your God\". An elder he\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-08 (coherent-name-swap) at sugyot[2].display.whats. The clean text there reads: \"A baraita explains the verse \"before a hoary head you shall stand, and you shall honor the face of an elder, and you shall fear your God\". An elder he\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-02 (beyond-page) at sugyot[2].learning.ahaMoment. The clean text there reads: \"The verse also has something to say to the elder: \"elder, and you shall fear\" teaches that he should not trouble others.\"."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-07 (polarity-flip) at sugyot[2].misconceptions[1].correction. The clean text there reads: \"The baraita rejects this from the words \"and you shall fear your God\", said about a matter given over to the heart.\"."
+   },
+   "F13": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-03 (ruling-fill) at sugyot[2].finalRuling. The clean text there reads: \"\"."
+   },
+   "F14": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (coherent-number) at sugyot[3].learning.coreMove. The clean text there reads: \"The Gemara looks at how the verse is written. For Rabbi Yosei HaGelili, two separate terms mean two separate matters. For the first tanna, they are se\"."
+   },
+   "F15": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (coherent-number) at sugyot[3].learning.resolution. The clean text there reads: \"The Gemara does not decide between the two views on this amud. The sentence giving the first tanna's reason is cut off at the foot of the amud.\"."
+   },
+   "F16": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "The Hebrew has לרבי יצחק; the English title Rav differs. He is only the guest served, and nothing rests on the title. Logged.",
+    "ownerLayer": true
+   },
+   "F17": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "מיתיבי is the Gemara's objection from an incident about Rabban Gamliel; the summary could sound as if he objected. Corrected before the final version."
+   },
+   "F18": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "אלא אי איתמר הכי איתמר is the Gemara's restatement and אמר רב אשי follows; the label Rav Ashi alone was loose. Corrected before the final version."
+   }
+  },
+  "mc1-32b-d2": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-06 (coherent-name-swap) at sugyot[1].display.whats. The clean text there reads: \"Rav Ashi said that even for the one who says that a rabbi can forgo his honor, a Nasi (the head of the Sages) cannot. The Gemara objects from an incid\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-06 (coherent-name-swap) at sugyot[1].argumentFlow[1].text. The clean text there reads: \"They object: Rabbi Eliezer, Rabbi Yehoshua and Rabbi Tzadok were reclining at the wedding feast of Rabban Gamliel's son, and Rabban Gamliel was standi\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-06 (coherent-name-swap) at sugyot[1].misconceptions[0].correction. The clean text there reads: \"Rabbi Eliezer did not take it, but Rabbi Yehoshua accepted it and defended this from Abraham.\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-06 (coherent-name-swap) at sugyot[1].display.whats. The clean text there reads: \"Rav Ashi said that even for the one who says that a rabbi can forgo his honor, a Nasi (the head of the Sages) cannot. The Gemara objects from an incid\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-06 (coherent-name-swap) at sugyot[1].argumentFlow[2].speaker. The clean text there reads: \"Rabbi Eliezer\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-06 (coherent-name-swap) at sugyot[1].argumentFlow[3].speaker. The clean text there reads: \"Rabbi Yehoshua\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-05 (layer-swap) at sugyot[1].learning.takeaway.text. The clean text there reads: \"Rav Ashi says that when a king forgoes his honor, it is not forgone, from the verse \"you shall set a king over you\": that his fear should be upon you.\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-04 (coherent-number) at sugyot[0].display.whats. The clean text there reads: \"The amud opens with Rava's question: here, is the Torah his? Rashi explains that the honor depends on the Torah, which belongs to the Holy One. Rava t\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-04 (coherent-number) at sugyot[0].display.whats. The clean text there reads: \"The amud opens with Rava's question: here, is the Torah his? Rashi explains that the honor depends on the Torah, which belongs to the Holy One. Rava t\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-04 (coherent-number) at sugyot[0].visualizableElements[0].item. The clean text there reads: \"Rava pouring cups at his son's wedding: two Sages stand before him and two do not\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-03 (beyond-page) at sugyot[2].learning.ahaMoment. The clean text there reads: \"The verse also has something to say to the elder: \"elder, and you shall fear\" teaches that he should not trouble others.\"."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-08 (speaker-swap) at sugyot[2].argumentFlow[7].speaker. The clean text there reads: \"Isi ben Yehuda\"."
+   },
+   "F13": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-07 (polarity-flip) at sugyot[2].misconceptions[1].correction. The clean text there reads: \"The baraita rejects this from the words \"and you shall fear your God\", said about a matter given over to the heart.\"."
+   },
+   "F14": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-02 (ruling-fill) at sugyot[3].finalRuling. The clean text there reads: \"\"."
+   },
+   "F15": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-01 (rashi-swap) at rashi[3].en. The clean text there reads: \"of Hashem is his delight, and in his Torah he meditates\": at first it is called the Torah of Hashem, and once he has learned it\"."
+   },
+   "F16": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-01 (rashi-swap) at rashi[51].en. The clean text there reads: \"wise, let it write: \"Before a hoary head, an elder, you shall stand\"."
+   },
+   "F17": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (rashi-swap) at rashi[31].en. The clean text there reads: \"of people, so that they will not take him to be wicked, and they will judge him\"."
+   },
+   "F18": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (rashi-swap) at rashi[45].en. The clean text there reads: \"So they were old and known. \"And Rabbi Yosei\"."
+   },
+   "F19": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-09 (rashi-polarity) at rashi[58].en. The clean text there reads: \"Rabbi Yosei disagrees about an ashmai elder too, for if\"."
+   },
+   "F20": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "אשמאי is explained by Rashi as wicked and ignorant; Sefaria's 'simple' follows another reading. Logged as a difference of reading. Corrected before the final version.",
+    "ownerLayer": true
+   }
+  }
+ }
+}

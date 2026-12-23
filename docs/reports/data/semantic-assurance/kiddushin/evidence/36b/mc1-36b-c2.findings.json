@@ -1,0 +1,256 @@
+{
+ "reviewId": "mc1-36b-c2",
+ "daf": "36b",
+ "pageReading": "Line 1: end of the Master's statement from 36a ('and they shall bring near' is receiving the blood), then the Gemara turns to 'sprinklings'. Lines 1-7: which sprinkling; not the heifer (Elazar written), not the inner one (anointed priest written), so the bird offering, learned by kal vachomer from a sheep. Line 7: lemma 'except the meal offering of sotah and nazirite'. Lines 8-10: Rabbi Elazar (print: Eliezer) asks Rabbi Yoshiya of his generation for the source of waving the sotah's offering. Lines 11-16: the verse is explicit, so the question is waving by the owner; hand-hand from the peace offering, each teaching the other; priest places his hand under the owner's. Lines 16-17: nazirite from sotah by palm-palm. Lines 18-20: Mishnah, mitzvot dependent on the land only in the Land, others everywhere. Line 21: catchword 'except'.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].misconceptions[1].misconception",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yoshiya tells Rabbi Elazar of his generation not to sit down",
+   "problem": "The two sages are exchanged. The printed words say that Rabbi Elazar (printed line: Rabbi Eliezer) said to Rabbi Yoshiya of his generation, so Rabbi Elazar asks and Rabbi Yoshiya is asked. The summary and a source note on the same page have it the right way.",
+   "fix": "Rabbi Elazar tells Rabbi Yoshiya of his generation not to sit down; the speaker is 'Rabbi Elazar, to Rabbi Yoshiya of his generation'; the question is Rabbi Elazar's.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "רבי אליעזר לרבי יאשיה דדריה"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "The Master (continued from 36a)",
+   "problem": "The question which sprinkling is meant is the Gemara's own, on the next word of the Mishnah. The Master's statement ends with receiving the blood.",
+   "fix": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "והזאות: הזאה דהיכא"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The lines give a kal vachomer and state no ruling in so many words. The bottom line adds that the halacha follows it.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "אינו דין שיקבע לו להזאתו"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited to the Gemara)",
+   "quote": "The Gemara states that there even other priests are disqualified, and women all the more so",
+   "problem": "The Gemara says only that Elazar or the anointed priest is written there. The disqualification of other priests, and of women all the more so, is Rashi's explanation.",
+   "fix": "Rashi explains that there even other priests are disqualified, and women all the more so.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "ואפילו שאר כהנים פסולין"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added later ruling, beyond the page",
+   "quote": "The Rambam rules in accordance with this view",
+   "problem": "Nothing on the page or its Rashi mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "כהן מכניס ידו תחת יד בעלים ומניף"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "If the Mishnah says that the priest takes the offering from the woman's hand",
+   "problem": "The words about the priest taking the offering from the woman's hand are a verse (Numbers 5:25), not a Mishnah. The Mishnah says that the sotah and the woman nazir do wave.",
+   "fix": "If the verse says that the priest takes the offering from the woman's hand, how do we know that she waves it too?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "ולקח הכהן מיד האשה"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "A new Mishnah divides mitzvot into three groups",
+   "problem": "The Mishnah has two groups, mitzvot that depend on the land and those that do not. The text says three groups and three rules, and contradicts the same topic's 'Two groups'.",
+   "fix": "A new Mishnah divides mitzvot into two groups; the Mishnah states two rules.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "ושאינה תלויה בארץ"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English of another line)",
+   "quote": "of Rabbi Yonatan, was alive. For this reason it was necessary to teach",
+   "problem": "The line says 'about the bird sin offering, and he shall sprinkle from the blood of'. The English belongs to another line (entry 23).",
+   "fix": "about the bird sin offering (Leviticus 5[:9]), \"and he shall sprinkle from the blood of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "בחטאת העוף"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English of another line)",
+   "quote": "about the bird sin offering (Leviticus 5[:9]), \"and he shall sprinkle from the blood of",
+   "problem": "The line says that the disputant of Rabbi Yonatan was alive, and therefore it was necessary to teach. The English belongs to entry 7.",
+   "fix": "of Rabbi Yonatan, was alive. For this reason it was necessary to teach",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "יונתן קיים להכי איצטריך למיתני"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English of another line)",
+   "quote": "the priest, to the altar, and he shall pinch off its head",
+   "problem": "The line says that from receiving the blood onward it is a mitzvah of the priesthood. The English belongs to entry 19.",
+   "fix": "from receiving the blood onward it is a mitzvah of the priesthood. This taught about",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "מקבלה ואילך מצות כהונה"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English of another line)",
+   "quote": "from receiving the blood onward it is a mitzvah of the priesthood",
+   "problem": "The line says 'the priest to the altar, and he shall pinch off its head. To Rabbi'. The English belongs to entry 14.",
+   "fix": "the priest, to the altar, and he shall pinch off its head\". \"To Rabbi",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "הכהן אל המזבח ומלק את ראשו"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "the slaughter that it is invalid when done by a non-priest",
+   "problem": "Rashi says the slaughter is valid when done by a non-priest; the English says invalid.",
+   "fix": "the slaughter, which is valid when done by a non-priest (Berakhot 31b).",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "השחיטה שכשרה בזר"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 110,
+  "rashiLinesChecked": 33,
+  "segmentsChecked": 9
+ },
+ "notChecked": [
+  "The printed line 8 reads Rabbi Eliezer while the pointed text reads Rabbi Elazar; which is correct cannot be settled from the packet.",
+  "Rashi's verse chapter references and the Berakhot 31b citation were checked only from memory, not from a source."
+ ]
+}

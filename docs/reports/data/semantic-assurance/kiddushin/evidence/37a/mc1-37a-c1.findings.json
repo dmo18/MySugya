@@ -1,0 +1,290 @@
+{
+ "reviewId": "mc1-37a-c1",
+ "daf": "37a",
+ "pageReading": "Lines 1-2: the Mishnah's exceptions, orla and kilayim; Rabbi Eliezer adds the new crop. Lines 2-6: the Gemara asks what \"dependent\" means, proposes that \"coming\" is written about it, and rejects this from tefillin and the firstborn donkey. Lines 6-8: Rav Yehuda: obligation of the body applies everywhere, obligation of the land only in the land. Lines 8-20: source in a baraita on Deuteronomy 12:1: \"in the land\" and \"all the days\" limit and include, and the adjacent subject, idol worship, defines what is included. Lines 20-34: does Rabbi Eliezer disagree leniently or stringently? Stringent: the first tanna reads \"dwelling\" as after inheritance and settlement and Rabbi Eliezer as wherever you dwell. Lenient: the readings are swapped and \"even\" refers to the first clause. Lines 34-41: Abaye identifies the disputing tanna as Rabbi Yishmael, with a baraita in which Rabbi Akiva objects from Shabbat and Rabbi Yishmael answers with a kal vachomer. Lines 41-43: conclusion, Rabbi Eliezer is stringent. Lines 43-45: Rabbi Yishmael refers to libations; the next sentence is cut off, and line 45 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title",
+    "sugyot[2].display.whats",
+    "sugyot[2].display.hint",
+    "sugyot[2].learning.learnerQuestion",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].argumentFlow[3].label",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].argumentFlow[5].label",
+    "sugyot[2].argumentFlow[5].speaker",
+    "sugyot[2].argumentFlow[5].text",
+    "sugyot[2].argumentFlow[6].text",
+    "sugyot[2].argumentFlow[9].label",
+    "sugyot[2].argumentFlow[9].text",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[1].question",
+    "sugyot[2].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Akiva",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "ר\"א לקולא פליג"
+   },
+   "problem": "Throughout topic 3 the sage who says \"even the new crop\", and whose view is tested as lenient or stringent, is called Rabbi Akiva. The page names him Rabbi Eliezer (lines 1, 21, 26, 31, 34, 42 and 43). Rabbi Akiva only asks about Shabbat (line 37). It also contradicts the summary and topic 1.",
+   "fix": "Replace \"Rabbi Akiva\" with \"Rabbi Eliezer\" at all these paths."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[7].speaker",
+    "sugyot[2].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Eliezer",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "אמר לו ר\"ע הרי שבת"
+   },
+   "problem": "The objection from Shabbat is spoken by Rabbi Akiva to Rabbi Yishmael, not by Rabbi Eliezer.",
+   "fix": "Rabbi Akiva"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].label"
+   ],
+   "severity": "S2",
+   "rule": "S1/S2 test: label contradicts the question",
+   "quote": "Lenient or lenient?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "לקולא פליג או לחומרא פליג"
+   },
+   "problem": "The question is whether he disagrees leniently or stringently. The label gives the same side twice.",
+   "fix": "Lenient or stringent?"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong source layer in the speaker",
+   "quote": "Rabbi Yishmael in a Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "ר' ישמעאל היא דתניא"
+   },
+   "problem": "The word \"detanya\" introduces a baraita, not a Mishnah.",
+   "fix": "Abaye; Rabbi Yishmael in a baraita"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "ש\"מ רבי אליעזר לחומרא פליג"
+   },
+   "problem": "The page concludes only how Rabbi Eliezer disagrees. It never says that the halacha follows him or this conclusion, and the topic is analytical.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "אמר רב יהודה ה\"ק כל מצוה"
+   },
+   "problem": "Nothing in the Gemara or Rashi here speaks of accepted practice in later generations.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three phrases against each other",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "ת\"ל כל הימים אשר אתם חיים על האדמה"
+   },
+   "problem": "The baraita sets two phrases against each other, \"in the land\" and \"all the days that you live on the earth\". The hint and the visual item also say two.",
+   "fix": "It then sets two phrases against each other."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Which three features of idol worship",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "שהיא חובת הגוף ונוהגת"
+   },
+   "problem": "The baraita uses two features: it is an obligation of the body, and it applies both in the land and outside it. The answer itself gives two.",
+   "fix": "Which two features of idol worship does the baraita use for its comparison?"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "צא ולמד ממה שאמור בענין אבד תאבדון"
+   },
+   "problem": "The verse is cited inside the baraita that began on line 8 and runs to line 20. The steps before and after are rightly labelled Baraita.",
+   "fix": "Baraita"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "and you have still offered libations only at public bamot",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50
+    ],
+    "quote": "ואין חדש נוהג אלא בארץ ואתא"
+   },
+   "problem": "This English belongs to Rashi line 70. Line 50 says that the new crop applies only in the land.",
+   "fix": "is, and the new crop applies only in the land; and Rabbi Eliezer comes"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[70].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "and the new crop applies only in the land; and Rabbi Eliezer comes",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     70
+    ],
+    "quote": "ועדיין לא הקרבתם נסכים אלא בבמות ציבור"
+   },
+   "problem": "This English belongs to Rashi line 50. Line 70 speaks of libations offered only at public bamot and of the fourteen years at Gilgal.",
+   "fix": "and you have still offered libations only at public bamot; and when you come to the land, all the fourteen years that the Mishkan of Shiloh was not established and they were dwelling at Gilgal, busy with war,"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[68].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word, P7",
+   "quote": "at a time when the bamot are forbidden",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     68
+    ],
+    "quote": "בשעת היתר הבמות"
+   },
+   "problem": "Rashi says \"at the time when the bamot are permitted\". The English says the opposite.",
+   "fix": "at a time when the bamot are permitted"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[69].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word, P7",
+   "quote": "an communal's bamah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     69
+    ],
+    "quote": "ובבמת יחיד הנוהגת בכל מושבות"
+   },
+   "problem": "The Hebrew says an individual's bamah, not a communal one. The argument depends on that difference.",
+   "fix": "an individual's bamah"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 520,
+  "rashiLinesChecked": 72,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "Zevachim 111a, which Rashi cites, was not opened"
+ ]
+}

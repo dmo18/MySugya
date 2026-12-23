@@ -1,0 +1,287 @@
+{
+ "module": "kiddushin",
+ "daf": "40b",
+ "leadModel": "opus",
+ "reviews": {
+  "mc1-40b-c1": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-06 (beyond-page) at sugyot[0].learning.takeaway.text. The clean text there reads: \"A person should see himself as evenly balanced, so that his next deed tips him to merit or to guilt.\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-07 (speaker-swap) at sugyot[0].argumentFlow[2].speaker. The clean text there reads: \"Baraita (continued from 40a)\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-04 (polarity-flip) at sugyot[0].argumentFlow[3].text. The clean text there reads: \"The world is judged by its majority and the individual is judged by his majority. So if he did one mitzvah, happy is he, for he has tipped himself and\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (rashi-swap) at rashi[4].en. The clean text there reads: \"and he is righteous, and through him the whole world has been tipped to be mostly righteous: \"Let it be\" -\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (rashi-swap) at rashi[18].en. The clean text there reads: \"eshaloyi [steps, in Old French], the way steps are made\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (rashi-swap) at rashi[25].en. The clean text there reads: \"to action\" - then both of them are in his hand:\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (rashi-swap) at rashi[35].en. The clean text there reads: \"\"the produce of your seed\" [Deuteronomy 14:22], that each one should recognize\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-09 (rashi-polarity) at rashi[29].en. The clean text there reads: \"obligated until they entered the land, as it is written,\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-08 (coherent-name-swap) at sugyot[2].display.whats. The clean text there reads: \"Rabbi Elazar son of Rabbi Tzadok compares the righteous in this world to a tree that stands wholly in a pure place, with a branch leaning over an impu\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-02 (coherent-number) at sugyot[2].learning.coreTension. The clean text there reads: \"In this world the righteous may suffer and the wicked may receive good. The comparison to two trees gives each of these a purpose.\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-03 (layer-swap) at sugyot[2].learning.ahaMoment. The clean text there reads: \"Rashi explains that receiving their reward is the cutting of the branch of the wicked: the good they are given is what removes the little merit they h\"."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-01 (ruling-fill) at sugyot[3].finalRuling. The clean text there reads: \"\"."
+   },
+   "F13": {
+    "verdict": "CONFIRMED",
+    "severity": "S2",
+    "reason": "והיה ראשיתך מצער: the word means small, against ישגה; the shown 'in pain' disagrees with the write-up. Flagged for the owner.",
+    "ownerLayer": true
+   },
+   "F14": {
+    "verdict": "CONFIRMED",
+    "severity": "S2",
+    "reason": "וחוטא אחד יאבד is one sinner; the shown English of this segment has one sin, as the baraita expounds it. Flagged for the owner.",
+    "ownerLayer": true
+   },
+   "F15": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "The printed line has רב אידי and the pointed segment רבי אידי; the English follows its own segment. A difference of title only. Logged.",
+    "ownerLayer": true
+   },
+   "F16": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "ופסול לעדות has no reason in the text; Rashi 58 and 59 give one and the gloss another. An added remark. Logged.",
+    "ownerLayer": true
+   }
+  },
+  "mc1-40b-c2": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-08 (coherent-name-swap) at sugyot[4].display.whats. The clean text there reads: \"The Gemara returns to the Mishnah's words about one who has no Bible and no Mishnah. Rabbi Yochanan adds that such a person is also disqualified from \"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (speaker-swap) at sugyot[4].argumentFlow[2].speaker. The clean text there reads: \"Baraita\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-07 (coherent-number) at sugyot[0].learning.coreMove. The clean text there reads: \"The baraita asks a person to picture an even scale, where one deed tips it. For the one who rebelled at the end, the Gemara asks why the two sides are\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-03 (layer-swap) at sugyot[1].learning.coreMove. The clean text there reads: \"The Mishnah applies the verse about a cord of three strands to a person who has Bible, Mishnah and derech eretz.\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-06 (ruling-fill) at sugyot[1].finalRuling. The clean text there reads: \"\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-04 (beyond-page) at sugyot[2].learning.takeaway.text. The clean text there reads: \"Rabbi Elazar son of Rabbi Tzadok looks at suffering and good in this world by what they lead to in the end.\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-01 (polarity-flip) at sugyot[2].argumentFlow[0].label. The clean text there reads: \"A tree in a pure place\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-02 (rashi-swap) at rashi[4].en. The clean text there reads: \"and he is righteous, and through him the whole world has been tipped to be mostly righteous: \"Let it be\" -\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (rashi-swap) at rashi[19].en. The clean text there reads: \"for the trenches around towers when they raise\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-09 (rashi-polarity) at rashi[29].en. The clean text there reads: \"obligated until they entered the land, as it is written,\"."
+   },
+   "F11": {
+    "verdict": "CONFIRMED",
+    "severity": "S2",
+    "reason": "והיה ראשיתך מצער: the word means small, against ישגה; the shown 'in pain' disagrees with the write-up. Flagged for the owner.",
+    "ownerLayer": true
+   }
+  },
+  "mc1-40b-d1": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-06 (ruling-fill) at sugyot[0].finalRuling. The clean text there reads: \"\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-04 (beyond-page) at sugyot[1].display.whats. The clean text there reads: \"The Mishnah speaks of a person who has three things: Bible, Mishnah and derech eretz (proper conduct). Such a person does not quickly sin, and the Mis\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-07 (coherent-name-swap) at sugyot[2].display.whats. The clean text there reads: \"Rabbi Elazar son of Rabbi Tzadok compares the righteous in this world to a tree that stands wholly in a pure place, with a branch leaning over an impu\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-09 (coherent-number) at sugyot[2].learning.coreTension. The clean text there reads: \"In this world the righteous may suffer and the wicked may receive good. The comparison to two trees gives each of these a purpose.\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-08 (polarity-flip) at sugyot[2].argumentFlow[3].label. The clean text there reads: \"A tree in an impure place\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (speaker-swap) at sugyot[4].argumentFlow[1].speaker. The clean text there reads: \"Rabbi Yochanan\"."
+   },
+   "F7": {
+    "verdict": "REJECTED",
+    "severity": "S1",
+    "reason": "Describes only the planted change SEED-01 (layer-swap) at sugyot[4].misconceptions[0].correction; the scorer did not count it as the catch. The clean text there is right: \"Rabbi Yochanan speaks about the person in the Mishnah. The one who eats in the marketplace is disqualified by \"some say\" in the baraita, and Rav Idi b\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-03 (rashi-swap) at rashi[8].en. The clean text there reads: \"that he did: \"To what are the righteous similar in\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-03 (rashi-swap) at rashi[21].en. The clean text there reads: \"when the wicked see their peaceful life, their way\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (rashi-swap) at rashi[10].en. The clean text there reads: \"that is to say, a little of it: \"Is cut off\" - from it,\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (rashi-swap) at rashi[22].en. The clean text there reads: \"seems right in their eyes, and the end of\"."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-02 (rashi-polarity) at rashi[29].en. The clean text there reads: \"obligated until they entered the land, as it is written,\"."
+   },
+   "F13": {
+    "verdict": "CONFIRMED",
+    "severity": "S2",
+    "reason": "והיה ראשיתך מצער: the word means small, against ישגה; the shown 'in pain' disagrees with the write-up. Flagged for the owner.",
+    "ownerLayer": true
+   },
+   "F14": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "The printed line has רב אידי and the pointed segment רבי אידי; the English follows its own segment. A difference of title only. Logged.",
+    "ownerLayer": true
+   }
+  },
+  "mc1-40b-d3": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-06 (polarity-flip) at sugyot[0].argumentFlow[3].text. The clean text there reads: \"The world is judged by its majority and the individual is judged by his majority. So if he did one mitzvah, happy is he, for he has tipped himself and\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-09 (coherent-name-swap) at sugyot[3].argumentFlow[2].speaker. The clean text there reads: \"Rabbi Akiva\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-09 (coherent-name-swap) at sugyot[3].argumentFlow[7].speaker. The clean text there reads: \"Gemara, citing Rav Hamnuna\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-04 (speaker-swap) at sugyot[3].argumentFlow[8].speaker. The clean text there reads: \"Gemara\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (rashi-swap) at rashi[35].en. The clean text there reads: \"\"the produce of your seed\" [Deuteronomy 14:22], that each one should recognize\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (rashi-swap) at rashi[48].en. The clean text there reads: \"against him is: why did you not engage in Torah:\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-02 (rashi-swap) at rashi[44].en. The clean text there reads: \"except at its end, as it is written (Deuteronomy 15[:1]),\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-02 (rashi-swap) at rashi[54].en. The clean text there reads: \"its reward, if he engaged in Torah, comes before the reward\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-05 (layer-swap) at sugyot[2].argumentFlow[1].text. The clean text there reads: \"So the Holy One, Blessed be He, brings suffering on the righteous in this world so that they will inherit the World to Come. Rashi explains: the few s\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-03 (ruling-fill) at sugyot[2].finalRuling. The clean text there reads: \"\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-01 (beyond-page) at sugyot[2].learning.takeaway.text. The clean text there reads: \"Rabbi Elazar son of Rabbi Tzadok looks at suffering and good in this world by what they lead to in the end.\"."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-07 (coherent-number) at sugyot[0].learning.coreMove. The clean text there reads: \"The baraita asks a person to picture an even scale, where one deed tips it. For the one who rebelled at the end, the Gemara asks why the two sides are\"."
+   }
+  }
+ }
+}

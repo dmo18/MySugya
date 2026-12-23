@@ -1,0 +1,300 @@
+{
+ "reviewId": "mc1-38a-c1",
+ "daf": "38a",
+ "pageReading": "Line 1: end of the inference from 37b, they offered the omer and then ate. 1-2: Gemara objects to the view 'after inheritance and settlement': let them eat at once; answer, they did not need to. 3-11: Exodus 16:35 gives two end points; reconciled: Moses died 7 Adar and the manna stopped, and they used what was in their vessels until 16 Nisan. 11-15: another baraita: forty years less thirty days, so the verse teaches that the cakes from Egypt tasted of manna. 15-27: another baraita: Moses died 7 Adar, shown by thirty days of weeping plus three days of preparation counted back from 10 Nisan. 27-33: he was born 7 Adar, from the word 'today'; God fills the years of the righteous. 33-38: baraita, Rabbi Shimon ben Yochai: three mitzvot commanded on entry (Rashi: chadash, orlah, kilayim) apply in and outside the Land; chadash is lighter in three points and still applies outside. 38-40: kilayim, stricter in all three, surely apply; the same for orlah in two points (Rashi: not forever, but benefit and no permission within its term). 40-41: Rabbi Elazar son of Rabbi Shimon begins to speak (Rashi: he disagrees with his father); catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Elazar ben Yochai",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "ר\"ש בן יוחי אומר"
+   },
+   "problem": "The baraita's speaker is Rabbi Shimon ben Yochai. The topic names Rabbi Elazar ben Yochai throughout, against the Hebrew, the page summary and the shown English.",
+   "fix": "Rabbi Shimon ben Yochai"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].argumentFlow[4].label",
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Shimon son of Rabbi Elazar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "רבי אלעזר ברבי שמעון אומר"
+   },
+   "problem": "The speaker at the foot of the page is Rabbi Elazar son of Rabbi Shimon. The names of father and son are reversed.",
+   "fix": "Rabbi Elazar son of Rabbi Shimon"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "kilayim (permitted mixtures of species)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "כלאים שאיסורן איסור עולם ואיסורן איסור הנאה"
+   },
+   "problem": "Kilayim are forbidden mixtures. The gloss says permitted, the opposite of the page.",
+   "fix": "kilayim (forbidden mixtures of species)"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "ויש היתר לאיסורו נוהג בין בארץ בין בח\"ל"
+   },
+   "problem": "Nothing on the page speaks of later practice, and the amud ends with a disputing view about to be stated.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "מלמד שהקב\"ה יושב וממלא שנותיהם של צדיקים"
+   },
+   "problem": "The baraita teaches about dates and the years of the righteous. No practice, early or late, is mentioned.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: The baraita finds the date of Moses's death by counting back from a dated event",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "הא למדת שבשבעה באדר מת משה"
+   },
+   "problem": "The topic is a derivation of dates from verses. Its lines state no halacha, so the bottom line must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Mishnah starts from the tenth of the first month",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "תניא אידך בשבעה באדר מת משה"
+   },
+   "problem": "The derivation is a baraita (tanya idach), not a Mishnah.",
+   "fix": "The baraita starts from the tenth of the first month"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three dates come from different kinds of evidence",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "בשבעה באדר מת משה ובשבעה באדר נולד"
+   },
+   "problem": "The baraita derives two dates, death and birth. The same sentence then lists only two (one from a count, the other from a word).",
+   "fix": "The two dates come from different kinds of evidence"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Which three periods make up the thirty-three days",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "צא מהן שלשים ושלשה ימים"
+   },
+   "problem": "Thirty-three days are two periods: thirty days of weeping and three days before the crossing. The quiz answer itself gives two.",
+   "fix": "Which two periods make up the thirty-three days that are counted back?"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "is so for orlah, in two\" - orlah too comes",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "שבעה באדר ו' ימים עברו ממנו"
+   },
+   "problem": "The Hebrew line says: the seventh of Adar, six days of it had passed. The English belongs to Rashi line 39 about orlah.",
+   "fix": "the seventh of Adar. Six days of it had passed,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "the seventh of Adar. Six days of it had passed,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39
+    ],
+    "quote": "הדין לערלה בשתים. אף הערלה באה"
+   },
+   "problem": "The Hebrew line is about orlah in two points. The English belongs to Rashi line 21 about Adar.",
+   "fix": "is so for orlah, in two\" - orlah too comes"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "itself its prohibition is forbidden, if there is an omer",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "עצמו איסורו מותר אם יש עומר"
+   },
+   "problem": "Rashi says the prohibition is permitted on the sixteenth itself if there is an omer. The English says forbidden.",
+   "fix": "itself its prohibition is permitted, if there is an omer"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "it has no way to be forbidden",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "מיהו איסור הנאה הוא ואין לו היתר"
+   },
+   "problem": "Rashi says orlah has no way to become permitted during the days of its prohibition. The English reverses it.",
+   "fix": "it has no way to be permitted"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-038a-l11].en"
+   ],
+   "severity": "S3",
+   "rule": "added gloss that does not fit the Hebrew count",
+   "quote": "they stopped eating it on the sixteenth of Nisan in the fortieth year",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-038a-l11",
+    "quote": "אַרְבָּעִים שָׁנָה חָסֵר שְׁלֹשִׁים"
+   },
+   "problem": "From the sixteenth of Iyar of the first year to the sixteenth of Nisan of the fortieth year is a year short of forty years less thirty days. If years are counted from the Exodus, as in the gloss's 'first year', the end is the Nisan after the fortieth year.",
+   "fix": "they stopped eating it on the sixteenth of Nisan after the fortieth year",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 394,
+  "rashiLinesChecked": 47,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page.",
+  "The Menachot 71a citation in Rashi 31 to 32 against that tractate."
+ ]
+}

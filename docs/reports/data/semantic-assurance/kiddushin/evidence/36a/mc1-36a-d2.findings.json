@@ -1,0 +1,308 @@
+{
+ "reviewId": "mc1-36a-d2",
+ "daf": "36a",
+ "pageReading": "Lines 1-3: end of 35b ('is one'), then Abaye: Isi learns korchah from the sons of Aaron, women exempt. 3-9: Gemara asks that a kal vachomer would do; answer: without the gezerah shavah one would say the matter was interrupted; objection: say so now too. 9-23: the gezerah shavah is needed for a baraita (each bald spot, whole head, Israel, over the dead). 23-24: kerach/korchah, learn two things. 24-28: Rava learns between your eyes from tefillin; why not as Abaye. 28-31: why Abaye not as Rava: tefillin's place is learned from baldness. 31-36: what Abaye and Rava do with 'you are sons'; baraita, R. Yehuda: sons only when behaving as sons. 36-44: R. Meir: either way, four verses, each added one answering a limit. 45-47: Mishnah, eight offering acts for men not women, except sota and nazirite wave. 47-53: Gemara sources for each; 53-54 receiving, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].visualizableElements[1].item",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     36
+    ],
+    "quote": "דברי ר' יהודה"
+   },
+   "problem": "The view that they are called sons only when they behave as sons is Rabbi Yehuda's in the baraita, not Abaye's.",
+   "fix": "Rabbi Yehuda"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehuda and",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "ובין לאביי ובין לרבא"
+   },
+   "problem": "The question is asked about Abaye and Rava, who gave other sources for Isi, not about Rabbi Yehuda and Rava.",
+   "fix": "Abaye and Rava"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].argumentFlow[8].text",
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three things",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     24
+    ],
+    "quote": "שמעת מינה תרתי"
+   },
+   "problem": "The Gemara says to learn two things from korchah, not three.",
+   "fix": "two things are learned from it"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three passages",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     19
+    ],
+    "quote": "קרחה ונאמר להלן קרחה"
+   },
+   "problem": "The verbal analogy joins two passages (priests and Israel). Each comparison on the page is between two passages, and the finalRuling field itself says two.",
+   "fix": "two passages"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement (liable/exempt)",
+   "quote": "he would be exempt for one only",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     11
+    ],
+    "quote": "לא יהא חייב אלא אחת"
+   },
+   "problem": "The Hebrew says one might think he is liable only once; 'exempt for one only' says the opposite.",
+   "fix": "he would be liable for only one"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "ואביי מאי טעמא לא אמר כרבא"
+   },
+   "problem": "The page states no halachic ruling; these lines only explain why each amora did not use the other's source.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "after the Mishnah before it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     42
+    ],
+    "quote": "ואומר בנים לא אמון בם"
+   },
+   "problem": "Each added item answers a limit placed on the verse before it. These are verses in a baraita, not a Mishnah.",
+   "fix": "after the verse before it"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "סמיכות דכתיב דבר אל"
+   },
+   "problem": "The derivation for laying hands follows the Gemara heading; it is the Gemara speaking, not the Mishnah.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     53,
+     54
+    ],
+    "quote": "והקריבו בני אהרן ואמר מר"
+   },
+   "problem": "Nothing on the page or in its Rashi says how the Rambam rules.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "for their meal-offering requires waving by the owners, and in the Gemara",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10,
+     10
+    ],
+    "quote": "ההיא ג\"ש דבין עיניכם"
+   },
+   "problem": "This English belongs to Rashi line 37; line 10 says the Gemara derives it, that is, that verbal analogy of between your eyes.",
+   "fix": "they are learned. That is to say, that gezerah shavah of \"between your eyes\""
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "that gezerah shavah of \"between your eyes\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37,
+     37
+    ],
+    "quote": "שמנחתן טעונה תנופה בבעלים"
+   },
+   "problem": "This English belongs to Rashi line 10; line 37 says their meal-offering requires waving by the owners, and in the Gemara.",
+   "fix": "for their meal-offering requires waving by the owners, and in the Gemara"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "and it is written in that passage, \"and he shall wave\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12,
+     12
+    ],
+    "quote": "דלא תימא בין עיניכם"
+   },
+   "problem": "This English belongs to Rashi line 42; line 12 warns against reading between your eyes literally.",
+   "fix": "from here, so that you should not say \"between your eyes\" literally,"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "so that you should not say \"between your eyes\" literally",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42,
+     42
+    ],
+    "quote": "וכתיב בההוא עניינא והניף"
+   },
+   "problem": "This English belongs to Rashi line 12; line 42 speaks of peace-offerings and the words and he shall wave.",
+   "fix": "his peace-offerings\", and it is written in that passage, \"and he shall wave\"."
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed statement (valid/invalid)",
+   "quote": "invalid through her",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "אין העבודה כשרה בה"
+   },
+   "problem": "The Hebrew says the service is not valid through her; after line 29's 'is not', 'invalid' reverses it.",
+   "fix": "valid through her"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 230,
+  "rashiLinesChecked": 47,
+  "segmentsChecked": 23
+ },
+ "notChecked": [
+  "Verse citations in the shown English were checked from memory, not against an outside text.",
+  "Layout and line breaks were not checked against a page image."
+ ]
+}

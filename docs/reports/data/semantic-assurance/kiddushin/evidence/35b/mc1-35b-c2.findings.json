@@ -1,0 +1,271 @@
+{
+ "reviewId": "mc1-35b-c2",
+ "daf": "35b",
+ "pageReading": "35b. Lines 1-3: continued from 35a, one might have said a man yes, a woman no; had only this case (kofer) been taught, loss of life explains it, but the other two no; so all needed. Lines 3-16: Mishnah exceptions quoted; impurity is from sons of Aaron; rounding and destroying joined by one verse; destroying excluded by reason (no beard) or verse (singular your beard, not your wife's). Lines 16-33: baraita a woman's and eunuch's beard is a beard for all matters; Abaye: not for destroying, pe'at from pe'at of priests; kal vachomer challenge; answer: subject interrupted; challenge: the gezeirah shavah is used for the razor baraita; answer: two things learned. Lines 33-42: so what is the baraita for? Mar Zutra: impurity of nega'im; written openly; Mar Zutra: purity; obvious; needed lest or on the beard refers back to the man. Lines 42-51: Isi exempts women from the bald spot from sons; why not cutting; holy people; why this way; place of hair; perhaps both, holy people about scoring; answer (Isi holds scoring and cutting) is cut off, catchword echat.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].argumentFlow[2].label",
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].quizSeeds[0].question",
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "אבל הנך תרתי"
+   },
+   "problem": "The Hebrew says those two (hanach tartei), not three: kofer is one of the three comparisons, so two others remain. The shown English says two.",
+   "fix": "Read two, not three, in every listed field (those two, the other two)."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement (obligated / exempt)",
+   "quote": "why women are obligated",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "ליתנהו בהקפה"
+   },
+   "problem": "The topic shows that women are not included in rounding or destroying, that is, they are exempt; the title says they are obligated.",
+   "fix": "Rounding the head and destroying the beard: why women are exempt"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice added)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "קרא בדיבוריה"
+   },
+   "problem": "Nothing on the page or in Rashi mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement (obligated / exempt)",
+   "quote": "Abaye says that women are obligated from it.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "אף כאן נשים פטורות"
+   },
+   "problem": "Abaye says women are exempt from destroying, the opposite of what the field says.",
+   "fix": "Abaye says that women are exempt from it."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38
+    ],
+    "quote": "אלא אמר מר זוטרא"
+   },
+   "problem": "The answer that the baraita is about purification from nega'im is said by Mar Zutra, not the anonymous Gemara.",
+   "fix": "Mar Zutra"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.resolution"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (baraita called Mishnah)",
+   "quote": "The Mishnah was needed",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "ואלא הא דתניא"
+   },
+   "problem": "The teaching under discussion is a baraita (tanya), not a Mishnah.",
+   "fix": "The baraita was needed"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42
+    ],
+    "quote": "קמ\"ל איסי תני"
+   },
+   "problem": "The page states no halachic ruling here; this is an analytical explanation of why the baraita was needed, so the bottom line must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English contradicts the Hebrew of the Rashi line",
+   "quote": "and you shall not make a bald spot\": sons and not daughters",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "לאוקמי לג\"ש להכי"
+   },
+   "problem": "The English belongs to a different line (it matches line 58); this line says there is something to which the gezeirah shavah can be assigned.",
+   "fix": "to which the gezeirah shavah can be assigned, do not expound it to exclude"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English contradicts the Hebrew of the Rashi line",
+   "quote": "to which the gezeirah shavah can be assigned, do not expound it to exclude",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "ולא תשימו קרחה"
+   },
+   "problem": "The English belongs to line 21; this line quotes the verse on the bald spot.",
+   "fix": "and you shall not make a bald spot\": sons and not daughters"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English contradicts the Hebrew of the Rashi line",
+   "quote": "hair and also where there is no hair, and I exclude the bald spot",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "בבנין אב חייב"
+   },
+   "problem": "The English belongs to line 64; this line is about deriving by a binyan av the liability for the corner of the beard of priests.",
+   "fix": "by a binyan av: he is liable for the corner of the beard among priests, and liable"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[64].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English contradicts the Hebrew of the Rashi line",
+   "quote": "by a binyan av [building a rule from one case to another]",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     64
+    ],
+    "quote": "שער ושלא במקום שער"
+   },
+   "problem": "The English belongs to line 37; this line is about cutting and the bald spot, and gedidah.",
+   "fix": "hair and also where there is no hair, and I exclude the bald spot, which applies only in a place of hair: Cutting - ... : It is about scoring"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English contradicts the Hebrew of the Rashi line",
+   "quote": "when she becomes impure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47
+    ],
+    "quote": "לכשתטהר"
+   },
+   "problem": "lichshetit'har means when she becomes pure, not impure.",
+   "fix": "that when she becomes pure"
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-035b-l29].en"
+   ],
+   "severity": "S3",
+   "rule": "Added gloss against Rashi (P10)",
+   "quote": "he extracted</b> his hairs <b>with tweezers,</b> which uproot hairs",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-035b-l29",
+    "quote": "לִקְּטוֹ\nבְּמַלְקֵט"
+   },
+   "problem": "Rashi (lines 22 to 25) explains malket as a sword polishers' plane, and the write-up follows Rashi; the English calls it tweezers that uproot hairs.",
+   "fix": "with a malket, a craftsman's plane",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 745,
+  "rashiLinesChecked": 67,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "The Tosefta Nega'im 4:8 reference in the shown English and verse numbers beyond memory were not checked against an outside source."
+ ]
+}

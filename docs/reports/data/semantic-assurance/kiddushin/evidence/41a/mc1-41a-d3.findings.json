@@ -1,0 +1,187 @@
+{
+  "reviewId": "mc1-41a-d3",
+  "daf": "41a",
+  "pageReading": "Lines 1-6 (continued from 40b, Bar Kappara): anger gets a person only anger (l1); a good person is given to taste the fruit of his deeds (l1-2); anyone with no Mikra, no Mishnah and no derech eretz: vow not to benefit from him (l2-3); 'and in the seat of mockers he did not sit', so his seat is a seat of mockers (l4-5); l6 closes the chapter 'A woman is acquired'. Lines 7-9 Mishnah: a man betroths by himself or through an agent; a woman likewise; a man betroths his daughter when she is a na'arah, by himself or through an agent. Lines 10-12 Gemara (question): why 'by himself' if an agent suffices? Rav Yosef (l11): better to act oneself; Rav Safra singed a head, Rava salted a shibuta. Lines 13-17: 'there are those who say' that here there is also a prohibition, Rav Yehuda in the name of Rav: forbidden to betroth a woman before seeing her, lest she become repugnant, and 'love your neighbor as yourself'. Lines 18-21: Rav Yosef's statement was said about the latter clause (the woman); Rav Yosef (l20-21): better for her to act herself. Lines 22-24: but here (her side) there is no prohibition, as Reish Lakish said (l23): better to sit as two bodies than as a widow. Lines 24-29: the Mishnah's 'na'arah' implies that a minor (ketanah) may not be betrothed; this supports Rav (Rav Yehuda in the name of Rav, or Rabbi Elazar): a father may not betroth a minor until she grows up and says 'I want so-and-so'. Lines 30-36 agency: a baraita learns agency from 'vishlach' (the husband), 'vishlachah' (the wife) and the repetition (an agent may appoint an agent) (l30-32); divorce cannot be the source for betrothal because divorce can be against her will (l34-35); the verse juxtaposes 'vayetza' and 'vehayetah', so agency applies to becoming married (l35-36). Lines 37-39: a Mishnah in Terumot: an agent who is told to separate terumah does so by the owner's mind; if he does not know it, a middle measure of one in fifty; the quotation ends at the catchword 'pichat' (l39) and continues on 41b. Open at the end of the page: the Mishnah on terumah.",
+  "findings": [
+    {
+      "id": "F1",
+      "layer": "rashiEn",
+      "paths": ["rashi[3].en"],
+      "severity": "S1",
+      "rule": "P7 (Rashi helper English must translate its own printed line; wrong English is S1). The English is the gloss of rashi 24 (tan and du), not of rashi 3.",
+      "quote": "as a widow. \"Tan\" - body. \"Du\" - two. And if you object:",
+      "hebrew": {"src": "r", "lines": [3, 3], "quote": "במה יתעסק אם לא בליצנות"},
+      "problem": "Rashi 3 says what a person who is not in any of these would occupy himself with, if not mockery. The English shown for rashi 3 is the English of rashi 24 (tan = body, du = two), so the English of the two lines is exchanged. A learner under the seat-of-mockers lines reads the wrong comment.",
+      "fix": "rashi[3].en: \"what will he occupy himself with, if not mockery?\" (the text now at rashi[24].en)."
+    },
+    {
+      "id": "F2",
+      "layer": "rashiEn",
+      "paths": ["rashi[24].en"],
+      "severity": "S1",
+      "rule": "P7 (wrong English for the printed line is S1). Exchanged with rashi 3 (F1).",
+      "quote": "what will he occupy himself with, if not mockery?",
+      "hebrew": {"src": "r", "lines": [24, 24], "quote": "שנים ואי קשיא"},
+      "problem": "Rashi 24 explains tan (body) and du (two) and then raises an objection (ve'im tomar, 'and if you object'). Its English is the English for rashi 3 (what will he occupy himself with if not mockery), so the explanation of the words tan and du is missing from the screen under the l22 lines.",
+      "fix": "rashi[24].en: \"as a widow. 'Tan' - body. 'Du' - two. And if you object:\" (the text now at rashi[3].en)."
+    },
+    {
+      "id": "F3",
+      "layer": "rashiEn",
+      "paths": ["rashi[4].en"],
+      "severity": "S1",
+      "rule": "P7 (wrong English for the printed line is S1). Exchanged with rashi 12 (F4).",
+      "quote": "he receives more reward. \"Would singe a head\" -",
+      "hebrew": {"src": "r", "lines": [4, 4], "quote": "הדרן עלך האשה נקנית"},
+      "problem": "Rashi 4 is the chapter title line ('Hadran alach ha-isha niknet', the end of the chapter). Its English says he receives more reward and 'would singe a head', which is the gloss of rashi 12. Under the chapter-end line the learner reads a comment that is not there.",
+      "fix": "rashi[4].en: \"We will return to you, 'A woman is acquired'.\" (the text now at rashi[12].en)."
+    },
+    {
+      "id": "F4",
+      "layer": "rashiEn",
+      "paths": ["rashi[12].en"],
+      "severity": "S1",
+      "rule": "P7 (wrong English for the printed line is S1). Exchanged with rashi 4 (F3).",
+      "quote": "We will return to you, \"A woman is acquired\".",
+      "hebrew": {"src": "r", "lines": [12, 12], "quote": "מקבל שכר טפי"},
+      "problem": "Rashi 12 explains 'he receives more reward' and 'mecharich risha' (Rav Safra singed the head of the animal). Its English is the chapter-end line of rashi 4, so the explanation of the Rav Safra example is missing under the l10 lines.",
+      "fix": "rashi[12].en: \"he receives more reward. 'Would singe a head' -\" (the text now at rashi[4].en)."
+    },
+    {
+      "id": "F5",
+      "layer": "rashiEn",
+      "paths": ["rashi[6].en"],
+      "severity": "S1",
+      "rule": "P7 (wrong English for the printed line is S1). Exchanged with rashi 17 (F6).",
+      "quote": "Yosef was said\" - who said that there is a mitzvah and not",
+      "hebrew": {"src": "r", "lines": [6, 6], "quote": "יליף לה כשהיא נערה"},
+      "problem": "Rashi 6 says that the Gemara derives the point from 'when she is a na'arah' (yiliph lah: kshehi na'arah). Its English talks about Rav Yosef saying there is a mitzvah and not a prohibition, which is rashi 17. The two English texts are exchanged.",
+      "fix": "rashi[6].en: \"this is derived. 'When she is a young woman' -\" (the text now at rashi[17].en)."
+    },
+    {
+      "id": "F6",
+      "layer": "rashiEn",
+      "paths": ["rashi[17].en"],
+      "severity": "S1",
+      "rule": "P7 (wrong English for the printed line is S1). Exchanged with rashi 6 (F5).",
+      "quote": "this is derived. \"When she is a young woman\" -",
+      "hebrew": {"src": "r", "lines": [17, 17], "quote": "דאמר מצוה הוא דאיכא"},
+      "problem": "Rashi 17 explains Rav Yosef's statement ('who said there is a mitzvah and not a prohibition'). Its English is the English of rashi 6 ('this is derived; when she is a young woman'). Under the l18 lines the learner reads a derivation Rashi does not give here.",
+      "fix": "rashi[17].en: \"Yosef was said\" - who said that there is a mitzvah and not\" (the text now at rashi[6].en)."
+    },
+    {
+      "id": "F7",
+      "layer": "writeup",
+      "paths": [
+        "sugyot[1].argumentFlow[4].speaker",
+        "sugyot[1].argumentFlow[9].speaker",
+        "sugyot[1].display.whats",
+        "sugyot[1].learning.coreMove",
+        "sugyot[1].learning.resolution",
+        "sugyot[1].learning.takeaway.text",
+        "sugyot[1].learning.learningBlocker",
+        "sugyot[1].misconceptions[1].correction"
+      ],
+      "severity": "S1",
+      "rule": "S1 wrong speaker. The Hebrew says Rav Yosef (l11, l20-21: 'amar rav yosef: mitzva bo yoter' and 'amar rav yosef: mitzva bah yoter'). The write-up credits Reish Lakish. One planted exchange of the two sages across the whole topic; listed here as one finding with every path.",
+      "quote": "Reish Lakish answers that it is a mitzvah",
+      "hebrew": {"src": "g", "lines": [10, 11], "quote": "רב יוסף מצוה בו יותר"},
+      "problem": "On 41a the answer 'it is a mitzvah to do it himself more than through his agent' is Rav Yosef's (l10-11). The same wrong name appears on the second answer for the woman (argumentFlow[9], l20-21), in the display, in the coreMove, the resolution, the takeaway, the learningBlocker and the second misconception. Reish Lakish is the speaker of the 'no prohibition' statement (l22-23), not of the mitzva answer. A learner would attribute the wrong ruling to the wrong sage on every screen of this topic.",
+      "fix": "argumentFlow[4].speaker and argumentFlow[9].speaker: \"Rav Yosef\"; display.whats: \"Rav Yosef answers that it is a mitzvah to do it himself more than through his agent\"; coreMove, resolution, takeaway.text and learningBlocker name Rav Yosef for the mitzva answer and Reish Lakish for the 'no prohibition' saying; misconceptions[1].correction: \"In the first version Rav Yosef says that it is a mitzvah ...\"."
+    },
+    {
+      "id": "F8",
+      "layer": "writeup",
+      "paths": ["sugyot[1].argumentFlow[10].text", "sugyot[1].argumentFlow[11].speaker", "sugyot[1].display.whats"],
+      "severity": "S1",
+      "rule": "S1 wrong speaker. The Hebrew of l22-23 is 'but in this there is no prohibition, as Reish Lakish said' (kidriysh lakish, amar ... raish lakish: tov lemeyatav tan du). The write-up credits Rav Yosef with the statement and the text says 'in line with Rav Yosef'.",
+      "quote": "in line with Rav Yosef",
+      "hebrew": {"src": "g", "lines": [22, 23], "quote": "דאמר ר\"ל טב"},
+      "problem": "The 'no prohibition for her' statement and the 'better to sit as two bodies' saying are both Reish Lakish's (l23 'd'amar r\"l tov'). argumentFlow[11] (the statement) has the speaker Rav Yosef, and argumentFlow[10].text and the display say 'in line with Rav Yosef'. Reish Lakish is the speaker in the Hebrew, so both steps are attributed to the wrong sage.",
+      "fix": "argumentFlow[10].text: \"But in this there is no prohibition, in line with Reish Lakish.\"; argumentFlow[11].speaker: \"Reish Lakish\"; display.whats: \"in line with a saying of Reish Lakish\"."
+    },
+    {
+      "id": "F9",
+      "layer": "writeup",
+      "paths": ["sugyot[1].argumentFlow[8].text", "sugyot[1].display.whats"],
+      "severity": "S1",
+      "rule": "S1 wrong speaker. The Hebrew of l18 says 'vekhi eitmar d'rav yosef' (when Rav Yosef's statement was said), so the statement is Rav Yosef's, not Reish Lakish's.",
+      "quote": "When Reish Lakish's statement was said",
+      "hebrew": {"src": "g", "lines": [18, 18], "quote": "וכי איתמר דרב יוסף"},
+      "problem": "argumentFlow[8].text names Reish Lakish as the author of the statement that was said about the latter clause. The Hebrew names Rav Yosef. The display likewise says 'Reish Lakish spoke about the woman's side' (sugyot[1].display.whats), which is the same wrong name for the same statement.",
+      "fix": "argumentFlow[8].text: \"When Rav Yosef's statement was said, it was said about the latter clause ...\"; display.whats: \"In that version Rav Yosef's statement is about the woman's side ...\"."
+    },
+    {
+      "id": "F10",
+      "layer": "writeup",
+      "paths": ["sugyot[1].argumentFlow[2].speaker"],
+      "severity": "S1",
+      "rule": "S1 wrong speaker. The step quotes the Mishnah's clause; the speaker must be the Mishnah. The step's own text says 'The Mishnah says'.",
+      "quote": "Rav Yosef",
+      "hebrew": {"src": "g", "lines": [9, 9], "quote": "מקדש את בתו כשהיא נערה"},
+      "problem": "The speaker of argumentFlow[2] is labelled Rav Yosef, but its text is the Mishnah's clause ('A man betroths his daughter when she is a young woman'), which is on l9 of the Mishnah (l7-9). Rav Yosef first appears at l10-11. The same step's text then says 'The Mishnah says', so the screen contradicts itself.",
+      "fix": "argumentFlow[2].speaker: \"Mishnah\"."
+    },
+    {
+      "id": "F11",
+      "layer": "writeup",
+      "paths": ["sugyot[3].argumentFlow[1].speaker"],
+      "severity": "S2",
+      "rule": "S2 wrong layer credited (Mishnah, baraita, Gemara). The Hebrew introduces the derivation with 'shelichut menalan? dtaniya' (as it was taught in a baraita), so the step's layer is the baraita, not a Mishnah.",
+      "quote": "Gemara, citing a Mishnah",
+      "hebrew": {"src": "g", "lines": [30, 30], "quote": "שליחות מנלן דתניא"},
+      "problem": "The derivation 'and he sends means he can appoint an agent' is quoted from a baraita (dtaniya, l30), not from a Mishnah. Steps [2] to [4] of the same topic correctly say 'citing a baraita', so this step contradicts the rest of the topic. The mistake is wrong layer credited (S2).",
+      "fix": "sugyot[3].argumentFlow[1].speaker: \"Gemara, citing a baraita\"."
+    },
+    {
+      "id": "F12",
+      "layer": "writeup",
+      "paths": ["sugyot[3].misconceptions[0].correction"],
+      "severity": "S1",
+      "rule": "S1 reversal (accepts / rejects). The Gemara rejects the derivation from divorce: 'what is different about divorce, since it can be against her will' (l34-35). The correction says the opposite.",
+      "quote": "The Gemara accepts that step",
+      "hebrew": {"src": "g", "lines": [34, 35], "quote": "שכן ישנן בעל כרחה"},
+      "problem": "The correction to the misconception is meant to say what the page does. It says the Gemara accepts the step from divorce to betrothal, because divorce can be against her will. The Hebrew gives the reason the step fails: divorce can be against her will, so it is not a good basis for betrothal. argumentFlow[6] (rejection, 'what is special about divorce is that it can be against her will') shows the same.",
+      "fix": "\"The Gemara rejects that step, because divorce can be against her will. It answers with a verse that compares 'and she becomes' to 'and she leaves'.\""
+    },
+    {
+      "id": "F13",
+      "layer": "writeup",
+      "paths": ["sugyot[2].display.whats"],
+      "severity": "S2",
+      "rule": "S2 beyond the page (a claim that rests on no line of the topic or of the page). Added later authority, not in the Hebrew.",
+      "quote": "The Rambam rules in accordance with this view",
+      "hebrew": {"src": "g", "lines": [28, 28], "quote": "אסור לאדם שיקדש את בתו"},
+      "problem": "The page has no Rambam, no later authority and no statement of practice. A learner would take it that the page reports a later ruling. The sentence is beyond the page.",
+      "fix": "Delete the sentence. The page's own ruling is Rav's (or Rabbi Elazar's): 'it is forbidden to betroth one's daughter when she is a minor, until she grows up and says ...'."
+    },
+    {
+      "id": "F14",
+      "layer": "writeup",
+      "paths": ["sugyot[0].finalRuling"],
+      "severity": "S2",
+      "rule": "P3 (bottom line). The topic is an aggadic teaching (anger, the good person, the seat of mockers). The write-up states a halakhic status ('The halacha follows this conclusion') that the lines do not state. The conclusion itself is a description, not a ruling.",
+      "quote": "The halacha follows this conclusion",
+      "hebrew": {"src": "g", "lines": [5, 5], "quote": "מושבו מושב לצים"},
+      "problem": "Lines 1-5 describe the three kinds of person and the seat of mockers. They do not say that a halakhic ruling follows. The only 'halacha' on the page is not here (it is on 40b). A learner would take the page to state a halakha it does not state.",
+      "fix": "sugyot[0].finalRuling: \"\" (empty; the topic is aggadic)."
+    },
+    {
+      "id": "F15",
+      "layer": "writeup",
+      "paths": ["sugyot[0].misconceptions[0].misconception"],
+      "severity": "S3",
+      "rule": "S3 wording. The Hebrew names three things (Mikra, Mishnah, derech eretz); the misconception says 'one of the four'.",
+      "quote": "has one of the four",
+      "problem": "The count is wrong: there are three things, not four. The misconception's strawman is otherwise clear.",
+      "fix": "\"A person who has one of the three, such as derech eretz without Mikra or Mishnah, ...\"."
+    }
+  ],
+  "counts": {"writeupFieldsChecked": 13, "rashiLinesChecked": 46, "segmentsChecked": 13},
+  "notChecked": [
+    "writeupFieldsChecked counts entries, not leaf values: the summary, the 8 glossary entries and the 4 topics, each read field by field (display, learning, every argumentFlow step and speaker, prerequisiteKnowledge, misconceptions, relatedSugyot, visualizableElements, quizSeeds, finalRuling, topicTags).",
+    "Verse references (Psalms 1:1, Deuteronomy 24:1-3, 24:2, 18:4, Leviticus 19:18) and the Terumot 4:4 citation were compared only with my own knowledge of those texts; the page does not show them, so no finding is filed on them.",
+    "The packet carries no layout field for the segments, so the layout layer was not checked beyond the segment kind labels (kind matches the printed headings where there is a heading; the Mishnah starting l7 has no printed heading on the page).",
+    "Sefaria English of each segment (l1, l6, l7, l10, l13, l18, l22, l24, l30, l31, l33, l37) was compared with its pointed Hebrew; no segmentEn finding was filed. The bold markup and the speakers in those English texts matched the Hebrew as far as I could read it."
+  ]
+}

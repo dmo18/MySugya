@@ -1,0 +1,373 @@
+{
+ "reviewId": "mc1-38b-c1",
+ "daf": "38b",
+ "pageReading": "Lines 1-6: the statement of Rabbi Elazar son of Rabbi Shimon, begun at the foot of 38a, continues: mitzvot commanded before entry apply everywhere, those commanded after entry only in the Land, except the release of debts and the freeing of slaves, which apply everywhere. Lines 6-7: the Gemara objects that release of debts is an obligation of the body. Lines 7-13: it is needed for Rabbi's baraita: one verse speaks of two releases, so debts are released only at a time when land is released. Lines 13-16: perhaps the link is by place? 'For He has proclaimed a release to the Lord' teaches in any case. Lines 17-19: freeing slaves is also an obligation of the body; one might limit it by 'in the land', so 'it is a Jubilee' teaches in any case. Lines 20-22: 'in the land' teaches that it applies outside only when it applies in the Land. Lines 23-24: Mishnah: chadash is forbidden by Torah law everywhere, orlah is halakha, kilayim is from the Sages. Lines 25-27: Rav Yehuda in the name of Shmuel: the law of the country; Ulla in the name of Rabbi Yochanan: a law to Moses at Sinai. Lines 27-35: Ulla tells Rav Yehuda that his view explains why uncertain orlah and uncertain kilayim differ, citing the Mishnah for each in the Land, Syria and outside. Lines 35-36: 'but according to you' and the catchword; the sentence is left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P15",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     6
+    ],
+    "quote": "חוץ מן השמטת כספים ושילוח עבדים"
+   },
+   "problem": "The two exceptions are part of the same continuous statement as steps 1 and 2 (no new speaker formula). The Gemara only begins at the end of line 6 and objects to this very exception, so it cannot be its speaker.",
+   "fix": "Rabbi Elazar son of Rabbi Shimon (continued from 38a)"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": 16,
+    "quote": "כי קרא שמיטה לה' מכל מקום"
+   },
+   "problem": "No line on this page states that the halacha follows this. It is a derivation from verses presented as a ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "שהדרור נוהג בארץ נוהג בחוצה לארץ"
+   },
+   "problem": "The page and its Rashi never mention the Rambam or a later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yochanan, in the name of Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "אמר רב יהודה אמר שמואל"
+   },
+   "problem": "The view 'the law of the country' is said by Rav Yehuda in the name of Shmuel, not by Rabbi Yochanan. The names Rav Yehuda and Rabbi Yochanan are exchanged through the topic, against the summary and the source notes.",
+   "fix": "Rav Yehuda, in the name of Shmuel"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "in the name of Rav Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "עולא אמר רבי יוחנן הלכה"
+   },
+   "problem": "Ulla reports the Sinai view in the name of Rabbi Yochanan, not Rav Yehuda, who is his opponent here.",
+   "fix": "Ulla, in the name of Rabbi Yochanan"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].argumentFlow[9].speaker",
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong person addressed",
+   "quote": "Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "א\"ל עולא לרב יהודה בשלמא"
+   },
+   "problem": "Ulla speaks to and challenges Rav Yehuda. Rabbi Yochanan is the source of Ulla's own view, not the one he challenges.",
+   "fix": "Ulla, to Rav Yehuda (and 'challenge Rav Yehuda', 'Rav Yehuda's view')"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "is permitted by Torah law in every place",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "החדש אסור מן התורה בכל"
+   },
+   "problem": "The Mishnah says chadash is forbidden by Torah law everywhere, the opposite of this step.",
+   "fix": "is forbidden by Torah law in every place"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "is read in three ways",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "הלכתא מדינה עולא אמר רבי יוחנן הלכה"
+   },
+   "problem": "The page gives two readings of 'halakha', and the sentence itself lists only two.",
+   "fix": "is read in two ways"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "compares three sets of rules",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "בין ספק ערלה לספק כלאים"
+   },
+   "problem": "Ulla compares two sets of rules, one for uncertain orlah and one for uncertain kilayim.",
+   "fix": "compares two sets of rules"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three Mishnah rules differ",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "ואילו גבי כלאים תנן"
+   },
+   "problem": "Only two Mishnah rules are compared: orlah and kilayim.",
+   "fix": "The two Mishnah rules differ"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three rules for outside the Land",
+   "hebrew": {
+    "src": "g",
+    "lines": 35,
+    "quote": "בחוצה לארץ יורד ולוקט ובלבד שלא ילקוט ביד"
+   },
+   "problem": "There are two rules for outside the Land, one for orlah and one for kilayim, as the field then lists.",
+   "fix": "The two rules for outside the Land"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[9].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited; P1",
+   "quote": "The Gemara states the difficulty",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39,
+     42
+    ],
+    "quote": "ואם איתא דערלה בחוצה לארץ דברי סופרים"
+   },
+   "problem": "The Gemara on this amud stops at 'but according to you'. The spelled-out difficulty is Rashi's wording, not the Gemara's.",
+   "fix": "Rashi states the difficulty"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 (English of another line)",
+   "quote": "of the country\" - they themselves took the practice upon themselves outside",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "פריך הא נמי נצטוו עליה קודם לכן"
+   },
+   "problem": "This is the English of Rashi line 10. Line 3 gives the Gemara's objection about the release of debts.",
+   "fix": "it asks: about this too they were commanded before then, for it is an obligation of the body, so why \"except\"? \"It is"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 (English of another line)",
+   "quote": "it asks: about this too they were commanded before then",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "הנהיגוהו הם עליהם בחוצה"
+   },
+   "problem": "This is the English of Rashi line 3. Line 10 explains 'the law of the country' as a practice they took on themselves.",
+   "fix": "of the country\" - they themselves took the practice upon themselves outside"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 (English of another line)",
+   "quote": "it is from the vegetables that grew in the vineyard, and it is uncertain",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "יודע שהוא נכנס שם ולוקט לכתחלה"
+   },
+   "problem": "This is the English of Rashi line 36. Line 28 says the Jew knows that the gentile goes in there and picks.",
+   "fix": "knows that he goes in there and picks, from the outset."
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 (English of another line)",
+   "quote": "knows that he goes in there and picks, from the outset.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "מירק שגדל בכרם הוא וה\"ל ספק"
+   },
+   "problem": "This is the English of Rashi line 28. Line 36 speaks of vegetables that grew in the vineyard.",
+   "fix": "it is from the vegetables that grew in the vineyard, and it is uncertain"
+  },
+  {
+   "id": "F17",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 reversed term",
+   "quote": "in Syria it is forbidden",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "לעיל בסוריא מותר כשנלקט כבר"
+   },
+   "problem": "Rashi quotes 'in Syria it is permitted'. The English says the opposite.",
+   "fix": "\"in Syria it is permitted\""
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learnerQuestion"
+   ],
+   "severity": "S3",
+   "rule": "S3 secondary detail left out",
+   "quote": "What is the source of the orlah prohibition",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "דערלה בחוצה לארץ דברי סופרים"
+   },
+   "problem": "The dispute is about orlah outside the Land, as Rashi's lines show. The question reads as if it were about orlah everywhere.",
+   "fix": "What is the source of the prohibition of orlah outside the Land, which the Mishnah calls \"halakha\"?"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 43,
+  "segmentsChecked": 13
+ },
+ "notChecked": [
+  "The count of write-up fields is approximate.",
+  "The Hebrew was not compared with a printed Vilna page.",
+  "Verse and Mishnah references were checked from memory only, since no outside text was allowed."
+ ]
+}

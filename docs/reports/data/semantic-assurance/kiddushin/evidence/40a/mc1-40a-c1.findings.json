@@ -1,0 +1,271 @@
+{
+ "reviewId": "mc1-40a-c1",
+ "daf": "40a",
+ "pageReading": "Lines 1-5: the end of a story from 39b. The speaker says bearers of Caesar guarded him all night; he is told that perhaps he was saved from forbidden relations, as taught: a miracle is done for one so saved. Psalms 103:20 is applied to people like Rabbi Tzadok. 6-13: Rabbi Tzadok, demanded by a noblewoman, says one who does this eats this, sits in the heated oven and says one who does this falls into this. 13-16: Rav Kahana the basket seller falls from the roof, Elijah catches him, he blames poverty and receives a vessel of dinars.\n16-24: Rava to Rav Nachman: the Mishnah lists honoring parents, kindness, peace and Torah study, with a verse for each (peace by Rabbi Abbahu's matching word). Why not the mother bird? He taught and left out; rejected from 'these are the things'. 25-30: Rava reports Rav Idi: good to Heaven and people is a good tzaddik; likewise the evil wicked person. Rashi: the mother bird does not benefit people.\n30-33: merit has principal and fruits, sin has principal only, unless it makes fruits. 34-37: a good thought is joined to an action; Rav Asi: even if he was prevented. 37-41: an evil thought is not joined unless it makes fruit. 41-43: Rav Acha bar Yaakov: 'in their heart' is about idol worship. 43-45: Ulla, as Rav Huna: a repeated sin becomes as if permitted.\n45-47: Rabbi Abbahu for Rabbi Chanina: better to sin in secret than profane the Name in public. 47-49: Rabbi Ilai the Elder: go where unknown, wear black. 49-51: objection from a baraita; Rabbah: gazes at the rainbow; Rav Yosef: sins in secret. Answer: able or not able to bend his inclination. 51-52: Mishnah: no credit in chillul Hashem; Mar Zutra: not like a storekeeper; Mar son of Ravna: it tips a balanced scale. 52-53: a new baraita opens and is cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3, bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "כל הבא דבר ערוה לידו וניצל"
+   },
+   "problem": "The page quotes a teaching about a miracle inside a narrative topic. It states no halacha and never says the halacha follows it.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "as three qualities",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "אלא טוב לשמים ולבריות"
+   },
+   "problem": "Rav Idi separates two qualities, good to Heaven and good to people. There is no third.",
+   "fix": "Rav Idi reads the words \"tzaddik\" and \"good\" in the verse as two qualities."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].display.whats",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Acha bar Yaakov",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "אמר רב אסי אפילו חשב אדם לעשות מצוה"
+   },
+   "problem": "The teaching that one who planned a mitzvah and was prevented is credited as if he did it is said by Rav Asi, not Rav Acha bar Yaakov.",
+   "fix": "Rav Asi"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[9].speaker",
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Asi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "אמר רב אחא בר יעקב ההוא בעבודת כוכבים"
+   },
+   "problem": "The answer that the verse \"in their heart\" is about idol worship is said by Rav Acha bar Yaakov, not Rav Asi.",
+   "fix": "Rav Acha bar Yaakov"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "עבירה שעושה פירות יש לה פירות"
+   },
+   "problem": "Nothing on the page speaks of later practice, and the sentence has no sense here.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[11].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "As if forbidden",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45
+    ],
+    "quote": "אלא נעשית לו כהיתר"
+   },
+   "problem": "The Gemara says the repeated sin becomes to him as if permitted. The label says the opposite and contradicts its own step text.",
+   "fix": "\"As if permitted\""
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.resolution"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "On the baraita about chillul Hashem",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     51
+    ],
+    "quote": "תנן התם אין מקיפין בחילול השם"
+   },
+   "problem": "The statement is introduced by תנן, so it is a Mishnah, as the rest of the topic says. The baraita of this topic is the one about the honor of his Maker.",
+   "fix": "On the Mishnah about chillul Hashem"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "your days\" - in the World to Come. \"It may be good for you\" - in your lifetime.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "דיקולי. סלים שנשים נותנות שם פלכיהן"
+   },
+   "problem": "The English belongs to Rashi line 8. This line explains how serious the matter is, the baskets, the four hundred parsahs and the poverty.",
+   "fix": "that the matter is so serious for you. \"Dikulei\" - baskets in which women put their spindles. \"You have troubled me\" - for I was in another place, four hundred parsahs away. \"Was it not poverty\" -"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "baskets in which women put their spindles",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "ימיך. לעולם הבא: ייטב לך. בחייך"
+   },
+   "problem": "The English belongs to Rashi line 4. This line explains \"your days\" as the World to Come and \"it may be good for you\" as one's lifetime.",
+   "fix": "your days\" - in the World to Come. \"It may be good for you\" - in your lifetime."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "but punish them at once. \"That if it was\" - the pan",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "פרי מעלליהם יאכלו דבהאי קרא כתיב"
+   },
+   "problem": "The English belongs to Rashi line 47. This line quotes the verse about eating the fruit of their deeds.",
+   "fix": "the fruit of their deeds they shall eat\", since in this verse it is written"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "the fruit of their deeds they shall eat\", since in this verse it is written",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47
+    ],
+    "quote": "אלא נפרעין מיד: שאם היתה. כף"
+   },
+   "problem": "The English belongs to Rashi line 16. This line says that they are punished at once, and begins the comment on the balanced scales.",
+   "fix": "but punish them at once. \"That if it was\" - the pan"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "it becomes to him as if forbidden",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "דאמר נעשית לו כהיתר"
+   },
+   "problem": "כהיתר means as if permitted. The English says the opposite.",
+   "fix": "who said: it becomes to him as if permitted. \"And My holy"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].speaker"
+   ],
+   "severity": "S3",
+   "rule": "P10, speaker label",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "ואת אמרת תנא"
+   },
+   "problem": "The words \"and you say\" are addressed to the one who gave the answer, so they continue Rava's challenge, as the English shown says (\"Rava said to him\"). The Hebrew does not name the speaker, so this is only a loose label.",
+   "fix": "Rava (not named in the Hebrew)",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 608,
+  "rashiLinesChecked": 54,
+  "segmentsChecked": 22
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page.",
+  "Verse citations and the Avot, Pe'a and Chullin references were checked from memory only, since no outside source may be opened."
+ ]
+}

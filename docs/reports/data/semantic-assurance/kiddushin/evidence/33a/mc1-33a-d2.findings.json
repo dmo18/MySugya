@@ -1,0 +1,311 @@
+{
+ "reviewId": "mc1-33a-d2",
+ "daf": "33a",
+ "pageReading": "Lines 1-2: end of the argument from 32b: had the Torah meant two, it would have written stand and honor twice; so hoary head and elder are one. Lines 3-19: the master said (baraita): honor is not with money, as standing has no monetary loss. Objection from a pearl piercer; the Gemara compares each to the other (standing without stopping work, honor without loss); from here they said craftsmen may not stand before sages while working. Objection from a Mishnah (craftsmen stand before them); R. Yochanan: before them, not before sages; R. Yosei bar Avin: a mitzvah in its time; perhaps different, lest they stumble. Lines 20-29: baraita on lavatory and bathhouse; incidents of R. Chiyya and Bar Kappara (or R. Shmuel bar R. Yosei) not standing for R. Shimon bar Rabbi; inner versus outer rooms; support from R. Yochanan on thinking of Torah, rejected (compulsion differs). Lines 29-36: shutting eyes before the obligation; four amot; Abaye on the main teacher; donkey's ear; students across the river. Lines 36-40: R. Shimon ben Elazar, elder should not trouble; Abaye and R. Zeira go around; Ravina before R. Yirmeya of Difti, man with uncovered head. Lines 40-46: Isi ben Yehuda, R. Yochanan rules so and stands for Aramean elders; Rava, Abaye, Rav Nachman; statement of R. Aivu in R. Yannai's name begins; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "מכאן אמרו אין בעלי אומניות"
+   },
+   "problem": "The rule is introduced with 'from here they said', with no name. Rabbi Yochanan speaks only on line 16, answering the Mishnah.",
+   "fix": "Gemara (from here they said)"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "compares the three words of the verse",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     10
+    ],
+    "quote": "אקיש קימה להידור"
+   },
+   "problem": "The comparison is between two words, standing and honor, in two directions.",
+   "fix": "The Gemara compares the two words of the verse in both directions"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rabbi Yochanan separates the three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "מפניהם עומדים מפני תלמידי חכמים אין עומדים"
+   },
+   "problem": "Rabbi Yochanan distinguishes two groups, not three.",
+   "fix": "Rabbi Yochanan separates the two"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "Gemara, citing a Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "אמר מר יכול יעמוד"
+   },
+   "problem": "The 'master said' line quotes the baraita, not a Mishnah.",
+   "fix": "Gemara, citing a baraita"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "looking for ways to be liable from His mitzvah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "תחבולות להפטר ממצותו"
+   },
+   "problem": "Rashi says the person seeks schemes to be exempt from the mitzvah, not liable.",
+   "fix": "looking for ways to be exempt from His mitzvah"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed meaning",
+   "quote": "schemes to be liable from His mitzvah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "תחבולות להפטר ממצותו"
+   },
+   "problem": "להפטר means to be exempt, not liable.",
+   "fix": "schemes to be exempt from His mitzvah"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].argumentFlow[0].speaker",
+    "sugyot[3].misconceptions[0].correction",
+    "sugyot[3].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "P8 wrong name",
+   "quote": "Ravina ben Elazar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "ר' שמעון בן אלעזר אומר"
+   },
+   "problem": "The speaker of the derivation is Rabbi Shimon ben Elazar.",
+   "fix": "Rabbi Shimon ben Elazar"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[3].text",
+    "sugyot[3].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "P8 wrong name",
+   "quote": "Rabbi Shimon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38
+    ],
+    "quote": "רבינא הוה יתיב קמיה"
+   },
+   "problem": "The one sitting before Rabbi Yirmeya of Difti is Ravina, not Rabbi Shimon.",
+   "fix": "Ravina was sitting before Rabbi Yirmeya of Difti"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "מנין לזקן שלא יטריח"
+   },
+   "problem": "The page gives a derivation and states no ruling that the halakha follows it.",
+   "fix": "Leave finalRuling empty"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "כמה הרפתקי עדו"
+   },
+   "problem": "Nothing on the page speaks of doubt or a stringency rule.",
+   "fix": "Delete the sentence"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "and their heart is at ease with the Sages, as if they were of them.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "בממון או בכיבוד דברים"
+   },
+   "problem": "The English belongs to another line (entry 56).",
+   "fix": "with money or by honoring with words, and its meaning does not include"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "with money or by honoring with words, and its meaning does not include",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56
+    ],
+    "quote": "ולבם גס בחכמים"
+   },
+   "problem": "The English belongs to another line (entry 7).",
+   "fix": "and their heart is at ease with the Sages, as if they were of them."
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "with the Sages\" - they are always accustomed to being near them,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "פעמים שהוא טרוד ומעיין"
+   },
+   "problem": "The English belongs to entry 55, not to this line about a preoccupied person.",
+   "fix": "it is different\" - at times he is preoccupied and looking deeply"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "at times he is preoccupied and looking deeply",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55
+    ],
+    "quote": "תמיד רגילים אצלם"
+   },
+   "problem": "The English belongs to entry 36, not to this line about Mata Mechasya.",
+   "fix": "with the Sages\" - they are always accustomed to being near them,"
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-033a-l33].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 gloss contradicts Rashi",
+   "quote": "we did not see you at all",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-033a-l33",
+    "quote": "לָאו אַדַּעְתִּין"
+   },
+   "problem": "Rashi (entries 51 and 52) explains that they did not remember to stand because they were preoccupied, not that they did not see Abaye. The Hebrew says only that it was not on their minds.",
+   "fix": "we did not pay attention",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 200,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "Printed Vilna letters against a scan (not part of the packet)",
+  "Layout and line breaks checked only against the packet's Vilna line list"
+ ]
+}

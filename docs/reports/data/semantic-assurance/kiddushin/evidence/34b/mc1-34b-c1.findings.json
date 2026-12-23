@@ -1,0 +1,279 @@
+{
+ "reviewId": "mc1-34b-c1",
+ "daf": "34b",
+ "pageReading": "Lines 1-3: end of the answer begun on 34a (Rava): the verse exempting women from sukkah was needed, or we would link fifteenth to fifteenth from the festival of matzot, where women are obligated. 3-6: objection from appearing: only 'your males' excludes women, so otherwise they are obligated. 6-7: needed, since we might link appearing to appearing from hakhel. 7-8: rather than learn exemption from tefillin, learn obligation from rejoicing. 8-9: Abaye: her husband makes her rejoice. 9-10: a widow: the one with whom she stays. 10-12: learn from hakhel? Matzah and hakhel are two verses that come as one and do not teach. 12-14: then tefillin and appearing too? 14-18: both needed: appearing might be derived from hakhel, tefillin compared to mezuzah. 18-21: then matzah and hakhel are both needed? Matzah would be, because of fifteenth from Sukkot. 21-24: but if matzah were written, hakhel is not needed: children are obligated, women all the more so. So they are two verses and do not teach. 24-26: what of the view that they do teach? Left open here. 26-29: obligation in mitzvot that are not time-bound is derived from fear. 29-32: why not from Torah study (to exempt)? It and procreation are two verses that come as one. 33: catchword, sentence cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title",
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].argumentFlow[5].text",
+    "sugyot[2].argumentFlow[8].text",
+    "sugyot[2].argumentFlow[9].label",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].misconceptions[1].misconception",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three verses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "שני כתובים הבאים כאחד"
+   },
+   "problem": "The Hebrew says two verses that come as one, through the whole topic. The topic says three, and contradicts its own step label, the summary and the glossary.",
+   "fix": "Say \"two verses\" everywhere in this topic."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "Tefillin and appearing obligated women",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "בין בתפילין דאיתקיש לת\"ת"
+   },
+   "problem": "Tefillin and appearing are the pair in which women are exempt (Rashi 21 to 24, and \"your males\" excludes women on line 5). The sentence says they obligated women.",
+   "fix": "Tefillin and appearing exempt women, and matzah and hakhel obligate them."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "אלא למאן דאמר מלמדין מאי איכא למימר"
+   },
+   "problem": "The Gemara states no halacha here. The topic is analytical and ends with an open question for the view that such verses do teach, so the bottom line must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "אמר אביי אשה בעלה"
+   },
+   "problem": "The answer is said by Abaye by name, as the topic itself says elsewhere.",
+   "fix": "Abaye"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "as the Mishnah says",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "דכתיב (דברים טז) והגר והיתום והאלמנה"
+   },
+   "problem": "Rashi quotes a verse, Deuteronomy 16, not the Mishnah.",
+   "fix": "as the verse says \"and the convert and the orphan and the widow\""
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "אין מלמדים ולרבי"
+   },
+   "problem": "Nothing on the amud speaks of later practice. The page ends with the rule about two verses and a cut-off word.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "דיליף ממורא"
+   },
+   "problem": "The Rambam is not on this page, in the Gemara or in Rashi. The lines give only the derivation from fear.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "Just as there women are exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "מה להלן נשים חייבות"
+   },
+   "problem": "The Hebrew says women are obligated there, in eating matzah. The English says exempt.",
+   "fix": "\"Just as there women are obligated\" - in eating matzah"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7: English of another line",
+   "quote": "from hakhel, to obligate the women. \"If so, matzah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "בשרויה אצלו. לא נצטוית היא אלא"
+   },
+   "problem": "This is the English of Rashi line 31. Line 16 is about the widow: she was not commanded.",
+   "fix": "\"Where she is staying with him\" - she was not commanded; rather,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7: English of another line",
+   "quote": "\"Where she is staying with him\" - she was not commanded; rather,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "מהקהל לחייב את הנשים"
+   },
+   "problem": "This is the English of Rashi line 16. Line 31 ends the comment on deriving appearing from hakhel and opens the comment on matzah.",
+   "fix": "from hakhel, to obligate the women. \"If so, matzah"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7: English of another line",
+   "quote": "for it is written \"the citizen\", to exclude the women, so too in matzah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "ולא כתב בראיה"
+   },
+   "problem": "This is the English of Rashi line 41. Line 30 says that it had not been written for appearing, and that we would then derive appearing.",
+   "fix": "and had not written it in appearing, I would have said: let us derive appearing"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7: English of another line",
+   "quote": "and had not written it in appearing, I would have said: let us derive appearing",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "דכתיב האזרח להוציא הנשים אף מצה"
+   },
+   "problem": "This is the English of Rashi line 30. Line 41 gives the verse that excludes women from sukkah and applies it to matzah.",
+   "fix": "for it is written \"the citizen\", to exclude the women, so too in matzah"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S3",
+   "rule": "P16",
+   "quote": "that was begun on the previous amud",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "איצטריך סד\"א נילף"
+   },
+   "problem": "A field other than background names the previous amud. It only places the text.",
+   "fix": "The amud opens in the middle of an answer about sukkah."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 47,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page. The write-up field count is approximate."
+ ]
+}

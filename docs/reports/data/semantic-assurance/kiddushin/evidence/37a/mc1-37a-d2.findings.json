@@ -1,0 +1,264 @@
+{
+ "reviewId": "mc1-37a-d2",
+ "daf": "37a",
+ "pageReading": "L1-2 end of the Mishnah: orla and kilayim excepted; R. Eliezer adds the new crop. L2-6 Gemara asks what 'dependent on the land' means; the proposal that 'coming' marks it fails on tefillin and the firstborn donkey. L6-8 Rav Yehuda: obligation of the body everywhere, of the land only in Eretz Yisrael. L8-20 baraita on Deut 12:1: statutes, ordinances, keep, do; 'in the land' against 'all the days'; learned from the adjacent idol worship. L20-33 dilemma whether R. Eliezer is stringent (first tanna limits chadash to the land) or lenient (first tanna applies it everywhere, and 'even' refers to the first clause). L34-43 Abaye: the tanna who disagrees with R. Eliezer is R. Yishmael (dwelling = after inheritance and settlement; R. Akiva objects from Shabbat, answered by kal vachomer), so R. Eliezer is stringent. L43-44 R. Yishmael was speaking of libations; the next sentence breaks off; L45 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title",
+    "sugyot[2].display.whats",
+    "sugyot[2].display.hint",
+    "sugyot[2].learning.learnerQuestion",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].argumentFlow[3].label",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].argumentFlow[5].label",
+    "sugyot[2].argumentFlow[5].speaker",
+    "sugyot[2].argumentFlow[5].text",
+    "sugyot[2].argumentFlow[6].speaker",
+    "sugyot[2].argumentFlow[6].text",
+    "sugyot[2].argumentFlow[8].speaker",
+    "sugyot[2].argumentFlow[9].label",
+    "sugyot[2].argumentFlow[9].text",
+    "sugyot[2].argumentFlow[10].label",
+    "sugyot[2].argumentFlow[10].text",
+    "sugyot[2].misconceptions[1].misconception",
+    "sugyot[2].visualizableElements[1].item",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[1].question",
+    "sugyot[2].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged through the topic)",
+   "quote": "Is Rabbi Yishmael lenient or stringent about the new crop?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "מאן תנא דפליג עליה דר\"א ר' ישמעאל היא"
+   },
+   "problem": "Rabbi Eliezer and Rabbi Yishmael are exchanged throughout the topic. The dilemma is about Rabbi Eliezer (line 21), Rabbi Yishmael is the tanna who disagrees with him and answers Rabbi Akiva, and the closing question is about Rabbi Yishmael (line 44). The page summary says so and contradicts the topic.",
+   "fix": "Swap the two names back in every listed field: Rabbi Eliezer is the one asked about and found stringent; Rabbi Yishmael disagrees with him, holds 'dwelling' means after inheritance and settlement, answers about Shabbat, and spoke about libations."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye; Rabbi Yishmael in a baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "איבעיא להו ר\"א לקולא פליג או"
+   },
+   "problem": "The dilemma is raised anonymously by the Gemara; neither Abaye nor a baraita speaks here.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that even in the land they were not obligated during the fourteen years of conquering and dividing it.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "בארץ לא נתחייבו כל י\"ד שנה שהיו"
+   },
+   "problem": "The fourteen years are stated by Rashi, not by the Gemara, which says only that 'dwelling' implies after inheritance and settlement.",
+   "fix": "Rashi explains that even in the land they were not obligated during the fourteen years of conquering and dividing it."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later ruling added)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "רבי אליעזר לחומרא פליג שמע מינה"
+   },
+   "problem": "The page says nothing about the Rambam or any later ruling, and 'this view' has no clear referent.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line the page does not state",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "ש\"מ רבי אליעזר לחומרא פליג שמע מינה"
+   },
+   "problem": "The Gemara only concludes which way Rabbi Eliezer disagrees; it states no halachic ruling, and the text is an analytical remark.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "kilayim (permitted mixtures of crops)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "חוץ מן הערלה וכלאים"
+   },
+   "problem": "Kilayim are forbidden mixtures, as the glossary says, not permitted ones.",
+   "fix": "kilayim (forbidden mixtures of crops)"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "It then sets three phrases against each other.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     14
+    ],
+    "quote": "ת\"ל כל הימים אשר"
+   },
+   "problem": "The baraita sets two phrases against each other, 'in the land' and 'all the days that you live on the earth'.",
+   "fix": "It then sets two phrases against each other."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Which three features of idol worship",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     19
+    ],
+    "quote": "שהיא חובת הגוף ונוהגת בין בארץ בין"
+   },
+   "problem": "The baraita names two features: it is an obligation of the body and it applies both in and outside the land. The answer itself gives only these.",
+   "fix": "Which features of idol worship does the baraita use: name the two."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en",
+    "rashi[59].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 helper English of another line (exchanged)",
+   "quote": "of an individual. And he learns it from what is written",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7,
+     7
+    ],
+    "quote": "בין בארץ בין כו'. תפילין אשכחן"
+   },
+   "problem": "The English of entries 7 and 59 is exchanged.",
+   "fix": "rashi[7]: 'both in the land and so on' - tefillin, we find. rashi[59]: of an individual. And he learns it from 'that I am giving to you': of a bamah used by all of you."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en",
+    "rashi[66].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 helper English of another line (exchanged)",
+   "quote": "in Nov and Givon. And this is what he says",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58,
+     58
+    ],
+    "quote": "דלא בא הכתוב אלא להטעינם נסכים"
+   },
+   "problem": "The English of entries 58 and 66 is exchanged.",
+   "fix": "rashi[58]: that the passage comes only to require libations for them at a public bamah and not at bamot. rashi[66]: in Nov and Givon. And this is what he says, 'to teach you that wherever' and so on, meaning: since the verse explained to you."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[71].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "we hold that the bamot were forbidden",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     71,
+     71
+    ],
+    "quote": "וקי\"ל שהותרו הבמות"
+   },
+   "problem": "Rashi says the bamot were permitted (during those fourteen years), not forbidden.",
+   "fix": "and we hold that the bamot were permitted, this verse comes to teach us..."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 200,
+  "rashiLinesChecked": 72,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Hebrew letters against a printed page scan",
+  "Rashi's cross reference to Zevachim 111a beyond what the Rashi text says"
+ ]
+}

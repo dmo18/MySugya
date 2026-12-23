@@ -1,0 +1,334 @@
+{
+ "reviewId": "mc1-33a-c1",
+ "daf": "33a",
+ "pageReading": "Lines 1-2 end the 32b discussion: the verse did not repeat stand and honor for each noun, so the hoary head and the elder are one. Lines 2-12: the baraita's teaching that honor is not with money, as standing has no monetary loss; objection from the pearl piercer (6-7); answer by two way comparison (8-12). Lines 12-19: craftsmen may not stand before scholars while working; challenge from the Mishnah of first fruits; Rabbi Yochanan distinguishes; Rabbi Yosei bar Avin's lesson, and a deflection. Lines 20-29: the baraita excludes lavatory and bathhouse; two incidents of Rabbi Shimon bar Rabbi (Rabbi Chiyya, two fifths of Psalms; Bar Kappara or Rabbi Shmuel bar Rabbi Yosei, two thirds of a third of Torat Kohanim); the father's excuse implies one should stand; inner and outer rooms; support from Rabbi Yochanan's rule on thinking about Torah, rejected because of one who cannot help it. Lines 29-31: shutting the eyes before the obligation begins. Lines 31-36: four amot, Abaye on the main teacher, Rav Yosef's donkey, Rav Mesharshiyya across the river. Lines 36-40: Rabbi Shimon ben Elazar, an elder should not trouble; Abaye's tradition; Ravina before Rabbi Yirmeya of Difti and the man with uncovered head. Lines 40-45: Isi ben Yehuda, Rabbi Yochanan rules like him and stands for Aramean elders; Rava does not stand but shows honor; Abaye gives a hand, Rava sends a messenger, Rav Nachman sends eunuchs. Lines 45-46: Rabbi Aivu in the name of Rabbi Yannai, cut off with a catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling",
+   "quote": "Craftsmen are not forbidden to stand before Torah scholars",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "אין בעלי אומניות רשאין לעמוד מפני תלמידי חכמים"
+   },
+   "problem": "The Gemara says craftsmen are not permitted to stand while working. The bottom line says the reverse, and contradicts the topic's own resolution and step 6.",
+   "fix": "Craftsmen are not permitted to stand before Torah scholars while they are engaged in their work."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Gemara raises three incidents",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "עמד מפני ותו בר קפרא"
+   },
+   "problem": "Only two incidents are told: Rabbi Chiyya, and then Bar Kappara (or some say Rabbi Shmuel bar Rabbi Yosei). The same field then lists only a first and a second.",
+   "fix": "The Gemara raises two incidents"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "Gemara, citing a Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "אמר מר יכול יעמוד מפניו מבית הכסא ומבית המרחץ"
+   },
+   "problem": "The quoted teaching is from the baraita that opens with the words tanu rabbanan on 32b (context lines 36 and 46), not from a Mishnah.",
+   "fix": "Gemara, citing a baraita"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three fifths of the book of Psalms",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "שני חומשים שניתי לו בספר תהלים"
+   },
+   "problem": "The Hebrew says two fifths. The step's own source note also says two fifths.",
+   "fix": "two fifths of the book of Psalms"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three thirds of a third of Torat Kohanim",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "שני שלישי שליש שניתי לו בתורת כהנים"
+   },
+   "problem": "The Hebrew says two thirds of a third, and Rashi explains two parts of a third of the book.",
+   "fix": "two thirds of a third of Torat Kohanim"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "דלמא ממתא מחסיא ניהו דגיסי בה רבנן"
+   },
+   "problem": "Nothing on the page says anything about later practice. The unit ends with the suggestion about Mata Mechasya.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Shimon ben Elazar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     40
+    ],
+    "quote": "רבינא הוה יתיב קמיה דר' ירמיה מדיפתי"
+   },
+   "problem": "The reply is given in the exchange between Ravina and Rabbi Yirmeya of Difti. Rabbi Shimon ben Elazar is the tanna of the earlier teaching and has no part in this incident.",
+   "fix": "Rabbi Yirmeya of Difti (as the shown English reads it), or: The other sage, Ravina or Rabbi Yirmeya of Difti"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "ר' שמעון בן אלעזר אומר מנין לזקן שלא יטריח"
+   },
+   "problem": "The topic's lines state no halachic ruling that follows this teaching. They give Rabbi Shimon ben Elazar's derivation and the practice of Abaye and Rabbi Zeira.",
+   "fix": "Leave the field empty."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].learning.resolution",
+    "sugyot[4].argumentFlow[3].label",
+    "sugyot[4].argumentFlow[3].text",
+    "sugyot[4].argumentFlow[4].label",
+    "sugyot[4].argumentFlow[4].text",
+    "sugyot[4].misconceptions[0].misconception",
+    "sugyot[4].visualizableElements[1].item",
+    "sugyot[4].quizSeeds[1].question",
+    "sugyot[4].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name",
+   "quote": "Rabbi Yannai",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "רבא מיקם לא קאי הידור עבד להו"
+   },
+   "problem": "The one who would not stand but showed honor, and who sent his messenger, is Rava, not Rabbi Yannai. The topic's own source notes say Rava.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name",
+   "quote": "a statement of Rava is introduced",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45
+    ],
+    "quote": "א\"ר אייבו אמר ר' ינאי"
+   },
+   "problem": "The statement at the foot of the amud is by Rabbi Yannai, as the page summary says.",
+   "fix": "a statement of Rabbi Yannai is introduced"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Aivu, in the name of Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45
+    ],
+    "quote": "א\"ר אייבו אמר ר' ינאי"
+   },
+   "problem": "Rabbi Aivu speaks in the name of Rabbi Yannai, not Rava.",
+   "fix": "Rabbi Aivu, in the name of Rabbi Yannai"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "bathhouse. \"Are we dealing with wicked people\" - this is said in astonishment:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "לשון הידור אלא נשיאות פנים"
+   },
+   "problem": "The English belongs to Rashi line 39. This line says that the meaning of honor is only showing favor.",
+   "fix": "meaning of \"honor\" other than showing favor, whether"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "meaning of \"honor\" other than showing favor, whether",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39
+    ],
+    "quote": "המרחץ: ברשיעי עסקינן. בתמיה"
+   },
+   "problem": "The English belongs to Rashi line 6. This line ends the comment on the bathhouse and explains the question about wicked people.",
+   "fix": "bathhouse. \"Are we dealing with wicked people\" - this is said in astonishment:"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "honor in it\" - honor and showing favor, for it is something",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "היא שגורה בפיו ולבו ומעיין בה בבית"
+   },
+   "problem": "The English belongs to Rashi line 46. This line says that the learning is fluent in his mouth and heart and he looks into it in the bathhouse.",
+   "fix": "it is fluent in his mouth and his heart, and he looks into it in the"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "it is fluent in his mouth and his heart, and he looks into it in the",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "הידור. כבוד ונשיאות פנים שדבר"
+   },
+   "problem": "The English belongs to Rashi line 38. This line explains standing that has honor in it.",
+   "fix": "honor in it\" - honor and showing favor, for it is something"
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "schemes to be obligated from His mitzvah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "תחבולות להפטר ממצותו"
+   },
+   "problem": "The Hebrew says to be exempt from His mitzvah, the opposite of obligated.",
+   "fix": "schemes to be exempt from His mitzvah"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 749,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "The Old French gloss in Rashi 57, beyond its plain sense in the packet"
+ ]
+}

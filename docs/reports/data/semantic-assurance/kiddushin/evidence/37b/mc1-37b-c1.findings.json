@@ -1,0 +1,303 @@
+{
+ "reviewId": "mc1-37b-c1",
+ "daf": "37b",
+ "pageReading": "Lines 1 to 3: the objection carried over from 37a, that both coming and dwelling are written about libations; answer: Rabbi Yishmael means that where both are stated, the law is only after inheritance and settlement. 3 to 8: if so, why answer Rabbi Akiva on Shabbat with a kal vachomer and not say that he speaks of both words? He gave two answers. 9 to 11: they disagree about libations in the wilderness: Rabbi Yishmael, not offered; Rabbi Akiva, offered (Rashi: the issue is an individual's offering). 11 to 16: Abaye: this tanna departs from another tanna of the same school, who learns every unspecified coming from the one that is specified. 16 to 26: exchange: a king and first fruits are two verses that come as one and do not teach; both are needed; first fruits could be learned from a king; no, one would compare them to challah. No decision. 27 to 38: given that obligations of the body apply everywhere, why dwelling for Shabbat (no sanctification needed), fat and blood (also with no offering), matzah and bitter herbs (also with no korban pesach): three cases. 38 to 41: coming for tefillin and the firstborn donkey: do this mitzvah, for whose sake you will enter the land. 41 to 44: it is well for the view that dwelling means wherever you dwell: the verse that they ate on the day after the Pesach, and not before; cut off after 'apparently'. 45: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Akiva",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "ר' ישמעאל סבר לא קירבו נסכים"
+   },
+   "problem": "The view that libations were not offered in the wilderness is Rabbi Yishmael's, not Rabbi Akiva's. The step's own source note and the next step contradict the label.",
+   "fix": "Rabbi Yishmael"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "individuals became exempt in them only after the land was inherited and settled",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "לא נתחייבו בנסכים אלא מביאת הארץ"
+   },
+   "problem": "Rashi says individuals were not obligated in libations until after the land was inherited and settled. The text says they became exempt then, which is the reverse.",
+   "fix": "individuals became obligated in them only after the land was inherited and settled"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later ruling added)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "אינו אלא לאחר ירושה וישיבה"
+   },
+   "problem": "Nothing on this amud, in the Gemara or in Rashi, mentions the Rambam or any ruling. The Gemara leaves the dispute undecided, as the topic's own resolution says.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "This tanna of the school of Rabbi Yishmael agrees with another tanna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "האי תנא דבי ר' ישמעאל מפיק מאידך"
+   },
+   "problem": "Abaye says this tanna departs from (disagrees with) the other tanna. Rashi: מוצא מדעתו של תנא אחר. The text says he agrees.",
+   "fix": "This tanna of the school of Rabbi Yishmael disagrees with another tanna of the school of Rabbi Yishmael."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: Two verses that come as one do not teach about other cases.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "וכל שני כתובים הבאים כאחד אין מלמדין"
+   },
+   "problem": "The lines state no halachic ruling. This is one side's argument in an analytical exchange that the Gemara does not decide, as the topic's resolution says.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "In these four cases \"dwelling\" removes a mistake",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     35
+    ],
+    "quote": "מושב דכתב רחמנא"
+   },
+   "problem": "The Gemara asks about \"dwelling\" three times: Shabbat (28), fat and blood (31), matzah and bitter herbs (34 to 35). The fourth question (38 to 39) is about \"coming\".",
+   "fix": "In these three cases \"dwelling\" removes a mistake"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The four answers have the same form but not the same mistake.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "מושב דכתב רחמנא גבי חלב ודם"
+   },
+   "problem": "Only three answers have this form (Shabbat, fat and blood, matzah and bitter herbs), and the field itself lists only three. The answer about \"coming\" has a different form.",
+   "fix": "The three answers have the same form but not the same mistake."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "four subjects where the Torah wrote \"dwelling\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "דכתב רחמנא גבי מצה ומרור"
+   },
+   "problem": "The item lists three subjects, and the Gemara asks about \"dwelling\" for three.",
+   "fix": "three subjects where the Torah wrote \"dwelling\""
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 / S2 wrong layer",
+   "quote": "the Gemara finds the Mishnah about eating after the Pesach well understood",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "היינו דכתיב ויאכלו מעבור הארץ"
+   },
+   "problem": "What the Gemara finds well understood is a verse (דכתיב, Joshua 5:11), not a Mishnah.",
+   "fix": "the Gemara finds the verse about eating after the Pesach well understood",
+   "doubt": true
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "\"Just as it is with challah\" - for all agree",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "אצטריך קרא שכבר טעונה ועומדת"
+   },
+   "problem": "The English belongs to Rashi line 36. This line says that no verse was needed, since it already required libations.",
+   "fix": "verse was needed, for it was already under that requirement;"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "verse was needed, for it was already under that requirement;",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "מידי דהוה אחלה. דהכל מודים"
+   },
+   "problem": "The English belongs to Rashi line 19. This line opens the comment on challah: all agree.",
+   "fix": "\"Just as it is with challah\" - for all agree"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "to the land\" (ibid. 26), where it also specifies",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "לחודה אינו אלא לאחר ירושה וישיבה"
+   },
+   "problem": "The English belongs to Rashi line 33. This line says that \"coming\" by itself is only after inheritance and settlement.",
+   "fix": "by itself, it is only after inheritance and settlement:"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "by itself, it is only after inheritance and settlement:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "אל הארץ (שם כו) דפריש בה נמי"
+   },
+   "problem": "The English belongs to Rashi line 28. This line continues the verse on first fruits and says that it too specifies.",
+   "fix": "to the land\" (ibid. 26), where it also specifies"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "that they were exempt in it at once",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "שנתחייבו בה מיד"
+   },
+   "problem": "Rashi says they were obligated in challah at once. The English says exempt.",
+   "fix": "that they were obligated in it at once"
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-037b-l09].en"
+   ],
+   "severity": "S3",
+   "rule": "S3, added gloss broader than Rashi",
+   "quote": "as the obligation to sacrifice libations came into effect only once they were living in Eretz Yisrael",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-037b-l09",
+    "quote": "לָא קֵירְבוּ נְסָכִים"
+   },
+   "problem": "The gloss is stated without limit. Rashi (entries 10 to 15) says libations were offered with a communal offering in the wilderness, and only individuals were not obligated until after the land was settled.",
+   "fix": "as the obligation of individuals to bring libations came into effect only once they had settled Eretz Yisrael",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 540,
+  "rashiLinesChecked": 53,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Verse and Sifrei or Sanhedrin references were checked from memory only, since no outside source may be opened.",
+  "The Hebrew letters were not compared with a printed Vilna page."
+ ]
+}

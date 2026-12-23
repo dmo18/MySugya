@@ -1,0 +1,305 @@
+{
+ "reviewId": "mc1-36b-d1",
+ "daf": "36b",
+ "pageReading": "Line 1: end of the teaching begun on 36a, 'and they shall bring near' is receiving the blood. Lines 1-4: the Gemara takes up 'sprinklings' and asks which; not the heifer (Elazar is written), not the inner one (the anointed priest is written), but that of a bird. Lines 4-7: kal vachomer from a sheep, whose slaughter needs no priest but whose sprinkling does, to a bird, whose melikah needs a priest. Lines 7-10: 'except for the meal offering of a sotah and a woman nazir'; Rabbi Elazar demands of Rabbi Yoshiya of his generation the source for waving a sotah's meal offering. Lines 10-12: the Gemara objects that the verse is explicit and restates the question as waving by the owner. Lines 12-16: hand/hand from the peace offering, each side teaching the other; the priest puts his hand under the owner's hand and waves. Lines 16-17: the Gemara asks about a woman nazir and learns palm/palm from the sotah. Lines 18-21: Mishnah with two rules, land-dependent mitzvot only in the Land, others in the Land and outside; cut off at the catchword 'except'.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English does not translate this line",
+   "quote": "herself should wave it; perhaps it is of the priest that",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "הדיוטים וכ\"ש נשים ומאי איצטריך ליה"
+   },
+   "problem": "This English belongs to entry 26 (the sotah waving). Entry 5 finishes the comment on the anointed priest: the words exclude ordinary priests and women, so why did the tanna need to teach it.",
+   "fix": "ordinary priests, and women all the more so; and why did the"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English does not translate this line",
+   "quote": "ordinary priests, and women all the more so; and why did the",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "עצמה מניפתה דלמא לכהן קאמר"
+   },
+   "problem": "This English belongs to entry 5. Entry 26 says that the sotah herself waves it, for perhaps the Torah says this of the priest.",
+   "fix": "herself should wave it; perhaps it is of the priest that"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English does not translate this line",
+   "quote": "the elder. \"By the owner, from where do we know it?\" - that the sotah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "להזאתו. לזריקת דמו כדכתיב"
+   },
+   "problem": "This English belongs to entry 25. Entry 16 explains \"for its sprinkling\" as the throwing of its blood.",
+   "fix": "\"For its sprinkling\" - for the throwing of its blood, as it is written (there 1[:11]),"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English does not translate this line",
+   "quote": "\"For its sprinkling\" - for the throwing of its blood, as it is written (there 1[:11]),",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "קשישא: בבעלים מנלן. שתהא הסוטה"
+   },
+   "problem": "This English belongs to entry 16. Entry 25 ends the comment on Rabbi Yoshiya the elder and opens the one on waving by the owner.",
+   "fix": "the elder. \"By the owner, from where do we know it?\" - that the sotah"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning, P7",
+   "quote": "the slaughter that it is invalid when done by a non-priest",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "השחיטה שכשרה בזר"
+   },
+   "problem": "Rashi says the slaughter is valid when done by a non-priest. The English says the opposite, and also contradicts entry 12.",
+   "fix": "the slaughter that it is valid when done by a non-priest (Berakhot 31b)."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Elazar, to Rabbi Yoshiya of his generation",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "אשכחן סוטה נזירה מנלן"
+   },
+   "problem": "The follow-up question about the woman nazir is the anonymous Gemara's. Rabbi Elazar's question on line 10 was only about the sotah's meal offering, and no formula gives him this one.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that there even other priests are disqualified, and women all the more so.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "ואפילו שאר כהנים פסולין וכ\"ש נשים"
+   },
+   "problem": "The Gemara only says that \"Elazar\" and \"the anointed priest\" are written there. That other priests, and women all the more so, are disqualified is Rashi's explanation.",
+   "fix": "Rashi explains that there even other priests are disqualified, and women all the more so."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "אינו דין שיקבע לו להזאתו"
+   },
+   "problem": "The topic ends with the kal vachomer. Nothing on the page speaks of later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "סוטה נזירה מנלן אתיא כף כף מסוטה"
+   },
+   "problem": "The topic ends with the derivation for the woman nazir. Nothing on the page speaks of later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: A sheep needs a priest for its sprinkling though not for its slaughter.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "דאתיא בק\"ו מבן צאן ומה בן צאן שלא קבע לו כהן לשחיטתו"
+   },
+   "problem": "The lines give a derivation, not a statement of halacha. No one on the page says that the halacha follows it.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: The shared word \"hand\" teaches in both directions here",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "מה כאן כהן אף להלן כהן מה להלן בעלים אף כאן בעלים"
+   },
+   "problem": "The lines give a derivation by comparing verses. No one on the page says that the halacha follows it, and a method of derivation is not a ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     20
+    ],
+    "quote": "ושאינה תלויה בארץ נוהגת בין בארץ בין בחוצה לארץ"
+   },
+   "problem": "The Mishnah gives two groups and two rules: what depends on the land and what does not. \"Three groups\" and \"three rules\" are wrong, and contradict \"both rules\" and \"Two groups of mitzvot\" in the same topic.",
+   "fix": "\"two groups\" in whats, \"two rules\" in resolution, \"the two groups\" in ahaMoment."
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-036b-l01b].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 added gloss contradicts Rashi and the cited verse",
+   "quote": "sprinkling of the ashes",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-036b-l01b",
+    "quote": "אִי דְּפָרָה, ״אֶלְעָזָר״ כְּתִיב בַּהּ"
+   },
+   "problem": "Rashi entry 1 says this is the sprinkling of the heifer's blood (הזאת דמה), and Numbers 19:4, which the English cites, is about Elazar sprinkling its blood. The gloss says ashes.",
+   "fix": "sprinkling of the blood of the red heifer"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-036b-l01b].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 added gloss contradicts Rashi",
+   "quote": "the Holy of Holies, the phrase",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-036b-l01b",
+    "quote": "אִי דְּפָנִים,\n״הַכֹּהֵן הַמָּשִׁיחַ״ כְּתִיב בַּהּ"
+   },
+   "problem": "Rashi entries 3 and 4 explain the inner sprinkling as that on the curtain and the golden altar, from the bull of the anointed priest and the bull for the community's error. That is in the Sanctuary, not in the Holy of Holies.",
+   "fix": "performed inside the Sanctuary",
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-036b-l12].en"
+   ],
+   "severity": "S3",
+   "rule": "speaker the Hebrew does not name",
+   "quote": "Rabbi Yoshiya responded: This",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-036b-l12",
+    "quote": "אָתְיָא ״יָד״ ״יָד״ מִשְּׁלָמִים"
+   },
+   "problem": "The Hebrew gives the answer with no speaker. The English adds Rabbi Yoshiya as a gloss, while the write-up labels the step Gemara. The addition is plausible but not in the text.",
+   "fix": "The Gemara answers: This",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 110,
+  "rashiLinesChecked": 33,
+  "segmentsChecked": 10
+ },
+ "notChecked": [
+  "The Vilna line 8 prints רבי אליעזר while the pointed segment has רבי אלעזר; which name is right cannot be settled from the packet. The write-up follows the pointed text.",
+  "writeupFieldsChecked is an approximate count; every field was read.",
+  "Verse references were checked from memory, with no outside text opened."
+ ]
+}
