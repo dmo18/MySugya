@@ -171371,7 +171371,7 @@ const DAF_CONTENT = {
   "61b": {
     canonicalRef: "Yoma 61b",
     daf: "61b",
-    summary: "The amud opens with a metzora's (leper's) guilt-offering that was slaughtered not for its own sake. Rabbi Yochanan (continued from 61a) places it under a dispute: for Rabbi Meir he brings another and slaughters it; for Rabbi Elazar and Rabbi Shimon he has no remedy. Rav Chisda objects from the word 'it' (אותו), and the Gemara says: difficult. A baraita is brought in accord with Rabbi Yochanan, since it says he requires another guilt-offering, but Rav Chisda can read 'requires' as 'requires, and has no remedy'. The Gemara finds the same usage in Beit Shammai's words about a bald nazirite as Rabbi Avina explains them; Rabbi Pedat disagrees with that explanation. Next, a baraita derives that the blood of the metzora's guilt-offering for the metzora is received by hand and the blood for the altar in a vessel, so two priests receive it. Then a cited mishna records a dispute: Rabbi Elazar and Rabbi Shimon say all of them (Rashi: the bulls and goats brought because blood was spilled) make garments impure and are burned at the place of the ashes; the Sages say only the last. Finally Rava asks Rav Nachman how many goats he sends away, and Rav Nachman answers: 'Does he send away his flock?' The amud ends as Rava begins to answer back.",
+    summary: "The amud opens with a metzora's (leper's) guilt-offering that was slaughtered not for its own sake. Rabbi Yochanan (continued from 61a) places it under a dispute: for Rabbi Meir he brings another and slaughters it; for Rabbi Elazar and Rabbi Shimon he has no remedy. Rav Chisda objects from the word 'it' (אותו), and the Gemara says: difficult. A baraita is brought in accord with Rabbi Yochanan, since it says he requires another guilt-offering, but Rav Chisda can read 'requires' as 'requires, and has no remedy'. The Gemara finds the same usage in Beit Shammai's words about a bald nazir as Rabbi Avina explains them; Rabbi Pedat disagrees with that explanation. Next, a baraita derives that the blood of the metzora's guilt-offering for the metzora is received by hand and the blood for the altar in a vessel, so two priests receive it. Then a cited mishna records a dispute: Rabbi Elazar and Rabbi Shimon say all of them (Rashi: the bulls and goats brought because blood was spilled) make garments impure and are burned at the place of the ashes; the Sages say only the last. Finally Rava asks Rav Nachman how many goats he sends away, and Rav Nachman answers: 'Does he send away his flock?' The amud ends as Rava begins to answer back.",
     sugyot: [
       {
         id: "yoma-061b-s01",
@@ -171385,22 +171385,22 @@ const DAF_CONTENT = {
           endVilnaLine: 22
         },
         display: {
-          whats: "A metzora's (leper's) guilt-offering was slaughtered not for its own sake (Rashi: for instance, for the sake of a burnt-offering or a peace-offering). Rabbi Yochanan (continued from 61a) says this falls under a dispute. For Rabbi Meir, who says he brings another and begins from the beginning, here too he brings another and slaughters it. For Rabbi Elazar and Rabbi Shimon, who say he begins from the place where he stopped, here he has no remedy. Rav Chisda objects: but 'it' (אותו) is written! The Gemara says: difficult. A baraita is then brought in accord with Rabbi Yochanan: such an offering goes up on the altar and requires libations, and he requires another guilt-offering to render him fit. Rav Chisda can say that 'requires' means he requires it and has no remedy. The Gemara shows that a tanna can speak this way from Beit Shammai's ruling that a bald nazirite requires the passing of a razor, which Rabbi Avina explains as 'requires, and has no remedy'. Rabbi Pedat disagrees: he says Beit Shammai and Rabbi Elazar said the same thing, Rabbi Elazar's view being that for one with no thumb or big toe, the priest puts it on its place and he fulfills his obligation.",
+          whats: "A metzora's (leper's) guilt-offering was slaughtered not for its own sake (Rashi: for instance, for the sake of a burnt-offering or a peace-offering). Rabbi Yochanan (continued from 61a) says this falls under a dispute. For Rabbi Meir, who says he brings another and begins from the beginning, here too he brings another and slaughters it. For Rabbi Elazar and Rabbi Shimon, who say he begins from the place where he stopped, here he has no remedy. Rav Chisda objects: but 'it' (אותו) is written! The Gemara says: difficult. A baraita is then brought in accord with Rabbi Yochanan: such an offering goes up on the altar and requires libations, and he requires another guilt-offering to render him fit. Rav Chisda can say that 'requires' means he requires it and has no remedy. The Gemara shows that a tanna can speak this way from Beit Shammai's ruling that a bald nazir requires the passing of a razor, which Rabbi Avina explains as 'requires, and has no remedy'. Rabbi Pedat disagrees: he says Beit Shammai and Rabbi Elazar said the same thing, Rabbi Elazar's view being that for one with no thumb or big toe, the priest puts it on its place and he fulfills his obligation.",
           hint: "If a metzora's guilt-offering was slaughtered not for its own sake, can he bring another in its place, or is he left with no remedy?",
           title: "A metzora's guilt-offering slaughtered not for its own sake: another offering, or no remedy?"
         },
         learning: {
           learnerQuestion: "When the metzora's guilt-offering was slaughtered not for its own sake, does bringing another guilt-offering help him?",
           coreTension: "The baraita says he 'requires another guilt-offering to render him fit', which sounds as if another can be brought. But the verse says 'it' (אותו), which Rashi explains as that very animal, the one waved with the log of oil, and not another.",
-          coreMove: "Rabbi Yochanan (continued from 61a) ties the case to a dispute: Rabbi Meir would have him bring another and slaughter it, while for Rabbi Elazar and Rabbi Shimon he has no remedy. Rav Chisda objects from 'it', which on Rashi's explanation leaves him without a remedy even for Rabbi Meir, and the Gemara says 'difficult'. The baraita's 'requires another guilt-offering' is brought in support of Rabbi Yochanan, and Rav Chisda can answer that it means 'requires, and has no remedy'. The Gemara tests that reading: would a tanna speak so? Yes, as Rabbi Avina explains Beit Shammai on the bald nazirite. Rabbi Pedat reads Beit Shammai otherwise and pairs them with Rabbi Elazar on one who lacks a thumb and big toe.",
-          resolution: "The lines do not decide between the two sides. Rav Chisda's objection is left as 'difficult', the baraita is brought in accord with Rabbi Yochanan (continued from 61a), and Rav Chisda has a way to read it. Whether Beit Shammai's 'requires' leaves the nazirite without a remedy is itself disputed by Rabbi Avina and Rabbi Pedat.",
+          coreMove: "Rabbi Yochanan (continued from 61a) ties the case to a dispute: Rabbi Meir would have him bring another and slaughter it, while for Rabbi Elazar and Rabbi Shimon he has no remedy. Rav Chisda objects from 'it', which on Rashi's explanation leaves him without a remedy even for Rabbi Meir, and the Gemara says 'difficult'. The baraita's 'requires another guilt-offering' is brought in support of Rabbi Yochanan, and Rav Chisda can answer that it means 'requires, and has no remedy'. The Gemara tests that reading: would a tanna speak so? Yes, as Rabbi Avina explains Beit Shammai on the bald nazir. Rabbi Pedat reads Beit Shammai otherwise and pairs them with Rabbi Elazar on one who lacks a thumb and big toe.",
+          resolution: "The lines do not decide between the two sides. Rav Chisda's objection is left as 'difficult', the baraita is brought in accord with Rabbi Yochanan (continued from 61a), and Rav Chisda has a way to read it. Whether Beit Shammai's 'requires' leaves the nazir without a remedy is itself disputed by Rabbi Avina and Rabbi Pedat.",
           takeaway: {
             type: "conceptual",
             text: "The discussion turns on the word 'requires' (צריך). In the baraita it can mean that he should bring another guilt-offering, in accord with Rabbi Yochanan (continued from 61a), or, as Rav Chisda can say, that he requires one and has no remedy."
           },
-          ahaMoment: "The same word, 'requires', can describe a need that cannot be met. That is how Rabbi Avina explains Beit Shammai on the bald nazirite, and it is what lets Rav Chisda live with the baraita.",
+          ahaMoment: "The same word, 'requires', can describe a need that cannot be met. That is how Rabbi Avina explains Beit Shammai on the bald nazir, and it is what lets Rav Chisda live with the baraita.",
           learningBlocker: "Learners may take 'requires another guilt-offering' as plain proof that another can be brought. Rav Chisda can read it as 'requires, and has no remedy', and the Gemara brings a parallel for that reading.",
-          memoryAnchor: "'Requires' two ways: bring another, or requires and has no remedy. The parallel: a bald nazirite and a razor."
+          memoryAnchor: "'Requires' two ways: bring another, or requires and has no remedy. The parallel: a bald nazir and a razor."
         },
         lines: [
           { id: "yoma-061b-l01", kind: "gemara", he: "אֲשַׁם מְצוֹרָע שֶׁשְּׁחָטוֹ שֶׁלֹּא לִשְׁמוֹ — בָּאנוּ\nלְמַחְלוֹקֶת רַבִּי מֵאִיר וְרַבִּי אֶלְעָזָר וְרַבִּי שִׁמְעוֹן. רַבִּי\nמֵאִיר, דְּאָמַר יָבִיא אַחֵר וְיַתְחִיל בַּתְּחִילָּה — הָכָא\nנָמֵי יָבִיא אַחֵר וְיִשְׁחוֹט.",
@@ -171496,7 +171496,7 @@ const DAF_CONTENT = {
             id: "yoma-061b-l07",
             type: "support",
             label: "A baraita in accord with Rabbi Yochanan (continued from 61a)",
-            text: "It was taught in accord with Rabbi Yochanan (continued from 61a): a metzora's guilt-offering that was slaughtered not for its own sake, or some of whose blood was not put on the thumbs and big toes, goes up on the altar and requires libations, and he requires another guilt-offering to render him fit. Rashi: so there is one who says he brings another; 'to render him fit' is to purify the metzora so that he may eat consecrated food.",
+            text: "It was taught in accord with Rabbi Yochanan (continued from 61a): a metzora's guilt-offering that was slaughtered not for its own sake, or whose blood he did not put on the thumbs and big toes, goes up on the altar and requires libations, and he requires another guilt-offering to render him fit. Rashi: so there is one who says he brings another; 'to render him fit' is to purify the metzora so that he may eat consecrated food.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -171554,8 +171554,8 @@ const DAF_CONTENT = {
           {
             id: "yoma-061b-l13",
             type: "proof",
-            label: "Yes: the bald nazirite",
-            text: "Yes, as it was taught in a baraita: a bald nazirite, Beit Shammai say, requires the passing of a razor, and Beit Hillel say he does not require it. Rabbi Avina said: when Beit Shammai say 'requires', he requires it and has no remedy.",
+            label: "Yes: the bald nazir",
+            text: "Yes, as it was taught in a baraita: a bald nazir, Beit Shammai say, requires the passing of a razor, and Beit Hillel say he does not require it. Rabbi Avina said: when Beit Shammai say 'requires', he requires it and has no remedy.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -171643,7 +171643,7 @@ const DAF_CONTENT = {
           },
           {
             misconception: "Rabbi Avina and Rabbi Pedat explain Beit Shammai's 'requires' in the same way.",
-            correction: "The Gemara says they disagree. Rabbi Avina says the bald nazirite has no remedy; Rabbi Pedat pairs Beit Shammai with Rabbi Elazar, which Rashi explains to mean that he does have a remedy: the razor is passed over the place of the hair."
+            correction: "The Gemara says they disagree. Rabbi Avina says the bald nazir has no remedy; Rabbi Pedat pairs Beit Shammai with Rabbi Elazar, which Rashi explains to mean that he does have a remedy: the razor is passed over the place of the hair."
           }
         ],
         relatedSugyot: [],
@@ -171653,7 +171653,7 @@ const DAF_CONTENT = {
             type: "contrast"
           },
           {
-            item: "A bald nazirite and a razor: Beit Shammai say he requires its passing, Beit Hillel say he does not",
+            item: "A bald nazir and a razor: Beit Shammai say he requires its passing, Beit Hillel say he does not",
             type: "contrast"
           }
         ],
@@ -171676,7 +171676,7 @@ const DAF_CONTENT = {
           },
           {
             question: "What does Rabbi Elazar say about one who has no thumb or big toe, and why is he mentioned here?",
-            answer: "He says the priest puts it on its place and he fulfills the obligation. Rabbi Pedat says that Beit Shammai, on the bald nazirite, and Rabbi Elazar said the same thing, and this disagrees with Rabbi Avina.",
+            answer: "He says the priest puts it on its place and he fulfills the obligation. Rabbi Pedat says that Beit Shammai, on the bald nazir, and Rabbi Elazar said the same thing, and this disagrees with Rabbi Avina.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -171699,7 +171699,7 @@ const DAF_CONTENT = {
           "guilt-offering",
           "not-for-its-own-sake",
           "rav-chisda",
-          "bald-nazirite",
+          "bald-nazir",
           "no-remedy"
         ],
         review: "reviewed"
