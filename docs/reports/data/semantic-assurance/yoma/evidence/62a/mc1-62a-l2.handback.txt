@@ -1,0 +1,5 @@
+1. Entries filled: 136 of 136 (45 in yoma-062a-s01, including the page-level fields, and 91 in yoma-062a-s02). Both end states are COMPLETE: the Mishnah closes with a colon on line 35, and line 36 is only the catchword. The sweep has 32 notes and no `found: true`.
+2. Claims quoted: 309, from the Gemara lines, Rashi, the pointed segments and, for two speakers and one background item in s01, 61b lines 35-37. I filled s01's empty `continuity` field for those 61b quotes, because the checker requires it.
+3. Defects recorded: S1 0, S2 0, S3 0. I found no field that the Hebrew or Rashi on the page contradicts or fails to support, and I wrote no leadRuling.
+4. Checker result: PASS. The first run failed only on the missing continuity declaration for the 61b quotes. I have nothing to report on the Sefaria English or the Hebrew layout, though I did not audit either systematically.
+5. The ledger is at /tmp/yt/62a/mc1-62a-l2/ledger.json. The script fill.py beside it only writes down the quotes and notes I decided. mc1-62a-l2

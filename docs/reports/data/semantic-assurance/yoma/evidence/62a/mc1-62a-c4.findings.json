@@ -1,0 +1,246 @@
+{
+ "reviewId": "mc1-62a-c4",
+ "daf": "62a",
+ "pageReading": "Lines 1-2: Rava's counter 'does he burn his flock?' (answering Rav Nachman from 61b) and the reply that 'it' is written of sending, not of burning. Lines 2-8: Rav Pappi and Rav Shimi in Rava's name, first or last goat; reasons (atonement completed; Rabbi Yosei, mitzvah with the first). Lines 8-15: which Rabbi Yosei: baskets (mishnah plus baraita), set aside since the last was not yet fit. Lines 15-20: Rabbi Yosei on the lost korban pesach. Line 21: chapter ends. Lines 22-35: Mishnah: two goats alike; death before or after lots; second goat grazes or (Rabbi Yehuda) dies; blood spilled or goat died. Line 36 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Nachman (continued from 61b)",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "רבא קא מהדר ליה לרב נחמן"
+   },
+   "problem": "The objection 'And does he burn his flock?' is Rava answering Rav Nachman, not Rav Nachman.",
+   "fix": "Rava (continued from 61b)"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava (continued from 61b)",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "רבא קא מהדר ליה לרב נחמן"
+   },
+   "problem": "Rava is the one who raised 'does he burn his flock'; the reply 'Is it comparable?' answers him, so it is not Rava's (the shown English gives it to Rav Nachman).",
+   "fix": "Rav Nachman"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three are not comparable",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "התם לא כתיב אותו"
+   },
+   "problem": "Only two things are compared, burning and sending.",
+   "fix": "the two are not comparable"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "הכא כתיב אותו"
+   },
+   "problem": "The page says nothing about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line on an analytical topic",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "הכא כתיב אותו"
+   },
+   "problem": "The lines state no ruling; they only answer an objection.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.hint"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "what does the baraita have him do",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "מהם אם עד שלא הגריל"
+   },
+   "problem": "The rules for a goat that died are in the Mishnah, not a baraita.",
+   "fix": "what does the Mishnah have him do"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction",
+   "quote": "Rabbi Yehuda agrees about the second goat",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "רבי יהודה אומר תמות"
+   },
+   "problem": "Rabbi Yehuda disagrees: the first view says the goat grazes, he says it dies.",
+   "fix": "Rabbi Yehuda disagrees about the second goat"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "there are now two goats for Azazel, one shall be sent,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "ומוספין: בעידנא דאיתחזאי"
+   },
+   "problem": "The English belongs to another line; this line says 'and additional offerings; at the time that it became fit, the basket'.",
+   "fix": "and additional offerings. 'At the time that it became fit' - the basket"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "and additional offerings. 'At the time that it became fit' - the basket",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "יש כאן שנים לעזאזל"
+   },
+   "problem": "The English belongs to another line; this line says there are two for Azazel and one is sent.",
+   "fix": "there are now two for Azazel, one shall be sent,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed polarity",
+   "quote": "For a communal sin-offering does die",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "שאין חטאת צבור מתה"
+   },
+   "problem": "The Hebrew says a communal sin offering does not die.",
+   "fix": "'For a communal sin-offering does not die' -"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "it was stated only about an communal",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "לא נאמרה אלא ביחיד"
+   },
+   "problem": "The Hebrew says it was stated only about an individual.",
+   "fix": "it was stated only about an individual"
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-062a-l15].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer; P19",
+   "quote": "as it was taught</b> in a <i>baraita</i>",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-062a-l15",
+    "quote": "(דִּתְנַן): הַמַּפְרִישׁ"
+   },
+   "problem": "The Hebrew introduces this with דתנן, the Mishnah formula, but the English calls it a baraita.",
+   "fix": "as we learned in a mishna"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 110,
+  "rashiLinesChecked": 44,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "Rashi line 22 word סחופים: meaning could not be settled from the page",
+  "Whether the passage on line 16 is found in the Mishnah (no outside check allowed)"
+ ]
+}
