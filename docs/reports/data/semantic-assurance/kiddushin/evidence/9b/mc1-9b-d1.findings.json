@@ -1,0 +1,260 @@
+{
+ "reviewId": "mc1-9b-d1",
+ "daf": "9b",
+ "pageReading": "Lines 1-5: end of Reish Lakish's question from 9a: is a betrothal document compared to leaving (needs lishmah) or to betrothal with money (does not)? He resolves it: compared to leaving, \"veyatzah vehayetah\". Lines 6-15: written lishmah but without her consent: Rava and Ravina, betrothed; Rav Pappa and Rav Sherevya, not. Rav Pappa gives both reasons from the same comparison (without her consent; consent of the one who conveys, who in betrothal is the woman, Rashi). Lines 15-18: objection from documents written only with the consent of both; answer: documents of agreed sums, as Rav Giddel in the name of Rav. Undecided. Lines 19-22: source for relations: R. Abbahu for R. Yochanan, be'ulat ba'al; R. Zeira (or Reish Lakish) asks why not Rabbi's u-ve'alah; from there one would require betrothal and then relations. Lines 22-29: R. Abba bar Memel objects from the betrothed na'arah and stoning; Sages before Abaye propose unusual relations; Abaye rejects, since Rabbi and the Rabbis (baraita of ten men) disagree only about another man; Rav Nachman bar Yitzchak: betrothed by document. Lines 30-35: R. Yochanan uses u-ve'alah to exclude a Hebrew maidservant (kal vachomer from yevamah rejected; comparison to \"another\" is what the verse excludes). Lines 35-36: Rabbi learns two things. Lines 36-39: for Rava with Bar Ahina's lesson, all are learned from \"and\" rather than \"or\". Lines 39-43: Rabbi uses be'ulat ba'al for husband versus another man in unusual relations; challenged from the baraita of ten men; left open at the foot, with a catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[1].misconception",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Ravina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     8
+    ],
+    "quote": "רבא ורבינא אמרי מקודשת רב פפא ורב שרביא אמרי אינה מקודשת אמר רב פפא"
+   },
+   "problem": "Ravina and Rav Pappa are exchanged through the whole topic. The Hebrew has Rava and Ravina say she is betrothed, Rav Pappa and Rav Sherevya say she is not, and it is Rav Pappa who gives both reasons. The page summary has it right, so the screen also contradicts itself.",
+   "fix": "Rava and Ravina say that she is betrothed; Rav Pappa and Rav Sherevya say that she is not. The one who gives \"their reason\" and \"my reason\" is Rav Pappa, in every listed field."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "דעת מקנה. דהיינו האשה שנקנית לבעל"
+   },
+   "problem": "Nothing on the page mentions the Rambam or a later ruling. Rashi here only identifies who the one who conveys is.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "אמרי מקודשת רב פפא ורב שרביא אמרי אינה מקודשת"
+   },
+   "problem": "The page leaves this dispute undecided, as the topic's own resolution says, and states no halacha. The text is a takeaway presented as a ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[7].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Gemara, citing a Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "דתניא באו עליה"
+   },
+   "problem": "The source is introduced with דתניא, which marks a baraita, not a Mishnah. Topic 5 and this topic's misconception call the same source a baraita.",
+   "fix": "Gemara, citing a baraita"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].argumentFlow[6].text",
+    "sugyot[3].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three things",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "שמע מינה תרתי"
+   },
+   "problem": "For Rabbi the Gemara says \"learn two things from it\": betrothal through relations, and that a maidservant is not acquired so. The fields say three, against the Hebrew and against the step's own label \"Two things from one word\".",
+   "fix": "two things"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "ומי אית ליה לרבי האי סברא והתניא"
+   },
+   "problem": "The page says nothing about doubts or a general rule of stringency; it only asks whether Rabbi holds this reasoning.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "in betrothal with money without relations. \"She is",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "קודם הכתיבה לא נמלך בה"
+   },
+   "problem": "The English does not translate this line; it belongs to Rashi line 34. This line explains \"without her consent\".",
+   "fix": "\"Without her consent\" - before the writing he did not consult her, and afterwards he informed her and she accepted it."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "before the writing he did not consult her, and afterwards he informed her and she accepted it.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "בקידושי כסף בלא ביאה"
+   },
+   "problem": "The English does not translate this line; it belongs to Rashi line 4. This line finishes \"you find stoning\" and opens the next heading.",
+   "fix": "in betrothal with money without relations. \"She is"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "not about actual documents of betrothal\" - such as \"Your daughter",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "מתגרשת: דעת מקנה. היינו בעל"
+   },
+   "problem": "The English belongs to Rashi line 13. This line says she is divorced (against her will) and that the one who conveys is the husband.",
+   "fix": "is divorced. \"The consent of the one who conveys\" - this is the husband,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "is divorced. \"The consent of the one who conveys\" - this is the husband,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "לאו שטרי אירוסין ממש. כגון בתך"
+   },
+   "problem": "The English belongs to Rashi line 8. This line explains the objection about actual betrothal documents.",
+   "fix": "not about actual documents of betrothal\" - such as \"Your daughter"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[59].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "who is [permitted to him] with karet",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59
+    ],
+    "quote": "ואיזו אחות אשתו שהיא בכרת"
+   },
+   "problem": "The bracket reverses the meaning. His wife's sister is forbidden to him on pain of karet; that is why the betrothal is not fit for relations.",
+   "fix": "who is [forbidden to him] with karet"
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-009b-l38].en"
+   ],
+   "severity": "S2",
+   "rule": "S2, added gloss that contradicts Rashi",
+   "quote": "that a woman cannot be betrothed through intercourse,",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-009b-l38",
+    "quote": "אִם כֵּן נִכְתּוֹב קְרָא ״אוֹ בְעָלָהּ״"
+   },
+   "problem": "The gloss on \"if so\" is the reverse of Rashi. Rashi lines 60-61 explain: if the verse came for betrothal through relations and to exclude a maidservant, and nothing more were learned from it, it should have written \"or\". The gloss also makes no sense with \"or engages in intercourse with her\", which would itself establish betrothal through intercourse.",
+   "fix": "If so, that the verse teaches only betrothal through intercourse and the exclusion of a maidservant,",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 551,
+  "rashiLinesChecked": 62,
+  "segmentsChecked": 22
+ },
+ "notChecked": [
+  "External source references in the shown English (Bava Batra 167b, Tosefta Sanhedrin 10:4) and in Rashi (Ketubot 48b): not on the page and no outside lookup allowed.",
+  "Verse references were judged from memory and context, not looked up in a text.",
+  "writeupFieldsChecked counts every text value in the write-up, including ids and types."
+ ]
+}

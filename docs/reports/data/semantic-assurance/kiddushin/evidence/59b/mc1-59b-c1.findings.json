@@ -1,0 +1,264 @@
+{
+ "reviewId": "mc1-59b-c1",
+ "daf": "59b",
+ "pageReading": "Lines 1-5: end of Reish Lakish's objection from vessels (begun on 59a): thought should at least undo thought. 5-9: answer, thought about impurity is like action, as Rav Pappa reads ki yitten / ki yuttan. 9-14: Rav Zevid teaches the dispute on the case of a woman who appointed an agent and retracted. 14-17: Rabbi Yochanan, she can retract; Reish Lakish, she cannot. 17-20: Rabbi Yochanan objects from terumah, Rava answers it was an action. 21-30: Reish Lakish objects from vessels; same answer. 30-32: Rabbi Yochanan objects from the cancelled get; Reish Lakish refuted. 32-34: halakha like Rabbi Yochanan even in the first case. 34-37: conflict with the halakha like Rav Nachman, resolved: agency cancelled, not the get. 37-39: Rav and Shmuel on 'betrothed to the second'. 39-41: Rav Chisda's difficulty, Rav Yosef: Rav Yehuda teaches it on the last clause. 41-45: 'from now and after thirty days', Rav doubtful, Shmuel sure it is a condition. 45-50: parallel tannaitic dispute on a get, and why both statements are needed. 50-52: Abaye's case by Rav's reasoning, unfinished; 53 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].argumentFlow[0].label",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].argumentFlow[7].speaker",
+    "sugyot[1].argumentFlow[9].speaker",
+    "sugyot[1].argumentFlow[9].text",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].visualizableElements[1].item",
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Zevid",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "רבי יוחנן אמר חוזרת"
+   },
+   "problem": "Rav Zevid and Rabbi Yochanan are exchanged through the whole topic. In the Hebrew Rav Zevid only teaches the discussion about another case (line 9); Rabbi Yochanan is the one who disputes with Reish Lakish, says she can retract, raises the terumah and bill of divorce objections (lines 17, 30) and answers the vessels objection. The topic also contradicts its own source notes, the summary and topic 3.",
+   "fix": "Exchange the names back: Rav Zevid teaches the dispute of Rabbi Yochanan and Reish Lakish; Rabbi Yochanan holds she can retract, objects from terumah and from the bill of divorce, and answers about thought; the rule about the woman and her agent is what Rav Zevid quotes."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "ור\"ל אמר אינה חוזרת"
+   },
+   "problem": "\"She cannot retract, a statement does not come and cancel a statement\" is the view of Reish Lakish, the opponent of Rabbi Yochanan.",
+   "fix": "Reish Lakish"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that this applies whether she did so in the agent's presence or not in his presence.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "בין בפני שליח בין שלא בפניו"
+   },
+   "problem": "The Gemara only asks \"she did not betroth herself and retracted, what is the law?\" (lines 13-14). The words about the presence of the agent are Rashi's.",
+   "fix": "Rashi explains that this applies whether she did so in the agent's presence or not in his presence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[8].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three are similar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "כי יותן דומיא דיתן"
+   },
+   "problem": "Rav Pappa compares two readings, the written \"if he puts\" and the read \"if it is put\". There is no third.",
+   "fix": "The two are similar"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "as Rav Nachman forbids",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "רב נחמן אמר חוזר ומגרש בו"
+   },
+   "problem": "Rav Nachman permits divorcing with the same bill of divorce; Rav Sheshet is the one who says he may not. It also contradicts step 5 and the bottom line.",
+   "fix": "as Rav Nachman permits"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 Bottom line",
+   "quote": "The halacha follows this conclusion: For Rav it is a doubt",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "לרב מספקא ליה אי תנאה הואי אי חזרה הואי לשמואל פשיטא"
+   },
+   "problem": "The lines explain two sides of an undecided dispute and state no halakha. The topic's own resolution says the dispute is not decided here.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice added)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     51
+    ],
+    "quote": "ולטעמיה דרב בא אחד"
+   },
+   "problem": "Nothing on the page mentions the Rambam or a ruling, and Abaye's case is unfinished on this amud, so there is no view to rule by.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "and said: This is your bill of divorce after death, and he has not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "דמחשבה בעלמא הוא דאפילו נפלו"
+   },
+   "problem": "The English belongs to Rashi line 52. This line says that it is only a thought, that even if they fell.",
+   "fix": "it is only a thought, in that even if they fell"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "it is only a thought, in that even if they fell",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52
+    ],
+    "quote": "ואמר זה גיטך לאחר מיתה ולא"
+   },
+   "problem": "The English belongs to Rashi line 8. This line says \"and said: This is your bill of divorce after death, and he has not\".",
+   "fix": "and said: This is your bill of divorce after death, and he has not"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "fit to become pure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "ממילא וניחא ליה הוי הכשר"
+   },
+   "problem": "Hekhsher here is making produce able to contract impurity (Leviticus 11:38). The English says the reverse, and contradicts step 5 of topic 1.",
+   "fix": "it makes [the produce] fit to become impure"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "Later on, Rav Chisda raises a difficulty about this: \"The Master, about",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "שנתתי לך בטל הוא: לעולם. אין"
+   },
+   "problem": "The English belongs to Rashi line 24. This line ends the quotation \"that I gave you is void\" and opens the comment on \"forever\".",
+   "fix": "that I gave you is void\": \"Forever\" - They [the second's betrothal] are not"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "that I gave you is void\": \"Forever\" - They [the second's betrothal] are not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "לקמן פריך עלה רב חסדא: מר"
+   },
+   "problem": "The English belongs to Rashi line 20. This line says that Rav Chisda raises a difficulty about it later, and opens the comment on \"the Master\".",
+   "fix": "Later on, Rav Chisda raises a difficulty about this: \"The Master, about"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 858,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 21
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page",
+  "The Mishnah passages quoted here, beyond what this page and its Rashi show"
+ ]
+}

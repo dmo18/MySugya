@@ -1,0 +1,300 @@
+{
+ "reviewId": "mc1-25a-c3",
+ "daf": "25a",
+ "pageReading": "Lines 1-2: end of the ruling begun on 24b (Rav Chiya bar Ashi in the name of Rav): an extra finger cut off by the master frees the slave; Rav Huna: when it is counted on the back of the hand.\nLines 2-11: the elders of Nezonya stay away from Rav Chisda's lecture; Rav Hamnuna is sent to have them withdraw; they ask him whether castration of the testicles is like an exposed blemish; he has no answer; Karnuna.\nLines 11-20: Rav Chisda cites the mishna of twenty-four tips of limbs (Rabbi Yehuda adds a man's nipples) and the baraita on it: a slave goes free for all; Rabbi adds castration, ben Azzai the tongue. Castration must be of the testicles.\nLines 20-27: does Rabbi exclude the tongue? Contradiction from sprinkling on the mouth; lips suggested, rejected by a baraita 'on his tongue' and by the baraita on most of the tongue. So Rabbi includes both, ben Azzai only the tongue; 'also' refers to the first opinion; order explained by 'a mishna does not move from its place'.\nLines 27-36: Ulla: all agree the tongue is exposed for impurity and hidden for immersion; dispute only about sprinkling, by two ways of reading Numbers 19:19; each side is asked why not the other comparison and answered.\nLines 36-40: challenge from the maidservant's bone (Ravin, Rav Adda, Rabbi Yitzchak); answer: entry of water is not required, but a place fit for it is, like Rabbi Zeira on mixing.\nLine 41: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[5].label",
+    "sugyot[1].argumentFlow[6].text",
+    "sugyot[1].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P8",
+   "quote": "Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "ליה לרב המנונא זיל צנעינהו"
+   },
+   "problem": "The sage sent to the elders, who had no answer and returned to Rav Chisda, is Rav Hamnuna, not Rabbi Yehuda. The same topic has him answer that his name is Hamnuna, so the screen also contradicts itself.",
+   "fix": "Rav Hamnuna in all these places"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].argumentFlow[9].speaker",
+    "sugyot[1].argumentFlow[11].speaker",
+    "sugyot[1].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P8",
+   "quote": "Rav Hamnuna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "רבי יהודה אומר אף שבאיש ותני עלה בכולם עבד יוצא בהם לחירות רבי אומר"
+   },
+   "problem": "The tanna in the mishna who adds the nipples of a man is Rabbi Yehuda, and the one who adds castration in the baraita is Rabbi [Yehuda HaNasi]. Rav Hamnuna is the later sage who was asked the question; 'Rav Hamnuna HaNasi' does not exist on the page.",
+   "fix": "Step 12 speaker: 'Rabbi Yehuda, in the mishna'. Everywhere else: 'Rabbi Yehuda HaNasi'"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rashi explains the three sides of the question",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     6
+    ],
+    "quote": "תלויין בכיס וניכרים מבחוץ או לא הואיל וטמונין בתוך הכיס"
+   },
+   "problem": "The question has two sides, like an exposed blemish or not, and Rashi explains exactly two. The field itself then lists only two.",
+   "fix": "Rashi explains the two sides of the question."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states: it was in the row of the other fingers",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "שהיתה בשורת שאר אצבעות"
+   },
+   "problem": "The explanation about the row of the other fingers is Rashi's. The Gemara only has Rav Huna's words 'counted on the back of the hand'.",
+   "fix": "Rashi explains: it was in the row of the other fingers."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "עולא הכל מודים בלשון לענין טומאה"
+   },
+   "problem": "Nothing on the page speaks of accepted practice in later generations. The lines only give Ulla's statement and its derivations.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "upon the pure person",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "והזה הטהור על הטמא ביום השלישי"
+   },
+   "problem": "The verse says that the pure person sprinkles upon the impure person. The field says 'upon the pure person', which reverses it.",
+   "fix": "\"upon the impure person\""
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3; S2 beyond the page",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "נהי דביאת מים לא בעינן מקום הראוי לבוא בו מים בעינן"
+   },
+   "problem": "The Gemara gives this as an answer to a difficulty. No line says that the halacha follows it.",
+   "fix": "The Gemara says that in immersion, water does not have to come into the mouth, but the place has to be fit for water to come in."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[1].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 speaker not named as the Hebrew names them; P8, P10",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "והאמר רבין אמר רב אדא אמר רבי יצחק מעשה בשפחה"
+   },
+   "problem": "The incident is a report with named speakers: Ravin, in the name of Rav Adda, in the name of Rabbi Yitzchak. The step credits the Gemara and its text does not name them either, while the topic's own display.whats says that Ravin reported it.",
+   "fix": "Ravin, in the name of Rav Adda, in the name of Rabbi Yitzchak",
+   "doubt": true
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "Rabbi [Yehuda HaNasi] had been set next to the first tanna",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "בשאת וכתיב בה (שם) לכל מראה"
+   },
+   "problem": "This English belongs to Rashi line 57. Line 13 continues the verses about the patch of live flesh and says nothing about the order of the tannaim.",
+   "fix": "in the swelling\", and it is written about it (there), \"for all that"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "in the swelling\", and it is written about it (there)",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57
+    ],
+    "quote": "והיתה שגורה בפי התלמידים כך לא זזה של רבי ממקומו"
+   },
+   "problem": "This English belongs to Rashi line 13. Line 57 explains why ben Azzai's words were placed after Rabbi [Yehuda HaNasi]'s.",
+   "fix": "Rabbi [Yehuda HaNasi] had been set next to the first tanna, and were fluent that way in the mouths of the students, those of Rabbi [Yehuda HaNasi] did not move from their place, and he arranged those of ben Azzai after them, because a text that is fluent in the mouth is hard"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "The master said, etc.\" - Rav Chisda",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "אומר אף הסירוס. מוסיף על אלו"
+   },
+   "problem": "This English belongs to Rashi line 29. Line 23 quotes 'says: also castration' and explains that he adds to these.",
+   "fix": "says: also castration\" - he adds to these"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "says: also castration\" - he adds to these",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "הוא: אמר מר כו'. רב חסדא"
+   },
+   "problem": "This English belongs to Rashi line 23. Line 29 ends the comment on the tongue and opens the comment 'The master said', whose speaker is Rav Chisda.",
+   "fix": "blemish. \"The master said, etc.\" - Rav Chisda"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 opposite of the Hebrew",
+   "quote": "it made him pure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61
+    ],
+    "quote": "נגע שרץ בלשונו טמאהו"
+   },
+   "problem": "The Hebrew says that the sheretz made him impure. The English says the opposite.",
+   "fix": "it made him impure"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-025a-l11].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 imprecise added gloss",
+   "quote": "the priest must be able to see the entirety of the untainted area at once",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-025a-l11",
+    "quote": "כּוּלָּם אֵין מְטַמְּאִין מִשּׁוּם מִחְיָה"
+   },
+   "problem": "Rashi (lines 14 to 17) says that the priest must see the whole affliction at once, its head and its feet (ראש הנגע ורגליו כאחת). The added gloss speaks of the untainted area instead.",
+   "fix": "the priest must be able to see the entirety of the affliction at once",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 711,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 21
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page.",
+  "Content of 25b and of works Rashi cites (Moed Katan, Chullin, Bechorot, Niddah, Menachot), which are not in the packet.",
+  "writeupFieldsChecked is a program count of every value in the write-up, ids and line numbers included."
+ ]
+}

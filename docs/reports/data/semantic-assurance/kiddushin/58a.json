@@ -1,0 +1,103 @@
+{
+ "schemaVersion": "1.1",
+ "standardVersion": "1.2",
+ "module": "kiddushin",
+ "daf": "58a",
+ "candidateFingerprint": "d88f050dbef884aa67f023adb34ac65f0771848904044275cf41e273d57cd0a3",
+ "layerFingerprints": {
+  "writeup": "a5b6dc97bf3ff845e5a0802bd2a93b4f4cf3c98636e86b8b8c6c0d9a0d5d2873",
+  "rashiEn": "ce7b0a23dff54ddb3e61a173d713fb515079e9c806be3b050ce9d4b151caa35a",
+  "rashiLink": "499ba6b9e6764348ae73c3afecc36b5b57d34312787dfb628acc5e7502b0669f",
+  "segmentEn": "2d85c302cb8aca5eb5cf8887d0bba443be89dbc97541d6b51f6ae77a9b519235",
+  "layout": "6ffc68f9ca1961012276d2bab382a88bc20c90e69eae15f67849928524d32df1",
+  "rashiHe": "d96932da3ed503e5822c7827d6bd89de4802367a00f3897e512f700d325b0acf"
+ },
+ "reviews": [
+  {
+   "reviewId": "mc1-58a-d1",
+   "contextId": "abcaa5f7550199585",
+   "role": "confirmation",
+   "candidateFingerprint": "d88f050dbef884aa67f023adb34ac65f0771848904044275cf41e273d57cd0a3",
+   "reviewerModel": "opus",
+   "agentId": "abcaa5f7550199585",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "8aa5938cad6e731a7ecad4c18dc7b2da6b2d50dd68a3acded1bfd25ac49d934e",
+    "handback": "8feb041bc1687d3516c3d50c7129ddf13554cbbc2570edc44e6129e1bd839e80",
+    "key": "31a493d338ec3fa556b7a22c91946261c215096ce17350991d70c85adf98757b"
+   }
+  },
+  {
+   "reviewId": "mc1-58a-d2",
+   "contextId": "a0a7fd248d5ccd43c",
+   "role": "confirmation",
+   "candidateFingerprint": "d88f050dbef884aa67f023adb34ac65f0771848904044275cf41e273d57cd0a3",
+   "reviewerModel": "sonnet",
+   "agentId": "a0a7fd248d5ccd43c",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "6bf943919e625ce1969e7630b4aff984e12e589ae8d18675d79f42bc03d0aa70",
+    "handback": "96abe85187f44018496d33da19b88a0ceaa9a0d74d2d7d09c013071466351be1",
+    "key": "87f9013d406bd9460cb7e513d1526efa3ac69e8d807f67c1b3c8022b0cbaf3c1"
+   }
+  },
+  {
+   "reviewId": "mc1-58a-l1",
+   "contextId": "aecdbce698b08aadc",
+   "role": "ledger",
+   "candidateFingerprint": "d88f050dbef884aa67f023adb34ac65f0771848904044275cf41e273d57cd0a3",
+   "reviewerModel": "opus",
+   "agentId": "aecdbce698b08aadc",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "f079d2308dbb173d679399affbade1a2139c8fcb805fbb6fdbbebd31c4bc52ef",
+    "handback": "5df1f90ce9c7c1dfb69994cfdc328ce686bff6b63676ec33d838a3381ac5e8b4"
+   },
+   "ledgerEntries": 371,
+   "ledgerClaims": 587,
+   "ledgerCheck": "PASS"
+  }
+ ],
+ "adjudicationSha256": "cb420c16be1b732c22b2bd41995f53f732f191c84936a481a7ac736949ca436f",
+ "independentRulingsSha256": "befba6c0e892f123dd62000bad1341b15366c66cc5c1756dcf6f3ca8cb2fa1b9",
+ "openFindings": {
+  "S1": 0,
+  "S2": 0,
+  "S3": 2
+ },
+ "ownerLayerFlags": [
+  "mc1-58a-d1 F14: segments[kiddushin-058a-l05].en: The gloss says 'it' is a tereifa. Rashi on these lines (10-13) reads 'it' as meat that became forbidden by leaving its boundary, which he says is like a tereifa. The write-up follows Rashi, so the two differ, though the verse itself names torn flesh.",
+  "mc1-58a-d2 F11: segments[kiddushin-058a-l05].en: No baraita formula introduces this passage on this amud or in the 57b lines shown, where it follows 'Abaye said'; the write-up credits Abaye."
+ ],
+ "limitations": [
+  "New page: written from the Hebrew, then read in full a second time by another reader before the first measured version.",
+  "The Hebrew letters were compared with one scan of the Vilna page by program and by eye at the flagged spots, not letter by letter by a person.",
+  "Planted errors are mechanical, so recall on real errors is lower than recall on planted ones.",
+  "S3 (minor) findings left on the page are logged; they do not fail a page under the standard."
+ ],
+ "notes": []
+}

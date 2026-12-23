@@ -1,0 +1,250 @@
+{
+ "reviewId": "mc1-63a-d1",
+ "daf": "63a",
+ "pageReading": "Lines 1-4: Rabbi's baraita (continuing Abaye's list from 62b): the verse speaks of one who buys a slave to free him; Rav Nachman bar Yitzchak: he wrote \"when I buy you, you are yours from now\". Lines 5-13: Rabbi Meir, from a baraita on betrothal for after a later event: first view not betrothed, Rabbi Meir betrothed, Rabbi Yochanan HaSandlar not, Rabbi Yehuda HaNasi betrothed, and \"not betrothed\" was said because of enmity. Lines 13-14: count Rabbi Yehuda HaNasi? He is Rabbi. Lines 14-20: count Rabbi Akiva (konam, she may do extra)? Rav Huna son of Rav Yehoshua: she consecrated her hands, which exist. Lines 20-24 Mishnah: on condition that I speak for you to the authorities and work for you like a laborer. Lines 24-32: Reish Lakish requires that he gave a perutah; challenged from two baraitot (payment for past or future ride; company, dancing, appraised); refutation. Lines 33-34: his answer: the baraita's tanna holds wages are owed only at the end, ours from beginning to end. Lines 34-37: what pushed him? Rava: the wording \"on condition\" rather than \"in payment\". Lines 37-39 Mishnah: on condition that Father wants; father died, betrothed; son died, the father is told to say he does not want. Lines 39-41: what does it mean? Until he says yes? The middle clause contradicts that. \"Rather\" and the catchword; left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     20
+    ],
+    "quote": "וידים איתנהו בעולם"
+   },
+   "problem": "Nothing on the page or in its Rashi mentions the Rambam or a later ruling. The topic ends with Rav Huna's explanation that hands are in the world.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Nachman bar Yitzchak",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     13
+    ],
+    "quote": "רבי יהודה הנשיא אומר מקודשת ומה טעם אמרו אינה מקודשת משום איבה"
+   },
+   "problem": "The opinion \"she is betrothed ... because of enmity\" is stated by Rabbi Yehuda HaNasi in the baraita, not by Rav Nachman bar Yitzchak, who only explains the slave case on line 3.",
+   "fix": "Rabbi Yehuda HaNasi"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[8].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "the vow does not take effect because she is exempt to him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "שאין נדרה חל שהרי משועבדת לו"
+   },
+   "problem": "Rashi says the vow fails because she is obligated (משועבדת) to him. \"Exempt\" is the opposite and destroys the reason.",
+   "fix": "the vow does not take effect because she is obligated to him"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7, English says the opposite of the Hebrew",
+   "quote": "for her vow does not take effect, since she is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7,
+     7
+    ],
+    "quote": "שהרי משועבדת"
+   },
+   "problem": "משועבדת means obligated or bound, not exempt.",
+   "fix": "to annul [it], for her vow does not take effect, since she is obligated"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title",
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].argumentFlow[5].speaker",
+    "sugyot[2].argumentFlow[5].text",
+    "sugyot[2].argumentFlow[6].text",
+    "sugyot[2].argumentFlow[7].speaker",
+    "sugyot[2].misconceptions[1].misconception",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, two sages exchanged through the topic",
+   "quote": "Rava says the Mishnah's law applies when the man gave her something worth a perutah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "אמר ריש לקיש והוא שנתן לה שוה פרוטה"
+   },
+   "problem": "Reish Lakish and Rava are exchanged throughout the topic. Reish Lakish states the perutah requirement, is refuted (תיובתא דריש לקיש, line 32), gets the answer (אמר לך ריש לקיש, line 33) and is asked about (דוחקיה דריש לקיש, line 34). Rava (אמר רבא, line 35) explains from the words \"on condition\". It also contradicts the summary.",
+   "fix": "Exchange the two names back in every listed field: Reish Lakish holds the view and is refuted and answered; Rava explains it."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: Rava explains that Reish Lakish separates two wordings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     37
+    ],
+    "quote": "אמר רבא מתניתין קשיתיה מאי איריא דתני על מנת"
+   },
+   "problem": "The lines state no halachic ruling. Rava only explains why Reish Lakish read the Mishnah as he did, and that view had a baraita against it.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Rashi given as Gemara)",
+   "quote": "The Gemara states that he said, \"Be betrothed to me with this perutah on condition\" and so on.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19,
+     21
+    ],
+    "quote": "ואמר לה התקדשי לי בפרוטה זו על מנת"
+   },
+   "problem": "These words are Rashi's explanation. The Gemara says only \"and that is when he gave her something worth a perutah\".",
+   "fix": "Rashi explains that he said, \"Be betrothed to me with this perutah on condition\" and so on."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Mishnah adds three cases.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "מת האב הרי זו מקודשת מת הבן מלמדין האב לומר שאינו רוצה"
+   },
+   "problem": "After the basic rule the Mishnah adds two cases, the father's death and the son's death, and the text itself lists only two.",
+   "fix": "The Mishnah adds two cases."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en",
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7, English of two lines exchanged",
+   "quote": "how Reish Lakish hears this from our Mishnah:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21,
+     21
+    ],
+    "quote": "והא אתא לאשמועינן תנא דידן"
+   },
+   "problem": "The English of Rashi 21 and 25 is exchanged. Line 21 says \"etc. And this is what our tanna comes to teach us\"; line 25 (היכי שמע לה ר\"ל ממתני') says \"how Reish Lakish hears this from our Mishnah\".",
+   "fix": "rashi 21: \"etc. And this is what our tanna comes to teach us:\"; rashi 25: \"how Reish Lakish hears this from our Mishnah:\""
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en",
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7, English of two lines exchanged",
+   "quote": "so that she will not be bound to the yavam [her late husband's brother]: Gemara.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23,
+     23
+    ],
+    "quote": "מקדשה דישנה לשכירות מתחילה"
+   },
+   "problem": "The English of Rashi 23 and 34 is exchanged. Line 23 speaks of wages owed from the beginning; line 34 (ולא תזקק ליבם: גמ') speaks of not being bound to the yavam.",
+   "fix": "rashi 23: \"betrothed, because wages are owed from beginning\"; rashi 34: \"so that she will not be bound to the yavam [her late husband's brother]: Gemara.\""
+  },
+  {
+   "id": "F11",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-063a-l20].en"
+   ],
+   "severity": "S3",
+   "rule": "P10, shown English differs from the Hebrew",
+   "quote": "to the authorities or acted for her as a laborer, she is betrothed",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-063a-l20",
+    "quote": "וְעָשָׂה עִמָּהּ כְּפוֹעֵל"
+   },
+   "problem": "The Hebrew has \"and acted\" (ועשה). The shown English has \"or acted\" in bold, while the write-up has \"and worked\". The English may be reading two separate conditions, which is a possible sense, so this is minor.",
+   "fix": "to the authorities and acted for her as a laborer",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 609,
+  "rashiLinesChecked": 35,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "Cross-references outside the packet (Nedarim 85a, Ketubot 64b) were not looked up"
+ ]
+}

@@ -1,0 +1,207 @@
+{
+ "reviewId": "mc1-61b-d2",
+ "daf": "61b",
+ "pageReading": "Lines 1-2: end of Rabbi Meir's argument from 61a: why 'in the land of Canaan'? It comes for a doubled condition. Lines 2-5: Rabbi Chanina ben Gamliel: without it, 'they shall receive a possession among you' would mean Gilead only and nothing in Canaan; for Rabbi Meir 'among you' means wherever you have. Lines 6-13: baraita, Rabbi Chanina ben Gamliel's parable of a man dividing property; the doubling gave the third son his share in the rest. Lines 13-21: objection that the Mishnah implies the doubling helps for Gilead too, the parable only for the rest; answer: one before and one after Rabbi Meir said 'they shall receive a possession' to him. Lines 21-25: Genesis 4:7 fits Rabbi Meir; for Rabbi Chanina it teaches there is judgment. Lines 25-33: Genesis 24:41 (relatives unwilling) and 24:8 (woman unwilling). Lines 33-38: Leviticus 26, neither blessing nor curse excluded. Lines 38-42: Isaiah 1:19-20, neither good nor bad excluded. Line 42-43: a new question 'what is' opens, then catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].misconceptions[1].correction",
+    "sugyot[1].quizSeeds[1].answer",
+    "sugyot[1].visualizableElements[2].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker: Rabbi Meir and Rabbi Chanina ben Gamliel exchanged",
+   "quote": "Rabbi Meir ben Gamliel",
+   "problem": "The parable is Rabbi Chanina ben Gamliel's (there is no Rabbi Meir ben Gamliel), and the one who said 'they shall receive a possession' to him is Rabbi Meir (מקמי דנימא ליה רבי מאיר, lines 19-20), not Rabbi Chanina. The topic swaps the two throughout.",
+   "fix": "Parable by Rabbi Chanina ben Gamliel; one statement was before Rabbi Meir told him 'they shall receive a possession' and the other after.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "דנימא ליה רבי מאיר"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 sentence beyond the page (later rule added)",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "problem": "Nothing on the page or in its Rashi states any rule about doubts being treated stringently.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     18
+    ],
+    "quote": "לו לירש עם אחיו בשאר נכסים כפילו"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 sentence beyond the page (later rule added)",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "problem": "Nothing on the page or in its Rashi states any rule about doubts being treated stringently.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "לא אגרא ולא דינא"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].display.hint",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three verses",
+   "problem": "The topic has two views (Rabbi Meir, Rabbi Chanina ben Gamliel), two verses (אז תנקה מאלתי, אם לא תאבה האשה) and two cases of refusal, not three.",
+   "fix": "two views, two verses, two refusals, two cases, two answers",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     30
+    ],
+    "quote": "אם לא תאבה האשה למה לי"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line filled in on an analytical discussion",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The lines state no halachic ruling; this is an analysis of why verses are written according to one view.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "לא טובה ולא רעה קמ\"ל"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].visualizableElements[1].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "the Mishnah moves the marker to \"curse\"",
+   "problem": "It is the second half of the verse (as the Gemara explains), not the Mishnah, that teaches there is a curse.",
+   "fix": "the verse moves the marker to \"curse\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38
+    ],
+    "quote": "קללה קא משמע לן"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en",
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English exchanged between two lines",
+   "quote": "Rabbi Chanina said to him: It helps for taking a portion",
+   "problem": "The English of Rashi 27 and Rashi 62 is exchanged: each gives the translation of the other line's Hebrew (אמר ליה ר' חנינא ליטול חלק בארץ כנען).",
+   "fix": "Swap the English of rashi[27] and rashi[62].",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "השבטים יטלו ארץ כנען ושני שבטים"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en",
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English exchanged between two lines",
+   "quote": "Gilead, which they chose. This is how we read the text",
+   "problem": "The English of Rashi 41 and Rashi 48 is exchanged: each gives the translation of the other line's Hebrew (גלעד שבחרו בה: ה\"ג אלמא כפילה).",
+   "fix": "Swap the English of rashi[41] and rashi[48].",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "שאם לא כפל הייתי אומר לא יטלו"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en",
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English exchanged between two lines",
+   "quote": "Canaan, which is not dear to them, they would not take.",
+   "problem": "The English of Rashi 43 and Rashi 46 is exchanged: each gives the translation of the other line's Hebrew (כנען שאיננה חביבה להם לא יטלו).",
+   "fix": "Swap the English of rashi[43] and rashi[46].",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43
+    ],
+    "quote": "שמגיעם בה: התם"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 200,
+  "rashiLinesChecked": 71,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Scripture wording and verse numbers were checked from memory of the Tanakh, not against a text in the folder."
+ ]
+}

@@ -1,0 +1,266 @@
+{
+ "reviewId": "mc1-62b-c2",
+ "daf": "62b",
+ "pageReading": "L1-2: (continuing R. Yochanan from 62a) a convert needs three, since 'mishpat' is written of him, and who says three will attend to him. L2-6: R. Abba bar Memel objects from one giving a peruta to his maidservant 'after I free you'; answer: there she was first an animal, now another mind. L7-10: then R. Oshaya's ruling on a wife 'after I divorce you', would R. Yochanan say it takes effect? Divorce is in his power, betrothing is not. L11-16: resolve from here Rav Oshaya's question of two perutot; rejected: perhaps as it takes hold now it takes hold later. L16-28: baraita supporting R. Yochanan: no teruma from detached for attached; 'when detached' works; R. Eliezer b. Yaakov: even 'when a third grown and detached'. L28-32: Rabba: only shachat, not agam; Rav Yosef: even agam; agam means sprouting, from Isa 58:5 (R. Elazar). L33-38: baraita on 'if your wife bears a girl', R. Chanina's limit to a pregnant wife; per Rabba noticeable, per Rav Yosef even not. L38-46: second version: shachat of rain-fed vs irrigated field; the baraita then is when noticeable, according to all. L46-49: Abaye: R. Eliezer b. Yaakov, Rabbi and R. Meir hold one can transfer what has not yet come into the world; Rabbi's baraita begins; L50 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Oshaya bar Memel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "ר' אבא בר ממל"
+   },
+   "problem": "The objector is Rabbi Abba bar Memel, not Rav Oshaya bar Memel.",
+   "fix": "Rabbi Abba bar Memel"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Abba",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "דבעי רב אושעיא"
+   },
+   "problem": "The question about the two perutot was asked by Rav Oshaya, not Rabbi Abba. Step 7 also presents Rav Oshaya as only Rashi's name for him, although the Gemara itself names him.",
+   "fix": "Rav Oshaya (drop the Rashi parenthesis)"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "בידו לגרשה בידו לקדשה"
+   },
+   "problem": "No line of the amud states a halachic ruling here; the lines give only an analytical rhetorical answer.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "יתר על כן"
+   },
+   "problem": "Nothing in the topic's lines says this became accepted practice in later generations.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement (accepts / rejects)",
+   "quote": "Yet it rejects words about the same produce when they are set for the time it is picked.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "ונתלשו דבריו קיימין"
+   },
+   "problem": "The baraita accepts words set for the time of picking: his words stand.",
+   "fix": "Yet it accepts words about the same produce when they are set for the time it is picked."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara then turns to a Mishnah.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "כמאן אזלא הא דתניא"
+   },
+   "problem": "The Gemara cites this statement as a baraita (דתניא), not a Mishnah; step 4 of the same topic calls it a baraita.",
+   "fix": "The Gemara then turns to a baraita."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabba and Rav Yosef, in a second version",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "וא\"ר חנינא לא שנו"
+   },
+   "problem": "This step is Rabbi Chanina's qualification, not a statement of Rabba and Rav Yosef.",
+   "fix": "Rabbi Chanina"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate its line",
+   "quote": "\"In his power to betroth her\" - This is said in wonder: and is it in his power to betroth her",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "נמי דהוו קידושין"
+   },
+   "problem": "The English on this line is that of Rashi line 10 and says nothing this Hebrew line says.",
+   "fix": "too is it a betrothal\" - Since it is in his power to free her and to betroth her: This is the correct reading: \"At first an animal,"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate its line",
+   "quote": "Since it is in his power to free her and to betroth her",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "בתמיה וכי בידו לקדשה"
+   },
+   "problem": "The English on this line is that of Rashi line 4 and says nothing this Hebrew line says.",
+   "fix": "\"In his power to betroth her\" - This is said in wonder: and is it in his power to betroth her"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate its line",
+   "quote": "for he holds that a person can consecrate and transfer something that has not yet come into the world:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "תפשוט דבעי ר' אושעיא"
+   },
+   "problem": "The English on this line is that of Rashi line 29 and says nothing this Hebrew line says.",
+   "fix": "resolve also what Rabbi Oshaya asked, that it is not"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate its line",
+   "quote": "resolve also what Rabbi Oshaya asked, that it is not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "דקסבר אדם מקדיש ומקנה"
+   },
+   "problem": "The English on this line is that of Rashi line 15 and says nothing this Hebrew line says.",
+   "fix": "for he holds that a person can consecrate and transfer something that has not yet come into the world:"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate its line",
+   "quote": "\"That has not come into the world\" - A complete coming, as here, where it has not reached a third:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "וראוי לקצור ולהאכיל לבהמה"
+   },
+   "problem": "The English on this line is that of Rashi line 67 and says nothing this Hebrew line says.",
+   "fix": "and it is fit to cut and to feed to an animal, for it is something"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[67].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate its line",
+   "quote": "and it is fit to cut and to feed to an animal, for it is something",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     67
+    ],
+    "quote": "ביאה גמורה כי הכא"
+   },
+   "problem": "The English on this line is that of Rashi line 38 and says nothing this Hebrew line says.",
+   "fix": "\"That has not come into the world\" - A complete coming, as here, where it has not reached a third:"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "The Yevamot, Rosh Hashanah and Eruvin references in Rashi were not looked up outside the packet."
+ ]
+}

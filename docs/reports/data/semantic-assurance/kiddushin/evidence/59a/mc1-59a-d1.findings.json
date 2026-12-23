@@ -1,0 +1,310 @@
+{
+ "reviewId": "mc1-59a-d1",
+ "daf": "59a",
+ "pageReading": "1-10 (question carried from 58b): why 'his agent' there and 'his fellow' here; each wording is a novelty: here a fellow too is a deceiver, there an agent too does not effect betrothal in another place. 10-15 Ravin the Pious betroths to himself the woman meant for his son; objection from the baraita; they would not give her; he should have given notice; he feared another would come first. 15-22 same structure for Rav, who buys for himself land for which Rabba bar bar Chana gave money (valley of strongmen). 22-36 Rav Giddel pursues land, Rabbi Abba buys it; complaint to Rabbi Zeira and Rav Yitzchak Nappacha; pauper and loaf, 'called wicked'; Rabbi Abba did not know, will not sell his first land, offers a gift; Rav Giddel declines (Prov. 15:27), Rabbi Abba declines because Rav Giddel had pursued it; land of the Sages. 36-43 no other man came within thirty days: Rav and Shmuel, betrothed though the money was used up; unlike a deposit (owner's possession) and a loan (given to spend). 43-45 she retracted: Rabbi Yochanan she can, Reish Lakish she cannot. 45-47 Rabbi Yochanan objects from terumah; money is like an action. 48-51 he objects from the bill of divorce; until it reaches her hand it is statement against statement. 51-52 Reish Lakish objects from vessels: down by thought, up only by action. 53 catchword. The dispute is open at the end.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].argumentFlow[0].label",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].argumentFlow[6].speaker",
+    "sugyot[2].argumentFlow[6].text",
+    "sugyot[2].argumentFlow[8].speaker",
+    "sugyot[2].argumentFlow[9].text",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].misconceptions[1].misconception",
+    "sugyot[2].misconceptions[1].correction",
+    "sugyot[2].visualizableElements[0].item",
+    "sugyot[2].visualizableElements[1].item",
+    "sugyot[2].visualizableElements[2].item",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[1].question",
+    "sugyot[2].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / names exchanged (P8)",
+   "quote": "Rabbi Abba was trying to acquire a certain piece of land. Rav Giddel went and bought it.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "רב גידל הוה מהפיך בההיא ארעא אזל רבי אבא זבנה"
+   },
+   "problem": "The two sages are exchanged through the whole topic. Rav Giddel was pursuing the land and Rabbi Abba bought it; Rav Giddel complained; Rabbi Abba was questioned, answered 'he is called wicked', had not known, would not sell and offered a gift; Rav Giddel declined because of the verse and Rabbi Abba because Rav Giddel had been pursuing it. The topic also contradicts the page summary, the glossary (charara), its own source notes and the shown English.",
+   "fix": "Exchange \"Rabbi Abba\" and \"Rav Giddel\" in every listed field: \"Rav Giddel was trying to acquire a certain piece of land. Rabbi Abba went and bought it.\""
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     15
+    ],
+    "quote": "לא יהבוה ניהליה איבעי ליה לאודועי סבר אדהכי והכי"
+   },
+   "problem": "The topic is two stories with explanations of conduct. No line states a halachic ruling, and the text only repeats the takeaway as if it were halacha.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that they did not want to give her for his son.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "לא רצו ליתנה לצורך בנו"
+   },
+   "problem": "The Gemara says only \"they did not give her to him\". That they did not want to give her for his son is Rashi's explanation.",
+   "fix": "Rashi explains that they did not want to give her for his son."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three comparisons fail for different reasons.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "הני זוזי לא למלוה דמו ולא לפקדון דמו"
+   },
+   "problem": "The Gemara makes two comparisons, to a loan and to a deposit; the same field then lists only two.",
+   "fix": "The two comparisons fail for different reasons."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "and so able to become pure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62,
+     64
+    ],
+    "quote": "הביאתו מחשבה זו לידי גמר מלאכה מכאן ולהבא"
+   },
+   "problem": "Rashi says unfinished vessels are pure (not susceptible), and the thought finishes them, bringing them down to impurity. The vessel becomes able to become impure, as step 8 says.",
+   "fix": "and so able to become impure"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47
+    ],
+    "quote": "שאני נתינת מעות ליד אשה דכי מעשה דמו"
+   },
+   "problem": "Nothing on the page speaks of later practice, and the dispute is left undecided on this amud.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Reish Lakish",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "לא בא אחר וקידשה וחזרה בה מהו ר' יוחנן"
+   },
+   "problem": "The question is asked by the anonymous Gemara; Rabbi Yochanan and Reish Lakish then answer it.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "that we should say: one who betroths with a loan, she is not betrothed.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "וקדש לי אשה פלונית במקום פלוני והלך וקדשה במקום אחר אינה"
+   },
+   "problem": "This English belongs to Rashi line 32. The line is about betrothing a certain woman in a certain place.",
+   "fix": "and betroth for me such-and-such a woman in such-and-such a place, and he went and betrothed her in another place, she is not"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "and betroth for me such-and-such a woman in such-and-such a place",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "דנימא המקדש במלוה אינה מקודשת"
+   },
+   "problem": "This English belongs to Rashi line 2. The line says that one who betroths with a loan, she is not betrothed.",
+   "fix": "that we should say: one who betroths with a loan, she is not betrothed."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "and not to inlay, this thought brought it to the completion of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "או שיתננה לו בעל הבית"
+   },
+   "problem": "This English belongs to Rashi line 63. The line is about the householder giving the loaf, and the heading \"he is called wicked\".",
+   "fix": "or so that the householder should give it to him. \"He is called wicked\" -"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[63].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "or so that the householder should give it to him.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     63
+    ],
+    "quote": "ושלא לשבץ הביאתו מחשבה זו לידי גמר"
+   },
+   "problem": "This English belongs to Rashi line 22. The line is about deciding not to inlay, which completes the vessel.",
+   "fix": "and not to inlay, this thought brought it to the completion of"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "and they are impure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62
+    ],
+    "quote": "וטהורים ואם חישב עליה שלא לשוף"
+   },
+   "problem": "Rashi says the unfinished vessels are pure, because they still lack work.",
+   "fix": "and they are pure; and if he decided about it not to smooth"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "glossary[1].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 emphasis, possibly S2",
+   "quote": "Rashi explains that if the agent betrothed her elsewhere, it is done",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "אימא מראה מקום הוא לו קמ\"ל"
+   },
+   "problem": "Rashi explains here the reading we might have had. The Gemara rejects it (kamashma lan): with an agent too she is not betrothed elsewhere. The entry does not say so and could be read as the rule.",
+   "fix": "Add: \"The Gemara raises this only as what we might have thought about an agent, and rejects it.\"",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-059a-l28].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 name in an added gloss",
+   "quote": "Rabbi Yitzḥak Nappaḥa replied",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-059a-l28",
+    "quote": "וְאֶלָּא מָר מַאי טַעְמָא"
+   },
+   "problem": "The gloss calls him Rabbi Yitzchak Nappacha (twice), while Gemara lines 24-25 and the English of the previous segment call him Rav Yitzchak Nappacha.",
+   "fix": "Rav Yitzḥak Nappaḥa replied"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 775,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Hebrew letters against a printed page",
+  "Sources cited from elsewhere (50a, 47a, Chullin 25a, Terumot 3:4), beyond what this page quotes"
+ ]
+}

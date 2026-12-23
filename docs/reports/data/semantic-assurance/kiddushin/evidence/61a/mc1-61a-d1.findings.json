@@ -1,0 +1,268 @@
+{
+ "reviewId": "mc1-61a-d1",
+ "daf": "61a",
+ "pageReading": "Lines 1-5: quoted Mishnah (begun at the foot of 60b): a field consecrated when the Jubilee applies is redeemed at fifty shekels per chomer of barley; crevices or rocks of ten handbreadths are not measured with it, smaller ones are. 5-7: Gemara: let them be consecrated by themselves; and if you say less than a beit kor is not significant, there is a contradiction. 8-11: baraita: \"field\" includes letech down to rova. 12-15: Mar Ukva bar Chama: crevices full of water, not fit for sowing; supported from the high rocks. 15-16: then even less than ten? Those are called basins and spine of the ground. 16-22: Mishnah on a sale, same measure; Mar Ukva: even without water. 22-24: Rav Pappa: a buyer does not want one field that looks like two or three. 24-27: here (betrothal, Rashi): compared to consecrated property, since he can say I will toil, sow and bring. 27-33: Mishnah: Rabbi Meir requires a condition like that of Gad and Reuven (Rashi: doubled, else the act stands); Rabbi Chanina ben Gamliel: it had to be said, or they would be thought to lose even Canaan. 33-37: Gemara: Rabbi Chanina speaks well to Rabbi Meir; Rabbi Meir could answer that \"they shall take possession among you\" would be enough; \"in the land of Canaan\" - cut off at the catchword \"why\".",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].misconceptions[1].misconception",
+    "sugyot[2].visualizableElements[0].item",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Meir ben Gamliel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     31
+    ],
+    "quote": "ר' מאיר אומר כל תנאי שאינו כתנאי בני גד ובני ראובן אינו תנאי שנאמר ויאמר אליהם אם יעברו בני גד ובני ראובן וכתיב ואם לא יעברו חלוצים רבי חנינא בן גמליאל אומר"
+   },
+   "problem": "The two tannaim of the Mishnah are exchanged throughout the topic. Rabbi Meir says every condition must be like that of Gad and Reuven; Rabbi Chanina ben Gamliel says the matter had to be said there. The topic credits \"Rabbi Chanina\" with the first view and an invented \"Rabbi Meir ben Gamliel\" with the second, and so contradicts the summary, topic 4 and the English shown.",
+   "fix": "Restore \"Rabbi Meir\" where the topic says \"Rabbi Chanina\", and \"Rabbi Chanina ben Gamliel\" where it says \"Rabbi Meir ben Gamliel\"."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "There are three separate questions here.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "נהי דבהדי ארעא לא קדשו נקדשו באפי נפשייהו"
+   },
+   "problem": "There are two questions, measured with the field and consecrated by themselves, and the same field then lists only two (\"One ... The other\").",
+   "fix": "There are two separate questions here."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Mar Ukva bar Chama",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "וכי תימא כמה דלא הוי בית כור לא חשיב ורמינהו"
+   },
+   "problem": "\"And if you say\" and the contradiction are the anonymous Gemara's. Mar Ukva bar Chama speaks only from line 12, with the answer.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of the argument",
+   "quote": "The Gemara accepts that from the baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     11
+    ],
+    "quote": "לא חשיב ורמינהו שדה מה ת\"ל"
+   },
+   "problem": "The Gemara rejects the claim that less than a beit kor is not significant: it cites the baraita as a contradiction to it. \"Accepts\" reverses this.",
+   "fix": "The Gemara rejects that from the baraita, which includes even a rova."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Does the Mishnah \"But if they will not cross\" come only",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "לכתוב ואם לא יעברו ונאחזו בתוככם"
+   },
+   "problem": "\"But if they will not cross\" is a verse (Numbers 32:30), whose wording the Gemara is discussing, not a Mishnah.",
+   "fix": "Does the verse \"But if they will not cross\" come only to say ..."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     37
+    ],
+    "quote": "אמר לך רבי מאיר אי סלקא דעתך לאו לתנאי כפול הוא דאתא"
+   },
+   "problem": "Nothing on the amud speaks of later practice; it only begins an answer for Rabbi Meir, which is cut off.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     37
+    ],
+    "quote": "ואם לא יעברו ונאחזו בתוככם בארץ כנען למה"
+   },
+   "problem": "The amud states no ruling here and the discussion is cut off, as the topic's own resolution says. The field also presents an open question as a conclusion.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "hold that from the \"yes\" you hear the \"no\". And the same applies,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11,
+     11
+    ],
+    "quote": "שעורים: לתך. חצי כור: תרקב."
+   },
+   "problem": "The English belongs to Rashi line 41. This line says: of barley; letech is half a kor; tarkav.",
+   "fix": "of barley. \"Letech\" - half a kor. \"Tarkav\" -"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "of barley. \"Letech\" - half a kor. \"Tarkav\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41,
+     41
+    ],
+    "quote": "לן מכלל הן אתה שומע לאו וה\"ה נמי"
+   },
+   "problem": "The English belongs to Rashi line 11. This line completes \"we do not hold that from the yes you hear the no\", and adds \"the same applies\".",
+   "fix": "hold that from the \"yes\" you hear the \"no\". And the same applies,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "that if they do not cross, even in the land of Canaan, which is from across the Jordan and onward, which they did not want",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35,
+     35
+    ],
+    "quote": "שמצינו שהוצרך משה רבינו ע\"ה"
+   },
+   "problem": "The English belongs to Rashi line 51. This line says that we find that Moshe Rabbeinu needed (to double it).",
+   "fix": "we find that Moshe Rabbeinu, peace be upon him, needed"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "we find that Moshe Rabbeinu, peace be upon him, needed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51,
+     51
+    ],
+    "quote": "שאם לא יעברו אף בארץ כנען שמעבר הירדן והלאה שהיו קצין"
+   },
+   "problem": "The English belongs to Rashi line 35. This line says that if they do not cross, even in the land of Canaan beyond the Jordan, which they did not want.",
+   "fix": "that if they do not cross, even in the land of Canaan, which is from across the Jordan and onward, which they did not want"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 reversed term",
+   "quote": "he agrees only about a doubled condition",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "אתנאי כפול לחודיה פליג למימר דאין צריך לכפול"
+   },
+   "problem": "פליג means he disagrees. Rabbi Chanina disagrees with Rabbi Meir only about doubling. \"Agrees\" says the opposite and does not fit the rest of the line.",
+   "fix": "\"Rabbi Chanina says\" - he disagrees only about a doubled condition, to say that one does not"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 448,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "The Hebrew letters were not compared with a printed Vilna page. Verse and Mishnah references were checked from knowledge only, without opening another source."
+ ]
+}

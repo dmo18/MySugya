@@ -1,0 +1,263 @@
+{
+ "reviewId": "mc1-6a-c1",
+ "daf": "6a",
+ "pageReading": "Lines 1-3: end of the answer begun on 5b. The new point is the last wordings: \"when he takes\" (betrothal) and \"and he sends her\" (divorce) speak of the woman, not of the man taking or sending himself.\nLines 3-7: baraita, two groups of three wordings, she is betrothed in each. Why not all together? The tanna heard them three by three.\nLines 7-12: ten wordings asked about; \"my taken one\" is resolved from a baraita by \"when a man takes a woman\".\nLines 13-20: \"charufati\": baraita, betrothed since in Judea a betrothed woman is called charufah. Is Judea most of the world? First reply: a verse, and also Judea. Objection: does a verse need Judea? Final reading: one who says charufah in Judea.\nLines 20-32: what is the case? Not speaking of her get or betrothal: how does she know? Speaking of it: even silence works, as in the mishnah, Rabbi Yosei \"enough\", Rabbi Yehuda \"must spell out\", Rav Huna in the name of Shmuel: halacha like Rabbi Yosei. Answer: they were speaking of it, silence would work, but he added these wordings: for betrothal or for work? Teiku.\nLines 32-47: the mishnah itself. Rav Yehuda in the name of Shmuel, and Rabbi Elazar in the name of Rabbi Oshaya: only when occupied with that subject. Tannaim dispute it: Rabbi requires it, Rabbi Elazar bar Rabbi Shimon does not. How does she know? Abaye: from subject to subject within the same subject. Rav Huna in the name of Shmuel: halacha like Rabbi Yosei. Rav Yeimar asks Rav Ashi whether Shmuel's rule (one who does not know the nature of divorce and betrothal should have no dealings with them) covers one who has not heard Rav Huna's statement; Rav Ashi: yes.\nLines 48-52: three wordings of divorce, she is divorced. \"It is obvious\" (Rashi: calmly): he gave his wife her get and said \"you are hereby a free woman\", cut off. Line 52 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice added)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "הכא כתיב כי יקח ולא"
+   },
+   "problem": "Nothing on the page, in Gemara or Rashi, mentions the Rambam or a later ruling. The lines only give the reading of the verses.",
+   "fix": "Delete the sentence about the Rambam."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Gemara, citing a Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "דתניא האומר לקוחתי"
+   },
+   "problem": "The source is introduced with \"detanya\", so it is a baraita, not a Mishnah. The topic's summary, resolution and first quiz question, and the glossary, all call it a baraita.",
+   "fix": "Gemara, citing a baraita"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "One wording with three possible meanings: betrothal or work",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "הני לישני לקידושי קאמר לה או"
+   },
+   "problem": "The Gemara gives two possible meanings, betrothal or work, not three; the item itself lists only two.",
+   "fix": "One wording with two possible meanings: betrothal or work"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line filled in on an unresolved topic",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "למלאכה קאמר לה תיקו"
+   },
+   "problem": "The topic ends in teiku, so there is no conclusion for the halacha to follow. The field must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].argumentFlow[2].speaker",
+    "sugyot[3].argumentFlow[3].speaker",
+    "sugyot[3].argumentFlow[3].text",
+    "sugyot[3].argumentFlow[4].speaker",
+    "sugyot[3].argumentFlow[4].text",
+    "sugyot[3].argumentFlow[7].speaker",
+    "sugyot[3].argumentFlow[8].text",
+    "sugyot[3].misconceptions[0].misconception",
+    "sugyot[3].quizSeeds[1].question",
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (names exchanged through the topic)",
+   "quote": "Rav Yehuda in the name of Rabbi Elazar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "אמר רב יהודה אמר שמואל"
+   },
+   "problem": "Shmuel and Rabbi Elazar are exchanged through the whole topic. Rav Yehuda and Rav Huna both speak in the name of Shmuel (lines 35-36, 42-43, 44-45, 47); the one who speaks in the name of Rabbi Oshaya is Rabbi Elazar (line 37); and the tanna who disputes Rabbi is Rabbi Elazar bar Rabbi Shimon (line 39).",
+   "fix": "Write \"Shmuel\" wherever the topic has \"Rabbi Elazar\" and \"Rabbi Elazar\" wherever it has \"Shmuel\": Rav Yehuda in the name of Shmuel; Rabbi Elazar in the name of Rabbi Oshaya; Rabbi Elazar bar Rabbi Shimon; Rav Huna in the name of Shmuel."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yehuda, in the name of Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "אמר אביי מענין לענין באותו ענין"
+   },
+   "problem": "The explanation \"from subject to subject within the same subject\" is said by Abaye, as the other fields of this topic also say.",
+   "fix": "Abaye"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "you are hereby forbidden to any man",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49,
+     50
+    ],
+    "quote": "הרי את מותרת לכל אדם"
+   },
+   "problem": "The wording is \"permitted to any man\", the opposite of \"forbidden\".",
+   "fix": "\"You are hereby sent away\", \"you are hereby divorced\" and \"you are hereby permitted to any man\"."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 opposite of the Hebrew",
+   "quote": "impure\". \"Judea",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "והננו טהורים"
+   },
+   "problem": "Rashi says \"and we are pure\" (tehorim). The English says impure, which also reverses David's answer to Achimelech.",
+   "fix": "pure\". \"Judea, as an 'and furthermore' to a verse?\" - does"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "the needs of their match, such as: \"How much",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "שאין קידושין תופסין בה ומעיקרא"
+   },
+   "problem": "The English belongs to entry 54. This line says betrothal does not take effect with the Canaanite maidservant.",
+   "fix": "with whom betrothal does not take effect. And at first"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "with whom betrothal does not take effect. And at first",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54
+    ],
+    "quote": "צרכי זיווגם היה כמו כמה יש לך"
+   },
+   "problem": "The English belongs to entry 19. This line says they spoke of the needs of their match, such as how much dowry she has.",
+   "fix": "the needs of their match, such as: \"How much"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "their betrothal until the time of the giving. \"From where",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "בהנך לישני דגירושין שלא היה"
+   },
+   "problem": "The English belongs to entry 46. This line speaks of the wordings of divorce, when he was not speaking with her about her get.",
+   "fix": "with these wordings of divorce, that he was not"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "with these wordings of divorce, that he was not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "קידושיהן עד שעת נתינה"
+   },
+   "problem": "The English belongs to entry 27. This line says they were occupied with speaking of their betrothal until the time of the giving.",
+   "fix": "their betrothal until the time of the giving. \"From where"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 616,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Whether the anonymous answer that opens the page is to be credited to Abaye, who is addressed on 5b: this page does not show it.",
+  "The Hebrew letters against a printed Vilna page or other editions.",
+  "Verse and mishnah citations were checked from knowledge only, with no outside text opened."
+ ]
+}

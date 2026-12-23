@@ -1,0 +1,232 @@
+{
+ "reviewId": "mc1-55a-d2",
+ "daf": "55a",
+ "pageReading": "L1-3 the Gemara cites the Mishnah (Shekalim): an animal found between Jerusalem and Migdal Eder or that distance any way: males are burnt offerings, females peace offerings. L3-4 asks why males are not also peace offerings. L4-7 Rabbi Oshaya: the case is one who takes on their value; we are concerned they may be burnt offerings, following Rabbi Meir, that intentional misuse desanctifies. L7-9 is bodily sanctity desanctified? Mishnah: no misuse after misuse except an animal and service vessels. L10-13 three riders, three drinkers, all liable. L13-14 that one is Rabbi Yehuda, this one Rabbi Meir. L14-18 objection: learn from Rabbi Yehuda to Rabbi Meir. L18-19 distinction: intent to take out to chulin. L19-21 you heard Rabbi Meir about most holy; lesser holiness? L21-23 Rabbi Yaakov: all the more so. L24-28 Rabbi Chama b. R. Akiva in the name of R. Yosei b. R. Chanina: Rabbi Meir held intentional desanctifies, unwitting not, for both kinds, by kal vachomer. L29 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title",
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.learnerQuestion",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].argumentFlow[2].label",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].visualizableElements[1].item",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker: Rabbi Chama and Rabbi Meir exchanged throughout the topic",
+   "quote": "Rabbi Chama",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "אמר ר' חמא בר' עקיבא אמר"
+   },
+   "problem": "The view discussed and reported is Rabbi Meir's (אומר היה ר\"מ); the one who transmits the report is Rabbi Chama son of Rabbi Akiva. The write-up exchanges the two everywhere in this topic.",
+   "fix": "'Rabbi Meir's view' / 'Rabbi Meir used to say'; speaker 'Rabbi Chama son of Rabbi Akiva, in the name of Rabbi Yosei son of Rabbi Chanina'."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "מדרבי יהודה נשמע לרבי"
+   },
+   "problem": "Rashi explains 'misuse after misuse' as two acts one after the other (אין שתי מעילות זו אחר זו), and the Gemara compares two views/cases, Rabbi Yehuda's and Rabbi Meir's, not three.",
+   "fix": "'two acts of misuse', 'the two views', 'the two cases'."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that with other consecrated property the first misuse makes it non-sacred.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "אין מועל אחר מועל"
+   },
+   "problem": "The Gemara does not state this here; it is Rashi's explanation (דכיון שמועל בו הראשון יצא לחולין).",
+   "fix": "'Rashi explains that with other consecrated property the first misuse makes it non-sacred.'"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "חיישינן שמא עולות ורבי מאיר היא"
+   },
+   "problem": "Nothing on the page says anything about the Rambam's ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "חיישינן שמא עולות ורבי מאיר היא"
+   },
+   "problem": "The page says nothing about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "חיישינן שמא עולות ורבי מאיר היא"
+   },
+   "problem": "The page states no ruling; this is Rabbi Oshaya's explanation according to Rabbi Meir, which the Gemara goes on to challenge.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en",
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation: the English of Rashi 14 and 39 is exchanged",
+   "quote": "about an animal that was found, we explain according to Rabbi Meir",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "נתחייב אף בדמי עולה"
+   },
+   "problem": "Rashi 14 says he is obligated also for the value of a burnt offering, for we are concerned; the English shown is that of line 39, and line 39 carries line 14's English.",
+   "fix": "14: 'he is obligated also for the value of a burnt offering, for we are concerned'; 39: 'about an animal that was found, we explain according to Rabbi Meir, who says that consecrated property becomes non-sacred'."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en",
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation: the English of Rashi 16 and 41 is exchanged",
+   "quote": "about making something non-sacred intentionally. For their dispute is only about intentional and unwitting",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "דאמר. במתניתין"
+   },
+   "problem": "Rashi 16 says 'who says in the Mishnah (52b): Consecrated property'; the English shown belongs to line 41, and line 41 carries line 16's English.",
+   "fix": "16: 'who says\" - in the Mishnah (above, folio 52b): \"Consecrated property,'; 41: 'Meir\" - about making something non-sacred intentionally. For their dispute is only about intentional and unwitting, but'."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "the Torah exempt him to bring an offering for misuse",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49
+    ],
+    "quote": "מדמחייביה רחמנא קרבן מעילה"
+   },
+   "problem": "מדמחייביה means the Torah obligates him, the opposite of exempts.",
+   "fix": "'since the Torah obligates him to bring an offering for misuse.'"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S3",
+   "rule": "S3 loose speaker label (the step text names the sage)",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "א\"ל ההוא מרבנן ורבי יעקב שמיה"
+   },
+   "problem": "The answer is given by one of the Rabbis, Rabbi Yaakov, not by the anonymous Gemara.",
+   "fix": "'Rabbi Yaakov, one of the Rabbis'.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 57,
+  "segmentsChecked": 8
+ },
+ "notChecked": [
+  "Tractate page citations in the shown English (Shekalim 20a, Me'ila 19b) cannot be checked from the packet.",
+  "Rashi's reference to folio 52b cannot be checked from the packet."
+ ]
+}

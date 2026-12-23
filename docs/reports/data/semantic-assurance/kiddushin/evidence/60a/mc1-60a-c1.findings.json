@@ -1,0 +1,327 @@
+{
+ "reviewId": "mc1-60a-c1",
+ "daf": "60a",
+ "pageReading": "1-8: end of the case begun on 59b: a third man says 'from now and after ten days'; get from first and last, not the middle, since a condition validates only the first and a retraction only the last. Obvious? One might have thought the phrase can mean both, so a get from each. 8-14: Ulla and Rabbi Asi, both for Rabbi Yochanan: even a hundred take hold; Rav Mesharshiya son of Rav Ami explains by a row of bricks. 14-20: Rav Chanina objects from 'from today and after death', a get and not a get, chalitza and not yibum: supports Rav, Shmuel can assign it to the Rabbis and follow Rabbi, but for Rabbi Yochanan a get with something left over is nothing and yibum should be allowed. 20-23: Rava: death completes the get. Abaye: a get removes from the yavam, death brings her in. 23-27: Abaye: a decree because of 'from today if I die'; two follow-up questions answered, last with 'a rabbinic concern'. 28-32: Mishnah, four conditions (give 200 zuz, give within 30 days, have, show) and the table case. 32-36: Rav Huna 'and he shall give' is a condition; Rav Yehuda 'when he gives', no betrothal yet; difference is betrothal accepted from another. 36-40: same dispute on a get given on condition of 200 zuz. 41: catchword; dispute left undecided.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3, bottom line",
+   "quote": "The halacha follows this conclusion: Whether this expression is a condition or a retraction, the middle man's betrothal is not a betrothal.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "פשיטא מהו דתימא האי"
+   },
+   "problem": "No line of the topic says the halacha follows anything. The page only analyses the case and explains why it had to be stated.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2, single case turned into a general rule not on the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "שוו נפשיה כי שרגא דליבני"
+   },
+   "problem": "Neither the Gemara nor Rashi says this. Rashi even says Rabbi Yochanan's reason is not doubt at all.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].argumentFlow[5].speaker",
+    "sugyot[2].argumentFlow[6].speaker",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     23
+    ],
+    "quote": "אמר ליה אביי"
+   },
+   "problem": "The one who rejects Rava's answer and explains the teaching as a decree is Abaye (lines 21 and 23), not Shmuel.",
+   "fix": "Replace Shmuel with Abaye in every listed field."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[2].label",
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "לשמואל נמי הא מני רבנן היא"
+   },
+   "problem": "The view that can attribute the teaching to the Rabbis and rule like Rabbi Yehuda HaNasi is Shmuel's (line 17), not Abaye's.",
+   "fix": "Replace Abaye with Shmuel in these fields."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "who is permitted to him with karet",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "גרושת אחיו והרי היא לו בכרת"
+   },
+   "problem": "Rashi says his brother's divorced wife is under karet to him, so she is forbidden. That is why there is no yibum.",
+   "fix": "who is forbidden to him with karet"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7, says the opposite",
+   "quote": "she is permitted to him with karet",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43
+    ],
+    "quote": "והרי היא לו בכרת"
+   },
+   "problem": "The line says she is to him under karet, that is forbidden. English says permitted.",
+   "fix": "to him his brother's divorced wife, and she is [forbidden] to him with karet,"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7, English of another line",
+   "quote": "she does not need chalitza, for he did not fulfill his condition.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "דתנאה כלל וממה נפשך אמצעי לא"
+   },
+   "problem": "This English translates Rashi line 60. Line 19 says there is no sense of condition in it at all, and whichever way you look at it the middle man's is not [a betrothal].",
+   "fix": "of condition in it at all. And whichever way you look at it, the middle man's is not"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7, English of another line",
+   "quote": "of condition in it at all. And whichever way you look at it, the middle man's is not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60
+    ],
+    "quote": "אינה צריכה חליצה שהרי לא קיים תנאו"
+   },
+   "problem": "This English translates Rashi line 19. Line 60 says she needs no chalitza since he did not fulfill his condition, and explains the acceptance from another man.",
+   "fix": "she does not need chalitza, for he did not fulfill his condition. \"And she accepted betrothal from another\" - Before he fulfilled his condition, and afterwards this one went and fulfilled his condition. \"For Rav Huna it is not"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7, English of another line",
+   "quote": "When he wishes, and the betrothal takes effect retroactively from the time of the betrothal.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52
+    ],
+    "quote": "דפשיטא לרבי יוחנן דשיורא הוא ולא"
+   },
+   "problem": "This English translates Rashi line 59. Line 52 says it is clear to Rabbi Yochanan that it is something left over, and it is not [a get].",
+   "fix": "For it is clear to Rabbi Yochanan that it is something left over, and it is not"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[59].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7, English of another line",
+   "quote": "For it is clear to Rabbi Yochanan that it is something left over, and it is not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59
+    ],
+    "quote": "אמר רב הונא והוא יתן"
+   },
+   "problem": "This English translates Rashi line 52. Line 59 finishes 'from his own' and explains Rav Huna's 'and he shall give'.",
+   "fix": "from his own. Gemara. \"Rav Huna said: And he shall give\" - When he wishes, and the betrothal takes effect retroactively from the time of the betrothal. However, Rav Huna concedes that if he died before they were given,"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that the money on the moneychanger's table is not his",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "ואם היה שולחני והראה לה מעות שאינן שלו"
+   },
+   "problem": "This is Rashi's explanation. The Gemara on this page says nothing about the table, and the Mishnah says only 'on the table'. The rest of the topic credits Rashi.",
+   "fix": "Rashi explains that the money on the moneychanger's table is not his"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].learning.learnerQuestion",
+    "sugyot[4].learning.coreMove",
+    "sugyot[4].argumentFlow[5].text",
+    "sugyot[4].visualizableElements[1].item",
+    "sugyot[4].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three hundred zuz",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "על מנת שתתני לי מאתים זוז"
+   },
+   "problem": "The sum is two hundred zuz, in the Mishnah of betrothal (line 28) and in the Mishnah about a get (line 37).",
+   "fix": "two hundred zuz"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.resolution",
+    "sugyot[4].argumentFlow[6].label",
+    "sugyot[4].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "רב הונא אמר והיא תתן רב יהודה אמר"
+   },
+   "problem": "There are two views and two wordings, Rav Huna's and Rav Yehuda's, not three.",
+   "fix": "two"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "רב הונא אמר והיא תתן תנאה הוי"
+   },
+   "problem": "Line 39 names Rav Huna as the speaker of this explanation.",
+   "fix": "Rav Huna"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiLink",
+   "paths": [
+    "rashi[55].links",
+    "rashi[56].links"
+   ],
+   "severity": "S3",
+   "rule": "Rashi link, loose extra target",
+   "quote": "",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55
+    ],
+    "quote": "ואין בכך כלום דגיטא דשייר ביה"
+   },
+   "problem": "These lines explain 'let her do yibum and there is nothing in it' (segment l26). The extra link to l25 fits only because the same long comment began there.",
+   "fix": "Keep only kiddushin-060a-l26, unless the tool needs the shared link.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 679,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page. The pointed text of segment l20 has a different form (מכנסת) from printed line 23 (מכנסה); same sense, not filed.",
+  "The wording of the sources Rashi and the English cite outside this page (Yevamot 31a, Gittin 74a), as only the packet was used."
+ ]
+}

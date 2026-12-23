@@ -1,0 +1,321 @@
+{
+ "reviewId": "mc1-64b-d1",
+ "daf": "64b",
+ "pageReading": "Lines 1-6: end of Abaye's explanation of the baraita begun on 64a: brothers are presumed, children are not; 'why should I lie' since he could have released her by a get. Rabbi: it is like witnesses and uproots the presumption; Rabbi Natan: it is like a presumption and does not uproot one entirely. Lines 7-20: Mishnah: one who betroths his daughter unspecified, adult daughters are not included; two groups of daughters, 'my elder' - R. Meir forbids all but the youngest of the younger, R. Yosei permits all but the eldest of the older; 'my younger' - R. Meir forbids all but the eldest of the older, R. Yosei permits all but the youngest of the younger. Lines 20-31: Gemara infers minors are included, so kiddushin not given to relations is kiddushin; answer: one adult and one minor; plural means adults in general; obvious; she made him her agent, but he prefers what benefits him; even if she gives him the money, he prefers the mitzvah that rests on him. Lines 31-40: both cases are needed; does R. Meir hold one puts himself into doubt and R. Yosei not; the Mishnah on vows shows the opposite for 'until pnei Pesach'; R. Chanina bar Avdimi in the name of Rav: the views are reversed; a baraita supports. Lines 40-42: Abaye: the dispute is only in two groups; in one group elder and younger are exact and the middle one is called by name. Rav Adda bar Mattana to Abaye: 'but if so', cut off. Line 43: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "If it is to liable her from a yavam",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "אי למיפטרה מיבם"
+   },
+   "problem": "למיפטרה means to exempt her; the English says the opposite.",
+   "fix": "If it is to exempt her from a yavam"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 wrong line translated",
+   "quote": "He accepts it with her in mind",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "לחזקה דהוה מחזקינן ליה מעיקרא"
+   },
+   "problem": "The English belongs to Rashi line 59 (agency, betrothal money), not to this line about the original presumption.",
+   "fix": "the presumption that we presumed about him at first,"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[59].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 wrong line translated",
+   "quote": "the presumption that we presumed about him at first,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59
+    ],
+    "quote": "אדעתא דידה מקבל. ואף היא בספק"
+   },
+   "problem": "The English belongs to Rashi line 11. This line explains accepting with the adult daughter in mind, and his benefit from the betrothal money.",
+   "fix": "nor its inference. \"He accepts it with her in mind\" - and she too is in the doubt, and it would be a betrothal that is not given to marital relations. It teaches us [otherwise]. \"From which he has benefit\" - for the money of her betrothal is"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[64].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "he is permitted until it arrives",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     64
+    ],
+    "quote": "עד הפסח אסור עד שיגיע"
+   },
+   "problem": "Rashi says אסור: he is forbidden until Pesach arrives and permitted once it enters.",
+   "fix": "he is forbidden until it arrives"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "if he only wanted to liable his wife from a yavam",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "למיפטרה מיבם"
+   },
+   "problem": "The point is to exempt her from the yavam, not to make her liable.",
+   "fix": "if he only wanted to exempt his wife from a yavam"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three views are explained",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     5
+    ],
+    "quote": "ורבי נתן סבר מה לי לשקר כי חזקה דמי"
+   },
+   "problem": "Only two views are explained: Rabbi (Yehuda HaNasi) and Rabbi Natan.",
+   "fix": "The two views are explained"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "A husband with three possible sentences",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "אמר פטרנא לך בגיטא"
+   },
+   "problem": "Only two sentences are named and only two are on the page: having children, and releasing her with a bill of divorce.",
+   "fix": "A husband with two possible sentences"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.learnerQuestion",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.memoryAnchor",
+    "sugyot[3].argumentFlow[0].text",
+    "sugyot[3].argumentFlow[1].text",
+    "sugyot[3].argumentFlow[2].text",
+    "sugyot[3].argumentFlow[4].speaker",
+    "sugyot[3].argumentFlow[4].text",
+    "sugyot[3].argumentFlow[6].text",
+    "sugyot[3].misconceptions[0].misconception",
+    "sugyot[3].visualizableElements[0].item",
+    "sugyot[3].quizSeeds[0].answer",
+    "sugyot[3].quizSeeds[1].question",
+    "sugyot[3].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Chanina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     40
+    ],
+    "quote": "דר\"מ סבר מחית איניש נפשיה לספיקא"
+   },
+   "problem": "The disputant with Rabbi Yosei throughout this topic (the two groups, the vow and the baraita) is Rabbi Meir. Rabbi Chanina is only the amora who transmits Rav's answer. It also contradicts the source notes, the Mishnah topic and the shown English.",
+   "fix": "Rabbi Meir in every place"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Meir bar Avdimi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38
+    ],
+    "quote": "אמר רבי חנינא בר אבדימי"
+   },
+   "problem": "The one who answers in the name of Rav is Rabbi Chanina bar Avdimi.",
+   "fix": "Rabbi Chanina bar Avdimi"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "מחלוקת בשתי כיתי בנות"
+   },
+   "problem": "Nothing in these lines states or is said to be the source of a general rule about doubts. Abaye only limits the dispute, and the topic is cut off.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that it means daughters who were all born of one wife.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     72
+    ],
+    "quote": "אבל כת אחת. שנולדו מאשה אחת"
+   },
+   "problem": "This explanation is Rashi's. The Gemara says only בכת אחת. The topic's own whats field credits Rashi.",
+   "fix": "Rashi explains that it means daughters who were all born of one wife."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Adda bar Mattana",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "אבל בכת אחת דברי הכל"
+   },
+   "problem": "The words about one group are the continuation of Abaye's statement. Rav Adda bar Mattana speaks only from line 42, to Abaye.",
+   "fix": "Abaye"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42
+    ],
+    "quote": "אמר ליה רב אדא בר מתנה לאביי אלא מעתה"
+   },
+   "problem": "No ruling is stated on these lines, and the topic's own resolution says that the amud ends before the response is stated, so the bottom line must be empty.",
+   "fix": "Empty string."
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[2].type"
+   ],
+   "severity": "S3",
+   "rule": "P13",
+   "quote": "challenge",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42
+    ],
+    "quote": "אלא מעתה"
+   },
+   "problem": "The step type names the kind of move of a sentence cut off at the foot of the amud. The opening formula supports the kind, so this is only a P13 log item.",
+   "fix": "Keep, or use a neutral type.",
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-064b-l38].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 imprecise gloss",
+   "quote": "it applies until a set date",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-064b-l38",
+    "quote": "כֹּל שֶׁזְּמַנּוֹ קָבוּעַ"
+   },
+   "problem": "The gloss takes the fixed time to be a set end date. Rashi 68 to 70 explains it as an occasion whose length is a fixed number of days, such as Pesach, as opposed to a harvest season.",
+   "fix": "i.e., an occasion that lasts a fixed number of days",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 546,
+  "rashiLinesChecked": 73,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "The Nedarim page number in the shown English of segment l35, and Rava's opinion named in the shown English of segment l21: neither is on this page.",
+  "The Hebrew letters against a printed Vilna page."
+ ]
+}

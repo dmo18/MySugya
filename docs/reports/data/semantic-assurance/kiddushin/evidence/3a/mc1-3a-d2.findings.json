@@ -1,0 +1,267 @@
+{
+ "reviewId": "mc1-3a-d2",
+ "daf": "3a",
+ "pageReading": "Lines 1-4: conclusion of the answer begun on 2b: the etrog mishnah says 'way' to teach that an etrog is like a vegetable (grows by all water, tithed by time of picking). 4-8: challenge from the koy mishnah: say 'matters'. 8-10: likewise from the Gittin mishnah. 10-12: rather, where there is a distinction 'ways', where none 'matters'. 12-13: precise too from Rabbi Eliezer 'for every matter'; learn from it. 13-15: what do the numbers of first and latter clauses exclude? 15: first excludes chuppah. 15-16: for Rav Huna, who says chuppah acquires by kal vachomer, what? 17-19: exchange; one might derive it from 'taking' of Ephron's field. 20-22: say it is so? Exchange works with less than a perutah, and a woman with less than a perutah ... (not, continues on 3b).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "brings three more mishnahs that say",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "ותו הא דתנן זו אחת"
+   },
+   "problem": "The Gemara brings only two further mishnahs here (the koy, and bills of divorce and manumission), not three.",
+   "fix": "brings two more mishnahs that say \"ways\""
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited to the Gemara)",
+   "quote": "The Gemara states that \"all kinds of water\" means that people water it with drawn water",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "במים שאובין כירק"
+   },
+   "problem": "The explanation that it is watered with drawn water is Rashi's, not the Gemara's.",
+   "fix": "Rashi explains that \"all kinds of water\" means that people water it with drawn water."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed (lenient / stringent)",
+   "quote": "because of the doubt we are lenient with it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "לחומרא: שוה לחיה"
+   },
+   "problem": "Rashi says that because of the doubt we go stringently with the koy, the opposite of lenient.",
+   "fix": "because of the doubt we are stringent with it."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "דיקא נמי דקתני סיפא"
+   },
+   "problem": "Nothing in the lines says that Rabbi Eliezer's clause or this passage is the source of any rule about doubts; the passage is about the words \"ways\" and \"matters\".",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "acquires herself in three ways",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "וקונה את עצמה בשתי דרכים"
+   },
+   "problem": "Rashi says the latter clause is that she acquires herself in two ways, not three (the learningBlocker repeats \"the three ways in which a woman acquires herself\").",
+   "fix": "and she acquires herself in two ways"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "הונא דאמר חופה קונה"
+   },
+   "problem": "The page says nothing about the Rambam or any later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "ואימא הכי נמי"
+   },
+   "problem": "The lines state no halachic ruling; this is an analytical question about what a number excludes, and the discussion is cut off.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "like it. For example our mishnah, \"in three ways\", to exclude",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "נכתב ובפני נחתם"
+   },
+   "problem": "The English belongs to another line: this line reads \"written, and in my presence it was signed, in the first chapter of Gittin\".",
+   "fix": "it was written and in my presence it was signed\", in the first chapter of Gittin."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "it was written and in my presence it was signed\", in the first chapter of Gittin.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "דומה כגון מתני'"
+   },
+   "problem": "The English belongs to another line: this line reads \"like it. For example our mishnah, in three ways, to exclude\".",
+   "fix": "like it. For example our mishnah, \"in three ways\", to exclude"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "\"and she acquires herself in two ways\". \"To exclude chuppah\" - that if her father handed her over",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "חופה דלא קניא"
+   },
+   "problem": "The English belongs to another line: this line reads \"chuppah, which does not acquire. And that of the zav: thus it is, that ...\".",
+   "fix": "chuppah, which does not acquire. And that of the zav [a man with a discharge]: these are the things that count as"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "chuppah, which does not acquire. And that of the zav [a man with a discharge]: these are the things that count as",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "וקונה את עצמה בשתי דרכים"
+   },
+   "problem": "The English belongs to another line: this line reads \"and she acquires herself in two ways. To exclude chuppah - that if [her father] handed her over\".",
+   "fix": "\"and she acquires herself in two ways\". \"To exclude chuppah\" - that if her father handed her over"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed (permitted / forbidden)",
+   "quote": "it is permitted",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "לא לחיה ולא לבהמה. אסור"
+   },
+   "problem": "The line says it is forbidden (אסור), continuing into the next line: forbidden to mate it with a domestic or wild animal.",
+   "fix": "like a wild animal nor like a domestic animal\" - it is forbidden"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].type"
+   ],
+   "severity": "S3",
+   "rule": "P4 loose step type",
+   "quote": "clarification",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "חליפין איתנהו בפחות"
+   },
+   "problem": "This step is the Gemara's reply to the objection, so \"clarification\" fits loosely.",
+   "fix": "answer"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 75,
+  "rashiLinesChecked": 40,
+  "segmentsChecked": 8
+ },
+ "notChecked": [
+  "Bikkurim 2:8 and Gittin 9a citations in the shown English cannot be looked up from the packet",
+  "Whether the Rambam statement is historically right (not on the page)"
+ ]
+}

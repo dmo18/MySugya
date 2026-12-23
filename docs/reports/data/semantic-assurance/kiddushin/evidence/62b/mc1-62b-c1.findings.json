@@ -1,0 +1,295 @@
+{
+ "reviewId": "mc1-62b-c1",
+ "daf": "62b",
+ "pageReading": "1-2: (continuing R. Yochanan from 62a) a convert needs three, since 'judgment' is written; who says three will attend. 2-6: R. Abba bar Memel objects from one who betroths his slave woman for after he frees her; the Gemara: not comparable, first an animal, now another mind. 7-10: Gemara challenges from R. Oshaya, wife betrothed for after divorce is not betrothed; answer: divorce is in his power, betrothal is not. 11-16: suggestion to resolve Rav Oshaya's question of two perutot; turned aside with 'perhaps', left open. 16-23: baraita like R. Yochanan: no terumah between picked and attached, but 'when they are picked' stands. 23-28: R. Eliezer ben Yaakov: even 'when they reach a third and are picked'. 28-33: Rabba limits this to fodder, Rav Yosef includes agam; R. Elazar proves the word agam from Isaiah 58:5. 33-38: baraita on betrothing an unborn girl with R. Chanina's qualification: like Rabba if noticeable, like Rav Yosef even if not. 38-41: second version, rain-fed or irrigated fodder. 41-46: same baraita, noticeable, according to all. 46-49: Abaye: R. Eliezer ben Yaakov, Rabbi and R. Meir hold one can transfer what has not come into the world; the source for Rabbi opens and continues overleaf. 50: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "נהי דבידו לגרשה בידו לקדשה"
+   },
+   "problem": "Nothing on the page, in Gemara or Rashi, speaks of later practice. The lines only distinguish divorcing from betrothing.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: For a man who gives his wife a perutah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "נהי דבידו לגרשה בידו לקדשה"
+   },
+   "problem": "The page states no 'the halacha follows' ruling. This is a step in the Gemara's defence of Rabbi Yochanan, in an analytical topic whose resolution leaves a question open, so the field must be empty.",
+   "fix": "Empty string."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Abba bar Memel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "ה\"נ לר' יוחנן דהוו קידושין נהי דבידו לגרשה"
+   },
+   "problem": "The reply 'granted that it is in his power to divorce her' is the anonymous Gemara's. Rabbi Abba bar Memel is the objector of lines 2-5 only, and the shown English also says 'The Gemara answers'.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[0].label",
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name (P8)",
+   "quote": "in accordance with Rabbi Eliezer",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "תניא כותיה דרבי יוחנן"
+   },
+   "problem": "The baraita is brought in support of Rabbi Yochanan, not Rabbi Eliezer. The step's own source note and the page summary say Rabbi Yochanan.",
+   "fix": "in accordance with Rabbi Yochanan (label: A baraita like Rabbi Yochanan)"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].misconceptions[1].misconception",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name (P8)",
+   "quote": "Rabbi Yochanan ben Yaakov",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "יתר על כן א\"ר אליעזר בן יעקב"
+   },
+   "problem": "The Sage who goes further is Rabbi Eliezer ben Yaakov. No Rabbi Yochanan ben Yaakov is on the page.",
+   "fix": "Rabbi Eliezer ben Yaakov, throughout the topic"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "Yet it rejects words about the same produce when they are set for the time it is picked.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "לכשיתלשו ונתלשו דבריו קיימין"
+   },
+   "problem": "The baraita says his words stand in this case: it accepts them. The sentence reverses the ruling and removes the contrast it is meant to express.",
+   "fix": "Yet it accepts words about the same produce when they are set for the time it is picked."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[1].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong number, contradicts itself",
+   "quote": "The same person in three scenes",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "לא אמר כלום אבל אמר לכשיתלשו"
+   },
+   "problem": "The item describes two scenes only, as the baraita contrasts two statements: plain, and with \"when they are picked\".",
+   "fix": "The same person in two scenes",
+   "doubt": true
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "is asked twice with the same Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "כמאן אזלא הא דתניא"
+   },
+   "problem": "Both times the Gemara asks about a baraita (הא דתניא), not a Mishnah. The rest of the topic correctly says baraita.",
+   "fix": "is asked twice with the same baraita"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English does not translate this line (P7)",
+   "quote": "a third, and it is not in his power to pick and to separate,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "משיגרשנה לא הוו קידושין ולא מידי"
+   },
+   "problem": "The Hebrew speaks of betrothal after divorce. This English is about produce and fits Rashi line 31.",
+   "fix": "once he divorces her, it is not a betrothal and it is nothing,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English does not translate this line (P7)",
+   "quote": "once he divorces her, it is not a betrothal and it is nothing,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "שליש ואין בידו לתלוש ולהפריש"
+   },
+   "problem": "The Hebrew speaks of produce that has not reached a third. This English is about divorce and fits Rashi line 14.",
+   "fix": "a third, and it is not in his power to pick and to separate,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English does not translate this line (P7)",
+   "quote": "for he holds that a person can consecrate and transfer something that has not yet come into the world:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "להכי מספקא ליה לרבי אושעיא בהא"
+   },
+   "problem": "The Hebrew says why Rabbi Oshaya was in doubt. This English fits Rashi line 29 and credits him with a view the line does not give.",
+   "fix": "this is why Rabbi Oshaya was in doubt about this,"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English does not translate this line (P7)",
+   "quote": "this is why Rabbi Oshaya was in doubt about this,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "דקסבר אדם מקדיש ומקנה"
+   },
+   "problem": "The Hebrew gives the reason of Rabbi Eliezer ben Yaakov. Rabbi Oshaya is not in this line; the English fits Rashi line 18.",
+   "fix": "for he holds that a person can consecrate and transfer something that has not yet come into the world:"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English does not translate this line (P7)",
+   "quote": "as is learned in Rosh HaShanah (folio 13a) from \"and it shall yield",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "אמר לכשיתלשו תרומה ונתלשו דבריו"
+   },
+   "problem": "The Hebrew quotes the baraita about produce being picked. This English fits Rashi line 33.",
+   "fix": "he said: when they are picked [they will be] terumah, and they were picked, his words"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English does not translate this line (P7)",
+   "quote": "he said: when they are picked [they will be] terumah, and they were picked, his words",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "היא כדגמר בר\"ה"
+   },
+   "problem": "The Hebrew cites the derivation in Rosh HaShanah 13a. This English fits Rashi line 26.",
+   "fix": "as is learned in Rosh HaShanah (folio 13a) from \"and it shall yield"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 520,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "Rashi's cross references to Yevamot 47a, Rosh HaShanah 13a and Eruvin 29b (not in the packet)"
+ ]
+}

@@ -1,0 +1,255 @@
+{
+ "reviewId": "mc1-5a-d2",
+ "daf": "5a",
+ "pageReading": "Lines 1-8: the baraita continues ('and from where also by document'): a kal vachomer from money, refuted because money redeems hekdesh and maaser sheni (lines 3-5); then 'ויצאה והיתה' compares becoming to leaving, so betrothal is by document; the reverse comparison would let money divorce (7-8). Lines 8-14: Abaye: a defender would become an accuser; objection from document; words of the documents differ; same for money; the coin is one. Lines 14-20: Rava: 'וכתב לה', by writing and not by money; perhaps not betrothed by writing; rejected from the comparison; it stands to reason a verse about divorce excludes a mode of divorce. Lines 20-30: for R. Yosei HaGelili, from 'ספר כריתות'; the Rabbis use 'כריתות' for a thing severing between them (baraita on conditions, forever vs thirty days); R. Yosei learns that from karet/keritut, the Rabbis do not expound it. Lines 31-37: learn one from two; document (benefit great), intercourse (acquisition great), money (against her will; maidservant is not marriage). Lines 37-43: Rav Huna: chuppah acquires by kal vachomer from money via terumah; objection from Ulla that by Torah law a betrothed woman eats terumah, the ban being a decree; restated: money does not complete yet acquires, cut off ('חופה' catchword).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "problem": "The logical argument from money is part of the baraita (continued from 'ומנין'); Rava is not named until line 14.",
+   "fix": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "ודין הוא ומה כסף שאין"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion:",
+   "problem": "The lines state no ruling; this is an analytical step in the discussion, presented as halacha.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     20
+    ],
+    "quote": "מסתברא קאי בגירושין"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "The Gemara raises this reading and accepts it.",
+   "problem": "The Gemara rejects the reading that she is not betrothed by writing, answering from 'ויצאה והיתה'.",
+   "fix": "The Gemara raises this reading and rejects it.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     18
+    ],
+    "quote": "הא כתיב ויצאה"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three forms of the word",
+   "problem": "Only two forms, karet and keritut, are compared; coreTension says 'three things' but lists two, and learningBlocker says 'three sides' where there are two (Rabbis and Rabbi Yosei HaGelili).",
+   "fix": "two forms of the word; two things; the two sides; The two forms karet and keritut side by side",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "מכרת כריתות קא נפקא"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "problem": "Nothing on the page or in Rashi speaks of later practice.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     28
+    ],
+    "quote": "כל שלשים יום הרי זה כריתות"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.title",
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].argumentFlow[0].speaker",
+    "sugyot[3].argumentFlow[1].speaker",
+    "sugyot[3].argumentFlow[1].text",
+    "sugyot[3].argumentFlow[2].speaker",
+    "sugyot[3].misconceptions[0].misconception",
+    "sugyot[3].misconceptions[0].correction",
+    "sugyot[3].quizSeeds[0].question",
+    "sugyot[3].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged)",
+   "quote": "Ulla says that chuppah (the wedding canopy) acquires a woman",
+   "problem": "Rav Huna and Ulla are exchanged through the topic: Rav Huna makes the chuppah argument (line 37) and Ulla says a betrothed woman eats terumah by Torah law (line 39).",
+   "fix": "Rav Huna makes the argument that chuppah acquires; the objection is from Ulla's statement.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     37
+    ],
+    "quote": "אמר רב הונא חופה קונה"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that the case is a woman who was betrothed to a kohen.",
+   "problem": "The Gemara's argument on lines 37-38 says no such thing; it is Rashi who explains the case as a woman betrothed to a kohen.",
+   "fix": "Rashi explains that the case is a woman who was betrothed to a kohen.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "נתארסה לכהן כדתנן"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en",
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English exchanged between lines)",
+   "quote": "why do I need a verse for all of them? Granted that one from one",
+   "problem": "The English of entries 6 and 23 is swapped; each shows the translation of the other's Hebrew.",
+   "fix": "6: or to bring in. \"It is dealing with divorce and excludes. 23: why do I need a verse for all of them? Granted that one from one",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6,
+     6
+    ],
+    "quote": "אם להכניס: קאי בגירושין וממעט"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en",
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English exchanged between lines)",
+   "quote": "and slaves. \"Against her will\" - intercourse acquires a yevamah",
+   "problem": "The English of entries 18 and 34 is swapped.",
+   "fix": "18: a scroll severs her, and this other teaching [comes]. 34: and slaves. \"Against her will\" - intercourse acquires a yevamah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18,
+     18
+    ],
+    "quote": "ספר כורתה והך דרשא אחריתי"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en",
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English exchanged between lines)",
+   "quote": "to me\". \"Their acquisition is great\" - for they acquire land",
+   "problem": "The English of entries 25 and 33 is swapped.",
+   "fix": "25: we have found\", from the side that is equal in them, that they acquire elsewhere. 33: to me\". \"Their acquisition is great\" - for they acquire land",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25,
+     25
+    ],
+    "quote": "מצינו בהצד השוה שבהן"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[2].text",
+    "sugyot[3].quizSeeds[1].answer",
+    "sugyot[3].visualizableElements[0].item"
+   ],
+   "severity": "S3",
+   "rule": "S3 secondary detail (number of a noun)",
+   "quote": "her brother and her sister",
+   "problem": "The text reads ולאחותיה, pointed as a plural (her sisters); the write-up has a single sister, while the English shown beside it has 'brothers and sisters'.",
+   "fix": "her brother and her sisters",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-005a-l41",
+    "quote": "לְאָחִיהָ וְלַאֲחוֹתָיהּ"
+   },
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 212,
+  "rashiLinesChecked": 44,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "The Tosefta citation (Gittin 5:12) in the shown English cannot be checked from the packet.",
+  "Whether Deuteronomy 24:3 or 24:1 is the better citation for 'וכתב לה' in the shown English (the phrase stands in both)."
+ ]
+}

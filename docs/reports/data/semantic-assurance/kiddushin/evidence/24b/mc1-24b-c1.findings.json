@@ -1,0 +1,276 @@
+{
+ "reviewId": "mc1-24b-c1",
+ "daf": "24b",
+ "pageReading": "Lines 1-3: end of the explanation begun earlier: because of a milk tooth the Torah wrote 'eye'; with 'eye' alone we would include only what was created with him, so 'tooth' is needed. 3-5: objection, 'if he strikes' is a general statement and tooth and eye a detail, so only they count. 5-9: 'to freedom he shall send him' generalizes again, so every exposed blemish that does not return counts. 9-13: then it should also need loss of work, yet a baraita frees him for a loosened beard bone; answer (13-14), it is an amplification. 14-17: then a withered hand that will recover should count, and a baraita says no; answer, then what do tooth and eye do. 17-21: baraita, R. Shimon needs a bill, R. Meir not, R. Eliezer needs, R. Tarfon not, R. Akiva needs. 21-25: those who decide: R. Tarfon for tooth and eye, R. Akiva for other limbs, as a penalty, corrected to an exposition of the Sages. 25-29: R. Shimon from sending of a wife; R. Meir from word order. No decision. 29-32: baraita, blow on eye or ear frees, opposite them does not. 32-38: Rav Shemen asks Rav Ashi from Rami bar Yechezkel (rooster, full damage) and Rav Yosef (horse and donkey, half damage). 38-42: Rav Ashi: a person frightens himself; baraita on one who frightens another. 42-48: two baraitot on a dimmed eye or loosened tooth, use now or use before. 48-51: why both are needed. 51-53: doctor master, first opinion frees, Rabban Shimon ben Gamliel needs intent to destroy. 53-56: Gemara asks what the Rabbis do with the word; R. Elazar's fetus case, exempt; the two sides on shichet and shichatah. 56-57: Rav Sheshet, gouged blind eye frees, missing a limb. 57-58: baraita on birds in support. 58-59: Rav Chiya bar Ashi in the name of Rav begins a statement, cut off; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     29
+    ],
+    "quote": "השתא דכתב לחפשי ישלחנו הוה ליה חפשי"
+   },
+   "problem": "Nothing on the page mentions the Rambam or any later ruling. The unit ends with Rabbi Meir's reading, undecided, and the topic's own resolution says the Gemara does not rule.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Why the second Mishnah is needed",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45
+    ],
+    "quote": "תניא אידך הרי שהיתה עינו"
+   },
+   "problem": "The second teaching is introduced by 'tanya idach', another baraita. There is no Mishnah here.",
+   "fix": "Why the second baraita is needed"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabban Shimon ben Gamliel, in the baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     53,
+     54
+    ],
+    "quote": "ורבנן האי ושחתה מאי עבדי ליה"
+   },
+   "problem": "The question what the Rabbis do with the verse is the anonymous Gemara's question, after the baraita has ended. Rabban Shimon ben Gamliel does not ask it.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "blinded the fetus inside her is liable",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     54,
+     55
+    ],
+    "quote": "שפחתו וסימא עובר שבמעיה פטור"
+   },
+   "problem": "Rabbi Elazar says he is exempt, not liable. The answer also contradicts its own source note and step 35.",
+   "fix": "For Rabbi Elazar's case: a master who put his hand into his maidservant's womb and blinded the fetus inside her is exempt."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three sides differ about whether \"destroys\" and \"destroys it\" teach three separate lessons or only one.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     56
+    ],
+    "quote": "ואידך מושחת שחתה נפקא ואידך שחת שחתה לא דריש"
+   },
+   "problem": "There are two sides, Rabban Shimon ben Gamliel and the Rabbis, and two expressions that may teach two lessons. The page has no third side and no third lesson.",
+   "fix": "The two sides differ about whether \"destroys\" and \"destroys it\" teach two separate lessons or only one."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: The two sides differ about",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     56
+    ],
+    "quote": "ואידך שחת שחתה לא דריש"
+   },
+   "problem": "The page states no halacha here. The dispute is left undecided, as the topic's resolution says, so a bottom line that claims a ruling is beyond the page.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].display.whats",
+    "sugyot[5].learning.coreMove",
+    "sugyot[5].learning.resolution",
+    "sugyot[5].learning.takeaway.text",
+    "sugyot[5].argumentFlow[0].speaker",
+    "sugyot[5].misconceptions[0].correction",
+    "sugyot[5].quizSeeds[0].question",
+    "sugyot[5].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Chiya bar Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     56
+    ],
+    "quote": "א\"ר ששת הרי שהיתה עינו סמויה וחטטה"
+   },
+   "problem": "The ruling about gouging out a blind eye is Rav Sheshet's. The topic credits it to Rav Chiya bar Ashi throughout, against the Hebrew, the shown English and the page summary.",
+   "fix": "Rav Sheshet in every one of these places."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].display.whats",
+    "sugyot[5].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Sheshet",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     58
+    ],
+    "quote": "א\"ר חייא בר אשי אמר רב היתה לו"
+   },
+   "problem": "The statement cut off at the foot of the page is Rav Chiya bar Ashi's in the name of Rav, not Rav Sheshet's. The step's own source note says so.",
+   "fix": "Rav Chiya bar Ashi, in the name of Rav (and in whats: 'as Rav Chiya bar Ashi begins a statement in the name of Rav')."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "an eye. \"To dig at his tooth\" - to pick at it and to scrape",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "חוזר הוא וסופו ליבש וליפול"
+   },
+   "problem": "This English belongs to Rashi line 45. The Hebrew here is about the bone that does not return and will dry up and fall out.",
+   "fix": "return, and in the end it will dry up and fall out. And even though"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "return, and in the end it will dry up and fall out. And even though",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "לחתור לו שינו לנקרה ולגרר"
+   },
+   "problem": "This English belongs to Rashi line 5. The Hebrew here ends the previous comment ('an eye') and explains digging at the tooth.",
+   "fix": "an eye. \"To dig at his tooth\" - to pick at it and to scrape"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "understanding\" - this injured person, when he is frightened, it is from his own mind",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "לאו מידי הוי עביד כיון דבגלוי הוא"
+   },
+   "problem": "This English belongs to Rashi line 31. The Hebrew here says the beard bone did no work, but it is exposed.",
+   "fix": "did not do anything, [still,] since it is exposed"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "did not do anything, [still,] since it is exposed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "האי ניזק וכי מיבעית מדעתיה"
+   },
+   "problem": "This English belongs to Rashi line 7. The Hebrew here explains that the injured person is frightened from his own mind.",
+   "fix": "understanding\" - this injured person, when he is frightened, it is from his own mind"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "to take out her fetus, he is liable,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47
+    ],
+    "quote": "להוציא עוברה פטור"
+   },
+   "problem": "Rashi says exempt (patur). The English says liable, the opposite, and breaks the reason on the next line (he did not have the eye in mind at all).",
+   "fix": "into a maidservant's womb\" - to take out her fetus, he is exempt,"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 795,
+  "rashiLinesChecked": 67,
+  "segmentsChecked": 22
+ },
+ "notChecked": [
+  "The Tosefta references in the shown English: the Tosefta is not in the packet.",
+  "Whether the named related topics on 24a and 25a exist and match: only edge lines of those pages are in the packet.",
+  "The Hebrew letters against a printed Vilna page.",
+  "writeupFieldsChecked counts every stored value in the write-up, source link parts and ids included."
+ ]
+}

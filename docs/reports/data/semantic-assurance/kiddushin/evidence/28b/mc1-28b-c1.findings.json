@@ -1,0 +1,313 @@
+{
+ "reviewId": "mc1-28b-c1",
+ "daf": "28b",
+ "pageReading": "Line 1 ends Rav Yehuda's words from 28a: once one side acquires, the other is obligated in the exchange. Lines 1-3: the Gemara supports this from the Mishnah's example of an ox for a cow. Lines 3-6: on the first thought, that a coin effects an exchange, 'how so' would add that produce does too, with meat for a live animal. Lines 7-9: this suits Rav Sheshet; what of Rav Nachman, for whom produce does not effect an exchange? Lines 9-11: for him the Mishnah speaks of money that is like an exchange, the value of an ox for a cow. Lines 11-15: the reason is Rabbi Yochanan's view that money acquires by Torah law and pulling is a decree (your wheat was burned), not made for an uncommon case. Lines 15-20: Reish Lakish, for whom pulling is explicit in the Torah, can explain the Mishnah only like Rav Sheshet, so he must hold like him. Lines 21-22: Mishnah: the Temple acquires with money, an ordinary person by possession; a declaration to the Temple is like handing over to an ordinary person. Lines 23-25: baraita on money: the treasurer acquires at the end of the world, an ordinary person only by pulling. Lines 26-28: baraita on declaration: this ox is a burnt offering, this house is consecrated; an ordinary person has not acquired, and the sentence is cut off. Line 29 is the catchword 'until'.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[0].label",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[6].label",
+    "sugyot[1].argumentFlow[6].text",
+    "sugyot[1].argumentFlow[7].label",
+    "sugyot[1].argumentFlow[7].text",
+    "sugyot[1].argumentFlow[8].text",
+    "sugyot[1].prerequisiteKnowledge[0]",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].misconceptions[1].misconception",
+    "sugyot[1].misconceptions[1].correction",
+    "sugyot[1].visualizableElements[2].item",
+    "sugyot[1].quizSeeds[1].question",
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "for Reish Lakish, who says that produce does not effect an exchange",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     8
+    ],
+    "quote": "אלא לר\"נ דאמר פירות לא עבדי חליפין"
+   },
+   "problem": "Rav Nachman and Reish Lakish are exchanged throughout this topic. Rav Nachman says that produce does not effect an exchange (lines 8, 18-19); Reish Lakish says that pulling is explicit in the Torah (lines 15-16) and is the one forced to hold like Rav Sheshet (line 20). The page summary and the source link notes have it right, so the screen also contradicts itself.",
+   "fix": "In every listed field exchange the two names back: Rav Nachman for the view that produce does not effect an exchange, Reish Lakish for the view that pulling is explicit in the Torah and the one who must hold like Rav Sheshet."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "One acquires, the other is exempt",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "כיון שזכה זה נתחייב בחליפין"
+   },
+   "problem": "The Hebrew says the other party becomes obligated, not exempt. The step's own text says obligated.",
+   "fix": "One acquires, the other is obligated"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three things, first",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "תרתי אתא לאשמועינן"
+   },
+   "problem": "Rashi says that the Mishnah comes to teach two things (tartei): a coin, and then other movable items.",
+   "fix": "two things, first ... and then other movable items"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion: The Mishnah's example of an ox for a cow supports reading its rule as one about exchanging items",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "דיקא נמי דקתני כיצד החליף שור בפרה או חמור בשור ש\"מ"
+   },
+   "problem": "The lines give a textual proof about how to read the Mishnah. No ruling is stated and nothing says that the halacha follows it.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "speaker: Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     11
+    ],
+    "quote": "ה\"ק יש דמים שהן כחליפין כיצד החליף דמי שור בפרה"
+   },
+   "problem": "The case is part of the Gemara's explanation of the Mishnah for Rav Nachman. Rabbi Yochanan is first cited afterwards, on line 11, for the reason.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     22
+    ],
+    "quote": "אמירתו לגבוה כמסירתו להדיוט"
+   },
+   "problem": "Nothing on the page speaks of later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that the animal is for a communal offering.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59,
+     59
+    ],
+    "quote": "בבהמה. קרבן צבור"
+   },
+   "problem": "The communal offering is Rashi's comment. The baraita in the Gemara says only that the treasurer gave money for an animal, and the topic's own overview credits Rashi.",
+   "fix": "Rashi explains that the animal is for a communal offering."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[59].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (P7)",
+   "quote": "a individual offering",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59,
+     59
+    ],
+    "quote": "קרבן צבור"
+   },
+   "problem": "The Hebrew says a communal offering, the opposite of an individual one.",
+   "fix": "a communal offering."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "He exchanged the value of an ox for a cow\" - he sold him an ox",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21,
+     21
+    ],
+    "quote": "ה\"ק יש דמים שהן כחליפין"
+   },
+   "problem": "This is the English of Rashi line 27. Line 21 gives the page reference 47a and the opening words 'This is what it is saying: there is money that is like an exchange'.",
+   "fix": "47a). \"This is what it is saying: there is money that is like an exchange\" -"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "47a). \"This is what it is saying: there is money that is like an exchange\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27,
+     27
+    ],
+    "quote": "החליף דמי שור בפרה. מכר לו שור"
+   },
+   "problem": "This is the English of Rashi line 21. Line 27 says: 'He exchanged the value of an ox for a cow' - he sold him an ox.",
+   "fix": "He exchanged the value of an ox for a cow\" - he sold him an ox"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "Catchword: 'Until' - printed at the foot of the page",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55,
+     55
+    ],
+    "quote": "נעל נעל אין מידי אחרינא לא וטעמא דרב ששת מלקיים כל דבר"
+   },
+   "problem": "This is the English of the catchword, line 60. Line 55 gives the verse reasons of Rav Nachman and Rav Sheshet.",
+   "fix": "\"shoe\" [Ruth 4:7]: a shoe, yes; something else, no. And Rav Sheshet's reason is from \"to confirm any matter\" [Ruth 4:7]: with any"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line; P1",
+   "quote": "a shoe, yes; something else, no. And Rav Sheshet's reason is from",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60,
+     60
+    ],
+    "quote": "עד"
+   },
+   "problem": "Line 60 is only the catchword 'until'. The English given is that of Rashi line 55.",
+   "fix": "Catchword: 'Until' - printed at the foot of the page to show how the next amud begins; it is not a comment of its own."
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-028b-l18].en"
+   ],
+   "severity": "S2",
+   "rule": "S2, added gloss and speaker against Rashi",
+   "quote": "a coin does not effect acquisition</b> by Torah law or by rabbinic law",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-028b-l18",
+    "quote": "ומטבע לא קני"
+   },
+   "problem": "The English makes 'a coin does not acquire' part of what Rav Nachman says, and by rabbinic and Torah law alike. Rashi (line 47) explains these words as Reish Lakish's own view, by Torah law. For Rav Nachman the Gemara has just explained the Mishnah through money that does acquire by Torah law (lines 9-12).",
+   "fix": "who says that produce does not effect exchange, and since according to Reish Lakish a coin does not effect acquisition by Torah law, in what manner does he establish the mishna?",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-028b-l09].en"
+   ],
+   "severity": "S3",
+   "rule": "S3, imprecise added gloss",
+   "quote": "Although this acquisition initially was to be an exchange, it is ultimately a purchase for money",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-028b-l09",
+    "quote": "יש דמים שהן כחליפין"
+   },
+   "problem": "Rashi (lines 25-33) describes an ox sold for a maneh and a cow then bought with that debt: it was given as money from the start and acquires like an exchange. The gloss says that it was initially to be an exchange, which also sits badly with its own earlier words 'sold his ox to another for an agreed sum of money'.",
+   "fix": "Although this money was given as payment, it acquires the cow without pulling, just as an exchange does.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 396,
+  "rashiLinesChecked": 60,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "The Tosefta reference in the shown English of segment l23: the Tosefta is not in the packet.",
+  "The Hebrew letters against a printed Vilna page.",
+  "Links to other pages (28a-s03, 29a-s01), beyond the context lines."
+ ]
+}

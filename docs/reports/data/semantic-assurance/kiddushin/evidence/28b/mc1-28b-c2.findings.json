@@ -1,0 +1,265 @@
+{
+ "reviewId": "mc1-28b-c2",
+ "daf": "28b",
+ "pageReading": "Lines 1-3: end of Rav Yehuda's statement from 28a (once one acquires the other is obligated in the exchange); the Gemara supports it from the Mishnah's ox for a cow. Lines 3-6: on the first thought that a coin effects exchange, how so means produce too effects exchange (meat of an ox for a cow). Lines 7-9: fine for Rav Sheshet, but what of Rav Nachman, who says produce does not. Lines 9-11: there is money that is like an exchange (value of an ox for a cow). Lines 11-15: the tanna holds like Rabbi Yochanan, money acquires by Torah law, pulling is a decree (your wheat was burned in the loft), made for the common and not the uncommon. Lines 15-20: for Reish Lakish (pulling is Torah law), fine if he holds like Rav Sheshet; if like Rav Nachman he cannot explain the Mishnah, so he must hold like Rav Sheshet. Lines 21-22: Mishnah, Temple acquires with money, ordinary person by possession, declaration to the Most High is like handing over. Lines 23-29: baraita explains money (treasurer, animal at the end of the world; ordinary person only on pulling) and declaration (this ox is an olah, this house is consecrated); ordinary person has not acquired until, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "the other one becomes exempt in an exchange",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "זה נתחייב בחליפין"
+   },
+   "problem": "The Hebrew says the other party becomes obligated, not exempt.",
+   "fix": "the other one becomes obligated in an exchange"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[0].label",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[6].label",
+    "sugyot[1].argumentFlow[6].text",
+    "sugyot[1].argumentFlow[7].label",
+    "sugyot[1].argumentFlow[7].text",
+    "sugyot[1].argumentFlow[8].text",
+    "sugyot[1].prerequisiteKnowledge[0]",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].misconceptions[1].correction",
+    "sugyot[1].visualizableElements[2].item",
+    "sugyot[1].quizSeeds[1].question",
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker: Rav Nachman and Reish Lakish exchanged through the topic",
+   "quote": "But for Reish Lakish, who says that produce does not effect an exchange",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "אלא לר\"נ דאמר פירות לא עבדי חליפין"
+   },
+   "problem": "Throughout this topic Reish Lakish and Rav Nachman are swapped. Rav Nachman says produce does not effect an exchange. Reish Lakish says pulling is explicit in the Torah (lines 15 and 16) and is the one who must hold like Rav Sheshet. The page summary has it right, so the screen also contradicts itself.",
+   "fix": "Exchange the two names in every listed field: Rav Nachman denies that produce effects an exchange; Reish Lakish says pulling is explicit in the Torah, is tested against Rav Sheshet and Rav Nachman, and must hold like Rav Sheshet."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: sentence about later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "גזרו בה רבנן מילתא דלא שכיח לא גזרו בה רבנן"
+   },
+   "problem": "Nothing on the page says anything about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3: ruling derived by the write-up",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "מילתא דלא שכיח לא גזרו בה רבנן"
+   },
+   "problem": "The page states no halachic ruling here; this is one step in explaining the Mishnah within a disputed discussion.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer: Rashi's case credited to the Gemara",
+   "quote": "The Gemara states that the buyer pulled the ox and owed its price",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "במנה ומשכו ונתחייב לו זה המנה"
+   },
+   "problem": "The story of the pulled ox, the debt and the cow is Rashi's; the Gemara says only that he exchanged the value of an ox for a cow.",
+   "fix": "Rashi explains that the buyer pulled the ox and owed its price"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The baraita takes each of the Mishnah's three rules",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "כיצד אמירתו לגבוה כמסירתו להדיוט"
+   },
+   "problem": "The baraita asks how so only twice (money, line 23; declaration, line 26), and for a declaration gives two examples, not three. The quiz answer itself lists only two.",
+   "fix": "The baraita takes two of the Mishnah's rules; What two examples does the baraita give"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "ת\"ר כיצד רשות הגבוה בכסף גיזבר"
+   },
+   "problem": "The treasurer case is the baraita introduced by תנו רבנן, not the Mishnah.",
+   "fix": "Baraita"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "P7: English does not translate this line",
+   "quote": "into money for another item, which means a coin: there are times",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "דיקא נמי. דלאו מטבע אתא לאשמועינן"
+   },
+   "problem": "This English belongs to another line (entry 24). The line says: it comes to teach us. It is also precise, for it does not come to teach about a coin. What is.",
+   "fix": "that it comes to teach us. \"It is also precise\" - that it is not about a coin that it comes to teach us. \"What is"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "P7: English does not translate this line",
+   "quote": "that it is not about a coin that it comes to teach us",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "דמים באחר דהיינו מטבע פעמים"
+   },
+   "problem": "This English belongs to entry 4. The line says: money for another item, which means a coin; there are times.",
+   "fix": "into money for another item, which means a coin: there are times"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "P7: English does not translate this line",
+   "quote": "as Rav Nachman established it: how does he explain our Mishnah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43
+    ],
+    "quote": "משיכה מפורשת. ויליף לה מאו קנה מיד עמיתך"
+   },
+   "problem": "This English belongs to entry 49. The line says: beforehand. Pulling is explicit, and he learns it from or acquire from the hand of your fellow.",
+   "fix": "beforehand. \"Pulling is explicit\" - and he learns it from \"or acquire from the hand of your fellow\" [Leviticus 25:14], and there is no difference"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "P7: English does not translate this line",
+   "quote": "\"Pulling is explicit\" - and he learns it from",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49
+    ],
+    "quote": "כדאוקמה ר\"נ היכי מתרץ לה למתניתין"
+   },
+   "problem": "This English belongs to entry 43. The line says: as Rav Nachman established it, how does he explain our Mishnah, both according to what was first thought.",
+   "fix": "as Rav Nachman established it: how does he explain our Mishnah, both according to what we first thought"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "the form is exempt to be canceled",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57
+    ],
+    "quote": "וצורתא עבידא דבטלה שהמלכות פוסלתה"
+   },
+   "problem": "The Hebrew says the form is liable to be cancelled, since the government can disqualify it. Exempt reverses this.",
+   "fix": "the form is liable to be canceled"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 160,
+  "rashiLinesChecked": 60,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Tosefta citation number in the English of segment l23 cannot be checked from the packet.",
+  "Glossary Hebrew and transliteration were read but not checked against any dictionary."
+ ]
+}

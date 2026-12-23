@@ -1,0 +1,321 @@
+{
+ "reviewId": "mc1-27a-c3",
+ "daf": "27a",
+ "pageReading": "Lines 1-4: Rabban Gamliel's words continue from 26b: a tenth is given to Yehoshua and its place rented to him; another tenth to Akiva ben Yosef for the poor, its place rented to him. Line 4: the Gemara infers that piling is required; lines 4-5: rejected, he did so to spare them trouble. Lines 5-9: Rava bar Yitzchak in Rav's name, two documents: write him the document (retracts about the document, not the field) and on condition that you write (retracts about both). Lines 9-14: Rav Chiyya bar Avin in Rav Huna's name, three documents; the third is written first by the seller and acquired wherever it is once the buyer takes possession. Lines 14-15: the Gemara infers piling is not required; 15-16: rejected, a document is the bridle of the land; 16-19: but it was linked to the Mishnah's rule on other property, so piling is not required. Lines 19-23: is agav required? Not taught, but neither is 'acquire'; halakha: piling no, agav and acquire yes. Lines 23-26: field by sale and goods by gift, learned from Yehoshua's tenth. Lines 26-31: field to one and goods to another; proof from Akiva turned aside twice (rented for the tithe; hand of the poor). Lines 31-33: Rava: only if he gave the money for all, otherwise in keeping with his money. Lines 33-42: baraita in support: money against document, both against possession, ten fields in ten countries. Line 43: catchword; the next sentence is left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].argumentFlow[6].speaker",
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rava's teaching that there are three ... In Rava's third kind ... Rava says that a document is acquired with the land wherever it is ... the third document, which Rava adds ... Rav Chiyya bar Avin, in the name of Rava ... In Rava's third case",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "ורב חייא בר אבין אמר רב הונא שלשה שטרות הן"
+   },
+   "problem": "The teaching of three documents is Rav Huna's, reported by Rav Chiyya bar Avin. The topic gives it to Rava, against the Hebrew, the shown English and the page summary.",
+   "fix": "Rav Huna in every one of these places."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].speaker",
+    "sugyot[0].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Huna bar Yitzchak, in the name of Rav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "דאמר רבא בר יצחק אמר רב"
+   },
+   "problem": "The one who reports Rav's teaching of two documents is Rava bar Yitzchak, not Rav Huna bar Yitzchak.",
+   "fix": "Rava bar Yitzchak, in the name of Rav"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Chiyya bar Avin, in the name of Rav Huna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "שמע מינה לא בעינן צבורים בה"
+   },
+   "problem": "Rav Huna's teaching ends with the document being acquired wherever it is. 'Learn from it that piling is not required' is the Gemara's inference from that teaching, answered by the Gemara's own rejection.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: Goods acquired together with land do not have to be piled on that land.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "לא בעינן צבורים בה"
+   },
+   "problem": "These lines end with the Gemara's inference 'learn from it' and state no halacha. The halacha is stated only in the next topic (lines 22 to 23), so the bottom line claims a ruling this topic's lines do not give.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "The Gemara rejects the proof from Yehoshua for a sale together with a gift.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "ומקומו מושכר לו ש\"מ"
+   },
+   "problem": "The Gemara accepts this proof ('learn from it') and raises no objection. The field also contradicts the topic's own resolution and aha moment.",
+   "fix": "The Gemara accepts the proof from Yehoshua for a sale together with a gift."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     31
+    ],
+    "quote": "מאי מושכר מושכר למעשר"
+   },
+   "problem": "Nothing on the page speaks of later practice; the topic ends with the two ways of turning the proof aside.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "which compares four ways of acquiring",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     38
+    ],
+    "quote": "כח שניהם מכח חזקה וכח חזקה מכח שניהם"
+   },
+   "problem": "The baraita compares three ways: money, a document and taking possession. There is no fourth.",
+   "fix": "which compares three ways of acquiring"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that this is about movable goods acquired by taking possession of land",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56,
+     57
+    ],
+    "quote": "דמטלטלין נקנין בחזקה דקרקע"
+   },
+   "problem": "This explanation, with the seller's intention that the buyer acquire everything, is Rashi's. Rava's words in the Gemara (line 31) say only 'when he gave the money for all of them'.",
+   "fix": "Rashi explains that this is about movable goods acquired by taking possession of land"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed meaning",
+   "quote": "for it is permitted for chaverim",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "שאסור לשהות לחברים דבר שאינו מתוקן"
+   },
+   "problem": "The Hebrew says forbidden. Because chaverim may not keep untithed food, Rabban Gamliel had to designate the tithes by name at once.",
+   "fix": "for it is forbidden for chaverim [those who are careful about tithes] to keep something that is not"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "\"Rented\" - that is a sale, and the tithe was",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45,
+     45
+    ],
+    "quote": "מאה צאן ולא קתני אגבן"
+   },
+   "problem": "This is the English of Rashi line 49. Line 45 says: a hundred sheep, and it does not teach 'by way of them a hundred sheep'; 'Until'.",
+   "fix": "a hundred sheep\", and it does not teach \"by way of it a hundred sheep\". \"Until"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "and it does not teach \"by way of it a hundred sheep\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49,
+     49
+    ],
+    "quote": "היינו מכר והמעשר היה"
+   },
+   "problem": "This is the English of Rashi line 45. Line 49 says: rented, that is a sale, and the tithe was.",
+   "fix": "\"Rented\" - that is a sale, and the tithe was"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "something that has a form [tzurah] on it, that is, a coin",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58,
+     58
+    ],
+    "quote": "אבל לא נתן לו דמי כל המטלטלין לא קנה מטלטלין בחזקה"
+   },
+   "problem": "This is the English of Rashi line 62. Line 58 explains Rava's case of a buyer who did not give the money for all the goods.",
+   "fix": "But if he did not give him the money for all the movable goods, he does not acquire movable goods by taking possession"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "But if he did not give him the money for all the movable goods",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62,
+     62
+    ],
+    "quote": "הכסף דבר שיש בו צורה היינו מטבע"
+   },
+   "problem": "This is the English of Rashi line 58. Line 62 explains 'the money' as something with a form on it, a coin, and begins the comment on a bill of divorce.",
+   "fix": "the money\" [vetzarta] - something that has a form [tzurah] on it, that is, a coin. \"Releases a Jewish woman\" - a bill of divorce"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S3",
+   "rule": "P16",
+   "quote": "The amud opens with Rabban Gamliel's words",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "נתון לו ליהושע"
+   },
+   "problem": "Rabban Gamliel is named only on 26b; these two fields name him without saying that the words continue from there. The step speakers carry the P15 mark, so a learner is not misled.",
+   "fix": "The amud opens in the middle of Rabban Gamliel's words, continued from 26b",
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-027a-l01].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 loose gloss",
+   "quote": "he transferred to the other Sages ownership of the land",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-027a-l01",
+    "quote": "וּמְקוֹמוֹ מוּשְׂכָּר"
+   },
+   "problem": "The Hebrew says that the place was rented to each of them, and Rashi speaks of a perutah as rent. The added gloss calls this ownership of the land.",
+   "fix": "he rented to the other Sages the land",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 616,
+  "rashiLinesChecked": 64,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "The Tosefta reference (Ketubot 2:3) and the Bava Batra and Bava Metzia page references in the shown English and in Rashi: these cannot be shown from the packet.",
+  "The related topics kiddushin-026b-s04 and kiddushin-027b-s01: only their context lines are in the packet."
+ ]
+}

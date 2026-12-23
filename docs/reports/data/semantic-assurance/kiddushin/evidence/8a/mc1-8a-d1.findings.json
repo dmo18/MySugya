@@ -1,0 +1,303 @@
+{
+ "reviewId": "mc1-8a-d1",
+ "daf": "8a",
+ "pageReading": "Lines 1-17: end of Rav Yosef's statement from 7b (an item worth money must also be set). He proves it from a baraita on a Hebrew slave: acquired with money, not with grain and vessels. Not that they never work (line 5, verse includes an item worth money); not that they are worth less than a perutah (6-7, even money fails); so they are worth it but not set (8). The other view: the baraita excludes chalipin (9-10). For Rav Nachman, who holds produce does not effect chalipin (11), the items are worth less than a perutah and the baraita uses a 'not necessary' style (12-17).\nLines 18-31: Rav Yosef's second proof, a baraita on redeeming a son with a calf or cloak, with or without naming five sela. He reads it as worth five but not set (21-23). Reply: not worth it, and the priest accepted it at that value, like Rav Kahana (24-27). Rav Ashi limits this to a great man who needs the cloth (27-29); Mar bar Rav Ashi paid thirteen for a cloth worth ten (29-31).\nLines 31-47: Rabbi Elazar: said a maneh, gave a dinar, she is betrothed and he completes it, like 'on condition', which Rav Huna in the name of Rav says is like 'from now' (31-36). Objection from a baraita: while counting, either may retract even at the last dinar (36-38). Answer: he said 'this maneh' (38-39). Challenge from the later clause (39-41); the later clause explains the first (41-43); support (43-44); support rejected (44-47). Rav Ashi: counting is different, her mind is on all of it (47).\nLines 47-51: the copper dinar: given at night or found among the coins (47-49). The bad dinar: Rav Pappa, passes with difficulty (49-50). Rava in the name of Rav Nachman: maneh promised and collateral left, not betrothed (50). Line 51 is the catchword; the statement continues on 8b.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].argumentFlow[0].speaker",
+    "sugyot[0].argumentFlow[1].speaker",
+    "sugyot[0].argumentFlow[2].speaker",
+    "sugyot[0].argumentFlow[3].speaker",
+    "sugyot[0].argumentFlow[4].speaker",
+    "sugyot[0].prerequisiteKnowledge[0]",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Nachman",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אמר רב יוסף מנא אמינא"
+   },
+   "problem": "The proof from the baraita, and the view that an item worth money must be set, are Rav Yosef's (named on line 1 here and on 7b lines 31 and 33). This topic gives them to Rav Nachman, who appears here only for the rule about produce and chalipin. The summary and topic 2 correctly say Rav Yosef.",
+   "fix": "Rav Yosef"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[6].label",
+    "sugyot[0].argumentFlow[6].text",
+    "sugyot[0].misconceptions[1].correction",
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Yosef",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "ולרב נחמן דאמר פירות לא עבדי חליפין"
+   },
+   "problem": "The one who says that produce cannot be used for chalipin is Rav Nachman, not Rav Yosef.",
+   "fix": "Rav Nachman"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "explained here in four ways",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     13
+    ],
+    "quote": "וכיון דלא קייצי לא"
+   },
+   "problem": "The page gives three explanations: the value is not set (line 8), chalipin is excluded (line 10), or the items are worth less than a perutah (lines 12-13). The sentence itself lists only three.",
+   "fix": "explained here in three ways"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "the son is redeemed when the priest rejects the item at that value",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "וכגון דקביל כהן עילויה"
+   },
+   "problem": "The son is redeemed because the priest accepts the item at five sela, not because he rejects it.",
+   "fix": "the son is redeemed when the priest accepts the item at that value"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: A cloth can be worth five sela to a great man",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "אמר רב אשי לא אמרן אלא כגון רב כהנא"
+   },
+   "problem": "No line states that the halacha follows this. Rav Ashi limits an explanation of a baraita; the write-up turned its own takeaway into a ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara makes the Mishnah a different case",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "מיתיבי התקדשי לי במנה"
+   },
+   "problem": "The source raised as an objection is a baraita (introduced by מיתיבי), as every other field of this topic says. There is no Mishnah on this page.",
+   "fix": "The Gemara makes the baraita a different case"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47
+    ],
+    "quote": "רב אשי אמר מונה והולך שאני דדעתה אכוליה"
+   },
+   "problem": "The page says nothing about later practice; it only gives two answers to the objection.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "מיתיבי התקדשי לי במנה"
+   },
+   "problem": "The objection from the baraita is raised by the Gemara. Rav Ashi speaks only on line 47, where he answers this objection.",
+   "fix": "Gemara, citing a baraita"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "retract? \"When he is counting it out it is different\" - and even though",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "ביה דכתיב גאולתו מכסף מקנתו:"
+   },
+   "problem": "The English does not translate this line; it is the translation of Rashi line 49. The two lines were exchanged.",
+   "fix": "with it, as it is written, \"his redemption out of the money of his purchase\"."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "with it, as it is written, \"his redemption out of the money of his purchase\".",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49
+    ],
+    "quote": "הדרא: מונה והולך שאני. ואע\"ג"
+   },
+   "problem": "The English does not translate this line; it is the translation of Rashi line 6. The two lines were exchanged.",
+   "fix": "retract? \"When he is counting it out it is different\" - and even though"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "anything\" - even if he gave it to the priest. \"Is it in his power?\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "מזומנין ליהנות מהם: לפדיון בני."
+   },
+   "problem": "The English does not translate this line; it is the translation of Rashi line 29. The two lines were exchanged.",
+   "fix": "they are ready to be enjoyed. \"For the redemption of my son\" -"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "they are ready to be enjoyed. \"For the redemption of my son\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "כלום. אפי' נתנו לכהן: כל כמיניה."
+   },
+   "problem": "The English does not translate this line; it is the translation of Rashi line 25. The two lines were exchanged.",
+   "fix": "anything\" - even if he gave it to the priest. \"Is it in his power?\" -"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "\"Where it was found among the coins\" - and she did not notice it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "לחזור הרשות בידו: מסתברא. דפרושי"
+   },
+   "problem": "The English does not translate this line; it is the translation of Rashi line 54. The two lines were exchanged.",
+   "fix": "to retract, he may do so. \"It is reasonable\" - that it is"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "to retract, he may do so. \"It is reasonable\" - that it is",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54
+    ],
+    "quote": "דאישתכח ביני זוזי. ולא הכירה בו"
+   },
+   "problem": "The English does not translate this line; it is the translation of Rashi line 44. The two lines were exchanged.",
+   "fix": "\"Where it was found among the coins\" - and she did not notice it"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 269,
+  "rashiLinesChecked": 57,
+  "segmentsChecked": 24
+ },
+ "notChecked": [
+  "Tosefta references given in the shown English (Bekhorot 6:4; Kiddushin 2:10): not on the page.",
+  "The printed text reads דרבה (line 30) and עליה (line 50) where the pointed text has דרבא and עליהם in brackets: which reading is right cannot be decided from the packet."
+ ]
+}

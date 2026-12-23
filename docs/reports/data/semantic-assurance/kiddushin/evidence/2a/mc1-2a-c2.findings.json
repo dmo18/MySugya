@@ -1,0 +1,305 @@
+{
+ "reviewId": "mc1-2a-c2",
+ "daf": "2a",
+ "pageReading": "Lines 1-9 Mishnah (anonymous): a woman is acquired in three ways (money, document, intercourse) and acquires herself in two (get, husband's death); for money Beit Shammai say a dinar or its worth, Beit Hillel a perutah or its worth, a perutah being one eighth of an Italian issar; a yevamah is acquired by intercourse and acquires herself by chalitzah or the yavam's death. Lines 9-15 Gemara: why 'the woman is acquired' here and 'the man betroths' there? Because it wants to teach money; money is learned by 'taking' 'taking' from Ephron's field (Deut 24:1; Gen 23:13), and that taking is called acquisition ('the field Abraham acquired'). Line 16 is the catchword; the discussion continues on 2b.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "acquires herself in three ways",
+   "problem": "The Mishnah says she acquires herself in two ways, not three.",
+   "fix": "acquires herself in two ways",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "וקונה את עצמה בשתי"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].argumentFlow[0].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "ree ways and three ways",
+   "problem": "The numbers are three ways to be acquired and two ways to acquire herself.",
+   "fix": "three ways and two ways (label: Three ways and two ways)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "וקונה את עצמה בשתי"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three amounts in the dispute",
+   "problem": "The dispute has two amounts, a dinar and a perutah.",
+   "fix": "the two amounts in the dispute",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "בדינר ובשוה דינר"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Beit Shammai; Beit Hillel",
+   "problem": "The opening rule is the anonymous Mishnah. Beit Shammai and Beit Hillel appear only on the amount of money (lines 4-5).",
+   "fix": "Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "נקנית בשלש דרכים"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / wrong layer",
+   "quote": "baraita",
+   "problem": "These words are the Mishnah's, not a baraita's.",
+   "fix": "Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "נקנית בכסף בשטר ובביאה"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction (liable/exempt)",
+   "quote": "though not to liable her from chalitzah",
+   "problem": "Rashi says these do not release (exempt) her from chalitzah; the text says 'liable' and is garbled.",
+   "fix": "though not to release her from chalitzah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "ולא לפוטרה מן החליצה"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later ruling)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "Nothing on the page mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "נקנית בביאה וקונה את עצמה"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later ruling)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "Nothing on the page mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15
+    ],
+    "quote": "השדה אשר קנה אברהם"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "problem": "This is an analytical discussion that continues onto the next amud; the lines state no ruling and no 'halacha follows'.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "גמר קיחה קיחה משדה"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 / S1 mistranslation",
+   "quote": "and we explain that we learn \"taking\" \"taking\" from the field of",
+   "problem": "The English belongs to another line (entry 28); this line says the woman is acquired to her husband, in three ways.",
+   "fix": "\"The woman is acquired\" - to her husband. \"In three ways\" - as it goes on to explain. And this",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "האשה נקנית. לבעלה"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 / S1 mistranslation",
+   "quote": "\"The woman is acquired\" - to her husband.",
+   "problem": "The English belongs to entry 1; this line says we explain that we learn 'taking' 'taking' from the field.",
+   "fix": "and we explain that we learn \"taking\" \"taking\" from the field of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "ומפרשינן דגמרינן קיחה"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 / S1 mistranslation",
+   "quote": "nor to exempt her from chalitzah, but only to disqualify her",
+   "problem": "The English belongs to entry 21; this line says 'with this intercourse', and all are derived from verses.",
+   "fix": "with this intercourse\". And all of them are derived from verses. The reason",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "בביאה זו וכולהו"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 / S1 mistranslation",
+   "quote": "with this intercourse\". And all of them are derived from verses.",
+   "problem": "The English belongs to entry 10; this line says nor to release her from chalitzah, but only to disqualify her.",
+   "fix": "nor to exempt her from chalitzah, but only to disqualify her",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "ולא לפוטרה מן החליצה"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 / S1 mistranslation",
+   "quote": "to become pure for her",
+   "problem": "מיטמא means to become impure for her (a kohen's burial impurity); the English says the reverse.",
+   "fix": "to become impure for her [when she dies]",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "יורשה ומיטמא לה"
+   }
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S3",
+   "rule": "P18 Hebrew term without gloss at first use",
+   "quote": "A yevamah is acquired through intercourse",
+   "problem": "yevamah, yavam, chalitzah, get and perutah appear in the summary with no short gloss at first use.",
+   "fix": "A yevamah (a childless man's widow, awaiting his brother) ... chalitzah (release ceremony) ... yavam (that brother)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "נקנית בביאה וקונה את עצמה"
+   },
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 90,
+  "rashiLinesChecked": 34,
+  "segmentsChecked": 6
+ },
+ "notChecked": [
+  "Whether the Rashi page references (3b, 4b, 5b, 11a, 41a, Yevamot 50a) lead to the stated discussions beyond the references themselves",
+  "Verse references in the shown English were checked from memory only"
+ ]
+}

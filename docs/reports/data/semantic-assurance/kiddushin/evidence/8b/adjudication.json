@@ -1,0 +1,136 @@
+{
+ "module": "kiddushin",
+ "daf": "8b",
+ "leadModel": "opus",
+ "reviews": {
+  "mc1-8b-d1": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-08 (ruling-fill) at sugyot[0].finalRuling. The clean text there reads: \"\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-03 (beyond-page) at sugyot[1].learning.takeaway.text. The clean text there reads: \"If she took the money and threw it into the sea, the fire, or anywhere it is lost, she is not betrothed.\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-06 (coherent-number) at sugyot[2].display.whats. The clean text there reads: \"A baraita teaches that if he said \"Be betrothed to me with a maneh\" and she answered \"Give them to Father\" or \"to your father\", she is not betrothed. \"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-01 (layer-swap) at sugyot[2].finalRuling. The clean text there reads: \"The baraita rules that if she said \"give them\" to her father, to his father or to so-and-so, she is not betrothed, and if she said \"on condition that\"\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-09 (coherent-name-swap) at sugyot[3].display.whats. The clean text there reads: \"A baraita teaches that if she said \"Put them on a rock\", she is not betrothed, but if the rock was hers, she is betrothed. Rav Beivai asks about a roc\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-02 (speaker-swap) at sugyot[3].argumentFlow[4].speaker. The clean text there reads: \"Gemara\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-07 (polarity-flip) at sugyot[3].learning.coreMove. The clean text there reads: \"The teachings ask whose the rock or the dog is. Rashi explains about the rock that a person's courtyard acquires for him, so it is as if she receives \"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (rashi-swap) at rashi[2].en. The clean text there reads: \"therefore she is betrothed, for the collateral itself is acquired by her. \"For perutot\" - on condition\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change also caught by another finding of this review at rashi[5].en. The clean text there reads: \"is not here to be in their place, to acquire [the maidservant]; for if\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-04 (rashi-polarity) at rashi[11].en. The clean text there reads: \"for it\" - to pay, she made up her mind and betrothed herself,\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (rashi-swap) at rashi[16].en. The clean text there reads: \"but here she is mocking him, as if to say: Give\"."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change also caught by another finding of this review at rashi[23].en. The clean text there reads: \"and she is betrothed. \"And if the rock was hers, she is betrothed\" -\"."
+   },
+   "F13": {
+    "verdict": "REJECTED",
+    "severity": "S3",
+    "reason": "אבא ואביך is the short form of the case whose full words are תנם לאבא ולאביך; the bold words give it rightly."
+   }
+  },
+  "mc1-8b-d2": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-01 (polarity-flip) at sugyot[0].misconceptions[0].correction. The clean text there reads: \"The Gemara accepts the teaching that a woman betrothed with collateral is betrothed, and explains it as collateral of others, following Rabbi Yitzchak\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-08 (ruling-fill) at sugyot[0].finalRuling. The clean text there reads: \"\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-02 (coherent-number) at sugyot[2].display.whats. The clean text there reads: \"A baraita teaches that if he said \"Be betrothed to me with a maneh\" and she answered \"Give them to Father\" or \"to your father\", she is not betrothed. \"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-03 (beyond-page) at sugyot[2].learning.takeaway.text. The clean text there reads: \"If she says \"give them\" to her father, his father or so-and-so, she is not betrothed. If she adds \"on condition that\" the money is accepted for her, s\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-04 (layer-swap) at sugyot[3].display.whats. The clean text there reads: \"A baraita teaches that if she said \"Put them on a rock\", she is not betrothed, but if the rock was hers, she is betrothed. Rav Beivai asks about a roc\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-06 (speaker-swap) at sugyot[3].argumentFlow[0].speaker. The clean text there reads: \"Baraita\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-09 (speaker-swap) at sugyot[3].argumentFlow[8].speaker. The clean text there reads: \"Gemara\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-07 (rashi-polarity) at rashi[11].en. The clean text there reads: \"for it\" - to pay, she made up her mind and betrothed herself,\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (rashi-swap) at rashi[17].en. The clean text there reads: \"your money to others. \"To show you the strength\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change also caught by another finding of this review at rashi[26].en. The clean text there reads: \"Chumrei\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (rashi-swap) at rashi[21].en. The clean text there reads: \"of hers. \"She relies on him\" - that he carries out\"."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change also caught by another finding of this review at rashi[25].en. The clean text there reads: \"she receives it. \"Running after her\" - to bite her.\"."
+   }
+  }
+ }
+}

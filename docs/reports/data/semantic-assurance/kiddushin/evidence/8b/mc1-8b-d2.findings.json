@@ -1,0 +1,257 @@
+{
+ "reviewId": "mc1-8b-d2",
+ "daf": "8b",
+ "pageReading": "L1-3: Rav Nachman's words quoted from 8a (no maneh, no collateral); Rava objects to Rav Nachman: betrothed with collateral she is betrothed; answer: collateral of others, per Rabbi Yitzchak. L3-6: Rabbi Yitzchak derives from Deut 24:13 that a creditor acquires collateral. L6-10: sons of Rav Huna bar Avin bought a maidservant for perutot, left silver; her price rose; Rabbi Ami: no perutot and no silver here. L10-19: baraita: she threw the maneh into sea/fire, not betrothed; Gemara asks about throwing it before him; answer: 'no need to say' style; sea/fire might be thought acceptance with a test of his temper. L19-23: baraita: give to my father/your father: not betrothed; on condition they accept for me: betrothed; why each father named. L22-28: same for ploni; both needed (reliance; closeness and gift). L28-30: baraita: on a rock not betrothed, her rock betrothed; Rav Beivai: rock of both, teiku. L30-33: loaf to a dog, her dog; Rav Mari: dog chasing her; benefit of rescue or Torah duty; teiku. L33-35: loaf to a poor person, even one dependent on her, not betrothed; reason. L35-36: story of a certain man who was selling begins (catchword).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of the argument",
+   "quote": "The Gemara rejects the teaching that a woman betrothed with collateral is betrothed",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "קידשה במשכון מקודשת התם במשכון דאחרים"
+   },
+   "problem": "The Gemara does not reject the teaching. It upholds it and explains that it speaks of collateral of others.",
+   "fix": "The Gemara does not reject the teaching that a woman betrothed with collateral is betrothed; it explains it as collateral of others, following Rabbi Yitzchak."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "התם במשכון דאחרים וכדרבי יצחק"
+   },
+   "problem": "The lines give a distinction answering an objection. No halachic ruling is stated on the page.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The same three rules are then taught about \"so-and-so\" ... in three ways ... one of the three teachings ... The three fathers do different work",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "תנא אבא להודיעך כח דרישא תנא אביך להודיעך כח דסיפא"
+   },
+   "problem": "There are two fathers (hers and his), two rules (not betrothed; betrothed on condition), two grounds of difference (reliance and closeness) and two teachings. The write-up says three.",
+   "fix": "\"The same two rules\", \"in two ways\", \"one of the two teachings\", \"The two fathers do different work\"."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added statement beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     23
+    ],
+    "quote": "מנת שיקבלם לי מקודשת וצריכא"
+   },
+   "problem": "Nothing on these lines speaks of doubt or of treating a doubt stringently.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "A Mishnah teaches that if she said \"Put them on a rock\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     28
+    ],
+    "quote": "ת\"ר התקדשי לי במנה תנם על גבי"
+   },
+   "problem": "The teaching is introduced by tanu rabbanan: it is a baraita, not a Mishnah.",
+   "fix": "A baraita teaches that if she said \"Put them on a rock\"..."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Beivai",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "ת\"ר התקדשי לי במנה תנם על גבי סלע אינה מקודשת"
+   },
+   "problem": "The ruling about the rock is the baraita's. Rav Beivai only asks the following question about a rock belonging to both.",
+   "fix": "Baraita"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[8].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Mari",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     35
+    ],
+    "quote": "ההוא גברא דהוה קא מזבין"
+   },
+   "problem": "The story is told anonymously by the Gemara; Rav Mari only asked about the running dog.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed meaning",
+   "quote": "Since she became exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11,
+     11
+    ],
+    "quote": "בתמיה מדאיחייבא"
+   },
+   "problem": "מדאיחייבא means since she became obligated (liable to pay), not exempt.",
+   "fix": "lost, would it be a betrothal? [This is said] in wonder. \"Since she became obligated"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English belongs to another line",
+   "quote": "she receives it. \"Running after her\" - to bite her.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17,
+     17
+    ],
+    "quote": "אבל כאן משטה היא בו"
+   },
+   "problem": "This line says she is mocking him; the English shown is that of entry 26.",
+   "fix": "but here she is mocking him, as if to say: Give"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English belongs to another line",
+   "quote": "but here she is mocking him, as if to say: Give",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26,
+     26
+    ],
+    "quote": "רץ אחריה לנושכה"
+   },
+   "problem": "This line says she receives it, then 'running after her' means to bite her; the English shown is that of entry 17.",
+   "fix": "she receives it. \"Running after her\" - to bite her."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English belongs to another line",
+   "quote": "for a person's courtyard acquires [for him], and it is as if",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21,
+     21
+    ],
+    "quote": "דאמר מקודשת דאע\"ג דלא קרוב"
+   },
+   "problem": "This line says she is betrothed even though he is not a relative; the English shown is that of entry 25.",
+   "fix": "that it says she is betrothed, even though he is not a relative"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English belongs to another line",
+   "quote": "that it says she is betrothed, even though he is not a relative",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25,
+     25
+    ],
+    "quote": "שחצרו של אדם קונה"
+   },
+   "problem": "This line says a person's courtyard acquires for him; the English shown is that of entry 21.",
+   "fix": "for a person's courtyard acquires [for him], and it is as if"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 27,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Tosefta 2:9 citation in the shown English cannot be verified from the packet."
+ ]
+}

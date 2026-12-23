@@ -1,0 +1,330 @@
+{
+ "reviewId": "mc1-24a-c4",
+ "daf": "24a",
+ "pageReading": "Lines 1-3: baraita, a woman may not redeem second tithe without a fifth; R. Shimon b. Elazar in R. Meir's name: she may. Lines 3-9: Gemara asks the case; husband's money and tithe (she is his agent) rejected; her money, his tithe (verse says a man) rejected; rather another gave her a maneh on condition she redeem with it, but we have heard them say the opposite. Line 9: Abaye, reverse. Lines 9-14: Rava, do not reverse; tithe from her father's house; R. Meir: property of hekdesh, husband does not acquire; Rabbis: ordinary property, he acquires, so she is his agent. Lines 14-18: baraita, slave goes free by tooth, eye, limb tips; Gemara derives limb tips from tooth and eye (exposed, do not return). Lines 18-22: objection from two verses that come as one; answer: needed; if only tooth had been written I would say even (cut off; catchword).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "and we apply to it \"a man from his tithe\". And Rabbi Meir",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "במעשר שני שהוא משדה בעלה"
+   },
+   "problem": "The English is not a translation of this printed Rashi line; it belongs to a different line.",
+   "fix": "\"A woman may not redeem second tithe\" - It enters our mind [at this stage] that this is second tithe from her husband's field,"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "It enters our mind [at this stage] that this is second tithe from her husband's field",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "איש ממעשרו קרינא ביה"
+   },
+   "problem": "The English is not a translation of this printed Rashi line; it belongs to a different line.",
+   "fix": "and we apply to it \"a man from his tithe\". And Rabbi Meir"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "holds that he transferred it to her herself only",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "ומעשר דידיה. משדותיו"
+   },
+   "problem": "The English is not a translation of this printed Rashi line; it belongs to a different line.",
+   "fix": "of melog [the wife's own property, whose produce goes to the husband]. \"And his tithe\" - From his fields."
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "of melog [the wife's own property, whose produce goes to the husband]",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "לדידה גופה לא אקני"
+   },
+   "problem": "The English is not a translation of this printed Rashi line; it belongs to a different line.",
+   "fix": "holds that he did not transfer it to her herself, except"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "It was taught: he goes out through a tooth and an eye",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "ממון גבוה הוא ואכילתו"
+   },
+   "problem": "The English is not a translation of this printed Rashi line; it belongs to a different line.",
+   "fix": "is the property of the Most High, and that eating it is from the table of the Most High."
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "is the property of the Most High, and that eating it is from the table of the Most High",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "תנא יוצא בשן ועין"
+   },
+   "problem": "The English is not a translation of this printed Rashi line; it belongs to a different line.",
+   "fix": "\"It was taught: he goes out through a tooth and an eye\" - This refers to our Mishnah. \"The tips of the limbs\" - They are twenty-four,"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "ואיפכא שמענא"
+   },
+   "problem": "The objection 'we have heard them say the opposite' is the Gemara's own; Abaye speaks only after it, to answer it.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita, first opinion (continued from 23b)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "אמר אביי איפוך"
+   },
+   "problem": "'Reverse' is said by Abaye, not by the baraita's first opinion.",
+   "fix": "Abaye"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three sides",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     13
+    ],
+    "quote": "ור\"מ לטעמיה דאמר"
+   },
+   "problem": "The dispute and the contradiction have two sides, Rabbi Meir and the Rabbis, not three.",
+   "fix": "the two sides"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "rejects three possibilities",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     7
+    ],
+    "quote": "אילימא בזוזי דבעל ומעשר דבעל"
+   },
+   "problem": "Only two cases are rejected (his money and his tithe; her money and his tithe). The third is the one the Gemara adopts.",
+   "fix": "rejects two possibilities"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "There are three answers to the contradiction",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "אמר אביי איפוך רבא אמר לעולם לא"
+   },
+   "problem": "Only two answers are given, Abaye's and Rava's; the field itself names only those two and then says 'the three answers'.",
+   "fix": "There are two answers to the contradiction ... does not choose between the two answers here."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "ממון הדיוט הוא וקני ליה בעל"
+   },
+   "problem": "Nothing on the page says anything about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "מה שן ועין מומין שבגלוי"
+   },
+   "problem": "The page and its Rashi say nothing about the Rambam's ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "ואימא ניהוו שן ועין כשני כתובים"
+   },
+   "problem": "The lines state no ruling; this is a derivation whose discussion is still open and cut off at the foot of the amud.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states the objection the other way",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "מדלא כתיב אחד ונגמור כולהו מיניה"
+   },
+   "problem": "The reasoning that one could have been written and the others learned from it is Rashi's; the Gemara only says that two verses that come as one do not teach.",
+   "fix": "Rashi explains the objection the other way: ..."
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S3",
+   "rule": "P18 common terminology",
+   "quote": "leprous marks",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "ושנויים אצל נגעים"
+   },
+   "problem": "'Leprous' is an old translation word; the term learners use is tzara'at marks or nega'im.",
+   "fix": "tzara'at marks (nega'im)",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 38,
+  "segmentsChecked": 8
+ },
+ "notChecked": [
+  "Sugya ids in requiresUnderstanding and relatedSugyot could not be resolved from the packet.",
+  "The Exodus and Negaim citations were checked from memory only."
+ ]
+}

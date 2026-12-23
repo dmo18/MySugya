@@ -1,0 +1,251 @@
+{
+ "reviewId": "mc1-7a-d2",
+ "daf": "7a",
+ "pageReading": "Lines 1-21: end of Rava's statement begun on 6b: three betrothals (from a guarantor, lines 1-4; from a Canaanite slave, 4-8; from both, 9-13), then the Gemara objects that the guarantor differs and answers from the slave (13-17), objects that the slave differs and answers from the guarantor (17-21). Lines 21-31: Rava asks about a woman giving the maneh; Mar Zutra in Rav Pappa's name says betrothed; Rav Ashi objects from property acquired along with property (Mishnah); answer: an important man. Lines 31-37: stated in Rava's name, the same for money; why both are needed (Reish Lakish; waiving). Lines 37-42: Rava on half of me / half of you; Abaye objects; Rava answers. Lines 42-46: Mar Zutra son of Rav Mari to Ravina: should it spread, as with an animal's leg; answer: another mind. Lines 46-48: comparison to Rabbi Yochanan's animal of two partners; three things learned (list on 7b). Line 49 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "learned from three sources together",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "מקודשת מדין שניהם"
+   },
+   "problem": "The third case is derived from the two of them (guarantor and Canaanite slave), not three sources; the same sentence names only two.",
+   "fix": "The third case is learned from two sources together."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page / P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "מקודשת מדין שניהם"
+   },
+   "problem": "The page states no verdict that the halacha follows this; the field also gives a derivation where a ruling belongs.",
+   "fix": "State only Rava's rulings: she is betrothed in all three cases."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that the slave's owner, who transfers him to freedom, acquires the money he receives for the redemption.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "הך דקא מקני קא קני"
+   },
+   "problem": "The Gemara says only that there the one who transfers acquires. The owner, freedom and redemption money are Rashi's explanation.",
+   "fix": "Rashi explains that the slave's owner, who transfers him to freedom, acquires the money he receives for the redemption."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (Rava and Rav Pappa exchanged)",
+   "quote": "Rav Pappa asked",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     23
+    ],
+    "quote": "בעי רבא הילך מנה ואקדש"
+   },
+   "problem": "Rava asks the question and Mar Zutra answers in the name of Rav Pappa. The topic says Rav Pappa asks and Mar Zutra answers in Rava's name, contradicting the summary and its own source note 'Rava asks'.",
+   "fix": "Rava asks; Mar Zutra says in the name of Rav Pappa that she is betrothed."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction",
+   "quote": "an important man, who rejects it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "דקא מקבל מתנה מינה"
+   },
+   "problem": "The important man accepts the gift; his accepting it is the benefit that makes the betrothal.",
+   "fix": "A woman giving a maneh to an important man, who accepts it"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "אבל קידושין אימא לא צריכא"
+   },
+   "problem": "Nothing on the page says anything about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Reish Lakish",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "אשמועינן ממונא משום דאיתיהיב למחילה"
+   },
+   "problem": "The argument 'if he had taught us money' is the Gemara's; Reish Lakish's saying ends at the two bodies / widow line.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en",
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English of two lines exchanged)",
+   "quote": "that a person is allowed to waive it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "וכשנתנו לו"
+   },
+   "problem": "Rashi 1 and Rashi 49 carry each other's English.",
+   "fix": "rashi[1]: \"And I will be betrothed to you\" - and when he gave it to him... ; rashi[49]: that a person is allowed to waive it: \"'A woman', said"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en",
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English of two lines exchanged)",
+   "quote": "and you shall take them as an inheritance",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "עצמו בכסף"
+   },
+   "problem": "Rashi 7 and Rashi 22 carry each other's English.",
+   "fix": "rashi[7]: himself with money through others, for others; rashi[22]: \"and you shall take them as an inheritance, to inherit as a possession\":"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 meaning reversed",
+   "quote": "the guarantor becomes exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "שהערב משתעבד"
+   },
+   "problem": "The Hebrew says the guarantor becomes obligated, the opposite of exempt.",
+   "fix": "that the guarantor becomes obligated"
+  },
+  {
+   "id": "F11",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-007a-l21].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 loose gloss",
+   "quote": "as derived by way of a verbal analogy",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-007a-l21",
+    "quote": "נְכָסִים שֶׁיֵּשׁ לָהֶם"
+   },
+   "problem": "Rashi here says a person is compared to land by juxtaposition in the verse (הוקש, Leviticus 25), not by a verbal analogy.",
+   "fix": "as derived by way of a juxtaposition in the verse",
+   "doubt": true
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S3",
+   "rule": "S3 loose speaker label",
+   "quote": "Reish Lakish",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "כדריש לקיש"
+   },
+   "problem": "The step's text opens with the Gemara's own words 'This is like Reish Lakish' and cites him; the speaker is the Gemara citing Reish Lakish.",
+   "fix": "Gemara, citing Reish Lakish",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 190,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "Rashi's reference to Mishnah 22b and the Sefaria references to 26a and Tosefta Temurah could not be verified from the packet"
+ ]
+}

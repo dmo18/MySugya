@@ -1,0 +1,312 @@
+{
+ "reviewId": "mc1-7b-c1",
+ "daf": "7b",
+ "pageReading": "Lines 1-2: end of the three conclusions announced on 7a: living animals are deferred, deferral from the start is deferral, there is deferral in value. Lines 2-16: Rava's chain: half a perutah for each half (divided, or counting on?); a perutah for each half (divided, or all within the day counts on?); one today and one tomorrow (divided, or begins now and is completed tomorrow?); your two halves with a perutah (said at one time, or no betrothal in halves at all?). Teiku. Lines 16-19: Rava: two daughters to two sons for a perutah: follow giver and receiver, or the couples? Teiku. Lines 19-23: Rav Pappa: your daughter and your cow: half a perutah each, or a perutah for the daughter and the cow by pulling? Teiku. Lines 23-26: Rav Ashi: your daughter and your land: half each, or the land by possession? Teiku. Lines 26-32: a man betrothed with silk: Rabbah needs no appraisal, Rav Yosef does. 'For whatever it is worth': all agree none is needed. Fifty and not worth it: not worth it. They disagree at fifty and worth fifty: Rabbah, it is worth fifty; Rav Yosef, a woman is not expert and does not rely. Lines 32-34: another version, they disagree also at 'whatever it is worth'; Rav Yosef: what is worth money is like money, just as money is fixed, cut off; 'af' is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rashi also mentions views that disagree with the first three conclusions.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "ולא אמרינן אין דיחוי"
+   },
+   "problem": "Rashi cites an opposing view (ואיכא למ\"ד) only for the first two conclusions (entries 1 and 4). On the third he only says ולא אמרינן, 'we do not say', and cites no one.",
+   "fix": "Rashi also mentions views that disagree with the first two conclusions."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "חל עלה תורת דיחוי לדחות"
+   },
+   "problem": "Nothing on the page, in Gemara or Rashi, speaks of later practice. The sentence is invented.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number; contradicts the context lines",
+   "quote": "an animal owned by three partners",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "בעלי חיים נדחים"
+   },
+   "problem": "The context line 7a:47 reads בהמה של שני שותפין, an animal of two partners (Hebrew quoted here from the conclusion drawn from that case, since 7a lines are not citable). The rest of the item, one half and the other half, also needs two.",
+   "fix": "an animal owned by two partners"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "Rashi mentions the other view as one that agrees.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "דפליג ואמר אין דיחוי אלא בנראה"
+   },
+   "problem": "Rashi says that the other view disagrees (דפליג): it holds that deferral applies only to what was fit and then deferred.",
+   "fix": "Rashi mentions the other view as one that disagrees."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "בעי רבא"
+   },
+   "problem": "The question is Rava's (בעי רבא), as the step's own source note and the topic text say. It is labelled Gemara.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states the second side: he has in mind to finish it today.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "הואיל ובדעתיה לגומרו"
+   },
+   "problem": "The reason that he has in mind to finish it today is Rashi's explanation, not a statement of the Gemara, which says only כל ביומיה מונה והולך הוא.",
+   "fix": "Rashi explains the second side: he has in mind to finish it today."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: Rava asks when words about two halves are one statement and when they are divided, and the discussion ends with teiku.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "מתקדשת לחצאין כלל תיקו"
+   },
+   "problem": "The topic ends in teiku, so there is no conclusion for the halacha to follow, and the page states none. The bottom line must be empty.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "בעי רב פפא בתך ופרתך בפרוטה"
+   },
+   "problem": "The daughter and cow question is Rav Pappa's, not Rav Ashi's. The two names are exchanged throughout the topic, which also contradicts the page summary and the shown English. In coreTension and coreMove the names stand in the wrong order.",
+   "fix": "Rav Pappa asks about the daughter and the cow; in coreTension and coreMove write 'Rav Pappa and Rav Ashi'."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[6].speaker",
+    "sugyot[2].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Pappa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "בעי רב אשי בתך וקרקעך בפרוטה"
+   },
+   "problem": "The daughter and land question is Rav Ashi's, not Rav Pappa's (the other half of the same exchange of names).",
+   "fix": "Rav Ashi asks about the daughter and the land."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "and even so the law of deferral took effect on it, to put it off",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "אין דיחוי אלא בשחוטין אבל בעלי חיים שנדחו"
+   },
+   "problem": "The English does not translate this line. It is the English of line 11, and says that deferral took effect where this line gives the view that living animals are not deferred.",
+   "fix": "that there is deferral only in slaughtered animals, but living animals that were deferred become fit again; and according to him"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed word",
+   "quote": "who agrees and says",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "דפליג ואמר"
+   },
+   "problem": "דפליג means 'who disagrees'. The English reverses it.",
+   "fix": "who disagrees and says, that there is deferral only in what was fit"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "that there is deferral only in slaughtered animals, but living animals that were deferred become fit again; and according to him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "חל עלה תורת דיחוי לדחות"
+   },
+   "problem": "The English does not translate this line. It is the English of line 2 and states the opposing view, while this line says that the law of deferral did take effect.",
+   "fix": "and even so the law of deferral took effect on it, to put it off"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "your daughter with a perutah\" - for he surely knows that with less",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "ליקרב: פסקה. והוה ליה כמקדש"
+   },
+   "problem": "The English is that of line 24 (the daughter and the cow). This line ends the comment on deferral and begins the one on 'he divided it'.",
+   "fix": "to be offered. \"He divided it\" - and he is like one who betroths"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "to be offered. \"He divided it\" - and he is like one who betroths",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "בתך בפרוטה. דמידע ידע דבבציר"
+   },
+   "problem": "The English is that of line 14. This line quotes 'your daughter with a perutah' and says that he surely knows that with less than that she is not betrothed.",
+   "fix": "your daughter with a perutah\" - for he surely knows that with less"
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-007b-l26].en"
+   ],
+   "severity": "S3",
+   "rule": "S3, added gloss",
+   "quote": "necessary,</b> as they are certainly worth more than one <i>peruta</i>. <b>Rav Yosef",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-007b-l26",
+    "quote": "אָמַר: לָא צְרִיכִי שׁוּמָא"
+   },
+   "problem": "The added reason for Rabbah fits the case of 'any amount'. In the first version, which follows at once, the dispute is where he said fifty, and Rabbah's stated reason is that the silk is worth fifty (line 31).",
+   "fix": "Drop the added reason, or give Rabbah's own: as they are in fact worth the sum he named.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 458,
+  "rashiLinesChecked": 37,
+  "segmentsChecked": 13
+ },
+ "notChecked": [
+  "Letters of the Hebrew against a printed Vilna page",
+  "Rashi's references to Yoma 64a and Sukkah 33b, which are not in the packet"
+ ]
+}

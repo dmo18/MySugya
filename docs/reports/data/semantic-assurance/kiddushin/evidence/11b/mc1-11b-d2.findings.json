@@ -1,0 +1,272 @@
+{
+ "reviewId": "mc1-11b-d2",
+ "daf": "11b",
+ "pageReading": "Lines 1-6: a challenge (continuing the question opened at the end of 11a) from the claim: the verse says money or vessels, the Mishnah says the judges' oath needs a claim of two silver and an admission of a peruta; answer: money is like vessels (two) and vessels like money (significant). Lines 6-8: second tithe, a Mishnah on exchanging a sela from tithe coins; answer: 'the money' includes more. Lines 8-11: consecrated property, Shmuel: worth a maneh redeemed for a peruta is redeemed; answer: learned from tithe. Lines 11-18: betrothal, Beit Hillel say a peruta; is Rav Asi like Beit Shammai? Rather he said (Rav Yehuda in his name): every fixed sum in the Torah is Tyrian, rabbinic money is provincial. Lines 18-22: what is new, the Mishnah already says five, thirty, fifty, hundred are in the holy shekel by Tyrian maneh. Lines 22-26: the second clause was needed: baraita, one who strikes gives a sela, meaning half a zuz, not four, as people call half a zuz isteira. Lines 27-29: Reish Lakish: Beit Shammai's reason is like Chizkiyah, who derives that she deducts from her redemption. Lines 29-34: fine if a dinar was given, but from a peruta what is deducted? Perhaps the Torah means with a dinar she deducts, with a peruta not at all. Line 35: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].quizSeeds[0].answer",
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Just as vessels are three, so silver is three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "מה כלים שנים אף"
+   },
+   "problem": "The page says two throughout (שתי כסף, כלים שנים, כסף שנים); these fields say three.",
+   "fix": "Replace 'three' with 'two' (two silver coins, two vessels) in every listed field."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "we learned in a baraita about one who exchanges a sela",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "ותנן הפורט סלע"
+   },
+   "problem": "ותנן introduces a Mishnah, not a baraita.",
+   "fix": "'and we learned in a Mishnah about one who exchanges a sela...'"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "כסף קצוב האמור בתורה"
+   },
+   "problem": "Nothing on the page or in its Rashi says anything about treating a doubt stringently.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "מאי סלע פלגא דזוזא"
+   },
+   "problem": "A later ruling is added that neither the page nor Rashi mentions.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that Beit Shammai learn the betrothal of a woman from the Hebrew maidservant, and that the Gemara objects before Rabbi Shimon ben Lakish finishes his words.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     68
+    ],
+    "quote": "ולקמיה מסיק מילתיה"
+   },
+   "problem": "This is Rashi's explanation; the Gemara on this amud states neither point.",
+   "fix": "'Rashi explains that Beit Shammai learn the betrothal of a woman from the Hebrew maidservant, and that the Gemara objects before Rabbi Shimon ben Lakish finishes his words.'"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Chizkiyah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "ודלמא ה\"ק"
+   },
+   "problem": "The objection 'perhaps this is what the Torah says' is the Gemara's, raised against the argument; Chizkiyah does not say it.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: Does the verse about deducting show that a maidservant is not acquired for a peruta, or does it speak of a case where a dinar was given?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "ודלמא ה\"ק"
+   },
+   "problem": "The amud ends on an open objection and states no ruling; a question is presented as halacha.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "his master when he comes to redeem himself: \"For such and such you bought me, and you could make me serve",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "קרא דוקא כסף"
+   },
+   "problem": "The English belongs to a different Rashi line; this line says 'the verse had written silver exactly, granted that a ma'ah'.",
+   "fix": "the verse means silver exactly, granted that a ma'ah"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "the verse means silver exactly, granted that a ma'ah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62
+    ],
+    "quote": "אדוניו כשבא לפדות"
+   },
+   "problem": "The English belongs to a different Rashi line; this line is about the slave's master when he comes to redeem himself.",
+   "fix": "his master when he comes to redeem himself: \"For such and such you bought me, and you could make me serve"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "it was to teach us: just as vessels are two, so silver",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "התם טענו שני מחטין"
+   },
+   "problem": "The English belongs to another Rashi line; this line says that there, if he claimed two needles, he is liable through admitting.",
+   "fix": "there: if he claimed two needles from him, he is liable through admitting"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "there: if he claimed two needles from him, he is liable through admitting",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "לאשמועינן מה כלים שנים"
+   },
+   "problem": "The English belongs to another Rashi line; this line says 'to teach us: just as vessels are two, so silver'.",
+   "fix": "to teach us: just as vessels are two, so silver"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "meaning that he is exempt for vessels of any value at all",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "שיתחייב בכלים בכל"
+   },
+   "problem": "שיתחייב means he is liable, the opposite of exempt.",
+   "fix": "meaning that he is liable for vessels of any value at all. And our teachers"
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-011b-l18].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation that changes the meaning",
+   "quote": "which is <b>one hundred dinars in Tyrian</b> coinage",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-011b-l18",
+    "quote": "בְּמָנֶה צוֹרִי"
+   },
+   "problem": "The English says the sacred shekel is one hundred dinars. במנה צורי reckons the shekel by the Tyrian maneh; Rashi (lines 53-54) says twenty-five holy shekels make a Tyrian maneh.",
+   "fix": "in the sacred shekel, reckoned by the Tyrian maneh (twenty-five sacred shekels to a maneh of one hundred dinars)"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 445,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "External cross-references in the shown English (Bekhorot 49b, Ma'aser Sheni 2:8, Shevuot 38b) are not shown on the page.",
+  "Source link segment/line pairs were checked against Vilna lines only as printed in the packet."
+ ]
+}

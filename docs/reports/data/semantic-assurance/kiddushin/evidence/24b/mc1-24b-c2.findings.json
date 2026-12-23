@@ -1,0 +1,294 @@
+{
+ "reviewId": "mc1-24b-c2",
+ "daf": "24b",
+ "pageReading": "L1-3 end of the why-both-verses answer (milk tooth needs 'eye'; 'eye' alone would exclude a tooth). L3-9 klal uferat, then klal uferat uchelal: exposed blemish that does not return. L9-13 objection that it should also stop working; baraita of the loosened bone; answer: ribuya. L14-17 hand that withered and will recover does not free. L17-21 baraita: R. Shimon, Eliezer, Akiva need a get; R. Meir, Tarfon not. L21-25 the deciders' compromise; penalty corrected to exposition of the Sages. L25-29 R. Shimon learns shiluach from a wife; R. Meir from word order. L29-32 baraita: blow on eye or ear frees, opposite does not. L32-38 Rav Shemen to Rav Ashi from rooster, horse and donkey. L38-42 a person frightens himself; baraita of frightening. L42-48 two baraitot: use now / use before. L48-51 why both are needed. L51-53 doctor master; R. Shimon b. Gamliel requires intent. L53-56 Rabbis use the verse for R. Elazar's fetus; the other derives from shachet shichatah, Rabbis do not expound. L56-57 Rav Sheshet: blind eye gouged out frees, missing limb. L57-58 baraita on birds. L58 Rav Chiya bar Ashi in Rav's name, cut off; L59 catchword. No ruling is given on the get dispute or the doctor dispute.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "Rabbi Meir, in the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "ר\"מ אומר אינו צריך"
+   },
+   "problem": "Rabbi Meir's view is part of the baraita opened by Tanu Rabbanan, not a Mishnah.",
+   "fix": "Rabbi Meir, in the baraita"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "אי כתב חפשי לבסוף"
+   },
+   "problem": "Nothing on the page or in Rashi mentions the Rambam or any ruling in this dispute; it is left undecided.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "he expounds this verse, which is said about all (a generalization)",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "בצרורות משלם נזק שלם"
+   },
+   "problem": "The line says 'with pebbles he pays full damage: and they broke the'; the English is another line's text.",
+   "fix": "with pebbles [that its feet sent flying] - he pays full damage. \"And they broke the"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "with pebbles [that its feet sent flying] - he pays full damage",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57
+    ],
+    "quote": "האי קרא דריש"
+   },
+   "problem": "The line says 'he expounds this verse which is said about all'; the English is another line's text.",
+   "fix": "he expounds this verse, which is said about all (a generalization)"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "he cannot use it, even though he did not blind it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "הבא פתאום"
+   },
+   "problem": "The line says 'that comes suddenly. And it grew dim - and it was not blinded'; the English is line 37's.",
+   "fix": "that comes suddenly. \"And it grew dim\" - and it was not blinded"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "that comes suddenly. \"And it grew dim\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "דאין יכול להשתמש"
+   },
+   "problem": "The line says 'he cannot use it, even though he did not blind it'; the English is line 33's.",
+   "fix": "that he cannot use it, even though he did not blind it"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed (exempt / liable)",
+   "quote": "he is liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47
+    ],
+    "quote": "להוציא עוברה פטור"
+   },
+   "problem": "Rashi says patur, exempt; the English says liable.",
+   "fix": "to take out her fetus, he is exempt,"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Another baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50,
+     51
+    ],
+    "quote": "ואי אשמועינן הא"
+   },
+   "problem": "This step is the Gemara's explanation of why both baraitot are needed, not a baraita.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "In these three baraitot",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45
+    ],
+    "quote": "תניא אידך"
+   },
+   "problem": "The topic has two baraitot (the first and 'another'), not three.",
+   "fix": "In these two baraitot"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed (exempt / obligated)",
+   "quote": "is obligated",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     55
+    ],
+    "quote": "שבמעיה פטור"
+   },
+   "problem": "Rabbi Elazar says the master who blinded the fetus is exempt.",
+   "fix": "... blinded the fetus inside her is exempt."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     56
+    ],
+    "quote": "לא דריש"
+   },
+   "problem": "The page states no halachic ruling; the dispute between the first opinion and Rabban Shimon ben Gamliel is left undecided, and the field holds a takeaway presented as halacha.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].display.whats",
+    "sugyot[5].learning.coreMove",
+    "sugyot[5].learning.resolution",
+    "sugyot[5].learning.takeaway.text",
+    "sugyot[5].argumentFlow[0].speaker",
+    "sugyot[5].misconceptions[0].correction",
+    "sugyot[5].quizSeeds[0].question",
+    "sugyot[5].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Chiya bar Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     56
+    ],
+    "quote": "א\"ר ששת הרי שהיתה עינו סמויה"
+   },
+   "problem": "The ruling about the blind eye that was gouged out is Rav Sheshet's, not Rav Chiya bar Ashi's.",
+   "fix": "Rav Sheshet"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].argumentFlow[5].speaker",
+    "sugyot[5].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Sheshet",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     58
+    ],
+    "quote": "א\"ר חייא בר אשי אמר רב"
+   },
+   "problem": "The statement cut off at the foot of the amud is by Rav Chiya bar Ashi in the name of Rav, not Rav Sheshet.",
+   "fix": "Rav Chiya bar Ashi, in the name of Rav"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S3",
+   "rule": "P5",
+   "quote": "Being exempt here is not the end of the matter",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "פטור מדיני אדם וחייב בדיני שמים"
+   },
+   "problem": "The slave case is about not going free, not an exemption; the wording carries the frightening baraita's liability to Heaven over to it.",
+   "fix": "The baraita brought in support adds that one who frightens another is exempt in human law but liable in the law of Heaven.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 788,
+  "rashiLinesChecked": 67,
+  "segmentsChecked": 22
+ },
+ "notChecked": [
+  "The Tosefta citations in the shown English",
+  "The reasons given for related topics on 24a and 25a beyond the context lines"
+ ]
+}

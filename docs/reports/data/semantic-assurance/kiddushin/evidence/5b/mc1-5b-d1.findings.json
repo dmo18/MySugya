@@ -1,0 +1,267 @@
+{
+ "reviewId": "mc1-5b-d1",
+ "daf": "5b",
+ "pageReading": "Lines 1-14: the amud opens inside Rav Huna's a fortiori from 5a, as the Gemara has put it: chuppah completes, so should it not acquire? Objection: money redeems consecrated property and second tithe; intercourse shows otherwise; but intercourse acquires a yevamah; money shows otherwise. Common side: they acquire elsewhere and here, so too chuppah (3-7). Objection: their benefit is great; a document shows otherwise; but it releases a Jewish woman; money and intercourse show otherwise; the common side again (7-12). Objection: all exist against her will; for Rav Huna, money in marriage is not found so (13-14). Lines 15-24: Rava has two refutations (three, not four; chuppah completes only by way of kiddushin). Abaye answers Rava: the tanna teaches only what is explicit; and Rav Huna's own argument is that money does not complete after money, while chuppah does. Lines 24-39: baraita: he gave and he spoke, betrothed; she gave and she spoke, not. Rav Pappa: the two clauses imply opposite results for he gave and she spoke. First clause exact, second kedi nasvah; rejected, since it would contradict the first. Two readings: as if she gave and spoke, no betrothal; or uncertain, with rabbinic concern. Lines 39-48: Shmuel's wordings in betrothal and divorce (about her work, about himself do not). Rav Pappa to Abaye: do unclear handles count for Shmuel? Contradiction from the nazir mishnah. Answer: he said 'to me'. If so what does he teach? 'These...' is cut off; line 48 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[3].label",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Huna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15
+    ],
+    "quote": "אמר רבא שתי תשובות בדבר"
+   },
+   "problem": "Rava and Rav Huna are exchanged through the whole topic. Rava raises the two refutations and Abaye answers Rava; the argument for chuppah that Abaye restates is Rav Huna's (line 22, רב הונא נמי ה\"ק). The summary and the topic's own relatedSugyot reason have it right.",
+   "fix": "Exchange the names everywhere in the topic: Rava raises the two refutations, the speaker of the answers is \"Abaye, to Rava\", and the argument restated is Rav Huna's (\"This is what Rav Huna says\", \"Rav Huna too is saying this\")."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[2].label",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "הא נתן הוא ואמרה היא אינה מקודשת אימא סיפא"
+   },
+   "problem": "The baraita has two clauses (first and second), the Gemara gives two readings (הכי קאמר and ואיבעית אימא), and there are two questions in each case (who gave, who spoke). These fields say three clauses, three readings and three questions, against the topic's own resolution and takeaway.",
+   "fix": "\"the two clauses\", \"The two clauses conflict\", \"There are two questions in each case\", \"Neither of the Gemara's two readings\", \"the Gemara's two readings\"."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "ספיקא היא וחיישינן מדרבנן"
+   },
+   "problem": "Nothing on the page mentions the Rambam or a later ruling, and the Gemara does not choose between its two readings here.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that \"stated for no special purpose\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15,
+     17
+    ],
+    "quote": "דלא איצטריך למיתניה ותנייה בכדי"
+   },
+   "problem": "This explanation is Rashi's. The Gemara only asks whether he would teach a second clause that contradicts the first.",
+   "fix": "\"Rashi explains that \"stated for no special purpose\" is said of something that did not need to be taught...\""
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "ואב\"א נתן הוא ואמר הוא מקודשת"
+   },
+   "problem": "\"If you wish, say\" is the Gemara's alternative reading of the baraita, not the baraita's own words.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "You are hereby forbidden to any man",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42
+    ],
+    "quote": "הרי את מותרת לכל אדם"
+   },
+   "problem": "The divorce wording is that she is permitted to any man; the text says the reverse.",
+   "fix": "\"You are hereby permitted to any man\""
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47
+    ],
+    "quote": "אי הכי מאי קמ\"ל"
+   },
+   "problem": "The field presents an open question as a halachic ruling. The page states no such ruling, and the topic's resolution says the discussion is cut off.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "as when a father rejects",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "כגון אב מקבל קידושין לבת קטנה"
+   },
+   "problem": "מקבל means accepts. The father accepts betrothal for his minor daughter; that is why it works even against her will.",
+   "fix": "\"as when a father accepts\""
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "that he betrothed her to himself. \"I will be [ehei]\" - I will be [ehyeh]. \"When a",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "הרי את מקודשת לי"
+   },
+   "problem": "This English belongs to Rashi line 40. Line 12 ends the comment on chuppah and opens the comment on \"You are hereby betrothed to me\".",
+   "fix": "kiddushin? \"You are hereby betrothed [mekudeshet] to me\" - or"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "kiddushin? \"You are hereby betrothed [mekudeshet] to me\" - or",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "דלדידיה קדשה: אהא. אהיה"
+   },
+   "problem": "This English belongs to Rashi line 12. Line 40 says that he betrothed her to himself, then explains אהא as \"I will be\".",
+   "fix": "that he betrothed her to himself. \"I will be [ehei]\" - I will be [ehyeh]. \"When a"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "\"Handles that are not clear\" - a handle is a grip on",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "מילתא דסתרא לרישא"
+   },
+   "problem": "This English belongs to Rashi line 36. Line 14 reads: something that contradicts the first clause, in astonishment.",
+   "fix": "something that contradicts the first clause\" - in astonishment. And when"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "something that contradicts the first clause\" - in astonishment. And when",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "ידים שאין מוכיחות. בית יד אחיזת"
+   },
+   "problem": "This English belongs to Rashi line 14. Line 36 opens the comment on unclear handles.",
+   "fix": "\"Handles that are not clear\" - a handle is a grip on"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 577,
+  "rashiLinesChecked": 43,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page",
+  "Tosefta and Nazir references in the shown English, which cannot be shown from the packet"
+ ]
+}

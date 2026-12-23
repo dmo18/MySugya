@@ -1,0 +1,273 @@
+{
+ "reviewId": "mc1-29a-c1",
+ "daf": "29a",
+ "pageReading": "Lines 1-12: end of the baraita begun on 28b, on the Temple and a commoner. Pulled at a maneh, rose to 200 before payment: gives 200, from the verse about giving money (1-3). Pulled at 200, fell to a maneh: gives 200, so that a commoner's power is not stronger than the Temple's (3-6). Paid 200, fell before pulling: gives 200, same verse (6-8). Paid a maneh, rose before pulling: gives only a maneh (8-10). The Gemara challenges the last case from the commoner's power rule (10-11) and answers that a commoner too stands under \"He who exacted payment\" (11-12).\nLines 12-21: Mishnah. Son upon the father: men obligated, women exempt. Father upon the son: both. Positive, caused by time: men only. Not caused by time: both. Prohibitions: both, with three exceptions.\nLines 21-28: Gemara asks what the first clause means; it cannot be a son's duties to his father, since a baraita includes a woman from the plural \"you shall fear\" (two are here). Rav Yehuda: duties for the son placed on the father. Lines 28-33: baraita: circumcise, redeem, teach Torah, marry off, teach a trade; some say swimming; Rabbi Yehuda: no trade is teaching robbery, and the Gemara explains: as if.\nLines 33-42: circumcision. Father from Abraham, court from \"every male\", himself from \"uncircumcised male\"; the mother not, \"him\" and not her. For generations: school of Rabbi Yishmael, \"command\" is urging, at once and for generations, each with a verse.\nLines 42-49: redemption. Father from \"firstborn of your sons\", himself from the reading \"be redeemed\"; the mother not, through the chain others, self, \"your sons\" and not your daughters. Lines 50-51: baraita: he comes before his son; Rabbi Yehuda: his son comes first, since his own redemption is upon his father and his son's is upon him. Line 51: Rabbi Yirmeya: \"everyone agrees\", cut off. Line 52: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[9].speaker",
+    "sugyot[3].display.whats",
+    "sugyot[3].misconceptions[1].correction",
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yirmeya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50,
+     51
+    ],
+    "quote": "רבי יהודה אומר בנו קודמו"
+   },
+   "problem": "The opinion that the son comes before the father is Rabbi Yehuda's, in the baraita. The topic gives it to Rabbi Yirmeya, an amora who only speaks afterwards.",
+   "fix": "Name Rabbi Yehuda as the one who says his son comes before him, in all four fields."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[10].speaker",
+    "sugyot[3].argumentFlow[10].text",
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     51
+    ],
+    "quote": "אמר רבי ירמיה הכל מודין"
+   },
+   "problem": "The cut-off sentence \"everyone agrees\" is said by Rabbi Yirmeya, not Rabbi Yehuda. It also contradicts the page summary and this topic's related-topic note.",
+   "fix": "Speaker: Rabbi Yirmeya. Text: \"Rabbi Yirmeya said: everyone agrees...\" and in whats: \"Rabbi Yirmeya begins, 'Everyone agrees'\"."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita, first opinion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44
+    ],
+    "quote": "ואיהי מנלן דלא מיפקדה"
+   },
+   "problem": "This is the Gemara's own question in Aramaic. No baraita is cited here; the baraita begins only on line 50.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     46
+    ],
+    "quote": "כל שמצווה לפדות את עצמו מצווה לפדות את אחרים"
+   },
+   "problem": "The page never says that the halacha follows anything here. This is a derivation the Gemara makes, and the topic's main dispute stays open at the foot of the amud.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learnerQuestion"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "Who is exempt to circumcise a boy",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "מיחייבי בי דינא למימהליה"
+   },
+   "problem": "The passage asks who is obligated to circumcise him (father, court, himself). \"Exempt\" reverses the question.",
+   "fix": "Who is obligated to circumcise a boy, and how do we learn it?"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "כל מקום שנאמר צו אינו אלא זירוז מיד ולדורות"
+   },
+   "problem": "Nothing on the page speaks of doubt or of stringency. The teaching is only that \"command\" is an urging, at once and for generations.",
+   "fix": "Delete the last sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "this is what a Mishnah teaches when it lists those duties",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "תנינא להא דתר האב חייב"
+   },
+   "problem": "The list of duties is in a baraita (\"the Sages taught\"), not a Mishnah. The other fields of the topic say baraita.",
+   "fix": "The Gemara then says that this is what a baraita teaches when it lists those duties."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "there are three here. Rashi explains that the verse is speaking to three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "הרי כאן שנים"
+   },
+   "problem": "The baraita says two are here, a man and a woman, and Rashi says the verse speaks to two. The step's own source note says two.",
+   "fix": "there are two here. Rashi explains that the verse is speaking to two."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "speaks. \"That are placed (on him) on the father\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "מצות שהבן מצווה על אביו נשים"
+   },
+   "problem": "The English is that of line 17, not of this line.",
+   "fix": "mitzvot that the son is commanded concerning his father, women"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "mitzvot that the son is commanded concerning his father, women",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "המוטלות עליו על האב"
+   },
+   "problem": "The English is that of line 14, not of this line.",
+   "fix": "speaks. \"That are placed (on him) on the father\" -"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "are liable? It is said in astonishment",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "פטורות בתמיה"
+   },
+   "problem": "The Hebrew says exempt. Rashi's astonished question is: are women exempt?",
+   "fix": "are exempt? It is said in astonishment. \"'Every man, his mother and his father"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "it is a positive mitzvah not caused by time,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "שיהא מהיר וזריז בדבר ונוהג מיד"
+   },
+   "problem": "The English is that of line 36. This line explains the word urging.",
+   "fix": "that he should be quick and prompt in the matter; and it applies at once"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "that he should be quick and prompt in the matter; and it applies at once",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "דמצות עשה שלא הזמן גרמא הוא"
+   },
+   "problem": "The English is that of line 31. This line gives the reason a verse is needed to exclude the mother.",
+   "fix": "it is a positive mitzvah not caused by time,"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 710,
+  "rashiLinesChecked": 47,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page: not possible from the packet.",
+  "Related topics on 28b and 29b: only the context lines were available, not those topics.",
+  "Verse citations in the shown English were checked from memory of the verses, since no other source may be opened."
+ ]
+}

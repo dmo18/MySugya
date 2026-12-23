@@ -1,0 +1,291 @@
+{
+ "reviewId": "mc1-6a-d1",
+ "daf": "6a",
+ "pageReading": "Lines 1-3: end of the answer begun on 5b: the new point is the last wordings; 'when he takes' and 'and he sends her', not himself. Lines 3-7: baraita of six wordings in two threes, all betroth; the Gemara asks why not together and answers that the tanna heard them in threes. Lines 7-12: ten more wordings asked; 'my taken one' resolved from a baraita by 'when a man takes'. Lines 13-20: charufati; baraita cites Judea; is Judea most of the world? First answer: verse plus Judea; objection; final: one who says charufah in Judea. Lines 20-27: what is the case? If not speaking of it, how does she know; if speaking of it, even silence works, as in the mishnah: R. Yosei says it is enough, R. Yehuda requires spelling out, and Rav Huna in Shmuel's name rules like R. Yosei. Lines 28-32: he was speaking of it, gave and said these wordings; for betrothal or for work? Teiku. Lines 32-42: the mishnah itself; Rav Yehuda in Shmuel's name and R. Elazar in R. Oshaya's name: only when occupied with that subject; dispute of Rabbi and R. Elazar bar R. Shimon; how would she know? Abaye: from subject to subject within the same subject. Lines 42-47: Rav Huna in Shmuel's name: halacha like R. Yosei; Rav Yeimar asks Rav Ashi whether one who has not heard this counts as not knowing the nature of divorce and betrothal; yes. Lines 48-50: three wordings of divorce, she is divorced. Lines 50-51: 'obvious' (Rashi: calmly), he gave a get and said 'you are hereby a free woman'; cut off. Line 52: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "תנא תלת תלת שמעינהו וגרסינהו"
+   },
+   "problem": "The answer that the tanna heard the wordings three by three is the Gemara's reply to its own question about the baraita. It is not part of the baraita.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "In both groups the Mishnah says that she is betrothed.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "ת\"ר הרי את אשתי"
+   },
+   "problem": "The two groups of wordings are in a baraita (tanu rabbanan), not in the Mishnah. The rest of the topic calls it a baraita.",
+   "fix": "In both groups the baraita says that she is betrothed."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: The baraita, as the Gemara explains it at the end, ties the word \"charufah\" to the place where it is said",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "אלא ה\"ק האומר חרופה ביהודה מקודשת"
+   },
+   "problem": "No line of this topic says that the halacha follows this conclusion. The Gemara only explains what the baraita says, and the field turns that explanation into a declared halacha.",
+   "fix": "Leave the field empty, or name only the source's own ruling: the baraita, as the Gemara explains it, rules that one who says \"charufah\" in Judea, she is betrothed."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Shmuel says",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "ר' יוסי אומר דיו"
+   },
+   "problem": "The view that it is enough for him belongs to Rabbi Yosei in the mishnah, not to Shmuel, who is an amora.",
+   "fix": "Rabbi Yosei says that it is enough"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[4].label",
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, names exchanged",
+   "quote": "Rav Huna, in the name of Rabbi Yosei",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "ואמר רב הונא אמר שמואל הלכה כר' יוסי"
+   },
+   "problem": "Rav Huna reports in the name of Shmuel that the halacha is like Rabbi Yosei. The topic reverses the two: it has Rabbi Yosei as the source and says that the halacha follows Shmuel.",
+   "fix": "Speaker: Rav Huna, in the name of Shmuel. Text: The halacha is like Rabbi Yosei. Label: The halacha follows Rabbi Yosei. In whats: and Shmuel says that the halacha follows Rabbi Yosei."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "One wording with three possible meanings: betrothal or work",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "לקידושי קאמר לה או דילמא למלאכה קאמר לה"
+   },
+   "problem": "The Gemara raises two possible meanings, betrothal or work, and the item itself lists only two.",
+   "fix": "One wording with two possible meanings: betrothal or work"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "אפילו לא שמיע ליה הא דרב הונא אמר שמואל א\"ל אין הכי נמי"
+   },
+   "problem": "Nothing in these lines speaks of a rule about doubts or stringency. The exchange is only about whether one who has not heard this ruling should have dealings with divorce and betrothal.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "she is sent away, divorced, forbidden to any man",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49,
+     50
+    ],
+    "quote": "הרי את מותרת לכל אדם"
+   },
+   "problem": "The wording is \"you are hereby permitted to any man\". \"Forbidden\" says the opposite.",
+   "fix": "she is sent away, divorced, permitted to any man"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 (English of another line)",
+   "quote": "if he has not heard\" - this, that the halacha is like Rabbi",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "אהדר ליה אשה עצורה לנו והננו"
+   },
+   "problem": "The English belongs to Rashi line 60. This line is David's reply to Achimelech.",
+   "fix": "answered him, \"a woman has been withheld from us, and we are"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 (English of another line)",
+   "quote": "answered him, \"a woman has been withheld from us, and we are",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60
+    ],
+    "quote": "לא שמיע ליה הא דהלכה כרבי"
+   },
+   "problem": "The English belongs to Rashi line 13. This line explains not having heard that the halacha is like Rabbi Yosei.",
+   "fix": "if he has not heard\" - this, that the halacha is like Rabbi"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 (English of another line)",
+   "quote": "want to betroth her now. \"And this is when they are occupied\",",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "בחציה שפחה וחציה בת"
+   },
+   "problem": "The English belongs to Rashi line 43. This line cites Gittin 43a on one who is half maidservant and half free.",
+   "fix": "(43a) that of one who is half maidservant and half free"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 (English of another line)",
+   "quote": "(43a) that of one who is half maidservant and half free",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43
+    ],
+    "quote": "חפץ לקדשה עכשיו והוא שעסוקין"
+   },
+   "problem": "The English belongs to Rashi line 21. This line ends \"does not want to betroth her now\" and opens the comment on being occupied with the subject.",
+   "fix": "want to betroth her now. \"And this is when they are occupied\","
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "lest he permit a permitted relation",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "שמא יתיר איסור ערוה"
+   },
+   "problem": "Rashi's concern is that he may permit a forbidden relation. \"Permitted\" reverses the Hebrew and removes the point.",
+   "fix": "a judge in the matter, lest he permit a forbidden relation,"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-006a-l40].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 loose added gloss",
+   "quote": "his intention was clear to her when he made his statement",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-006a-l40",
+    "quote": "מנא ידעה מאי קאמר לה"
+   },
+   "problem": "The case under discussion is one who gave and did not spell it out (line 34), so the gloss about his making a statement fits loosely.",
+   "fix": "his intention was clear to her when he gave it to her",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 626,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page: no scan in the packet.",
+  "Verse citations were checked from memory only; no outside source was opened."
+ ]
+}

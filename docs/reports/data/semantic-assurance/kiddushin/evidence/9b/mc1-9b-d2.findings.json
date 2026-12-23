@@ -1,0 +1,255 @@
+{
+ "reviewId": "mc1-9b-d2",
+ "daf": "9b",
+ "pageReading": "Lines 1-5: end of Reish Lakish's question (begun on 9a) whether a betrothal shtar needs lishmah, by comparing havayah to yetziah or to other havayot (money); he resolves it from ויצאה והיתה. Lines 6-15: written lishmah without her knowledge: Rava and Ravina betrothed, Rav Pappa and Rav Sherevya not; Rav Pappa gives both reasons from the same verse. Lines 15-18: objection from 'documents of betrothal and marriage only with both consents'; answered as shtarei pesikata, per Rav Giddel in Rav's name. Lines 19-22: source for biah: R. Abbahu/R. Yochanan from be'ulat ba'al; asked why not Rabbi's u-ve'alah; one might have required money then biah. Lines 22-29: R. Abba bar Memel objects from stoning of the betrothed virgin; proposal of she-lo ke-darkah rejected by Abaye via the baraita of ten men; Rav Nachman bar Yitzchak: betrothal by document. Lines 30-35: R. Yochanan uses u-ve'alah to exclude amah ivriyah, rejecting kal vachomer and hekesh. Lines 35-39: Rabbi learns two things; Rava (Bar Ahina) learns all from 'and' rather than 'or'. Lines 39-43: Rabbi uses be'ulat ba'al for husband versus another in she-lo ke-darkah; challenged from the baraita; catchword אמר.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[0].label",
+    "sugyot[3].argumentFlow[0].text",
+    "sugyot[3].argumentFlow[1].speaker",
+    "sugyot[3].misconceptions[1].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker/name",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "ור' יוחנן האי ובעלה מאי עביד ליה"
+   },
+   "problem": "The question what is done with \"and has relations with her\" (and the answer about the Hebrew maidservant) is asked about Rabbi Yochanan, not Rava.",
+   "fix": "Rabbi Yochanan in place of Rava (label, text, speaker, whats, misconception)."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].argumentFlow[7].label",
+    "sugyot[3].argumentFlow[7].speaker",
+    "sugyot[3].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker/name",
+   "quote": "Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "ולרבא דאמר בר אהינא אסברה לי"
+   },
+   "problem": "Bar Ahina's lesson is reported by Rava, not Rabbi Yochanan; the last answer (all learned from it) is for Rava.",
+   "fix": "Rava in place of Rabbi Yochanan."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "טעמא דידהו ואימא טעמא דידי"
+   },
+   "problem": "There are two sides and two reasons (theirs and mine), and only two cases of the one who conveys (divorce and betrothal), not three.",
+   "fix": "two sides / two reasons / the two cases."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava and Ravina; Rav Pappa and Rav Sherevya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "אמר רב דאמר רב גידל אמר רב"
+   },
+   "problem": "The statement about what is acquired through speech is Rav Giddel's in the name of Rav, not the four amoraim of the dispute.",
+   "fix": "Rav Giddel, in the name of Rav"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "a Mishnah in which Rabbi himself speaks",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "והתניא באו עליה"
+   },
+   "problem": "The source quoted against Rabbi is a baraita (והתניא), not a Mishnah.",
+   "fix": "a baraita in which Rabbi himself speaks"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "ומי אית ליה לרבי האי סברא"
+   },
+   "problem": "Nothing on the page says anything about later practice; the lesson is immediately questioned.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "ומי אית ליה לרבי האי סברא"
+   },
+   "problem": "The page states no ruling; the lesson is under an open objection at the foot of the amud.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English mistranslates its line",
+   "quote": "\"If there is a young woman, a virgin, betrothed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "באמירה. בלא קנין"
+   },
+   "problem": "The English belongs to a different line (Deuteronomy 22 verse); this line says 'to that one. Through speech - without an act of acquisition'.",
+   "fix": "to that one. \"Through speech\" - without a formal act of acquisition, since the betrothal"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English mistranslates its line",
+   "quote": "without a formal act of acquisition",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "כי יהיה נערה בתולה"
+   },
+   "problem": "The English belongs to a different line; this line quotes Deuteronomy 22, 'If there is a young woman, a virgin, betrothed'.",
+   "fix": "22), \"If there is a young woman, a virgin, betrothed"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English mistranslates its line",
+   "quote": "had relations with her in an unusual way. \"The first",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "וקרינא בה כי יקח ובעלה"
+   },
+   "problem": "The English belongs to a different line; this line says 'and we read about her: when a man takes and has relations with her, and still'.",
+   "fix": "And we can read about her \"when a man takes\" and \"and has relations with her\", and still"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English mistranslates its line",
+   "quote": "And we can read about her",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52
+    ],
+    "quote": "כולן עליה שלא כדרכה"
+   },
+   "problem": "The English belongs to a different line; this line says 'all of them on her in an unusual way: The first'.",
+   "fix": "had relations with her in an unusual way. \"The first"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[59].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (permitted/forbidden)",
+   "quote": "who is [permitted to him] with karet",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59
+    ],
+    "quote": "אחות אשתו שהיא בכרת"
+   },
+   "problem": "A wife's sister is forbidden to him on pain of karet; the gloss says the opposite.",
+   "fix": "who is [forbidden to him] on pain of karet"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 200,
+  "rashiLinesChecked": 62,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Tosefta reference (Sanhedrin 10:4) and Bava Batra 167b citation in the shown English, not on the page",
+  "Verse chapter numbers checked from memory only"
+ ]
+}

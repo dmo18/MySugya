@@ -1,0 +1,247 @@
+{
+ "reviewId": "mc1-64b-d2",
+ "daf": "64b",
+ "pageReading": "Lines 1-6: end of Abaye's account of the baraita (from 64a): presumed to have brothers, not presumed to have children; 'why would I lie' since he could release her with a get. Rabbi holds mah li leshaker is like witnesses, who uproot a presumption; Rabbi Natan holds it is like a presumption, which does not entirely uproot a presumption. Lines 7-20 Mishnah: unspecified betrothal of a daughter excludes adults; two groups from two wives: 'my elder', Rabbi Meir forbids all but the youngest of the younger, Rabbi Yosei permits all but the eldest of the elder; 'my younger', Meir forbids all but eldest of elder, Yosei permits all but youngest of younger. Lines 20-31 Gemara: minors included implies a betrothal not fit for relations is valid; answer one adult and one minor; 'bogrot' means in general; obvious, so the case is where she made him agent; he does not forgo his benefit; even if she gives him the money, he does not forgo his own mitzva. Lines 31-40: need for both Mishnah cases; does Meir hold a person enters doubt and Yosei not, against the vow Mishnah (ad pnei Pesach); Rav Chanina bar Avdimi in Rav's name: reverse; baraita supports. Lines 40-42: Abaye: dispute only with two groups; with one, elder and younger are literal, middle one by name; Rav Adda bar Mattana begins 'ela me'ata'. Line 43 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction (and broken wording)",
+   "quote": "if he only wanted to obligated his wife from a yavam",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "למיפטרה מיבם"
+   },
+   "problem": "The Hebrew says the aim is to exempt her from a yavam, not to obligate her.",
+   "fix": "if he only wanted to exempt his wife from a yavam"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three views are explained",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     5
+    ],
+    "quote": "רבי סבר מה לי"
+   },
+   "problem": "The page gives two views, Rabbi's and Rabbi Natan's, not three.",
+   "fix": "The two views are explained"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[1].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong number",
+   "quote": "A husband with three possible sentences",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "מה לי לשקר מאי קאמר"
+   },
+   "problem": "The page weighs what he said against one other thing he could have said (the bill of divorce), and the item itself lists only two sentences.",
+   "fix": "A husband with two possible sentences"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line not stated by the lines",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     5
+    ],
+    "quote": "רבי סבר מה לי"
+   },
+   "problem": "The lines record an undecided dispute and state no ruling.",
+   "fix": "(empty)"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].visualizableElements[1].item",
+    "sugyot[1].quizSeeds[0].answer",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker: the two tannaim are exchanged",
+   "quote": "Rabbi Yosei says that all of them are forbidden except the youngest of the younger group",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     14
+    ],
+    "quote": "הקטנה שבקטנות דברי ר' מאיר רבי יוסי"
+   },
+   "problem": "Rabbi Meir and Rabbi Yosei are exchanged through the topic: the Mishnah has Rabbi Meir forbidding all but one and Rabbi Yosei permitting all but one. Rashi's reason on 'all are permitted' is therefore also given to the wrong sage.",
+   "fix": "Exchange the names: Rabbi Meir says all are forbidden except; Rabbi Yosei says all are permitted except."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "The baraita rules",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "מתני' המקדש את בתו סתם"
+   },
+   "problem": "This rule is stated by the Mishnah, not a baraita.",
+   "fix": "The Mishnah rules: ..."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong speaker",
+   "quote": "Rabbi Meir and Rabbi Yosei",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "וצריכא דאי אשמעינן קמייתא"
+   },
+   "problem": "The step is the Gemara's own explanation of why the Mishnah needs both cases; the two tannaim do not say it.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "אמצעית בשמה קרי לה"
+   },
+   "problem": "Nothing on the page states such a general rule or that Abaye's statement is its source.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed meaning",
+   "quote": "and she is forbidden",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "ומותרת לכל אדם"
+   },
+   "problem": "Rashi says she is permitted to any man.",
+   "fix": "and she is permitted"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed meaning",
+   "quote": "the minor has a invalid betrothal",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56,
+     56
+    ],
+    "quote": "דקטנה הוו להו קידושין"
+   },
+   "problem": "Rashi says the minor's betrothal is a betrothal, not an invalid one.",
+   "fix": "the minor's is a betrothal"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en",
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of two lines exchanged",
+   "quote": "Gemara. This is how we read it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39,
+     39
+    ],
+    "quote": "קטנות שבכולן: כולן מותרות"
+   },
+   "problem": "The helper English of Rashi lines 39 and 43 is exchanged: line 39 reads 'the youngest among them all. All are permitted', line 43 reads 'Gemara. This is how we read it'.",
+   "fix": "Swap the two English lines."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 647,
+  "rashiLinesChecked": 73,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Sefaria English on l21 cites Rava's view on betrothal not fit for relations and l35 cites Nedarim 60a; neither can be checked from the packet.",
+  "Verse reference Jeremiah 29:6 checked from memory only."
+ ]
+}

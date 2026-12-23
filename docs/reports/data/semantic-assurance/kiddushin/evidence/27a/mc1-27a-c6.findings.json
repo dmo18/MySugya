@@ -1,0 +1,284 @@
+{
+ "reviewId": "mc1-27a-c6",
+ "daf": "27a",
+ "pageReading": "Lines 1-4: end of Rabban Gamliel's words (one tenth to Yehoshua, its place rented; another to Akiva ben Yosef for the poor, place rented); the Gemara infers that piling is required, and lines 4-5 reject it (so as not to trouble them). Lines 5-9: Rava bar Yitzchak in the name of Rav, two documents. Lines 9-14: Rav Chiyya bar Avin in the name of Rav Huna, three documents, the third acquired wherever it is once the land is possessed. Lines 14-19: so piling is not required; rejected (document is the bridle of the land); but it was linked to the Mishnah of property without guarantee; conclude piling is not required. Lines 19-23: is agav needed; proof from omission answered by the omission of acquire; halakha: no piling, agav and acquire required. Lines 23-26: field sold, goods gift, proved from Yehoshua. Lines 26-31: field to one, goods to another; proof from Akiva turned aside two ways. Lines 31-33: Rava, only if all the money was paid, else only in keeping with his money. Lines 33-42: baraita in support: money, document, possession; ten fields in ten countries. Line 43: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].speaker",
+    "sugyot[0].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Huna bar Yitzchak, in the name of Rav",
+   "problem": "The teaching about two documents is said by Rava bar Yitzchak in the name of Rav, not by Rav Huna bar Yitzchak.",
+   "fix": "Rava bar Yitzchak, in the name of Rav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "דאמר רבא בר יצחק"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].speaker",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Chiyya bar Avin, in the name of Rava",
+   "problem": "The teaching of three documents, including the one acquired wherever it is, is Rav Huna's (cited by Rav Chiyya bar Avin), not Rava's. The same screen's summary says Rav Huna.",
+   "fix": "Rav Chiyya bar Avin, in the name of Rav Huna; replace Rava with Rav Huna in the other listed fields",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "רב הונא שלשה שטרות"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not say what the line says",
+   "quote": "before he took possession. \"A document is written for the seller\" -",
+   "problem": "This line tells of Rabbi Yehoshua going to assist Rabbi Yochanan ben Gudgeda; the English belongs to another line (entry 32).",
+   "fix": "An incident with Rabbi Yehoshua son of Rabbi Chananya, who went to assist Rabbi Yochanan ben Gudgeda",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "שהלך לסייע את"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not say what the line says",
+   "quote": "An incident with Rabbi Yehoshua son of Rabbi Chananya",
+   "problem": "This line says 'before he took possession' and quotes 'a document is written for the seller'; the English belongs to entry 2.",
+   "fix": "before he took possession. \"A document is written for the seller\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "כותבין שטר למוכר"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not say what the line says",
+   "quote": "liability to death here on account of tevel",
+   "problem": "This line cites mishna 9, 'and they received rent from one another', and not liability for tevel; the English belongs to entry 16.",
+   "fix": "mishna 9): \"and they received rent from one another.\" And even though",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "ונתקבלו שכר זה מזה"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not say what the line says",
+   "quote": "mishna 9): \"and they received rent from one another.\"",
+   "problem": "This line speaks of no death liability on account of tevel; the English belongs to entry 12.",
+   "fix": "liability to death here on account of tevel [untithed produce], and from",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "חיוב מיתה משום טבל"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 polarity reversed, P7",
+   "quote": "for it is permitted for chaverim",
+   "problem": "Rashi says it is forbidden for chaverim to keep untithed things; the English says permitted.",
+   "fix": "for it is forbidden for chaverim [those who are careful about tithes] to keep something that is not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "שאסור לשהות לחברים"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of the argument",
+   "quote": "The Gemara rejects the proof from Yehoshua for a sale together with a gift",
+   "problem": "The Gemara accepts the proof from Yehoshua (learn from it); it does not reject it. The topic's own resolution says so.",
+   "fix": "The Gemara accepts the proof from Yehoshua for a sale together with a gift.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "ומקומו מושכר לו ש\"מ"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Gemara compares the three missing words",
+   "problem": "Only two unmentioned words are compared, \"acquire\" and \"agav\".",
+   "fix": "The Gemara compares the two missing words.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "קני הכא נמי עד דאמר אגב"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that this means saying to him: acquire the land, and acquire the goods by way of it.",
+   "problem": "This explanation of agav is Rashi's; the Gemara on the page does not say it.",
+   "fix": "Rashi explains that this means saying to him: acquire the land, and acquire the goods by way of it.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43
+    ],
+    "quote": "שיאמר לו קני קרקע וקני"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "problem": "The statement about a document releasing a woman is part of the baraita, not said by Rava.",
+   "fix": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "ויפה כח השטר שהשטר"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "Nothing on the page or in its Rashi mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "תניא כוותיה דרבא"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line rests outside the topic's lines",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The topic's lines only say 'learn from it'; the statement that the halakha follows rests on the halakha stated on lines 22-23, which belong to the next topic.",
+   "fix": "Empty, or: The Gemara concludes that we do not require the goods to be piled on the land.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "לא בעינן צבורים בה"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S3",
+   "rule": "P16 previous amud named outside background",
+   "quote": "begun on 26b",
+   "problem": "Fields outside background mention the previous amud; this only places the text.",
+   "fix": "The amud opens in the middle of Rabban Gamliel's words."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 190,
+  "rashiLinesChecked": 64,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "The Tosefta, Bava Batra and Maaser Sheni citations in the shown English and Rashi, which cannot be verified from the packet",
+  "The 27b related topic id"
+ ]
+}

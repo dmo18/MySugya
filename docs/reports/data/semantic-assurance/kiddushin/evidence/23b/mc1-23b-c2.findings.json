@@ -1,0 +1,268 @@
+{
+ "reviewId": "mc1-23b-c2",
+ "daf": "23b",
+ "pageReading": "Lines 1-7: Rabba (continued from 23a) asks, on Rabbi Shimon ben Elazar, whether a Canaanite slave can appoint an agent to receive his bill; like a woman or not; resolved by lah lah: like a woman. 7-11: difficulty from Rav Huna son of Rav Yehoshua (priests are the Merciful One's agents); 11-12 the slave seems a counterexample. 12-16: rejected: Israelites have no connection to offerings, a slave does to bills (baraita: receives a fellow's bill from the fellow's master, not from his own). 16-20: Mishnah words 'money of others'; suggestion that Rabbi Meir holds no acquisition for slave without master or woman without husband, Rabbis hold there is. 20-28: Rabba in the name of Rav Sheshet: all agree none; case is 'on condition your master has no rights'; Rabbi Meir: condition is nothing, Rabbis: effective. 28-35: Rabbi Elazar: there all agree master acquires; case is 'on condition you go free with it'; Rabbi Meir: nothing; Rabbis: not transferred even to him. 36-37: contradiction raised on Rabbi Meir and on the Rabbis from a baraita, cut off at the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].argumentFlow[5].speaker",
+    "sugyot[1].argumentFlow[6].speaker",
+    "sugyot[1].argumentFlow[9].speaker",
+    "sugyot[1].argumentFlow[11].text",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].visualizableElements[2].item",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].argumentFlow[5].label",
+    "sugyot[1].argumentFlow[9].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Sheshet",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "דר' מאיר סבר אין קנין"
+   },
+   "problem": "Rabbi Meir and Rav Sheshet are exchanged through the whole topic. The disputants are Rabbi Meir and the Rabbis (lines 17-18, 25, 32, 36); Rav Sheshet is only the one Rabba cites for the explanation (line 21). The text has Rav Sheshet disputing the Rabbis and Rabbi Meir giving the explanation.",
+   "fix": "Swap the two names: the disputants are Rabbi Meir and the Rabbis, and the first explanation is by Rabba in the name of Rav Sheshet."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 sentence about later practice, beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "הדר פשטא לה"
+   },
+   "problem": "Nothing on the page or in Rashi mentions the Rambam or a later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "ולא היא ישראל לא שייכי"
+   },
+   "problem": "The page states no halachic ruling; the write-up derives one itself and calls it the halacha.",
+   "fix": "Leave finalRuling empty, or state only the Gemara's own resolution that a slave is like a woman, without calling it the halacha."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong number",
+   "quote": "three kinds of \"cannot\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     14
+    ],
+    "quote": "ישראל לא שייכי בתורת קרבנות כלל"
+   },
+   "problem": "The Gemara contrasts two cases only (Israelites with offerings, a slave with bills), and the field itself describes only two.",
+   "fix": "two kinds of \"cannot\""
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three slaves who both belong to one man",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "היו שניהם של איש אחד"
+   },
+   "problem": "Rashi speaks of two slaves (both of them), not three.",
+   "fix": "two slaves who both belong to one man"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "someone permitted by a vow to benefit from a priest",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "למודר הנאה מכהן"
+   },
+   "problem": "Rashi's case is one who is forbidden by vow to benefit from the priest; the text says permitted.",
+   "fix": "someone forbidden by a vow to benefit from a priest"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer: Rashi's content credited to the Gemara",
+   "quote": "The Gemara states the difficulty: how, then, can Rav Huna use this reasoning to permit the priest",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "והיכי יליף רב הונא"
+   },
+   "problem": "The Gemara says only that a slave cannot receive his bill yet can appoint an agent. The framing about permitting the priest to offer for one under a vow is Rashi's.",
+   "fix": "Rashi explains the difficulty: how, then, can Rav Huna use this reasoning to permit the priest to bring the offering of someone who vowed not to benefit from him?"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "and a woman is like a slave, since her husband is entitled",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "דאמר עבד אינו מקבל גיטו"
+   },
+   "problem": "This line's English is that of another Rashi line (34). The Hebrew says: according to Rabbi Shimon ben Elazar, who said a slave does not receive his own bill, may a slave appoint.",
+   "fix": "\"According to Rabbi Shimon ben Elazar\" - who said that a slave does not receive his own bill: may a slave appoint"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "who said that a slave does not receive his own bill: may a slave appoint",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "ואשה כי עבד הואיל ובעלה זכאי"
+   },
+   "problem": "This line's English is that of Rashi line 1. The Hebrew says a woman is like a slave since her husband is entitled.",
+   "fix": "and a woman is like a slave, since her husband is entitled"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "that they themselves should perform",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "שהכהן מותר להקריב קרבנותיו"
+   },
+   "problem": "This line's English is that of Rashi line 16. The Hebrew says that the priest is permitted to bring his offerings.",
+   "fix": "that the priest is permitted to bring his offerings. And this"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "that the priest is permitted to bring his offerings",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "שיהיו הן עובדים"
+   },
+   "problem": "This line's English is that of Rashi line 11. The Hebrew is the lemma 'to the law of offerings', that they themselves should perform.",
+   "fix": "\"To the law of offerings\" - that they themselves should perform"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "one who is permitted by a vow to benefit",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "היתר בהקרבה למודר הנאה"
+   },
+   "problem": "Mudar hana'ah is one forbidden by vow to benefit, not permitted.",
+   "fix": "reason, permission to bring the offering for one who is forbidden by a vow to benefit?"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 414,
+  "rashiLinesChecked": 43,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Cross-reference targets on 23a and 24a beyond the context lines shown",
+  "Rambam's actual ruling (not on the page)",
+  "Page layout against the printed scan"
+ ]
+}

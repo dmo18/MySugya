@@ -1,0 +1,252 @@
+{
+ "reviewId": "mc1-26a-c1",
+ "daf": "26a",
+ "pageReading": "Lines 1: last answer of the 25b elephant discussion: with bundles of vines (Rashi: three handbreadths high, elephant led onto them).\nLines 1-7: Mishnah. Two kinds of property. With a guarantee (land): money, document, possession. Without: only pulling. Without, together with land: by money, document, possession. The movables bind the land to an oath.\nLines 7-12: Gemara: source for money. Chizkiyah: 'they shall acquire fields with money'. Objection: perhaps only with a document. Answer: 'acquire' stands first, so money acquires and the document is proof.\nLines 12-15: Rav: only where no document is customarily written; if he specified, he specified. Lines 15-19: Rav Idi bar Avin as buyer kept both options, so the seller could not back out and he could.\nLines 20-23: Gemara: source for a document: not the verse of 'write and sign' (only proof) but 'and I took the document of purchase'. Lines 23-25: Shmuel: only a document of gift; in a sale not until money is given. Lines 25-29: Rav Hamnuna objects from a baraita (sold and given) and answers it himself: one who sells his field because it is bad. Lines 29-31: Rav Ashi: all a gift, sale wording to strengthen his power.\nLines 32-35: possession: Chizkiyah 'dwell in your cities that you have taken'; school of Rabbi Yishmael 'take possession and dwell'. Lines 35-38: pulling from 'from your fellow's hand', hand to hand. Lines 38-40: for Rabbi Yochanan, for whom money acquires by Torah law, the tanna teaches a rabbinic enactment.\nLines 40-43: goods with land: Chizkiyah, 'gifts ... with fortified cities in Judah'. Lines 44-46: must they be piled up? Rav Yosef cites Rabbi Akiva: land of any size is obligated in peah and first fruits. Line 47: catchword. The question is open at the end.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].argumentFlow[5].speaker",
+    "sugyot[2].argumentFlow[6].speaker",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Hamnuna says that this was taught only for a document of gift ... Shmuel objects from a baraita ... Rav Hamnuna ... Shmuel, citing a baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     25
+    ],
+    "quote": "אמר שמואל לא שנו אלא בשטר מתנה"
+   },
+   "problem": "The two sages are exchanged through the whole topic. Shmuel limits the rule to a document of gift (lines 23 to 25); Rav Hamnuna objects from the baraita and answers it himself (מתיב רב המנונא, lines 25 to 29). The page summary, the shown English, this topic's finalRuling and the source note 'Rav Hamnuna objects' have it right, so the screen also contradicts itself.",
+   "fix": "Exchange the names in every listed field: Shmuel gives the limitation; Rav Hamnuna raises the objection from the baraita and resolves it."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Hamnuna",
+   "hebrew": {
+    "src": "g",
+    "lines": 20,
+    "quote": "ובשטר מנלן"
+   },
+   "problem": "The question 'and by a document, from where do we know it?' is the anonymous Gemara's. Rav Hamnuna first speaks on line 25.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page, P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     25
+    ],
+    "quote": "אמר שמואל לא שנו אלא בשטר מתנה"
+   },
+   "problem": "Nothing on the page says that the halacha follows this. The page gives only Shmuel's statement.",
+   "fix": "According to Shmuel, a document by itself acquires land in a gift, but in a sale it does not acquire until money is given."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     46
+    ],
+    "quote": "איבעיא להו בעינן צבורים או לא"
+   },
+   "problem": "The amud says nothing about later practice, and the question raised here is still open when the amud ends.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "Rabbi Yochanan's view does not mean that he accepts the Mishnah.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     40
+    ],
+    "quote": "תנא תקנתא דרבנן קתני"
+   },
+   "problem": "This reverses the point. The Gemara's answer is that Rabbi Yochanan's view fits the Mishnah, because the tanna teaches an enactment of the Sages; Rashi has him say that the Mishnah is no difficulty for him.",
+   "fix": "Rabbi Yochanan's view does not mean that he rejects the Mishnah."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited to the Gemara)",
+   "quote": "The Gemara states that this is a way to lift an elephant: the bundles are three handbreadths above the ground",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "הגבוהים מן הארץ שלשה טפחים"
+   },
+   "problem": "The Gemara on line 1 says only 'or else, with bundles of vines'. The three handbreadths, leading the elephant onto them, and that this counts as lifting are Rashi's explanation, as this topic's own display text says.",
+   "fix": "Or else, with bundles of vines. Rashi explains that this is a way to lift an elephant: ..."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].argumentFlow[3].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three kinds of property ... when the three go together ... The three together",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     6
+    ],
+    "quote": "נכסים שאין להם אחריות נקנין עם נכסים שיש להם אחריות"
+   },
+   "problem": "The Mishnah speaks of two kinds of property, with a guarantee and without one, and of those two being acquired together. There is no third kind. Three is the number of ways of acquiring land.",
+   "fix": "two kinds of property; when the two go together; the two kinds of property; The two together"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning, P7",
+   "quote": "he became exempt to take an oath about the movable goods",
+   "hebrew": {
+    "src": "r",
+    "lines": 17,
+    "quote": "ונתחייב לישבע על המטלטלין"
+   },
+   "problem": "ונתחייב means he became obligated. The oath he owes on the movable goods is what brings in the land.",
+   "fix": "and he became obligated to take an oath about the movable goods,"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 (English of another line)",
+   "quote": "the document I can back out.",
+   "hebrew": {
+    "src": "r",
+    "lines": 23,
+    "quote": "וכתוב בספר וחתום לא שנו"
+   },
+   "problem": "The English belongs to Rashi line 38. This line quotes the verse 'and write in a document and sign' and then opens the comment on Rav's 'They taught this only'.",
+   "fix": "\"and write in a document and sign\". \"They taught this only\" -"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 (English of another line)",
+   "quote": "\"and write in a document and sign\". \"They taught this only\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": 38,
+    "quote": "השטר אחזור בי את ספר המקנה"
+   },
+   "problem": "The English belongs to Rashi line 23. This line ends the buyer's words 'the document, I can back out' and then opens the comment on 'the document of purchase'.",
+   "fix": "the document I can back out.\" \"The document of purchase\" -"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 (English of another line)",
+   "quote": "by a creditor of the giver, he [the recipient] can go back to him [the giver]",
+   "hebrew": {
+    "src": "r",
+    "lines": 33,
+    "quote": "כדמפרש ואזיל שאם בא המוכר"
+   },
+   "problem": "The English belongs to Rashi line 52. This line is about Rav Idi bar Avin's purchase: 'as he goes on to explain: that if the seller came'. No giver or creditor is mentioned.",
+   "fix": "as he goes on to explain: that if the seller came"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 (English of another line)",
+   "quote": "as he goes on to explain: that if the seller came",
+   "hebrew": {
+    "src": "r",
+    "lines": 52,
+    "quote": "בעל חוב של נותן ממנה ישוב עליו"
+   },
+   "problem": "The English belongs to Rashi line 33. This line speaks of a creditor of the giver collecting the field and the recipient going back to the giver.",
+   "fix": "by a creditor of the giver, he [the recipient] can go back to him [the giver]"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 747,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page (no scan in the packet).",
+  "The related topics on 25b and 26b (kiddushin-025b-s03, kiddushin-026b-s01): only the context lines were available.",
+  "Verses and the Mishnah citation (Peah 3:6) were checked from memory, not against a text."
+ ]
+}

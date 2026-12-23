@@ -1,0 +1,234 @@
+{
+ "reviewId": "mc1-26b-c2",
+ "daf": "26b",
+ "pageReading": "Lines 1-7: the amud opens inside Rabbi Akiva's statement cited by Rav Yosef on 26a: land of any size allows writing a prosbul on it and acquiring goods with it; if goods must be piled, what is it fit for. Rav Shmuel bar Bisna before Rav Yosef: a needle stuck in it. Rav Yosef: kevastan, would a tanna teach a needle. Rav Ashi: perhaps a pearl worth a thousand zuz hung on it. Lines 7-17: Rabbi Elazar, the Madonite with a beit sela near Jerusalem, a hundred sheep and barrels; challenge from piling; answered that the land was very large and called sela for its hardness. Lines 17-34: Rav Yehuda in the name of Rav, a man sick (Rabbi Eliezer) or healthy (Rabbis), a tefach by a tefach of a beit rova; challenge; answer: the value in money; support from exchange; turned back by pulling; recipient absent in both cases; why not through another; he did not rely; 'no remedy' means for one who does not rely. Lines 34-37: come and hear, Rabban Gamliel and the Elders on a ship, 'the tithe that I will measure', cut off; line 37 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Akiva (continued from 26a)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "תרגומא רב שמואל בר"
+   },
+   "problem": "The needle explanation is Rav Shmuel bar Bisna's, said before Rav Yosef, not Rabbi Akiva's.",
+   "fix": "Rav Shmuel bar Bisna"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "א\"ל רב יוסף קבסתן"
+   },
+   "problem": "The objection 'kevastan' is said by Rav Yosef; Rav Ashi speaks only in the next step.",
+   "fix": "Rav Yosef"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en",
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "\"the king of Madon, one\": \"There is no remedy for you\" - further on",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "כמה מטלטלין יצבור בה"
+   },
+   "problem": "The helper English of Rashi lines 5 and 11 is exchanged: line 5 is about how many goods could be piled and the needle stuck in it, line 11 is the king of Madon and 'no remedy'.",
+   "fix": "rashi[5]: how many movable goods could he pile on it: \"That he stuck in it. rashi[11]: \"the king of Madon, one\": \"There is no remedy for you\" - further on"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en",
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "he had coins in his hand to give as a gift, and he piled coins worth",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "דקשי כי סלע"
+   },
+   "problem": "The helper English of Rashi lines 18 and 33 is exchanged: line 18 says it was hard as rock and unfit for sowing, line 33 says he had coins and piled them.",
+   "fix": "rashi[18]: \"That it was hard as a rock\" - for it is not fit for sowing. rashi[33]: he had coins in his hand to give as a gift, and he piled coins worth"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en",
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "\"By pulling\" - let the recipient come and pull: \"Here",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "דדברי שכיב מרע ככתובין וכמסורין"
+   },
+   "problem": "The helper English of Rashi lines 29 and 38 is exchanged: line 29 is about the words of a person on his deathbed, line 38 about the recipient pulling.",
+   "fix": "rashi[29]: for the words of a person on his deathbed are as if written and handed over. rashi[38]: \"By pulling\" - let the recipient come and pull: \"Here"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice added)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "ואמאי קרו ליה סלע"
+   },
+   "problem": "The page says nothing about the Rambam or any later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "The Gemara accepts that.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15
+    ],
+    "quote": "מי סברת בית סלע סלע ממש"
+   },
+   "problem": "The Gemara rejects the idea that the plot was the size of a sela; the correction says it accepts it.",
+   "fix": "The Gemara rejects that."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "with the Gemara's three versions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "ואמרי לה בריא היה"
+   },
+   "problem": "There are two versions here, that the man was sick and that he was healthy, not three.",
+   "fix": "Rav Yehuda, in the name of Rav, with the Gemara's two versions"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 misleading: wrong number of points",
+   "quote": "There are three separate points here.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "ה\"נ מסתברא"
+   },
+   "problem": "The field then names only two things, the answer (money) and the added support; a learner would look for a third point.",
+   "fix": "There are two separate points here.",
+   "doubt": true
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[7].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states: by pulling",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "במשיכה ע\"י אחר"
+   },
+   "problem": "The explanation 'by pulling, another is told: acquire these for so-and-so' is Rashi's, not stated by the Gemara.",
+   "fix": "Rashi explains: by pulling, with another person being told, \"acquire these for so-and-so\"."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "אין לו תקנה עד שיקנם"
+   },
+   "problem": "The amud states no halachic ruling; this is an explanation of the incident given while testing a proof.",
+   "fix": "Leave finalRuling empty."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 50,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Cited outside sources (Gittin 37a, Bava Metzia 46a, Joshua 12, Ma'aser Sheni 5:9 numbering) were not looked up beyond what Rashi on this page shows.",
+  "Sentences continuing on 27a beyond the context lines."
+ ]
+}

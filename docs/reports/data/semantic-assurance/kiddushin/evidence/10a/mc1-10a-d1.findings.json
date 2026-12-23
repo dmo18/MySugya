@@ -1,0 +1,270 @@
+{
+ "reviewId": "mc1-10a-d1",
+ "daf": "10a",
+ "pageReading": "Lines 1-3: Rabbi Zeira: Rabbi concedes about the fine that all pay. Gemara: how does it differ from death? There the verse says 'he alone' (Rashi: an extra word). Lines 3-7: what do the Rabbis do with 'alone'? They need it for a baraita: 'both of them shall die', until both are equal, so Rabbi Oshaya; Rabbi Yonatan cites 'the man ... alone'. Lines 7-9: where does Rabbi Yochanan get 'this reasoning' (Rashi: a husband makes her a non-virgin atypically)? The verse could have said be'ulat ish; be'ulat ba'al teaches two things.\nLines 9-14: does the beginning or the end of intercourse acquire? It matters if she accepted betrothal from another in between, or for a High Priest acquiring a virgin. Ameimar in the name of Rava: whoever has intercourse has its completion in mind.\nLines 14-20: does intercourse make marriage or betrothal? It matters for inheritance, impurity and vows; two sides are set out. Lines 20-26: Abaye cites the teaching on a father's rights, which has 'intercourse' and then 'married'; the Gemara answers that 'married' refers to the others (Rashi: money and document). Lines 26-29: Rava cites the teaching on a girl of three years and a day: betrothed by intercourse, acquired by the yavam, liability as a married woman, renders her partner impure; it is cut off at the catchword. The question is open at the end of the amud.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Oshaya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אמר רבי זירא מודה רבי לענין קנס"
+   },
+   "problem": "The statement that Rabbi concedes about the fine is Rabbi Zeira's, not Rabbi Oshaya's. The page summary names Rabbi Zeira, so the screen also contradicts itself.",
+   "fix": "Rabbi Zeira"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].speaker",
+    "sugyot[0].display.whats",
+    "sugyot[0].quizSeeds[1].question",
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Zeira",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "עד שיהיו שוין כאחד דברי ר' אושעיא"
+   },
+   "problem": "The baraita gives the teaching that the two must be equal in the name of Rabbi Oshaya, not Rabbi Zeira, an amora who is not in the baraita.",
+   "fix": "Rabbi Oshaya"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Oshaya, in the baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "שאני התם דאמר קרא"
+   },
+   "problem": "The answer that the death penalty is different is the Gemara's own reply to its question. The baraita is only quoted later, on lines 4 to 7, and Rabbi Oshaya does not speak here.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that the reasoning is that a husband gives her the status of a non-virgin",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "האי סברא. דבעל עושה אותה בעולה שלא כדרכה"
+   },
+   "problem": "On this amud the Gemara only says 'this reasoning'. It is Rashi who spells out that it is the rule about a husband.",
+   "fix": "Rashi explains that the reasoning is that a husband gives her the status of a non-virgin by intercourse in an atypical manner."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "שאני התם דאמר קרא"
+   },
+   "problem": "The lines explain Rabbi's view by a verse. They state no halachic ruling and do not say that the halacha follows Rabbi, whom the Rabbis dispute.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     16
+    ],
+    "quote": "ביאה נשואין עושה או אירוסין עושה"
+   },
+   "problem": "Nothing in the topic states or derives a rule about doubts being treated stringently. The question is simply left open on this amud.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "for becoming ritually pure for her",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     16
+    ],
+    "quote": "וליטמא לה ולהפר נדריה"
+   },
+   "problem": "The Hebrew says to become impure for her (to bury her), the opposite of pure.",
+   "fix": "for becoming ritually impure for her"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three sides",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     18
+    ],
+    "quote": "אי אמרת נשואין עושה יורשה ומיטמא לה ומיפר נדריה ואי אמרת אירוסין עושה"
+   },
+   "problem": "The step sets out two sides, marriage or betrothal. Three is the number of practical differences, not of sides.",
+   "fix": "The two sides"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "it is permitted, and if the end of intercourse acquires, she is found to be",
+   "hebrew": {
+    "src": "r",
+    "lines": 4,
+    "quote": "בני עונשין למעוטי גדול הבא על הקטנה"
+   },
+   "problem": "The English belongs to Rashi line 9. This line says that both are subject to punishment, excluding an adult who has intercourse with a minor girl, and opens the comment on 'this reasoning'.",
+   "fix": "subject to punishments, to exclude an adult who has intercourse with a minor girl. \"This reasoning\" - that a husband makes"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "subject to punishments, to exclude an adult who has intercourse with a minor girl",
+   "hebrew": {
+    "src": "r",
+    "lines": 9,
+    "quote": "מותר ואם סוף ביאה קונה נמצאת"
+   },
+   "problem": "The English belongs to Rashi line 4. This line says that it is permitted, and that if the end of intercourse acquires she is found to be (a non-virgin).",
+   "fix": "it is permitted, and if the end of intercourse acquires, she is found to be"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "does not become pure for her",
+   "hebrew": {
+    "src": "r",
+    "lines": 17,
+    "quote": "לא אונן ולא מיטמא לה"
+   },
+   "problem": "The Hebrew says that he does not become impure for her.",
+   "fix": "he is not an onen [an acute mourner] and does not become impure for her; if she died, he does not"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "And he rejects her get",
+   "hebrew": {
+    "src": "r",
+    "lines": 19,
+    "quote": "ומקבל את גיטה"
+   },
+   "problem": "The Hebrew says that the father accepts (receives) her get. 'Rejects' is the opposite.",
+   "fix": "\"And he accepts her get\" - if her husband divorced her"
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-010a-l03].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 gloss that differs from Rashi's case",
+   "quote": "if one of them cannot be punished, e.g., if he is a minor, the other is not executed either",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-010a-l03",
+    "quote": "עַד שֶׁיִּהְיוּ שָׁוִין כְּאֶחָד"
+   },
+   "problem": "The added example makes the male the minor. Rashi on these words (line 4) excludes an adult man who has intercourse with a minor girl. The principle is the same, so this is minor.",
+   "fix": "e.g., if she is a minor",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 379,
+  "rashiLinesChecked": 35,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "Whether the teaching Rava cites (segment l26), which the shown English calls a baraita, is in fact a mishnah: the page does not name its source.",
+  "Citations to other tractates (Ketubot 46b, Yevamot 29b) and the Hebrew letters against a scan of the printed page: not available in the packet.",
+  "writeupFieldsChecked counts every text value in the write-up, including ids, types and source link notes."
+ ]
+}

@@ -1,0 +1,171 @@
+{
+ "schemaVersion": "1.1",
+ "standardVersion": "1.2",
+ "module": "kiddushin",
+ "daf": "7b",
+ "candidateFingerprint": "bddf3d3110e8ad9f4e33c145407b75f276068f609889b3250742e238f31e653a",
+ "layerFingerprints": {
+  "writeup": "77ffdeb54ed4caf478a32697276f93813ba6c547bfbe420debe7518ef995c1b5",
+  "rashiEn": "fa3a3e94fc8745b4f09fa3dcdb710fc830c4c3ca1c90c147ab8e412845a106eb",
+  "rashiLink": "a2851aed57b64d26bd00fe30313772d2b4573c6ca9bc328cd65985dc6d3bdfde",
+  "segmentEn": "a926ed8061a22250d6647b71de0a0ffdcd2cb531cc0470ced7c822a98b77fe4e",
+  "layout": "152e9a8875b514b5e567487698cc92c3712e0f21d5e5c95804087b9ec7f3e166",
+  "rashiHe": "00253afa2c61abfa5f50395f45221c3e9a27e137dbf3b5744b5925fe97fb6e3c"
+ },
+ "reviews": [
+  {
+   "reviewId": "mc1-7b-d1",
+   "contextId": "aa8c6a3e7158e875e",
+   "role": "discovery",
+   "candidateFingerprint": "8d3ba385b5f72501a7fbb08309496433914d52efa8cfdc5421d7be0f5a3f28bc",
+   "reviewerModel": "opus",
+   "agentId": "aa8c6a3e7158e875e",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "a7a523889ed50d1c15b0ca4beb84bb8c71631146c9a7e0170e7ed594473eb9f8",
+    "handback": "2fa670779dacd8bbce181646028e09dcd7188a1992f13e222e4b09195457d58f",
+    "key": "07bdef09b2146b26865c8d23ef1d0637c666d0ee6d9a30f4611f2ae7c69db566"
+   }
+  },
+  {
+   "reviewId": "mc1-7b-d2",
+   "contextId": "a571e9e53f6e9b746",
+   "role": "discovery",
+   "candidateFingerprint": "8d3ba385b5f72501a7fbb08309496433914d52efa8cfdc5421d7be0f5a3f28bc",
+   "reviewerModel": "sonnet",
+   "agentId": "a571e9e53f6e9b746",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "1dbdf3eeb82ed8fea3e5b4e6421a158fe1fa8dae4aa3db12e4db71f63fdaaf1b",
+    "handback": "e96e5a66ae18df2c6864e2e6a14929dc4c0e55199a89ce5a8bf12f6fc5cee833",
+    "key": "8df7ab1d1f88b6401fb6a663dcd6cbf18f618200c3d02ad60255219775706706"
+   }
+  },
+  {
+   "reviewId": "mc1-7b-l1",
+   "contextId": "aad5b4b2c88e5230c",
+   "role": "ledger",
+   "candidateFingerprint": "8d3ba385b5f72501a7fbb08309496433914d52efa8cfdc5421d7be0f5a3f28bc",
+   "reviewerModel": "sonnet",
+   "agentId": "aad5b4b2c88e5230c",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 1,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "1322ec9e4b48ce81c4e580c31d263472c6c1f9f0a776c8e6eb24783f0ffa1c91",
+    "handback": "f909b8e63d0f16e41735e2f5d6e36a55f21d4cc539868cb3c3c8a3d62bae1462"
+   },
+   "ledgerEntries": 285,
+   "ledgerClaims": 446
+  },
+  {
+   "reviewId": "mc1-7b-c1",
+   "contextId": "a9f38fbd9951b4f74",
+   "role": "confirmation",
+   "candidateFingerprint": "bddf3d3110e8ad9f4e33c145407b75f276068f609889b3250742e238f31e653a",
+   "reviewerModel": "opus",
+   "agentId": "a9f38fbd9951b4f74",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "677bb917f1aa6bc4f5c1391078257bcdc03c1b36370632266123fa5a85e93d9b",
+    "handback": "2eed9ea290b9ffc1a08d538ac687275026933826a546642969f24f9dfe6a43e8",
+    "key": "017275482ce8a3cbdd30b7ab5ad4b55f91b340d633c835509c124d4ffb357036"
+   }
+  },
+  {
+   "reviewId": "mc1-7b-c2",
+   "contextId": "ad315d92ae40763ea",
+   "role": "confirmation",
+   "candidateFingerprint": "bddf3d3110e8ad9f4e33c145407b75f276068f609889b3250742e238f31e653a",
+   "reviewerModel": "sonnet",
+   "agentId": "ad315d92ae40763ea",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0,
+    "rejectedBlocking": 1
+   },
+   "evidence": {
+    "findings": "d67703267d3ff107a367e75eeafe3dedff2fffe0adc8713c09ac7c40f314a675",
+    "handback": "63da098327ab362d32d1059660ca0e595d65d0e77727c913b108ac0518d4ae0f",
+    "key": "be5d6e970a9a96a35eee5cea6624800906d41511bc1895278a7bb19e695ee920"
+   }
+  },
+  {
+   "reviewId": "mc1-7b-l3",
+   "contextId": "a4b74f760f4107b04",
+   "role": "ledger",
+   "candidateFingerprint": "bddf3d3110e8ad9f4e33c145407b75f276068f609889b3250742e238f31e653a",
+   "reviewerModel": "sonnet",
+   "agentId": "a4b74f760f4107b04",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "56a1b4fa1867f554829dc7cefb37a13137ce341de2e0ae536a9803a6e7dcc149",
+    "handback": "9f449b6aa27e494332934956dabc6c1b2aecb31f123c94d7a1b6e4e184a9018c"
+   },
+   "ledgerEntries": 285,
+   "ledgerClaims": 406,
+   "ledgerCheck": "PASS"
+  }
+ ],
+ "adjudicationSha256": "6c51e5ad89a037f4be99ad80a274b38229996c3cd8f09d213e5502fe63c0caeb",
+ "independentRulingsSha256": "bb925979f6cab89c066a2599705027ad14c12706d9949cfaa4639148ff8a307a",
+ "openFindings": {
+  "S1": 0,
+  "S2": 0,
+  "S3": 1
+ },
+ "ownerLayerFlags": [],
+ "limitations": [
+  "New page: written from the Hebrew, then read in full a second time by another reader before the first measured version.",
+  "The Hebrew letters were compared with one scan of the Vilna page by program and by eye at the flagged spots, not letter by letter by a person.",
+  "Planted errors are mechanical, so recall on real errors is lower than recall on planted ones.",
+  "S3 (minor) findings left on the page are logged; they do not fail a page under the standard.",
+  "An Opus agent first ruled on the ledger note of 7b and of 4a (both S3). Its rulings were set aside, not counted, because the independent ruling must come from a model other than the lead. The Sonnet ruling that replaced it is the stricter one.",
+  "The claim ledger of the final version was made twice. The first (no defect found) came with a closing report shorter than the rules ask for, so a new auditor did the whole ledger again; only the second is counted here.",
+  "The ledger auditor of the final version said that it printed parts of the checking script, which its instructions did not allow. It saw no earlier review or ledger."
+ ],
+ "notes": []
+}

@@ -1,0 +1,291 @@
+{
+ "reviewId": "mc1-60a-d1",
+ "daf": "60a",
+ "pageReading": "Lines 1-8: Abaye's case (from 59b, by Rav's reasoning) ends: the third man says from now and after ten days; get from first and last, not the middle. If condition, only the first counts; if retraction, only the last. Gemara: obvious; answer: one might think the expression bears both senses and require a get from each. Lines 8-14: Ulla and Rabbi Asi in Rabbi Yochanan's name: even a hundred take hold; Rav Mesharshiya explains by a row of bricks. Lines 14-20: Rav Chanina objects from 'from today and after death': get and not a get, chalitza not yibum; fits Rav, and Shmuel (Rabbis, while he follows Rabbi), but for Rabbi Yochanan a get with something left over is nothing and there should be yibum. Lines 20-23: Rava: death completes the get; Abaye rejects, get takes out of the yavam's domain, death brings in. Lines 23-27: Abaye: a decree because of 'from today if I die'; reverse decree rejected since chalitza would lead to yibum; here yibum does no harm, a rabbinic concern. Lines 28-32: Mishnah: conditions to give, give within thirty days, have, show; on the table is not betrothed. Lines 32-36: Rav Huna 'and he shall give' (condition), Rav Yehuda 'when he gives'; difference is betrothal accepted from another. Lines 36-40: same dispute on a Mishnah about a get. Undecided. Line 41: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three possible readings are tested one at a time",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "אי תנאה הואי"
+   },
+   "problem": "Only two readings are tested, condition and retraction. The field itself then names only a first and a second.",
+   "fix": "The two possible readings are tested one at a time"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "each win under one of the three readings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "אי חזרה הואי"
+   },
+   "problem": "The page has two readings (condition, retraction), not three. Same mistake as in coreMove.",
+   "fix": "each win under one of the two readings"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S2",
+   "rule": "P15 speaker of a continued statement",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     5
+    ],
+    "quote": "אי חזרה הואי"
+   },
+   "problem": "The retraction half of 'whichever way you look' is the same unbroken statement of Abaye as steps 1 and 2, which are labelled Abaye (continued from 59b). No new speaker comes in before the Gemara's 'It is obvious', so the screen contradicts itself.",
+   "fix": "Abaye (continued from 59b)"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: single case made a general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "צד קידושין לכולהו"
+   },
+   "problem": "Neither the Gemara nor Rashi derives any general rule about doubts here. Rashi says the opposite of a doubt: there is a side of betrothal for all of them.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name (P8)",
+   "quote": "Rava HaNasi",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-060a-l16",
+    "quote": "וַאֲנַן דְּאָמְרִי\nכְּרַבִּי"
+   },
+   "problem": "Shmuel says he rules like Rabbi, that is Rabbi Yehuda HaNasi. There is no 'Rava HaNasi'; the step's own source note says Rabbi Yehuda HaNasi.",
+   "fix": "Rabbi Yehuda HaNasi"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].display.whats",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "אמר רבא גט להוציא ומיתה להוציא"
+   },
+   "problem": "The answer that death completes what the get left over is Rava's, not Rabbi Yehuda's. The page summary correctly says Rava.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states: chalitza, in case it is not a get and she is bound to the brother",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41,
+     43
+    ],
+    "quote": "שמא אינו גט וזקוקה ליבם"
+   },
+   "problem": "These reasons for chalitza and for not yibum are Rashi's. The Gemara lines give only the law.",
+   "fix": "Rashi explains: chalitza, in case it is not a get and she is bound to the brother"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed",
+   "quote": "Abaye accepts the comparison",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     23
+    ],
+    "quote": "מי דמי גט מוציאה מרשות יבם"
+   },
+   "problem": "Abaye rejects the comparison ('Are they alike?'). The sentence reverses this and contradicts its own explanation and the field it corrects.",
+   "fix": "Abaye rejects the comparison"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion: Is giving the money a condition of a betrothal already made",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "רב יהודה אמר לכשיתן"
+   },
+   "problem": "The dispute is undecided on this amud (the topic's own resolution says so), and no ruling is stated. The bottom line must be empty; it also presents a question as a ruling.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English for the line",
+   "quote": "for there is no bond of yibum upon her. \"Whose is this? It is",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "בחזרה דאם כן לא שייך למיתני"
+   },
+   "problem": "This is the translation of Rashi line 44, not of this line.",
+   "fix": "a retraction. For if so, it would not be fitting to teach"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English for the line",
+   "quote": "a retraction. For if so, it would not be fitting to teach",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "שאין עליה זיקת יבום"
+   },
+   "problem": "This is the translation of Rashi line 24, not of this line.",
+   "fix": "for there is no bond of yibum upon her. \"Whose is this? It is"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English for the line",
+   "quote": "\"severance\". \"If I die\" - It is clear to us that it is a condition,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "פנוי לקדושין ותפסו כולן לאוסרה"
+   },
+   "problem": "This is the translation of Rashi line 48, not of this line.",
+   "fix": "free for the betrothal, and all of them took hold to forbid her."
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English for the line",
+   "quote": "free for the betrothal, and all of them took hold to forbid her.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48
+    ],
+    "quote": "אם מתי. פשיטא לן דתנאה"
+   },
+   "problem": "This is the translation of Rashi line 40, not of this line.",
+   "fix": "\"severance\". \"If I die\" - It is clear to us that it is a condition,"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed meaning",
+   "quote": "she is permitted to him with karet",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43
+    ],
+    "quote": "והרי היא לו בכרת"
+   },
+   "problem": "His brother's divorced wife is forbidden to him on pain of karet. 'Permitted' reverses the reason for 'not yibum'.",
+   "fix": "and she is [forbidden] to him with karet"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 655,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "The Gittin 74a citation in the shown English, which is not in the packet"
+ ]
+}

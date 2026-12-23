@@ -1,0 +1,248 @@
+{
+ "reviewId": "mc1-5b-d2",
+ "daf": "5b",
+ "pageReading": "Lines 1-14 (end of the argument begun on 5a): chuppah completes, so should acquire; money redeems hekdesh and maaser sheni (1-2); intercourse proves (2-3); intercourse acquires a yevamah, money proves, common side (3-7); benefit is great, document proves (7-8); document releases, money and intercourse prove, common side (8-13); all apply against her will, and for Rav Huna money in marriage is not found against her will (13-14). 15-18 Rava: two refutations (three not four; chuppah completes only through kiddushin). 18-24 Abaye answers both (tanna teaches what is explicit; Rav Huna means money does not complete after money, chuppah does). 24-29 baraita: he gave and spoke, betrothed; she gave and spoke, not. 29-39 Rav Pappa: inferences from the two clauses conflict on he gave and she spoke; reisha exact, seifa for nothing, rejected; reading 1 not betrothed; reading 2 doubtful, rabbinic concern. 39-43 Shmuel: wordings for betrothal and divorce. 43-48 Rav Pappa to Abaye: unclear handles? proof from nazir; answer: he said 'to me'; then what does he teach? sentence cut off with 'these'; line 48 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged)",
+   "quote": "Abaye's two refutations and Rava's answers",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     18
+    ],
+    "quote": "אמר רבא שתי תשובות"
+   },
+   "problem": "Throughout this topic Rava and Abaye are exchanged: Rava raises the two refutations (line 15) and Abaye answers them (line 18, אמר ליה אביי). The page summary and the shown English say the opposite of these fields.",
+   "fix": "Rava raises the two refutations and Abaye answers them, in every listed field (and 'Abaye, to Rava' on the two answer steps)."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "ודקאמרת כלום חופה גומרת"
+   },
+   "problem": "The page states no ruling on this dispute; the topic's own resolution says these lines do not state a ruling. The field presents an analytic exchange as halacha.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[9].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states where: intercourse with a yevamah, a document in divorce, and money with a Hebrew maidservant",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "שכן ישנן בע\"כ"
+   },
+   "problem": "The Gemara says only that they exist against her will; the three examples are Rashi's, not the Gemara's.",
+   "fix": "Rashi states where: intercourse with a yevamah, a document in divorce, and money with a Hebrew maidservant."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].argumentFlow[2].label",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three clauses point in opposite directions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "רישא דוקא סיפא כדי נסבה"
+   },
+   "problem": "The baraita has two clauses (reisha and seifa), there are two questions in each case (who gave, who spoke) and two final readings; these fields say three.",
+   "fix": "two clauses / two questions / two readings."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This became the accepted practice in later generations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "אי הכי מאי קמ\"ל"
+   },
+   "problem": "Nothing on the page says anything about later practice; the discussion is cut off at the foot of the amud.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "You are hereby forbidden to any man",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42
+    ],
+    "quote": "את מותרת לכל אדם"
+   },
+   "problem": "The Hebrew says she is permitted to any man, not forbidden.",
+   "fix": "You are hereby permitted to any man"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "ליה רב פפא לאביי"
+   },
+   "problem": "The question whether Shmuel holds that unclear handles count is asked by Rav Pappa of Abaye, not by the anonymous Gemara.",
+   "fix": "Rav Pappa, to Abaye"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 meaning reversed",
+   "quote": "as when a father rejects",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "כגון אב מקבל"
+   },
+   "problem": "מקבל means the father accepts (receives) the betrothal, not rejects it.",
+   "fix": "as when a father accepts"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en",
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (two lines' English exchanged)",
+   "quote": "after kiddushin, how do you come to derive",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "לאחר קידושין היאך"
+   },
+   "problem": "The English of Rashi lines 10 and 13 is swapped: line 10 is 'after kiddushin, how do you come to derive' and line 13 is 'You are hereby betrothed (me'oreset) to me. And would he teach in the second clause'.",
+   "fix": "Exchange the two English lines."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en",
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (two lines' English exchanged)",
+   "quote": "that he betrothed her to himself",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "דמי לתקח אשה לאיש"
+   },
+   "problem": "The English of Rashi lines 23 and 40 is swapped: line 23 is about a woman taking to a man and 'And we are concerned'; line 40 is 'that he betrothed her to himself. I will be...'.",
+   "fix": "Exchange the two English lines."
+  },
+  {
+   "id": "F11",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-005b-l07].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "The Gemara answers: What is unique about a document",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-005b-l07",
+    "quote": "מה לשטר שכן מוציא"
+   },
+   "problem": "This sentence is an objection to learning from a document, not an answer.",
+   "fix": "The Gemara rejects this: What is unique about a document"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 577,
+  "rashiLinesChecked": 43,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "Letters of the Hebrew against a printed Vilna page (not in the packet)",
+  "Sefaria verse or tractate citations against outside texts"
+ ]
+}

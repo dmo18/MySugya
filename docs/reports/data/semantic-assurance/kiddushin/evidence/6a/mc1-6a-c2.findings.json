@@ -1,0 +1,245 @@
+{
+ "reviewId": "mc1-6a-c2",
+ "daf": "6a",
+ "pageReading": "L1-3: Gemara answers that the last wordings are the novelty; derives from 'when he takes' (not himself) and 'and he sends her' (not himself). L3-7: baraita of six betrothal wordings; Gemara asks why not taught together; tanna heard them three by three. L7-10: iba'ya on ten wordings. L10-12: baraita resolves lekuchati from 'when a man takes a woman'. L13-20: iba'ya on charufati; baraita from Judean usage; 'is Judea most of the world'; reread with verse; objected; reread as one saying charufah in Judea. L20-23: what case; if not speaking about it, how would she know; if speaking, even silence works. L24-27: mishnah, R. Yosei enough, R. Yehuda must spell out; Rav Huna/Shmuel like R. Yosei. L28-32: he gave and said these wordings: betrothal or work? teiku. L32-37: mishnah again; Rav Yehuda/Shmuel and R. Elazar/R. Oshaya: only while occupied with that subject. L38-42: Rabbi vs R. Elazar b. R. Shimon; how would she know; Abaye: subject to subject within the same subject. L42-47: Rav Huna/Shmuel like R. Yosei; Rav Yeimar asks Rav Ashi about one who has not heard this; yes. L48-51: and so in divorce, three wordings, she is divorced; 'pshita he gave her get and said you are a free woman', cut off; L52 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page (later rule)",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "תנא תלת תלת שמעינהו וגרסינהו"
+   },
+   "problem": "The page states no rule about treating doubts stringently; the lines only explain how the tanna heard the wordings.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "והכא כתיב ושלחה ולא שישלח את עצמו"
+   },
+   "problem": "The derivation from 'and he sends her' is the Gemara's, not a baraita's; the baraita begins only afterwards with the Sages' teaching.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited to the Gemara)",
+   "quote": "The Gemara states that it cannot be learned from the verse.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "ועוד לקרא אלא ה\"ק האומר"
+   },
+   "problem": "The Gemara only objects and rereads the baraita; the statement that it cannot be learned from the verse is Rashi's.",
+   "fix": "Rashi states that it cannot be learned from the verse."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[1].speaker",
+    "sugyot[3].argumentFlow[1].text",
+    "sugyot[3].misconceptions[1].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye says that he needs to spell it out",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "ר' יהודה אומר צריך לפרש"
+   },
+   "problem": "The tanna who requires him to spell it out is Rabbi Yehuda, not Abaye.",
+   "fix": "Rabbi Yehuda says that he needs to spell it out (also in the speaker field and the misconception)."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].argumentFlow[6].speaker",
+    "sugyot[3].misconceptions[0].correction",
+    "sugyot[3].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehuda explains",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "אביי מענין לענין באותו ענין"
+   },
+   "problem": "The answer 'from one subject to another within the same subject' is Abaye's, not Rabbi Yehuda's.",
+   "fix": "Abaye explains"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "you are hereby forbidden to any man",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49,
+     50
+    ],
+    "quote": "הרי את מותרת לכל אדם"
+   },
+   "problem": "The wording is 'you are hereby permitted to any man', the opposite.",
+   "fix": "you are hereby permitted to any man"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.coreMove",
+    "sugyot[4].learning.resolution",
+    "sugyot[4].learning.ahaMoment",
+    "sugyot[4].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "four wordings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49,
+     50
+    ],
+    "quote": "משולחת הרי את מגורשת הרי את מותרת"
+   },
+   "problem": "The statement lists three wordings of divorce, not four.",
+   "fix": "three wordings"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50
+    ],
+    "quote": "הרי היא מגורשת"
+   },
+   "problem": "The page does not say the halacha follows any conclusion, and the topic's resolution says its discussion is cut off on this amud, so P3 requires an empty bottom line.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en",
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7), English exchanged",
+   "quote": "he had thought [that it was] like the one who says in Gittin",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "ויהודה ועוד לקרא"
+   },
+   "problem": "The English of entries 14 and 20 is exchanged: entry 14 reads 'pure. Judea, as an and-furthermore to a verse? does', and entry 20 reads 'had thought like the one who says in Gittin'.",
+   "fix": "Swap the English of rashi 14 and 20."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en",
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7), English exchanged",
+   "quote": "that they stopped speaking of betrothal itself and were",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "המקרא צריך סיוע ממנהג שביהודה"
+   },
+   "problem": "The English of entries 15 and 52 is exchanged.",
+   "fix": "Swap the English of rashi 15 and 52."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "lest he permit a permitted relation",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "שמא יתיר איסור ערוה"
+   },
+   "problem": "Rashi's concern is that he will permit a forbidden relationship, not a permitted one.",
+   "fix": "a judge in the matter, lest he permit a forbidden relation,"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Verse citations checked from memory of the Hebrew Bible, not from an external text",
+  "Visual layout of the app, which the packet does not show"
+ ]
+}

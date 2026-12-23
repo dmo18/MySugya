@@ -1,0 +1,303 @@
+{
+ "reviewId": "mc1-58b-d1",
+ "daf": "58b",
+ "pageReading": "L1-3: Rav Huna (continuing from 58a) says 'hutza'ah at'; Rabbi Chiyya bar Avin is embarrassed, thinking it was about the teaching; Rav Huna explains: Rav Asi of Hutzal stands with you. L3-8: Suggestion that tovat hana'ah is a tannaitic dispute: one who steals another's tevel pays the value of the tevel (Rabbi) or only of the chullin in it (R. Yosei b'R. Yehuda). L8-12: Rejected; all hold it is not money, the tevel was inherited from a priest maternal grandfather, and they dispute whether unseparated gifts are as separated. L12-17: Or all hold as separated, and they dispute Shmuel's one grain exempts the heap (Rashi: produce of his own land; Rabbi accepts Shmuel). L17-18: Or none accept Shmuel and Rabbi's reason is a penalty on the thief. L18-20: Or all accept Shmuel and R. Yosei b'R. Yehuda's reason is a penalty on the owner for delaying. L20-25: Mishnah of betrothal with terumah, purification water and ashes, against one who takes payment to judge, testify, sprinkle or sanctify; Abaye: here payment for bringing and filling, there for sprinkling and sanctifying; the Gemara supports this from the wording of the two sources. L26: end of chapter. L27-31: Mishnah: sent to betroth and betrothed for himself, to the second; after thirty days and another came within, to the second, and an Israelite's daughter to a priest eats terumah; from now and after thirty days, betrothed and not betrothed, and neither daughter eats terumah. L31-33: Gemara: a tanna taught what he did is done but he acted deceitfully; our tanna's 'he went' means deceitfully. L33-34: What is different here that it teaches 'one who says to another'; cut off at the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].argumentFlow[7].text",
+    "sugyot[1].argumentFlow[8].text",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].visualizableElements[0].item",
+    "sugyot[1].quizSeeds[0].answer",
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8",
+   "quote": "Rabbi Yosei HaNasi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "דברי רבי ר' יוסי בר' יהודה"
+   },
+   "problem": "The first opinion is that of Rabbi, i.e. Rabbi Yehuda HaNasi. There is no \"Rabbi Yosei HaNasi\"; the names were exchanged throughout the topic, and the page summary has them right.",
+   "fix": "Rabbi Yehuda HaNasi"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].argumentFlow[7].text",
+    "sugyot[1].argumentFlow[9].text",
+    "sugyot[1].visualizableElements[0].item",
+    "sugyot[1].quizSeeds[0].answer",
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8",
+   "quote": "Rabbi Yehuda son of Rabbi Yosei",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "ר' יוסי בר' יהודה אומר אינו משלם אלא"
+   },
+   "problem": "The second opinion is that of Rabbi Yosei son of Rabbi Yehuda, not Rabbi Yehuda son of Rabbi Yosei. The page summary has it right.",
+   "fix": "Rabbi Yosei son of Rabbi Yehuda"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "another sage disagrees with him",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "רב אסי דהוצל קאי כותיך"
+   },
+   "problem": "Rav Huna says that Rav Asi of Hutzal stands in accordance with the listener. The text says the opposite and contradicts the rest of the topic.",
+   "fix": "The speaker says he meant that another sage agrees with him."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "רב אסי דהוצל קאי כותיך"
+   },
+   "problem": "Nothing on the page mentions the Rambam or a later ruling; the lines only report that Rav Asi agrees with the listener.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "הכי קאמינא רב אסי דהוצל קאי כותיך"
+   },
+   "problem": "The topic is a narrative exchange and its lines state no ruling. The bottom line must be empty.",
+   "fix": "Empty string."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three kinds of payment",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "כאן בשכר הבאה ומילוי כאן בשכר הזאה וקידוש"
+   },
+   "problem": "Abaye distinguishes two kinds of payment (here / there), and the sentence itself lists only two.",
+   "fix": "Abaye separates two kinds of payment"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three sources speak of different payments",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "דקתני הכא במי חטאת ובאפר פרה וקתני התם"
+   },
+   "problem": "Only two sources are contrasted, the betrothal Mishnah (here) and the Mishnah in Bekhorot (there).",
+   "fix": "The two sources speak of different payments"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the contradiction between the three sources",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "ורמינהו הנוטל"
+   },
+   "problem": "The contradiction is between two sources; the answer itself gives only two (\"One says... The other says\").",
+   "fix": "What is the contradiction between the two sources?"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong speaker credited; same-screen contradiction",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "דיקא נמי דקתני הכא"
+   },
+   "problem": "The proof from the wording (\"it is also precise... learn from it\") is the Gemara's anonymous comment on Abaye's answer. The topic's own whats and resolution, and the English shown, credit the Gemara.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong line's English",
+   "quote": "also as untithed produce that came to him [by inheritance]",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "לימא כתנאי. טובת הנאה ממון או אינה ממון"
+   },
+   "problem": "The English belongs to Rashi 32. This line ends the reed gloss (hutza and dafna, Sukkah 23a) and opens \"Let us say it is like tanna'im\": whether the benefit of discretion is money.",
+   "fix": "and dafna\" [kinds of branches] (Sukkah, folio 23a): \"Let us say it is like a dispute of tanna'im\" - whether the benefit of discretion is money or is not money:"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong line's English",
+   "quote": "\"Let us say it is like a dispute of tanna'im\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "נמי בטבלים שנפלו לו ודכ\"ע כמי"
+   },
+   "problem": "The English belongs to Rashi 3. This line says the case could also be explained as untithed produce that came to him, with everyone holding that they are like [gifts not separated].",
+   "fix": "also as untithed produce that came to him [by inheritance], with everyone holding that they are like"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong line's English",
+   "quote": "plain ashes that come from what is burned in fire",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "אבי אמו בתרומה ומעשרות שבו שאף"
+   },
+   "problem": "The English belongs to Rashi 48. This line says that his mother's father acquired the terumah and tithes in it, for also [the first tithe goes to priests].",
+   "fix": "[that is,] his mother's father, the terumah and tithes in it, for also"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong line's English",
+   "quote": "his mother's father, the terumah and tithes in it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48
+    ],
+    "quote": "סתם אפר שבא מן הקלוי באש: בשכר הבאה"
+   },
+   "problem": "The English belongs to Rashi 13. This line explains burnt ashes and payment for bringing the ashes and filling the water, which is toil.",
+   "fix": "that is to say, plain ashes that come from what is burned in fire: \"Payment for bringing\" - the ashes from place to place, and payment for filling the water, which is a matter of toil, and the Merciful One did not place it"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning / P7",
+   "quote": "he rejects",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "וטעמא דרבי משום דאית ליה דשמואל"
+   },
+   "problem": "Rashi says Rabbi's reason is that he accepts Shmuel's statement (אית ליה). \"Rejects\" is the reverse and makes the next lines senseless.",
+   "fix": "that he accepts"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 593,
+  "rashiLinesChecked": 56,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "The outside references in the shown English and in Rashi (Tosefta Ma'aser Sheni 3:9, Bekhorot 29a, Sukkah 23a, Nedarim 37a) could not be looked up from the packet."
+ ]
+}

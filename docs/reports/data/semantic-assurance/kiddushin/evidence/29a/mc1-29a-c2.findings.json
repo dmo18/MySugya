@@ -1,0 +1,199 @@
+{
+ "reviewId": "mc1-29a-c2",
+ "daf": "29a",
+ "pageReading": "Lines 1-12: the baraita from 28b continues (until he pulls and takes possession) with four cases of a consecrated item whose price changes; reasons given are ונתן הכסף וקם לו (cases 1 and 3) and a commoner's power should not be stronger than hekdesh (case 2); case 4 pays only a maneh, challenged by the same rule and answered by mi shepara. Lines 12-21: Mishnah on son/father mitzvot, time-bound positive mitzvot, prohibitions and three exceptions. Lines 21-33: Gemara asks what mitzvot of the son upon the father are; a baraita includes a woman in fearing parents (two); Rav Yehuda: duties on the father toward the son; baraita lists them, some say swimming, Rabbi Yehuda on a trade. Lines 33-42: circumcision by father, court, self; mother exempt; for generations from צו (school of Rabbi Yishmael). Lines 42-49: redemption by father, self; mother not commanded to redeem son or herself; your sons not daughters. Lines 50-51: baraita on who is redeemed first (Rabbi Yehuda: his son); Rabbi Yirmeya begins 'everyone agrees', cut off; line 52 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "there are three here. Rashi explains that the verse is speaking to three.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "הרי כאן שנים"
+   },
+   "problem": "The page and Rashi (לשנים הוא אומר) say two, not three.",
+   "fix": "there are two here. Rashi explains that the verse is speaking to two."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "he is exempt to redeem himself",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     43
+    ],
+    "quote": "מיחייב איהו למפרקיה"
+   },
+   "problem": "The Gemara says the son is obligated to redeem himself, not exempt.",
+   "fix": "he is obligated to redeem himself."
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (P7)",
+   "quote": "are obligated? It is said in astonishment.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15,
+     15
+    ],
+    "quote": "פטורות בתמיה"
+   },
+   "problem": "Rashi's word פטורות means exempt, not obligated.",
+   "fix": "are exempt? It is said in astonishment."
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en",
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation: helper English exchanged",
+   "quote": "he may set out on a ship and it may sink, and he will be in danger",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16,
+     16
+    ],
+    "quote": "תיראו הרי כאן שנים"
+   },
+   "problem": "The English of Rashi lines 16 and 22 is exchanged: line 16 shows the swimming explanation and line 22 (שמא יפרוש בספינה) shows the 'two here' comment.",
+   "fix": "rashi[16]: 'you shall fear' - there are two here. It is to two that it; rashi[22]: lest he set out on a ship and it sink, and he be in danger"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en",
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation: helper English exchanged",
+   "quote": "Catchword: 'Any' - printed at the foot of the page",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25,
+     25
+    ],
+    "quote": "מלמדו ליסטות"
+   },
+   "problem": "The English of Rashi lines 25 and 47 is exchanged: line 25 is the robbery comment and line 47 (כל) is the catchword.",
+   "fix": "rashi[25]: he teaches him robbery - for since he has no; rashi[47]: the catchword note"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer; same-screen disagreement",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "משכו במנה ולא הספיק"
+   },
+   "problem": "This case is the baraita's own words continued from 28b, as steps 4, 6 and 8 are labelled; it is credited to the Gemara.",
+   "fix": "Baraita (continued from 28b)"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "כח הדיוט חמור"
+   },
+   "problem": "Nothing on this amud or its Rashi mentions the Rambam or a later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "ואין נותן אלא מנה"
+   },
+   "problem": "The topic states no halachic conclusion in those words; the write-up declares that the halacha follows it.",
+   "fix": "Leave finalRuling empty, or state it only as the baraita's rule without 'the halacha follows'."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "It reads one word of the Mishnah in two ways",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     44
+    ],
+    "quote": "דכתיב תיפדה תפדה"
+   },
+   "problem": "The word read two ways is from a verse of the Torah (דכתיב), not from the Mishnah.",
+   "fix": "It reads one word of the verse in two ways"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 190,
+  "rashiLinesChecked": 47,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Verse citations were checked from memory, not against a source text.",
+  "The printed letters were not compared with a scan."
+ ]
+}

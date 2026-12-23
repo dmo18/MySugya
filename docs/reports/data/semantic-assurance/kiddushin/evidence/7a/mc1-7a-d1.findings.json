@@ -1,0 +1,353 @@
+{
+ "reviewId": "mc1-7a-d1",
+ "daf": "7a",
+ "pageReading": "Lines 1-4: the end of Rava's statement begun on 6b (give a maneh to so-and-so and I will be betrothed to you): betrothed, from the guarantor, who obligates himself though no benefit reaches him. 4-9: here is a maneh, be betrothed to so-and-so: betrothed, from the Canaanite slave, who acquires himself though he loses nothing. 9-13: give a maneh to so-and-so and I will be betrothed to him: betrothed, from both. 13-17: objection, with a guarantor the acquirer loses money; the slave shows otherwise. 17-21: objection, with the slave the transferor acquires (the money); the guarantor shows otherwise. 21-23: Rava asks about a woman who gives the maneh herself; Mar Zutra in Rav Pappa's name: betrothed. 23-28: Rav Ashi: then land-type property is acquired with movables, and the Mishnah teaches the opposite. 28-31: Mar Zutra: she did not say 'along with'; it is an important man, and his accepting her gift is the benefit. 31-37: also said in Rava's name, so too for money; both needed: betrothal alone, since a woman is content with anything (Reish Lakish, tav lemeitav tan du); money alone, since it can be waived. 37-38: Rava: 'to half of me' betrothed, 'half of you' not. 38-40: Abaye: 'a man' and not half a man. 40-42: Rava: a woman is not fit for two, a man is; he means he may marry another. 42-45: Mar Zutra son of Rav Mari to Ravina: let it spread through all of her, as with the leg of an animal, and all the more with a part on which life depends. 45-46: there an animal, here another mind. 46-48: like Rabbi Yochanan's animal of two partners: holy, not offered, makes a temurah, and its temurah is like it. 48: learn from this three things; line 49 is the catchword and the list is on the next amud.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker"
+   ],
+   "severity": "S2",
+   "rule": "P15, wrong speaker on a continued statement",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "ואקדש לך מקודשת מדין ערב"
+   },
+   "problem": "The amud opens inside Rava's statement (6b lines 39-40: אמר רבא תן מנה לפלוני ואקדש). No new speaker formula intervenes, the next steps of the same statement are labelled Rava, and the background item says it is Rava's statement, so the screen contradicts itself.",
+   "fix": "Rava (continued from 6b)"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: The third case is learned from two sources together",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "תן מנה לפלוני ואקדש אני לו מקודשת מדין שניהם"
+   },
+   "problem": "The page never says that the halacha follows this. The text is a derivation taken from the takeaway, not a ruling the lines state, and it is presented as decided halacha.",
+   "fix": "Leave empty, or state only Rava's rulings as Rava's: in each of the three cases she is betrothed."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "that he rejects a gift from her",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     31
+    ],
+    "quote": "דבההיא הנאה דקא מקבל מתנה מינה גמרה ומקניא ליה נפשה"
+   },
+   "problem": "The Hebrew says he accepts (מקבל) a gift from her. That acceptance is the benefit; 'rejects' reverses the explanation.",
+   "fix": "For that benefit, that he accepts a gift from her, she decides and transfers herself to him."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "in the name of Reish Lakish",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "איתמר נמי משמיה דרבא וכן לענין ממונא"
+   },
+   "problem": "The statement about money matters is reported in the name of Rava, not Reish Lakish. The page summary and the step's own source note say Rava.",
+   "fix": "in the name of Rava"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "as Rava said, but not in money matters ... The saying of Rava is brought here ... This is like Rava, for Rava said ... Rava's saying is brought to show",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "כדריש לקיש דאמר ר\"ל טב למיתב טן דו"
+   },
+   "problem": "The saying 'better to sit as two bodies' is Reish Lakish's, not Rava's.",
+   "fix": "Name Reish Lakish as the speaker in every one of these fields."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     37
+    ],
+    "quote": "ואי אשמועינן ממונא משום דאיתיהיב למחילה אבל קידושין אימא לא צריכא"
+   },
+   "problem": "Nothing on the page speaks of later practice; the Gemara only explains why both statements are needed.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[3].label",
+    "sugyot[3].argumentFlow[3].text",
+    "sugyot[3].misconceptions[0].correction",
+    "sugyot[3].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "a woman is not fit for three men, but a man is fit for three women ... Fit for three ... a woman is not fit for three. But is a man not fit for three? ... a man is fit for three women",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "איתתא לבי תרי לא חזיא אלא גברא מי לא חזי לבי תרי"
+   },
+   "problem": "The Hebrew says two (לבי תרי), not three, for both the woman and the man.",
+   "fix": "A woman is not fit for two men, but a man is fit for two women (two in each field)."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].argumentFlow[8].label",
+    "sugyot[3].argumentFlow[8].text",
+    "sugyot[3].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "animal of three partners ... an animal belongs to three partners ... an animal owned by three partners",
+   "hebrew": {
+    "src": "g",
+    "lines": 47,
+    "quote": "בהמה של שני שותפין"
+   },
+   "problem": "Rabbi Yochanan speaks of an animal of two partners.",
+   "fix": "an animal of two partners"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "why the three are different ... The Gemara separates the three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     39
+    ],
+    "quote": "חצייך מקודשת לי אינה מקודשת אמר ליה אביי לרבא מאי שנא"
+   },
+   "problem": "Only two things are compared: 'half of me' against 'half of you' in Abaye's question, and the animal against the woman in the Gemara's answer.",
+   "fix": "why the two are different; The Gemara separates the two"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that the word for \"betrothed\", mekudeshet, is also the language of consecrating something.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56,
+     57
+    ],
+    "quote": "דהא מקודשת בלשון הקדש קאמר לה"
+   },
+   "problem": "This is Rashi's explanation, not a statement of the Gemara. The topic's learningBlocker and step 5 credit Rashi.",
+   "fix": "Rashi explains that the word for \"betrothed\", mekudeshet, is also the language of consecrating something."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed meaning",
+   "quote": "the guarantor becomes exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "שהערב משתעבד למלוה"
+   },
+   "problem": "משתעבד means he becomes obligated to the lender, the opposite of exempt.",
+   "fix": "benefit reaches her hand: \"From the law of a guarantor\" - from what we find in the Torah, that the guarantor becomes obligated"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "said the Merciful One\" - \"When a man takes\": \"A woman",
+   "hebrew": {
+    "src": "r",
+    "lines": 3,
+    "quote": "למלוה אנו יכולין ללמוד הילך מנה והתקדשי לפלוני והוא שלוחו"
+   },
+   "problem": "This is the English of Rashi line 51. Line 3 says something else entirely.",
+   "fix": "to the lender, we can learn: \"Here is a maneh, and be betrothed to so-and-so\" - and he is his agent,"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "to the lender, we can learn: \"Here is a maneh, and be betrothed to so-and-so\"",
+   "hebrew": {
+    "src": "r",
+    "lines": 51,
+    "quote": "אמר רחמנא כי יקח איש איתתא"
+   },
+   "problem": "This is the English of Rashi line 3. Line 51 cites the verse for 'a man' and opens the comment on a woman for two.",
+   "fix": "said the Merciful One\" - \"When a man takes\": \"A woman"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "and this one pulls the movable goods, and the land",
+   "hebrew": {
+    "src": "r",
+    "lines": 16,
+    "quote": "לחירות קא קני האי כסף שמקבל"
+   },
+   "problem": "This is the English of Rashi line 25. Line 16 says that the slave's owner acquires the money he receives.",
+   "fix": "to freedom, acquires this money that he receives"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "to freedom, acquires this money that he receives",
+   "hebrew": {
+    "src": "r",
+    "lines": 25,
+    "quote": "וזה מושך המטלטלין והקרקעות"
+   },
+   "problem": "This is the English of Rashi line 16. Line 25 is about pulling movable goods and the land.",
+   "fix": "and this one pulls the movable goods, and the land"
+  },
+  {
+   "id": "F16",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-007a-l09].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording, bold words the Hebrew does not have",
+   "quote": "nevertheless <b>she commits and transfers herself.</b>",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-007a-l09",
+    "quote": "קָא מַקְנְיָא נַפְשַׁהּ"
+   },
+   "problem": "The bold has 'commits and', but here the Hebrew has only מקניא (transfers); משעבדא ומקניא stands only in the first case.",
+   "fix": "nevertheless <b>she transfers herself.</b>"
+  },
+  {
+   "id": "F17",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-007a-l21].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 imprecise gloss",
+   "quote": "as derived by way of a verbal analogy, the same applies to people",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-007a-l21",
+    "quote": "נְכָסִים שֶׁיֵּשׁ לָהֶם אַחְרָיוּת"
+   },
+   "problem": "Rashi (lines 20-22) says אדם הוקש לקרקעות, a comparison from one verse (hekesh), not a verbal analogy (gezeirah shavah). The conclusion is the same.",
+   "fix": "as derived by way of a comparison in the verse, the same applies to people",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 619,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "Citations outside the packet that could not be opened: Mishnah 26a and Tosefta Temura 1:5 in the shown English, and the Mishnah on 22b in Rashi.",
+  "Hebrew letters against a scan of the printed Vilna page.",
+  "writeupFieldsChecked counts every stored leaf value of the write-up, including ids and link numbers."
+ ]
+}

@@ -1,0 +1,271 @@
+{
+ "reviewId": "mc1-11a-c2",
+ "daf": "11a",
+ "pageReading": "L1: end of the sentence begun on 10b (Ravina's account of Ben Beteira's reply): not until chuppah, because of Ulla. L1-5: And Ben Bag Bag? He does not hold simfon with slaves: exposed blemishes are seen; hidden ones do not matter, he wants him for work. L5-8: found a thief or kuvyustus, he has come to him; armed robber or one marked for the government is publicly known. L8-9: since both agree she does not eat, the difference is: accepted, handed over, went. L10-12: Mishnah lemma on Beit Shammai's dinar; Rabbi Zeira: a woman is particular. L12-16: Abaye objects from Rabbi Yannai's daughters. L16-18: Rabbi Zeira: not where she took it herself, but betrothal at night or by an agent. L18-22: Rav Yosef: as Rav Yehuda in Rav Asi's name, Torah money is Tyrian, rabbinic money provincial. L22-25: the statement itself; is it a rule? והרי is the catchword, left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[0].label",
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].argumentFlow[9].text",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].quizSeeds[1].answer",
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name; P8",
+   "quote": "Ravina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "משום דעולא"
+   },
+   "problem": "The concern is Ulla's, not Ravina's: the page says 'because of Ulla', and Rashi's 'משום דעולא איכא' is the reason called Ravina's here. It also contradicts the summary and the source note on the same screen.",
+   "fix": "Ulla (because of Ulla / Ulla's reason / Ulla's concern)"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker",
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P15",
+   "quote": "Ulla",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "משום דעולא"
+   },
+   "problem": "The sentence continued from 10b belongs to Ravina's account (10b context: רבינא אמר ... והכי שלח ליה); Ulla is only cited by it ('משום דעולא') and did not give this reply or explain the message here.",
+   "fix": "Speaker: 'Ravina, giving Rabbi Yehudah ben Beteira's reply (continued from 10b)'; background: 'Ravina explained the message...'"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "איכא בינייהו קיבל מסר והלך"
+   },
+   "problem": "Nothing on the page or in Rashi says anything about later practice; the page only states the practical difference.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "מאי בינייהו איכא בינייהו קיבל מסר והלך"
+   },
+   "problem": "The page states no halachic ruling; it only identifies the difference between two reasons. The topic is analytical, so the bottom line must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "became exempt to death to the king",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "למלכות. שנתחייב מיתה למלך"
+   },
+   "problem": "Rashi says the slave became liable to death to the king, the opposite of exempt.",
+   "fix": "became liable to death to the king"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "baraita, quoted by the Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "בכסף ב\"ש אומרים בדינר"
+   },
+   "problem": "The quoted words are the Mishnah's ('וכו'' lemma of the Mishnah), not a baraita.",
+   "fix": "Mishnah, quoted by the Gemara"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Mishnah, quoted by the Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "פשטה ידה וקבלה לא קאמינא כי קאמינא"
+   },
+   "problem": "These first-person words are Rabbi Zeira's answer to Abaye (א\"ל), not a Mishnah.",
+   "fix": "Rabbi Zeira"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "gold ones. \"Where she appointed an agent\" - to accept her kiddushin,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "עבד גנב הוא: לסטים מזויין"
+   },
+   "problem": "The English does not translate this Rashi line; it is the English of a different line.",
+   "fix": "slave is a thief. \"An armed robber\" - for this"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "slave is a thief. \"An armed robber\" - for this",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "זהובים: דשוייה שליח"
+   },
+   "problem": "The English does not translate this Rashi line; it is the English of a different line.",
+   "fix": "gold ones. \"Where she appointed an agent\" - to accept her kiddushin,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "it is an eighth of a Tyrian dinar. Therefore, a perutah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "למלכות. שנתחייב מיתה למלך"
+   },
+   "problem": "The English does not translate this Rashi line; it is the English of a different line.",
+   "fix": "for the government\" - that he became liable to death to the king."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "for the government\" - that he became liable to death to the king.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "הוא שמינית שבדינר צורי הלכך פרוטה"
+   },
+   "problem": "The English does not translate this Rashi line; it is the English of a different line.",
+   "fix": "it is an eighth of a Tyrian dinar. Therefore, a perutah"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "it is an eighth of a Tyrian sela, and if it is a dinar,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "קלא אית להו. וסבר וקבל"
+   },
+   "problem": "The English does not translate this Rashi line; it is the English of a different line.",
+   "fix": "\"There is public talk about them\" - and he considered and accepted. \"Accepted,"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "\"There is public talk about them\" - and he considered and accepted. \"Accepted,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "הוא שמינית שבסלע צורי ואם דינר"
+   },
+   "problem": "The English does not translate this Rashi line; it is the English of a different line.",
+   "fix": "it is an eighth of a Tyrian sela, and if it is a dinar,"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 408,
+  "rashiLinesChecked": 36,
+  "segmentsChecked": 10
+ },
+ "notChecked": [
+  "Contents of 10b beyond the context lines shown, and Bava Batra 92b cited by Rashi.",
+  "Layout and line breaks against a printed Vilna page."
+ ]
+}

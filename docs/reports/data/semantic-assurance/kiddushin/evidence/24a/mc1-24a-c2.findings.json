@@ -1,0 +1,284 @@
+{
+ "reviewId": "mc1-24a-c2",
+ "daf": "24a",
+ "pageReading": "Lines 1-3: continuing the baraita from 23b, the first opinion: a woman may not redeem second tithe without a fifth; R. Shimon b. Elazar in R. Meir's name: she may. Lines 3-6: Gemara asks the case: husband's money and tithe, she is his agent; her money and his tithe, the Torah said a man and not a woman. Lines 6-9: rather, another gave her a maneh on condition that she redeem with it; but we heard them say the opposite. Line 9: Abaye: reverse. Lines 9-14: Rava: do not reverse; tithe from her father's house; R. Meir: tithe is consecrated property, husband does not acquire; Rabbis: ordinary property, he acquires, so she is his agent. Lines 14-18: baraita (tanna): slave goes out by tooth, eye, limb tips that do not return; tooth and eye are written, limb tips learned from their shared features (visible, not returning). Lines 18-20: objection: two verses that come as one do not teach. Lines 20-22: Gemara: both needed; had only tooth been written I would say even (cut off; catchword).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "A Mishnah records a dispute",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "ר\"ש בן אלעזר אומר משום ר' מאיר"
+   },
+   "problem": "The dispute between the first opinion and Rabbi Shimon ben Elazar is a baraita (introduced on 23b), not a Mishnah; the summary and step speaker on this page say baraita.",
+   "fix": "A baraita records a dispute."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "ר\"ש בן אלעזר אומר משום ר' מאיר"
+   },
+   "problem": "The statement that a woman redeems without a fifth is Rabbi Shimon ben Elazar's in the name of Rabbi Meir in the baraita, not Rava's.",
+   "fix": "Rabbi Shimon ben Elazar in the name of Rabbi Meir"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[9].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that when she redeems it with her husband's money",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "בזוזי דבעל לאו ממעשרו"
+   },
+   "problem": "The point that this is not \"from his tithe\" because money and tithe belong to different people is Rashi's (entries 28-29); the Gemara does not say it.",
+   "fix": "Rashi explains that when she redeems it with her husband's money, this is not \"from his tithe\", because the money is one person's and the tithe is another's."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "אין מלמדין צריכא"
+   },
+   "problem": "The answer that both verses are needed is the Gemara's own, not part of the baraita.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "מומין שבגלוי ואינן חוזרין"
+   },
+   "problem": "Nothing on the page speaks of doubts or of any rule of stringency.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "כשני כתובים הבאים כאחד"
+   },
+   "problem": "The page says nothing about the Rambam or any later ruling, and the objection is answered rather than adopted as a view.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "דומיא דשן ועין"
+   },
+   "problem": "The lines state no ruling; this is an analytical derivation and the bottom line was derived by the write-up.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "for this, that she should be like another person, to redeem without",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "אלא בזוזי דידה"
+   },
+   "problem": "The English of entry 5 does not translate its Hebrew; it is the text belonging to entry 17.",
+   "fix": "without a fifth? \"Rather, with her money\" - From property"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "without a fifth? \"Rather, with her money\" - From property",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "להכי שתהא כאיש אחר"
+   },
+   "problem": "The English of entry 17 does not translate its Hebrew; it is the text belonging to entry 5.",
+   "fix": "for this, that she should be like another person, to redeem without"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "when he said to her \"acquire\", her husband acquired it, and when",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "דאשה כאחר דמיא"
+   },
+   "problem": "The English of entry 9 does not translate its Hebrew; it is the text belonging to entry 12.",
+   "fix": "from her husband's tithe, because a woman is like another person."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "from her husband's tithe, because a woman is like another person.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "כי אמר לה קני"
+   },
+   "problem": "The English of entry 12 does not translate its Hebrew; it is the text belonging to entry 9.",
+   "fix": "when he said to her \"acquire\", her husband acquired it, and when"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "and they are taught in connection with leprous marks",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "ממון גבוה הוא"
+   },
+   "problem": "The English of entry 24 does not translate its Hebrew; it is the text belonging to entry 34.",
+   "fix": "is the property of the Most High, and that eating it is from the table of the Most High."
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "is the property of the Most High, and that eating it is from the table of the Most High.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "ושנויים אצל נגעים"
+   },
+   "problem": "The English of entry 34 does not translate its Hebrew; it is the text belonging to entry 24.",
+   "fix": "and they are taught in connection with leprous marks [in tractate Negaim] (chapter 6, mishna 7), and [the Gemara] brings them below"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-024a-l12].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 loose gloss",
+   "quote": "It is not owned by the Temple treasury.",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-024a-l12",
+    "quote": "מָמוֹן הֶדְיוֹט הוּא"
+   },
+   "problem": "The contrast is with property of the Most High (consecrated property of Heaven, as Rashi says), not with ownership by the Temple treasury; the gloss is loose.",
+   "fix": "It is not the property of the Most High.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 110,
+  "rashiLinesChecked": 38,
+  "segmentsChecked": 8
+ },
+ "notChecked": [
+  "Printed Hebrew letters were not compared with a scan of the Vilna page.",
+  "References in Rashi to page 25a and Negaim chapter 6 were not verified against those texts."
+ ]
+}

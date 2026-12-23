@@ -1,0 +1,302 @@
+{
+ "reviewId": "mc1-58a-d1",
+ "daf": "58a",
+ "pageReading": "Lines 1-9 continue Abaye's baraita-style derivation from 57b: blemished animals (of the fit kind), chayah (slaughtered like a behemah), and birds (from the three phrases) are included in the ban on slaughtering chullin in the courtyard; 'it' in 'cast it to the dog' excludes such meat even from benefit. 9-22: Mar Yehuda tells Rav Yosef and Rav Shmuel a baraita where R. Shimon says betrothed with peter chamor, meat in milk and chullin in the courtyard, so not a Torah prohibition; he contrasts R. Shimon's 'they shall be burned'. They are silent and come to Rabba, who answers that the animal was found to be a tereifah, R. Shimon following his own view, with a supporting baraita. 22-40: sold them and betrothed with the money, betrothed; source is 'cherem like it' by idol worship, implying others permitted; idol worship and shevi'it are two verses as one; shevi'it takes hold of its money yet the produce itself stays forbidden; chain meat, fish, wine, oil; for the view that two verses teach, two limiting words. 40-42: Mishnah, five items, betrothed even by an Israelite. 42-49: Ulla: tovat hana'ah is not money; Rabbi Abba objects from the Mishnah; Ulla: an Israelite who inherited tevel from his maternal grandfather, a priest. R. Chiyya bar Avin asks Rav Huna, who cites the Mishnah; R. Chiyya bar Avin replies that it was so explained; the amud ends at 'he said to him'.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].learning.coreTension",
+    "sugyot[4].learning.coreMove",
+    "sugyot[4].learning.resolution",
+    "sugyot[4].learning.ahaMoment",
+    "sugyot[4].learning.learningBlocker",
+    "sugyot[4].argumentFlow[0].speaker",
+    "sugyot[4].argumentFlow[1].speaker",
+    "sugyot[4].argumentFlow[1].text",
+    "sugyot[4].argumentFlow[2].speaker",
+    "sugyot[4].argumentFlow[3].speaker",
+    "sugyot[4].misconceptions[0].misconception",
+    "sugyot[4].misconceptions[0].correction",
+    "sugyot[4].relatedSugyot[0].reason",
+    "sugyot[4].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Abba",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "אמר עולא טובת הנאה אינה ממון איתיביה רבי אבא"
+   },
+   "problem": "Ulla and Rabbi Abba are exchanged throughout the topic. Ulla says tovat hana'ah is not money and explains the Mishnah as inherited produce; Rabbi Abba is the one who objects from the Mishnah. The page summary and the shown English have it right, so the screen also contradicts itself.",
+   "fix": "Exchange the names throughout: Ulla states and answers, Rabbi Abba objects."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Ulla",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     48
+    ],
+    "quote": "א\"ל ולאו אוקימנא בישראל"
+   },
+   "problem": "The reply to Rav Huna is made by his questioner, Rabbi Chiyya bar Avin, not by Ulla (or Rabbi Abba). The topic's own summary text and quiz say so.",
+   "fix": "Rabbi Chiyya bar Avin"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.hint",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three statements of Rabbi Shimon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     15
+    ],
+    "quote": "ורמינהו ר\"ש אומר"
+   },
+   "problem": "The contradiction is between two statements of Rabbi Shimon: betrothed, and they shall be burned. The quiz answer itself lists only two.",
+   "fix": "two statements of Rabbi Shimon"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three were silent",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     17
+    ],
+    "quote": "אישתיקו אתו לקמיה דרבה"
+   },
+   "problem": "Mar Yehuda put the contradiction to two people, Rav Yosef and Rav Shmuel son of Rabba bar bar Chana, and it is those asked who were silent. The Hebrew says only 'they were silent'.",
+   "fix": "The two were silent (or: They were silent)"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "Betrothal with permitted items",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     13
+    ],
+    "quote": "וחכ\"א אינה"
+   },
+   "problem": "The items listed are forbidden for benefit; that is why the Sages say she is not betrothed. 'Permitted' reverses the case.",
+   "fix": "Betrothal with forbidden items"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added general rule beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     26
+    ],
+    "quote": "מכלל דכל איסורים שבתורה שרו"
+   },
+   "problem": "Nothing on the page speaks of doubts or stringency. The verse is used to infer that proceeds of other prohibited items are permitted.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states: that the prohibitions do not take hold of their money.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53
+    ],
+    "quote": "מנלן. דלא תפסי דמייהו:"
+   },
+   "problem": "The Gemara says only 'from where do we know'. The explanation that they do not take hold of their money is Rashi's.",
+   "fix": "Rashi explains: that the prohibitions do not take hold of their money."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     9
+    ],
+    "quote": "אותו אתה משליך"
+   },
+   "problem": "The lines give a derivation from a verse and state no 'halacha follows' ruling. The bottom line presents the write-up's takeaway as decided law.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "of these only tovat hana'ah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "כיון דאיתרבו הנך מינייהו לענין איסור שחיטה"
+   },
+   "problem": "The English belongs to Rashi 62 on the Mishnah. This line says that since these were included for the prohibition of slaughter they were also included (for eating).",
+   "fix": "\"The verse states, etc.\" - since these were included from them with regard to the prohibition of slaughter, they were also included"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "since these were included from them with regard to the prohibition of slaughter",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62
+    ],
+    "quote": "אלו אלא טובת הנאה שבידו לתתם לכל מי שירצה"
+   },
+   "problem": "The English belongs to Rashi 1. This line explains that the Israelite, and the woman, have only the benefit of choosing the recipient.",
+   "fix": "of these only tovat hana'ah [the benefit of choosing the recipient], in that he is able to give them to whomever he wishes, and she too acquired only this tovat hana'ah, for she must give them to a priest, and the tithe to a Levite, [still] she is betrothed with this"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "he could have explained it as terumah that came to him by inheritance",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "מחיצה הרי הוא כטרפה ולא תאכלו"
+   },
+   "problem": "The English belongs to Rashi 65. This line says that meat which left its boundary is like a tereifah and may not be eaten.",
+   "fix": "boundary: it is like a tereifah, \"and you shall not eat\" [it]."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[65].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "it is like a tereifah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     65
+    ],
+    "quote": "דמצי לאוקמה בתרומה שנפלה לו מבית אבי אמו כהן"
+   },
+   "problem": "The English belongs to Rashi 7. This line says the Mishnah could also have been explained as inherited terumah, but then its teaching would be obvious.",
+   "fix": "And the same is true that he could have explained it as terumah that came to him by inheritance from the house of his mother's father, a priest, but this was difficult for him: if so, what does the Mishnah teach us? It is obvious that she is betrothed."
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed",
+   "quote": "that it is permitted",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "לאיסורא ובשר בשדה"
+   },
+   "problem": "לאיסורא means to forbid: the fetus's limb that left its boundary is learned from this verse to be forbidden. The English says the opposite.",
+   "fix": "that it is forbidden."
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-058a-l05].en"
+   ],
+   "severity": "S3",
+   "rule": "P10, gloss differs from Rashi",
+   "quote": "i.e., a <i>tereifa</i>, <b>to the dogs",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-058a-l05",
+    "quote": "אוֹתוֹ אַתָּה מַשְׁלִיךְ"
+   },
+   "problem": "The gloss says 'it' is a tereifa. Rashi on these lines (10-13) reads 'it' as meat that became forbidden by leaving its boundary, which he says is like a tereifa. The write-up follows Rashi, so the two differ, though the verse itself names torn flesh.",
+   "fix": "i.e., meat that left its boundary, which is like a tereifa",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 627,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Outside references (Tosefta Chullin 2:4 and Rashi's folio references) could not be looked up from the packet."
+ ]
+}

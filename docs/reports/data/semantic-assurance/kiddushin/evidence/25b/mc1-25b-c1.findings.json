@@ -1,0 +1,332 @@
+{
+ "reviewId": "mc1-25b-c1",
+ "daf": "25b",
+ "pageReading": "Lines 1-6: continuing the question whether castration of the testicles is an exposed blemish, the Gemara says it is like tannaim. Rabbi Yehuda: all four words of Leviticus 22:24 in the testicles; the Gemara is surprised (not in the penis?) and rewords to 'also in the testicles'. Rabbi Eliezer ben Yaakov: all in the penis. Rabbi Yosei: bruised and crushed also in the testicles, torn and cut only in the penis. No decision. Lines 6-8, Mishnah: Rabbi Meir and Rabbi Eliezer say large by passing, small by lifting; the Sages say small by pulling. Lines 9-15, Gemara: Rav taught in Kimchonya large by pulling; Shmuel challenges his students from the Mishnah and from Rav's own usual words, did he retract? Answer: he follows the Sages of a baraita, both by pulling; Rabbi Shimon there says both by lifting. Lines 15-20: Rav Yosef objects, how is an elephant acquired for Rabbi Shimon? Abaye: by exchange, or by renting its place. Rabbi Zeira: four vessels under its feet. Does this prove that a buyer's vessels acquire in the seller's domain? No, the case is in a simta. Line 21: catchword only; the sentence continues on the next amud.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (added general rule)",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "נתוק וכרות בגיד אין"
+   },
+   "problem": "The topic ends with Rabbi Yosei's distinction. Neither the Gemara nor Rashi says anything about doubts or a general rule of stringency.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rabbi Yosei: three and three.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "מעוך וכתות אף בביצים נתוק וכרות בגיד"
+   },
+   "problem": "There are four words. Rabbi Yosei splits them into two (bruised, crushed) and two (torn, cut), not three and three.",
+   "fix": "Rabbi Yosei: two and two."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Two and three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "מעוך וכתות אף בביצים נתוק וכרות בגיד"
+   },
+   "problem": "Rabbi Yosei's division of the four words is two and two; the label counts five words.",
+   "fix": "Two and two"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehuda, in a baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "בביצים ולא בגיד אלא"
+   },
+   "problem": "The surprised question is the Gemara's objection to the wording of Rabbi Yehuda's view, followed by the Gemara's own 'rather'. Rabbi Yehuda does not say it.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "רבי אליעזר בן יעקב אומר כולם בגיד"
+   },
+   "problem": "The lines list three undecided opinions and give no ruling. The field also contradicts this topic's resolution, which says the lines do not decide.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "זו וזו נקנית במשיכה"
+   },
+   "problem": "The page says nothing about later practice, and the topic's own resolution says the lines do not state which tanna the halakha follows.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer credited, contradicted by the page",
+   "quote": "because the baraita says \"by passing\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "והאנן במסירה תנן"
+   },
+   "problem": "Shmuel's 'we learned' cites the Mishnah (lines 6 to 7), which says 'by passing'. The baraita on this page says pulling or lifting, never passing.",
+   "fix": "because the Mishnah says \"by passing\""
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title",
+    "sugyot[2].display.whats",
+    "sugyot[2].display.hint",
+    "sugyot[2].learning.learnerQuestion",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].prerequisiteKnowledge[0]",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (names exchanged)",
+   "quote": "according to Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "פיל לרבי שמעון במה יקנה"
+   },
+   "problem": "Rav Yosef's objection is to Rabbi Shimon's view (both by lifting), and Abaye is the one who answers. The names are exchanged throughout this topic, against the page summary and the shown English.",
+   "fix": "Replace Abaye with Rabbi Shimon as the holder of the view that both are acquired by lifting."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (names exchanged)",
+   "quote": "Rabbi Shimon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "אמר ליה אביי בחליפין"
+   },
+   "problem": "Rav Yosef's objection is to Rabbi Shimon's view (both by lifting), and Abaye is the one who answers. The names are exchanged throughout this topic, against the page summary and the shown English. Exchange and renting the place are Abaye's answers, not Rabbi Shimon's.",
+   "fix": "Replace Rabbi Shimon with Abaye as the one who gives the two answers."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 wrong translation",
+   "quote": "and the large one, and Rav holds like this tanna.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "דמינכר טפי: כרות. כרותין החוטין שהביצים"
+   },
+   "problem": "The English belongs to Rashi line 21. This line explains bruised and crushed (more noticeable) and begins the explanation of cut.",
+   "fix": "\"Bruised and crushed, also in the testicles\" - for that is more noticeable. \"Cut\" - the cords are cut, those that the testicles"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 wrong translation",
+   "quote": "for that is more noticeable. \"Cut\" - the cords are cut",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "והגסה וכי האי תנא סבירא ליה לרב"
+   },
+   "problem": "The English belongs to Rashi line 4. This line finishes 'the small one and the large one' and says Rav holds like this tanna.",
+   "fix": "and the large one, and Rav holds like this tanna."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 reversed term",
+   "quote": "that he is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "נותק אחר כורת שחייב"
+   },
+   "problem": "The Hebrew says liable; the English says exempt, the opposite, which also undoes Rashi's proof that tearing is more than cutting.",
+   "fix": "56b): \"to include one who tears off after one who cuts, that he is liable\"."
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 wrong translation",
+   "quote": "to say so. \"Did he take that back\", etc. - in surprise. Up to",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "לא מקניא דאין דרכה בכך להוליכה"
+   },
+   "problem": "The English belongs to Rashi line 19. This line says that pulling does not acquire a large animal because leading it is not its way.",
+   "fix": "does not acquire it, because that is not its way, to lead it"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 wrong translation",
+   "quote": "does not acquire it, because that is not its way, to lead it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "הדר ביה כו'. בתמיה עד"
+   },
+   "problem": "The English belongs to Rashi line 15. This line completes 'he was accustomed to say' and explains that 'did he take that back' is said in surprise.",
+   "fix": "to say so. \"Did he take that back\", etc. - in surprise. Up to"
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-025b-l09].en"
+   ],
+   "severity": "S3",
+   "rule": "S3, speaker the Hebrew does not name",
+   "quote": "Rav’s students replied: In fact, Rav retracted that ruling",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-025b-l09",
+    "quote": "הוּא דְּאָמַר כִּי הַאי תַּנָּא"
+   },
+   "problem": "The Hebrew does not name who answers; the unbolded gloss gives the reply to Rav's students, while our step 12 gives it to the Gemara. Rashi says only that Shmuel speaks up to this point.",
+   "fix": "The Gemara answers: Rav states his opinion in accordance with that tanna",
+   "doubt": true
+  },
+  {
+   "id": "F16",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-025b-l02].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "“broken or cut” on the penis",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-025b-l02",
+    "quote": "נָתוּק וְכָרוּת"
+   },
+   "problem": "The same quoted word is rendered 'torn' in the previous segment and 'broken' here, and Rashi explains it as torn off by hand.",
+   "fix": "“torn or cut” on the penis"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 354,
+  "rashiLinesChecked": 29,
+  "segmentsChecked": 7
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page.",
+  "The Bava Batra 85a, Menachot 56b and Kiddushin 22b references were not opened; only their form on the page was compared.",
+  "The content of the related topics on 25a and 26a beyond the context lines."
+ ]
+}

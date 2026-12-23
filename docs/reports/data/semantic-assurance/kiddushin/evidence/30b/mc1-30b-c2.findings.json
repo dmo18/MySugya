@@ -1,0 +1,235 @@
+{
+ "reviewId": "mc1-30b-c2",
+ "daf": "30b",
+ "pageReading": "Lines 1-7 the baraita from 30a continues with verses on wisdom and arrows. Lines 8-13 the Gemara asks about enemies in the gate; R. Chiya bar Abba. Lines 13-25 baraita: Torah as elixir and bandage, spice for the yetzer. Lines 25-33 baraita on its harshness, R. Yitzchak (renews), R. Shimon ben Levi (overpowers, God helps), school of R. Yishmael. Lines 33-36 source for marrying off son and daughter. Lines 36-41 trade (Chizkiyah), swimming, R. Yehuda, business as the difference. Lines 41-46 Mishnah phrase, Rav Yehuda, baraita on man and woman, Rav on divorcee. Lines 46-53 baraita comparing parents to God, three partners, Rabbi's statement cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "as you know that your sister is permitted to you",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "כאחותך שאסורה לך"
+   },
+   "problem": "Rashi says the sister is forbidden to you, not permitted.",
+   "fix": "as you know that your sister is forbidden to you"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[7].speaker",
+    "sugyot[1].argumentFlow[8].speaker",
+    "sugyot[1].argumentFlow[9].speaker",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Shimon says that it renews itself against a person every day, and Rav Yitzchak ben Levi says",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "אמר רב יצחק יצרו"
+   },
+   "problem": "The two sages are exchanged. Rav Yitzchak says it renews itself; Rabbi Shimon ben Levi says it overpowers him daily and seeks to kill him.",
+   "fix": "Rav Yitzchak says that it renews itself every day, and Rabbi Shimon ben Levi says that it grows stronger against him"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "ואם אתם עוסקים בתורה"
+   },
+   "problem": "Nothing on the page mentions the Rambam or a ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[12].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Some say",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "מאי בינייהו איכא בינייהו"
+   },
+   "problem": "The question of the difference and its answer are the anonymous Gemara. 'Some say' on this page adds swimming.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "why does the Mishnah say \"man\"?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45
+    ],
+    "quote": "א\"כ מה ת\"ל"
+   },
+   "problem": "The word 'man' being asked about is in the verse (Leviticus 19:3), not in the Mishnah.",
+   "fix": "If so, why does the verse say \"man\"?"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50
+    ],
+    "quote": "וכן בדין ששלשתן"
+   },
+   "problem": "The amud states no halachic ruling; this is an aggadic comparison, so the bottom line should be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].visualizableElements[1].item"
+   ],
+   "severity": "S2",
+   "rule": "S1 wrong number",
+   "quote": "three of the three partners in that person",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50,
+     51
+    ],
+    "quote": "שלשה שותפין הן באדם"
+   },
+   "problem": "A person between a father and a mother shows only two of the three partners; the third is God.",
+   "fix": "two of the three partners in that person",
+   "doubt": true
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en",
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "engage in Torah, and you rule over it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "כל מה שדעתך"
+   },
+   "problem": "The English of Rashi lines 9 and 15 is exchanged: line 9 speaks of whatever you wish including honey, line 15 of engaging in Torah and ruling over it.",
+   "fix": "9: whatever your mind is pleased with, and even honey. 15: wish. Engage in Torah, and you rule over it."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en",
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "with God in him. \"There are three partners\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "מתפוצץ. שהתורה כאש"
+   },
+   "problem": "The English of Rashi lines 19 and 44 is exchanged.",
+   "fix": "19: \"It shatters\" - for the Torah is compared to fire. 44: with God in him. \"There are three partners\" - this is explained."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "That a father is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "דמיחייב אבא"
+   },
+   "problem": "Rashi's word means that a father is obligated, not exempt.",
+   "fix": "That a father is obligated"
+  },
+  {
+   "id": "F11",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-030b-l46].en"
+   ],
+   "severity": "S3",
+   "rule": "verse number",
+   "quote": "(Exodus 20:11)",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-030b-l46",
+    "quote": "אֶת אָבִיךָ וְאֶת אִמֶּךָ"
+   },
+   "problem": "The common numbering of 'Honor your father and your mother' is Exodus 20:12; some Hebrew editions number it 20:11.",
+   "fix": "(Exodus 20:12)",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 330,
+  "rashiLinesChecked": 49,
+  "segmentsChecked": 23
+ },
+ "notChecked": [
+  "The verse numbering convention could not be checked against an outside Bible.",
+  "The reference to Niddah in Rashi was not checked beyond Rashi's own words."
+ ]
+}

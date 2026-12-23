@@ -1,0 +1,194 @@
+{
+ "reviewId": "mc1-27a-c4",
+ "daf": "27a",
+ "pageReading": "Lines 1-5: end of Rabban Gamliel's words (tenth to Yehoshua, another to Akiva ben Yosef for the poor, each with its place rented); inference that goods must be piled on the land, rejected: so as not to trouble them. Lines 5-9: Rava bar Yitzchak in Rav's name: two documents (write him the document: may retract the document only; on condition: both). Lines 9-14: Rav Huna (via Rav Chiyya bar Avin): three; the third, seller wrote first, acquired wherever it is once land is possessed. Lines 14-19: so piling not required; document is the bridle of the land; but the Mishnah's rule was taught on it; so not required. Lines 19-23: is agav needed; kni is also not mentioned; halakha: no piling, agav and kni needed. Lines 23-26: field sold, goods gifted: proven from Yehoshua. Lines 26-31: field to one, goods to another: Akiva proof deflected twice. Lines 31-33: Rava: only if paid for all. Lines 33-42: baraita on money, document, possession, ten fields. Line 43: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "There are three documents. If one says",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "שני שטרות הן"
+   },
+   "problem": "Rav (through Rava bar Yitzchak) says there are two documents, not three; the whats field also says 'a teaching of Rav about three kinds of documents'. Only Rav Huna says three.",
+   "fix": "step-05 text: 'There are two documents. If one says...'; whats: 'a teaching of Rav about two kinds of documents, and Rav Huna's teaching that there are three'."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S2",
+   "rule": "P15 continued statement labelled Gemara while other fields give the words to Rabban Gamliel",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "ועישור אחר שאני עתיד למוד"
+   },
+   "problem": "The second tenth is Rabban Gamliel's own words, continuing from step-01; the display says they are Rabban Gamliel's words.",
+   "fix": "Rabban Gamliel (continued from 26b)"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added general rule beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "ואי בעית אימא שאני"
+   },
+   "problem": "Nothing on the page or in Rashi states any rule about treating doubts stringently.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added statement about later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "מוציא בבת ישראל מה שאין כן בכסף"
+   },
+   "problem": "The page says nothing about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "תניא כוותיה דרבא"
+   },
+   "problem": "The page states no halacha for this topic; the write-up derives one from a baraita's list of powers.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[4].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer: Rashi's gloss credited to the Gemara",
+   "quote": "The Gemara states: a bill of divorce.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "מוציא בבת ישראל"
+   },
+   "problem": "The Gemara and baraita say only that a document releases a Jewish woman; 'a bill of divorce' is Rashi's gloss.",
+   "fix": "Rashi explains: a bill of divorce."
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "for it is permitted for chaverim",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "שאסור לשהות לחברים"
+   },
+   "problem": "The Hebrew says it is forbidden (asur) for chaverim to keep something unprepared; the English says permitted.",
+   "fix": "for it is forbidden for chaverim [those who are careful about tithes] to keep something that is not"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en",
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "Or else, it is like Abaye, who said",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "מתוקן ואפילו אכלו ממנו"
+   },
+   "problem": "The helper English of Rashi 15 and Rashi 35 is exchanged: 15 says 'tithed; and even if they ate from it' and 35 is the Abaye line.",
+   "fix": "Swap the English of rashi 15 and rashi 35."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en",
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "and the land, for when he [the seller] has him take possession",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52
+    ],
+    "quote": "ומטלטלין לאחר ואמר לבעל השדה"
+   },
+   "problem": "The helper English of Rashi 52 and Rashi 57 is exchanged.",
+   "fix": "Swap the English of rashi 52 and rashi 57."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 632,
+  "rashiLinesChecked": 64,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Outside citations in the shown English (Tosefta Ketubot 2:3, Bava Batra 167b) and requiresUnderstanding/relatedSugyot ids on other amudim could not be checked from the packet."
+ ]
+}

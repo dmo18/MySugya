@@ -1,0 +1,222 @@
+{
+ "reviewId": "mc1-26a-c2",
+ "daf": "26a",
+ "pageReading": "Line 1: end of 25b's discussion (another way to lift an elephant, bundles of vines). Lines 1-7: Mishnah: property with a guarantee is acquired by money, document, possession; without one only by pulling, or with guaranteed property by those three; it binds that property to an oath. Lines 7-19: source for money (Chizkiyah, Jeremiah verse), objection that a document is needed, answered by word order; Rav: only where no document is written, unless specified; Rav Idi bar Avin's stipulation. Lines 20-31: source for document ('and I took the document of purchase'); Shmuel: only a gift; Rav Hamnuna objects from a baraita and himself answers (bad field); Rav Ashi: a gift written in words of sale. Lines 32-40: possession from dwelling (Chizkiyah; school of Rabbi Yishmael); pulling from 'from your fellow's hand'; for Rabbi Yochanan the Mishnah teaches a rabbinic enactment. Lines 40-47: goods with land from II Chronicles (Chizkiyah); question whether they must be piled; Rav Yosef says come and hear, Rabbi Akiva says land of any size is obligated in peah and first fruits; cut off, catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].learning.coreMove",
+    "sugyot[4].argumentFlow[3].speaker",
+    "sugyot[4].argumentFlow[3].text",
+    "sugyot[4].misconceptions[0].correction",
+    "sugyot[4].misconceptions[1].misconception",
+    "sugyot[4].misconceptions[1].correction",
+    "sugyot[4].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Akiva says \"come and hear\", and begins to quote Rav Yosef",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "רב יוסף תא שמע ר' עקיבא אומר"
+   },
+   "problem": "The two sages are exchanged. Rav Yosef says 'come and hear' and quotes Rabbi Akiva; the statement that land of any size is obligated in peah and first fruits is Rabbi Akiva's.",
+   "fix": "Rav Yosef says 'come and hear' and quotes Rabbi Akiva: land of any size at all is obligated in peah and first fruits. Attribute the statement to Rabbi Akiva in every listed field (speaker: Rav Yosef, citing Rabbi Akiva)."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "מתיב רב המנונא"
+   },
+   "problem": "The objection from the baraita is raised by Rav Hamnuna, not Rav Ashi.",
+   "fix": "Rav Hamnuna, citing a baraita"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "אמר שמואל לא שנו אלא בשטר"
+   },
+   "problem": "The amud states no halachic decision; this gives Shmuel's view as the accepted law.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "וזוקקין את הנכסים שיש להם"
+   },
+   "problem": "Neither the page nor its Rashi says anything about a ruling of the Rambam.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "as three phrases in one document",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "שדי מכורה לך שדי נתונה לך"
+   },
+   "problem": "There are two phrases (sold, given), and the learningBlocker's 'three ways' also has only two readings (either a sale or a gift, or one document saying both).",
+   "fix": "'as two phrases in one document' and 'can be read in two ways'."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "does not mean that he accepts the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "תנא תקנתא דרבנן קתני"
+   },
+   "problem": "Reversed: the answer is that Rabbi Yochanan's view does not require him to reject the Mishnah, since he reads it as a rabbinic enactment.",
+   "fix": "does not mean that he rejects the Mishnah"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "the speaker in the Mishnah is Gedaliah son of Achikam",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54,
+     55
+    ],
+    "quote": "גדליה בן אחיקם קאמר ליה"
+   },
+   "problem": "Rashi identifies the speaker of the verse from Jeremiah; no Mishnah is involved.",
+   "fix": "the speaker in the verse is Gedaliah son of Achikam"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "and he became exempt to take an oath",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "ונתחייב לישבע על המטלטלין"
+   },
+   "problem": "The Hebrew says he became obligated to take an oath, the opposite of exempt.",
+   "fix": "and he became obligated to take an oath about the movable goods,"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en",
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "but pulling acquires, as a decree in case he [the seller] says to him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "עליהן האי זוקקין אנכסים קאי"
+   },
+   "problem": "The English of Rashi 19 and Rashi 62 is exchanged. Rashi 19 says that 'they bind' refers to the property without a guarantee; Rashi 62 says only pulling acquires, as a decree.",
+   "fix": "19: 'about them. This \"they bind\" refers to the property that does not have'. 62: 'acquires but pulling, as a decree in case he says to him, \"Your wheat was burned in the attic.\"'"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en",
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "either one or the other. \"Because it is bad\" - for he is pleased",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "סמכא דעתיה דלוקח עד דנקיט שטרא"
+   },
+   "problem": "The English of Rashi 27 and Rashi 45 is exchanged.",
+   "fix": "27: 'mind does not rely on it until he holds the document,'. 45: 'it teaches. \"Because it is bad\" - for he is pleased' (continuing 'either one or the other')."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 644,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Hebrew letters against a scan of the printed page",
+  "Verse references checked from memory, not against a source text",
+  "Content of the 26b and 25b related sugyot beyond the context lines in the packet"
+ ]
+}

@@ -1,0 +1,312 @@
+{
+ "reviewId": "mc1-23a-c1",
+ "daf": "23a",
+ "pageReading": "Line 1: end of the story from 22b, one departed to death and one to life. Lines 1-6: a second version, the slave was a minor, not like Abba Shaul; baraita: when a convert dies and his property is plundered, first opinion frees adult and minor slaves alike, Abba Shaul frees adults only and minors go to whoever takes hold of them.\nLines 7-12: on Rabbi Meir's clause, money through others and not himself. If without consent, Rabbi Meir holds freedom is a detriment, and one may not act to a person's detriment in his absence. Lines 12-14: so with consent, and a slave has no acquisition without his master. Lines 15-17: then why does a bill not work through others. Lines 17-20: 'even through himself' is rejected from a baraita. Lines 20-23: Abaye, without consent, money is different since it acquires him against his will. Lines 23-26: the Gemara objects from a bill, answers that the bills differ, objects that the monies differ, answers that the coin is one. Lines 26-27: Rava, with money the master's receiving causes it, with a bill the receiving by others.\nLines 27-32: on the Rabbis, money through himself and not others, why, since freedom is a benefit. Lines 32-36: 'even through himself' fails because of the bill clause, since his bill and hand come as one. Lines 36-40: 'even through others' fails, since the clauses should have been combined. Lines 40-44: money both ways, the bill clause is Rabbi Shimon ben Elazar's, and there are three disputes. Rashi: the Rabbis allow both ways for a bill too.\nLines 45-48: Rabba gives Rabbi Shimon ben Elazar's reason, lah lah from a woman, the bill must go out to a domain not the giver's. Line 48: Rabba begins a question, cut off; line 49 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "ודלא כאבא שאול דתניא"
+   },
+   "problem": "Nothing on the page or in its Rashi mentions the Rambam or a later ruling. It also leaves unclear which view is meant, and it conflicts with the resolution field, which says the Gemara does not decide here.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: In this baraita all agree that the convert's adult slaves become free.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "אבא שאול אומר גדולים קנו עצמן"
+   },
+   "problem": "The lines report a baraita's dispute and state no halachic decision. The topic's own resolution says the Gemara does not say which opinion is the halakha.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "and accepts this from a baraita that says",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "והא לא תני הכי דתניא"
+   },
+   "problem": "The Gemara rejects the reading 'even through himself' because the baraita says explicitly 'and not through others'. The text says it accepts it.",
+   "fix": "The Gemara suggests that the bill works through himself too, and rejects this from a baraita that says \"and not through others\"."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Gemara does not decide between the three explanations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "רבא אמר כסף קבלת רבו גרמה לו"
+   },
+   "problem": "Only two explanations are given, Abaye's (lines 20 to 26) and Rava's (lines 26 to 27).",
+   "fix": "The Gemara does not decide between the two explanations."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "covers three different acts",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "שטר קבלת אחרים גרמה לו"
+   },
+   "problem": "Two acts are meant, giving money to the master and receiving a bill for the slave, and the field itself goes on to list only two.",
+   "fix": "\"Through others\" covers two different acts."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "beside three coins that look the same",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "האי כספא לחוד והאי כספא לחוד"
+   },
+   "problem": "The Gemara compares two payments, one for purchase and one for freeing, parallel to the two documents. There is no third coin.",
+   "fix": "beside two coins that look the same"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[9].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "האי שטרא לחוד והאי שטרא לחוד"
+   },
+   "problem": "This is the Gemara's unattributed answer in the discussion of Abaye's explanation. Rava speaks only from line 26, with a different explanation.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that for the Rabbis a bill works both through others and through himself.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59,
+     62
+    ],
+    "quote": "וכן בשטר בין ע\"י אחרים בין ע\"י עצמו"
+   },
+   "problem": "The Gemara only assigns the bill clause to Rabbi Shimon ben Elazar. That the Rabbis allow both ways for a bill is Rashi's explanation, as the topic's resolution says.",
+   "fix": "Rashi explains that for the Rabbis a bill works both through others and through himself."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.title",
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.learnerQuestion",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].argumentFlow[0].label",
+    "sugyot[3].argumentFlow[0].speaker",
+    "sugyot[3].argumentFlow[0].text",
+    "sugyot[3].argumentFlow[1].speaker",
+    "sugyot[3].argumentFlow[2].speaker",
+    "sugyot[3].argumentFlow[3].speaker",
+    "sugyot[3].argumentFlow[4].label",
+    "sugyot[3].argumentFlow[4].speaker",
+    "sugyot[3].argumentFlow[4].text",
+    "sugyot[3].misconceptions[0].misconception",
+    "sugyot[3].misconceptions[0].correction",
+    "sugyot[3].quizSeeds[0].question",
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabba ben Elazar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45
+    ],
+    "quote": "אמר רבה מ\"ט דר' שמעון בן אלעזר"
+   },
+   "problem": "The two sages are exchanged through the topic. Rabba is the one who explains and who asks the question on line 48, and the view explained is Rabbi Shimon ben Elazar's. No 'Rabba ben Elazar' stands on the page, and the summary and the source note 'Rabba asks' name them correctly.",
+   "fix": "Write Rabba wherever this topic has 'Rabbi Shimon' as the explainer or asker, and Rabbi Shimon ben Elazar wherever it has 'Rabba ben Elazar'. The title should begin 'Rabbi Shimon ben Elazar' or 'Rabba'."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 opposite meaning",
+   "quote": "he makes him permitted to a slave woman",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "ואי עבד ישראל אוסרו בשפחה"
+   },
+   "problem": "The Hebrew says he forbids him to a slave woman. This is the detriment Rashi is describing.",
+   "fix": "and if he was an Israelite's slave, he makes him forbidden to a slave woman,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "this latter clause about a bill, for he does not hold that his bill and his hand",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "לקניה וזה ניתן לשחרור"
+   },
+   "problem": "The English belongs to Rashi line 44. This line says that one coin is given for a purchase and that one for freeing, and opens the comment on the coin.",
+   "fix": "for a purchase, and that one is given for freeing. \"The coin,"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "for a purchase, and that one is given for freeing. \"The coin,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "הך סיפא דשטר דלית ליה גיטו וידו"
+   },
+   "problem": "The English belongs to Rashi line 25. This line says that the latter clause about a bill is his, since he does not hold that the bill and the hand come as one.",
+   "fix": "this latter clause about a bill, for he does not hold that his bill and his hand"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "is that the latter clause is Rabbi Shimon ben Elazar.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "וכיון דחוב הוא לו אין חבין לאדם"
+   },
+   "problem": "The English belongs to Rashi line 64. This line, on Rava, says that since it is a detriment to him, one may not act to a person's detriment.",
+   "fix": "and since it is a detriment to him, one may not act to a person's detriment"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[64].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "and since it is a detriment to him, one may not act to a person's detriment",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     64
+    ],
+    "quote": "משום דסיפא ר\"ש בן אלעזר היא"
+   },
+   "problem": "The English belongs to Rashi line 33. This line explains why the clauses were not combined: the latter is Rabbi Shimon ben Elazar's, and in the first the Rabbis speak to Rabbi Meir.",
+   "fix": "is that the latter clause is Rabbi Shimon ben Elazar. But in the first clause this is what the Rabbis say"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 617,
+  "rashiLinesChecked": 72,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Whether the related topic ids on 22b and 23b exist, because those pages are not in the packet.",
+  "Whether 'And there are three disputes in the matter' (line 44) is the end of the baraita or the Gemara's own words; the page does not settle it.",
+  "The Hebrew letters against a printed page."
+ ]
+}

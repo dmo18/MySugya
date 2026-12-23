@@ -1,0 +1,226 @@
+{
+ "reviewId": "mc1-58a-d2",
+ "daf": "58a",
+ "pageReading": "L1-9: conclusion of Abaye's derivation from 57b: blemished animals (of the fit kind), chayah (slaughtered like a domesticated animal), birds (three 'slaughter' phrases); perhaps the meat goes to dogs - 'you shall cast it to the dog' excludes courtyard chullin. L9-22: Mar Yehuda to Rav Yosef and Rav Shmuel b. Rabba bar bar Chana at Rabba's door: baraita on betrothal (R. Shimon yes, Sages no) implies the prohibition is rabbinic; contradiction from R. Shimon 'they are burned'; silence; Rabba: found tereifah, R. Shimon consistent; baraita: R. Shimon permits benefit, Sages forbid. L22-40: sold them and betrothed with the money - source from idolatry; why not generalize: two verses (idolatry, Sheviit); Sheviit from 'Jubilee... holy', takes its money but 'shall be' keeps it sacred; chain of purchases; for the view that two verses teach, limiting words. L40-42: Mishnah, betrothal with terumot, tithes, gifts, water and ashes, even an Israelite. L42-49: Ulla: benefit of discretion is not money; R. Abba objects from the Mishnah; inherited tevel; R. Chiyya b. Avin asks R. Huna, who cites the Mishnah; R. Chiyya: it was explained as inherited tevel; a further reply opens at the catchword, unresolved.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Birds are included from four phrases in the verses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "ושחטו ושחט אותו ושחט אותו"
+   },
+   "problem": "The Hebrew gives three phrases, and the sentence itself lists only three.",
+   "fix": "Birds are included from three phrases in the verses"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "A baraita shows that Rabbi Shimon forbids benefit in that case",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "מתיר בהנאה וחכמים אוסרים"
+   },
+   "problem": "In the baraita Rabbi Shimon permits benefit; the Sages forbid it.",
+   "fix": "A baraita shows that Rabbi Shimon permits benefit in that case, while the Sages forbid it."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "For Shemitah, the Mishnah is",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "יובל היא קודש תהיה לכם"
+   },
+   "problem": "The source for Shemitah is a verse (Leviticus 25:12), not a Mishnah.",
+   "fix": "For Shemitah, the verse is"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: later ruling added",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "הרי זו מקודשת"
+   },
+   "problem": "Nothing on the page or in Rashi mentions the Rambam or a later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].visualizableElements[0].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The five things listed in the baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "בתרומות ובמעשרות ובמתנות"
+   },
+   "problem": "The list is from the Mishnah, not a baraita.",
+   "fix": "The five things listed in the Mishnah in a row"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Ulla",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48
+    ],
+    "quote": "ולאו אוקימנא בישראל"
+   },
+   "problem": "The reply to Rav Huna is made by Rabbi Chiyya bar Avin, who asked him the question (line 45); Ulla is not a party to this exchange.",
+   "fix": "Rabbi Chiyya bar Avin"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line on an unresolved discussion",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46
+    ],
+    "quote": "טובת הנאה ממון או אינה ממון"
+   },
+   "problem": "The discussion is cut off and unresolved at the foot of the amud, and the page states no halachic ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en",
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation: English of two Rashi lines exchanged",
+   "quote": "the foreleg, the cheeks and the stomach. \"And even if he is",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "רבי שמעון אומר מקודשת"
+   },
+   "problem": "Rashi 15 and Rashi 60 show each other's English: line 15 reads 'it is. Rabbi Shimon says she is betrothed', and line 60 reads 'the foreleg, cheeks and stomach. And even if he is'.",
+   "fix": "rashi[15]: it is. \"Rabbi Shimon says: she is betrothed\" - ; rashi[60]: the foreleg, the cheeks and the stomach. \"And even if he is"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "and it is forbidden for benefit",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "ומותר בהנאה"
+   },
+   "problem": "The Hebrew says permitted for benefit, not forbidden.",
+   "fix": "for he said above (there), \"and it is permitted for benefit\"."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "the first produce is permitted after the removal",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "הפירי הראשון אסור לאחר הביעור"
+   },
+   "problem": "Rashi says the first produce is forbidden after the removal.",
+   "fix": "the first produce is forbidden after the removal,"
+  },
+  {
+   "id": "F11",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-058a-l05].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 layer named in shown English that the Hebrew does not name",
+   "quote": "The <i>baraita</i> continues",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-058a-l05",
+    "quote": "יָכוֹל לֹא\nיִשְׁחוֹט"
+   },
+   "problem": "No baraita formula introduces this passage on this amud or in the 57b lines shown, where it follows 'Abaye said'; the write-up credits Abaye.",
+   "fix": "The derivation continues:",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 200,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Rashi's cross-references to other tractates (Chullin, Bava Kamma folios) were not looked up",
+  "The one-word Rashi catchword rashi[66] has no context on this amud to fix its sense"
+ ]
+}

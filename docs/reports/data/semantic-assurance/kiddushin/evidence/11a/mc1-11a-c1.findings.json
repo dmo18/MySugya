@@ -1,0 +1,281 @@
+{
+ "reviewId": "mc1-11a-c1",
+ "daf": "11a",
+ "pageReading": "Line 1: end of the reply begun on 10b: until she enters the chuppah, because of Ulla. Lines 1-8: And Ben Bag Bag? He holds there is no simfon with slaves: exposed defects he sees; hidden ones do not matter since he wants work; a thief or kuvyustus is the buyer's; an armed robber or one condemned by the government is publicly known. Lines 8-9: both Masters agree she does not eat; the difference is accepted, handed over, went (Rashi: accepted = no simfon but Ulla; handed over or on the way = simfon but no Ulla). Lines 10-18: Beit Shammai's dinar. Rabbi Zeira: a woman is particular about herself. Abaye objects from Rabbi Yannai's daughters, tarkeva of dinars, who takes one zuz. Rabbi Zeira: not where she took it herself, but at night or through an agent. Lines 18-22: Rav Yosef: the reason follows Rav Yehudah in the name of Rav Asi, Torah money is Tyrian, rabbinic money is provincial (Rashi: an eighth; no copper coin in Tyre, so not a perutah, and they set it at a dinar). Lines 22-25: the statement itself is restated and questioned: is it a rule? The catchword opens the next sentence, left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].misconceptions[1].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three Sages",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "בין למר ובין למר"
+   },
+   "problem": "The Gemara compares two Masters (Ben Bag Bag and Rabbi Yehudah ben Beteira), not three. The same fields and the takeaway say \"both\", so the screen also contradicts itself.",
+   "fix": "two Sages"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Ravina, giving Rabbi Yehudah ben Beteira's reply (continued from 10b)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "נמצא גנב או קוביוסטוס הגיעו"
+   },
+   "problem": "This line continues the Gemara's explanation of why Ben Bag Bag holds there is no simfon with slaves. The reply reported by Ravina ended on line 1, before the question \"And Ben Bag Bag?\".",
+   "fix": "Gemara, for Ben Bag Bag"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "the other became exempt to death to the king",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "שנתחייב מיתה למלך"
+   },
+   "problem": "Rashi says he became liable to death to the king, the opposite of exempt. The topic's \"whats\" field has it right.",
+   "fix": "the other became liable to death to the king"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 opposite of the Hebrew",
+   "quote": "that he became exempt to death to the king",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "שנתחייב מיתה למלך"
+   },
+   "problem": "נתחייב means became liable, not exempt.",
+   "fix": "that he became liable to death to the king."
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 English of another line",
+   "quote": "the smallest Tyrian coin. \"And that of their words",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "לשלוחי הבעל או שהלכו שלוחי האב"
+   },
+   "problem": "This English belongs to Rashi 23. The Hebrew here speaks of the husband's agents and the father's agents.",
+   "fix": "[handed her over] to the husband's agents, or the father's agents went"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 English of another line",
+   "quote": "[handed her over] to the husband's agents, or the father's agents went",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "מטבע הפחותה שבצורי"
+   },
+   "problem": "This English belongs to Rashi 12. The Hebrew here speaks of the smallest Tyrian coin and opens the next comment.",
+   "fix": "the smallest Tyrian coin. \"And that of their words"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 English of another line",
+   "quote": "gold ones. \"Where she appointed an agent\" - to accept her kiddushin,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "עם שלוחי הבעל ועודה בדרך"
+   },
+   "problem": "This English belongs to Rashi 17. The Hebrew here says: with the husband's agents, and she is still on the way.",
+   "fix": "with the husband's agents, and she is still on the way: because of"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 English of another line",
+   "quote": "with the husband's agents, and she is still on the way: because of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "זהובים: דשוייה שליח. לקבל קדושיה"
+   },
+   "problem": "This English belongs to Rashi 13. The Hebrew here says the dinars are gold and explains the agent.",
+   "fix": "gold ones. \"Where she appointed an agent\" - to accept her kiddushin,"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "כי קאמינא דקדשה בליליא אי נמי דשויה שליח"
+   },
+   "problem": "Neither the Gemara nor Rashi here mentions the Rambam or any ruling; the unit ends with Rabbi Zeira's answer.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that a tarkeva is three kav, and that the dinars are gold.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "תרקבא. שלשה קבין: דדינרי. זהובים"
+   },
+   "problem": "Both explanations are Rashi's. The Gemara says only \"a tarkeva of dinars\".",
+   "fix": "Rashi explains that a tarkeva is three kav, and that the dinars are gold."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title",
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yehudah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "רב יוסף אמר טעמייהו דבית שמאי כדרב יהודה"
+   },
+   "problem": "Rav Yosef gives this reason for Beit Shammai, resting it on Rav Yehudah's report. The names are exchanged. The page summary and topic 2's related-topic note correctly say Rav Yosef.",
+   "fix": "Rav Yosef"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yosef",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "דאמר רב יהודה אמר רב אסי"
+   },
+   "problem": "The one who transmits Rav Asi's statement is Rav Yehudah, both when first cited and in the restatement at line 22. The names are exchanged.",
+   "fix": "Rav Yehudah"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: Rav Asi says that all kesef mentioned in the Torah is Tyrian money.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "וכללא הוא והרי"
+   },
+   "problem": "The page states no halacha and reaches no conclusion: the Gemara questions the statement and the amud breaks off. The resolution field itself says the question is open.",
+   "fix": "Leave finalRuling empty."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 408,
+  "rashiLinesChecked": 36,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "The background item's report of Rashi on 10b (Ulla's concern, the cup): the packet does not show Rashi on 10b.",
+  "The Hebrew letters against a printed Vilna page."
+ ]
+}

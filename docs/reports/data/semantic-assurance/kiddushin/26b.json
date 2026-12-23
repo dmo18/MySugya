@@ -1,0 +1,105 @@
+{
+ "schemaVersion": "1.1",
+ "standardVersion": "1.2",
+ "module": "kiddushin",
+ "daf": "26b",
+ "candidateFingerprint": "ef9c95f33dc62b5bb19c088c13c9fd4a0ee564a21813f12f55eea9d8e37d814b",
+ "layerFingerprints": {
+  "writeup": "8de7b62a70795c40a639dc24e34dda0256b908059e5a2051c30170b9afa54bd1",
+  "rashiEn": "f593e996f91e89eaf290774cad4322b123d3364c2e314b0805e88d1170deaa1d",
+  "rashiLink": "6bdad4f6c2e0918920e2b7ca6eda03742637f7c43e00f29bc043c902efdffac1",
+  "segmentEn": "c03a643d0f89ec510a09435a924820e8f26c632800cf1e5266860d2d22a2ebd1",
+  "layout": "d3acfcb4e4d6545798de94e86f7caccfaf0996dd0726b1ea1fb1c782250e7178",
+  "rashiHe": "66af9721c02c2001de988002bf7afc1d8d8bcadf966d7fe6aac23b83ca27fd0b"
+ },
+ "reviews": [
+  {
+   "reviewId": "mc1-26b-c1",
+   "contextId": "a8f817b36c3600933",
+   "role": "confirmation",
+   "candidateFingerprint": "ef9c95f33dc62b5bb19c088c13c9fd4a0ee564a21813f12f55eea9d8e37d814b",
+   "reviewerModel": "opus",
+   "agentId": "a8f817b36c3600933",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "8a3628a8357b03baa0a4760fb8bd4361dc92b4772ef9c098e2379a7ef242fce4",
+    "handback": "840dcf6611944fc34ffeb28f70dfd300181ef4dc8c2391fdc3f46c52a190455f",
+    "key": "a668d4fd96bebbed40a36a8b410c6f5eed9075d6b17b8b9e95e390316fae1c1e"
+   }
+  },
+  {
+   "reviewId": "mc1-26b-c2",
+   "contextId": "a53f10c6d775056e2",
+   "role": "confirmation",
+   "candidateFingerprint": "ef9c95f33dc62b5bb19c088c13c9fd4a0ee564a21813f12f55eea9d8e37d814b",
+   "reviewerModel": "sonnet",
+   "agentId": "a53f10c6d775056e2",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "53a9635b21a365e4445eac3dfc7abc89eaa0d274bf9cdcc9da6aa069598e3af8",
+    "handback": "a7ad79532f9ea5bc2b2ae24e87e7cf71f9c50ae3d22e67f5da170586537d90fa",
+    "key": "f20221810248e7c66318ebfcdebc07b60ef5dafc2b4a25948362f15bf8e3a9b4"
+   }
+  },
+  {
+   "reviewId": "mc1-26b-l1",
+   "contextId": "a6db3c1dd905d6d71",
+   "role": "ledger",
+   "candidateFingerprint": "ef9c95f33dc62b5bb19c088c13c9fd4a0ee564a21813f12f55eea9d8e37d814b",
+   "reviewerModel": "opus",
+   "agentId": "a6db3c1dd905d6d71",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "e1ff67c4aa91d1e27952f058f011373da50239d8f57d8abd357bda5981323390",
+    "handback": "aab6fd9bf3527be02a4eb5cc724e0ee40e9ce59682fa4c21297f006098b6edbd"
+   },
+   "ledgerEntries": 283,
+   "ledgerClaims": 428,
+   "ledgerCheck": "PASS"
+  }
+ ],
+ "adjudicationSha256": "892eb2c821db644852e622ebad98ce58325eee4a3bd2da37874ecd0f4bf957ed",
+ "independentRulingsSha256": "71a173414cbab1a3b2820a04681492295a34f9f9a97f8657de119711dc52866d",
+ "openFindings": {
+  "S1": 0,
+  "S2": 0,
+  "S3": 1
+ },
+ "ownerLayerFlags": [],
+ "limitations": [
+  "The shown Sefaria English (owner layer) and the Hebrew layout were read by the reviewers but are flagged for the owner, not certified.",
+  "Planted errors are mechanical (names, numbers, direction, layer, bottom line, added sentence, exchanged or reversed Rashi lines). Real errors can be subtler, so recall on real errors is lower than recall on planted ones.",
+  "Ids that point to topics on other amudim (relatedSugyot, requiresUnderstanding) were not checked against the final text of those topics.",
+  "S3 (minor) findings that are left on the page are logged here; they do not fail a page under the standard."
+ ],
+ "notes": [
+  "New page: written from the Hebrew, then read in full a second time by another author before any blind review.",
+  "The two final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet.",
+  "The printed Hebrew was compared with scans of the Vilna page before measuring; no correction was needed on this range.",
+  "Minor (S3) findings that stay on the page are logged in the lead's and the independent adjudicator's rulings."
+ ]
+}

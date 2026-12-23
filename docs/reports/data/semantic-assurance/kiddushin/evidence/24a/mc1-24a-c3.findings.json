@@ -1,0 +1,299 @@
+{
+ "reviewId": "mc1-24a-c3",
+ "daf": "24a",
+ "pageReading": "Lines 1 to 3: the baraita introduced at the end of 23b. The first opinion: a woman does not redeem second tithe without a fifth. Rabbi Shimon ben Elazar in the name of Rabbi Meir: she does. Lines 3 to 6: the Gemara asks for the case. His money and his tithe: she acts as his agent (Rashi: then why would anyone exempt her from the fifth). Her money and his tithe: the verse says a man, not a woman (Rashi: she is like another person). Lines 6 to 9: so another person gave her a maneh on condition that she redeem the tithe with it, and then we heard the two sides say the opposite. Line 9: Abaye reverses the opinions. Lines 9 to 14: Rava does not; the tithe came from her father's house. Rabbi Meir holds that tithe is consecrated property and the husband does not acquire it; the Rabbis hold that it is ordinary property, he acquires it, and she acts as his agent (Rashi: a fifth is needed). No decision between Abaye and Rava. Lines 14 to 18: a baraita: a slave goes out through tooth, eye and tips of limbs that do not return. Tooth and eye are written; the tips are learned from the shared features, in the open and not returning. Lines 18 to 20: objection, two verses that come as one do not teach. Lines 20 to 21: both are needed, for if only tooth were written I would have said even, cut off. Line 22: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three sides",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "ואיפכא שמענא להו"
+   },
+   "problem": "The dispute has two sides only: the first opinion (the Rabbis) and Rabbi Shimon ben Elazar in the name of Rabbi Meir. The screen says three sides.",
+   "fix": "\"the two sides\" in each field"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "rejects three possibilities",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     6
+    ],
+    "quote": "אילימא בזוזי דבעל ומעשר דבעל שליחותיה דבעל קא עבדה ואלא בזוזי דידה ומעשר דידיה"
+   },
+   "problem": "The Gemara rejects two possibilities (his money and his tithe; her money and his tithe) before it reaches the case it accepts. The field itself lists only two.",
+   "fix": "rejects two possibilities"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "There are three answers to the contradiction. ... The Gemara does not choose between the three answers here.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "אמר אביי איפוך רבא אמר לעולם לא תיפוך"
+   },
+   "problem": "Only two answers are given, Abaye's and Rava's.",
+   "fix": "There are two answers to the contradiction. ... The Gemara does not choose between the two answers here."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: In Rava's explanation, the dispute about the fifth depends on what tithe is.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "רבא אמר לעולם לא תיפוך"
+   },
+   "problem": "No line of the topic states a ruling. Abaye and Rava give rival answers and the Gemara does not choose, as the resolution field says. A halachic conclusion is invented here.",
+   "fix": "Leave finalRuling empty"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "אלא לאו כי האי גוונא דאקני לה אחר מנה"
+   },
+   "problem": "This step is the unnamed Gemara's own inference, which leads into the objection. Rava first speaks on line 9, and he sets up a different case.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Rashi given as Gemara)",
+   "quote": "The Gemara states the difficulty: what, then, is the reason of the one who says that it is redeemed without a fifth?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "ומט דמאן דאמר פודין בלא חומש"
+   },
+   "problem": "The question about the reason of the one who exempts her is Rashi's wording (entries 4 and 5). The Gemara on lines 4 and 5 says only that she is doing her husband's agency.",
+   "fix": "Rashi states the difficulty: what, then, is the reason of the one who says that it is redeemed without a fifth?"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "צריכא דאי כתב רחמנא שן הוה אמינא אפילו"
+   },
+   "problem": "Nothing on the amud speaks of doubts or of treating them stringently. The passage is about learning from two verses and is cut off.",
+   "fix": "Delete the sentence"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "צריכא דאי כתב רחמנא שן הוה אמינא אפילו"
+   },
+   "problem": "This is the Gemara's explanation of its own answer that both words are needed. The baraita ended on line 15.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 under P7, English does not translate this line",
+   "quote": "for the money is one person's and the tithe is another's. \"And the Rabbis",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "בלא חומש אלא בזוזי דידה דנכסי"
+   },
+   "problem": "This is the English of entry 29. Entry 5 says: without a fifth; Rather, with her money, from property (of melog).",
+   "fix": "without a fifth? \"Rather, with her money\" - From property"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 under P7, English does not translate this line",
+   "quote": "without a fifth? \"Rather, with her money\" - From property",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29,
+     29
+    ],
+    "quote": "הוא דזוזי דחד ומעשר דחד ורבנן"
+   },
+   "problem": "This is the English of entry 5. Entry 29 says that the money is one person's and the tithe another's, and then opens the comment on the Rabbis.",
+   "fix": "for the money is one person's and the tithe is another's. \"And the Rabbis"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 under P7, English does not translate this line",
+   "quote": "for this, that she should be like another person, to redeem without",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     13
+    ],
+    "quote": "אמר לה עמ לאו כלום הוא הילכך"
+   },
+   "problem": "This is the English of entry 17. Entry 13 gives the Rabbis' view that the condition is nothing.",
+   "fix": "he said to her \"on condition\", it is nothing. Therefore"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 under P7, English does not translate this line",
+   "quote": "he said to her \"on condition\", it is nothing. Therefore",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17,
+     17
+    ],
+    "quote": "להכי שתהא כאיש אחר לפדות בלא"
+   },
+   "problem": "This is the English of entry 13. As shown, it puts the Rabbis' view that the condition is nothing into Rabbi Meir's reasoning.",
+   "fix": "for this, that she should be like another person, to redeem without"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 under P7, English does not translate this line",
+   "quote": "Do not teach\" - [we know this] from the fact that the verse did not simply write one and leave us to learn all of them from it.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24,
+     24
+    ],
+    "quote": "ממון גבוה הוא ואכילתו משולחן גבוה"
+   },
+   "problem": "This is the English of entry 36. Entry 24 says that tithe is the property of the Most High and is eaten from His table.",
+   "fix": "is the property of the Most High, and that eating it is from the table of the Most High."
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 under P7, English does not translate this line",
+   "quote": "is the property of the Most High, and that eating it is from the table of the Most High.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36,
+     36
+    ],
+    "quote": "מצינו אין מלמדין מדלא כתיב אחד ונגמור כולהו מיניה"
+   },
+   "problem": "This is the English of entry 24. Entry 36 finishes \"what we have found\" and explains why two such verses do not teach.",
+   "fix": "we have found\" [a comparison to a known case]. \"Do not teach\" - [we know this] from the fact that the verse did not simply write one and leave us to learn all of them from it."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 288,
+  "rashiLinesChecked": 38,
+  "segmentsChecked": 8
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page",
+  "The parts of 23b and 24b that are not in the packet",
+  "Whether the related topic ids on 23b and 24b exist"
+ ]
+}

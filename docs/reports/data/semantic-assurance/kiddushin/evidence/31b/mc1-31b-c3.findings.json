@@ -1,0 +1,248 @@
+{
+ "reviewId": "mc1-31b-c3",
+ "daf": "31b",
+ "pageReading": "Line 1: end of the previous amud's teaching by Avimi (he brings his father to the World to Come). Lines 1-8: Rabbi Abbahu holds up his son Avimi as one who fulfilled honor; the Gemara tells of the five ordained sons, the running to the gate with 'yes, yes', and the water and nap, during which Avimi was helped and expounded Psalm 79. Lines 8-13: Rav Yaakov bar Avuh asks Abaye about parents who serve him; Abaye: accept from mother, not from father, who is a Torah scholar and would be upset. Lines 13-18: Rabbi Tarfon and his mother's bed; the study hall says not even half, citing the purse thrown into the sea. Lines 18-20: Rav Yosef rises at his mother's footsteps before the Shechinah. Lines 20-23: Rabbi Yochanan says fortunate is one who did not see them; he was orphaned of father in the womb and of mother at birth, likewise Abaye; challenge from Abaye's 'Mother told me'; that was his nurse. Lines 23-36: Rav Asi, his elderly mother's three requests, he leaves for Eretz Yisrael; Rabbi Yochanan: leaving is forbidden, to meet mother 'I do not know', then a blessing; Rabbi Elazar: he was not angry; the coffin; 'had I known I would not have left'. Lines 36-42: baraita on honor in life (for Father's sake) and in death (Father my teacher, may I be an atonement), limited to twelve months, then 'may his memory be for a blessing'. Lines 42-46: baraita that a Sage changes his father's and teacher's name and the turgeman does not; whose father; Rava: the Sage's; Mar bar Rav Ashi and his speaker. Lines 46-48: baraita defining fear and honor. Lines 48-49: a question is raised and is cut off, with the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "איסתייעא מילתיה ודרש אבימי מזמור לאסף"
+   },
+   "problem": "Nothing in the Gemara or Rashi here speaks of doubts or stringency. The lines only say that he was helped and expounded a psalm.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Abbahu",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "איסתייעא מילתיה ודרש אבימי"
+   },
+   "problem": "The narration that Avimi was helped and expounded the psalm is the Gemara's, like the two story steps before it. Rabbi Abbahu is a character in the story, not the speaker of this line.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].display.title",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].visualizableElements[2].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, names exchanged",
+   "quote": "Rabbi Yochanan, hearing his mother's footsteps, would say ... When Rabbi Yochanan heard the sound of his mother's footsteps ... Rabbi Yochanan and his mother ... Rabbi Yochanan's mother",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     20
+    ],
+    "quote": "רב יוסף כי הוה שמע קל כרעא דאמיה אמר איקום מקמי שכינה דאתיא"
+   },
+   "problem": "It is Rav Yosef who hears his mother's footsteps and says he will stand before the Shechinah. The summary and the shown English say so. The topic exchanges Rav Yosef and Rabbi Yochanan throughout.",
+   "fix": "Name Rav Yosef in all these places (title: Rav Yosef's mother; step speaker: Rav Yosef)."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[5].speaker",
+    "sugyot[1].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, names exchanged",
+   "quote": "Rav Yosef said that one who did not see them ... Rav Yosef calls one who did not see his parents fortunate ... Rav Yosef's words sound as if ... When Rav Yosef's mother was pregnant with him, his father died",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     22
+    ],
+    "quote": "אמר רבי יוחנן אשרי מי שלא חמאן רבי יוחנן כי עברתו אמו מת אביו"
+   },
+   "problem": "Rabbi Yochanan says 'fortunate is one who did not see them', and it is Rabbi Yochanan whose father died during the pregnancy and whose mother died at his birth. Rav Yosef had a living mother in the line before.",
+   "fix": "Name Rabbi Yochanan as the speaker and as the one orphaned at birth in all these places."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion: The measure that the study hall put to Rabbi Tarfon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     18
+    ],
+    "quote": "עדיין לא הגעת לחצי כיבוד"
+   },
+   "problem": "No line of this narrative topic states a halachic ruling. The study hall's reply to Rabbi Tarfon is turned into a ruling by the write-up.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling, reversed",
+   "quote": "was told that it is permitted",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     29
+    ],
+    "quote": "מהו לצאת מארץ לחוצה לארץ א\"ל אסור"
+   },
+   "problem": "Rabbi Yochanan answers that leaving Eretz Yisrael is forbidden. This also contradicts the topic's own step 17 and takeaway.",
+   "fix": "was told that it is forbidden"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "are meant in the Mishnah about the Sage and the turgeman",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     42
+    ],
+    "quote": "תנו רבנן חכם משנה שם אביו"
+   },
+   "problem": "The teaching opens with 'the Sages taught' and is a baraita, not a Mishnah. The topic itself calls it a second baraita.",
+   "fix": "are meant in the baraita about the Sage and the turgeman"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Fear and honor are three separate things in the baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     46
+    ],
+    "quote": "איזהו מורא ואיזהו כיבוד"
+   },
+   "problem": "The baraita defines two things, fear and honor, not three.",
+   "fix": "Fear and honor are two separate things in the baraita, and each one has its own list."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en",
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "he is not listened to in the place because of his father, as he is for his own ... this for me. What should I do?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30,
+     30
+    ],
+    "quote": "לי זאת מה אעשה כיון דבר תורה"
+   },
+   "problem": "The helper English of Rashi lines 30 and 46 is exchanged. Line 30 says 'this for me. What should I do? Since he is a Torah scholar'; line 46 (אינו נשמע למקום בדבר אביו כדבר) says that he is not listened to in the place because of his father.",
+   "fix": "Exchange the two: rashi 30 gets 'this for me. What should I do? \"Since he is a Torah scholar,' and rashi 46 gets 'he is not listened to in the place because of his father, as he is for his own'."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en",
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "he should not attribute it to his father, for that is nothing to him but ... if he recognizes that the people of the place",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40,
+     40
+    ],
+    "quote": "אם מכיר באנשי המקום"
+   },
+   "problem": "The helper English of Rashi lines 40 and 47 is exchanged. Line 40 says 'in a place: if he recognizes that the people of the place'; line 47 (עצמו אל יתלה באביו שאינו לו אלא) says that he should not attribute it to his father. As shown, line 40 tells the son the opposite of Rashi's instruction there.",
+   "fix": "Exchange the two: rashi 40 gets 'in a place\" - if he recognizes that the people of the place' and rashi 47 gets 'word, he should not attribute it to his father, for that is nothing to him but'."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[63].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "not exempt\" - to honor his father?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     63,
+     63
+    ],
+    "quote": "לאו בר חיובא לכבד את אביו הוא"
+   },
+   "problem": "לאו בר חיובא means 'not subject to the obligation'. 'Not exempt' reverses the Gemara's rhetorical question and Rashi's explanation.",
+   "fix": "not obligated\" - to honor his father?"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 579,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Whether the Hebrew letters match a printed Vilna page: no scan in the packet.",
+  "The related topic 31a s05 itself: only the previous amud's Hebrew lines are in the packet."
+ ]
+}

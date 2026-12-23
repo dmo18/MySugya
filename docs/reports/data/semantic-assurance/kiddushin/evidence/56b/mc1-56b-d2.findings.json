@@ -1,0 +1,241 @@
+{
+ "reviewId": "mc1-56b-d2",
+ "daf": "56b",
+ "pageReading": "56b. L1-5: continuing Shmuel's 'where he fled' from 56a, the stam infers that had the seller not fled he would be penalized, asks to penalize the buyer, answers 'not the mouse steals but the hole', reverses it, and concludes the penalty applies where the forbidden thing is. L5-9: Mishnah: betrothal with nine items forbidden for benefit is void; with their sale money valid. L9-18: baraita derives benefit for orla; vineyard mixtures: Chizkiyah 'lest it be burned', Rav Ashi 'lest it be holy', rejected. L18-44: baraita on the stoned ox (flesh forbidden even if slaughtered; benefit from 'owner is clear', Shimon ben Zoma); challenge via R. Abbahu in the name of R. Elazar; two answers; Mar Zutra's stone objection answered. L44-51: what 'owner is clear' teaches: the hide; others learn hide from 'et'; 'and the other?' left open; L52 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "permission after it. And \"the owner of the ox is clear,\" for a different exposition",
+   "problem": "This English belongs to Rashi line 27. Line 9 is about dyeing himself with fruit fit for dyeing.",
+   "fix": "dye himself with it, with fruit that is fit for dyeing,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "יצטבע בו בפירי הראוי ליצטבע בו"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "dye himself with it, with fruit that is fit for dyeing,",
+   "problem": "This English belongs to Rashi line 9. Line 27 says no permission was specified, and that 'the owner of the ox is clear' comes for a different exposition.",
+   "fix": "permission after it. And \"the owner of the ox is clear,\" for a different exposition",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "אחריו היתר ובעל השור נקי לדרשא"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversal permitted/forbidden",
+   "quote": "what protects a fruit is permitted",
+   "problem": "Rashi says the protective covering of a fruit is forbidden (like the fruit), not permitted.",
+   "fix": "such as nut shells; and what protects a fruit is forbidden",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "ושומר לפירי אסור"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "also implies a prohibition of benefit. But here,",
+   "problem": "This English belongs to Rashi line 47. Line 11 says 'like the fruit' and opens 'he may not light a lamp with it'.",
+   "fix": "like the fruit. \"And he may not light the lamp with it\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "כפירי: ולא ידליק בו את הנר"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "like the fruit. \"And he may not light the lamp with it\" -",
+   "problem": "This English belongs to Rashi line 11. Line 47 says it also implies a prohibition of benefit, but here.",
+   "fix": "also implies a prohibition of benefit. But here,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47
+    ],
+    "quote": "איסור הנאה נמי משמע אבל הכא"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Shmuel (continued from 56a)",
+   "problem": "Shmuel's words are only 'where he fled'. The saying about the mouse and the hole is the Gemara's anonymous answer to its own question about the buyer.",
+   "fix": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "ונקנסיה ללוקח לאו עכברא גנב"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[4].text",
+    "sugyot[3].argumentFlow[5].speaker",
+    "sugyot[3].misconceptions[1].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, sages exchanged",
+   "quote": "Rabbi Elazar in the name of Rabbi Abbahu",
+   "problem": "The order is reversed: it is Rabbi Abbahu who says it in the name of Rabbi Elazar.",
+   "fix": "Rabbi Abbahu in the name of Rabbi Elazar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "דא\"ר אבהו א\"ר אלעזר"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction",
+   "quote": "The verse permits eating the ox even if it was slaughtered after its verdict.",
+   "problem": "The page concludes the opposite: the ox is forbidden to eat even if slaughtered after its verdict.",
+   "fix": "The verse forbids eating the ox even if it was slaughtered after its verdict.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "לך שאם שחטו לאחר שנגמר דינו אסור"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion: The hide is learned from",
+   "problem": "The page states no halachic ruling here; it gives two derivations and breaks off with an open question.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     51
+    ],
+    "quote": "את בשרו את הטפל לבשרו ואידך"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later authority)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "Nothing on the page mentions the Rambam or a ruling.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     51
+    ],
+    "quote": "את בשרו את הטפל לבשרו ואידך"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].speaker",
+    "sugyot[3].argumentFlow[2].text"
+   ],
+   "severity": "S3",
+   "rule": "S3 loose speaker attribution",
+   "quote": "What shows this?",
+   "problem": "The question 'from where is this implied' reads as the Gemara's interjection, not part of the baraita.",
+   "fix": "Attribute 'What shows this?' to the Gemara.",
+   "doubt": true,
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "מאי משמע שמעון בן זומא אומר"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].visualizableElements[0].item"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "An ox drawn with three labeled parts, flesh and hide",
+   "problem": "It announces three parts but names only two.",
+   "fix": "An ox drawn with two labeled parts, flesh and hide"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 611,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Verse citations in the shown English were checked from memory only; printed Vilna letters not checked."
+ ]
+}

@@ -1,0 +1,265 @@
+{
+ "reviewId": "mc1-64a-c2",
+ "daf": "64a",
+ "pageReading": "L1-2: end of baraita from 63b: the father is believed for vows, charamim, hekdesh and arachin, not for lashes or punishments. L2-7: Mishnah: betrothed, or betrothed and divorced her as a minor: believed while she is a minor, not once grown; captive and redeemed: never believed. L7-8: Gemara: first clause in his power, last not. L8-12: chalal objection; answered by R. Dostai b. Yehuda. L12-14: mamzer; R. Akiva. L14-18: widow to High Priest per R. Simai. L18-20: per R. Yeshevav. L21-23: if R. Yeshevav only excludes R. Simai, chayavei aseh remain. L23-28: R. Ashi: not his power; the Torah believed him (R. Huna in Rav's name), for marriage, not captivity. L28-29: Mishnah: dying man believed about children, not brothers. L29-33: inference; not like R. Natan? baraita Rebbi vs R. Natan. L33-36: Rava; Abaye objects. L36-39: Abaye: no presumption about brothers or children; the baraita ... where presumed (cut off).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].display.hint",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three lists",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אבל לא למכות ולעונשין"
+   },
+   "problem": "The baraita has two groups (believed: vows, dedications, consecrated property, valuations; not believed: lashes, punishments). The text says three lists, and the hint says three matters are not believed.",
+   "fix": "two lists; 'which two are not'"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].argumentFlow[3].label",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].argumentFlow[8].label",
+    "sugyot[2].argumentFlow[8].text",
+    "sugyot[2].argumentFlow[9].text",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].visualizableElements[0].item",
+    "sugyot[2].visualizableElements[1].item",
+    "sugyot[2].visualizableElements[2].item",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged)",
+   "quote": "The Mishnah is like Rabbi Yeshevav ben Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "כרבי דוסתאי בן יהודה דאמר"
+   },
+   "problem": "Rabbi Dostai ben Yehuda and Rabbi Yeshevav are exchanged through the topic. 'Daughters of Israel are a mikveh of purity' is Rabbi Dostai ben Yehuda's; 'Come, let us cry out about Akiva ben Yosef' (lines 18-20) and the own-reasoning question (line 21) are Rabbi Yeshevav's.",
+   "fix": "Rabbi Dostai ben Yehuda for the chalal answer; Rabbi Yeshevav for the Akiva ben Yosef statement and lines 21-23"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Simai, in a baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "והרי בידו להשיאה לחלל"
+   },
+   "problem": "The chalal objection is raised by the anonymous Gemara; Rabbi Simai's baraita first appears on line 15.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[10].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "Those permitted by a positive commandment",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "הרי בידו להשיאה לחייבי עשה"
+   },
+   "problem": "These are unions forbidden by a positive commandment, not permitted by one.",
+   "fix": "Those forbidden by a positive commandment"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page / P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "אלא אמר רב אשי רישא רחמנא הימניה"
+   },
+   "problem": "Nothing on the amud states that the halacha follows this conclusion.",
+   "fix": "Rav Ashi's conclusion, without the claim about the halacha"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].quizSeeds[1].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer / P5",
+   "quote": "The Gemara states: she was forbidden to everyone",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "לאיש אסרה הזה התירה"
+   },
+   "problem": "The Gemara says only that 'to a man' forbade her and 'this' permitted her; 'to everyone' is Rashi's explanation, credited here to the Gemara.",
+   "fix": "Rashi explains: she was forbidden to everyone and then permitted to this man."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "בשעת מיתתו יש לי בנים נאמן"
+   },
+   "problem": "A statement about later practice that nothing on the page says.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "of Israel are a mikveh of purity for chalalim, since the daughter",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "ולחרמים. אם החרימו מנכסיהם"
+   },
+   "problem": "The helper English belongs to a different Rashi line.",
+   "fix": "\"And for dedications (charamim)\" - if they dedicated some of their property... (the English now on Rashi 23)"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "\"And for dedications (charamim)\" - if they dedicated some of their property",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "ישראל מקוה טהרה לחללים"
+   },
+   "problem": "The helper English belongs to a different Rashi line.",
+   "fix": "of Israel are a mikveh of purity for chalalim, since the daughter"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "\"And he shall not profane his offspring among his people\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "לקדשה לאחר ולחזור ולקבל גט"
+   },
+   "problem": "The helper English belongs to a different Rashi line.",
+   "fix": "to betroth her to another and then to accept a get"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "to betroth her to another and then to accept a get",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "ולא יחלל זרעו בעמיו"
+   },
+   "problem": "The helper English belongs to a different Rashi line.",
+   "fix": "\"And he shall not profane his offspring among his people\" [21:15] ... (the English now on Rashi 11)"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term / P7",
+   "quote": "those exempt for",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48
+    ],
+    "quote": "אין קידושין תופסין בחייבי"
+   },
+   "problem": "חייבי means those liable, not exempt.",
+   "fix": "with those liable for"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 731,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Rashi's folio references and verse numbers were checked for conversion only, not against the cited pages."
+ ]
+}

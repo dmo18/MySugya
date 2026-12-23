@@ -1,0 +1,310 @@
+{
+ "reviewId": "mc1-2a-d1",
+ "daf": "2a",
+ "pageReading": "Lines 1-9 (to היבם) are the Mishnah: a woman is acquired in three ways and acquires herself in two (2-3); the ways are money, document, intercourse (3); Beit Shammai say a dinar or its worth, Beit Hillel a perutah or its worth (4-5); a perutah is one eighth of an Italian issar (5-6); she acquires herself by get or the husband's death (7); the yevamah is acquired by intercourse and acquires herself by chalitzah or the yavam's death (7-9). Rashi: acquiring herself means being in her own domain to marry another; money and document do not work for a yevamah by Torah law, only by the Sages' ma'amar, which does not make him her heir or exempt her from chalitzah but disqualifies her to the other brothers. From line 9 the Gemara asks why here it teaches 'the woman is acquired' and there 'the man betroths' (9-11). Answer: because it wanted to teach money (11-12); money is learned by 'taking' 'taking' from the field of Ephron, two verses (12-14); and taking is called acquisition, a further verse (14-15). Rashi: the 'from where' is not asked here but is part of the one answer. Line 16 is the catchword; the discussion goes on overleaf.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en",
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "matter, so that if he comes to divorce her afterwards she does not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "שלש לשון נקבה הוא ובגמרא בעי"
+   },
+   "problem": "The English of Rashi 2 and Rashi 15 is exchanged. Line 2 is about the feminine form of \"three\"; line 15 is about divorcing the yevamah afterwards.",
+   "fix": "Rashi 2: \"[word for] 'three' is a feminine form, and in the Gemara it asks why it taught it in a feminine\". Rashi 15: \"matter, so that if he comes to divorce her afterwards she does not\"."
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en",
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "\"the woman is betrothed\". \"Because it wanted",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "בביאה זו וכולהו יליף מקראי טעמא"
+   },
+   "problem": "The English of Rashi 10 and Rashi 25 is exchanged. Line 10 says \"with this intercourse, and all are derived from verses\"; line 25 says \"the woman is betrothed: because it wanted\".",
+   "fix": "Rashi 10: \"with this intercourse\". And all of them are derived from verses. The reason. Rashi 25: \"the woman is betrothed\". \"Because it wanted."
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "nor to obligated her from chalitzah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "ולא לפוטרה מן החליצה"
+   },
+   "problem": "לפוטרה means to exempt or release her. The English says the opposite.",
+   "fix": "nor to exempt her from chalitzah, but only to disqualify her"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "though not to liable her from chalitzah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "ולא לפוטרה מן החליצה"
+   },
+   "problem": "Rashi says that money and a document do not exempt her from chalitzah. \"Liable\" reverses the term.",
+   "fix": "though not to exempt her from chalitzah"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "וקונה את עצמה בחליצה ובמיתת היבם"
+   },
+   "problem": "Nothing in the Mishnah or Rashi here speaks of doubt or of treating it stringently. The Mishnah only lists the ways of acquiring.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The baraita lists the ways without dispute.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "נקנית בשלש דרכים וקונה את עצמה בשתי דרכים"
+   },
+   "problem": "The list of ways is the Mishnah itself, not a baraita. The Gemara only begins on line 9.",
+   "fix": "The Mishnah lists the ways without dispute."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Gemara compares three Mishnahs.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "שנא הכא דתני האשה נקנית ומ\"ש התם דתני האיש מקדש"
+   },
+   "problem": "Only two Mishnahs are compared, \"here\" and \"there\". The same field's next sentence and coreTension also give two.",
+   "fix": "The Gemara compares two Mishnahs."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "comparing the word \"taking\" in three places",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "גמר קיחה קיחה משדה"
+   },
+   "problem": "The comparison is between two places: the verse about a woman and the verse about the field of Ephron.",
+   "fix": "comparing the word \"taking\" in two places"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "one about a man who takes a woman, and three about a field",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "נתתי כסף השדה קח ממני וקיחה איקרי קנין דכתיב השדה אשר קנה אברהם"
+   },
+   "problem": "Two verses about the field are quoted, not three. One plus three also contradicts the sentence's own total of three.",
+   "fix": "one about a man who takes a woman, and two about a field"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three verses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "כתיב הכא כי יקח איש אשה וכתיב התם נתתי כסף השדה"
+   },
+   "problem": "This step quotes two verses, one \"here\" and one \"there\". The third verse belongs to the next step.",
+   "fix": "The two verses"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The opening words of three Mishnahs side by side",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "דתני האשה נקנית ומ\"ש התם דתני האיש מקדש"
+   },
+   "problem": "There are two Mishnahs, and the item itself lists only two.",
+   "fix": "The opening words of two Mishnahs side by side"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "What three phrases does the Gemara compare in its opening question?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "דתני האשה נקנית ומ\"ש התם דתני האיש מקדש"
+   },
+   "problem": "The Gemara compares two phrases, and the quiz answer gives two.",
+   "fix": "What two phrases does the Gemara compare in its opening question?"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "וקיחה איקרי קנין דכתיב"
+   },
+   "problem": "The page says nothing about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "כסף וכסף מנ\"ל גמר קיחה קיחה משדה"
+   },
+   "problem": "The lines explain the Mishnah's wording and give a derivation. They state no halachic ruling, and the discussion continues on the next amud.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-002a-l09].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 added gloss that contradicts Rashi, P10",
+   "quote": "in the beginning of the next chapter (42a)",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-002a-l09",
+    "quote": "וּמַאי שְׁנָא הָתָם דְּתָנֵי ״הָאִישׁ מְקַדֵּשׁ״"
+   },
+   "problem": "The gloss places the Mishnah \"the man betroths\" on 42a. Rashi 23 on this page places it at 41a (לקמן דף מא.).",
+   "fix": "in the beginning of the next chapter (41a)",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 274,
+  "rashiLinesChecked": 34,
+  "segmentsChecked": 6
+ },
+ "notChecked": [
+  "Page references in Rashi and cited verses were checked from knowledge only, since no other source may be opened.",
+  "The printed page itself: no scan was available to check the Hebrew letters or line breaks."
+ ]
+}

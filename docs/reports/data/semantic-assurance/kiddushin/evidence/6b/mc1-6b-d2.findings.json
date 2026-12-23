@@ -1,0 +1,236 @@
+{
+ "reviewId": "mc1-6b-d2",
+ "daf": "6b",
+ "pageReading": "L1-2: completes the question from 6a: he said nothing; to a female slave 'you are permitted to any man', he said nothing. L3-5: to a wife 'you are your own': for work or entirely? L5-10: Ravina to Rav Ashi: baraita, bill of emancipation wording includes 'you are your own'; slave whose body is owned is freed entirely, so all the more a wife. L10-12: Ravina asks Rav Ashi about 'I have no business with you' to a slave. L13-19: Rav Nachman (or Rav Chanin) brings: sale to a gentile frees, needs bill from first master; Rabban Shimon ben Gamliel: unless he wrote ono; Rav Sheshet: ono says 'when you escape from him I have no business with you'. L19-24: Abaye: loan does not betroth, benefit of loan does but forbidden (way around interest); benefit = extending time. L25-29: Rava: gift on condition of return fails for sale, woman, firstborn; works for terumah but forbidden. L29-35: Gemara: what does Rava hold; and he says such a gift is a gift (etrog). L35-39: Rav Ashi: works in all except a woman (no chalifin); Rav Huna Mar confirms in Rava's name. L39-40: Rava: 'give a maneh to so-and-so', continues; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].argumentFlow[3].speaker",
+    "sugyot[0].argumentFlow[4].speaker",
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "א\"ל רבינא לרב אשי"
+   },
+   "problem": "Ravina brings the baraita and the argument to Rav Ashi; the topic reverses the two names. It also contradicts the summary and the shown English.",
+   "fix": "Ravina, to Rav Ashi (Ravina brings the baraita and makes the argument)."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer: Rashi credited to the Gemara",
+   "quote": "The Gemara states that this is wording of divorce and not wording of emancipation",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "לכל אדם לא אמר ולא כלום"
+   },
+   "problem": "The Gemara says only that he has said nothing; the explanation about divorce versus emancipation is Rashi's.",
+   "fix": "Rashi explains that this is wording of divorce and not wording of emancipation..."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added later ruling",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "לא אמר ולא כלום"
+   },
+   "problem": "Nothing on the page or in Rashi mentions the Rambam.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "אבל כתב עליו אונו זהו שחרורו"
+   },
+   "problem": "The page states no halachic decision that the law follows this; the write-up adds it.",
+   "fix": "Rabban Shimon ben Gamliel says that if the master wrote him an \"ono\", that is his emancipation."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "but it is permitted to do so",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "ואסור לעשות כן"
+   },
+   "problem": "The Gemara says it is forbidden to do so, not permitted.",
+   "fix": "but it is forbidden to do so"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S1 wrong speaker / P15 same-screen contradiction",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "אמר אביי המקדש במלוה"
+   },
+   "problem": "The clause that it is forbidden is part of Abaye's statement, as the takeaway and a misconception of this topic say.",
+   "fix": "Abaye",
+   "doubt": true
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed word",
+   "quote": "You are forbidden",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "הרי את מותרת"
+   },
+   "problem": "מותרת means permitted.",
+   "fix": "\"You are permitted\""
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed word",
+   "quote": "he is forbidden to a free woman",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "ומותר בבת חורין"
+   },
+   "problem": "ומותר means and he is permitted.",
+   "fix": "and he is permitted to a free woman."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "she is betrothed; and a way around interest is what it is,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "אינה מקודשת. דקיחה"
+   },
+   "problem": "This English belongs to another line (entry 38). Line 22 says: that I lent you; she is not betrothed, for the \"taking\".",
+   "fix": "that I lent you\". \"She is not betrothed\" - for the \"taking\" [of a wife]"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "that I lent you\". \"She is not betrothed\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "מקודשת והערמת רבית"
+   },
+   "problem": "This English belongs to entry 22. Line 38 says she is betrothed and it is a way around interest.",
+   "fix": "she is betrothed; and a way around interest is what it is,"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "Rashi explains that \"this\" means that he needs a bill of emancipation",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "בד\"א. שצריך גט שחרור"
+   },
+   "problem": "Rashi's gloss is on \"when is this said\", but the step has two uses of \"this\" and it reads as if it explains \"this is his emancipation\".",
+   "fix": "Rashi explains that \"When is this said\" refers to the need for a bill of emancipation.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 541,
+  "rashiLinesChecked": 59,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "The Gittin 44a, Gittin 38a, Bekhorot 26b and Malachi references in Rashi were not looked up outside the page.",
+  "Whether the Sefaria gloss 'if a woman said to a man' at line 39 is right depends on the next amud; not filed."
+ ]
+}

@@ -1,0 +1,244 @@
+{
+ "reviewId": "mc1-28a-c2",
+ "daf": "28a",
+ "pageReading": "Lines 1-2 finish the kal vachomer of the school of Rabbi Yishmael begun on 27b: an oath not claimable by one witness (sota) is extended, so money, claimable by one witness, surely is. Line 3: Gemara asks, found for a certain claim, from where for an uncertain one. Lines 3-7: baraita of Rabbi Shimon ben Yochai, oath outside and oath inside, uncertain like certain. Line 7: how far does the extension go. Lines 7-9: Rav Yehuda in the name of Rav, swear to me that you are not my slave. Lines 9-11: Gemara objects he is banned, baraita on slave, mamzer, wicked. Lines 11-13: rather Rava said, swear that you were not sold to me as a Hebrew slave. Lines 13-15: that is a money claim; Rava follows his view that a Hebrew slave's body is acquired. Lines 15-18: then it is land; land is sold privately with no talk, a sale of a person would be talked about, so it teaches us. Lines 19-22: Mishnah, anything made payment for another, once one acquires the other is obligated; ox for cow, donkey for ox. Lines 22-24: Gemara asks if a coin effects exchange; Rav Yehuda: anything appraised as payment, cut off. Line 25: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three witnesses",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "דצריך שני עדים"
+   },
+   "problem": "Rashi says two witnesses must have seen the sota go into seclusion, not three. The Rashi helper English on the same screen says two.",
+   "fix": "two witnesses"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "The school of Rabbi Yishmael (continued from 27b)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "תניא רשב\"י אומר"
+   },
+   "problem": "The comparison of the oath inside with the oath outside is part of the baraita of Rabbi Shimon ben Yochai, not of the school of Rabbi Yishmael.",
+   "fix": "Rabbi Shimon ben Yochai, in a baraita"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "מה שבועה האמורה בפנים עשה בה ספק"
+   },
+   "problem": "The lines give a derivation inside a baraita and never say that the halacha follows it. The write-up adds a ruling of its own.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "אמר רב יהודה אמר רב"
+   },
+   "problem": "The first answer (you are not my slave) is said by Rav Yehuda in the name of Rav, not by Rava.",
+   "fix": "Rav Yehuda, in the name of Rav"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].argumentFlow[6].speaker",
+    "sugyot[1].argumentFlow[6].label",
+    "sugyot[1].argumentFlow[6].text",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     14
+    ],
+    "quote": "אמר רבא הישבע לי שלא נמכרת לי"
+   },
+   "problem": "The replacement case (sold to me as a Hebrew slave) and the view that a Hebrew slave's body is acquired are Rava's, as lines 12 to 15 say, not Rav Yehuda's.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (exempt for obligated)",
+   "quote": "became exempt to swear to him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "אם יתחייב לו שבועה ממקום אחר"
+   },
+   "problem": "Rashi says the extension applies if he becomes obligated in an oath from another source, not exempt.",
+   "fix": "if the other person becomes obligated to swear to him over something else"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim about later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "כל הנעשה דמים באחר כיון שזכה"
+   },
+   "problem": "Nothing on the page or in Rashi says anything about practice in later generations.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that when the owner of the cow pulls the ox",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53,
+     54
+    ],
+    "quote": "בעל הפרה את השור נקנית פרה ללוקח"
+   },
+   "problem": "The point about the owner of the cow pulling the ox and the cow being acquired wherever it is comes from Rashi, not from the Gemara.",
+   "fix": "Rashi explains that when the owner of the cow pulls the ox, the cow becomes the buyer's wherever it is."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en",
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "the court does not get involved, but he [the insulted person] is permitted to hate him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "והאריסין אינו יכול להשביעו וקתני"
+   },
+   "problem": "The English of lines 17 and 39 is exchanged: line 17 is about partners and sharecroppers who divided, and line 39 is about the court not getting involved.",
+   "fix": "17: and sharecroppers, he cannot make him swear. And it teaches: 39: the court does not get involved, but he is permitted to hate him, and even to reduce his income and to go down"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "If he became exempt to him in an oath from another source",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "נתחייב לו שבועה ממקום אחר"
+   },
+   "problem": "The Hebrew says he became obligated in an oath, the opposite of exempt.",
+   "fix": "If he became obligated to him in an oath from another source,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "the buyer is exempt for accidents",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50
+    ],
+    "quote": "נתחייב הקונה באונסי חליפין"
+   },
+   "problem": "Rashi says the buyer is obligated (bears the loss) for accidents to the exchanged item, not exempt.",
+   "fix": "the buyer is obligated for accidents to the exchanged items wherever"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 110,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 10
+ },
+ "notChecked": [
+  "Citations to other tractates (Shevuot, Bava Metzia) and the letters of the printed page were not checked against outside sources."
+ ]
+}

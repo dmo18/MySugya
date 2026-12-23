@@ -1,0 +1,222 @@
+{
+ "reviewId": "mc1-57a-d2",
+ "daf": "57a",
+ "pageReading": "L1: continuing 56b, the other view does not expound 'et'. L1-8: baraita, Shimon (or Nechemya) HaAmsoni expounded every 'et', withdrew at 'et Hashem your God you shall fear', said he is rewarded for withdrawing; Rabbi Akiva included Torah scholars. L9-10: source that the eglah arufah is forbidden: school of Rabbi Yannai, 'atonement' as with offerings. L10-15: source for metzora birds: school of Rabbi Yishmael, enabler and atoner inside and outside. L15-21: Rabbi Yochanan: forbidden from slaughter; Reish Lakish: from taking, learned from the eglah arufah (while alive). L21-28: when is the eglah itself forbidden: Rabbi Yannai forgot the boundary, colleagues: descent to nachal eitan; objection from it rejected since the birds have no other boundary. L28-34: R. Yochanan's objection 1 from the two verses, answered (not like offerings). L34-39: objection 2, tereifa, answered (tereifa in innards). L39-51: objection 3, R. Yaakov and R. Shimon; answered: a tannaitic dispute, school of R. Yishmael. L51-55: why not reverse the verses: R. Yochanan in the name of R. Shimon ben Yochai, living creatures not found forbidden; Rav Shmuel bar Rav Yitzchak objects, cut off; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en",
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says something else than the line (two lines exchanged)",
+   "quote": "raise objections against a comparison [made by the Torah].) \"The birds of the metzora\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "את לא דריש. לריבויא"
+   },
+   "problem": "The English of Rashi lines 1 and 6 is exchanged. Line 1 explains 'does not expound et'; line 6 says one does not object to a hekkesh and opens the comment on the metzora's birds.",
+   "fix": "Swap the English of rashi 1 and rashi 6 back."
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "and the one sent away is forbidden",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "והמשולחת מותרת כדלקמן"
+   },
+   "problem": "Rashi says the bird sent away is permitted, not forbidden.",
+   "fix": "and the one sent away is permitted, as [is said] below."
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "become permitted, and the tanna of the school of Rabbi Yishmael",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56
+    ],
+    "quote": "מיתסרא ותנא דבי רבי ישמעאל"
+   },
+   "problem": "מיתסרא means 'become forbidden'; with line 55 the sense is that it does not become forbidden.",
+   "fix": "become forbidden, and the tanna of the school of Rabbi Yishmael,"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer: a verse is called a Mishnah",
+   "quote": "at the Mishnah about fearing God he withdrew",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "כיון שהגיע לאת ה' אלהיך"
+   },
+   "problem": "He withdrew on reaching a verse of the Torah, not a Mishnah.",
+   "fix": "but at the verse about fearing God he withdrew"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 narrative/aggadic topic must have no bottom line",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "שקבלתי שכר על הדרישה כך קבלתי על"
+   },
+   "problem": "The baraita states no halachic ruling; the claim that the halacha follows it is not on the page.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker: the two schools are exchanged",
+   "quote": "school of Rabbi Yishmael",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "אמרי דבי רבי ינאי"
+   },
+   "problem": "The heifer source ('atonement is written about it') is from the school of Rabbi Yannai; the enabler/atoner teaching about the birds (lines 11-15) is from the school of Rabbi Yishmael. The write-up has them the other way round throughout.",
+   "fix": "Exchange the two names: Rabbi Yannai's school for the heifer, Rabbi Yishmael's school for the birds."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of the argument",
+   "quote": "It accepts the comparison",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "הכי השתא התם אית ליה גבול אחרינא"
+   },
+   "problem": "The Gemara rejects the comparison (הכי השתא), it does not accept it.",
+   "fix": "It rejects the comparison: the heifer has another boundary, and the birds do not."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Reish Lakish",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "ועגלה ערופה גופה מאימתי"
+   },
+   "problem": "The question about the heifer itself is asked by the anonymous Gemara, not by Reish Lakish.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47
+    ],
+    "quote": "לא מיתסרא תנאי היא"
+   },
+   "problem": "Nothing on the page speaks of doubt or a general rule of stringency.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.title",
+    "sugyot[4].display.whats",
+    "sugyot[4].display.hint",
+    "sugyot[4].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     52,
+     53
+    ],
+    "quote": "צפור טהורה תאכלו לרבות את המשולחת"
+   },
+   "problem": "There are two phrases and two birds (sent away and slaughtered), not three.",
+   "fix": "two verses / two birds"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 680,
+  "rashiLinesChecked": 62,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "The external attributions in the shown English (Nega'im 14:5, Tosefta Nega'im 8:8) cannot be checked from the packet.",
+  "The full verse context of Leviticus 14 and Deuteronomy 14 and 21 was checked from memory only."
+ ]
+}

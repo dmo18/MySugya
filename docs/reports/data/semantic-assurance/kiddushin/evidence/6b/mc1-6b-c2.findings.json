@@ -1,0 +1,274 @@
+{
+ "reviewId": "mc1-6b-c2",
+ "daf": "6b",
+ "pageReading": "L1-2: end of a sentence from 6a: he has said nothing; telling a female slave 'you are permitted to any man' is also nothing. L3-5: telling a wife 'you are your own': about work or entirely? L5-10: Ravina to Rav Ashi brings a baraita (main wording of a bill of emancipation) and argues a fortiori it is entirely. L10-12: Ravina asks Rav Ashi about 'I have no business with you' said to a slave. L13-19: Rav Nachman (or Rav Chanin) brings the baraita of one selling a slave to a gentile; Rabban Shimon ben Gamliel on the ono; Rav Sheshet: 'when you escape from him I have no business with you'. L19-24: Abaye: loan does not betroth, benefit of loan does but is forbidden; Gemara: not four for five; extended the time. L25-29: Rava: maneh on condition of return fails for sale, woman, firstborn; works for terumah but forbidden. L29-35: Gemara objects, including Rava's etrog. L35-39: Rav Ashi: all acquire except a woman; Rav Huna Mar confirms in Rava's name. L39-40: Rava's next statement begins, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].argumentFlow[3].speaker",
+    "sugyot[0].argumentFlow[4].speaker",
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "א\"ל רבינא לרב אשי ת\"ש דתניא"
+   },
+   "problem": "Ravina says 'come and hear' to Rav Ashi and makes the argument. These fields credit Rav Ashi with bringing the baraita to Ravina, and the summary and bottom line on the same page say Ravina.",
+   "fix": "Ravina, to Rav Ashi (Ravina brings the baraita and argues from it)."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "למלאכה קאמר לה או דילמא לגמרי"
+   },
+   "problem": "The question has two possibilities, work or entirely. The text says three, and then names only two.",
+   "fix": "'two ways' / 'What are the two possible meanings'."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "אשה דלא קני ליה גופה לא"
+   },
+   "problem": "The page brings Ravina's argument but states no ruling that the halacha follows it.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (permitted / forbidden)",
+   "quote": "so that he is forbidden to a free woman",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "לשחרור גופו ומותר בבת חורין"
+   },
+   "problem": "Rashi says that when fully freed the slave is permitted to a free woman, not forbidden.",
+   "fix": "so that he is permitted to a free woman."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that the bill is to permit him to a free woman",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "להתירו בבת חורין"
+   },
+   "problem": "The explanation of why the bill is needed is Rashi's; the Gemara only says a bill of emancipation is required.",
+   "fix": "Rashi explains that the bill is to permit him to a free woman, because the gentile did not acquire his body."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "לא צריכא דארווח לה זימנא"
+   },
+   "problem": "Nothing on the page or in Rashi says anything about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Huna Mar son of Rav Nechemya, to Rav Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "ואסור לעשות כן מפני שנראה"
+   },
+   "problem": "'It is forbidden to do so' is part of Rava's statement; Rav Huna Mar speaks only at lines 37-39.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "that I lent you",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "בבת חורין משום דעובד כוכבים גופו"
+   },
+   "problem": "The English is for another line (the loan comment); this line says 'to a free woman, because a gentile, his body'.",
+   "fix": "to a free woman, because a gentile does not acquire"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "to a free woman, because a gentile does not acquire",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "שהלויתיך: אינה מקודשת. דקיחה"
+   },
+   "problem": "The English belongs to line 12; this line says 'that I lent you. She is not betrothed, for the taking'.",
+   "fix": "that I lent you\". \"She is not betrothed\" - for the \"taking\" [of a wife]"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "and he [the owner] sells it to priests",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "נטר לא דמי כלל ואם פירש לה כך"
+   },
+   "problem": "The English is that of line 50; this line is about payment for waiting and spelling it out to her.",
+   "fix": "waiting it is not similar at all. And if he spelled this out to her,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "waiting it is not similar at all",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50
+    ],
+    "quote": "ומוכרה לכהנים והדמים שלו ולקמן"
+   },
+   "problem": "The English is that of line 37; this line says he sells it to priests and the money is his.",
+   "fix": "and he [the owner] sells it to priests, and the money is his; and below"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (permitted / forbidden)",
+   "quote": "And it is permitted to do",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "ואסור לעשות"
+   },
+   "problem": "The lemma is 'and it is forbidden to do'.",
+   "fix": "\"And it is forbidden to do"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title"
+   ],
+   "severity": "S3",
+   "rule": "wording",
+   "quote": "wording said to a wife or a female slave",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אמר לה לשפחתו הרי"
+   },
+   "problem": "'You are your own' is said to a wife; the female slave is told 'you are permitted to any man', so the title can read as if the quoted words were said to her.",
+   "fix": "\"You are your own\": wording said to a wife"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 59,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Rashi's cited Gittin and Bekhorot folio numbers against those tractates",
+  "Printed letters against a Vilna scan and Hebrew line layout"
+ ]
+}

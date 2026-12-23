@@ -1,0 +1,256 @@
+{
+ "reviewId": "mc1-10a-c4",
+ "daf": "10a",
+ "pageReading": "Lines 1-3: Rabbi Zeira says Rabbi concedes that for the fine all pay; unlike the death penalty, where the verse says 'he alone'. Lines 3-7: the Gemara asks what the Rabbis do with 'alone'; a baraita: R. Oshaya expounds 'both of them shall die' (the two must be equal), R. Yonatan cites 'he alone'. Lines 7-9: R. Yochanan's source for the reasoning: the verse could say be'ulat ish but says be'ulat ba'al, two lessons. Lines 9-14: does the start or end of intercourse acquire (another man's betrothal in between; High Priest with a virgin)? Ameimar in Rava's name: his mind is on completion. Lines 14-20: does intercourse make marriage or betrothal (inheritance, impurity, vows)? Lines 20-26: Abaye's proof from the teaching on a father's rights; answered that 'she married' refers to the other ways. Lines 26-29: Rava's teaching on a girl of three years and a day; cut off at the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[6].speaker",
+    "sugyot[0].argumentFlow[6].text",
+    "sugyot[0].quizSeeds[1].question",
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yochanan cites",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "רבי יונתן אומר ומת האיש אשר"
+   },
+   "problem": "The second opinion in the baraita, citing 'he alone', is Rabbi Yonatan's; the write-up gives it to Rabbi Yochanan (also 'Rabbi Yochanan says' and the step speaker).",
+   "fix": "Rabbi Yonatan (in every one of these places)."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].argumentFlow[7].label",
+    "sugyot[0].argumentFlow[7].text",
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yonatan learns two things",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "ורבי יוחנן האי סברא מנא"
+   },
+   "problem": "The Gemara asks Rabbi Yochanan's source for this reasoning, and it is Rabbi Yochanan who learns two things from 'be'ulat ba'al' (also the previous-amud exposition in the background item); the write-up says Rabbi Yonatan.",
+   "fix": "Rabbi Yochanan."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yonatan, in the baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "ורבנן האי לבדו מאי עבדי ליה"
+   },
+   "problem": "The question of what the Rabbis do with 'alone' is the Gemara's own, asked before the baraita is introduced; it is not Rabbi Yonatan's.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "מיבעי להו לכדתני' ומתו גם שניהם"
+   },
+   "problem": "Nothing on the page speaks of doubt or of a rule of stringency; the word 'alone' is used for the death penalty only.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "שאני התם דאמר קרא ומת האיש"
+   },
+   "problem": "The page states no halachic ruling; this is an explanation of Rabbi's view turned into a ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited to the Gemara)",
+   "quote": "The Gemara states that this is about betrothal.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "תחילת ביאה קונה. באירוסין"
+   },
+   "problem": "The Gemara only asks whether the beginning or end acquires; the gloss that this is about betrothal is Rashi's.",
+   "fix": "Rashi explains that this is about betrothal."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[8].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "One is exempt over her under the law of a married woman.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "וחייבין עליה משום אשת איש"
+   },
+   "problem": "The Hebrew says one is liable, not exempt.",
+   "fix": "One is liable over her under the law of a married woman."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "betrothal, and she is forbidden to him, as it is written (Leviticus 21),",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "בני עונשין למעוטי גדול"
+   },
+   "problem": "This English belongs to another line; the line speaks of being subject to punishment, excluding an adult with a minor girl, and 'this reasoning'.",
+   "fix": "subject to punishments, to exclude an adult who has intercourse with a minor girl. \"This reasoning\" - that a husband makes"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "subject to punishments, to exclude an adult who has intercourse with a minor girl.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "קדושין ואסירה ליה דכתיב"
+   },
+   "problem": "This English belongs to another line; the line says betrothal, and she is forbidden to him, as it is written (Leviticus 21).",
+   "fix": "betrothal, and she is forbidden to him, as it is written (Leviticus 21),"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "but as for intercourse, I can still tell you that a marriage",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "אותה בעולה שלא כדרכה"
+   },
+   "problem": "This English belongs to another line; the line reads 'her a non-virgin in an atypical manner, etc., from where do we have it?'",
+   "fix": "her a non-virgin in an atypical manner, etc., from where do we have it?"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "her a non-virgin in an atypical manner, etc., from where do we have it?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "אבל ביאה לעולם אימא"
+   },
+   "problem": "This English belongs to another line; the line says that as for intercourse one can still say that a marriage.",
+   "fix": "but as for intercourse, I can still tell you that a marriage"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "And he rejects her get",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "ומקבל את גיטה"
+   },
+   "problem": "The Hebrew says he accepts (receives) her get, not rejects it.",
+   "fix": "\"And he accepts her get\" - if her husband divorced her"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 110,
+  "rashiLinesChecked": 35,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "Verse wording and verse numbers were checked from memory only, not against a source text."
+ ]
+}
