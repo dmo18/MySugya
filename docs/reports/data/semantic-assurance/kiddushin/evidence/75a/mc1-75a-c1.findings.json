@@ -1,0 +1,284 @@
+{
+ "reviewId": "mc1-75a-c1",
+ "daf": "75a",
+ "pageReading": "Lines 1-3: end of Rabban Shimon ben Gamliel (named at the foot of 74b): daughter permitted, widow permitted, and the reverse. 3-13: first tanna against Rabbi Yosei; Rabbi Yochanan says they differ on a second-generation Egyptian; both learn from a High Priest with a widow, one from sinful relations, one from unfit offspring; verse on the third generation. 13-25: Rabbi Yosei against Rabban Shimon ben Gamliel; Ulla says an Ammonite or Moabite convert; unfit offspring against all offspring unfit, even females. 25-32: Rav Chisda says all agree an almanat isah is unfit for the priesthood, shown from the lenient Rabban Shimon ben Gamliel; against this, Rabbi Yehoshua and Rabbi Yehuda ben Beteira testified she is fit, because of a double doubt; no decision. 32-35: Mishnah words \"certain with certain\"; Rav Yehuda in the name of Rav rules like Rabbi Eliezer; Shmuel objects from Hillel. 35-41: contradictions of Rav and of Shmuel from the betrothed woman who became pregnant; first solution, reverse, and why both disputes are needed. 41-52: second solution by the Gemara, do not reverse; meanings of mamzer and shetuki (priesthood, property, seized, beduki); Rabban Gamliel and why Shmuel repeated it. 52-56: Rabbi Elazar on Kuti and Kutit; Rav Yosef compares a convert after ten generations with a baraita and its \"some say\"; Abaye rejects it since both Kutim are alike; Rav Dimi says Rabbi Elazar holds like Rabbi Yishmael; cut off, line 56 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "רב חסדא הכל מודים באלמנת עיסה"
+   },
+   "problem": "The statement that all agree the almanat isah is unfit is by Rav Chisda, not Rabbi Yehuda. The page summary also names Rav Chisda.",
+   "fix": "Rav Chisda"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name, P8",
+   "quote": "Rav Chisda ben Beteira",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "ור' יהודה בן בתירא על אלמנת עיסה"
+   },
+   "problem": "The second sage who testified is Rabbi Yehuda ben Beteira. No Rav Chisda ben Beteira exists on the page.",
+   "fix": "Rabbi Yehuda ben Beteira"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: later practice added",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "מאי טעמא הוי ספק ספיקא"
+   },
+   "problem": "Neither the Gemara nor Rashi here mentions the Rambam or a later ruling; the page leaves the two views side by side.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "לאפוקי מדהני תנאי דתנן העיד"
+   },
+   "problem": "These lines state no halachic decision. They set one group of sages against another, and the topic's own resolution says the Gemara does not decide here.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "permits one of doubtful lineage to a mamzeret",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "הלכה כרבי אליעזר דאסור בממזרת"
+   },
+   "problem": "Rashi says Rabbi Eliezer forbids the doubtful child to a mamzeret. With \"permits\" the claimed contradiction in Rav disappears.",
+   "fix": "forbids one of doubtful lineage to a mamzeret"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[9].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Shmuel, as told by Rav Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "ואי בעית אימא לעולם לא תיפוך"
+   },
+   "problem": "The second solution is the anonymous Gemara explaining the words of both Rav and Shmuel. Shmuel does not say it and Rav Yehuda does not report it.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[4].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "\"Some say\" in the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     53
+    ],
+    "quote": "דתניא גר עד עשרה דורות מותר בממזרת מכאן ואילך אסור בממזרת ויש אומרים"
+   },
+   "problem": "The \"some say\" view continues the baraita introduced by \"it is taught\" (detanya), not a Mishnah.",
+   "fix": "\"Some say\" in the baraita"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.hint",
+    "sugyot[3].learning.learnerQuestion",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].learning.memoryAnchor",
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     54,
+     55
+    ],
+    "quote": "התם גר ישן וממזרת חדשה אמרי בר ישראל הוא דקא נסיב ממזרת הכא אידי ואידי כי הדדי נינהו"
+   },
+   "problem": "The page speaks of two people, a Kuti and a Kutit, and Abaye compares two couples or cases. Every \"three\" in this topic is wrong.",
+   "fix": "two (two Kutim, two people, two couples, two cases)"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed meaning",
+   "quote": "who is permitted to the congregation",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "כל מצרי סתם האסור בקהל קאמר"
+   },
+   "problem": "Rashi says the first tanna means any Egyptian who is forbidden to the congregation.",
+   "fix": "the first tanna means any Egyptian at all who is forbidden to the congregation, even the second generation."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "\"An Ammonite or Moabite convert is between them\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "ומיהו שלישי לאו מצרי קרי ליה"
+   },
+   "problem": "This is the English of Rashi line 9. Line 3 says the third generation is not called an Egyptian.",
+   "fix": "But the third generation is not called an Egyptian, for he is a proper Israelite. \"From a High Priest"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "But the third generation is not called an Egyptian",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "גר עמוני ומואבי איכא בינייהו"
+   },
+   "problem": "This is the English of Rashi line 3. Line 9 is only the heading about the Ammonite or Moabite convert.",
+   "fix": "\"An Ammonite or Moabite convert is between them\" -"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "he makes a doubt like a certainty, like the first tanna,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "באה מכחו להיפסל: הלל שונה"
+   },
+   "problem": "This is the English of Rashi line 34. Line 25 ends the comment on the double doubt and opens the one on Hillel.",
+   "fix": "comes to be disqualified on account of him. \"Hillel teaches\" -"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "comes to be disqualified on account of him. \"Hillel teaches\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "ספק כודאי משוי ליה כתנא קמא"
+   },
+   "problem": "This is the English of Rashi line 25. Line 34 says that Rav treats a doubt like a certainty, like the first tanna.",
+   "fix": "he makes a doubt like a certainty, like the first tanna,"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 624,
+  "rashiLinesChecked": 61,
+  "segmentsChecked": 22
+ },
+ "notChecked": [
+  "The Tosefta 5:2 reference in the shown English of segment l52, and other references outside the page, could not be looked up in the packet.",
+  "The Hebrew letters were not compared with a printed Vilna page."
+ ]
+}

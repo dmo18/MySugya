@@ -1,0 +1,284 @@
+{
+ "reviewId": "mc1-77b-d1",
+ "daf": "77b",
+ "pageReading": "Lines 1-11: the Gemara continues to look for the case of 'widow, widow, widow, liable once'. Three women: separate bodies and names, so rejected. One widow, three acts: unwarned is obvious; warned for each should be liable for each, as the Mishnah of the nazir says. Answer (8-11): one woman, widow of Reuven, Shimon and Levi; separate names are not enough, separate bodies are needed. Lines 11-25: four statuses in order. If issur chal al issur, the reverse should work too; if not, even this order should not. Rava: he holds only issur mosif. Widow to divorcee adds the common priest; divorcee to chalalah adds terumah; zonah: Rav Chana bar Rav Ketina, the name zenut disqualifies in Israel. Lines 25-34: a tanna before Rav Sheshet: in 'shall take' then in 'shall not take', excluding a High Priest and his widowed sister. Rav Sheshet: this is Rabbi Shimon (baraita: nevelah on Yom Kippur, exempt), not the Rabbis. Reply: even the Rabbis, who mean severe on light only. Second version: it is the Rabbis, since for Rabbi Shimon it is obvious; reply: a priestly prohibition might have been different. Lines 35-47: Rav Pappa asks Abaye whether an Israelite who had relations with his sister makes her a chalalah as well as a zonah. Abaye: only from a priestly prohibition. Rava gives the source, a baraita on the repeated divorcee (first answer rejected as obvious, then the widow is separate for a High Priest), chalalah (only from a priestly prohibition) and zonah (offspring not holy in both). Line 46: Rav Ashi begins 'therefore a priest who has relations with his sister'; line 47 is the catchword and the sentence is left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "הרי שמות מוחלקים קמ\"ל גופים מוחלקים בעינן וליכא"
+   },
+   "problem": "Nothing on this page speaks of doubts or of a rule of stringency. The lines teach only that separate bodies are needed for separate liability, and the outcome is the lenient one (liable once).",
+   "fix": "Delete the sentence. Keep only: What comes three times here is the husbands who left her a widow, not the women and not the acts."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / wrong layer",
+   "quote": "speaker: \"Mishnah\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אלא שבא על אלמנה אחת שלש ביאות היכי דמי"
+   },
+   "problem": "The proposal of three acts with one widow, and the question of its circumstances, are the Gemara's own discussion of the baraita. No Mishnah speaks here; the Mishnah about the nazir is quoted only from line 5.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The five statuses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "אלמנה וגרושה וחללה זונה"
+   },
+   "problem": "The line lists four statuses: widow, divorcee, chalalah, zonah. The step's own text and the visualizable element also have four.",
+   "fix": "The four statuses"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "Rav Sheshet, citing a Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     28
+    ],
+    "quote": "דתניא רבי שמעון אומר האוכל נבילה ביום הכפורים"
+   },
+   "problem": "The source is introduced with דתניא, which marks a baraita, not a Mishnah.",
+   "fix": "Rav Sheshet, citing a baraita"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "one who eats nevelah (an animal carcass) on Yom Kippur is obligated",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "האוכל נבילה ביום הכפורים פטור"
+   },
+   "problem": "Rabbi Shimon says he is exempt. The text says the reverse and contradicts its own next sentence and the quiz answer.",
+   "fix": "Rabbi Shimon says that one who eats nevelah (an animal carcass) on Yom Kippur is exempt."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].argumentFlow[0].speaker",
+    "sugyot[3].argumentFlow[1].speaker",
+    "sugyot[3].argumentFlow[2].speaker",
+    "sugyot[3].misconceptions[0].correction",
+    "sugyot[3].misconceptions[1].misconception",
+    "sugyot[3].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged)",
+   "quote": "Abaye asks Rav Pappa ... Rav Pappa answers ... Abaye, to Rav Pappa ... Rav Pappa limits chalalah ... by Rav Pappa's answer ... Abaye raises that argument ... Abaye is unsure whether ... What does Rav Pappa answer to Abaye's question?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     35
+    ],
+    "quote": "אמר ליה רב פפא לאביי"
+   },
+   "problem": "Rav Pappa asks and Abaye answers. The whole topic has the two exchanged, against the Hebrew, the shown English and the page summary.",
+   "fix": "Exchange the names throughout the topic: Rav Pappa asks Abaye; speaker of steps 1 and 2 is \"Rav Pappa, to Abaye\"; speaker of step 3 is \"Abaye\"; Abaye answers, limits chalalah to a priestly prohibition, and so on in every listed field."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "אין חללה אלא מאיסור כהונה"
+   },
+   "problem": "The page never says that the halacha follows this. It gives Abaye's answer and a derivation in a baraita, and the topic's own resolution says its last statement is cut off on this amud, so the field must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another Rashi line",
+   "quote": "that if she was a widow and a divorcee and a chalalah, a zonah, he is liable for each and every one",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42,
+     42
+    ],
+    "quote": "איסור קל כו'. כגון אלמנה לכהן"
+   },
+   "problem": "This English belongs to Rashi entry 62. Entry 42 says: a light prohibition etc., for example a widow to a High [Priest].",
+   "fix": "a light prohibition\" etc. - for example, [the prohibition of] a widow to a High"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another Rashi line",
+   "quote": "for example, [the prohibition of] a widow to a High",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62,
+     62
+    ],
+    "quote": "שאם היתה אלמנה וגרושה וחללה זונה חייב על כל אחת ואחת"
+   },
+   "problem": "This English belongs to Rashi entry 42. Entry 62 says that if she was all four he is liable for each one, and starts to explain why the tanna separated only the widow.",
+   "fix": "etc. - that if she was a widow and a divorcee and a chalalah, a zonah, he is liable for each and every one. And the tanna chose to separate only the widow, and did not need to separate chalalah from zonah, because"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[59].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed meaning",
+   "quote": "she was permitted to him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58,
+     59
+    ],
+    "quote": "מהדיוטותו נאסרה עליו"
+   },
+   "problem": "Rashi says that from the time he was a common priest the divorcee was forbidden to him. The English says permitted.",
+   "fix": "she was forbidden to him"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[65].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, wrong added gloss",
+   "quote": "the name of zenut [permitted relations] disqualifies",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     65,
+     65
+    ],
+    "quote": "שם זנות פוסל בישראל"
+   },
+   "problem": "Zenut is forbidden relations, as entry 22 and the write-up gloss it. The bracket says the opposite.",
+   "fix": "the name of zenut [forbidden relations] disqualifies"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "Becoming a chalalah forbids her to eat terumah, so that too is added for the High Priest.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "מיגו דאיתוסף איסורא למיכל בתרומה איתוסף איסורא לגבי כהן גדול"
+   },
+   "problem": "\"That too\" can be read as the terumah prohibition being added for the High Priest. What is added for him is the prohibition of a chalalah; step 5 words it correctly.",
+   "fix": "Becoming a chalalah forbids her to eat terumah, and because of that the prohibition of a chalalah is added for the High Priest too.",
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-077b-l25].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 verse reference of the gloss",
+   "quote": "but a virgin of his own people shall he take to wife",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-077b-l25",
+    "quote": "כׇּל שֶׁהוּא בְּ״יִקָּח״"
+   },
+   "problem": "The added gloss takes \"shall he take\" from the end of Leviticus 21:14. Rashi entries 26 to 28 take it from the verse before (21:13, \"and he shall take a wife in her virginity\"), next to which \"a widow ... he shall not take\" stands. Verse 14 also has the word, so the sense is unchanged.",
+   "fix": "Cite Leviticus 21:13 for \"shall he take\" and 21:14 for \"shall he not take\".",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 232,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page",
+  "The citation Nazir 42a in the shown English (not on this page)"
+ ]
+}

@@ -1,0 +1,247 @@
+{
+ "reviewId": "mc1-81b-c2",
+ "daf": "81b",
+ "pageReading": "Lines 1-8: end of the Peleimu story: Satan is told to sit properly, gets a cup, spits phlegm into it, is scolded, sinks and dies; a cry that Peleimu killed a man; Peleimu hides in an outhouse; Satan reveals himself and teaches him 'May the Merciful One rebuke Satan'. 8-17: Rabbi Chiya bar Ashi's prayer, his wife as Charuta, the pomegranate, the oven, his fasting. 17-26: baraita on 'her husband has cancelled them', Rabbi Akiva on pork and lamb and on fat, Isi ben Yehuda. 26-39: Rav Asi on sister, Shmuel forbids, Mishnah objection, baraita with witnesses, dispute of tannaim, Rabbi Meir and Tarfon, the student, animals, Rava's list. 39-45: age of growing up, two versions, the signs, Rav Chisda on shame. 45-51: Rav Acha bar Abba and Rav Chisda exchange objections; cut off in Shmuel's statement, catchword at 51.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three of them talk about the wording itself",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "גלי ליה נפשיה אמר ליה מאי טעמא"
+   },
+   "problem": "Only two speak about the wording, Satan and Peleimu. There is no third participant.",
+   "fix": "then the two of them talk about the wording itself."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "A Mishnah supports this.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "באותה מיתה דתניא אישה הפרם"
+   },
+   "problem": "The source is a baraita (דתניא), not a Mishnah.",
+   "fix": "A baraita supports this."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction of the argument",
+   "quote": "Shmuel agrees: he may not be alone",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "דשמואל אמר אסור להתייחד"
+   },
+   "problem": "Shmuel disagrees with Rav Asi's permission; he does not agree.",
+   "fix": "Shmuel disagrees: he may not be alone"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "אלא תנאי היא"
+   },
+   "problem": "Nothing on the page mentions the Rambam or any later ruling, and 'this view' is not even identified.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Asi Azza",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "אמר רב אדא בר רב עזא אמר רב אסי"
+   },
+   "problem": "The names are exchanged: the speaker is Rav Adda bar Rav Azza in the name of Rav Asi.",
+   "fix": "Rav Adda bar Rav Azza in the name of Rav Asi"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line not stated by the lines",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "איכא דאמרי תינוקת בת שתים עשרה"
+   },
+   "problem": "The page states no halachic conclusion; two versions of the ages are left standing.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50
+    ],
+    "quote": "אמר ליה אנא כאידך דשמואל"
+   },
+   "problem": "The words 'I hold like another statement of Shmuel' are Rav Acha bar Abba's reply, not the Gemara's.",
+   "fix": "Rav Acha bar Abba"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed meaning",
+   "quote": "even though it is in a forbidden way",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "ואף על פי שבהיתר"
+   },
+   "problem": "בהיתר means in a permitted way; the English says the opposite.",
+   "fix": "at once, and even though it is in a permitted way, since she"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "[a term for a stage in a girl's growth], as we learned in tractate Niddah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "רועה והבהמות בשדה אחד"
+   },
+   "problem": "The English belongs to another Rashi line (61); this line says a shepherd and the animals in one field.",
+   "fix": "a shepherd and the animals in one field. \"Two"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "a shepherd and the animals in one field.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61
+    ],
+    "quote": "בוחל כדתנן במסכת נדה"
+   },
+   "problem": "The English belongs to another Rashi line (35); this line is about bochal and cites Niddah 47a.",
+   "fix": "\"bochal\", as we learned in tractate Niddah (47a):"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "for she will not be easily seduced.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "בשוק: ואינה מוסרת עצמה לביאה"
+   },
+   "problem": "The English belongs to line 48; this line says 'in the marketplace. And does not give herself to intercourse'.",
+   "fix": "in the marketplace. \"And does not give herself to intercourse\" -"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "\"And does not give herself to intercourse\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48
+    ],
+    "quote": "שלא תהא נוחה להתפתות"
+   },
+   "problem": "The English belongs to line 45; this line says 'that she will not be easily seduced. A girl'.",
+   "fix": "for she will not be easily seduced. \"A girl"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 200,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Sanhedrin, Niddah and Yevamot references cited by Rashi were not looked up",
+  "Vilna layout and line-break accuracy beyond the packet text"
+ ]
+}

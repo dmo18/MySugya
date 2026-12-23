@@ -1,0 +1,232 @@
+{
+ "reviewId": "mc1-80a-d1",
+ "daf": "80a",
+ "pageReading": "Lines 1-2: a teaching (that children clinging to a woman are treated as hers, per Rashi) was said only for kodshei hagevul, not lineage; the speaker is named on 79b (Reish Lakish). Rabbi Yochanan: even for lineage. Lines 2-5: he follows his own view, reported by Rabbi Chiyya bar Abba: lashes, stoning and burning on presumptions, but terumah is not burned on them. Lines 6-8: lashes, as Rav Yehuda: a woman presumed niddah among her neighbors, her husband is flogged. Lines 8-11: stoning and burning, as Rabba bar Rav Huna: man, woman, boy and girl who grew up in one house. Lines 11-16: Rabbi Shimon ben Pazi, from Rabbi Yehoshua ben Levi, from Bar Kappara: the woman in Jerusalem and the child she raised, stoned because he clung to her, not because he was certainly her son. Lines 16-19: terumah: Rabbi Shimon ben Lakish burns, Rabbi Yochanan does not. Lines 19-22: Mishnah: child beside dough, dough in hand; Rabbi Meir pure, Sages impure. Lines 22-26: Rabbi Meir joins the minority to the presumption of purity; for the Sages the minority is as nothing and majority beats presumption. Lines 26-29: Reish Lakish in the name of Rabbi Oshaya: on this presumption terumah is burned; Rabbi Yochanan: it is not. Lines 29-33: the presumption for Rabbi Yochanan: dough, creeping creatures and frogs, following the majority. Lines 33-36: baraita like Rabbi Yochanan: two things without understanding to be asked, treated as if they had it: a child and one other. Lines 36-39: the child is the case above; the other is dough with chickens and impure liquids, cut off at the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "Rabbi Yochanan agrees and relies on this even for lineage",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "ורבי יוחנן אמר אפילו ביוחסין"
+   },
+   "problem": "The opening view says not for lineage; Rabbi Yochanan says even for lineage. He disagrees, he does not agree. The topic's own coreTension and step 2 (a dispute) say so too.",
+   "fix": "Rabbi Yochanan disagrees and relies on this even for lineage"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "מלקין על החזקות סוקלין ושורפין על"
+   },
+   "problem": "Nothing on the page, in Gemara or Rashi, mentions the Rambam or a later ruling, and the topic's resolution says the page does not decide about lineage.",
+   "fix": "Delete the sentence about the Rambam."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Reish Lakish (continued from 79b)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "ורבי יוחנן אמר"
+   },
+   "problem": "The step gives the view 'even for lineage', which the Hebrew assigns to Rabbi Yochanan, the opponent of the opening speaker.",
+   "fix": "Rabbi Yochanan"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rabbi Oshaya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "אר\"ל משום רבי אושעיא"
+   },
+   "problem": "The two names are exchanged through the topic. Reish Lakish speaks in the name of Rabbi Oshaya, not the reverse; Rabbi Shimon ben Lakish is Reish Lakish, not Rabbi Oshaya; and the one disputing with Rabbi Yochanan is Reish Lakish. The source note on step 8 and topic 3's related-topic note also name Reish Lakish.",
+   "fix": "'Rabbi Shimon ben Lakish (Reish Lakish)'; 'Reish Lakish, in the name of Rabbi Oshaya'; 'Reish Lakish and Rabbi Yochanan' in coreTension and resolution."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Sages, in the baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     21
+    ],
+    "quote": "דתנן תינוק"
+   },
+   "problem": "The text is introduced with דתנן, a Mishnah, and the Sages' words continue the same Mishnah as Rabbi Meir's. Step 3 and the summary call it a Mishnah.",
+   "fix": "The Sages, in the Mishnah"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: For Rabbi Yochanan, the presumption about children is not one on which terumah is burned",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "ר' יוחנן אמר אין זו חזקה ששורפין"
+   },
+   "problem": "The page states no ruling. This is one side of a dispute that the topic's resolution says stays divided.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, opposite of the Hebrew",
+   "quote": "something that is pure because of a presumption",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "דבר שהוא טמא מתוך חזקה"
+   },
+   "problem": "Rashi says impure (טמא), not pure.",
+   "fix": "something that is impure because of a presumption and not"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "is as if it did not exist\" - for it is cancelled against",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "נסקל הבן עליה משום בא על אמו"
+   },
+   "problem": "This is the English of Rashi line 44. Line 31 says the son is stoned because of her, for relations with his mother.",
+   "fix": "the son is stoned because of her, as one who had relations with his mother,"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "the son is stoned because of her, as one who had relations with his mother,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "כמאן דליתיה דמי"
+   },
+   "problem": "This is the English of Rashi line 31. Line 44 says the minority is as if it did not exist, for it is cancelled against the majority.",
+   "fix": "is as if it did not exist\" - for it is cancelled against"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, opposite of the Hebrew",
+   "quote": "more commonly than frogs, it is pure, even",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55
+    ],
+    "quote": "יותר מצפרדעים טמא אף"
+   },
+   "problem": "Rashi says impure (טמא), even to be burned. 'Pure, even to be burned' reverses the ruling.",
+   "fix": "more commonly than frogs, it is impure, even"
+  },
+  {
+   "id": "F11",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-080a-l22].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 bold words the Hebrew does not have",
+   "quote": "<b>and the presumptive status of purity</b>",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-080a-l22",
+    "quote": "רוּבָּא וַחֲזָקָה"
+   },
+   "problem": "Bold marks translated words, but the Hebrew here says only 'and presumption'; 'of purity' is an explanatory addition, correct in sense.",
+   "fix": "<b>and the presumptive status</b> of purity"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 208,
+  "rashiLinesChecked": 60,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "The case of the creeping creatures and frogs is introduced with כדתנן (line 30) while the shown English calls it a baraita; whether it is a Mishnah cannot be settled from the page. The write-up's neutral 'a teaching' is fine.",
+  "The Hebrew letters were not checked against a printed page."
+ ]
+}

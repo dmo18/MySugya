@@ -1,0 +1,299 @@
+{
+ "reviewId": "mc1-81b-d1",
+ "daf": "81b",
+ "pageReading": "Lines 1-8: end of the Peleimu story. Satan, seated at the table, is told to sit properly, asks for a cup, spits phlegm, is scolded, feigns death; a cry says Peleimu killed a man; Peleimu hides in an outhouse; Satan sees his suffering, reveals himself, and tells him to say 'May the Merciful One rebuke Satan'. Lines 8-17: Rabbi Chiya bar Ashi, his wife disguised as Charuta, the pomegranate, the oven, her signs, his answer that he meant to sin, and his fasting. Lines 17-19: baraita on the cancelled nazir vow. Lines 19-25: Rabbi Akiva cries over two verses (pork and lamb; permitted and forbidden fat). Lines 25-26: Isi ben Yehuda. Lines 26-28: Rav Yehuda in the name of Rav Asi permits being alone with a sister and living with mother and daughter; Shmuel forbids all arayot and even an animal. Lines 28-31: the Mishnah against Shmuel, his counter-baraita requiring witnesses, and the conclusion that it is a dispute of tannaim. Lines 31-34: baraita of Rabbi Meir and Rabbi Tarfon and the mocking student. Lines 34-37: Abaye, Rav Sheshet, Rav Kahana and animals. Lines 37-39: Rava's pairs of women. Lines 39-43: the age of 'grown', two versions, both with the signs of the verse. Lines 43-45: Rav Chisda's limit about shame. Lines 45-51: Rav Acha bar Abba visits Rav Chisda, seats his granddaughter on his lap; Rav Chisda objects, Rav Acha cites Rav, Rav Chisda cites Shmuel, Rav Acha cites another statement of Shmuel, cut off at the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion: The words Satan gives Peleimu ask the Merciful One to do the rebuking.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "לימא מר רחמנא נגער ביה בשטן"
+   },
+   "problem": "The topic is a story. No line states a halacha or says that the halacha follows anything.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "A Mishnah supports this.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     17
+    ],
+    "quote": "באותה מיתה דתניא אישה הפרם"
+   },
+   "problem": "The source is introduced by the word for a baraita (detanya), not a Mishnah. The topic's other fields and the page summary call it a baraita, so the screen also contradicts itself.",
+   "fix": "A baraita supports this."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction, reversed ruling",
+   "quote": "it is permitted to be alone with anyone the Torah forbids, and even with an animal",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     28
+    ],
+    "quote": "אסור להתייחד עם כל עריות שבתורה"
+   },
+   "problem": "Shmuel says it is forbidden. The step reverses his ruling and contradicts its own label.",
+   "fix": "it is forbidden to be alone with anyone the Torah forbids, and even with an animal"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "אלא תנאי היא דתניא אמר רבי מאיר הזהרו בי"
+   },
+   "problem": "The step's words are a baraita quoted by the Gemara, giving the words of Rabbi Meir and Rabbi Tarfon. Shmuel does not speak here.",
+   "fix": "Gemara, citing a baraita (Rabbi Meir and Rabbi Tarfon)"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "אלא תנאי היא דתניא"
+   },
+   "problem": "Nothing on the page speaks of later practice. The Gemara only says that tannaim disagree, and the added sentence also clashes with the statement that no side is chosen.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "there are three versions of the answer ... The three versions seem to differ only in numbers ... What are the three ages given for a boy?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     43
+    ],
+    "quote": "איכא דאמרי תינוקת בת שתים עשרה שנה ויום אחד תינוק בן שלש עשרה ויום אחד וזה וזה"
+   },
+   "problem": "There are two versions, and two ages for a boy (twelve and thirteen). The Gemara says 'this and that', and the topic's own steps and quiz answer give two.",
+   "fix": "two versions; The two versions; What are the two ages given for a boy?"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.title",
+    "sugyot[4].display.whats",
+    "sugyot[4].learning.coreTension",
+    "sugyot[4].learning.coreMove",
+    "sugyot[4].learning.resolution",
+    "sugyot[4].learning.takeaway.text",
+    "sugyot[4].learning.learningBlocker",
+    "sugyot[4].learning.memoryAnchor",
+    "sugyot[4].argumentFlow[0].text",
+    "sugyot[4].argumentFlow[2].speaker",
+    "sugyot[4].argumentFlow[3].label",
+    "sugyot[4].argumentFlow[3].text",
+    "sugyot[4].argumentFlow[4].label",
+    "sugyot[4].argumentFlow[4].speaker",
+    "sugyot[4].argumentFlow[4].text",
+    "sugyot[4].misconceptions[0].misconception",
+    "sugyot[4].misconceptions[0].correction",
+    "sugyot[4].visualizableElements[0].item",
+    "sugyot[4].quizSeeds[0].question",
+    "sugyot[4].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, names exchanged",
+   "quote": "Shmuel comes to the house of Rav Chisda, his son-in-law ... The Master too has gone against Rav Acha bar Abba, for Rav Acha bar Abba said: one may not make use of a woman ... I hold like another statement of Rav Acha bar Abba",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     50
+    ],
+    "quote": "רב אחא בר אבא איקלע לבי רב חסדא חתניה"
+   },
+   "problem": "Rav Acha bar Abba and Shmuel are exchanged through the topic. The visitor, grandfather and speaker is Rav Acha bar Abba. The one whose two statements are cited is Shmuel (adrav, then adishmuel de'amar Shmuel, lines 49 to 50). The page summary, the shown English and the unswapped 'Rav Acha' in the same fields have it right.",
+   "fix": "Exchange the two names back in every listed field: Rav Acha bar Abba visits, seats the girl on his lap and answers; Rav Chisda cites Shmuel against him; he follows another statement of Shmuel."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "that it is a mole. And a boy of twelve years and one",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6,
+     6
+    ],
+    "quote": "מיצר הרע קשטה נפשה בתכשיטיה"
+   },
+   "problem": "This line ends the comment on why he fears the evil inclination and explains 'she adorned herself'. The English belongs to Rashi 55.",
+   "fix": "the evil inclination? \"She adorned herself\" - with her ornaments,"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "the evil inclination? \"She adorned herself\" - with her ornaments",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55,
+     55
+    ],
+    "quote": "לכן שומא ותינוק בן י\"ב שנה ויום"
+   },
+   "problem": "This line says that before then the hair is a mole, and begins the boy of twelve years and one day. The English belongs to Rashi 6.",
+   "fix": "that it is a mole. And a boy of twelve years and one"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "even though it is in a forbidden way",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "ואף על פי שבהיתר כיון שהיא לאיסור נתכוונה"
+   },
+   "problem": "Rashi says she drinks in a permitted way (behetter), since the vow was already cancelled. The English says the opposite and destroys the contrast with the next line.",
+   "fix": "at once, and even though it is in a permitted way, since she"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "hairs, for when there are \"breasts formed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23,
+     23
+    ],
+    "quote": "אבל אינו דר תמיד ביחוד אצלה"
+   },
+   "problem": "This line says that he does not live permanently alone with his sister. The English belongs to Rashi 50.",
+   "fix": "but he does not live permanently alone with her"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "but he does not live permanently alone with her",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50,
+     50
+    ],
+    "quote": "שערות דכי איכא שדים נכונו"
+   },
+   "problem": "This line is about the hairs and the verse 'breasts formed'. The English belongs to Rashi 23.",
+   "fix": "hairs, for when there are \"breasts formed"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.learningBlocker"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "by the second it is only from a mole until she is twelve years and one day old",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     64,
+     64
+    ],
+    "quote": "וללישנא בתרא הוי שומא עד בת שתים עשרה"
+   },
+   "problem": "The wording is hard to follow: Rashi says that by the last version such hair counts as a mole's hair, not a sign, until that age.",
+   "fix": "by the second it counts only as the hair of a mole, not as a sign, until she is twelve years and one day old",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 669,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page",
+  "Rashi's cross references (Sanhedrin 64a, Yevamot 117a, Niddah 46a and 47a) against those tractates",
+  "The name Rav Adda bar Rav Azza against other readings; the segment itself brackets a variant"
+ ]
+}

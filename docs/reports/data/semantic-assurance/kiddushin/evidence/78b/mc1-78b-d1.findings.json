@@ -1,0 +1,279 @@
+{
+ "reviewId": "mc1-78b-d1",
+ "daf": "78b",
+ "pageReading": "My reading. Lines 1-2: Rav Nachman (named at the foot of 78a) asks Rava whether the verse starts with the High Priest and ends with an ordinary priest; yes. 2-7: is a verse written so? Yes: the lamp in the Temple, Samuel in his own place, since only kings of the house of David sit in the courtyard. 7-11: the Gemara asks if only a priest's widow is allowed; no, it means the other priests may take her, and a baraita says so. 11-15: Rabbi Yehuda reads it as the widow of one who can marry his daughters into the priesthood, following his view on a convert's daughter. 15-21: Rabbi Yosei; Rav Hamnuna in Ulla's name and Rabba bar bar Chana rule like him; since the destruction priests act like Rabbi Eliezer ben Yaakov. 21-23: Rav Nachman from Huna: one who asks is taught like Rabbi Eliezer ben Yaakov, one who married keeps her, like Rabbi Yosei. 24-27 Mishnah: a father, or even both parents about a fetus, are not believed about a mamzer; Rabbi Yehuda says they are. 27-32: two added points, the mother who is certain and the fetus with no presumption. 32-38: baraita, \"he shall recognize\", Rabbi Yehuda believes the father on firstborn and on son of a divorced woman or chalutzah; the Sages do not. 38-46: Rav Nachman bar Yitzchak asks Rava why the Sages need the verse; to identify a firstborn, for property that comes later, and for Rabbi Meir property that comes when he is dying. 46-50 Mishnah: father and agent both betroth; the first is valid; the unknown case is cut off, and line 50 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "while the end forbids a widow",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "והאלמנה אשר תהיה אלמנה מכהן יקחו"
+   },
+   "problem": "The end of the verse says the priests may take the widow, so it permits a widow to an ordinary priest. The text says the opposite.",
+   "fix": "while the end permits a widow, which is so only for an ordinary priest"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Nachman (continued from 78a)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "הכי קאמר מכהן יקחו משאר כהנים"
+   },
+   "problem": "The answer to the difficulty about the widow of a priest is the anonymous Gemara's. The exchange of Rav Nachman and Rava ended with the verse about Samuel, and no speaker formula names Rav Nachman here.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 reversed meaning",
+   "quote": "And a widow who would be forbidden to a priest",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "ואלמנה שתהא מותרת לכהן"
+   },
+   "problem": "Rashi says a widow who is permitted (muteret) to a priest. The English says forbidden.",
+   "fix": "into the priesthood. And a widow who would be permitted to a priest"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "she became pregnant from him or from another",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "הדיוט קאי והכי קאמר והאלמנה אשר"
+   },
+   "problem": "This English belongs to Rashi line 45. Line 21 says that the verse is speaking of an ordinary priest and gives its meaning.",
+   "fix": "priest it is speaking, and this is what it says: \"And the widow who"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "priest it is speaking, and this is what it says",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "ממנו נתעברה או מאחר"
+   },
+   "problem": "This English belongs to Rashi line 21. Line 45 says the father does not know whether she became pregnant from him or from another.",
+   "fix": "she became pregnant from him or from another: \"She is not believed\" -"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "he disagrees; in the Gemara he derives the reason",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "כבר אי אתה נושא אלמנתו"
+   },
+   "problem": "This English belongs to Rashi line 43. Line 32 ends the comment on the convert's widow and opens the word silsul.",
+   "fix": "already, \"you may not marry his widow\": \"Silsul\" -"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "already, \"you may not marry his widow\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43
+    ],
+    "quote": "פליג בגמרא יליף טעמא"
+   },
+   "problem": "This English belongs to Rashi line 32. Line 43 says Rabbi Yehuda disagrees in the first case too and that the Gemara derives his reason.",
+   "fix": "he disagrees; in the Gemara he derives the reason: Gemara. \"Not"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].display.hint",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].argumentFlow[2].label",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].argumentFlow[6].text",
+    "sugyot[2].argumentFlow[7].speaker",
+    "sugyot[2].argumentFlow[9].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Nachman bar Yitzchak",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "מכאן אמר רבי יהודה נאמן אדם"
+   },
+   "problem": "The one who says the parents are believed, and who learns it from \"he shall recognize\", is Rabbi Yehuda (lines 26, 33, 34, 39). Throughout the topic his view is given to Rav Nachman bar Yitzchak, an amora who only asks about it.",
+   "fix": "Rabbi Yehuda, in every one of these places"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[9].speaker",
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "אמר ליה רב נחמן בר יצחק לרבא"
+   },
+   "problem": "The question to Rava, why the Sages need the verse, is asked by Rav Nachman bar Yitzchak. The topic says Rabbi Yehuda asks it, which also contradicts the page summary.",
+   "fix": "Rav Nachman bar Yitzchak"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "מגו דאי בעי מיתבא ליה מתנה"
+   },
+   "problem": "Nothing on the page speaks of a rule about doubts. The lines only argue that no verse is needed where the father could have given a gift.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "What three new points",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     31
+    ],
+    "quote": "אלא אפילו עובר נמי"
+   },
+   "problem": "The Gemara finds two new points: even the mother, and even an unborn child. The quiz's own answer also lists two.",
+   "fix": "What two new points does the Gemara find in \"even both of them\"?"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1/S2 wrong layer credited",
+   "quote": "baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46
+    ],
+    "quote": "מתני' מי שנתן רשות"
+   },
+   "problem": "The line is headed as a Mishnah, and the other steps of the topic say Mishnah. It is not a baraita.",
+   "fix": "Mishnah"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "קדמו קידושיו קידושין"
+   },
+   "problem": "The page has no statement that the halacha follows this. The Mishnah only states its rule, and the topic is cut off on this amud, so under P3 the field should be empty.",
+   "fix": "Leave the field empty."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 648,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page: no scan in the packet",
+  "Verses quoted (Ezekiel 44:22, I Samuel 3:3, Deuteronomy 21:17) were checked from memory, not against a text"
+ ]
+}

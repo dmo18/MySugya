@@ -1,0 +1,272 @@
+{
+ "reviewId": "mc1-79b-c2",
+ "daf": "79b",
+ "pageReading": "Lines 1-6: baraita on who takes from whom after a man gave away all his property; Rabbi Yaakov (to line 3): he takes without proof, they need proof; Rabbi Natan: if healthy now he proves he was gravely ill, if gravely ill they prove he was healthy. Lines 6-15: Gemara suggests Rav like Rabbi Natan, Shmuel like Rabbi Yaakov; Rav (7-10) fits even Rabbi Yaakov (money vs body); Shmuel (10-15) fits even Rabbi Natan (presumed healthy). Lines 15-20: two baraitas on betrothal by father on the road and by herself in the city; both can be Shmuel, depending on whether she contradicts him. Lines 20-27: then do the amoraim not differ? Rav Yosef of Dabil acted like Rav and Shmuel was upset; 'perhaps where she contradicts him'. Lines 27-30: Ameimar (via Mar Zutra) rules like Shmuel, Rav Ashi like Rav, halacha like Rav. Lines 30-39: Mishnah, four cases of a man returning from overseas. Lines 40-41: Rabba bar Rav Huna: all with children clinging to her. Lines 41-47: baraita on adults and minors, one wife vs two. Line 47: Reish Lakish begins; line 48 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].argumentFlow[1].speaker",
+    "sugyot[0].argumentFlow[2].speaker",
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].argumentFlow[4].text",
+    "sugyot[0].argumentFlow[5].text",
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].misconceptions[1].misconception",
+    "sugyot[0].misconceptions[1].correction",
+    "sugyot[0].quizSeeds[0].question",
+    "sugyot[0].quizSeeds[1].question",
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker: Rabbi Yaakov and Rabbi Natan exchanged through the topic",
+   "quote": "Rabbi Yaakov goes by the man's condition now, while Rabbi Natan lets the giver take the property without proof",
+   "problem": "The ruling that he takes it from them without proof is Rabbi Yaakov's; going by his condition now is Rabbi Natan's. The topic exchanges them everywhere (also the Rav/Shmuel pairing on lines 6-12: Rav is matched to Rabbi Natan and answers he fits even Rabbi Yaakov; Shmuel the reverse). It also contradicts the page summary.",
+   "fix": "Exchange Rabbi Yaakov and Rabbi Natan in all these fields.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "ר' יעקב רבי נתן אומר"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion: The gift case and the girl's case differ",
+   "problem": "The topic states no ruling; it only shows how each amora can fit either tanna. The bottom line is derived by the write-up and presented as halacha.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "ושמואל אמר אנא דאמרי אפילו לרבי נתן"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 misleading: turns Rashi's rhetorical question into a stated fact that suggests a presumption exists",
+   "quote": "Rashi explains that many are still na'arot on the day the six months are completed",
+   "problem": "Rashi asks rhetorically whether holding her doubtful takes her out of such a presumption; the answer is no. Stated as a fact, a learner concludes that there is a presumption that she is still a na'arah, the opposite of Shmuel's point.",
+   "fix": "Rashi explains: when we are in doubt whether she is still a na'arah, we are not taking her out of any presumption.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24,
+     27
+    ],
+    "quote": "מי מפקינן לה מחזקת הרבה נערות ביום משלם"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: later codifier added",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "Nothing on the page or in Rashi mentions the Rambam.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     30
+    ],
+    "quote": "והילכתא כוותיה דרב"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: later codifier added",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "Nothing on the page or in Rashi mentions the Rambam.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "צריך להביא ראיה על האשה ועל הבנים"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer: Rashi's explanation credited to the Gemara",
+   "quote": "The Gemara states that she contradicts her father and says, \"I already became a grown woman yesterday.\"",
+   "problem": "The Gemara says only 'where she contradicts him'; the words 'I already became a grown woman yesterday' are Rashi's.",
+   "fix": "Rashi explains that she contradicts her father and says, \"I already became a grown woman yesterday.\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "לומר כבר בגרתי מאתמול"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Reish Lakish",
+   "problem": "This step is the last case of the Mishnah, not a statement of Reish Lakish, who only begins to speak on line 47.",
+   "fix": "Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "מתה ואלו בניה צריך להביא ראיה"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en",
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation: English of two Rashi lines exchanged",
+   "quote": "and do not need to have their lineage established by witnesses.",
+   "problem": "Rashi 14 and Rashi 47 carry each other's English.",
+   "fix": "rashi[14]: \"And Shmuel, who said like Rabbi Yaakov\" - that he does not. rashi[47]: and do not need to have their lineage established by witnesses. \"He brings",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14,
+     14
+    ],
+    "quote": "ושמואל דאמר כרבי יעקב"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en",
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation: English of two Rashi lines exchanged",
+   "quote": "with him and said: For all the students there was measured out",
+   "problem": "Rashi 20 and Rashi 31 carry each other's English.",
+   "fix": "rashi[20]: it be said: Leave the body in its presumed state\" - . rashi[31]: with him and said: For all the students there was measured out",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20,
+     20
+    ],
+    "quote": "איכא למימר העמד הגוף על חזקתו"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[59].en",
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation: English of two Rashi lines exchanged",
+   "quote": "And it goes on to conclude: About which children did they say this?",
+   "problem": "Rashi 59 and Rashi 62 carry each other's English.",
+   "fix": "rashi[59]: the children. \"About those who cling to her\" - they are attached. rashi[62]: And it goes on to conclude: About which children did they say this? About minors and not about adults. For if he brought",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59,
+     59
+    ],
+    "quote": "בכרוכין אחריה נדבקין"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S3",
+   "rule": "S3 loose wording",
+   "quote": "the three cases",
+   "problem": "The Gemara compares two cases, the gift and the girl (\"there\" and \"here\"), not three.",
+   "fix": "the two cases"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title"
+   ],
+   "severity": "S3",
+   "rule": "S3 loose wording",
+   "quote": "a gift from a sickbed",
+   "problem": "Whether the gift was made from a sickbed is exactly what is disputed.",
+   "fix": "a gift that may have been made from a sickbed"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].text"
+   ],
+   "severity": "S3",
+   "rule": "S3 unclear argument",
+   "quote": "The Gemara says: perhaps when he acted, it was where she contradicts her father.",
+   "problem": "The step gives 'perhaps he acted where she contradicts him' and then Rashi's conclusion that he acted where she does not, without saying that the first is set aside, so the two read as conflicting.",
+   "fix": "Say how Rashi's conclusion answers the 'perhaps'.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 110,
+  "rashiLinesChecked": 67,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "The claim in sugyot[0].prerequisiteKnowledge about what Rashi on 79a explains: Rashi of the previous amud is not in the packet.",
+  "Verse or external citations (Bava Batra 146b) beyond what the page prints."
+ ]
+}

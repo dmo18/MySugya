@@ -1,0 +1,302 @@
+{
+ "reviewId": "mc1-81a-d1",
+ "daf": "81a",
+ "pageReading": "Line 1 opens with the end of an answer from 80b, \"to warn him\". Lines 1-4: Rav Yehuda in the name of Rav: two men with a woman was taught only in town; on the road three are needed, in case one must urinate and the other is left alone with her. Lines 4-7: suggested support from the two Torah scholars sent with the man (two and he are three), turned aside: they are witnesses about him. Lines 7-12: Rav and Rav Yehuda on the road behind a woman; Rav says hurry; Rav Yehuda objects that fit men are fine; Rav: not such as me and you but such as Rabbi Chanina bar Pappi and his colleagues. Lines 12-16: Rav: lashes for yichud but no prohibition; Rav Ashi: only with an unmarried woman, so as not to bring talk on a married woman's children. Lines 16-18: Mar Zutra gives lashes and announces; Rav Nachman of Parhatya urges Rav Ashi to do so; Rav Ashi: some hear one and not the other. Lines 19-22: Rav: lashes for a bad report, from the verse about the sons of Eli; Mar Zutra's halter. Lines 22-24: Rabba, husband in town; Rav Yosef, door open to the public domain. Lines 25-29: Rav Beivai and the ladder, objection from Rabba, answer that she was his friend. Lines 29-33: Rav Kahana on men outside and women inside, a baraita the opposite, Abaye acts strictly; Abaye sets out jugs, Rava reeds; Avin on the festival. Lines 33-40: captive women at Rav Amram's house, a ladder ten could not lift, the cry of fire, shame in this world, the pillar of fire. Lines 40-43 Rabbi Meir and the river; 43-46 Rabbi Akiva and the palm tree; 46-51 Peleimu and Satan as a poor man on Yom Kippur eve, cut off at \"he said to him\". Line 52 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction (reversed term)",
+   "quote": "on the road it is not forbidden until there are three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "אבל בדרך עד שיהיו שלשה"
+   },
+   "problem": "The Hebrew says that on the road being alone with her is not permitted until there are three men. The step says \"not forbidden\", which reverses the ruling.",
+   "fix": "but on the road it is not permitted until there are three"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added general rule, nothing beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "מי יימר דבכשרים כגון אנא ואת"
+   },
+   "problem": "Nothing on these lines, in the Gemara or Rashi, derives a general rule about doubts. Rav only says which men count as fit.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "רב נחמן מפרהטיא לרב אשי"
+   },
+   "problem": "The words \"let the Master also give lashes and announce\" are said to Rav Ashi by Rav Nachman of Parhatya. The label makes Rav Ashi speak to himself and contradicts the topic text.",
+   "fix": "Rav Nachman of Parhatya"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].argumentFlow[5].speaker",
+    "sugyot[2].argumentFlow[7].text",
+    "sugyot[2].misconceptions[1].misconception",
+    "sugyot[2].misconceptions[1].correction",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged)",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "אמר רב כהנא אנשים מבחוץ"
+   },
+   "problem": "The ruling about men outside and women inside is Rav Kahana's, not Abaye's. The whole topic credits it to Abaye, against the Hebrew, the page summary and the shown English.",
+   "fix": "Rav Kahana wherever the ruling about the two rooms, opposed by the baraita, is credited"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].argumentFlow[7].speaker",
+    "sugyot[2].argumentFlow[8].text",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged)",
+   "quote": "Rav Kahana",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "אמר אביי השתא דאמר רב כהנא הכי"
+   },
+   "problem": "It is Abaye who says that he will act strictly now that Rav Kahana and the baraita are opposed, and it is Abaye who sets out the rows of jugs (line 33). The topic credits both to Rav Kahana.",
+   "fix": "Abaye wherever the strict practice or the jugs are credited"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that they had eaten in the upper story",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "שאכלו בעליה וירדו רב יוסף ואשתו"
+   },
+   "problem": "That they ate upstairs, that Rav Yosef and his wife went down and that Rav Beivai stayed up is Rashi's explanation. The Gemara says only to take the ladder away.",
+   "fix": "Rashi explains that they had eaten in the upper story"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "twelve men could not lift",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "דלא הוו יכלין בי עשרה למדלייא"
+   },
+   "problem": "The Hebrew says ten men could not lift the ladder, not twelve.",
+   "fix": "ten men could not lift"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "אי לאו דקא מכרזי ברקיעא הזהרו"
+   },
+   "problem": "The topic is a set of stories and no line states a halacha. The bottom line must be empty for a narrative topic, and the last story is also cut off.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 under P7, English of another line",
+   "quote": "the women: \"The opposite\" - with men outside and women",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "כגון אנן. בתמיה: רבי"
+   },
+   "problem": "This Hebrew line is the \"like us\" comment and the opening of \"Rabbi Chanina bar\". The English shown translates Rashi line 35, a different comment.",
+   "fix": "\"Like us\" - said in astonishment: \"Rabbi Chanina bar"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 under P7, English of another line",
+   "quote": "\"Like us\" - said in astonishment: \"Rabbi Chanina bar",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "הנשים: איפכא. אנשים בחוץ"
+   },
+   "problem": "This Hebrew line is the end of the comment about the women and the opening of \"the opposite\". The English shown translates Rashi line 5, a different comment.",
+   "fix": "the women: \"The opposite\" - with men outside and women"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 under P7, English of another line",
+   "quote": "to make known that it is for this prohibition that he is given lashes: \"Her husband",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "בעלה מחמת ייחוד: לא"
+   },
+   "problem": "This Hebrew line is the end of \"to her husband because of yichud\" and the heading \"they did not say\". The English shown translates Rashi line 21, a different comment.",
+   "fix": "her husband because of yichud [being alone together]: \"They did not say\" -"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 under P7, English of another line",
+   "quote": "her husband because of yichud [being alone together]: \"They did not say\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "להודיע שעל לאו זה"
+   },
+   "problem": "This Hebrew line is the purpose of calling out the verse and the heading \"her husband\". The English shown translates Rashi line 9, a different comment.",
+   "fix": "to make known that it is for this prohibition that he is given lashes: \"Her husband"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 under P7, English of another line",
+   "quote": "inclination [swear] that it would leave him: \"Would mock transgression\" - he would say that it is easy to overcome one's inclination, if they wanted to: \"Satan appeared to him\" - who is the evil inclination: \"On that side",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50
+    ],
+    "quote": "קנים שהעובר עליהן קולם"
+   },
+   "problem": "This Hebrew line is reeds whose sound is heard when someone passes over them. The English shown translates Rashi line 67, a different comment.",
+   "fix": "reeds, so that when someone passes over them their sound is heard:"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[67].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 under P7, English of another line",
+   "quote": "reeds, so that when someone passes over them their sound is heard:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     67
+    ],
+    "quote": "הרע שיצא ממנו: מתלוצץ"
+   },
+   "problem": "This Hebrew line is the end of the comment on the evil inclination, the mocking of transgression and Satan appearing. The English shown translates Rashi line 50, a different comment.",
+   "fix": "inclination [swear] that it would leave him: \"Would mock transgression\" - he would say that it is easy to overcome one's inclination, if they wanted to: \"Satan appeared to him\" - who is the evil inclination: \"On that side"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 667,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "The Old French words in Rashi 19, 55 and 69 and the cross references to other tractates could not be checked from the packet.",
+  "The Hebrew letters were not checked against a printed page."
+ ]
+}

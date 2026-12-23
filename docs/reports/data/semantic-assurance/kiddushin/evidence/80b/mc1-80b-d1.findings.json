@@ -1,0 +1,309 @@
+{
+ "reviewId": "mc1-80b-d1",
+ "daf": "80b",
+ "pageReading": "Lines 1-8: the end of the baraita from 80a. Pecked dough is held in suspense, neither eaten nor burned. Rabbi Yehoshua ben Levi: only with white liquids; with red it would be known. Gemara: perhaps the dough absorbed it? Rabbi Yochanan: Beribi heard this but not its explanation; it was taught only for clear liquids in which a child's reflection is seen, not murky. Lines 8-15, Mishnah: a man not with two women, one woman with two men; Rabbi Shimon allows one man with two women when his wife is there; a man with his mother and daughter, in bodily contact, until they grow up. Lines 15-16: reason from the school of Eliyahu. Lines 16-21: Rabbi Yochanan in the name of Rabbi Yishmael, hint from Deuteronomy 13:7. Lines 21-25: Abaye on the plain sense, even a mother's son who does not hate him. Lines 25-37: is the Mishnah against Abba Shaul, who allows one man and two women to bury a newborn? No, in mourning the urge is broken. The Rabbis hold like Rabbi Yitzchak; Abba Shaul reads the verse of one who complains; the Rabbis point to the incident of the woman. Undecided. Lines 38-46: Rav Yehuda in the name of Rav, only decent men; incident of ten and the bier; Rav Yosef's proof from the beam; suggested support from two Torah scholars, answered that scholars are different, for they know; cut off at the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehoshua ben Levi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "א\"ר יוחנן דבר זה שמע בריבי ופירושו לא שמע לא שנו אלא במשקים צלולים"
+   },
+   "problem": "The clear or murky distinction is the continuation of Rabbi Yochanan's statement. It is the explanation he says Rabbi Yehoshua ben Levi did not hear, and the topic's other fields credit it to Rabbi Yochanan.",
+   "fix": "Rabbi Yochanan"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3, bottom line beyond the page",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "לא שנו אלא במשקים צלולים"
+   },
+   "problem": "The page records Rabbi Yochanan's limit on the baraita. It nowhere says that the halacha follows it.",
+   "fix": "According to Rabbi Yochanan, this ruling was taught only for clear liquids, in which a child's reflection can be recognized, and not for murky ones. (Drop the opening clause.)"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "in the name of Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "א\"ר יוחנן משום ר' ישמעאל רמז ליחוד"
+   },
+   "problem": "Rabbi Yochanan reports the hint in the name of Rabbi Yishmael, not Abaye. The two names are exchanged through the topic.",
+   "fix": "in the name of Rabbi Yishmael"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].argumentFlow[5].speaker",
+    "sugyot[2].argumentFlow[6].speaker",
+    "sugyot[2].misconceptions[1].misconception",
+    "sugyot[2].misconceptions[1].correction",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yishmael",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "אמר אביי לא מיבעיא קאמר"
+   },
+   "problem": "The plain sense explanation (no need to say a father's son, but even a mother's son) is said by Abaye, not Rabbi Yishmael.",
+   "fix": "Abaye"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "לומר לך בן מתייחד עם אמו ואסור להתייחד עם כל עריות שבתורה"
+   },
+   "problem": "Neither the Gemara nor Rashi on this page mentions the Rambam or a later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states: since it speaks of enticement",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "לענין פשוטו של מקרא שמדבר בהסתה אמאי נקט בן אמך"
+   },
+   "problem": "The Gemara asks only about the plain meaning of the verse. The wording about enticement and why it says the son of your mother is Rashi's explanation of that question.",
+   "fix": "Rashi explains: since it speaks of enticement, why does it say \"the son of your mother\"?"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].display.hint",
+    "sugyot[3].learning.learnerQuestion",
+    "sugyot[3].argumentFlow[0].text",
+    "sugyot[3].argumentFlow[1].text",
+    "sugyot[3].argumentFlow[2].label",
+    "sugyot[3].argumentFlow[2].text",
+    "sugyot[3].misconceptions[1].correction",
+    "sugyot[3].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three women",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "באיש אחד ושתי נשים"
+   },
+   "problem": "The baraita, Abba Shaul and the Mishnah speak of one man and two women. The number is changed to three throughout the topic, against the Hebrew, the shown English and the summary.",
+   "fix": "two women"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[1].text",
+    "sugyot[3].misconceptions[1].misconception",
+    "sugyot[3].misconceptions[1].correction",
+    "sugyot[3].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three men",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "באשה אחת ושני אנשים"
+   },
+   "problem": "The baraita says one woman and two men. Rashi also says there are only three people in all.",
+   "fix": "two men"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "she has become permitted to him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62
+    ],
+    "quote": "שהרי נאסרה עליו"
+   },
+   "problem": "Rashi says she has become forbidden to him; that is why scholars are sent along.",
+   "fix": "she has become forbidden to him"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed meaning",
+   "quote": "for she has become permitted to him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62
+    ],
+    "quote": "שהרי נאסרה עליו"
+   },
+   "problem": "The Hebrew says she has become forbidden to him.",
+   "fix": "for she has become forbidden to him,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "do for him, that I gave him life and did not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "נמי היה לו לפרש ולחלק בין צלולים"
+   },
+   "problem": "This English belongs to Rashi line 49. Line 7 says that he should have explained and distinguished here too.",
+   "fix": "too he should have explained and distinguished between clear ones"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "too he should have explained and distinguished between clear ones",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49
+    ],
+    "quote": "עושה עמו שנתתי לו חיים ולא"
+   },
+   "problem": "This English belongs to Rashi line 7. Line 49 speaks of the kindness of giving him life.",
+   "fix": "do for him, that I gave him life and did not"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "If he had relations with her, the water no longer tests her",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "על קורותיו הקורות אותו"
+   },
+   "problem": "This English belongs to Rashi line 63. Line 45 explains the word for what is measured out to him as the events that befall him.",
+   "fix": "what is measured out to him\" - about the events that befall him:"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[63].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "about the events that befall him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     63
+    ],
+    "quote": "אם בא עליה שוב אין המים בודקין אותה"
+   },
+   "problem": "This English belongs to Rashi line 45. Line 63 cites Sotah 27b and Numbers 5 on the water not testing her.",
+   "fix": "as we learned (Sotah, page 27b): \"Defiled, defiled,\" once for the husband and once for the man who was with her. If he had relations with her, the water no longer tests her, as it is written (Numbers 5): \"And the man shall be clear of sin.\""
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 634,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "The Old French word in Rashi line 1, beyond its transliteration",
+  "The Talmud page numbers Rashi cites (Moed Katan 27b, Sotah 27b), which are not in the packet"
+ ]
+}

@@ -1,0 +1,232 @@
+{
+ "reviewId": "mc1-77a-c5",
+ "daf": "77a",
+ "pageReading": "Lines 1-9 Mishnah: a male chalal's daughter is unfit for the priesthood forever; Israelite with chalalah, daughter fit; chalal with Israelite woman, daughter unfit; Rabbi Yehuda: a male convert's daughter is like a male chalal's; Rabbi Eliezer ben Yaakov: one Israelite parent makes her fit, two converts unfit, converts and freed slaves alike up to ten generations until the mother is from Israel; Rabbi Yosei: even two converts, fit. Lines 9-11: 'forever' excludes a comparison to an Egyptian and an Edomite (three generations). Lines 11-17: Rabbi Yochanan in the name of Rabbi Shimon compares 'among his people' in two verses, males and not females; the High Priest's daughter is unfit because 'his offspring' is written; his son's daughter is unfit by the link of offspring to him; his daughter's daughter is fit, or the comparison would teach nothing. Lines 17-19: the repeated clause is stated to match its partner. Lines 19-23: the Mishnah is not like Rabbi Dostai ben Yehuda, who says daughters of Israel are a mikveh for chalalim; one people profanes, two do not. Lines 23-29: baraita, the woman herself is profaned, by kal vachomer, the man as counterexample, its rejection, and the verse; the Gemara supplies the refutation (the offspring was formed in transgression). Lines 29-37: baraita, a chalalah is one born from the unfit; not 'unfit for him' because of one who takes back his divorced wife; Rav Yehuda: unfit for the priesthood; objection from widow, divorced woman and zonah; Rabba: the one mentioned, with no time of fitness; Rav Yitzchak bar Avin explains 'mentioned' as based in the Torah's words. Lines 37-43: baraita on counting liability: widow three times, one; divorced woman three times, one; widow, divorced, chalalah, zonah in order, each one; the reverse order, one. The Gemara asks what the triple widow is; if three men's widows, why only one? Left open; line 43 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Shimon in the name of Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "אמר ר' יוחנן משום ר' שמעון"
+   },
+   "problem": "The two sages are exchanged. The Hebrew says Rabbi Yochanan spoke in the name of Rabbi Shimon. The same reversal stands in whats and ahaMoment (\"Rabbi Shimon, in the name of Rabbi Yochanan\").",
+   "fix": "Rabbi Yochanan in the name of Rabbi Shimon (in all three fields)"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer credited",
+   "quote": "the Mishnah singled out only his offspring",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "ולא אפיק קרא אלא זרעו"
+   },
+   "problem": "Rashi says the verse (קרא) singled out only his offspring, not the Mishnah.",
+   "fix": "the verse singled out only his offspring"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learnerQuestion"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "a woman who had permitted relations with a priest",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "היא שעברה עבירה"
+   },
+   "problem": "The passage is about a woman who did a transgression, that is, forbidden relations with a priest (Rashi: the widow). \"Permitted\" reverses it.",
+   "fix": "a woman who had forbidden relations with a priest"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "זה שהיה כשר ונתחלל"
+   },
+   "problem": "Nothing in the Gemara or Rashi here speaks of later practice; the lines only read the verse as speaking of one who was fit and became profaned.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "There are three kinds of chalalah in this passage",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "נולדה אין לא נולדה לא הרי אלמנה וגרושה זונה דלא נולדה וקא הויא חללה"
+   },
+   "problem": "The passage distinguishes two kinds: born so, and not born so but became one. The sentence itself goes on to list only two.",
+   "fix": "There are two kinds of chalalah in this passage"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "היכי דמי אילימא שבא על אלמנת ראובן"
+   },
+   "problem": "The proposal about the widows of Reuven, Shimon and Levi, and the question on it, are the Gemara's analysis of the baraita (היכי דמי אילימא), not the baraita's own words.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42
+    ],
+    "quote": "אמאי אינו חייב אלא אחת"
+   },
+   "problem": "The topic ends with an open question and its resolution says so, so the bottom line must be empty. The page never says that the halacha follows anything here.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 wrong line translated",
+   "quote": "from the gezerah shavah. \"His offspring\" - The father and the offspring are both mentioned",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "לענין טומאה הזכרים הוזהרו עליה"
+   },
+   "problem": "The English belongs to Rashi line 28. This line says that, regarding ritual impurity, the males were warned about it. Lines 18 and 28 have exchanged their English.",
+   "fix": "regarding ritual impurity, the males were warned about it"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 wrong line translated",
+   "quote": "regarding ritual impurity, the males were warned about it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "זרעו. האב והזרע הוזכרו"
+   },
+   "problem": "The English belongs to Rashi line 18. This line says: from the gezerah shavah; \"his offspring\", the father and the offspring are mentioned.",
+   "fix": "from the gezerah shavah. \"His offspring\" - The father and the offspring are both mentioned"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 reversed term",
+   "quote": "should be forbidden, since we say",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "מן האלמנה תישתרי דהא אמרי'"
+   },
+   "problem": "תישתרי means \"should be permitted\". The reason that follows, that females are permitted, also requires it.",
+   "fix": "from a widow, should be permitted, since we say"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 dropped negative",
+   "quote": "Since it is written \"among his peoples\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "מדלא כתיב בעממיו משמע"
+   },
+   "problem": "The Hebrew has a negative: since it is NOT written \"among his peoples\" (plural), the singular implies one people. The English says the opposite.",
+   "fix": "Since it is not written \"among his peoples\", it implies"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 770,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page.",
+  "Rashi's references to other pages (78a, 74b, Makkot 4b, Yevamot 84b and 68a, Bekhorot 45b) against those pages; only their translation was checked. The exact sense of Rashi lines 9 to 15, which depend on the argument of 78a, could not be tested from this page.",
+  "The accuracy of outside legal glosses in the shown Sefaria English that this page neither states nor contradicts."
+ ]
+}

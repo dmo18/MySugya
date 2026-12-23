@@ -1,0 +1,299 @@
+{
+ "reviewId": "mc1-81a-d2",
+ "daf": "81a",
+ "pageReading": "Line 1: last words of the answer from 80b (to warn him). Lines 1-4: Rav Yehuda in Rav's name: two men suffice only in town; on the road three, since one may step away to urinate. Lines 4-7: suggested support from the two Torah scholars, turned aside: they are witnesses. Lines 7-12: Rav and Rav Yehuda on the road; Rav says the fit are such as Rabbi Chanina bar Pappi and his colleagues. Lines 12-16: Rav: lashes for yichud but no prohibition; Rav Ashi: only for an unmarried woman, so as not to bring talk on a married woman's children. Lines 16-18: Mar Zutra flogs and announces; Rav Nachman of Parhatya asks Rav Ashi to do so; he answers that some hear one and not the other. Lines 19-22: Rav: lashes for a bad report, from the verse; Mar Zutra's halter. Lines 22-29: Rabba (husband in town), Rav Yosef (open door), Rav Beivai and the ladder, explained as an exception. Lines 29-33: Rav Kahana on outer and inner rooms, a baraita says the opposite, Abaye acts strictly; jugs, reeds, Avin on the festival. Lines 33-40: captives at Rav Amram's house, the ladder, the cry of fire, the pillar of fire. Lines 40-46: Satan as a woman to Rabbi Meir and to Rabbi Akiva, leaving each halfway. Lines 46-52: Peleimu and Satan as a poor man on Yom Kippur eve; cut off at 'he said to him', with a catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "אלא כגון מאי כגון רבי חנינא בר פפי וחביריו"
+   },
+   "problem": "The story ends with Rav's reply. Neither the Gemara nor Rashi says anything about the practice of later generations.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].argumentFlow[5].speaker",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Nachman",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "אמר רב אשי לא אמרן אלא בייחוד פנויה"
+   },
+   "problem": "The two sages are exchanged through the whole topic. Rav Ashi limits the lashes to an unmarried woman; Rav Nachman of Parhatya asks Rav Ashi why he does not flog and announce (line 17), and Rav Ashi answers. The summary, the shown English and the note on step 5 have it right.",
+   "fix": "Give the limit, its reason and the answer to Rav Ashi; make the questioner Rav Nachman of Parhatya, speaking to Rav Ashi."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that this is a person about whom word goes out that he commits transgressions.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "מי שיוצא קול עליו שהוא עובר עבירות מלקין אותו"
+   },
+   "problem": "This explanation is Rashi's. The Gemara says only that lashes are given for 'the report is not good'.",
+   "fix": "Rashi explains that this is a person about whom word goes out that he commits transgressions."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three rooms",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "בבית החיצון ונשים בפנימי"
+   },
+   "problem": "There are two rooms, an outer and an inner one, as the summary, step 6 and the bottom line say.",
+   "fix": "two rooms"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "since the three sources are opposed",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "השתא דאמר רב כהנא הכי ותנא מתניתא איפכא"
+   },
+   "problem": "Abaye speaks of two opposed sources, Rav Kahana and the baraita, not three.",
+   "fix": "since the two sources are opposed"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabba",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "במתניתא תנא איפכא"
+   },
+   "problem": "The step is a baraita cited by the Gemara. Rabba does not speak here; his only statement is about a husband in town (line 22).",
+   "fix": "Gemara, citing a baraita"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "אנא נעביד לחומרא"
+   },
+   "problem": "No line says that the halacha follows these statements. Rabba and Rav Yosef state their own rules, and Abaye says only what he himself will do.",
+   "fix": "Delete the opening words and keep the statements in their speakers' names."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "they saw her being unfaithful, and that is why they gave her lashes, and nowadays",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "מרדות ואין אוסרין אשת איש על"
+   },
+   "problem": "The English belongs to Rashi line 11. This line says that the lashes are for rebelliousness and opens the comment that a married woman is not forbidden.",
+   "fix": "lashes for rebelliousness: \"But we do not forbid\" - a married woman to"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "lashes for rebelliousness: \"But we do not forbid\" - a married woman to",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "ראוה שזינתה לכך הלקוה והאידנא"
+   },
+   "problem": "The English belongs to Rashi line 8. This line gives what people will say: that she was seen being unfaithful.",
+   "fix": "they saw her being unfaithful, and that is why they gave her lashes, and nowadays"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "those outside: \"Jugs\" - in a place where men gathered",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "להודיע שעל לאו זה הוא לוקה בעלה"
+   },
+   "problem": "The English belongs to Rashi line 44. This line explains why the verse is called out and opens the comment on 'her husband is in town'.",
+   "fix": "to make known that it is for this prohibition that he is given lashes: \"Her husband"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "to make known that it is for this prohibition that he is given lashes: \"Her husband",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "החיצונים גולפי מקום קבוצת אנשים"
+   },
+   "problem": "The English belongs to Rashi line 21. This line ends the comment on the two rooms and opens the one on the jugs.",
+   "fix": "those outside: \"Jugs\" - in a place where men gathered"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "\"He spread\" - he widened and parted his legs, to stand",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "לו אנשים בחוץ בבית החיצון ונשים"
+   },
+   "problem": "The English belongs to Rashi line 63 (Rav Amram on the ladder). This line is about men in the outer room.",
+   "fix": "of his: \"Men outside\" - in the outer room: \"And women\""
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[63].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "of his: \"Men outside\" - in the outer room: \"And women\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     63
+    ],
+    "quote": "אפשח הרחיב ופיסק רגליו לעמוד"
+   },
+   "problem": "The English belongs to Rashi line 28. This line explains that Rav Amram parted his legs to stand firm.",
+   "fix": "\"He spread\" - he widened and parted his legs, to stand"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-081a-l36].en"
+   ],
+   "severity": "S3",
+   "rule": "P10, wording",
+   "quote": "he strengthened</b> his legs against the sides of the ladder",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-081a-l36",
+    "quote": "לפלגא דדרגא איפשח"
+   },
+   "problem": "Rashi line 63 explains the word as widening and parting his legs; standing firmly is the purpose. The shown English translates it as 'strengthened', while the write-up has 'spread his legs'. The scene is the same.",
+   "fix": "he spread his legs against the sides of the ladder",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 691,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Cross references to other pages (39b, 40a, Megillah 12a, Bava Metzia 27b) were not looked up.",
+  "The Old French glosses were not checked against an outside source."
+ ]
+}

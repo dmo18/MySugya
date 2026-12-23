@@ -1,0 +1,278 @@
+{
+ "reviewId": "mc1-80a-c1",
+ "daf": "80a",
+ "pageReading": "Lines 1-2: a view continued from 79b limits the teaching about children to holy food of the outlying areas, not lineage; Rabbi Yochanan applies it to lineage too. Lines 2-5: he follows his own reasoning, reported by Rabbi Chiyya bar Abba: lashes, stoning and burning on presumptions, but terumah is not burned on them. Lines 6-8: lashes, as Rav Yehuda on a woman presumed niddah among her neighbors. Lines 8-11: stoning and burning, as Rabba bar Rav Huna on a household. Lines 11-16: Rabbi Shimon ben Pazi, Rabbi Yehoshua ben Levi, Bar Kappara: the woman in Jerusalem, stoned because he clung to her. Lines 16-19: Rabbi Shimon ben Lakish burns terumah on presumptions, Rabbi Yochanan does not. Lines 19-22: Mishnah of the child beside the dough, Rabbi Meir pure, Sages impure. Lines 22-26: Rabbi Meir joins the minority to the presumption of purity; for the Sages the minority is as nothing and the majority outweighs the presumption. Lines 26-29: Reish Lakish in the name of Rabbi Oshaya: terumah is burned on this one; Rabbi Yochanan: it is not. Lines 29-33: the presumption on which Rabbi Yochanan burns: pieces in dough in a house of creeping creatures and frogs, by majority. Lines 33-36: baraita in line with Rabbi Yochanan: two things without understanding to be asked were made like those that have it, a child and one other. Lines 36-38: the Gemara says the child is the case above, asks what the other is, and begins: dough, chickens and impure liquids in a house, and there were found. Line 39: catchword. The second case is left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[8].speaker",
+    "sugyot[1].argumentFlow[9].text",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].quizSeeds[1].question",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Shimon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     19
+    ],
+    "quote": "בן לקיש שורפין על החזקות ור' יוחנן אומר"
+   },
+   "problem": "Two sages are exchanged through the whole topic. Resh Lakish is Rabbi Shimon ben Lakish and holds that terumah is burned on a presumption; the one who says it is not burned, says the child case is not such a presumption (line 28), and accepts the creeping creature case (line 29) is Rabbi Yochanan. The topic calls the first 'Rabbi Yochanan ben Lakish' and the second 'Rabbi Shimon'.",
+   "fix": "Read 'Rabbi Shimon ben Lakish (Reish Lakish)' for 'Rabbi Yochanan ben Lakish', and 'Rabbi Yochanan' for every other 'Rabbi Shimon' in this topic."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "ורבי יוחנן אמר אפילו ביוחסין"
+   },
+   "problem": "The page states no halachic decision between the opening view and Rabbi Yochanan. The topic's own resolution says it does not say which side is followed. One side of an undecided dispute is given as the halacha.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "ותרנגולים ומשקים טמאים שם"
+   },
+   "problem": "Neither the Gemara nor Rashi on this page mentions the Rambam or any later ruling. The page ends in the middle of describing the second case.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that this is his view that when the Sages declared it impure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57
+    ],
+    "quote": "דאמר מטמאין דרבנן לתלות"
+   },
+   "problem": "The Gemara says only 'it was taught in accordance with Rabbi Yochanan'. That this means his view that the Sages' 'impure' is to hold in suspense is Rashi's explanation.",
+   "fix": "Rashi explains that this is his view that when the Sages declared it impure, they meant that it is held in suspense."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "תינוק הא דאמרן"
+   },
+   "problem": "'The child is what we said' is the Gemara's comment identifying the baraita's first case with the case it discussed above. It is not part of the baraita.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "chickens and pure liquids",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38
+    ],
+    "quote": "ומשקים טמאים שם"
+   },
+   "problem": "The liquids in the house are impure, not pure.",
+   "fix": "A house with dough, chickens and impure liquids in it"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "leave the dough in its presumption of purity, and [say that] this one",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "מחזיקים כן ואפילו אין עדות בדבר"
+   },
+   "problem": "The English belongs to Rashi line 22. This line completes the definition of a presumption and says nothing about dough.",
+   "fix": "presume to be so, even if there is no testimony about the matter."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "presume to be so, even if there is no testimony about the matter.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "העמד עיסה על חזקת טהרה ואלו"
+   },
+   "problem": "The English belongs to Rashi line 13. This line says to leave the dough in its presumption of purity.",
+   "fix": "leave the dough in its presumption of purity, and [say that] this one"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "who is ordinarily presumed pure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "שהוא סתמא מוחזק טמא"
+   },
+   "problem": "Rashi says the child is ordinarily presumed impure, because he searches in the garbage.",
+   "fix": "a child, who is ordinarily presumed impure"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "that is not in front of us. \"In accordance with Rabbi Yochanan\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "במקומו עומד וכי משכח מידי"
+   },
+   "problem": "The English belongs to Rashi line 57. This line says that the minority stands in its place and, when it finds something to join, joins it.",
+   "fix": "it stands in its place, and when it finds something"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "it stands in its place, and when it finds something",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57
+    ],
+    "quote": "דליתיה קמן הוא: כותיה דר' יוחנן"
+   },
+   "problem": "The English belongs to Rashi line 42. This line ends the contrast with the child case and explains in what way the baraita accords with Rabbi Yochanan.",
+   "fix": "that is not in front of us. \"In accordance with Rabbi Yochanan\" - who said that when the Sages declare impure, it means to hold in suspense."
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-080a-l02].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 loose added gloss",
+   "quote": "unless there is testimony that it became ritually impure",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-080a-l02",
+    "quote": "וְאֵין שׂוֹרְפִין תְּרוּמָה עַל הַחֲזָקוֹת"
+   },
+   "problem": "The added condition is too strict. In lines 29 to 33 Rabbi Yochanan burns terumah where most creatures in the house are creeping creatures, with no testimony that the dough became impure.",
+   "fix": "Drop the added clause, or say that the presumption discussed below does not suffice.",
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-080a-l29].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 source label",
+   "quote": "<b>As we learned</b> in a <i>baraita</i>",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-080a-l29",
+    "quote": "כְּדִתְנַן: עִיסָּה"
+   },
+   "problem": "The Hebrew opens with the formula 'as we learned' that normally introduces a Mishnah. The added words 'in a baraita' name a source layer that the Hebrew on the page does not name.",
+   "fix": "As we learned",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 411,
+  "rashiLinesChecked": 60,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page",
+  "The outside sources named in the shown English and in Rashi (Teharot 3:8, Niddah 32a and 4b) were not opened",
+  "The source of the creeping creatures and frogs teaching outside this page"
+ ]
+}

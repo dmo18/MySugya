@@ -1,0 +1,260 @@
+{
+ "reviewId": "mc1-77a-c7",
+ "daf": "77a",
+ "pageReading": "Lines 1-9 Mishnah: a male chalal's daughter is unfit for the priesthood forever; Israelite man with chalalah, daughter fit; chalal with Israelite woman, daughter unfit; Rabbi Yehuda: a male convert's daughter is like a male chalal's; Rabbi Eliezer ben Yaakov: one Israelite parent is enough, two converts unfit, converts and freed slaves alike even to ten generations until the mother is from Israel; Rabbi Yosei: even two converts, fit. Lines 9-11: 'forever' excludes a comparison to an Egyptian and an Edomite. Lines 11-17: Rabbi Yochanan for Rabbi Shimon compares 'among his people' in two verses, males and not females; the High Priest's daughter is unfit from 'his offspring', the son's daughter from the link, the daughter's daughter is fit or the comparison is useless. Lines 17-19: the repeated clause is stated to match its partner. Lines 19-23: the Mishnah is not like Rabbi Dostai ben Yehuda (baraita); one people, not two. Lines 23-29: baraita, she herself is profaned by kal vachomer, he himself as counterexample, rejected; or from the verse, one who was fit and became profaned; the Gemara supplies the refutation (offspring formed in transgression). Lines 29-37: who is a chalalah, born from the unfit; not 'unfit for him' because of one who remarries his divorced wife; Rav Yehuda: unfit for the priesthood; objection from widow, divorced woman, zonah; Rabba: the 'mentioned' one with no time of fitness; Rav Yitzchak bar Avin explains 'mentioned' as based in the Torah's words. Lines 37-43: baraita on widow three times, divorced woman three times, four statuses in order (each one) or reversed (only one); the Gemara asks what the triple widow case is, three men's widows, why only one; left open, catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].argumentFlow[3].speaker",
+    "sugyot[0].argumentFlow[6].speaker",
+    "sugyot[0].visualizableElements[1].item",
+    "sugyot[0].quizSeeds[0].question",
+    "sugyot[0].quizSeeds[0].answer",
+    "sugyot[0].quizSeeds[1].question",
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yosei says the daughter of a male convert is like the daughter of a male chalal",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "רבי יהודה אומר בת גר זכר כבת"
+   },
+   "problem": "Rabbi Yosei and Rabbi Yehuda are exchanged through the whole topic. Line 4 gives the view that a male convert's daughter is like a male chalal's daughter to Rabbi Yehuda.",
+   "fix": "Exchange the two names in every listed field: Rabbi Yehuda says the daughter of a male convert is like the daughter of a male chalal."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[6].speaker",
+    "sugyot[0].visualizableElements[1].item",
+    "sugyot[0].quizSeeds[1].question",
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehuda says that even when a convert married a convert, the daughter is fit",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "ר' יוסי אומר אף גר שנשא גיורת בתו כשירה"
+   },
+   "problem": "The other half of the same exchange: the view that the daughter of two converts is fit is Rabbi Yosei's on line 9, not Rabbi Yehuda's.",
+   "fix": "Rabbi Yosei says that even when a convert married a convert, the daughter is fit."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "רבי אליעזר בן יעקב אומר ישראל שנשא גיורת"
+   },
+   "problem": "This step is the opinion of Rabbi Eliezer ben Yaakov, named on line 5, and is disputed by others. It is not the unnamed Mishnah.",
+   "fix": "Rabbi Eliezer ben Yaakov"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line; beyond the page",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "רבי יהודה אומר בת גר זכר כבת חלל זכר"
+   },
+   "problem": "The Mishnah lists cases and an undecided dispute. Nothing on the page says that the halacha follows any conclusion, and the topic's own resolution says the dispute is left undecided.",
+   "fix": "Leave the field empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer: verse, not Mishnah",
+   "quote": "then also rests the rule on the wording of the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "ואם נפשך לומר אמר קרא לא יחלל זרעו"
+   },
+   "problem": "The baraita rests the rule on the wording of the verse, not of the Mishnah.",
+   "fix": "The baraita defends its logical argument, and then also rests the rule on the wording of the verse."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: later practice added",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42
+    ],
+    "quote": "אמאי אינו חייב אלא אחת"
+   },
+   "problem": "The page ends with an open question. No ruling, and no Rambam, is on the page.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The same four statuses give three different counts",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "חייב על כל אחת ואחת זינתה ונתחללה ונתגרשה ונתארמלה אינו חייב אלא אחת"
+   },
+   "problem": "The baraita gives two counts for the four statuses: each one in one order, only one in the reverse order. The sentence after it also lists only two.",
+   "fix": "The same four statuses give two different counts."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "In which order is he exempt for each of the four statuses?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "בזמן שהם כסדר חייב על כל אחת ואחת"
+   },
+   "problem": "In the order the answer gives (widow, divorced woman, chalalah, zonah) he is liable for each one, not exempt.",
+   "fix": "In which order is he liable for each of the four statuses?"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English for the line",
+   "quote": "a priest, when she belongs to an outside man",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "ר' אליעזר בן יעקב אומר כו'. לית"
+   },
+   "problem": "The English translates another line (entry 54). This line opens Rashi's comment on Rabbi Eliezer ben Yaakov.",
+   "fix": "\"Rabbi Eliezer ben Yaakov says, etc.\" - He does not"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English for the line",
+   "quote": "\"Rabbi Eliezer ben Yaakov says, etc.\" - He does not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54
+    ],
+    "quote": "כהן כי תהיה לאיש זר כיון שנבעלה"
+   },
+   "problem": "The English translates another line (entry 9). This line is the end of the verse Leviticus 22:12 and the start of its explanation.",
+   "fix": "a priest, when she belongs to an outside man\" [Leviticus 22:12]: once she has had relations"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed",
+   "quote": "should be permitted because of this link",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "חללה תיתסר מהך הקישא"
+   },
+   "problem": "תיתסר means should be forbidden. The question is that the link should forbid his daughter's daughter too.",
+   "fix": "should be forbidden because of this link"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed, negation dropped",
+   "quote": "that his offspring does profane his own daughter except when he",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "שאין זרעו מחלל את בתו אלא כשהוא"
+   },
+   "problem": "The Hebrew says he does not profane his daughter except when both he and his wife are chalalim. The \"not\" is missing.",
+   "fix": "that his offspring does not profane his own daughter except when he"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 806,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "Rashi's references to other pages and tractates (78a, 74b, Makkot 4b, Yevamot 84b and 68a, Bekhorot 45b) were not opened",
+  "The Hebrew letters were not compared with a scan of the printed page",
+  "The exact sense of the terse Rashi entries 10 to 15 depends on the discussion on 78a, which is not in the packet"
+ ]
+}

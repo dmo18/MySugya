@@ -1,0 +1,264 @@
+{
+ "reviewId": "mc1-78b-d2",
+ "daf": "78b",
+ "pageReading": "1-2: the question begun with the word 'this' at the foot of 78a: does this verse (Ezekiel 44:22) begin with a High Priest and end with an ordinary priest? Yes. 2-7: does a verse write so? Yes, as in the verse of the lamp and Samuel: only Davidic kings may sit in the courtyard, so the lamp was in the Temple and Samuel lay in his own place. 7-11: 'a widow of a priest they may take': a priest's widow yes, an Israelite's no? It means the other priests may take; a baraita agrees. 11-15: Rabbi Yehuda reads: of those who can marry daughters into the priesthood, following his view that a convert's daughter is like a chalal's; widow follows daughter. 15-21: Rabbi Yosei on a convert who married a convert; Rav Hamnuna in Ulla's name and Rabba bar bar Chana rule like him; since the destruction priests act like Rabbi Eliezer ben Yaakov. 21-23: Rav Nachman citing Huna: one who asks is taught like Rabbi Eliezer ben Yaakov, one who married is left like Rabbi Yosei. 24-27: Mishnah: a father who calls his son a mamzer is not believed, nor both parents about a fetus; Rabbi Yehuda: believed. 27-32: 'even both' adds two points: the mother who is certain, and a fetus with no presumption of fitness. 32-38: baraita: yakir, he makes him known to others; Rabbi Yehuda extends from firstborn to son of a divorcee or chalutzah; Sages: not believed. 38-46: Rav Nachman bar Yitzchak to Rava: why do the Sages need yakir? Where identification is needed; for a double portion that is obvious by miggo; for property that came later; for Rabbi Meir, who holds one can transfer what has not come into the world, property that came when he was dying. 46-50: Mishnah: father and agent both betrothed the daughter, the first is valid; the case of not known is cut off, with the catchword 'both of them'.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava (continued from 78a)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     9
+    ],
+    "quote": "מכהן אין מישראל לא"
+   },
+   "problem": "Step 6 is the question on the words 'a widow of a priest they may take'. Rava is the one who has been answering; nothing on these lines makes him the asker, and the topic's own display says the Gemara asks it.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice added)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     23
+    ],
+    "quote": "נשא אין מוציאים אותה ממנו כרבי יוסי"
+   },
+   "problem": "Nothing on the page mentions the Rambam or any later ruling.",
+   "fix": "Delete the last sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[9].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Meir",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     40
+    ],
+    "quote": "אמר ליה רב נחמן בר יצחק לרבא"
+   },
+   "problem": "The question why the Sages need the verse is asked by Rav Nachman bar Yitzchak to Rava, not by Rabbi Meir. The page summary has it right. In display.whats the wrong sentence is 'Rabbi Meir asks why the Sages need the verse.'",
+   "fix": "Rav Nachman bar Yitzchak"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].argumentFlow[13].label",
+    "sugyot[2].argumentFlow[13].text",
+    "sugyot[2].argumentFlow[14].text",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Nachman bar Yitzchak",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     46
+    ],
+    "quote": "ולרבי מאיר דאמר אדם מקנה דבר שלא בא לעולם"
+   },
+   "problem": "The view that a person can transfer something that has not yet come into the world, and so the case of property arriving when he is dying, belongs to Rabbi Meir. Rashi 65 also says that Rabbi Meir agrees. The write-up credits Rav Nachman bar Yitzchak.",
+   "fix": "Rabbi Meir in each of these places"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "What three new points does the Gemara find",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     32
+    ],
+    "quote": "לא מיבעיא איהו דלא קים ליה אלא אפילו איהי דקים לה לא מהימנא ולא מיבעיא היכא דאית ליה חזקה דכשרות"
+   },
+   "problem": "The Gemara finds two new points (even the mother; even an unborn child), and the answer itself lists two.",
+   "fix": "What two new points does the Gemara find in \"even both of them\"?"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that he canceled the agent's mission.",
+   "hebrew": {
+    "src": "r",
+    "lines": 68,
+    "quote": "דבטליה לשליחותיה דשליח"
+   },
+   "problem": "This is Rashi's explanation. There is no Gemara on this Mishnah on the page, and the topic's quiz credits Rashi.",
+   "fix": "Rashi explains that he canceled the agent's mission."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "the agent's betrothal is a invalid betrothal",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "ואם של שלוחו קדמו קידושיו קידושין"
+   },
+   "problem": "The Mishnah says that if the agent's betrothal came first it is valid. The step says the opposite.",
+   "fix": "the agent's betrothal is a valid betrothal"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49,
+     50
+    ],
+    "quote": "ואם אינו ידוע שניהם"
+   },
+   "problem": "No line says that the halacha follows this. The Mishnah is still open at the foot of the page and the topic's resolution says it is cut off, so the bottom line must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "man, they are not believed. And in the Gemara it asks: what is [the meaning of]",
+   "hebrew": {
+    "src": "r",
+    "lines": 6,
+    "quote": "לכהונה ואלמנה שתהא מותרת לכהן"
+   },
+   "problem": "The English belongs to Rashi line 40. This line says: into the priesthood, and a widow who would be permitted to a priest.",
+   "fix": "into the priesthood. And a widow who would be permitted to a priest"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "into the priesthood. And a widow who would be permitted to a priest",
+   "hebrew": {
+    "src": "r",
+    "lines": 40,
+    "quote": "אחר אינן נאמנין ובגמרא פריך מאי"
+   },
+   "problem": "The English belongs to Rashi line 6. This line says that they are not believed and that the Gemara asks what 'even' means.",
+   "fix": "man, they are not believed. And in the Gemara it asks: what is [the meaning of]"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "to testify about him: \"And even both of them\" - the father",
+   "hebrew": {
+    "src": "r",
+    "lines": 33,
+    "quote": "נשא בת גר וגיורת אין"
+   },
+   "problem": "The English belongs to Rashi line 37. This line ends the comment on silsul and explains 'he married' as the daughter of a male and a female convert.",
+   "fix": "a higher standard: \"He married\" - the daughter of a male convert and a female convert, \"we do not"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "a higher standard: \"He married\" - the daughter of a male convert and a female convert, \"we do not",
+   "hebrew": {
+    "src": "r",
+    "lines": 37,
+    "quote": "להעיד עליו ואפילו שניהם האב"
+   },
+   "problem": "The English belongs to Rashi line 33. This line says: to testify about him, and 'even both of them' means the father (and the mother).",
+   "fix": "to testify about him: \"And even both of them\" - the father"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "those permitted under penalty of karet",
+   "hebrew": {
+    "src": "r",
+    "lines": 35,
+    "quote": "שנולד לו מחייבי כריתות"
+   },
+   "problem": "The union is with those forbidden under penalty of karet, not permitted.",
+   "fix": "those forbidden under penalty of karet"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 634,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page",
+  "How the continuation on 79a affects the last Mishnah, beyond the context lines"
+ ]
+}

@@ -1,0 +1,211 @@
+{
+ "reviewId": "mc1-77a-c8",
+ "daf": "77a",
+ "pageReading": "Lines 1-9: Mishnah. Daughter of a male chalal unfit forever; Israelite with chalalah, daughter fit; chalal with Israelite woman, unfit; R. Yehuda: male convert's daughter like male chalal's; R. Eliezer ben Yaakov: one Israelite parent makes her fit, two converts unfit, also freed slaves up to ten generations until the mother is from Israel; R. Yosei: two converts, fit. Lines 9-23: Gemara on 'forever' (not like Egyptian and Edomite); R. Yochanan in R. Shimon's name: 'among his people' comparison, males not females; objections on High Priest's daughter, son's daughter, daughter's daughter; why the chalal clause repeats; Mishnah not like R. Dostai ben Yehuda and his reason. Lines 23-29: baraita on the woman herself, kal vachomer, man as counterexample, verse; Gemara supplies the objection about formation in transgression. Lines 29-37: baraita on who is a chalalah; 'unfit for him' refuted by remarried divorcee; Rav Yehuda: born of priestly unfitness; objection; Rabba: the mentioned one with no time of fitness; R. Yitzchak bar Avin on 'mentioned'. Lines 37-43: baraita on liabilities for widow/divorcee repeated, four statuses in order or reverse; Gemara asks what 'widow widow widow' is (three widows?), left open; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Eliezer ben Yaakov",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "בת חלל זכר פסולה"
+   },
+   "problem": "The opening clause is the anonymous Mishnah. Rabbi Eliezer ben Yaakov only begins at line 5.",
+   "fix": "Mishnah"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English wrong (P7)",
+   "quote": "\"She herself, from where?\" - That the widow becomes profaned",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "ודוקא נקט כדקתני"
+   },
+   "problem": "This line opens Rashi on the Mishnah (the daughter of a male chalal). The English belongs to entry 38.",
+   "fix": "Mishnah. \"The daughter of a male chalal\" - It says this precisely, as it goes on to teach that the daughter of a chalalah who married an Israelite is fit for the priesthood. \"Forever\" - His son's daughter and his son's son's daughter, until the end of all"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English wrong (P7)",
+   "quote": "Mishnah. \"The daughter of a male chalal\" - And it says this precisely",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "היא עצמה מנין"
+   },
+   "problem": "This line explains 'she herself, from where', not the Mishnah. The English belongs to entry 1.",
+   "fix": "\"She herself, from where?\" - That the widow becomes profaned"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 meaning reversed",
+   "quote": "that his offspring does profane his own daughter except when he",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "שאין זרעו מחלל את בתו"
+   },
+   "problem": "The Hebrew has a negative: his offspring does NOT profane his daughter except when both spouses are of one people. The English drops the 'not'.",
+   "fix": "that his offspring does not profane his own daughter except when he"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "disqualified by other permitted relations",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55
+    ],
+    "quote": "ונפסלת בשאר ביאות איסור"
+   },
+   "problem": "The Hebrew says other FORBIDDEN relations; the English says permitted.",
+   "fix": "disqualified by other forbidden relations"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "גזירה שוה מאי אהני ליה"
+   },
+   "problem": "The lines give a derivation answering questions; they state no halachic ruling, and the write-up adds that the halacha follows it.",
+   "fix": "(leave empty)"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "שהיה כשר ונתחלל"
+   },
+   "problem": "Nothing on the page says anything about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].argumentFlow[3].speaker",
+    "sugyot[3].argumentFlow[5].speaker",
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabba explains that the baraita means a woman born from something unfit for the priesthood.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "אמר רב יהודה הכי קאמר"
+   },
+   "problem": "Rav Yehuda and Rabba are exchanged: Rav Yehuda gives the first answer (born from what is unfit for the priesthood, line 32) and Rabba gives the 'mentioned, no time of fitness' answer (line 34).",
+   "fix": "Rav Yehuda gives the first answer and Rabba the second, in every listed field."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "There are three kinds of chalalah in this passage",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "נולדה אין לא נולדה לא"
+   },
+   "problem": "The sentence and the page give two kinds: one born from the unfit, and one who becomes a chalalah without being born so.",
+   "fix": "There are two kinds of chalalah in this passage"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "a woman who carries more than one permitted status",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38
+    ],
+    "quote": "אלמנה וגרושה וחללה"
+   },
+   "problem": "Widow, divorced woman, chalalah and zonah are forbidden statuses, not permitted ones.",
+   "fix": "a woman who carries more than one forbidden status"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 200,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "Rashi's cross references to other tractates (78a, Makkot 4b, Yevamot 68a and 84b, Bekhorot 45b) against those pages",
+  "Printed Vilna layout against a scan"
+ ]
+}

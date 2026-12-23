@@ -1,0 +1,255 @@
+{
+ "reviewId": "mc1-80b-d2",
+ "daf": "80b",
+ "pageReading": "Lines 1-2: end of a baraita begun on 80a: pecked dough is held in suspense, not eaten and not burned. 2-5: Rabbi Yehoshua ben Levi limits it to white liquids, since red would show; the Gemara asks whether the dough may have absorbed it. 5-8: Rabbi Yochanan: Beribi heard this but not its explanation; it applies to clear liquids that reflect a child, not murky ones. 8-15 Mishnah: a man may not be alone with two women, a woman may with two men; Rabbi Shimon permits when his wife is with him; mother and daughter permitted, in bodily contact until grown. 15-16: reason from the school of Eliyahu. 16-21: Rabbi Yochanan in the name of Rabbi Yishmael finds a hint in 'the son of your mother': a son may be alone with his mother, not with other forbidden relatives. 21-25: Abaye on the plain sense: even a mother's son, who does not hate him, is not to be heeded. 25-30: is the Mishnah against Abba Shaul, who permits one man and two women to bury a newborn? No, in mourning the urge is broken. 30-37: the Rabbis follow Rabbi Yitzchak, the urge overpowers even then; Abba Shaul reads the verse of one who complains; the Rabbis cite the woman who took him out. 38-41: Rav Yehuda in the name of Rav: only decent men, with loose men not even ten; incident of ten with a bier. 41-42: Rav Yosef's proof from ten who steal a beam. 42-46: suggested support from the two Torah scholars; the answer (scholars are different, for they know) is cut off, catchword at 46.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3, bottom line decides more than the page",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "דבר זה שמע בריבי ופירושו לא שמע"
+   },
+   "problem": "Nothing on the page says the halacha follows Rabbi Yochanan. The Gemara only reports his statement about where the ruling was taught.",
+   "fix": "According to Rabbi Yochanan, this ruling was taught only for clear liquids, in which a child's reflection can be recognized, and not for murky ones. (Or leave empty.)"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 single case turned into a general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "תולין לא אוכלין ולא שורפין"
+   },
+   "problem": "The page states no general rule about doubts and does not call this ruling the source of one. It speaks only of this dough, which is held in suspense.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three ways",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "בן מתייחד עם אמו ואסור להתייחד עם כל עריות שבתורה"
+   },
+   "problem": "The takeaway counts three readings but there are two, the hint and the plain sense (coreMove says 'read twice'). The quiz likewise asks for three things, but Rabbi Yochanan learns two and the answer lists two.",
+   "fix": "'read here in two ways' in the takeaway; 'What two things' in the quiz question."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "א\"ר יוחנן משום ר' ישמעאל"
+   },
+   "problem": "The derivation about yichud is the continuation of Rabbi Yochanan's statement in the name of Rabbi Yishmael. Abaye speaks only from line 22, on the plain meaning.",
+   "fix": "Rabbi Yochanan, in the name of Rabbi Yishmael"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "Rashi explains that the Mishnah says \"the son of your mother\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "להכי נקט קרא בן אמך"
+   },
+   "problem": "Rashi says the verse used these words. They are Deuteronomy's words, not the Mishnah's.",
+   "fix": "Rashi explains that the verse says \"the son of your mother\""
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "Abba Shaul forbids one man and two women too.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "אבא שאול אומר אף באיש אחד ושתי נשים"
+   },
+   "problem": "Abba Shaul permits burial also by one man and two women. The sentence reverses his view and contradicts the rest of the topic.",
+   "fix": "Abba Shaul permits one man and two women too."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yosef",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38
+    ],
+    "quote": "אמר רב יהודה אמר רב"
+   },
+   "problem": "The limit to decent men is said by Rav Yehuda in the name of Rav, not by Rav Yosef.",
+   "fix": "Rav Yehuda, in the name of Rav"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].argumentFlow[3].speaker",
+    "sugyot[4].learning.resolution",
+    "sugyot[4].learning.ahaMoment",
+    "sugyot[4].misconceptions[1].misconception",
+    "sugyot[4].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "אמר רב יוסף תדע דמיחברי בי"
+   },
+   "problem": "The proof from ten people stealing a beam is Rav Yosef's, not Rav Yehuda's.",
+   "fix": "Rav Yosef in each of these fields"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "the chickens drank from the pure liquids",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "שמא שתו התרנגולין ממשקין הטמאים"
+   },
+   "problem": "Rashi says the impure liquids. Pure liquids would raise no worry.",
+   "fix": "this dough is of terumah, we worry that perhaps the chickens drank from the impure liquids"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English belongs to another line",
+   "quote": "because of yichud [being alone together], since the cemeteries",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "להם חלק ירושה יחד זה יורש את אביו"
+   },
+   "problem": "This is the English of Rashi line 39. Line 30 says that a mother's sons have no shared portion of inheritance.",
+   "fix": "have a share of inheritance together; this one inherits his own father"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English belongs to another line",
+   "quote": "have a share of inheritance together; this one inherits his own father",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39
+    ],
+    "quote": "משום יחוד שלא היו בתי"
+   },
+   "problem": "This is the English of Rashi line 30. Line 39 says the reason is yichud, since the cemeteries were not near the town.",
+   "fix": "women\" - because of yichud [being alone together], since the cemeteries"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "for she has become permitted to him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62
+    ],
+    "quote": "שהרי נאסרה עליו"
+   },
+   "problem": "Rashi says she has become forbidden to him. That is why the scholars go along.",
+   "fix": "for she has become forbidden to him"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 729,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page",
+  "Rashi's outside references (Moed Katan 27b, Sotah 27b) and the Sotah 7a citation in the shown English, beyond what the packet shows"
+ ]
+}

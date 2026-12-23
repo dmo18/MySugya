@@ -1,0 +1,331 @@
+{
+ "reviewId": "mc1-79b-c4",
+ "daf": "79b",
+ "pageReading": "Lines 1-5: baraita, who takes from whom; Rabbi Yaakov: he takes from them without proof; Rabbi Natan: proof falls on the one claiming other than his present state. Lines 6-15: Gemara suggests Rav follows Rabbi Natan and Shmuel Rabbi Yaakov; each answers that his view fits the other tanna. Lines 15-19: suggests the two baraitot on a daughter betrothed by her father and herself follow Rav and Shmuel; answered that both follow Shmuel (contradicts or not). Lines 20-27: perhaps Rav and Shmuel also agree; objection from Shmuel's annoyance at Rav Yosef; perhaps that was where she contradicted him. Lines 27-30: Ameimar (via Mar Zutra) rules like Shmuel, Rav Ashi like Rav, halacha like Rav. Lines 30-39: Mishnah, four cases of proof for wife and children. Lines 40-41: Rabba bar Rav Huna, children clinging to her. Lines 41-47: baraita, adults vs minors, one vs two wives. Line 47: Reish Lakish begins; line 48 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].argumentFlow[3].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "נימא רב דאמר כרבי נתן"
+   },
+   "problem": "The text speaks of three cases and three disputes, but the lines set only two side by side: the gift case (Rabbi Yaakov and Rabbi Natan) and the girl's case (Rav and Shmuel).",
+   "fix": "two cases / two disputes"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "עליה לאיתויי ראיה אבל הכא"
+   },
+   "problem": "No line of this topic states any ruling; the passage is an analytical exchange, and the write-up invents a halachic conclusion.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 added rule contradicted by the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "והילכתא כוותיה דרב"
+   },
+   "problem": "Nothing on the page states such a rule, and the ruling like Rav goes by her present state and does not treat the doubt stringently (Shmuel is the one concerned for both betrothals).",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "מאי לאו חד"
+   },
+   "problem": "The question whether one baraita is like Rav and one like Shmuel is asked by the anonymous Gemara; Rav Ashi appears only at the ruling.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "P8 names",
+   "quote": "Rabba bar Reish Lakish",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "אמר רבה בר רב הונא"
+   },
+   "problem": "The statement about children who cling to her is by Rabba bar Rav Huna, not Rabba bar Reish Lakish.",
+   "fix": "Rabba bar Rav Huna"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].argumentFlow[7].speaker",
+    "sugyot[2].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Huna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47
+    ],
+    "quote": "אמר ריש לקיש"
+   },
+   "problem": "The statement that begins at the foot of the amud is Reish Lakish's, not Rav Huna's.",
+   "fix": "Reish Lakish"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "the cases where the baraita says he needs no proof for the children",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "דקתני מתניתין"
+   },
+   "problem": "Rashi says 'all of them' refers to what the Mishnah teaches, not a baraita.",
+   "fix": "the cases where the Mishnah says he needs no proof for the children"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added rule beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "מביא ראיה על הבנים ואינו מביא ראיה על"
+   },
+   "problem": "The Mishnah states when proof is needed; it says nothing about a general rule that doubts are treated stringently.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "their wisdom and to permit a woman who is possibly married.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "מדלא שייר מידי"
+   },
+   "problem": "This English belongs to Rashi line 33 and does not translate this line.",
+   "fix": "by not leaving anything over, he was giving instructions because of death. But if he was healthy, his gift is a gift."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "by not leaving anything over, that he was giving instructions because of death.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "חכמתם ולהתיר ספק"
+   },
+   "problem": "This English belongs to Rashi line 3 and does not translate this line.",
+   "fix": "their wisdom and to permit a woman who is possibly married."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "and do not need to have their lineage established by witnesses.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "אזיל בתר השתא"
+   },
+   "problem": "This English belongs to Rashi line 47 and does not translate this line.",
+   "fix": "go by the present, but rather we say: perhaps"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "go by the present, but rather we say: perhaps",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47
+    ],
+    "quote": "ואין צריכים לייחס"
+   },
+   "problem": "This English belongs to Rashi line 15 and does not translate this line.",
+   "fix": "and do not need to have their lineage established by witnesses. \"He brings"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "to her. The Sages taught: \"I married a woman",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "וסומך על בינתו"
+   },
+   "problem": "This English belongs to Rashi line 60 and does not translate this line.",
+   "fix": "and he relies on his understanding to permit a doubtful case and to say:"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "and he relies on his understanding to permit a doubtful case and to say:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60
+    ],
+    "quote": "נשאתי אשה במדינת"
+   },
+   "problem": "This English belongs to Rashi line 36 and does not translate this line.",
+   "fix": "to her. The Sages taught: \"I married a woman"
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "and that the children cling to her",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53,
+     54
+    ],
+    "quote": "שהרי כרוכין אחריה"
+   },
+   "problem": "The wording reads as if he must show that the children cling to her; Rashi gives the clinging as the reason no proof is needed for them.",
+   "fix": "Rashi explains that he must show her lineage is good; no proof is needed for the children, since they cling to her.",
+   "doubt": true
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].text"
+   ],
+   "severity": "S3",
+   "rule": "P5 inference",
+   "quote": "sets this aside",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "אמאי קפיד"
+   },
+   "problem": "Rashi's comment on 'why was he upset' does not mention the Gemara's 'perhaps'; that it sets the suggestion aside is the write-up's own inference.",
+   "fix": "Rashi, on the words \"why was he upset,\" argues that the disagreement must be where she does not contradict him.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 100,
+  "rashiLinesChecked": 67,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Rashi on 79a cited in sugyot[0].prerequisiteKnowledge[0] is not in the packet.",
+  "Scripture or Bava Batra 146b reference in Rashi was not looked up.",
+  "Vilna layout was not compared with a scan."
+ ]
+}

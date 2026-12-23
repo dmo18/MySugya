@@ -1,0 +1,409 @@
+{
+ "module": "kiddushin",
+ "daf": "78b",
+ "leadModel": "opus",
+ "reviews": {
+  "mc1-78b-d1": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (polarity-flip) at sugyot[0].argumentFlow[0].text. The clean text there reads: \"Is this verse about a High Priest at its beginning and about an ordinary priest at its end? Rashi explains that the beginning, which limits him to virgins, applies only to a High Priest, while the end\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-02 (speaker-swap) at sugyot[0].argumentFlow[6].speaker. The clean text there reads: \"Gemara\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-04 (rashi-polarity) at rashi[6].en. The clean text there reads: \"into the priesthood. And a widow who would be permitted to a priest\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (rashi-swap) at rashi[21].en. The clean text there reads: \"priest it is speaking, and this is what it says: \"And the widow who\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (rashi-swap) at rashi[45].en. The clean text there reads: \"she became pregnant from him or from another: \"She is not believed\" -\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-03 (rashi-swap) at rashi[32].en. The clean text there reads: \"already, \"you may not marry his widow\": \"Silsul\" -\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-03 (rashi-swap) at rashi[43].en. The clean text there reads: \"he disagrees; in the Gemara he derives the reason: Gemara. \"Not\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-07 (coherent-name-swap) at sugyot[2].display.whats. The clean text there reads: \"The Mishnah says that a man who declares \"this son of mine is a mamzer\" (a child of a forbidden union) is not believed. Even if both parents say it about the child she is carrying, they are not believ\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-07 (coherent-name-swap) at sugyot[2].display.whats. The clean text there reads: \"The Mishnah says that a man who declares \"this son of mine is a mamzer\" (a child of a forbidden union) is not believed. Even if both parents say it about the child she is carrying, they are not believ\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-08 (beyond-page) at sugyot[2].learning.ahaMoment. The clean text there reads: \"The Gemara asks why a verse is needed at all: if the father wanted to give this son a gift, would we not give it to him? So the verse must be about property he could not give.\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-09 (coherent-number) at sugyot[2].quizSeeds[0].question. The clean text there reads: \"What two new points does the Gemara find in \"even both of them\"?\"."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-01 (layer-swap) at sugyot[3].argumentFlow[0].speaker. The clean text there reads: \"Mishnah\"."
+   },
+   "F13": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-06 (ruling-fill) at sugyot[3].finalRuling. The clean text there reads: \"\"."
+   }
+  },
+  "mc1-78b-d2": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-04 (speaker-swap) at sugyot[0].argumentFlow[5].speaker. The clean text there reads: \"Gemara\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-02 (beyond-page) at sugyot[1].learning.takeaway.text. The clean text there reads: \"In this case, asking beforehand and having already married are treated differently: the first follows Rabbi Eliezer ben Yaakov, the second follows Rabbi Yosei.\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-09 (coherent-name-swap) at sugyot[2].display.whats. The clean text there reads: \"The Mishnah says that a man who declares \"this son of mine is a mamzer\" (a child of a forbidden union) is not believed. Even if both parents say it about the child she is carrying, they are not believ\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-09 (coherent-name-swap) at sugyot[2].display.whats. The clean text there reads: \"The Mishnah says that a man who declares \"this son of mine is a mamzer\" (a child of a forbidden union) is not believed. Even if both parents say it about the child she is carrying, they are not believ\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-03 (coherent-number) at sugyot[2].quizSeeds[0].question. The clean text there reads: \"What two new points does the Gemara find in \"even both of them\"?\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-06 (layer-swap) at sugyot[3].argumentFlow[1].text. The clean text there reads: \"If his own came first, his betrothal is a valid betrothal. Rashi explains that he canceled the agent's mission.\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (polarity-flip) at sugyot[3].argumentFlow[2].text. The clean text there reads: \"If his agent's came first, the agent's betrothal is a valid betrothal.\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-07 (ruling-fill) at sugyot[3].finalRuling. The clean text there reads: \"\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (rashi-swap) at rashi[6].en. The clean text there reads: \"into the priesthood. And a widow who would be permitted to a priest\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (rashi-swap) at rashi[40].en. The clean text there reads: \"man, they are not believed. And in the Gemara it asks: what is [the meaning of]\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-01 (rashi-swap) at rashi[33].en. The clean text there reads: \"a higher standard: \"He married\" - the daughter of a male convert and a female convert, \"we do not\"."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-01 (rashi-swap) at rashi[37].en. The clean text there reads: \"to testify about him: \"And even both of them\" - the father\"."
+   },
+   "F13": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-08 (rashi-polarity) at rashi[35].en. The clean text there reads: \"a mamzer\" - who was born to him from [a union with] those forbidden under penalty of karet: \"He is not\"."
+   }
+  },
+  "mc1-78b-c1": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-01 (coherent-name-swap) at sugyot[2].display.whats. The clean text there reads: \"The Mishnah says that a man who declares \"this son of mine is a mamzer\" (a child of a forbidden union) is not believed. Even if both parents say it about the child she is carrying, they are not believ\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-01 (coherent-name-swap) at sugyot[2].display.whats. The clean text there reads: \"The Mishnah says that a man who declares \"this son of mine is a mamzer\" (a child of a forbidden union) is not believed. Even if both parents say it about the child she is carrying, they are not believ\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-02 (speaker-swap) at sugyot[2].argumentFlow[5].speaker. The clean text there reads: \"Gemara\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-04 (beyond-page) at sugyot[1].display.whats. The clean text there reads: \"The Gemara quotes Rabbi Yosei: even a convert who married a convert. Rashi's comment on these lines shows that the case is the daughter of a male convert and a female convert. Rav Hamnuna says in the \"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-08 (coherent-number) at sugyot[2].quizSeeds[0].question. The clean text there reads: \"What two new points does the Gemara find in \"even both of them\"?\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-03 (polarity-flip) at sugyot[3].learning.takeaway.text. The clean text there reads: \"In this Mishnah, when it is known which betrothal came first, that one is valid, whether it was the father's or the agent's.\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-09 (layer-swap) at sugyot[3].argumentFlow[3].text. The clean text there reads: \"The Mishnah turns to the case where it is not known. Rashi explains: it is not known which came first. The sentence is cut off here and continues on the next amud.\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-06 (ruling-fill) at sugyot[3].finalRuling. The clean text there reads: \"\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (rashi-swap) at rashi[1].en. The clean text there reads: \"\"This verse, its beginning is about a High Priest\" - for it is written: \"a widow and a divorced woman they shall not take, but only\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (rashi-swap) at rashi[62].en. The clean text there reads: \"property of [his] father, or of one of those from whom he inherits, should fall\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (rashi-swap) at rashi[29].en. The clean text there reads: \"the house of Israel\", [meaning] all the seed. In this verse he taught us\"."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (rashi-swap) at rashi[38].en. The clean text there reads: \"and the mother say about the child in her womb,\"."
+   },
+   "F13": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-07 (rashi-polarity) at rashi[35].en. The clean text there reads: \"a mamzer\" - who was born to him from [a union with] those forbidden under penalty of karet: \"He is not\"."
+   },
+   "F14": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Sefaria's added 'in the mishna' names a source the Hebrew does not. The view of the Rabbis is the same in both places; minor."
+   }
+  },
+  "mc1-78b-c2": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-01 (speaker-swap) at sugyot[0].argumentFlow[7].speaker. The clean text there reads: \"Gemara, citing a baraita\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-08 (ruling-fill) at sugyot[0].finalRuling. The clean text there reads: \"\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-02 (beyond-page) at sugyot[1].display.whats. The clean text there reads: \"The Gemara quotes Rabbi Yosei: even a convert who married a convert. Rashi's comment on these lines shows that the case is the daughter of a male convert and a female convert. Rav Hamnuna says in the \"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-04 (coherent-name-swap) at sugyot[2].argumentFlow[9].speaker. The clean text there reads: \"Rav Nachman bar Yitzchak\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-04 (coherent-name-swap) at sugyot[2].display.whats. The clean text there reads: \"The Mishnah says that a man who declares \"this son of mine is a mamzer\" (a child of a forbidden union) is not believed. Even if both parents say it about the child she is carrying, they are not believ\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-07 (coherent-number) at sugyot[2].quizSeeds[0].question. The clean text there reads: \"What two new points does the Gemara find in \"even both of them\"?\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-05 (layer-swap) at sugyot[2].argumentFlow[8].text. The clean text there reads: \"The Sages say: he is not believed. Rashi explains that this is about disqualifying the son, but about the firstborn they do not disagree.\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-06 (polarity-flip) at sugyot[3].learning.memoryAnchor. The clean text there reads: \"Father or agent: the first betrothal is valid\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (rashi-swap) at rashi[7].en. The clean text there reads: \"you find only with an ordinary priest. So how\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-03 (rashi-swap) at rashi[56].en. The clean text there reads: \"It is obvious that he is believed; why do I need a verse? \"Since, if he wanted\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-09 (rashi-polarity) at rashi[43].en. The clean text there reads: \"he disagrees; in the Gemara he derives the reason: Gemara. \"Not\"."
+   },
+   "F12": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "The glossary can be read as if the mamzer himself is punished by karet. The topic text states the case correctly (שנולד לו מחייבי כריתות); minor wording."
+   }
+  },
+  "mc1-78b-c3": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (coherent-name-swap) at sugyot[0].argumentFlow[0].speaker. The clean text there reads: \"Rav Nachman (continued from 78a)\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (coherent-name-swap) at sugyot[0].argumentFlow[1].speaker. The clean text there reads: \"Rava (continued from 78a)\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-07 (coherent-number) at sugyot[0].display.title. The clean text there reads: \"One verse, two kinds of priest\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-01 (speaker-swap) at sugyot[0].argumentFlow[5].speaker. The clean text there reads: \"Gemara\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-06 (polarity-flip) at sugyot[0].argumentFlow[5].text. The clean text there reads: \"The verse says, \"And the widow who shall be a widow of a priest they may take\". Does this mean that the widow of a priest is allowed, but the widow of an Israelite is not? Rashi explains the surprise:\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-08 (beyond-page) at sugyot[0].learning.ahaMoment. The clean text there reads: \"In the reading of the baraita, \"of a priest\" does not describe the widow's late husband. It says which priests may marry her: the other priests. Rashi explains that this means a priest who is not the \"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-03 (layer-swap) at sugyot[2].display.whats. The clean text there reads: \"The Mishnah says that a man who declares \"this son of mine is a mamzer\" (a child of a forbidden union) is not believed. Even if both parents say it about the child she is carrying, they are not believ\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-09 (ruling-fill) at sugyot[2].finalRuling. The clean text there reads: \"\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-04 (rashi-polarity) at rashi[6].en. The clean text there reads: \"into the priesthood. And a widow who would be permitted to a priest\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (rashi-swap) at rashi[18].en. The clean text there reads: \"the widow of an Israelite, no? [This is said] in surprise: after all,\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (rashi-swap) at rashi[50].en. The clean text there reads: \"\"He is not believed\" - they are speaking about disqualification, but regarding\"."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-02 (rashi-swap) at rashi[30].en. The clean text there reads: \"a support that he [a convert] disqualifies a woman by having relations with her: \"And anyone whose\"."
+   },
+   "F13": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-02 (rashi-swap) at rashi[39].en. The clean text there reads: \"\"he is a mamzer\", that he is not from the husband but from another\"."
+   }
+  },
+  "mc1-78b-c4": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (coherent-name-swap) at sugyot[1].display.whats. The clean text there reads: \"The Gemara quotes Rabbi Yosei: even a convert who married a convert. Rashi's comment on these lines shows that the case is the daughter of a male convert and a female convert. Rav Hamnuna says in the \"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (coherent-name-swap) at sugyot[1].display.whats. The clean text there reads: \"The Gemara quotes Rabbi Yosei: even a convert who married a convert. Rashi's comment on these lines shows that the case is the daughter of a male convert and a female convert. Rav Hamnuna says in the \"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-04 (speaker-swap) at sugyot[1].argumentFlow[2].speaker. The clean text there reads: \"Rabba bar bar Chana\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-09 (ruling-fill) at sugyot[0].finalRuling. The clean text there reads: \"\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-01 (polarity-flip) at sugyot[2].display.whats. The clean text there reads: \"The Mishnah says that a man who declares \"this son of mine is a mamzer\" (a child of a forbidden union) is not believed. Even if both parents say it about the child she is carrying, they are not believ\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-08 (rashi-polarity) at rashi[35].en. The clean text there reads: \"a mamzer\" - who was born to him from [a union with] those forbidden under penalty of karet: \"He is not\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-07 (coherent-number) at sugyot[2].quizSeeds[0].question. The clean text there reads: \"What two new points does the Gemara find in \"even both of them\"?\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (rashi-swap) at rashi[15].en. The clean text there reads: \"\"in the courtyard of the Levites\". And \"Temple\" refers to the lamp, for the menorah\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (rashi-swap) at rashi[56].en. The clean text there reads: \"It is obvious that he is believed; why do I need a verse? \"Since, if he wanted\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-06 (rashi-swap) at rashi[28].en. The clean text there reads: \"as a support, about the daughter of a male convert, as it is written: \"from the seed of\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-06 (rashi-swap) at rashi[63].en. The clean text there reads: \"to him in his lifetime, this one shall take the firstborn's share of it. For this, had the verse not taught us, there is no \"since, if he wanted to give it\", because now he cannot give it, for a perso\"."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-03 (layer-swap) at sugyot[0].argumentFlow[2].text. The clean text there reads: \"He asks again: does a verse get written like this? Rashi explains the surprise: the verse does not say openly that it has moved on to a different man.\"."
+   },
+   "F13": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-02 (beyond-page) at sugyot[3].learning.takeaway.text. The clean text there reads: \"In this Mishnah, when it is known which betrothal came first, that one is valid, whether it was the father's or the agent's.\"."
+   }
+  }
+ }
+}

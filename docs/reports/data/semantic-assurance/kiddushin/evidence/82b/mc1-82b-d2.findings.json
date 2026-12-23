@@ -1,0 +1,221 @@
+{
+ "reviewId": "mc1-82b-d2",
+ "daf": "82b",
+ "pageReading": "Line 1: end of Rav Yehuda's answer from 82a, needlework in furrows. Lines 1-8: baraita, Rabbi: no trade passes from the world, fortunate or woe by the parents' trade; the world needs perfumer and tanner, males and females, and one side of each is called fortunate. Lines 8-12: Rabbi Meir: teach a clean and easy trade and ask mercy of the One who owns wealth; poverty and wealth are not from the trade; Haggai 2:8. Lines 12-16: Mishnah heading, then baraita of Rabbi Shimon ben Elazar: deer, lion and fox have no such jobs yet are supported without pain; he was created to serve his Maker and should be too, but his deeds cut off his livelihood; Jeremiah 5:25. Lines 16-20: Mishnah heading, then baraita of Rabbi Nehorai: only Torah, since a trade stands by a person only in youth; verses for youth (Isaiah 40:31) and old age (Psalms 92:15). Line 21: close of the chapter and the tractate. Nothing is left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en",
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "\"A deer drying figs\" - one who dries cut figs in the field. \"A porter\" - one who carries loads. \"Every\" ... \"A needle of furrows\" - a furrow needle, \"brosder\" [embroidery] in the vernacular [Old French], whose stitches",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "מחטא דתלמיותא. מחט תלמיית"
+   },
+   "problem": "The English of Rashi lines 1 and 6 is exchanged: each line shows the translation of the other line's Hebrew.",
+   "fix": "rashi[1].en: \"A needle of furrows\" - a furrow needle, \"brosder\" [embroidery] in the vernacular [Old French], whose stitches | rashi[6].en: \"A deer drying figs\" - one who dries cut figs in the field. \"A porter\" - one who carries loads. \"Every\""
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en",
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "\"They shall be full of sap and fresh,\" etc. ... are made furrow by furrow, row by row, like the furrows of a plow. \"That passes\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "עשויות תלמים תלמים שורות שורות"
+   },
+   "problem": "The English of Rashi lines 2 and 11 is exchanged: each line shows the translation of the other line's Hebrew.",
+   "fix": "rashi[2].en: are made furrow by furrow, row by row, like the furrows of a plow. \"That passes\" | rashi[11].en: \"They shall be full of sap and fresh,\" etc."
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en",
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "We will return to you, [chapter] \"Ten lineages,\" and Tractate Kiddushin is finished. ... \"from the world\" - that ceases from the world. Whether it is clean or whether it is repulsive,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     3
+    ],
+    "quote": "שבטילה מן העולם בין שהיא נקיה"
+   },
+   "problem": "The English of Rashi lines 3 and 12 is exchanged: each line shows the translation of the other line's Hebrew.",
+   "fix": "rashi[3].en: \"from the world\" - that ceases from the world. Whether it is clean or whether it is repulsive, | rashi[12].en: We will return to you, [chapter] \"Ten lineages,\" and Tractate Kiddushin is finished."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "He says three more things in the same form ... The three statements stand side by side ... in the example of the three trades",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     8
+    ],
+    "quote": "אי אפשר לעולם בלא בסם ובלא בורסקי"
+   },
+   "problem": "The count should be two in each place. After the parents saying Rabbi adds two sayings (perfumer and tanner; males and females), the topic holds two statements (Rabbi's and Rabbi Meir's; the text itself goes on with \"either\"), and the example names two trades, perfumer and tanner.",
+   "fix": "He says two more things in the same form. / The two statements stand side by side. / in the example of the two trades"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yehuda (continued from 82a)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     11
+    ],
+    "quote": "שאין עניות מן האומנות ואין עשירות מן"
+   },
+   "problem": "The reason about poverty and wealth is part of Rabbi Meir's statement that opens on line 8 (ר\"מ אומר). Rav Yehuda's words are only the needlework answer on line 1.",
+   "fix": "Rabbi Meir"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "שהרעותי את מעשי וקיפחתי את פרנסתי"
+   },
+   "problem": "Nothing on the page speaks of later generations or of a practice; the statement is a reflection about livelihood and ends with a verse.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "שהרעותי את מעשי וקיפחתי את פרנסתי"
+   },
+   "problem": "The topic is an aggadic reflection. The page states no ruling and no halacha, so the bottom line must be empty.",
+   "fix": "Empty string."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "הדרן עלך עשרה יוחסין וסליקא לה מסכת קידושין"
+   },
+   "problem": "Nothing in this topic deals with doubt or with stringency; the lines are about trades, Torah and the end of the tractate.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "Rabbi Nehorai's statement ends with the Mishnah about old age",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     20
+    ],
+    "quote": "בזקנותו מהו אומר עוד ינובון בשיבה"
+   },
+   "problem": "The baraita ends with a verse about old age (Psalms 92:15), not with a Mishnah.",
+   "fix": "Rabbi Nehorai's statement ends with the verse about old age"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "Gemara, quoting the baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "מניח אני כל אומנות וכו': תניא"
+   },
+   "problem": "The step is the heading quoted from the Mishnah (82a lines 26 to 27), marked by וכו'. The baraita starts only afterwards, with תניא. The same topic's summary text also says the words are from the Mishnah.",
+   "fix": "Gemara, quoting the Mishnah"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 240,
+  "rashiLinesChecked": 12,
+  "segmentsChecked": 6
+ },
+ "notChecked": [
+  "The Tosefta references in the shown English (5:12, 5:13, 5:14) cannot be checked from the packet.",
+  "The Old French word in Rashi line 1 was not checked against an outside source."
+ ]
+}

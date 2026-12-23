@@ -1,0 +1,303 @@
+{
+ "reviewId": "mc1-76b-c2",
+ "daf": "76b",
+ "pageReading": "L1-2: continuation from 76a, the teaching is set as a Levite or Israelite woman; the baraita does not dispute, 'one more' = one pair. L3-7: Rav Yehuda in Rav's name, the Mishnah is Rabbi Meir, the Sages presume all families fit; objection from Rav Chama bar Gurya in Rav's name (our Mishnah: when an objection is raised); whoever taught one did not teach the other. L7-12: second version, the same report, and Rav Chama: if an objection is raised one must check. L12-20: why no checking above the altar (they checked him), the platform (those who traced lineage sat there), the Sanhedrin (Rav Yosef: clean of blemish; Mareimar: verse; maybe actual blemish; Rav Acha bar Yaakov: 'with you'; maybe Divine Presence; Rav Nachman: 'bear with you'). L20-26: public officers, contradiction from mamzer fit for monetary cases, Abaye: Jerusalem, so Rav Shimon bar Zeira; charity collectors quarrel so talk would surface. L26-34: host of Rav Adda bar Ahava, a convert, quarrels with Rav Beivai over city authority; Rav Yosef: all appointments from your brothers; mother from Israel counts; Rav Beivai matters of Heaven, the other city matters; Abaye: host someone like Rav Adda. L34-36: Rabbi Zeira and Rabba bar Avuh dealt with converts; West not even measures, Neharde'a not even irrigation. L36-40: Rabbi Yosei, they check then sign; Rabbi Chanina ben Antigonus, troops of David (Shmuel), verse (Rav Yosef), merit (Rav). L40-46: Zelek and Uriah lived in those places; Ittai objection; four hundred youths, answered that they went to frighten. L47: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Nachman",
+   "hebrew": {
+    "src": "g",
+    "lines": 17,
+    "quote": "אמר מרימר מאי קראה"
+   },
+   "problem": "The verse 'You are all fair, my love' is brought by Mareimar, not Rav Nachman.",
+   "fix": "Mareimar"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three groups are explained differently",
+   "hebrew": {
+    "src": "g",
+    "lines": 24,
+    "quote": "בירושלים: וגבאי צדקה משיאים"
+   },
+   "problem": "The topic explains two groups, public officers and charity collectors (the field itself names only two, and finalRuling says two).",
+   "fix": "The two groups are explained differently"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "כיון דמנצו בהדי אינשי"
+   },
+   "problem": "The lines state no ruling that the halacha follows a conclusion; the field turns the write-up's own analytical summary into a halachic bottom line.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer / wrong direction",
+   "quote": "It says the baraita is speaking of Jerusalem",
+   "hebrew": {
+    "src": "g",
+    "lines": 23,
+    "quote": "אמר אביי בירושלים"
+   },
+   "problem": "Abaye's 'in Jerusalem' limits the Mishnah's line about public officers, not the teaching that includes a mamzer (which he leaves general); other fields say the Mishnah.",
+   "fix": "It says the Mishnah is speaking of Jerusalem."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[0].text",
+    "sugyot[3].argumentFlow[4].text",
+    "sugyot[3].argumentFlow[5].speaker",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].visualizableElements[0].item",
+    "sugyot[3].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8",
+   "quote": "he and Abaye quarreled over who would run the affairs of the city",
+   "hebrew": {
+    "src": "g",
+    "lines": 27,
+    "quote": "מנצי איהו ורב ביבי"
+   },
+   "problem": "Rav Beivai and Abaye are exchanged through the topic: the host quarreled with Rav Beivai and Rav Beivai gets matters of Heaven, while the closing advice about hosting is Abaye's (line 32, אמר אביי).",
+   "fix": "Rav Beivai quarreled with the host and takes matters of Heaven; Abaye draws the advice about whom to host (step 6 speaker: Abaye)."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction",
+   "quote": "Rav Yosef disagrees that the verse's words fit him",
+   "hebrew": {
+    "src": "g",
+    "lines": 31,
+    "quote": "אמו מישראל מקרב אחיך קרינא ביה"
+   },
+   "problem": "Rav Yosef says the opposite: one whose mother is from Israel is called 'from among your brothers'.",
+   "fix": "Rav Yosef answers that the verse's words do fit him."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently",
+   "hebrew": {
+    "src": "g",
+    "lines": 46,
+    "quote": "דאזלי לבעותי עלמא"
+   },
+   "problem": "Nothing on the page or in Rashi mentions any rule about doubts; the sentence is invented.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation / P7",
+   "quote": "that\" - and they are amoraim, Rav Yehuda and Rav",
+   "hebrew": {
+    "src": "r",
+    "lines": 2,
+    "quote": "מי לימא פליגא"
+   },
+   "problem": "The English belongs to Rashi line 9; line 2 says: 'Shall we say it disagrees' with our Mishnah, what is 'one more is added' that our Mishnah teaches: 'pair'.",
+   "fix": "\"Shall we say it disagrees\" - with our Mishnah. \"What is 'one more is added'\" - that our Mishnah teaches: \"One"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation / P7",
+   "quote": "\"Shall we say it disagrees\" - with our Mishnah",
+   "hebrew": {
+    "src": "r",
+    "lines": 9,
+    "quote": "ואמוראי נינהו רב יהודה ורב"
+   },
+   "problem": "The English belongs to Rashi line 2; line 9 says that they are amoraim, Rav Yehuda and Rav (Chama).",
+   "fix": "that\" - and they are amoraim, Rav Yehuda and Rav"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation / P7",
+   "quote": "(Numbers 10), [which the Aramaic renders] \"a place to lodge\"",
+   "hebrew": {
+    "src": "r",
+    "lines": 5,
+    "quote": "ולא שמעידים עדות גמורה"
+   },
+   "problem": "The English belongs to Rashi line 43; line 5 says 'of disqualification, and not that they give full testimony'.",
+   "fix": "of disqualification; and this does not mean that they give full testimony,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation / P7",
+   "quote": "of disqualification; and this does not mean that they give full testimony",
+   "hebrew": {
+    "src": "r",
+    "lines": 43,
+    "quote": "אתר בית משרי"
+   },
+   "problem": "The English belongs to Rashi line 5; line 43 cites Numbers 10 and its Aramaic 'a place of lodging', then 'Would deal'.",
+   "fix": "(Numbers 10), [which the Aramaic renders] \"a place to lodge\". \"Would deal"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation / P7",
+   "quote": "Ittai the Gittite, who was an idol worshipper, came and annulled the idol status",
+   "hebrew": {
+    "src": "r",
+    "lines": 54,
+    "quote": "שתסייעם זכות אבותם"
+   },
+   "problem": "The English belongs to Rashi line 60; line 54 says 'as it explains, so that the merit of their fathers would help them'.",
+   "fix": "as [the Gemara] explains, so that the merit of their fathers would help them"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation / P7",
+   "quote": "as [the Gemara] explains, so that the merit of their fathers would help them",
+   "hebrew": {
+    "src": "r",
+    "lines": 60,
+    "quote": "בא אתי הגיתי שהיה עובד כוכבים"
+   },
+   "problem": "The English belongs to Rashi line 54; line 60 is about Ittai annulling the idol status of the crown of Milkom, and then 'Youths' that David had in his troops.",
+   "fix": "Ittai the Gittite, who was an idol worshipper, came and annulled the idol status of the crown of Milkom, which is the name of the abomination of the Ammonites. \"Youths\" - David had young men in his troops,"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[4].text"
+   ],
+   "severity": "S3",
+   "rule": "S3 secondary detail left out",
+   "quote": "families of charity collectors may marry",
+   "hebrew": {
+    "src": "g",
+    "lines": 24,
+    "quote": "וגבאי צדקה משיאים"
+   },
+   "problem": "The Mishnah's point is that they may marry into the priesthood without checking; 'may marry' alone drops this.",
+   "fix": "may marry into the priesthood without being checked"
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "The verses \"with you\" are easily taken as being about bodily blemishes",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "עמך בדומים לך"
+   },
+   "problem": "The 'with you' verses say nothing about blemishes; it is the 'no blemish in you' verse that could be read that way.",
+   "fix": "The word 'blemish' is easily taken as a bodily blemish; the 'with you' verses are read as about lineage.",
+   "doubt": true
+  },
+  {
+   "id": "F16",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-076b-l43].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 added gloss",
+   "quote": "born to women captured in war, who were therefore gentiles",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-076b-l43",
+    "quote": "בְּנֵי יְפַת תּוֹאַר הָיוּ"
+   },
+   "problem": "The Hebrew does not call them gentiles; Rashi says that because of their mothers they behaved according to gentile practices.",
+   "fix": "born to women captured in war, and therefore followed gentile practices",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 170,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Rashi's Aramaic terms in entries 40-42 (guard, water channel, gate leaves) checked for sense only",
+  "Verse references checked from memory, not against an outside text"
+ ]
+}

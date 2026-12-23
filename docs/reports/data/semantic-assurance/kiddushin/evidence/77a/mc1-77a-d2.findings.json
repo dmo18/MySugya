@@ -1,0 +1,308 @@
+{
+ "reviewId": "mc1-77a-d2",
+ "daf": "77a",
+ "pageReading": "Lines 1-9 Mishnah: a male chalal's daughter is unfit for the priesthood forever; Israelite man with chalalah, daughter fit; chalal with Israelite woman, daughter unfit. R. Yehuda (4-5): a male convert's daughter is like a male chalal's daughter. R. Eliezer ben Yaakov (5-9): fit if one parent is an Israelite, unfit if both are converts; converts and freed slaves alike even to ten generations until the mother is from Israel. R. Yosei (9): fit even from two converts.\nLines 9-11: 'forever' excludes the comparison to the Egyptian and Edomite. Lines 11-14: R. Yochanan in the name of R. Shimon, 'among his people' in two verses, males and not females. Lines 14-17: High Priest's daughter unfit ('his offspring'), son's daughter unfit (link), daughter's daughter fit (else the gezerah shavah is idle). Lines 17-19: the repeated clause is there to match its partner. Lines 19-23: not like R. Dostai ben Yehuda, and his reason, one people and not two.\nLines 23-29 baraita: she herself is profaned by kal vachomer from the offspring; the man as counterexample; answered; or from the verse, one who was fit and was profaned. Gemara supplies the refutation: the offspring was formed in transgression.\nLines 29-37 baraita: a chalalah is one born from the unfit. Not 'unfit for him' (remarried divorced wife). Rav Yehuda: unfit for the priesthood. Objection from widow, divorced woman, zonah. Rabba: the one 'mentioned' who had no time of fitness. Rav Yitzchak bar Avin: her basis is in the Torah's words.\nLines 37-43 baraita: triple widow one liability, triple divorced woman one; widow, divorced, chalalah, zonah in order, each; zonah, chalalah, divorced, widowed, one. Gemara asks the case of the triple widow; widows of three men would not fit. Open at the catchword on 43.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "רבי יהודה אומר בת גר זכר כבת"
+   },
+   "problem": "The page has no statement that the halacha follows anything here. The Mishnah records its rules and an undecided dispute about converts, and the topic's own resolution says the dispute is left undecided.",
+   "fix": "Leave finalRuling empty, or give only the Mishnah's undisputed rule in its name, without 'The halacha follows this conclusion' and without the dispute."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that this is so even if her mother is an Israelite",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "ואפילו מישראלית כבת חלל זכר"
+   },
+   "problem": "Only Rashi says this on the page; the Gemara does not. The quiz of the same topic credits Rashi correctly.",
+   "fix": "Rashi explains that this is so even if her mother is an Israelite, and that she is unfit for the priesthood."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     8
+    ],
+    "quote": "רבי אליעזר בן יעקב אומר"
+   },
+   "problem": "The words about converts and freed slaves up to ten generations (lines 8 to 9) continue Rabbi Eliezer ben Yaakov's statement. Rabbi Yehuda holds a convert's daughter unfit even with an Israelite mother. display.whats credits Rabbi Eliezer ben Yaakov.",
+   "fix": "Rabbi Eliezer ben Yaakov"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "לא יחולל זה שהיה כשר ונתחלל"
+   },
+   "problem": "Nothing on the page mentions the Rambam or a later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[3].speaker",
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Yitzchak bar Avin",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "אמר רב יהודה הכי קאמר"
+   },
+   "problem": "The explanation that 'the unfit' means unfit for the priesthood is Rav Yehuda's. The page summary lists the three sages in the right order.",
+   "fix": "Rav Yehuda"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[7].speaker",
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "אמר רב יצחק בר אבין"
+   },
+   "problem": "The explanation of 'mentioned' is by Rav Yitzchak bar Avin, not Rav Yehuda. The source link note on the same step names Rav Yitzchak bar Avin.",
+   "fix": "Rav Yitzchak bar Avin"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "There are three kinds of chalalah in this passage",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "נולדה אין לא נולדה לא"
+   },
+   "problem": "The passage has two kinds, one born so and one who becomes so, and the sentence itself lists only two.",
+   "fix": "There are two kinds of chalalah in this passage"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "he is exempt only once",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "אינו חייב אלא אחת"
+   },
+   "problem": "The Hebrew says he is liable only once, not exempt.",
+   "fix": "he is liable only once"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "45b): one who marries women in transgression is unfit",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "זכרים נפסלו ולא נקבות"
+   },
+   "problem": "This is the English of Rashi line 46. Line 21 says that males were disqualified and not females, and opens the next heading.",
+   "fix": "males were disqualified and not females. \"The daughter of"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "males were disqualified and not females. \"The daughter of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "הנושא נשים בעבירה פסול"
+   },
+   "problem": "This is the English of Rashi line 21. Line 46 quotes the Bekhorot mishnah about one who marries women in transgression.",
+   "fix": "45b): one who marries women in transgression is unfit"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "or with relatives, in illicit relations, and became a zonah.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "בת בנו חלל תישתרי"
+   },
+   "problem": "This is the English of Rashi line 66. Line 25 is about the daughter of his son, a chalal.",
+   "fix": "it helps. \"The daughter of his son\" - [his son who is] a chalal, should be permitted, so that he should have the benefit"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[66].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "should be permitted, so that he should have the benefit",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     66
+    ],
+    "quote": "או לקרובים בעילת זנות ונעשית זונה"
+   },
+   "problem": "This is the English of Rashi line 25. Line 66 explains how she becomes a zonah and that priestly prohibitions make a chalalah but not a zonah.",
+   "fix": "or with relatives, in illicit relations, and became a zonah. For from prohibitions of the priesthood there is a chalalah but there is no zonah, and from other prohibitions she is a zonah but she is not a chalalah, as below. \"She became a zonah\" -"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[67].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "for she was permitted to him as a zonah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     67
+    ],
+    "quote": "שהיתה אסורה עליו משום זונה"
+   },
+   "problem": "Rashi says she was forbidden to the priest because she was a zonah; that is why his relations made her a chalalah.",
+   "fix": "for she was forbidden to him as a zonah"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-077a-l29].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 loose gloss",
+   "quote": "forbidden to this particular man due to a family relationship",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-077a-l29",
+    "quote": "אילימא פסולים לו"
+   },
+   "problem": "Rashi (entries 58 and 59) limits 'unfit for him' to relations that do not make the child a mamzer. A family relationship is the usual case that does, so the added gloss fits Rashi badly.",
+   "fix": "a woman forbidden to this particular man by a prohibition that does not make the child a mamzer",
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-077a-l28].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 bold words not in the Hebrew",
+   "quote": "nevertheless <b>states: “He shall not profane his offspring,”</b>",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-077a-l28",
+    "quote": "אמר קרא לא יחלל"
+   },
+   "problem": "The bold translation includes 'his offspring', but in this segment the Hebrew quotes only 'he shall not profane'.",
+   "fix": "'his offspring' should not be bold here"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 804,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page.",
+  "Talmud cross references in Rashi (Makkot, Yevamot, Bekhorot, Kiddushin 74b and 78a) against those pages, because only this packet was used.",
+  "The pointing of the reread verb differs between segments l27 and l28; I could not check which vowels are right from the packet."
+ ]
+}

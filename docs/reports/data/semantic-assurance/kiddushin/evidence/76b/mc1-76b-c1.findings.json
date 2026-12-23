@@ -1,0 +1,264 @@
+{
+ "reviewId": "mc1-76b-c1",
+ "daf": "76b",
+ "pageReading": "Lines 1-2: end of the sentence begun on 76a (the teaching is about a Levite or an Israelite woman); does the baraita disagree with the Mishnah? No, \"one more\" is one pair. Lines 3-7: Rav Yehuda in Rav's name: this is Rabbi Meir, the Sages presume all families fit; objection from Rav Chama bar Gurya in Rav's name (our Mishnah is where an objection was raised); different teachers. Lines 7-12: second version, both reports stand, and with an objection one must check. Lines 12-15: altar (he was checked before going up) and platform (lineage tracers sat there). Lines 15-20: Sanhedrin: Rav Yosef, clean of any blemish; Mareimar's verse; perhaps an actual blemish; Rav Acha bar Yaakov, \"with you\"; perhaps due to the Divine Presence; Rav Nachman, \"they shall bear with you\". Lines 20-24: public officers; contradiction from \"all are fit to judge monetary cases\", which Rav Yehuda says includes a mamzer; Abaye: in Jerusalem, and so taught Rav Shimon bar Zeira. Lines 24-26: charity collectors quarrel, so a flaw would be known. Lines 26-34: Rav Adda bar Ahava's convert host and Rav Beivai quarrel over running the city; Rav Yosef: all appointments from among your brothers; one whose mother is from Israel qualifies; the work is divided; Abaye's advice on whom to host. Lines 34-36: unattributed reports: Rabbi Zeira and Rabba bar Avuh dealt with them; the West and Neharde'a appointed none even to minor posts. Lines 36-37: Rabbi Yosei: they check and then have people sign. Lines 37-40: Rabbi Chanina ben Antigonus: Shmuel, the troops of the House of David; Rav Yosef's verse; Rav's reason, merit. Lines 40-43: Zelek and Uriah lived in those places; Ittai annulled an idol, no separate reply. Lines 43-46: four hundred youths, sons of beautiful women; they went to frighten people. Line 47: heading of the next Mishnah.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "Shall we say it agrees",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "לימא פליגא"
+   },
+   "problem": "Rashi's lemma is 'shall we say it disagrees' with our Mishnah. The English reverses it.",
+   "fix": "\"Shall we say it disagrees\" - with our Mishnah."
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "people quarrel with them and shame them. \"All appointments\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "חמא אליבא דרב: צריך לבדוק"
+   },
+   "problem": "This is the English of Rashi line 34. The Hebrew here finishes \"Rav Chama, about Rav's view\" and opens the lemma \"one must check\".",
+   "fix": "Chama, [who report differently] about Rav's view. \"One must check"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "[who report differently] about Rav's view. \"One must check",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "מריבין עמהן ומבזין אותן: כל משימות"
+   },
+   "problem": "This is the English of Rashi line 10. The Hebrew here says that people quarrel with the collectors and shame them, then opens the lemma \"all appointments\".",
+   "fix": "people quarrel with them and shame them. \"All appointments\" -"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "And it is of a Sanhedrin that he says this, whether a great one or a small one,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "יושבים. בלשכת הגזית היו יושבים"
+   },
+   "problem": "This is the English of Rashi line 17. The Hebrew here says that they sat in the Chamber of Hewn Stone.",
+   "fix": "they sat\" - in the Chamber of Hewn Stone there sat"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "they sat\" - in the Chamber of Hewn Stone there sat",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "ובסנהדרין קאמר או גדולה או קטנה"
+   },
+   "problem": "This is the English of Rashi line 12. The Hebrew here says that the teaching is about a Sanhedrin, great or small.",
+   "fix": "And it is of a Sanhedrin that he says this, whether a great one or a small one,"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "אם קורא עליו ערער צריך לבדוק אחריה"
+   },
+   "problem": "The lines end with the second version of the reports of Rav. Nothing on the page speaks of later practice or of acceptance.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong source layer",
+   "quote": "The baraita is shown not to disagree with the baraita.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אלא מתניתא נימא פליגא לא מאי עוד אחת זוג אחת"
+   },
+   "problem": "The question is whether the baraita disagrees with the Mishnah (Rashi: \"with our Mishnah\"), not with itself.",
+   "fix": "The baraita is shown not to disagree with the Mishnah."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Abaye said: to include a mamzer.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "ואמר רב יהודה לאיתויי ממזר אמר אביי בירושלים"
+   },
+   "problem": "The two sages are exchanged through the whole topic. Rav Yehuda says that \"all\" includes a mamzer, and Abaye answers that the Mishnah speaks of Jerusalem. The page glossary and the topic's own source note (\"Abaye: in Jerusalem\") also contradict the exchange.",
+   "fix": "Name Rav Yehuda for \"to include a mamzer\" and Abaye for \"in Jerusalem\" in every listed field."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "Rav Yosef disagrees that the verse's words fit him",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "אמו מישראל מקרב אחיך קרינא ביה"
+   },
+   "problem": "Rav Yosef says that one whose mother is from Israel is called \"from among your brothers\". He agrees that the words fit.",
+   "fix": "Rav Adda bar Ahava asks about a man whose mother is from Israel, and Rav Yosef answers that the verse's words fit him."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "במערבא אפילו ריש כורי לא מוקמי מינייהו בנהרדעא אפי' ריש גרגותא"
+   },
+   "problem": "The reports about the West and Neharde'a are unattributed. Abaye's statement was the advice about hosting (lines 32 to 34), which ended before the reports about Rabbi Zeira and Rabba bar Avuh.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].learning.coreMove",
+    "sugyot[4].learning.resolution",
+    "sugyot[4].learning.takeaway.text",
+    "sugyot[4].learning.learningBlocker",
+    "sugyot[4].argumentFlow[9].label",
+    "sugyot[4].argumentFlow[9].text",
+    "sugyot[4].misconceptions[0].misconception",
+    "sugyot[4].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "five hundred youths",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "ארבע מאות ילדים היו לו לדוד"
+   },
+   "problem": "The Gemara says four hundred youths. The page summary, the visual item and the bottom line of this topic also say four hundred.",
+   "fix": "four hundred youths, in every listed field"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "כדי שתהא זכותן וזכות אבותם מסייעתן"
+   },
+   "problem": "The lines give a reason and an answer about David's troops. They state no halacha and no ruling, so the bottom line must be empty.",
+   "fix": "Leave finalRuling empty."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 682,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "Outside sources cited by the page (Tosefta Chagigah, Avodah Zarah 44a) were not opened; verse references were checked from memory only"
+ ]
+}

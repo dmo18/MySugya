@@ -1,0 +1,303 @@
+{
+ "reviewId": "mc1-82a-d1",
+ "daf": "82a",
+ "pageReading": "Line 1: end of Shmuel's statement carried over from 81b, 'all for the sake of Heaven'; Rashi: family affection, not marital, and to please her mother. Lines 1-6 Mishnah: a bachelor and a woman should not become teachers of children; Rabbi Elazar: even one who has no wife; Rabbi Yehuda: a bachelor should not herd and two bachelors should not sleep under one cloak; the Sages permit. Lines 6-10 Gemara: the reason is not the children (baraita said to Rabbi Yehuda) but the mothers and the fathers. Lines 10-14: does Rabbi Elazar mean no wife at all or a wife not living with him; come and hear, even one whose wife is not with him. Lines 14-15: the baraita's reply to Rabbi Yehuda. Lines 15-26 Mishnah: one who deals with women should not be alone with them, no women's trade; Rabbi Meir: clean and easy trade, all by merit; Rabbi Shimon ben Elazar: animals are fed without distress, I corrupted my deeds; Abba Guryan in the name of Abba Gurya: six robbers' trades; Rabbi Yehuda in his name: donkey drivers, camel drivers, sailors, doctors, butchers. Lines 26-35: Rabbi Nehorai, only Torah; verses for youth and old age; Abraham kept the whole Torah. Lines 35-38 Gemara: baraita of trades with women, no king or High Priest, because the trade is lowly and not from unfitness. Lines 38-40: ten things about a bloodletter. Lines 40-42: Bar Kappara, clean and easy trade; what is it; Rav Yehuda's answer is cut off, line 42 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[6].text",
+    "sugyot[1].argumentFlow[8].label",
+    "sugyot[1].argumentFlow[8].text",
+    "sugyot[1].argumentFlow[10].label",
+    "sugyot[1].argumentFlow[10].text",
+    "sugyot[1].misconceptions[1].misconception",
+    "sugyot[1].visualizableElements[1].item",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yehuda says that even a man who has no wife should not. Rabbi Elazar adds that a bachelor should not herd animals",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     4
+    ],
+    "quote": "רבי אלעזר אומר אף מי שאין לו אשה לא ילמד סופרים ר' יהודה אומר לא ירעה רווק בהמה"
+   },
+   "problem": "The two sages are exchanged through the whole topic. The Mishnah gives 'even one who has no wife' to Rabbi Elazar and the herding and one cloak rule to Rabbi Yehuda; the baraita's reply is also said to Rabbi Yehuda (lines 7 and 14), as the source notes and the shown English say.",
+   "fix": "Exchange the names in every listed field: Rabbi Elazar says that even a man who has no wife should not; Rabbi Yehuda says that a bachelor should not herd animals and two bachelors should not sleep under one cloak; the baraita is said to Rabbi Yehuda."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "רבי אלעזר אומר אף מי שאין לו אשה"
+   },
+   "problem": "The speaker of 'even one who has no wife' is Rabbi Elazar, not Rabbi Yehuda.",
+   "fix": "Rabbi Elazar"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Elazar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "ר' יהודה אומר לא ירעה רווק בהמה"
+   },
+   "problem": "The speaker of the herding and one cloak rule is Rabbi Yehuda, not Rabbi Elazar.",
+   "fix": "Rabbi Yehuda"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states: that bachelors are suspected of relations with the boys.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "משום דחשידי רווקים אמשכב זכור דתינוקות"
+   },
+   "problem": "The Gemara says only 'because of the children'. The explanation that bachelors are suspected of relations with them is Rashi's.",
+   "fix": "Rashi explains: that bachelors are suspected of relations with the boys."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[9].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Elazar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "תא שמע אף מי שיש לו ואינה שרויה אצלו"
+   },
+   "problem": "'Come and hear' is the Gemara's own proof from a quoted statement; no named sage speaks here, and the step's own text says the Gemara answers.",
+   "fix": "Gemara, citing a quoted statement"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "טוב שברופאים לגיהנם והכשר שבטבחים שותפו של עמלק"
+   },
+   "problem": "Nothing in the Mishnah or in Rashi on these lines states or derives a general rule about doubts.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "רבי נהוראי אומר מניח אני כל אומנות שבעולם"
+   },
+   "problem": "The page does not rule like Rabbi Nehorai. His words are one view in the Mishnah beside others, and no halachic conclusion is stated.",
+   "fix": "Empty string."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Gemara separates three reasons",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "לא משום דפסילי אלא משום דזיל אומנותיהו"
+   },
+   "problem": "The Gemara sets apart two reasons, unfitness and a lowly trade, not three.",
+   "fix": "The Gemara separates two reasons: the workers are not unfit, but their trade is lowly."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "he is suspected of permitted relations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "וחשוד על העריות"
+   },
+   "problem": "Arayot are forbidden relations. The text says the reverse and contradicts the topic's own quiz answer.",
+   "fix": "he is suspected of forbidden relations"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "to spending. \"And his eye is bad\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "לידי משכב זכור: וחכמים מתירין"
+   },
+   "problem": "The English belongs to Rashi 62 (the bloodletter's eye and eating), not to this line.",
+   "fix": "to relations between males. \"And the Sages permit\" -"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "to relations between males. \"And the Sages permit\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62
+    ],
+    "quote": "ועינו רעה. נותן עיניו בבריאים"
+   },
+   "problem": "The English belongs to Rashi 11, not to this line about the bloodletter.",
+   "fix": "to spending. \"And his eye is bad\" - he sets his eyes on healthy people, that they should fall ill and need him. \"He eats much\" - for he is used to eating with several people every day. \"And passes little\" -"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "of pride; and because people put their lives into his hands, he becomes proud.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55
+    ],
+    "quote": "ואינו יכול לעסוק בה הוא אוכל ממתן שכרה"
+   },
+   "problem": "The English belongs to Rashi 61 (the bloodletter's pride), not to this line about the Torah's reward and 'his ways are bad'.",
+   "fix": "suffering and cannot engage in it eats from the reward it gives, as it is written: \"They will still bear fruit in old age\" [Psalms 92:15]. Gemara: \"His ways are bad\" - his conduct is bad; closeness to him is bad, to make efforts with him so that he should"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "suffering and cannot engage in it eats from the reward it gives",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61
+    ],
+    "quote": "גאוה ובשביל שהבריות מוסרין נפשן לידו הוא מתגאה"
+   },
+   "problem": "The English belongs to Rashi 55, not to this line about the bloodletter's pride and narrow eye.",
+   "fix": "of pride; and because people put their lives into his hands, he becomes proud. \"And his eye is narrow\" - with his money, about spending anything, because he is used to eating with those who have their blood let and is not used"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, wrong addition reverses the sense",
+   "quote": "with two women that we learned [is permitted]",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30,
+     32
+    ],
+    "quote": "בין שתי נשים תנן (לעיל דף פ:) אבל עם שלש או ארבע שפיר דמי"
+   },
+   "problem": "The bracket reverses Rashi. He contrasts: for another man, what we learned as forbidden is being alone with two women, 'but with three or four it is fine'. The word 'but' shows that two women is the forbidden case.",
+   "fix": "whereas for another man, it is [being alone] with two women that we learned [is forbidden]"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 742,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "The place name in segment l22 is spelled differently from Vilna line 22; which spelling is right cannot be decided from the packet.",
+  "The Old French gloss in Rashi 56 and the Tosefta reference in the shown English could not be checked from the packet."
+ ]
+}

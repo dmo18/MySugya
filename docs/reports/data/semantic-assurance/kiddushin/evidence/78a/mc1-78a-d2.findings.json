@@ -1,0 +1,288 @@
+{
+ "reviewId": "mc1-78a-d2",
+ "daf": "78a",
+ "pageReading": "Lines 1-2: end of a statement begun on the previous amud (Rav Ashi): he makes her a zonah, not a chalalah; if he has relations again he makes her a chalalah.\nLines 2-14: Rav Yehuda: a High Priest with a widow is lashed twice, for not taking and not profaning. Why not also for profaning offspring? He did not complete the act. Rava objects from a source: widow and divorcee, two names, and no more? No, two for this and two for that. The end of the source: divorcee and chalutzah, only one. It means one count, still with two names; chalutzah is rabbinic. A baraita derives chalutzah from \"and a woman\"; that is only a support.\nLines 14-25: Abaye: lashed for betrothal and lashed for relations. Rava: lashed only if he had relations, since not taking is because of not profaning. Abaye concedes about one who takes back his divorced wife (betrothal alone, no lashes); Rava concedes about a High Priest and a widow (relations alone, lashes); both concede that relations alone with his divorced wife bring no lashes. Undecided.\nLines 25-37: Rabbi Yehuda: the daughter of a male convert is like the daughter of a male chalal. Argument from chalal, broken and rebuilt with the High Priest, then with a first Egyptian in his place; last objection, they disqualify by relations; Rabbi Yehuda holds a convert does too.\nLines 37-44: Rabbi Eliezer ben Yaakov is quoted; baraita of Rabbi Shimon ben Yochai on a convert under three years and a day, proof from Midian and Pinchas; the Rabbis read it as slaves and maidservants. The Gemara: all expounded one verse (Ezekiel 44:22), four readings. Lines 44-45: Rav Nachman begins to speak to Rava; catchword. Left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].misconceptions[1].misconception",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava says that a High Priest with a widow is lashed twice",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     6
+    ],
+    "quote": "אמר רב יהודה כהן גדול באלמנה לוקה שתים"
+   },
+   "problem": "Rava and Rav Yehuda are exchanged through the whole topic. The ruling of two sets of lashes is Rav Yehuda's (line 2), and the objection is raised by Rava (line 6, מתיב רבא). The page summary, the shown English and topic 3's related link all name Rav Yehuda for the ruling.",
+   "fix": "Write Rav Yehuda wherever this topic names the author of the ruling, and Rava wherever it names the one who objects from the source."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yehuda objects from a source",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     6
+    ],
+    "quote": "מתיב רבא אלמנה וגרושה"
+   },
+   "problem": "The objector is Rava, not Rav Yehuda (same exchange of names as F1, seen at the objection step).",
+   "fix": "Rava objects from a source"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The statement separates the three acts",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "זונה משוי לה חללה לא משוי לה חזר ובא עליה עשאה חללה"
+   },
+   "problem": "The lines have two acts (the first, and חזר ובא עליה) and two statuses (zonah and chalalah). The text says \"three acts\" and \"three separate statuses\", which also contradicts the rest of the topic.",
+   "fix": "\"The statement separates the two acts.\" and \"Zonah and chalalah are two separate statuses here\"."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "לא שני שמות על זה ושני שמות על זה"
+   },
+   "problem": "Nothing in the Gemara or Rashi here speaks of later practice. The Gemara only reads the source this way to answer an objection.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "one of the women permitted to him in this passage",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "אחת מן הפסולות האמורות בענין"
+   },
+   "problem": "Rashi says one of the unfit (forbidden) women listed in the passage. \"Permitted\" reverses it.",
+   "fix": "one of the women forbidden to him in this passage"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that this second case is an Israelite whose divorced wife had since been married to another man.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34,
+     34
+    ],
+    "quote": "ישראל המחזיר גרושתו משנשאת לאחר"
+   },
+   "problem": "The Gemara says only במחזיר גרושתו. That this is an Israelite whose divorced wife had married another man is Rashi's explanation, as the other fields of this topic say.",
+   "fix": "Rashi explains that this second case is an Israelite whose divorced wife had since been married to another man."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     42
+    ],
+    "quote": "וכולן מקרא אחד דרשו"
+   },
+   "problem": "The statement that all of them expounded one verse is the Gemara's. Rabbi Yehuda is one of the sages it describes, and his own reading starts only afterwards (רבי יהודה סבר, line 42).",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: The Gemara traces all four views about converts and the priesthood to one verse",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     44
+    ],
+    "quote": "רבי יהודה סבר עד דאית כל זרע מישראל"
+   },
+   "problem": "No ruling is stated on these lines. The four readings are set side by side, and the topic's own resolution says the Gemara does not decide between them. The field presents a halachic conclusion that the page does not have.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "even when a male convert married a female convert his daughter is fit",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "זונה משוי לה ללקות כהן הבא עליה עוד משום זונה"
+   },
+   "problem": "The English belongs to entry 65 (Rabbi Yosei and Rabbi Shimon on converts). This line explains \"He makes her a zonah\".",
+   "fix": "\"He makes her a zonah\" - so that a priest who has relations with her again is lashed for zonah, since she had"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[65].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "so that a priest who has relations with her again is lashed for zonah, since she had",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     65,
+     65
+    ],
+    "quote": "אפי' גר שנשא גיורת בתו כשרה"
+   },
+   "problem": "The English belongs to entry 1. This line gives Rabbi Yosei's and Rabbi Shimon's views on a convert's daughter and on the convert herself.",
+   "fix": "even when a male convert married a female convert his daughter is fit, but he requires that her conception and birth be in holiness. And Rabbi Shimon declares even the female convert herself fit, provided that she was not of an age for relations"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "is not lashed: This is the reading: \"By way of taking",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14,
+     14
+    ],
+    "quote": "ביבמות דף נג אחד המערה ואחד"
+   },
+   "problem": "The English belongs to entry 52. This line cites Yevamot 53b on one who begins the act.",
+   "fix": "in Yevamot (page 53b): Both one who begins the act and one who"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "in Yevamot (page 53b): Both one who begins the act and one who",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52,
+     52
+    ],
+    "quote": "שאינו לוקה הג דרך ליקוחין אסרה"
+   },
+   "problem": "The English belongs to entry 14. This line ends \"he is not lashed\" and gives the reading \"by way of taking the Torah forbade\".",
+   "fix": "is not lashed: This is the reading: \"By way of taking"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed",
+   "quote": "on the count of divorcee he is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "על שם גרושה הוא חייב"
+   },
+   "problem": "The Hebrew says he is liable on the count of divorcee, for all the liabilities that depend on it. The English says exempt.",
+   "fix": "\"Only for one\" - on the count of divorcee he is liable"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 792,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 23
+ },
+ "notChecked": [
+  "Quotations from other tractates and from the mishna that the shown English cites (Makkot 13a, Yevamot 53b) and page references to 74b and 77a: not in the packet.",
+  "The Hebrew letters against a printed Vilna page."
+ ]
+}

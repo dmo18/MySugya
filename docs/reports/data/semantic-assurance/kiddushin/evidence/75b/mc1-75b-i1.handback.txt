@@ -1,0 +1,5 @@
+Ruled all 55 findings from mc1-75b-d1, d2, c1 and c2 against their own packets; there were no ledger defects. rulings.json passes the check (OK).
+CONFIRMED at S1 or S2: none. The 4 confirmed are all S3: d2 F13, c1 F14, c1 F15 (ownerLayer true) and c2 F15.
+The 51 rejected findings each describe only a planted change; the clean text reads correctly.
+Judgment calls: d2 F13 (loose "The Gemara" attribution, not treated as a P15 step label), c1 F15 (Sefaria gloss incomplete, not false), c2 F15 (omitted "אלא" replacement kept at S3).
+mc1-75b-i1: CONFIRMED 4, REJECTED 51, SPILLOVER 0, LEDGER 0

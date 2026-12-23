@@ -1,0 +1,276 @@
+{
+ "reviewId": "mc1-78b-c3",
+ "daf": "78b",
+ "pageReading": "Lines 1-2: continuing the words Rav Nachman began to Rava at the foot of 78a, he asks whether this verse (Ezekiel 44:22) opens with the High Priest and ends with an ordinary priest; Rava says yes. Lines 2-7: Rav Nachman asks if a verse is written so; Rava says yes, and proves it from I Samuel 3:3, which must be divided: the lamp was in the Temple, Samuel lay in his own place, since only kings of the house of David may sit in the courtyard. Lines 7-11: the Gemara asks if only a priest's widow is allowed; it answers that the other priests may take a widow, and a baraita says so. Lines 11-15: Rabbi Yehuda reads: of those who can marry their daughters to priests, following his view on a convert's daughter; widow follows daughter. Lines 15-21: Rabbi Yosei, even a convert who married a convert; Rav Hamnuna in Ulla's name and Rabba bar bar Chana rule like him; since the Destruction priests keep the higher standard of Rabbi Eliezer ben Yaakov. Lines 21-23: Rav Nachman from Huna: one who asks is taught like Rabbi Eliezer ben Yaakov, one who married is not separated. Lines 24-27: Mishnah, a father, or both parents about a fetus, is not believed to say mamzer; Rabbi Yehuda says believed. Lines 27-32: Gemara explains \"even both\": even she who is certain, and even a fetus with no presumption of fitness. Lines 32-38: baraita, yakir; Rabbi Yehuda believes a father on firstborn and on son of a divorced woman or chalutzah; Sages do not (Rashi: only on disqualification). Lines 38-46: Rav Nachman bar Yitzchak to Rava, why do the Sages need yakir; where identification is needed; for a double portion there is a miggo of gift; so property that falls later; for Rabbi Meir, property that falls when he is dying. Lines 46-50: Mishnah, father and agent both betrothed the daughter, the first is valid; the unknown case is cut off, catchword line 50.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker",
+    "sugyot[0].argumentFlow[2].speaker",
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P15)",
+   "quote": "Rava ... Rava then began to speak to Rav Nachman",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "אמר ליה אין"
+   },
+   "problem": "The roles are exchanged. The foot of 78a has \"Rav Nachman said to Rava: this\", so Rav Nachman asks both questions on lines 1 and 2, and Rava is the one who is addressed and replies \"yes\".",
+   "fix": "Speaker of steps 1 and 3: Rav Nachman (continued from 78a). Background: Rav Nachman then began to speak to Rava, and only his first word, \"this\", stands at the foot of 78a."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker",
+    "sugyot[0].argumentFlow[3].speaker",
+    "sugyot[0].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P15)",
+   "quote": "Rav Nachman (continued from 78a)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "אמר ליה אין דכתיב"
+   },
+   "problem": "The one who answers \"yes\" and brings the verse about Samuel is Rava, answering Rav Nachman (78a foot: Rav Nachman said to Rava).",
+   "fix": "Rava (continued from 78a)"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title",
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].argumentFlow[0].label",
+    "sugyot[0].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "רישא בכהן גדול וסיפא בכהן הדיוט"
+   },
+   "problem": "The verse is divided between two kinds of priest (High Priest and ordinary priest), the Samuel verse between two subjects (lamp and Samuel), and the end of the verse gets two readings (the other priests; Rabbi Yehuda). The number three is wrong everywhere in this topic, and the text itself lists only two.",
+   "fix": "Replace three with two in every one of these fields (two kinds of priest, two different priests, two subjects, two ways, between the two, two priests, two parts)."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "מכהן אין מישראל לא"
+   },
+   "problem": "The question whether only a priest's widow is permitted is asked by the anonymous Gemara. Rabbi Yehuda speaks only from line 11, in the baraita, with a different reading.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "an ordinary priest was not permitted to marry a widow",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "הרי לא הוזהר כהן הדיוט על אלמנה"
+   },
+   "problem": "Rashi says the opposite: an ordinary priest was not warned against (not forbidden) a widow. That is why the reading is surprising.",
+   "fix": "Rashi explains the surprise: an ordinary priest was not forbidden to marry a widow."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "מכהן יקחו משאר כהנים יקחו"
+   },
+   "problem": "Neither the Gemara nor Rashi on this page mentions the Rambam or any later ruling. The page only gives the reading of the baraita.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong object, wrong layer",
+   "quote": "asks why the Sages need the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "אלא לרבנן יכיר למה לי"
+   },
+   "problem": "Rav Nachman bar Yitzchak asks why the Sages need the verse word \"he shall recognize\", not why they need the Mishnah. Step 10 of the same topic says it correctly.",
+   "fix": "Rav Nachman bar Yitzchak asks why the Sages need the verse."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "וחכמים אומרים אינו נאמן"
+   },
+   "problem": "The page gives the dispute of Rabbi Yehuda and the Sages and never rules between them. The topic's own resolution says it stays undecided, so a bottom line that announces a halacha is beyond the page and contradicts the screen.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (P7)",
+   "quote": "a widow who would be forbidden to a priest",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "ואלמנה שתהא מותרת לכהן"
+   },
+   "problem": "The Hebrew says permitted, not forbidden: a widow who is permitted to a priest is found only with an ordinary priest.",
+   "fix": "into the priesthood. And a widow who would be permitted to a priest"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line (P7)",
+   "quote": "\"He is not believed\" - they are speaking about disqualification, but regarding",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "אלמנת ישראל לא בתמיה הרי לא"
+   },
+   "problem": "This is the English of Rashi line 50. Line 18 speaks of the widow of an Israelite, said in surprise.",
+   "fix": "the widow of an Israelite, no? [This is said] in surprise: after all,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line (P7)",
+   "quote": "the widow of an Israelite, no? [This is said] in surprise: after all,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50
+    ],
+    "quote": "אפסולא קיימי אבל לענין"
+   },
+   "problem": "This is the English of Rashi line 18. Line 50 explains the words \"he is not believed\": they speak about disqualifying the son.",
+   "fix": "\"He is not believed\" - they are speaking about disqualification, but regarding"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line (P7)",
+   "quote": "that he is not from the husband but from another",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "אסמכתא דפוסל אשה בביאתו"
+   },
+   "problem": "This is the English of Rashi line 39. Line 30 says it is a support that a convert disqualifies a woman by relations with her, and opens the next heading.",
+   "fix": "a support that he [a convert] disqualifies a woman by having relations with her: \"And anyone whose"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line (P7)",
+   "quote": "a support that he [a convert] disqualifies a woman by having relations with her",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39
+    ],
+    "quote": "ממזר הוא שאינו מן הבעל אלא מאיש"
+   },
+   "problem": "This is the English of Rashi line 30. Line 39 gives the parents' claim that the child is a mamzer, not from the husband but from another man.",
+   "fix": "\"he is a mamzer\", that he is not from the husband but from another"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 634,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page or any outside source; verse citations were checked from knowledge only, not looked up."
+ ]
+}

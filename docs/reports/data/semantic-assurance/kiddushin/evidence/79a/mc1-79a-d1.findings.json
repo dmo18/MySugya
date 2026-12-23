@@ -1,0 +1,229 @@
+{
+ "reviewId": "mc1-79a-d1",
+ "daf": "79a",
+ "pageReading": "Lines 1-6: end of the Mishnah begun on 78b. If the order is unknown both men give a get, or one gives it and one marries her; the same for a woman who authorized an agent and then betrothed herself (first valid, unknown order as above). Lines 7-12: Gemara, both cases are needed: a man is expert in lineage and a woman is not; a woman is careful whom she marries and he might not care. Lines 12-15: father betrothed her on the road, she herself in the city, and she is a bogeret; Rav: she is a bogeret before us; Shmuel: concern for both. Lines 15-20: when? Within six months Rav is difficult, after six Shmuel is difficult because of his own statement. Lines 20-24: on the day that completes the six; Rav reads now back to the morning, Shmuel says the signs came now. Lines 24-32: Shmuel challenged from the mikveh found lacking (earlier purifications impure in both domains); exchange of presumptions; two against there, one here. Lines 32-42: challenge from the barrel found to be vinegar; barrel contrasted with mikveh; Rav Chanina of Surya assigns the barrel to Rabbi Shimon (public pure, private suspended); for the Rabbis tevel retroactively; same exchange and same answer. Line 42: 'let us say it is like tannaim', left open. Line 43: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "ואם אינן יודעין שניהם נותנים לה גט"
+   },
+   "problem": "This ruling stands on lines 5 and 6, inside the Mishnah. The Gemara opens only at line 7 with the heading גמ'.",
+   "fix": "Mishnah"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three betrothals on the day she matures",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "קידשה אביה בדרך וקידשה עצמה בעיר"
+   },
+   "problem": "The case has two betrothals, one by the father and one by the daughter herself; Shmuel speaks of the betrothals of both of them.",
+   "fix": "Rav and Shmuel: two betrothals on the day she matures"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "Why does a lacking mikveh make earlier immersions pure",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     27
+    ],
+    "quote": "כל טהרות שנעשו על גביו למפרע בין ברשות היחיד בין ברשות הרבים טמאות"
+   },
+   "problem": "The mishnah says that the earlier purifications are impure, not pure.",
+   "fix": "Why does a lacking mikveh make earlier immersions impure, while Shmuel does not treat the girl's morning in the same way?"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states the challenge: there the present state is read back into the past",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46,
+     48
+    ],
+    "quote": "הכא נמי נימא מדהשתא בוגרת בצפרא נמי בוגרת"
+   },
+   "problem": "The Gemara on line 24 only asks how the case differs from a mikveh. The reasoning that the present is read back into the past, so she should be a bogeret in the morning, is Rashi's explanation, as step 1 of this same topic says.",
+   "fix": "Rashi explains the challenge: there the present state is read back into the past, so here too ..."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38
+    ],
+    "quote": "אבל לרבנן טבל למפרע"
+   },
+   "problem": "Nothing on the page speaks about later practice. The Gemara only raises the challenge according to the Rabbis.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42
+    ],
+    "quote": "התם תרתי לריעותא הכא חדא לריעותא הוא דאיכא נימא כתנאי"
+   },
+   "problem": "The page gives no ruling here. The line is an analytical answer in defence of Shmuel, the dispute with Rav stays open, and the topic is cut off at the end of the amud.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[14].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that this refers to the dispute of Rav and Shmuel.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     68
+    ],
+    "quote": "נימא כתנאי. הא דרב ושמואל"
+   },
+   "problem": "The Gemara says only 'let us say it is like tannaim'. It is Rashi who identifies this as the dispute of Rav and Shmuel.",
+   "fix": "Rashi explains that this refers to the dispute of Rav and Shmuel."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "she is presumed to bring [the signs]: \"In it\" - with vessels",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "חדשים והא ודאי משמלאו לה"
+   },
+   "problem": "The English does not translate this line; it belongs to Rashi line 41. This line says that once six months are completed for her she has certainly matured (with line 32).",
+   "fix": "six\" - months. But surely, once there were completed for her"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "six\" - months. But surely, once there were completed for her",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "היא בחזקת שתביא: על גביו. בכלים"
+   },
+   "problem": "The English does not translate this line; it belongs to Rashi line 31. This line ends the comment about the day she is presumed to bring the signs and opens the comment on the mikveh, about vessels.",
+   "fix": "she is presumed to bring [the signs]: \"In it\" - with vessels"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "the pure one is in its earlier status",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50
+    ],
+    "quote": "טמא על חזקתו והרי חסר לפניך"
+   },
+   "problem": "Rashi says that the impure one stays in its earlier status. That it was impure is what counts against the purification.",
+   "fix": "the impure one is in its earlier status, and [the mikveh] is lacking before you:"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[63].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "it is terumah in that it is permitted to non-priests",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     63
+    ],
+    "quote": "והוי תרומה ליאסר לזרים ויחזור ויתרום"
+   },
+   "problem": "The Hebrew says that it is terumah in that it is forbidden to non-priests, as Rashi line 60 also says.",
+   "fix": "it is terumah in that it is forbidden to non-priests"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 715,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "The Tosefta reference (Terumot 2:8) in the shown English of l32b, and the texts of the other works Rashi cites (Niddah, Bava Batra), cannot be checked from the packet.",
+  "The Hebrew letters against a printed page."
+ ]
+}

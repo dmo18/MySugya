@@ -14,10 +14,10 @@ const MYSUGYA_MANIFEST = [
     title: "Kiddushin",
     title_he: "קִידּוּשִׁין",
     seder: "Nashim",
-    dafRange: { first: "2a", last: "74b" },
-    totalDaf: 126,
+    dafRange: { first: "2a", last: "82b" },
+    totalDaf: 142,
     partial: true,
-    runs: [["2a", "31b"], ["42a", "74b"]],
+    runs: [["2a", "31b"], ["42a", "82b"]],
     dataScript: "modules/kiddushin/learning_data.js",
     dataVersion: "1.0"
   }

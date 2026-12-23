@@ -1,0 +1,275 @@
+{
+ "reviewId": "mc1-77b-c1",
+ "daf": "77b",
+ "pageReading": "Lines 1-11: continuing from 77a, three different widows are separate bodies and separate names, so liability only once cannot be about them. Three acts with one widow fails too: without warnings it is obvious, and with a warning for each the Mishnah about the nazir makes him liable for each. The case is one woman, widow of Reuven, Shimon and Levi; separate bodies are needed and are missing.\nLines 11-25: the Gemara asks what the tanna of widow, divorcee, chalalah, zonah holds. Rava: he does not hold that a prohibition takes effect on a prohibition, but accepts an expanded one. Divorcee adds the common priest, chalalah adds terumah. For zonah, Rav Chana bar Rav Ketina: the name of zenut disqualifies among Israelites.\nLines 25-34: a tanna before Rav Sheshet excludes a High Priest with his widowed sister. Rav Sheshet: this is Rabbi Shimon (nevelah on Yom Kippur). The Gemara: even the Rabbis, who mean severe on light only. Second version: it is the Rabbis, since for Rabbi Shimon it is obvious; reply: a priestly prohibition might have been different.\nLines 35-46: Rav Pappa asks Abaye whether an Israelite makes his sister a chalalah as well as a zonah. Abaye: only a priestly prohibition does. Rava brings a baraita on why divorcee, chalalah and zonah are repeated for the High Priest; the first answer for divorcee is rejected as obvious and replaced by the widow being separate. Rav Ashi begins a conclusion about a priest and his sister, cut off at line 46; line 47 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Chana bar Rav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15
+    ],
+    "quote": "אמר רבא האי תנא"
+   },
+   "problem": "The answer about the expanded prohibition, and the walk from widow to divorcee to chalalah, are said by Rava. The write-up gives them to \"Rav Chana bar Rav\", against the Hebrew and against the page summary.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rava Ketina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "רב חנא בר רב קטינא"
+   },
+   "problem": "The answer about zonah is said by Rav Chana bar Rav Ketina. No \"Rava Ketina\" is on the page.",
+   "fix": "Rav Chana bar Rav Ketina"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "גופים מוחלקים בעינן וליכא"
+   },
+   "problem": "Neither the Gemara nor Rashi here mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that this is if she is a priest's daughter.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "אם בת כהן היא"
+   },
+   "problem": "The condition that she is a priest's daughter is Rashi's. The Gemara says only that she is still permitted to eat terumah.",
+   "fix": "Rashi explains that this is if she is a priest's daughter."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[8].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Sheshet",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "מהו דתימא איסור כהונה שאני קמ\"ל"
+   },
+   "problem": "The reply \"you might have said\" is the Gemara's unnamed answer to the claim made in the second version. The Hebrew does not give it to Rav Sheshet, and in that version it answers the argument for assigning the teaching to the Rabbis. The parallel reply in step 6 is labelled Gemara.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "from those exempt for an ordinary prohibition",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "מחייבי לאוין הויא חללה"
+   },
+   "problem": "The Hebrew says those liable for an ordinary prohibition, not exempt. The reversal breaks the kal vachomer.",
+   "fix": "from those liable for an ordinary prohibition"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Zonah is repeated to compare the three priests",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "נאמר כאן זונה ונאמר להלן זונה"
+   },
+   "problem": "The comparison is between two, here (the High Priest) and there (the common priest). There is no third priest, and the same sentence goes on with \"in both cases\".",
+   "fix": "Zonah is repeated to compare the two priests"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "אין חללה אלא מאיסור כהונה"
+   },
+   "problem": "The page gives a derivation in a baraita and never says that the halacha follows it. The topic is also cut off on this amud according to its own resolution, so the bottom line must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "the prohibition of Yom Kippur and take effect on the prohibition of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "שהוא חל על איסור כשהאיסור השני מוסיף עליה לאוסרה"
+   },
+   "problem": "This English belongs to Rashi line 34. Line 3 explains an expanded prohibition and says nothing about Yom Kippur.",
+   "fix": "hold\" - that it takes effect on a prohibition. When the second prohibition adds to her, forbidding her"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "When the second prohibition adds to her, forbidding her",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "איסור יום כפורים ומיחל אאיסור"
+   },
+   "problem": "This English belongs to Rashi line 3. Line 34 says that the prohibition of Yom Kippur does not come and take effect on the prohibition of nevelah.",
+   "fix": "the prohibition of Yom Kippur and take effect on the prohibition of"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "to teach that there does not take effect the prohibition of a widow",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39
+    ],
+    "quote": "אבר מן החי: איסור חמור על איסור"
+   },
+   "problem": "This English belongs to Rashi line 45. Line 39 ends the comment about a limb from a living animal and opens the heading about a severe prohibition on a light one.",
+   "fix": "[the prohibition of] a limb from a living animal: \"A severe prohibition on a"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "a limb from a living animal: \"A severe prohibition on a",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "ליה למילף דלא ליחול איסור אלמנה"
+   },
+   "problem": "This English belongs to Rashi line 39. Line 45 says that the teaching was needed so that the prohibition of a widow does not take effect.",
+   "fix": "to teach that there does not take effect the prohibition of a widow"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "she becomes permitted to her husband",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "זינתה תחתיו נאסרת על בעלה"
+   },
+   "problem": "The Hebrew says that she becomes forbidden to her husband. The English says the opposite.",
+   "fix": "she becomes forbidden to her husband"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 664,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page: no scan in the packet",
+  "Continuation of Rav Ashi's sentence: outside this amud"
+ ]
+}

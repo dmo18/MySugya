@@ -1,0 +1,262 @@
+{
+ "reviewId": "mc1-81a-c4",
+ "daf": "81a",
+ "pageReading": "Lines 1: end of an answer (to warn him). 1-7: Rav Yehuda in Rav's name: two men only in town, on the road three; proposed support from the two scholars, answered: they are witnesses. 7-12: Rav and Rav Yehuda on the road, fit men means those like R. Chanina bar Pappi. 12-19: Rav: lashes for yichud, no prohibition; Rav Ashi: only an unmarried woman; Mar Zutra lashes and announces; Rav Ashi: some hear one and not the other. 19-22: Rav: lashes for a bad report, verse; Mar Zutra's halter. 22-29: husband in town (Rabba), open door (Rav Yosef), Rav Beivai and the ladder. 29-33: Rav Kahana against a baraita on two rooms, Abaye stringent; jugs, reeds, Avin on the festival. 33-40: captive women and Rav Amram. 40-43: R. Meir and Satan at the river; 43-46: R. Akiva at the palm tree; 46-52: Peleimu, cut off at 'he said to him', catchword 'sit'.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "alone with a woman permitted to him",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "מתייחד עם הערוה"
+   },
+   "problem": "The Hebrew says the remaining man is secluded with an ervah, a woman forbidden to him, not a permitted one.",
+   "fix": "alone with a woman forbidden to him"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added rule beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "לא אמרן אלא בייחוד פנויה"
+   },
+   "problem": "Nothing on the page states or sources a general rule about doubts; Rav Ashi limits the lashes so as not to bring talk upon the children.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.resolution"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "between Rav Kahana and the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "במתניתא תנא איפכא"
+   },
+   "problem": "Rav Kahana is opposed by a baraita (matnita tana), not by a Mishnah.",
+   "fix": "between Rav Kahana and the baraita"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "which twelve men could not lift",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "בי עשרה למדלייא"
+   },
+   "problem": "The Hebrew says ten men could not lift the ladder.",
+   "fix": "which ten men could not lift"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Amram",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "נפל נהורא באיפומא"
+   },
+   "problem": "The line about light falling through the opening is the Gemara's narration; Rav Amram says nothing there.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line on a narrative",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38
+    ],
+    "quote": "מוטב תיכספו בי עמרם"
+   },
+   "problem": "This is a story; the page states no halachic ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].argumentFlow[0].text",
+    "sugyot[4].argumentFlow[0].label",
+    "sugyot[4].argumentFlow[2].text",
+    "sugyot[4].argumentFlow[2].label",
+    "sugyot[4].argumentFlow[3].text",
+    "sugyot[4].argumentFlow[3].label",
+    "sugyot[4].argumentFlow[4].text",
+    "sugyot[4].argumentFlow[4].label",
+    "sugyot[4].visualizableElements[0].item",
+    "sugyot[4].quizSeeds[0].sourceRefs"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name, two Sages exchanged",
+   "quote": "Rabbi Akiva would mock transgressors",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "רבי מאיר הוה מתלוצץ בעוברי עבירה"
+   },
+   "problem": "Rabbi Meir is the one in the river and rope story (lines 40-43) and Rabbi Akiva the one in the palm tree story (lines 43-46); the write-up exchanges them, and the quiz about Rabbi Akiva links to the Rabbi Meir lines.",
+   "fix": "Rabbi Meir: river and rope (lines 40-43). Rabbi Akiva: palm tree (lines 43-46). Point the Rabbi Akiva quiz links at lines 45-46."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en",
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English exchanged between two lines",
+   "quote": "of his: \"Men outside\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "לעיל דף מ"
+   },
+   "problem": "Rashi entries 7 and 28 carry each other's English: line 7 reads 'in the first chapter (above, 40a): lashes are given for yichud' and line 28 reads 'of his: men outside'.",
+   "fix": "Exchange the English of rashi 7 and rashi 28."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en",
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English exchanged between two lines",
+   "quote": "those in the inner room do have a way that leads outside",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "דלא טובה השמועה"
+   },
+   "problem": "Rashi entries 17 and 32 carry each other's English: line 17 is about 'the report is not good' and line 32 about the men inside having a way out.",
+   "fix": "Exchange the English of rashi 17 and rashi 32."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en",
+    "rashi[68].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English exchanged between two lines",
+   "quote": "of the ferry\" - on the other side",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43
+    ],
+    "quote": "שהרי דרך הפנימיים"
+   },
+   "problem": "Rashi entries 43 and 68 carry each other's English: line 43 is about one of the men following him out, line 68 about the ferry and the rope.",
+   "fix": "Exchange the English of rashi 43 and rashi 68."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S3",
+   "rule": "S3 qualifier left out",
+   "quote": "a woman may be alone with two men only in town",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "בכשרים שפיר דמי"
+   },
+   "problem": "The bottom line leaves out that the two men must be fit ones, which the story on this page turns on; as written any two men would do in town.",
+   "fix": "Add that this is said of fit men.",
+   "doubt": true
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-081a-l46].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 minor mistranslation",
+   "quote": "Peleimu <b>brought out bread to him.</b>",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-081a-l46",
+    "quote": "אַפִּיקוּ לֵיהּ רִיפְתָּא"
+   },
+   "problem": "The Hebrew verb is plural (they brought out bread to him), not Peleimu alone.",
+   "fix": "They <b>brought out bread to him.</b>",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 663,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Printed-page letters against a Vilna scan.",
+  "The Old French glosses in Rashi 19, 55 and 69 beyond their sense in context.",
+  "I Samuel 2:24 was checked from memory only, not from a text in this folder."
+ ]
+}

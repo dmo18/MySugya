@@ -1,0 +1,231 @@
+{
+ "reviewId": "mc1-77b-d2",
+ "daf": "77b",
+ "pageReading": "1-11: Different widows are separate bodies and separate names, so that cannot be the case. Three acts with one widow: unwarned it is obvious, warned he should be liable each time (Mishnah of the nazir). Answer: one woman, widow of Reuven, Shimon and Levi; separate bodies are needed.\n11-25: Widow, divorcee, chalalah, zonah: what does the tanna hold? Rava: not that a prohibition takes effect on a prohibition, but an expanded one does; he explains divorcee (common priest) and chalalah (terumah). Zonah: Rav Chana bar Rav Ketina, the name zenut disqualifies among Israelites.\n25-34: A tanna before Rav Sheshet excludes a High Priest with his widowed sister. Rav Sheshet: this is Rabbi Shimon (baraita, nevelah on Yom Kippur). Reply: even the Rabbis, who mean severe on light only. Second version: it is the Rabbis, since for Rabbi Shimon it is obvious; reply: a priestly prohibition might have been different.\n35-47: Rav Pappa asks Abaye if an Israelite makes his sister a chalalah as well as a zonah. Abaye: only a priestly prohibition does. Rava brings the baraita on why divorcee, chalalah and zonah are repeated for the High Priest. Rav Ashi's conclusion is cut off; line 47 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "הואיל ושם זנות פוסל בישראל"
+   },
+   "problem": "The topic ends with Rav Chana bar Rav Ketina's answer. Nothing on the page speaks of later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong speaker, screen contradicts itself (compare P15)",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     17
+    ],
+    "quote": "אמר רבא האי תנא איסור חל על איסור לית ליה איסור מוסיף אית ליה אלמנה אסורה לכהן גדול"
+   },
+   "problem": "The widow to divorcee explanation continues Rava's statement with no new speaker. The next step gives the same continuous statement to Rava, and coreMove says that he shows this for the divorcee.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "already permitted to him as his sister",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "איסור קל על איסור חמור לא חייל"
+   },
+   "problem": "His sister is already forbidden to him; the whole topic is whether a second prohibition is added to that one.",
+   "fix": "Can the prohibition of a widow be added for a High Priest when she is already forbidden to him as his sister?"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong source layer",
+   "quote": "citing a Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "דתניא רבי שמעון אומר"
+   },
+   "problem": "The formula is דתניא, which introduces a baraita, not a Mishnah.",
+   "fix": "Rav Sheshet, citing a baraita"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "איכא דאמרי הא מני רבנן היא"
+   },
+   "problem": "The lines give no halachic ruling. They explain the Rabbis' view in a discussion of whose view a teaching follows, with two versions and no decision.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "compare the three priests",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "נאמר כאן זונה ונאמר להלן זונה מה כאן זרעו חולין אף להלן זרעו חולין"
+   },
+   "problem": "The comparison is between two, here (the High Priest) and there (the common priest). The same sentence goes on to say in both cases.",
+   "fix": "Zonah is repeated to compare the two priests"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "חללה למה נאמרה אין חללה אלא מאיסור כהונה"
+   },
+   "problem": "The baraita says nothing about doubts. The added general rule is not on the page.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed, P7",
+   "quote": "in which she was forbidden to him under the first prohibition",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "במה שהיתה מותרת לו מחמת איסור ראשון"
+   },
+   "problem": "The Hebrew says she was permitted in that respect under the first prohibition. The English says the opposite and undoes the definition of an expanded prohibition.",
+   "fix": "in something in which she was permitted to him under the first prohibition, he holds that it takes effect"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed, P7",
+   "quote": "permitted to a common priest",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "אלמנה לא היתה אסורה לכהן הדיוט"
+   },
+   "problem": "Rashi says a widow was not forbidden to a common priest. Read with line 8, the English says she was not permitted, the opposite.",
+   "fix": "forbidden to a common priest: She was divorced, \"since"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line, P7",
+   "quote": "the prohibition of nevelah, which is an ordinary prohibition: \"But",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "שלא נאסרה קודם לכן הואיל ושם"
+   },
+   "problem": "This is the English of Rashi line 41. Line 21 says nothing about nevelah.",
+   "fix": "in which she had not been forbidden before: \"Since the name of"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line, P7",
+   "quote": "in which she had not been forbidden before: \"Since the name of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "איסור נבילה שהוא בלאו"
+   },
+   "problem": "This is the English of Rashi line 21. Line 41 speaks of the prohibition of nevelah, an ordinary prohibition.",
+   "fix": "the prohibition of nevelah, which is an ordinary prohibition: \"But"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 312,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page",
+  "The end of Rav Ashi's sentence, which stands on 78a"
+ ]
+}

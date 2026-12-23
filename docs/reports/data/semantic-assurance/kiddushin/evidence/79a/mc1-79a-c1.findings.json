@@ -1,0 +1,252 @@
+{
+ "reviewId": "mc1-79a-c1",
+ "daf": "79a",
+ "pageReading": "Lines 1-6: end of the Mishnah begun on 78b (both give a get, or one gives and one marries), then the parallel case of a woman and her agent: the earlier betrothal counts; if unknown, both give a get or one gives and one marries. Lines 7-12: the Gemara says both cases are needed: a man is expert in lineage and a woman is not; a woman is careful whom she marries and he may not care. Lines 12-15: father betrothed her on the road, she herself in the city, and she is a bogeret. Rav: she is a bogeret before us. Shmuel: we are concerned for both. Lines 15-24: not within six months (Rav would not say so), not after (Shmuel says only six months separate naarut and bagrut), but on the day that completes six: Rav reads now back to the morning, Shmuel says the signs came now. Lines 24-32: challenge to Shmuel from a mikveh found lacking, where past purifications are impure in both domains; after exchanges, two factors there and one here. Lines 32-42: challenge from a barrel found to be vinegar: three days certain, then doubt. Barrel set against mikveh; Rav Chanina from Surya: the barrel is Rabbi Shimon's, who treats the mikveh as doubt (public pure, private suspended). For the Rabbis it is tevel retroactively; same exchange, and the same answer of two against one. Line 42: suggestion that this is a dispute of tannaim, left open at the foot of the page; line 43 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "would it enter our mind to say this? Did he say:",
+   "hebrew": {
+    "src": "r",
+    "lines": 4,
+    "quote": "את השליח ולא סמכה על קידושיה דסברא דילמא שליח משכח"
+   },
+   "problem": "The English is not a translation of this line; it belongs to Rashi line 35. This line says she did not rely on her own betrothal because the agent might find someone.",
+   "fix": "the agent and did not rely on her own betrothal, for she reasoned: perhaps the agent will find"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "the agent and did not rely on her own betrothal, for she reasoned: perhaps the agent will find",
+   "hebrew": {
+    "src": "r",
+    "lines": 35,
+    "quote": "תיסק אדעתין למימר הכי מי קאמר"
+   },
+   "problem": "The English belongs to Rashi line 4. This line rejects a textual reading: would it enter our mind to say so, did he say.",
+   "fix": "would it enter our mind to say this? Did he say:"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "it [the mikveh] to have been from the start. Here too, let us say: since now",
+   "hebrew": {
+    "src": "r",
+    "lines": 43,
+    "quote": "שספק טומאה טמא בו: בין שנעשו"
+   },
+   "problem": "The English belongs to Rashi line 47. This line says that a doubt of impurity in a private domain is impure.",
+   "fix": "where a doubt of impurity is impure: \"or whether they were done"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "where a doubt of impurity is impure: \"or whether they were done",
+   "hebrew": {
+    "src": "r",
+    "lines": 47,
+    "quote": "ליה מעיקרא הכא נמי נימא מדהשתא"
+   },
+   "problem": "The English belongs to Rashi line 43. This line completes the challenge that the present state is presumed from the start.",
+   "fix": "it [the mikveh] to have been from the start. Here too, let us say: since now"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "the pure one is in its earlier status",
+   "hebrew": {
+    "src": "r",
+    "lines": 50,
+    "quote": "טמא על חזקתו והרי חסר לפניך"
+   },
+   "problem": "The Hebrew says the impure one; the English says pure, which reverses the reason.",
+   "fix": "the impure one is in its earlier status, and [the mikveh] is lacking before you:"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, wrong layer",
+   "quote": "Mishnah (continued from 78b)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "גמ' וצריכא דאי אשמעינן גבי דידיה משום דגברא"
+   },
+   "problem": "The step is the Gemara's explanation of why both cases are needed. It stands after the heading that opens the Gemara, and is not Mishnah and not continued from 78b.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three betrothals on the day she matures",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "קידשה אביה בדרך וקידשה עצמה בעיר"
+   },
+   "problem": "There are two betrothals, the father's and her own, and Shmuel is concerned about both of them, not three.",
+   "fix": "Rav and Shmuel: two betrothals on the day she matures"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that her betrothal is valid and her father's is not.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "וקדושיה קידושין ולא של אביה"
+   },
+   "problem": "This explanation of Rav is Rashi's. In the Gemara Rav says only that she is a bogeret before us.",
+   "fix": "Rashi explains that her betrothal is valid and her father's is not."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: Rav and Shmuel disagree about the day that completes the six months.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     24
+    ],
+    "quote": "רב אמר הרי היא בוגרת לפנינו מדהשתא בוגרת בצפרא נמי בוגרת ושמואל אמר השתא הוא דאייתי סימנים"
+   },
+   "problem": "No halachic ruling is given on these lines. The dispute is left open, as the topic's own resolution says, so the bottom line must be empty.",
+   "fix": "(empty)"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 single case turned into a general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": 32,
+    "quote": "התם תרתי לריעותא הכא חדא לריעותא"
+   },
+   "problem": "The page states no such general rule. The lines only distinguish two factors in the mikveh case from one here.",
+   "fix": "Delete the last sentence."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].argumentFlow[3].label",
+    "sugyot[3].argumentFlow[3].speaker",
+    "sugyot[3].argumentFlow[3].text",
+    "sugyot[3].argumentFlow[5].speaker",
+    "sugyot[3].argumentFlow[5].text",
+    "sugyot[3].misconceptions[0].correction",
+    "sugyot[3].misconceptions[1].misconception",
+    "sugyot[3].visualizableElements[1].item",
+    "sugyot[3].quizSeeds[0].question",
+    "sugyot[3].quizSeeds[0].answer",
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Shimon from Syria ... Rav Chanina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     38
+    ],
+    "quote": "ואמר רב חנינא מסוריא מאן תנא חבית רבי שמעון היא דגבי מקוה נמי ספיקא משוי"
+   },
+   "problem": "The two sages are exchanged through the whole topic. Rav Chanina from Syria is the one who identifies the author; Rabbi Shimon is the tanna of the barrel ruling who says pure in public and suspended in private (lines 37 to 38).",
+   "fix": "Exchange the names everywhere in the topic: Rav Chanina from Syria identifies the barrel ruling as Rabbi Shimon's, and Rabbi Shimon holds the view of doubt, pure in a public domain and suspended in a private domain."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "in a private domain or in a public domain, are pure",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "כל טהרות שנעשו על גביו למפרע בין ברשות היחיד בין ברשות הרבים טמאות"
+   },
+   "problem": "The first view in the baraita says they are impure in both domains. The text says pure, and also contradicts its own source note.",
+   "fix": "all the purifications that were done in it earlier, in a private domain or in a public domain, are impure."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 699,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "The Tosefta reference (Terumot 2:8) in the shown English of segment l32b: the packet does not hold the Tosefta.",
+  "Whether the place name in line 35 means Syria or Sura: it cannot be settled from the page.",
+  "The Hebrew letters against a printed Vilna page."
+ ]
+}

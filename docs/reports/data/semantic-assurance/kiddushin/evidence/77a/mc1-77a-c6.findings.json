@@ -1,0 +1,276 @@
+{
+ "reviewId": "mc1-77a-c6",
+ "daf": "77a",
+ "pageReading": "77a. L1-9 Mishnah: daughter of a male chalal unfit for priesthood forever; Israelite + chalalah, daughter fit; chalal + Israelite woman, daughter unfit; R. Yehuda (L4-5): daughter of male convert like daughter of male chalal; R. Eliezer ben Yaakov (L5-9): one Israelite parent makes daughter fit, two converts unfit, same for freed slaves to ten generations until mother is from Israel; R. Yosei (L9): even two converts, daughter fit. L9-11 Gemara: what is 'forever' (not like Egyptian/Edomite). L11-17: source (R. Yochanan in name of R. Shimon, gezerah shavah 'among his people'), High Priest's daughter, son's daughter, daughter's daughter. L17-19: why repeat chalal clause. L19-23: Mishnah not like R. Dostai ben Yehuda; his reason. L23-29: baraita, how the woman herself is profaned: kal vachomer, refutation from him, answer, verse; Gemara explains 'if you wish'. L29-37: baraita who is a chalalah; R. Yehuda, Rabba, R. Yitzchak bar Avin. L37-40: baraita counting liabilities. L40-43: what is the case of the triple widow (three men's widows: why only one); cut off; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[3].speaker",
+    "sugyot[0].quizSeeds[0].question",
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yosei",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "רבי יהודה אומר בת גר זכר"
+   },
+   "problem": "The Mishnah gives 'the daughter of a male convert is like the daughter of a male chalal' to Rabbi Yehuda, not Rabbi Yosei.",
+   "fix": "Rabbi Yehuda"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[6].speaker",
+    "sugyot[0].visualizableElements[1].item",
+    "sugyot[0].quizSeeds[1].question",
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "ר' יוסי אומר אף גר שנשא גיורת"
+   },
+   "problem": "The view that the daughter of two converts is fit is Rabbi Yosei's; Rabbi Yehuda holds the opposite kind of view (she is unfit).",
+   "fix": "Rabbi Yosei"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "ר' יוסי אומר אף גר"
+   },
+   "problem": "The page states no halachic decision; the Mishnah records an open dispute about converts.",
+   "fix": "Leave finalRuling empty, or name only the Mishnah's undisputed clauses as the Mishnah's."
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning (negation dropped)",
+   "quote": "that they are in the majority of the congregation",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "דשאינו ברוב קהל"
+   },
+   "problem": "The Hebrew says 'that it is not' in the majority of the congregation; the English drops the negation.",
+   "fix": "side, \"that it is not [permitted] to most of the congregation\", no objection is raised,"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of the argument",
+   "quote": "raises that possibility and accepts it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "מי כתיב בנו זרעו כתיב"
+   },
+   "problem": "The Gemara rejects the possibility that the High Priest's daughter is permitted; it does not accept it.",
+   "fix": "The Gemara raises that possibility and rejects it."
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English of another line)",
+   "quote": "She who did a transgression",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "חללה תיתסר מהך הקישא"
+   },
+   "problem": "Line 30 says the daughter's daughter, a chalalah, should be forbidden by this link, then quotes 'Just as'; the English shown is that of line 41.",
+   "fix": "[his daughter's daughter,] a chalalah, should be forbidden because of this link. \"Just as"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English of another line)",
+   "quote": "should be forbidden because of this link",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "היא שעברה עבירה"
+   },
+   "problem": "Line 41 reads 'on account of chalalah. She who did a transgression'; the English shown is that of line 30.",
+   "fix": "on account of a chalalah. \"She who did a transgression\" -"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (forbidden given as permitted)",
+   "quote": "disqualified by other permitted relations",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55
+    ],
+    "quote": "ונפסלת בשאר ביאות איסור"
+   },
+   "problem": "Rashi says she is disqualified by other forbidden relations, not permitted ones.",
+   "fix": "And since she is disqualified by other forbidden relations"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "A baraita starts from the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "תנו רבנן לא יחלל זרעו"
+   },
+   "problem": "'He shall not profane his offspring' is a Torah verse (Leviticus 21:15), not a Mishnah.",
+   "fix": "A baraita starts from the verse"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "מה להוא שכן אין מתחלל"
+   },
+   "problem": "The answer 'what of him' is still part of the baraita, which continues with 'and if you wish to say'; it is not the Gemara speaking.",
+   "fix": "Baraita"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "אמר רבה ה\"ק"
+   },
+   "problem": "Nothing on the page or in Rashi says how the Rambam rules.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three different counts",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "אינו חייב אלא אחת"
+   },
+   "problem": "The baraita gives these four statuses only two counts: liable for each one in one order, liable only once in the other.",
+   "fix": "two different counts"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[61].en"
+   ],
+   "severity": "S2",
+   "rule": "P7 who does what to whom",
+   "quote": "unfit men, with whom an ordinary priest had relations",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61
+    ],
+    "quote": "פסולין שבא עליה כהן הדיוט"
+   },
+   "problem": "The Hebrew says an ordinary priest had relations with her (the woman who became a zonah through unfit men); the English says the priest had relations with the unfit men.",
+   "fix": "unfit men; [a woman] with whom an ordinary priest then had relations is called a chalalah",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 200,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Verse chapter numbers checked from memory only; no outside texts opened",
+  "Claims about other dapim cited by Rashi (74b, 78a, Yevamot, Bekhorot, Makkot) not checked against those pages"
+ ]
+}

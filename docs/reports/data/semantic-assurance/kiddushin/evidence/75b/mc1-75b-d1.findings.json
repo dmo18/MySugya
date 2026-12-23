@@ -1,0 +1,269 @@
+{
+ "reviewId": "mc1-75b-d1",
+ "daf": "75b",
+ "pageReading": "Lines 1-5: (Rav Dimi, continued from 75a) Rabbi Elazar holds like Rabbi Yishmael that Kutim are lion converts, and Rabbi Yishmael holds like Rabbi Akiva that the child of a gentile or slave and a Jewish woman is a mamzer. Lines 5-13: the Gemara objects from Rabbi Yochanan in the name of Rabbi Yishmael, who derives from the verse on a priest's daughter that a gentile or slave disqualifies the woman; if the child were a mamzer this would be obvious. Lines 13-16: rather, Rabbi Elazar himself holds both views. Lines 16-19: objection from Rabbi Elazar's statement that Beit Shammai and Beit Hillel agree a mamzer comes only from a forbidden relation punished by karet; no answer. Lines 19-23: Ravin reports, with three versions of the chain, three divided opinions. Lines 23-28: Rabbi Yishmael: lion converts, unfit priests, the verse read as thorns, and for this they were disqualified. Lines 28-33: Rabbi Akiva: true converts, fit priests, the same verse read as chosen ones; they were forbidden because they performed yibum with betrothed women. Line 34 is the catchword; the sentence is cut off and the third opinion is not on this amud.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].argumentFlow[6].text",
+    "sugyot[0].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three views",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "אלא ר' אלעזר סבר לה כר' ישמעאל דאמר כותים גירי אריות וסבר לה כר' עקיבא"
+   },
+   "problem": "Rabbi Elazar joins two views, one from Rabbi Yishmael (Kutim are lion converts) and one from Rabbi Akiva (the child is a mamzer). The text says three, while only two are ever listed.",
+   "fix": "two views"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "Rabbi Elazar's words limit a mamzer to a permitted relation punished by karet",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "שאין ממזר אלא ממי שאיסורו איסור ערוה וענוש כרת"
+   },
+   "problem": "The Hebrew says a mamzer comes only from a forbidden relation punished by karet, not a permitted one.",
+   "fix": "Rabbi Elazar's words limit a mamzer to a forbidden relation punished by karet"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added general rule beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "השתא ממזר הוי מיפסל בביאתו מיבעיא"
+   },
+   "problem": "The lines only argue that the verse would be unnecessary if the child were a mamzer. No general rule about doubts is stated or derived here.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Dimi (continued from 75a)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     10
+    ],
+    "quote": "והאמר רבי יוחנן משום ר' ישמעאל מנין"
+   },
+   "problem": "The derivation from the verse is the continuation of the teaching Rabbi Yochanan reports in Rabbi Yishmael's name. It is quoted against Rav Dimi's explanation, not said by Rav Dimi.",
+   "fix": "Rabbi Yochanan, in the name of Rabbi Yishmael"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].argumentFlow[1].label",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[4].label",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].argumentFlow[6].speaker",
+    "sugyot[1].argumentFlow[7].speaker",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].visualizableElements[1].item",
+    "sugyot[1].quizSeeds[0].answer",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, two sages exchanged",
+   "quote": "Rabbi Akiva holds that Kutim are lion converts",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     29
+    ],
+    "quote": "ישמעאל סבר כותים גירי אריות הן"
+   },
+   "problem": "The two sages are exchanged through the whole topic. Rabbi Yishmael holds lion converts and unfit priests (lines 23 to 28); Rabbi Akiva holds true converts and fit priests, forbidden because of yibum with betrothed women (lines 28 to 33). The page summary and glossary have it right, so the screen also contradicts itself.",
+   "fix": "Exchange the names back in every listed field: Rabbi Yishmael for lion converts, thorns and unfit priests; Rabbi Akiva for true converts, chosen ones, fit priests and the yibum reason."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The words \"from among them\" in the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "שנאמר ויעשו להם מקצותם כהני במות"
+   },
+   "problem": "The words are from a verse (II Kings 17:32), introduced by \"as it is stated\". There is no Mishnah here.",
+   "fix": "The words \"from among them\" in the verse"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "שלש מחלוקות בדבר ר' ישמעאל סבר"
+   },
+   "problem": "The lines report opinions side by side and decide nothing, as the topic's own resolution says. No halacha is stated, so the bottom line must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "\"From the thorns\" - an expression of \"thorn\", meaning that it is unfit.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "דאמר כותי לא ישא כותית"
+   },
+   "problem": "The English belongs to Rashi line 39. This line is about Rabbi Elazar, who said a Kuti may not marry a Kutit and holds like Rabbi Yishmael.",
+   "fix": "\"Rabbi Elazar\" - who said that a Kuti may not marry a Kutit, \"holds like Rabbi Yishmael\" etc. It was not"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "\"Rabbi Elazar\" - who said that a Kuti may not marry a Kutit",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39
+    ],
+    "quote": "מן הקוצים. לשון קוץ שהיא פסולה"
+   },
+   "problem": "The English belongs to Rashi line 1. This line explains \"from the thorns\" as an expression of being unfit.",
+   "fix": "\"From the thorns\" - an expression of \"thorn\", meaning that it is unfit."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "who exiled the tribes in the days of Hoshea son of Elah.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "והרי הוא ממזר וזו באה מכותי"
+   },
+   "problem": "The English belongs to Rashi line 38. This line says that he is a mamzer and she comes from a Kuti man.",
+   "fix": "and so he is a mamzer, and she comes from a Kuti man"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "and so he is a mamzer, and she comes from a Kuti man",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "שהגלה השבטים בימי הושע בן אלה"
+   },
+   "problem": "The English belongs to Rashi line 10. This line says that Sennacherib exiled the tribes in the days of Hoshea son of Elah.",
+   "fix": "who exiled the tribes in the days of Hoshea son of Elah."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "children of those permitted by a negative commandment",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "לפי שהן בני חייבי לאוין"
+   },
+   "problem": "Chayavei lavin are people whose union is forbidden by a negative commandment. The English says permitted.",
+   "fix": "because they are children of those forbidden by a negative commandment"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 314,
+  "rashiLinesChecked": 41,
+  "segmentsChecked": 10
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page",
+  "Sources cited but not printed in the packet (II Kings 17, Leviticus 22, Deuteronomy 23, Yevamot 13a, Kiddushin 66b) were checked from memory only"
+ ]
+}

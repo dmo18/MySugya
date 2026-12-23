@@ -1,0 +1,308 @@
+{
+ "reviewId": "mc1-75b-c2",
+ "daf": "75b",
+ "pageReading": "Lines 1-5: end of Rav Dimi's explanation: R. Elazar follows R. Yishmael (Kutim are lion converts), who follows R. Akiva (child of gentile or slave and a Jewish woman is a mamzer). Lines 5-13: objection from R. Yochanan in R. Yishmael's name (verse of priest's daughter shows gentile or slave disqualifies her; unnecessary if child is mamzer). Lines 13-16: rather R. Elazar holds both. Lines 16-19: objection from R. Elazar: mamzer only from a karet forbidden relation. Lines 19-23: rather, Ravin: three opinions (three chains). Lines 23-28: R. Yishmael: lion converts, priests unfit (thorns), so disqualified. Lines 28-34: R. Akiva: true converts, priests fit (chosen); forbidden because they performed yibum with arusot (sentence continues); catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that they are like other gentiles who married Jewish women.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "והרי הן כשאר עובדי כוכבים"
+   },
+   "problem": "The comparison of lion converts to other gentiles who married Jewish women is Rashi's (entry 4), not stated by the Gemara.",
+   "fix": "Rashi explains that they are like other gentiles who married Jewish women."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added statement beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "שאין ממזר אלא ממי שאיסורו איסור ערוה"
+   },
+   "problem": "Nothing on the page speaks of accepted practice or later generations.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "ישמעאל סבר כותים גירי אריות הן"
+   },
+   "problem": "The page lays out opposing opinions and states no halachic ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yishmael",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     33
+    ],
+    "quote": "עקיבא סבר כותים גירי אמת הן"
+   },
+   "problem": "The yibum-with-betrothed-women reason belongs to the account of Rabbi Akiva's opinion, not Rabbi Yishmael.",
+   "fix": "Ravin's report, on Rabbi Akiva's opinion"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "In his opinion too they were permitted, but for a different reason",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "ואלא מפני מה אסרום"
+   },
+   "problem": "For Rabbi Akiva the Kutim were forbidden, not permitted.",
+   "fix": "In his opinion too they were forbidden, but for a different reason"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "explained in three opposite ways",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     32
+    ],
+    "quote": "מן הבחירים"
+   },
+   "problem": "The amud gives two opposite explanations of the verse (thorns, chosen ones), not three.",
+   "fix": "explained in two opposite ways"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "only three of them, Rabbi Yishmael's and Rabbi Akiva's, appear",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "שלש מחלוקות בדבר"
+   },
+   "problem": "Only two of the three opinions appear on this amud.",
+   "fix": "only two of them, Rabbi Yishmael's and Rabbi Akiva's, appear"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "as three explanations of one verse",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     32
+    ],
+    "quote": "מן הבחירים"
+   },
+   "problem": "There are two explanations of the verse on this amud.",
+   "fix": "as two explanations of one verse"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The three opinions stand side by side with no decision between them.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "שלש מחלוקות בדבר"
+   },
+   "problem": "Only two opinions are on this amud, so the page cannot show how all three stand.",
+   "fix": "The two opinions given here stand side by side with no decision between them."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "marry a Kutit, for both of them are doubtful mamzerim,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "יוחנן ור' יהושע בן לוי דאמרי לקמן"
+   },
+   "problem": "The English belongs to Rashi line 7; this line says Rabbi Yochanan and Rabbi Yehoshua ben Levi, who say below three opinions.",
+   "fix": "Yochanan and Rabbi Yehoshua ben Levi, who say below: \"Three divided opinions in the matter.\" \"Converts of"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "Yochanan and Rabbi Yehoshua ben Levi, who say below",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "ישא כותית דתרוייהו ספיקי ממזרים"
+   },
+   "problem": "The English belongs to Rashi line 3; this line says he may not marry a Kutit since both are doubtful mamzerim.",
+   "fix": "marry a Kutit, for both of them are doubtful mamzerim,"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "(II 17), regarding the Kutim, in the exile of Sennacherib,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "עליו קידושין הולד ממזר דוקא ביש"
+   },
+   "problem": "The English belongs to Rashi line 37.",
+   "fix": "betrothal with him, the child is a mamzer\", is specifically where there is,"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "betrothal with him, the child is a mamzer\", is specifically where there is,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "גבי כותיים בגלות סנחריב"
+   },
+   "problem": "The English belongs to Rashi line 20.",
+   "fix": "(II 17), regarding the Kutim, in the exile of Sennacherib,"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation reversing sense",
+   "quote": "children of those permitted by a negative commandment",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "לפי שהן בני חייבי לאוין"
+   },
+   "problem": "חייבי לאוין are those who transgress a prohibition, not those permitted.",
+   "fix": "children of a union forbidden by a negative commandment"
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S3",
+   "rule": "S3 secondary detail left out",
+   "quote": "these lines give no answer",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "אלא כי אתא רבין"
+   },
+   "problem": "The Gemara answers the objection by dropping this explanation (אלא) and turning to Ravin's report; the text does not say the explanation is abandoned.",
+   "fix": "and the Gemara drops this explanation in favor of Ravin's report",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 100,
+  "rashiLinesChecked": 41,
+  "segmentsChecked": 10
+ },
+ "notChecked": [
+  "Scriptural verse numbers checked from memory only; Yevamot 13a citation not checked against its page"
+ ]
+}

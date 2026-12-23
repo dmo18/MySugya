@@ -1,0 +1,300 @@
+{
+ "reviewId": "mc1-82a-d2",
+ "daf": "82a",
+ "pageReading": "Line 1: end of the discussion from 81b, \"all for the sake of Heaven\"; Rashi: affection of family, not of husband and wife, and to please the mother. Lines 1 to 6, Mishnah: a bachelor and a woman should not become teachers of children; Rabbi Elazar: even one who has no wife; Rabbi Yehuda: a bachelor should not herd animals and two bachelors should not sleep under one cloak; the Sages permit. Lines 6 to 10, Gemara: the reason is not the children (baraita: they said to Rabbi Yehuda that Jews are not suspected) but the mothers for a bachelor and the fathers for a woman. Lines 10 to 14: does Rabbi Elazar mean no wife at all or a wife not living with him; come and hear: even one who has a wife not living with him. Lines 14 to 15: the baraita's reply to Rabbi Yehuda. Lines 15 to 26, Mishnah: one whose business is with women is not alone with them, and one does not teach a son a women's trade; Rabbi Meir: a clean and easy trade, prayer, all by merit; Rabbi Shimon ben Elazar: animals are fed without distress, I corrupted my deeds; Abba Guryan in the name of Abba Gurya: six trades of robbers; Rabbi Yehuda in his name: donkey drivers, camel drivers, sailors, doctors, butchers. Lines 26 to 35, still Mishnah: Rabbi Nehorai teaches his son only Torah; verses for youth, old age and Abraham, who kept the whole Torah before it was given. Lines 35 to 38, Gemara: baraita listing ten trades with women, no king or High Priest from them, because the trade is lowly and not because they are unfit. Lines 38 to 40: ten things about a bloodletter. Lines 40 to 42: Bar Kappara on a clean and easy trade; what is it; Rav Yehuda's answer is cut off, with the catchword on line 42.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehuda says that a man should always teach his son a clean and easy trade",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "רבי מאיר אומר לעולם ילמד אדם את בנו אומנות נקיה וקלה"
+   },
+   "problem": "The Mishnah gives the clean and easy trade, the prayer and the statement about merit to Rabbi Meir, not Rabbi Yehuda. The summary and topic 5 name Rabbi Meir, so the screen also contradicts itself.",
+   "fix": "Name Rabbi Meir in every one of these places."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].argumentFlow[7].speaker",
+    "sugyot[2].argumentFlow[8].speaker",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Meir, in the same name, says what most donkey drivers",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "רבי יהודה אומר משמו החמרין רובן"
+   },
+   "problem": "The statement about donkey drivers, camel drivers, sailors, doctors and butchers is said by Rabbi Yehuda in the name of Abba Gurya, not by Rabbi Meir.",
+   "fix": "Name Rabbi Yehuda in every one of these places."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "הכל לשם שמים"
+   },
+   "problem": "Neither the Gemara line nor Rashi says anything about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: As Rashi explains this line",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "ואין דעתי אחריה לחיבת אישות אלא לחיבת קורבה"
+   },
+   "problem": "The line states no halachic ruling. Rashi only explains what the man has in mind, and nothing here says that the halacha follows it.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Shmuel (continued from 81b)",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "ולעשות קורת רוח לאמה כשאני מחבב את בתה"
+   },
+   "problem": "This step gives Rashi's explanation (its own text begins \"Rashi explains\"). These words are in Rashi and not in Shmuel's statement, which is only the words \"All for the sake of Heaven\".",
+   "fix": "Rashi"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.resolution"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The baraita ends with verses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     26
+    ],
+    "quote": "מתני' כל שעסקיו עם הנשים"
+   },
+   "problem": "Rabbi Nehorai and the verses are part of the Mishnah that opens on line 15 and runs until the Gemara heading on line 35. No baraita is cited here, and the rest of the topic calls it the Mishnah.",
+   "fix": "The Mishnah ends with verses that support what Rabbi Nehorai says"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Gemara separates three reasons",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "לא משום דפסילי אלא משום דזיל אומנותיהו"
+   },
+   "problem": "The Gemara sets two reasons against each other: being unfit (rejected) and a lowly trade (accepted). There is no third.",
+   "fix": "The Gemara separates two reasons"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "he is suspected of permitted relations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "וחשוד על העריות ועל הגזל"
+   },
+   "problem": "Arayot are forbidden relations. The text says the reverse, and the quiz answer in the same topic says forbidden.",
+   "fix": "he is suspected of forbidden relations"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "who has no wife at all\" - and he is adding to the first",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "מאי היא: לא ירעה רווק את"
+   },
+   "problem": "The English belongs to Rashi line 20. This line says \"what this is\" and opens the comment on a bachelor herding.",
+   "fix": "what this is. \"A bachelor should not herd"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "what this is. \"A bachelor should not herd",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "שאין לו אשה כלל. ומוסיף אדתנא"
+   },
+   "problem": "The English belongs to Rashi line 8. This line quotes \"who has no wife at all\" and says that Rabbi Elazar adds to the first Tanna.",
+   "fix": "who has no wife at all\" - and he is adding to the first"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "it is fine. \"Clean and easy\" - it is explained in the Gemara",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "קמא דקאמר רווק שלא נשא אשה"
+   },
+   "problem": "The English belongs to Rashi line 32. This line speaks of the first Tanna, who said \"bachelor\", one who has not married.",
+   "fix": "Tanna [the first opinion in the Mishnah], who said \"bachelor\", one who has not married a woman"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "Tanna [the first opinion in the Mishnah], who said \"bachelor\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "שפיר דמי: נקיה וקלה. מפרש בגמ'"
+   },
+   "problem": "The English belongs to Rashi line 21. This line ends the comment on being alone with three or four women and opens the one on \"clean and easy\".",
+   "fix": "it is fine. \"Clean and easy\" - it is explained in the Gemara"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 (a wrong addition, also in brackets)",
+   "quote": "it is [being alone] with two women that we learned [is permitted]",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30,
+     32
+    ],
+    "quote": "בין שתי נשים תנן (לעיל דף פ:) אבל עם שלש או ארבע שפיר דמי"
+   },
+   "problem": "The added \"[is permitted]\" is wrong. Rashi contrasts two women with three or four: the \"but\" (aval) before \"with three or four it is fine\" shows that what was taught about two women is a prohibition for any man.",
+   "fix": "whereas for another man, it is [being alone] with two women that we learned [is forbidden]"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-082a-l22].en"
+   ],
+   "severity": "S3",
+   "rule": "Shown English against Rashi, wording",
+   "quote": "a camel driver, a pot maker, a sailor",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-082a-l22",
+    "quote": "גַּמָּל, קַדָּר, סַפָּן"
+   },
+   "problem": "\"Pot maker\" is the ordinary sense of kadar, but Rashi (entries 35 and 36) explains it here as wagon owners, one of the road trades. The write-up already explains the difference.",
+   "fix": "a wagon driver (as Rashi explains), or keep it and note Rashi",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 722,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "The Tosefta reference 5:10 in the shown English: the Tosefta is not in the packet.",
+  "The place name on line 22: the printed line has one spelling and the pointed segment another (the English Tzadyan follows the print). Which is right cannot be decided from the packet.",
+  "The Old French word in Rashi line 56 and the Ketubot page number in Rashi line 57 were not checked against an outside source.",
+  "The Mishnah on 80b that Rashi line 30 cites is not in the packet; the finding there rests on the contrast in Rashi's own words."
+ ]
+}

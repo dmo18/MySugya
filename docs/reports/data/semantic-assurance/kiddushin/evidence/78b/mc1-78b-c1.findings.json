@@ -1,0 +1,303 @@
+{
+ "reviewId": "mc1-78b-c1",
+ "daf": "78b",
+ "pageReading": "Lines 1-2: continuing from 78a, Rav Nachman asks Rava whether one verse (Ezekiel 44:22) begins with the High Priest and ends with an ordinary priest; yes. Lines 2-7: is a verse written so? Yes: I Samuel 3:3, where the lamp is in the Temple and Samuel lies in his place, since only Davidic kings may sit in the courtyard. Lines 7-11: \"of a priest they may take\" does not exclude an Israelite's widow; it means the other priests may take; a baraita agrees. Lines 11-15: Rabbi Yehuda reads it as the widow of one fit to marry his daughter into the priesthood, following his view of a convert's daughter. Lines 15-21: Rabbi Yosei permits even where a convert married a convert; Rav Hamnuna in Ulla's name and Rabba bar bar Chana rule like him, but since the destruction priests kept the higher standard of Rabbi Eliezer ben Yaakov. Lines 21-23: Rav Nachman from Huna: one who asks is taught like Rabbi Eliezer ben Yaakov, one who married is not separated, like Rabbi Yosei. Lines 24-27: Mishnah: a father, or even both parents about a fetus, are not believed that the child is a mamzer; Rabbi Yehuda says they are. Lines 27-32: the Gemara explains \"even both\": even she who is certain, and even a fetus with no presumption. Lines 32-38: baraita: \"he shall recognize\", Rabbi Yehuda believes a father about the firstborn and likewise about the son of a divorced woman or chalutzah; the Sages do not. Lines 38-46: Rav Nachman bar Yitzchak asks Rava why the Sages need the verse; for identification of a firstborn, for property that comes later, and for Rabbi Meir, who allows transfer of what is not yet in the world, for property that comes when the father is dying. Lines 46-50: Mishnah: father and agent both betroth the daughter; the first is valid; the unknown case is cut off, with the catchword on line 50.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].display.hint",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].argumentFlow[2].label",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].argumentFlow[6].text",
+    "sugyot[2].argumentFlow[7].speaker",
+    "sugyot[2].argumentFlow[9].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Meir",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "רבי יהודה אומר נאמנים"
+   },
+   "problem": "The view that they are believed, and the derivation from \"he shall recognize\", are Rabbi Yehuda's in the Mishnah and the baraita. The topic credits them to Rabbi Meir throughout, against the Hebrew, the shown English, the page summary and its own source notes.",
+   "fix": "Replace \"Rabbi Meir\" with \"Rabbi Yehuda\" in all these fields."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].argumentFlow[13].label",
+    "sugyot[2].argumentFlow[13].text",
+    "sugyot[2].argumentFlow[14].text",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "ולרבי מאיר דאמר אדם מקנה"
+   },
+   "problem": "The one who holds that a person can transfer something not yet in the world, and for whom the verse is needed for property that comes when the father is dying, is Rabbi Meir, not Rabbi Yehuda.",
+   "fix": "Replace \"Rabbi Yehuda\" with \"Rabbi Meir\" in all these fields."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     32
+    ],
+    "quote": "ולא מיבעיא היכא דאית ליה חזקה דכשרות"
+   },
+   "problem": "These lines are the Gemara's continued explanation of \"even both of them\" in the first view of the Mishnah. No named sage speaks, and Rabbi Yehuda holds the opposite view.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "נשא אין מוציאים אותה ממנו כרבי יוסי"
+   },
+   "problem": "Nothing on the page or in its Rashi mentions the Rambam or later rulings. The topic ends with Huna's instruction.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "What three new points",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     32
+    ],
+    "quote": "לא מיבעיא איהו דלא קים ליה אלא אפילו איהי"
+   },
+   "problem": "The Gemara gives two points, the mother who is certain and the unborn child without a presumption. The quiz's own answer also lists two.",
+   "fix": "What two new points does the Gemara find in \"even both of them\"?"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "that one is invalid",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "אם שלו קדמו קידושיו קידושין"
+   },
+   "problem": "The Mishnah says that the betrothal that came first is valid. The takeaway says the opposite and contradicts the rest of the topic.",
+   "fix": "that one is valid"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states: it is not known which came first.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     68
+    ],
+    "quote": "אין ידוע איזה קדם"
+   },
+   "problem": "The words \"it is not known which came first\" are Rashi's comment. There is no Gemara on these lines, only the Mishnah.",
+   "fix": "Rashi explains: it is not known which came first."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "קדמו קידושיו קידושין"
+   },
+   "problem": "The lines are the Mishnah's rule only. Nothing on the page states that the halacha follows it, so the opening adds a halachic decision the page does not make.",
+   "fix": "The Mishnah: when it is known which betrothal came first, that one is valid, whether it was the father's or the agent's."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "property of [his] father, or of one of those from whom he inherits, should fall",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "האי קרא רישא בכ\"ג"
+   },
+   "problem": "The English belongs to Rashi line 62. This line quotes \"this verse, its beginning is about a High Priest\" and begins the citation from Ezekiel.",
+   "fix": "\"This verse, its beginning is about a High Priest\" - for it is written: \"a widow and a divorced woman they shall not take, but only"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "\"This verse, its beginning is about a High Priest\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62
+    ],
+    "quote": "יפלו נכסים של אב או אחד ממורישים"
+   },
+   "problem": "The English belongs to Rashi line 1. This line speaks of property of the father or of another person he inherits from falling to him.",
+   "fix": "property of [his] father, or of one of those from whom he inherits, should fall"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "and the mother say about the child in her womb,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "בית ישראל כל זרע בהאי קרא אורי לן"
+   },
+   "problem": "The English belongs to Rashi line 38. This line finishes the verse \"from the seed of the house of Israel\" and says what Ezekiel taught in it.",
+   "fix": "the house of Israel\", [meaning] all the seed. In this verse he taught us"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "the house of Israel\", [meaning] all the seed. In this verse he taught us",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "והאם אומרים על עובר שבמעיה"
+   },
+   "problem": "The English belongs to Rashi line 29. This line says that the mother, with the father, speaks about the child in her womb.",
+   "fix": "and the mother say about the child in her womb,"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "those permitted under penalty of karet",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "שנולד לו מחייבי כריתות"
+   },
+   "problem": "Rashi speaks of women forbidden to him under penalty of karet. \"Permitted\" reverses this.",
+   "fix": "a mamzer\" - who was born to him from [a union with] those forbidden under penalty of karet: \"He is not"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-078b-l38].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wrong layer in an added gloss, minor",
+   "quote": "in the mishna, <b>why do I</b> need the phrase",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-078b-l38",
+    "quote": "אֶלָּא לְרַבָּנַן"
+   },
+   "problem": "The Hebrew says only \"according to the Rabbis\". The Rabbis (Chachamim) are named in the baraita just quoted; the Mishnah on this page gives that view without a name. The view is the same, so little turns on it.",
+   "fix": "according to the Rabbis, why do I need the phrase",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 568,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "Verses were compared from memory and from the words quoted on the page, since no outside source may be opened"
+ ]
+}

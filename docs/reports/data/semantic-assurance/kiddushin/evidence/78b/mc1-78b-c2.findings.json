@@ -1,0 +1,257 @@
+{
+ "reviewId": "mc1-78b-c2",
+ "daf": "78b",
+ "pageReading": "Lines 1-2: Rav Nachman (continued from 78a) asks Rava whether the verse's start is about a High Priest and its end about an ordinary priest; yes. Lines 2-7: can a verse be written so; yes, the lamp of God and Samuel verse is divided. Lines 7-11: 'widow of a priest they may take' is read as 'of the other priests', with a baraita. Lines 11-15: Rabbi Yehuda reads it as those who can marry daughters into the priesthood, following his view on daughter and widow. Lines 15-23: Rabbi Yosei on two converts, halacha like him (Rav Hamnuna in the name of Ulla, Rabba bar bar Chana); since the destruction priests act like Rabbi Eliezer ben Yaakov; Rav Nachman citing Huna: before marriage like R. Eliezer ben Yaakov, after marriage she stays. Lines 24-27 Mishnah: father calling son mamzer not believed, nor both parents on a fetus; R. Yehuda: believed. Lines 27-32: even the mother, even a fetus. Lines 32-38: baraita on 'yakir', R. Yehuda also believes on son of divorcee or chalutzah, Sages not. Lines 38-46: Rav Nachman bar Yitzchak asks Rava why the Sages need yakir; firstborn needing recognition; property acquired later; for Rabbi Meir, property falling when he is dying. Lines 46-50 Mishnah: father and agent both betroth; the first is valid; unknown case cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "תניא נמי הכי"
+   },
+   "problem": "The supporting statement is an unnamed baraita. Rabbi Yehuda's view begins only afterward and reads the words differently.",
+   "fix": "Gemara, citing a baraita"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "משאר כהנים יקחו"
+   },
+   "problem": "The lines state no halachic ruling on how the verse is divided; this is an interpretive discussion, so the write-up adds a ruling of its own.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added rule beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "לימלך מורים לו כרבי אליעזר בן יעקב"
+   },
+   "problem": "Nothing on these lines speaks of a doubt or states any general rule about doubts.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[9].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / two sages exchanged",
+   "quote": "Rabbi Meir",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "רב נחמן בר יצחק"
+   },
+   "problem": "The question to Rava about why the Sages need the verse is asked by Rav Nachman bar Yitzchak, not Rabbi Meir.",
+   "fix": "Rav Nachman bar Yitzchak"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].argumentFlow[13].label",
+    "sugyot[2].argumentFlow[13].text",
+    "sugyot[2].argumentFlow[14].text",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / two sages exchanged",
+   "quote": "Rabbi Meir asks why the Sages need the verse",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "רב נחמן בר יצחק"
+   },
+   "problem": "The two sages are exchanged through the topic: Rav Nachman bar Yitzchak asks the question, and Rabbi Meir is the one who holds that a person can transfer what has not come into the world.",
+   "fix": "Rav Nachman bar Yitzchak asks why the Sages need the verse ... and, for Rabbi Meir, property that comes to him when he is dying."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "What three new points",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "לא מיבעיא איהו"
+   },
+   "problem": "The Gemara gives two steps (even the mother who is certain; even an unborn child without a presumption), and the quiz answer itself lists two.",
+   "fix": "What two new points does the Gemara find in \"even both of them\"?"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[8].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that this is about disqualifying the son",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50,
+     51
+    ],
+    "quote": "אפסולא קיימי אבל לענין"
+   },
+   "problem": "The Gemara says nothing of the kind; that the Sages dispute only disqualification and not the firstborn is Rashi's comment.",
+   "fix": "Rashi explains that this is about disqualifying the son, but about the firstborn they do not disagree."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "the first betrothal is invalid",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48
+    ],
+    "quote": "אם שלו קדמו קידושיו קידושין"
+   },
+   "problem": "The Mishnah says that whichever betrothal came first is valid.",
+   "fix": "Father or agent: the first betrothal is valid"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en",
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "follows his own reasoning\" - for he said above that Ezekiel is speaking,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "לא משכחת לה אלא כהן הדיוט"
+   },
+   "problem": "The helper English of entries 7 and 27 is exchanged: entry 7 says it is found only with an ordinary priest, and entry 27 says Rabbi Yehuda follows his own reasoning.",
+   "fix": "rashi[7]: \"you find only with an ordinary priest. So how\"; rashi[27]: \"follows his own reasoning\" - for he said above that Ezekiel is speaking,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en",
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "It is obvious that he is believed; why do I need a verse?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "בבית משמר הלויים"
+   },
+   "problem": "The helper English of entries 13 and 56 is exchanged.",
+   "fix": "rashi[13]: \"in his place, in the guardhouse of the Levites who\"; rashi[56]: \"It is obvious that he is believed; why do I need a verse? Since, if he wanted\""
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "he agrees; in the Gemara he derives the reason",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43
+    ],
+    "quote": "פליג בגמרא יליף טעמא"
+   },
+   "problem": "פליג means he disagrees; Rashi says Rabbi Yehuda disputes the first case too.",
+   "fix": "he disagrees; in the Gemara he derives the reason: Gemara. \"Not"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "glossary[3].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "Rashi here: one punished by karet",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "שנולד לו מחייבי כריתות"
+   },
+   "problem": "The wording can be read as saying the mamzer is punished by karet; Rashi says the child is born from a union that carries karet.",
+   "fix": "Rashi here: born of a union punishable by karet",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 566,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page image",
+  "The source of verses beyond what the page and my knowledge of the verse text show"
+ ]
+}

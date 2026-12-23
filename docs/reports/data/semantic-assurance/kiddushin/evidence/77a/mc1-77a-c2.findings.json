@@ -1,0 +1,216 @@
+{
+ "reviewId": "mc1-77a-c2",
+ "daf": "77a",
+ "pageReading": "Lines 1-9 Mishnah: a male chalal's daughter is unfit forever; Israelite with chalalah, daughter fit; chalal with Israelite woman, unfit (1-4). Rabbi Yehuda: male convert's daughter is like a male chalal's (4-5). R. Eliezer b. Yaakov: fit if one parent is Israelite, unfit if both converts, converts and freed slaves up to ten generations until the mother is from Israel (5-9). R. Yosei: fit even with two converts (9). Gemara 9-11 explains 'forever' against the Egyptian/Edomite model. 11-17: R. Yochanan in R. Shimon's name, verbal analogy 'among his people', males not females; objections about High Priest's daughter, son's daughter, daughter's daughter. 17-19 why the seifa. 19-23 Mishnah not like R. Dostai b. Yehuda. 23-29 baraita: the woman herself by kal vachomer, objection from the man, rejected, verse; Gemara supplies the other objection. 29-37 baraita who is a chalalah; R. Yehuda, Gemara objection, Rabba, R. Yitzchak bar Avin. 37-40 baraita on multiple liability. 40-42 Gemara asks the case of the triple widow (open); 43 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[3].speaker",
+    "sugyot[0].argumentFlow[6].speaker",
+    "sugyot[0].quizSeeds[0].question",
+    "sugyot[0].quizSeeds[0].answer",
+    "sugyot[0].quizSeeds[1].question",
+    "sugyot[0].quizSeeds[1].answer",
+    "sugyot[0].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yosei says the daughter of a male convert is like the daughter of a male chalal",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "רבי יהודה אומר בת גר זכר כבת"
+   },
+   "problem": "Rabbi Yehuda and Rabbi Yosei are exchanged through the topic: line 4 gives the chalal comparison to Rabbi Yehuda, and line 9 gives the permission for two converts to Rabbi Yosei.",
+   "fix": "Rabbi Yehuda says a male convert's daughter is like a male chalal's daughter; Rabbi Yosei says even a convert who married a convert has a fit daughter."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "ר' יוסי אומר אף גר שנשא גיורת בתו כשירה לכהונה"
+   },
+   "problem": "The page states no ruling that the halacha follows this; the Mishnah only records the rules and an open dispute about converts.",
+   "fix": "Leave the field empty, or state only the Mishnah's rules, named as the Mishnah's."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later authority added)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "בשני עממים אינו מיחל"
+   },
+   "problem": "Nothing on this page or in its Rashi says how the Rambam rules.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en",
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "is unfit, for we require",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "ואפילו מישראלית כבת חלל זכר"
+   },
+   "problem": "The helper English of Rashi 5 and Rashi 16 is exchanged: line 5 says 'and even from an Israelite woman, like the daughter of a male chalal', while line 16 is the 'unfit, for we require from the seed of the house of Israel' line.",
+   "fix": "rashi[5]: 'and even from an Israelite woman, is like the daughter of a male chalal'; rashi[16]: 'is unfit, for we require \"from the offspring of the house of Israel\"'."
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en",
+    "rashi[66].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "or with relatives, in illicit relations, and became a zonah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "דכתיב לא יקחו להזהיר אשה על"
+   },
+   "problem": "The helper English of Rashi 42 and Rashi 66 is exchanged between the two lines.",
+   "fix": "rashi[42]: 'As it is written \"they shall not take\", to warn the woman by'; rashi[66]: 'or with relatives, in illicit relations, and became a zonah...'."
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "disqualified by other permitted relations",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55
+    ],
+    "quote": "ונפסלת בשאר ביאות איסור"
+   },
+   "problem": "Rashi says she is disqualified through other forbidden relations (biot issur), not permitted ones.",
+   "fix": "And since she is disqualified by other forbidden relations, she should be disqualified here too."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yitzchak bar Avin",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "נולדה אין לא נולדה לא"
+   },
+   "problem": "The objection from a widow, a divorced woman and a zonah is raised by the anonymous Gemara; Rav Yitzchak bar Avin speaks only later, on line 35, about 'mentioned'.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "more than one permitted status",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "חייב על כל אחת ואחת"
+   },
+   "problem": "The statuses the baraita counts (widow, divorced woman, chalalah, zonah) are prohibitions for which he is liable, not permitted statuses.",
+   "fix": "a woman who carries more than one forbidden status"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Mishnah says that with four different statuses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "ת\"ר אלמנה אלמנה אלמנה"
+   },
+   "problem": "The teaching about the order of the four statuses is a baraita (tanu rabbanan), not the Mishnah.",
+   "fix": "The baraita says that with four different statuses the order makes the difference."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The same four statuses give three different counts",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "ונתגרשה ונתארמלה אינו חייב אלא אחת"
+   },
+   "problem": "For the four statuses the baraita gives only two results: liable for each one in order, or liable once in the other order.",
+   "fix": "The same four statuses give two different counts."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 200,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Verse citations checked from general knowledge only, no external lookup",
+  "Vilna layout and line breaks against a scan"
+ ]
+}

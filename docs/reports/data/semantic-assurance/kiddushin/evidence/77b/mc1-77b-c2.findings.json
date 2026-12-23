@@ -1,0 +1,211 @@
+{
+ "reviewId": "mc1-77b-c2",
+ "daf": "77b",
+ "pageReading": "Lines 1-11: the case of one liability for a widow. Three different widows are separate bodies and names (1); three acts with one widow, unwarned is obvious, warned on each should be liable for each as the Mishnah on the nazir (2-8); answer: one woman who was widow of Reuven, Shimon and Levi, separate bodies are needed (8-11). Lines 11-25: widow, divorcee, chalalah, zonah in order; what does the tanna hold (11-15); Rava: he accepts only an expanded prohibition (15-16), shown for divorcee and chalalah (17-23); zonah: Rav Chana bar Rav Ketina, the name of zenut disqualifies in Israel (23-25). Lines 25-34: a tanna before Rav Sheshet excludes a High Priest with his widowed sister; first version: it follows Rabbi Shimon, the Gemara says it can even be the Rabbis (25-31); second version: it is the Rabbis, since for Rabbi Shimon it would be obvious; answer: one might think priestly prohibitions differ (31-34). Lines 35-46: Rav Pappa asks Abaye whether an Israelite makes his sister a chalalah; only a priestly prohibition does; Rava gives the baraita on why divorcee, chalalah, zonah are repeated (35-46); Rav Ashi begins a conclusion about a priest and his sister, cut off (46), catchword (47).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     11
+    ],
+    "quote": "גופים מוחלקים בעינן וליכא"
+   },
+   "problem": "Nothing on the page speaks of accepted practice or later generations.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction of argument",
+   "quote": "the Gemara accepts that case at the start",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "הרי גופין מוחלקים הרי שמות מוחלקים"
+   },
+   "problem": "At the start the Gemara rejects three different widows as the case of being liable only once, because they are separate women and separate prohibitions.",
+   "fix": "Different women would be separate bodies, and the Gemara rejects that case at the start."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "The Gemara states that the second prohibition",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "אמר רבא האי תנא איסור חל על"
+   },
+   "problem": "The step that says this tanna accepts an expanded prohibition is labelled Gemara, but the page says Rava said it.",
+   "fix": "Speaker: Rava. Text: Rava explains that ..."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[2].label",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].argumentFlow[7].label",
+    "sugyot[2].argumentFlow[7].text",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker: two sages exchanged",
+   "quote": "taught before Rabbi Shimon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     25
+    ],
+    "quote": "תני תנא קמיה דרב ששת"
+   },
+   "problem": "Rav Sheshet and Rabbi Shimon are exchanged through the topic. The tanna recites before Rav Sheshet, Rav Sheshet answers that the teaching follows Rabbi Shimon (line 27), and Rabbi Shimon is the one who exempts for nevelah on Yom Kippur and denies that a prohibition takes effect on a prohibition.",
+   "fix": "Swap the two names in all these fields: taught before Rav Sheshet; Rav Sheshet says it follows Rabbi Shimon; Rabbi Shimon rules on nevelah; for Rabbi Shimon it would be obvious."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "compare the three priests",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "נאמר כאן זונה ונאמר להלן זונה"
+   },
+   "problem": "The comparison is between two cases, the High Priest and the common priest, not three priests.",
+   "fix": "compare the two priests"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "אין חללה אלא מאיסור כהונה"
+   },
+   "problem": "No line of the topic states that the halacha follows this conclusion; the field adds a ruling claim of its own.",
+   "fix": "Leave finalRuling empty, or name it as Abaye's answer: there is no chalalah except from a priestly prohibition."
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (P7)",
+   "quote": "making him exempt for two",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6,
+     6
+    ],
+    "quote": "ראשון להתחייב שתים"
+   },
+   "problem": "להתחייב שתים means to be liable for two; the English says exempt.",
+   "fix": "first prohibition, to be liable for two. Therefore, when"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en",
+    "rashi[59].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation: Rashi English exchanged between lines",
+   "quote": "there was added to her\" - because of the name of divorcee",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10,
+     10
+    ],
+    "quote": "דאיתוסף עלה. מחמת שם גרושה"
+   },
+   "problem": "The English of Rashi lines 10 and 59 is exchanged: line 10 shows the text of line 59 and line 59 shows the text of line 10.",
+   "fix": "Exchange the two English lines back."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (P7)",
+   "quote": "even though she is already permitted to him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     13
+    ],
+    "quote": "ואע\"פ שאסורה לו כבר"
+   },
+   "problem": "שאסורה means forbidden; the English says permitted.",
+   "fix": "a High Priest - even though she is already forbidden to him, and he is liable"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 190,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Printed Vilna letters against a scan (only the packet text was read)",
+  "Verse numbers in Rashi helper English were checked from memory of Leviticus 21, not looked up"
+ ]
+}

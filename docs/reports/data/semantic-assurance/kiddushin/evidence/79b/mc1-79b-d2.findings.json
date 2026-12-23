@@ -1,0 +1,274 @@
+{
+ "reviewId": "mc1-79b-d2",
+ "daf": "79b",
+ "pageReading": "Lines 1-5: baraita on a man who gave away all his property and it is disputed whether he was gravely ill or healthy. Rabbi Yaakov: he takes from them without proof and they do not take from him without proof. Rabbi Natan: if he is healthy now he must prove he was ill, if ill now they must prove he was healthy. Lines 6-15: the Gemara suggests Rav is like Rabbi Natan and Shmuel like Rabbi Yaakov. Rav answers that Rabbi Yaakov spoke only of money, which stays in its status, not of a body. Shmuel answers that Rabbi Natan spoke only where all are presumed healthy, and she is not leaving a presumption. Lines 15-20: two baraitas on a daughter betrothed by her father on the road and by herself in the city; suggested as one like Rav and one like Shmuel, rejected: both like Shmuel, one where she contradicts her father and one where she does not. Lines 20-27: then perhaps Rav and Shmuel do not disagree; objection from Rav Yosef son of Rav Menashya, who acted like Rav and upset Shmuel; perhaps that was where she contradicts him. Rashi: they certainly disagree where she does not. Lines 27-30: Ameimar like Shmuel, Rav Ashi like Rav, and the halacha is like Rav. Lines 30-39: Mishnah, four cases of a man coming from overseas: no proof; proof for children only; proof for woman only; proof for both. Lines 40-41: Rabba bar Rav Huna: all where they cling to her. Lines 41-47: baraita: adults need proof, minors do not, with one wife; with two, proof for all. Lines 47-48: Reish Lakish opens a statement, cut off at the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "דברי ר' יעקב"
+   },
+   "problem": "The ruling that he takes from them without proof is the statement of Rabbi Yaakov in the baraita, not of the amora Shmuel. Step 4 then matches Shmuel to Rabbi Yaakov, so the label also breaks the topic's own logic.",
+   "fix": "Rabbi Yaakov"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: The gift case and the girl's case differ",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "אמר לך רב אנא דאמרי אפילו כרבי"
+   },
+   "problem": "These lines hold only defensive answers for Rav and Shmuel. No halacha is stated in this topic, and its own resolution says the dispute of Rabbi Yaakov and Rabbi Natan is not decided here.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "והילכתא כוותיה דרב"
+   },
+   "problem": "Nothing on the page mentions the Rambam or later codification. The page ends with the Gemara's own statement that the halacha is like Rav.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three baraitas",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "תנא חדא הרי היא בוגרת לפנינו ותניא אידך"
+   },
+   "problem": "The Gemara cites two baraitas, one and another, and says one is like Rav and one like Shmuel. There is no third baraita.",
+   "fix": "two baraitas (in all three fields)"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that she contradicts her father and says, \"I already became a grown woman yesterday.\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "במכחשתו לאביה לומר כבר בגרתי מאתמול"
+   },
+   "problem": "The Gemara says only 'where she contradicts him'. The words 'I already became a grown woman yesterday' are Rashi's explanation, as step 5 of the same topic correctly says.",
+   "fix": "Rashi explains that she contradicts her father and says, \"I already became a grown woman yesterday.\""
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabba bar Reish Lakish",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "אמר רבה בר רב הונא"
+   },
+   "problem": "The sage who says that all of them are about children who cling to her is Rabba bar Rav Huna. The page has no Rabba bar Reish Lakish, and the summary names him correctly.",
+   "fix": "Rabba bar Rav Huna"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].argumentFlow[7].speaker",
+    "sugyot[2].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Huna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47
+    ],
+    "quote": "אמר ריש לקיש"
+   },
+   "problem": "The statement that is cut off at the foot of the page is by Reish Lakish, not Rav Huna. The step's own source note and the summary say Reish Lakish.",
+   "fix": "Reish Lakish"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "acted where she contradicts him. Rather, certainly, where she does not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "בה לא חזקת נערות ולא חזקת בגרות"
+   },
+   "problem": "The English belongs to Rashi line 40. This line says that on that day she has neither a presumption of being a na'arah nor of being a grown woman.",
+   "fix": "in her either a presumption of being a na'arah or a presumption of being a grown woman,"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "in her either a presumption of being a na'arah or a presumption of being a grown woman,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "במכחשתו עבד אלא ודאי באין"
+   },
+   "problem": "The English belongs to Rashi line 22. This line says that he acted where she contradicts him; rather, certainly, where she does not.",
+   "fix": "acted where she contradicts him. Rather, certainly, where she does not"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "that she is of good lineage, and for the children, that they are her children",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "שהיום היא עומדת להשתנות"
+   },
+   "problem": "The English belongs to Rashi line 66, about two wives. This line gives the reason there is no presumption: today she stands to change.",
+   "fix": "because today she stands to change. \"Does"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[66].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "because today she stands to change. \"Does",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     66
+    ],
+    "quote": "שהיא מיוחסת ועל הבנים שהם בניה"
+   },
+   "problem": "The English belongs to Rashi line 23. This line says what must be proved with two wives and why clinging does not help.",
+   "fix": "that she is of good lineage, and for the children, that they are her children, for the adults and for the minors, and even if they cling to her: perhaps they were the children of her fellow wife and she raised them."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "woman. \"And he does not need to bring proof for",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "מכחשתו פליגי והאי בשאין מכחשתו"
+   },
+   "problem": "The English belongs to Rashi line 49, on the Mishnah. This line says that they disagree where she does not contradict him, and that this was such a case.",
+   "fix": "contradict him they disagree, and this one, where she does not contradict him,"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "contradict him they disagree, and this one, where she does not contradict him,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49
+    ],
+    "quote": "ואין צריך להביא ראיה על"
+   },
+   "problem": "The English belongs to Rashi line 41, on Rav and Shmuel. This line ends the comment on the children and opens the one on the woman.",
+   "fix": "woman. \"And he does not need to bring proof for"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 474,
+  "rashiLinesChecked": 67,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "What Rashi on 79a says about 'like tannaim' (background item of topic 1): Rashi of 79a is not in the packet.",
+  "The cross reference to Bava Batra 146b inside Rashi line 2."
+ ]
+}

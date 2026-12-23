@@ -1,0 +1,329 @@
+{
+ "reviewId": "mc1-78a-d1",
+ "daf": "78a",
+ "pageReading": "Lines 1-2: end of a statement begun on the previous amud (Rav Ashi): the priest makes her a zonah, not a chalalah; on a second act she becomes a chalalah. Rashi: she is now forbidden as a zonah, a priestly prohibition.\nLines 2-6: Rav Yehuda: a High Priest with a widow is lashed twice, for not taking and not profaning. Not also for profaning offspring, since he did not complete the act.\nLines 6-14: Rava objects from 'widow and divorcee, two names'. Gemara: two for each. The end of the source (divorcee and chalutzah, only one): one name, still two prohibitions; chalutzah is rabbinic and the baraita's verse is only a support.\nLines 14-19: Abaye: lashed for betrothal and lashed for relations. Rava: only if he had relations, since not taking is because of not profaning.\nLines 19-25: Abaye concedes about remarrying a divorced wife (betrothal without relations, no lashes). Rava concedes about a High Priest with a widow (relations without betrothal, lashes). Both concede that relations with a divorced wife without betrothal bring no lashes.\nLines 25-37: Rabbi Yehuda: a male convert's daughter is like a chalal's daughter. A fortiori from chalal, objection, High Priest with a widow, shared side, objection of sin, Egyptian replaces the High Priest, shared side again, objection that they disqualify by relations; for Rabbi Yehuda a convert does so too.\nLines 37-40: Rabbi Eliezer ben Yaakov quoted. Baraita: Rabbi Shimon ben Yochai permits a convert under three years and a day, from the Midian verse and Pinchas. The Rabbis: for slaves and maidservants.\nLines 40-44: all from one verse in Ezekiel: Rabbi Yehuda all the seed, Rabbi Eliezer ben Yaakov even some, Rabbi Yosei seeded in Israel, Rabbi Shimon virginity seeded in Israel. No decision. Lines 44-45: Rav Nachman begins to speak to Rava; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "by the second act she is permitted as a zonah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "אסורה לו משום זונה"
+   },
+   "problem": "Rashi says that by the second act she is forbidden to him as a zonah. The text says permitted, the reverse, and contradicts the topic's own whats and second step.",
+   "fix": "Rashi explains that by the second act she is forbidden as a zonah, a prohibition that applies only to priests."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[8].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "מדרבנן וקרא אסמכתא בעלמא"
+   },
+   "problem": "The answer that the verse is only a support is the anonymous Gemara's. Rava only raised the objection on line 6 and is not named here.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rava says that a priest who betroths a woman forbidden to him is lashed",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "אמר אביי קידש לוקה בעל לוקה"
+   },
+   "problem": "The names Abaye and Rava are exchanged through the topic. Abaye is the one who gives lashes for the betrothal itself; the write-up gives this view to Rava.",
+   "fix": "Give this view to Abaye: if he betrothed he is lashed, if he had relations he is lashed."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Abaye says he is lashed only if he has relations with her",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "רבא אמר בעל לוקה לא בעל אינו לוקה"
+   },
+   "problem": "Rava is the one who says there are no lashes without relations and who explains 'he shall not take' by 'he shall not profane'. The write-up gives this view and its reason to Abaye.",
+   "fix": "Give this view and its reason to Rava."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].argumentFlow[3].label",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].misconceptions[1].misconception",
+    "sugyot[2].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rava concedes that a man who takes back his divorced wife is not lashed",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "ומודה אביי במחזיר גרושתו"
+   },
+   "problem": "It is Abaye who concedes that betrothing a divorced wife without relations brings no lashes. The write-up names Rava, against the Hebrew, Rashi, the step's own source note and the English shown.",
+   "fix": "Abaye concedes ..."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].argumentFlow[4].label",
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Abaye concedes that a High Priest who has relations with a widow without betrothal is lashed",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "ומודה רבא בכהן גדול באלמנה"
+   },
+   "problem": "It is Rava who concedes that a High Priest who has relations with a widow without betrothal is lashed. The write-up names Abaye.",
+   "fix": "Rava concedes ..."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "ורבי יהודה גר נמי פוסל בביאתו"
+   },
+   "problem": "Nothing on the page mentions the Rambam or later practice. The page only explains Rabbi Yehuda's view.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "רבי יהודה סבר עד דאית כל זרע מישראל רבי אליעזר בן יעקב סבר"
+   },
+   "problem": "The topic's lines state no halachic ruling. They give Rabbi Yehuda's derivation, one side of a dispute that this page leaves undecided.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "A Mishnah then brings Rabbi Shimon ben Yochai",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38
+    ],
+    "quote": "תניא רבי שמעון בן יוחי אומר"
+   },
+   "problem": "The opening word tanya marks a baraita, not a Mishnah. The topic's own steps label it a baraita.",
+   "fix": "A baraita then brings Rabbi Shimon ben Yochai"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "he permits even the daughter of three converts",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     65
+    ],
+    "quote": "אפי' גר שנשא גיורת בתו כשרה"
+   },
+   "problem": "Rashi speaks of a male convert who married a female convert, so the daughter has two convert parents, not three.",
+   "fix": "he permits even the daughter of two converts"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 opposite of the Hebrew",
+   "quote": "is permitted to him as a zonah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "אסורה לו משום זונה"
+   },
+   "problem": "The Hebrew says she is forbidden to him as a zonah. The English says the opposite.",
+   "fix": "is forbidden to him as a zonah"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong line's English",
+   "quote": "even though in a prohibition of the priesthood he requires",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "להלן זרעו חולין הלכך בכהן הדיוט נמי"
+   },
+   "problem": "This is the English of line 42 (Rava concedes). Line 7 says that there too his offspring is non-sacred, and therefore with an ordinary priest too.",
+   "fix": "there his offspring is non-sacred. Therefore with an ordinary priest too"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong line's English",
+   "quote": "there his offspring is non-sacred. Therefore with an ordinary priest too",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "רבא אע\"ג דבעי באיסור כהונה"
+   },
+   "problem": "This is the English of line 7. Line 42 says: [And Rava] concedes, even though in a prohibition of the priesthood he requires.",
+   "fix": "concedes\" - even though in a prohibition of the priesthood he requires"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong line's English",
+   "quote": "not to betroth her, he concedes that he is not lashed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "אותה בעל לוקה בעל אחר קידושין"
+   },
+   "problem": "This is the English of line 37. Line 28 says: her: 'If he had relations, he is lashed', if he had relations after betrothal.",
+   "fix": "her: \"If he had relations, he is lashed\" - if he had relations after betrothal"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong line's English",
+   "quote": "if he had relations after betrothal",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "שלא יקדשנה מודה הוא דאינו לוקה"
+   },
+   "problem": "This is the English of line 28. Line 37 says: not to betroth her, he concedes that he is not lashed.",
+   "fix": "not to betroth her, he concedes that he is not lashed"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 792,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 23
+ },
+ "notChecked": [
+  "Quotations from other places (Makkot, Yevamot, other pages of Kiddushin) were not compared with their sources, because only this packet was open.",
+  "The Hebrew letters were not compared with a printed Vilna page."
+ ]
+}
