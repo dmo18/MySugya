@@ -1,0 +1,252 @@
+{
+ "reviewId": "mc1-38a-d2",
+ "daf": "38a",
+ "pageReading": "Lines 1-2: end of the inference from 37b (they offered the omer, then ate); objection for the view 'after inheritance and settlement' that they should have eaten at once; answer: they did not need to. Lines 3-11: proof verse Exodus 16:35 with its two end points, reconciled: Moses died 7 Adar, manna ceased, vessels lasted until 16 Nisan. Lines 11-15: another baraita, forty years less thirty days, the cakes from Egypt tasted of manna. Lines 15-33: another baraita, Moses died and was born 7 Adar; death counted back 33 days from 10 Nisan; birth from 'today', God fills the years of the righteous. Lines 33-40: Rabbi Shimon ben Yochai, three mitzvot on entry apply in and outside the Land, a fortiori from chadash to kilayim and to orlah in two points. Line 40: Rabbi Elazar son of Rabbi Shimon begins; line 41 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].argumentFlow[4].label",
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P8",
+   "quote": "Rabbi Elazar ben Yochai",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     33
+    ],
+    "quote": "ר\"ש בן יוחי אומר"
+   },
+   "problem": "The topic exchanges the two sages: the baraita is Rabbi Shimon ben Yochai's, and the one who begins to speak at the foot of the amud is Rabbi Elazar son of Rabbi Shimon (line 40).",
+   "fix": "Rabbi Shimon ben Yochai for the baraita; Rabbi Elazar son of Rabbi Shimon for the last statement."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "as the Mishnah about the manna shows",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     3
+    ],
+    "quote": "דכתיב ובני ישראל אכלו את המן"
+   },
+   "problem": "The support is a verse (Exodus 16:35) introduced by dikhtiv, not a Mishnah.",
+   "fix": "as the verse about the manna shows"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     11
+    ],
+    "quote": "ששה עשר בניסן"
+   },
+   "problem": "Nothing on the amud speaks of any practice accepted in later generations; the passage only dates the manna.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added ruling beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     31
+    ],
+    "quote": "יושב וממלא שנותיהם"
+   },
+   "problem": "Neither the Gemara nor Rashi on the page mentions the Rambam or any ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line filled in on a narrative topic",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "שבשבעה באדר מת משה"
+   },
+   "problem": "The topic is aggadic: the baraita derives dates and states no halakhic ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three dates come from different kinds of evidence",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "בשבעה באדר מת משה ובשבעה באדר"
+   },
+   "problem": "The baraita gives two dates (death and birth), and the thirty-three days are made of two periods (thirty days of weeping and three days before the crossing). Both fields say three.",
+   "fix": "The two dates come from...; Which two periods make up the thirty-three days that are counted back?"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "permitted mixtures of species",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "כלאים שאיסורן איסור עולם"
+   },
+   "problem": "Kilayim are forbidden mixtures of species, not permitted ones.",
+   "fix": "forbidden mixtures of species"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en",
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "\"And they are forbidden for benefit\" - as it is written",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     3
+    ],
+    "quote": "מתאוה ליכנס לה וקרי לה טובה"
+   },
+   "problem": "The English of Rashi lines 3 and 37 is exchanged: line 3 speaks of Moses longing to enter the land and of the edge of Canaan, line 37 of 'forever' and the prohibition of benefit.",
+   "fix": "Swap the two English lines back."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en",
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "being offered: \"Kilayim, whose prohibition is a prohibition forever\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23,
+     23
+    ],
+    "quote": "שלש מצות. חדש וערלה"
+   },
+   "problem": "The English of Rashi lines 23 and 35 is exchanged: line 23 is 'it: Three mitzvot - chadash and orlah', line 35 is 'offered: Kilayim, whose prohibition is forever'.",
+   "fix": "Swap the two English lines back."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "the vines are permitted",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36,
+     36
+    ],
+    "quote": "וחרצן אסורים הגפנים"
+   },
+   "problem": "Rashi says asurim: the vines are forbidden.",
+   "fix": "if one sowed wheat and grape seed, the vines are forbidden"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "The amud opens with one view",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אקרוב עומר והדר אכול אלא"
+   },
+   "problem": "The opening words close the inference begun on the previous amud; they are not one of the views, so calling them a view fits loosely.",
+   "fix": "The amud opens with the end of an inference: they offered the omer and then ate.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 47,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Verse wording and chapter numbers were checked from memory only, not against a source text",
+  "Source link segment boundaries were checked against the packet lines only"
+ ]
+}

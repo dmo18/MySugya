@@ -1,0 +1,286 @@
+{
+ "reviewId": "mc1-39b-c3",
+ "daf": "39b",
+ "pageReading": "Line 1-3: end of the statement begun on 39a: four on the sides of a bed and one in the middle would work out well as a source (Rashi: we would learn that kilayim is forbidden outside the Land), but here it was for beauty or to spare the attendant. 3-7: Mishnah, good for one who does one mitzvah, and not for one who does not. 7-12: Gemara contrasts the list of mitzvot whose fruits are eaten in this world. 12-14: Rav Yehuda, one mitzvah beyond his merits. 14-16: would even one of those suffice? Rav Shemaya: it tips an even balance. 16-23: contradiction, harm for one with more merits, good for one with more sins. 23-24: Abaye, a good day and a bad day. 24-25: Rava, it is Rabbi Yaakov, no reward in this world. 26-36: baraita of Rabbi Yaakov, two verses, the son who fell, a world entirely good and long. 37-43: perhaps it did not happen (Rabbi Yaakov saw it), perhaps he thought of sin (not joined to a deed), perhaps of idol worship (the mitzvot should have protected him). 43-47: Rabbi Elazar says those sent for a mitzvah are not harmed; going is different; but also returning; a rickety ladder, no relying on a miracle, Shmuel's fear. 47-50: Rav Yosef on Acher and Rabbi Yaakov his daughter's son; two reports of what Acher saw. 50-53: Rav Tuvi bar Rav Kisna asks Rava from one who sat and did not sin; Rava: a sin came to his hand. 53-56: Rabbi Chanina bar Pappi and the noblewoman, the bathhouse, the Rabbis' question, his reply cut off at \"two\"; 56 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, opposite of the Hebrew",
+   "quote": "it is permitted to sow kilayim outside the Land",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "שאסור לזרוע כלאים"
+   },
+   "problem": "Rashi says we would learn that it is forbidden; the English says permitted.",
+   "fix": "we would learn from it that it is forbidden to sow kilayim outside the Land. But now that he sowed each"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "and he turned to bad ways. \"Another thing\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "יתירה דהוי רובא זכיות מתקנין לו"
+   },
+   "problem": "This English belongs to Rashi line 57 (Acher). Line 29 speaks of a person with an extra mitzvah and a majority of merits, for whom a good day is prepared.",
+   "fix": "so that he has a majority of merits, has prepared for him"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "so that he has a majority of merits, has prepared for him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57
+    ],
+    "quote": "ויצא לתרבות רעה"
+   },
+   "problem": "This English belongs to Rashi line 29. Line 57 says that Acher turned to bad ways, then opens the comment on \"another thing\".",
+   "fix": "and he turned to bad ways. \"Another thing\" -"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, opposite of the Hebrew",
+   "quote": "and he conquered his urge and did sin",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61
+    ],
+    "quote": "וכפה יצרו ולא עבר"
+   },
+   "problem": "The Hebrew says he did not sin; the English dropped the \"not\".",
+   "fix": "and he conquered his urge and did not sin; there is no mitzvah greater"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2, beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "רבי יעקב היא דאמר שכר מצוה בהאי עלמא ליכא"
+   },
+   "problem": "Nothing on the page mentions the Rambam or a ruling. The page leaves Abaye and Rava side by side, as the resolution field says.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title",
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].argumentFlow[6].speaker",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Elazar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "דתניא רבי יעקב אומר"
+   },
+   "problem": "The baraita, the reading of the verses and the incident that was seen are all Rabbi Yaakov's (also line 37, רבי יעקב מעשה חזא), not Rabbi Elazar's. The names are exchanged through the whole topic.",
+   "fix": "Rabbi Yaakov in all these places"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].argumentFlow[7].speaker",
+    "sugyot[2].argumentFlow[7].text",
+    "sugyot[2].argumentFlow[9].speaker",
+    "sugyot[2].argumentFlow[9].text",
+    "sugyot[2].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yaakov",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44
+    ],
+    "quote": "והא אמר רבי אלעזר שלוחי"
+   },
+   "problem": "The statement that people sent to do a mitzvah are not harmed, in both its forms (lines 43 to 45), is Rabbi Elazar's, not Rabbi Yaakov's.",
+   "fix": "Rabbi Elazar in all these places"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three reports",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "חזא ואיכא דאמרי לישנא דחוצפית המתורגמן חזא"
+   },
+   "problem": "The Gemara gives two reports, each opened by איכא דאמרי: a case like this one, and the tongue of Chutzpit. There is no third; the quiz answer itself lists two.",
+   "fix": "two reports"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "if he had explained the Mishnah as Rabbi Yaakov did",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47
+    ],
+    "quote": "אילמלי דרשיה אחר להאי קרא"
+   },
+   "problem": "Rav Yosef speaks of explaining this verse (קרא), not the Mishnah.",
+   "fix": "if he had explained the verse as Rabbi Yaakov did"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: Rav Yosef says that Acher would not have sinned",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "אמר רב יוסף אילמלי דרשיה אחר להאי קרא כרבי יעקב בר ברתיה לא חטא"
+   },
+   "problem": "This topic is narrative and states no halacha. Rav Yosef's remark about Acher is not a ruling.",
+   "fix": "Leave the field empty."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50,
+     51
+    ],
+    "quote": "רמי רב טובי בר רב קיסנא לרבא תנן כל העושה מצוה אחת"
+   },
+   "problem": "The quotation of the Mishnah and the inference from it are the first half of the contradiction that Rav Tuvi bar Rav Kisna puts to Rava, not the Gemara's own words.",
+   "fix": "Rav Tuvi bar Rav Kisna, to Rava"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "Rashi explains: for permitted relations.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62
+    ],
+    "quote": "תבעתיה. לזנות"
+   },
+   "problem": "Rashi says לזנות, for forbidden relations. The story is an example of a sin that came to his hand.",
+   "fix": "Rashi explains: for forbidden relations."
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-039b-l23].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "as one is rewarded for mitzvot only World-to-Come",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-039b-l23",
+    "quote": "שְׂכַר מִצְוָה בְּהַאי עָלְמָא לֵיכָּא"
+   },
+   "problem": "Words are missing in the gloss: \"only World-to-Come\". The sense is still clear.",
+   "fix": "as one is rewarded for mitzvot only in the World-to-Come"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 607,
+  "rashiLinesChecked": 64,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna or scan",
+  "The wording of teachings the page cites from elsewhere (for example the mishna in Peah), beyond what the page shows",
+  "The parts of the story that stand on 40a"
+ ]
+}

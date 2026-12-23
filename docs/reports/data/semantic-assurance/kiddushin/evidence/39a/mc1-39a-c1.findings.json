@@ -1,0 +1,334 @@
+{
+ "reviewId": "mc1-39a-c1",
+ "daf": "39a",
+ "pageReading": "Lines 1-5: the end of Ulla's challenge from 38b: teach the two cases (Rashi: orla and kilayim) alike, both 'purchases' or both 'gathers'. Answer: Shmuel told Rav Anan to teach exactly so. Mar son of Rabbana taught both leniently: gathers, but not by hand. Lines 5-9: Levi asks Shmuel to supply him with doubtful orla; Rav Avya and Rabbah bar Rav Chanan do so for each other; the sharp ones of Pumbedita say there is no orla outside the Land. Lines 9-13: Rav Yehuda sends to Rabbi Yochanan, who answers: conceal the doubtful case, destroy the certain, announce that the fruit of the lenient needs putting away, and curses one who denies orla there. Lines 13-19: the Pumbedita view follows a baraita in the name of Rabbi Eliezer the Great; objection from 'even chadash' (Rashi: so he agrees with the first tanna on orla); answer: teach 'chadash'. Lines 19-25: Rabbi Asi in the name of Rabbi Yochanan: orla outside the Land is a law to Moses from Sinai; Rabbi Zeira objects from the baraita on doubtful orla; answer: it was said so, doubtful permitted, certain forbidden. Lines 25-35: Rabbi Asi in the name of Rabbi Yochanan: lashes for kilayim by Torah law; Rabbi Elazar son of Rabbi Yosei objects from the mishnah; vineyard versus grafting, as Shmuel derives from animal and field; 'your field' excludes seeds outside the Land. Lines 35-42: Rav Chanan and Rav Anan see two sowers; one proposes a ban, the other rejects it, the second time by Rabbi Yoshiya's rule. Lines 43-49: Rav Yosef mixes seeds and sows; Abaye objects; vineyard versus seeds, by whether benefit is forbidden in the Land. Lines 49-52: Rav Yosef retracts because Rav sowed the study hall garden bed by bed; Abaye's reply opens and is cut off. Line 53: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three cases are orla",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "דערלה ודכלאים"
+   },
+   "problem": "Rashi names two cases, orla and kilayim. There is no third case.",
+   "fix": "the two cases are orla ... and kilayim"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "If three cases have the same law",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "או זה וזה"
+   },
+   "problem": "\"This and that\" is two cases, not three.",
+   "fix": "If two cases have the same law, should they be taught in the same words?"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learnerQuestion"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "with one wording or with three?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "זה וזה יורד ולוקח"
+   },
+   "problem": "Only two cases and two wordings (purchases, gathers) exist.",
+   "fix": "with one wording or with two?"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three cases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "זה וזה יורד ולוקח"
+   },
+   "problem": "The Hebrew speaks of two cases, this and that.",
+   "fix": "the two cases"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "ספיקא מותר"
+   },
+   "problem": "Nothing on the page states such a rule, and the topic concludes the reverse for orla outside Eretz Yisrael: the doubtful case is permitted.",
+   "fix": "Delete the sentence; if wanted, say that Rabbi Asi answers that the law itself was said this way: doubtful permitted, certain forbidden."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "נאמר ספיקא מותר ודאה אסור"
+   },
+   "problem": "The page never rules that the halacha follows this. It is Rabbi Asi's account of Rabbi Yochanan's statement, beside an opposing view that there is no orla outside Eretz Yisrael.",
+   "fix": "Leave empty, or give it only as Rabbi Yochanan's ruling without \"The halacha follows this conclusion\"."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "he disagrees with the first opinion about orla",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "אלמא בערלה כת\"ק ס\"ל"
+   },
+   "problem": "Rashi says the opposite: since he adds chadash, he holds like the first tanna about orla. That is what makes this an objection.",
+   "fix": "he agrees with the first opinion about orla"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Abaye and Rav Anan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "רב חנן ורב ענן"
+   },
+   "problem": "The two walking on the road are Rav Chanan and Rav Anan. Abaye is not in this story. It also contradicts the page summary.",
+   "fix": "Rav Chanan and Rav Anan"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].argumentFlow[5].speaker",
+    "sugyot[3].argumentFlow[5].text",
+    "sugyot[3].argumentFlow[9].label",
+    "sugyot[3].argumentFlow[9].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Chanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "א\"ל אביי והאנן"
+   },
+   "problem": "The one who objects to Rav Yosef (line 43) and begins the reply (line 52, אמר ליה אביי) is Abaye, not Rav Chanan.",
+   "fix": "Abaye"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states: the laws of kilayim are not clear to you.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "הלכות כלאים מחוורים לכם"
+   },
+   "problem": "The Gemara says only \"it is not clear to you\". That this means the laws of kilayim is Rashi's explanation.",
+   "fix": "Rashi explains: the laws of kilayim are not clear to you."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[8].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49
+    ],
+    "quote": "הדר אמר רב יוסף"
+   },
+   "problem": "Rav Yosef himself retracts and brings the proof from Rav's garden. Abaye only replies on line 52.",
+   "fix": "Rav Yosef"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "of the vineyard outside the Land; for since it expressed it in the language of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "ניתני או אידי ואידי"
+   },
+   "problem": "The English belongs to entry 45. This line opens the comment on \"let it teach either both this and that\", of orla and kilayim.",
+   "fix": "\"Let it teach either both this and that\" etc. - of orla and of kilayim; \"or in this case and in that, he goes down and gathers\" -"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "\"Let it teach either both this and that\" etc.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "דמשום דאפקיה בלשון"
+   },
+   "problem": "The English belongs to entry 1. This line is about kilayim of the vineyard outside the Land and the verse's wording.",
+   "fix": "of the vineyard outside the Land; for since it expressed it in the language of"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "One that is like the animal, a distinct thing, and that is",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "חריפי דפומבדיתא. עיפא ואבימי"
+   },
+   "problem": "The English belongs to entry 37. This line identifies the sharp ones of Pumbedita.",
+   "fix": "\"The sharp ones of Pumbedita\" - Eifa and Avimi, the sons of Rachbah of Pumbedita: \"Conceal"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "\"The sharp ones of Pumbedita\" - Eifa and Avimi",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "דומיא דבהמה דבר המסויים"
+   },
+   "problem": "The English belongs to entry 4. This line says the sowing meant is like the animal, a distinct thing.",
+   "fix": "One that is like the animal, a distinct thing, and that is"
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "of those who are stringent",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "של אלו המקילין"
+   },
+   "problem": "המקילין means those who are lenient. The English says the opposite.",
+   "fix": "of those who are lenient"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 385,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page",
+  "Quotations and outside references (Nedarim 23b, Sanhedrin 60, Orla 3:9) were judged from memory, not looked up"
+ ]
+}

@@ -1,0 +1,271 @@
+{
+ "reviewId": "mc1-34a-d1",
+ "daf": "34a",
+ "pageReading": "Line 1: 'and tefillin' ends the baraita's list of time-bound positive mitzvot begun on 33b. Lines 1-2: the baraita lists those not time-bound: mezuzah, parapet, lost item, sending the mother bird. Lines 2-6: the Gemara asks if it is a rule: matzah, rejoicing and hakhel are time-bound and women are obligated; Torah study, having children and redemption of the son are not time-bound and women are exempt. Lines 6-11: Rabbi Yochanan: one does not learn from general statements even where 'except' is said; shown from the mishnah on eruv (except water and salt, yet truffles and mushrooms are also out). Lines 12-16: the source of the exemption: from tefillin, and tefillin from Torah study. Lines 17-20: why not compare tefillin to mezuzah (to obligate)? Tefillin are beside Torah study in both paragraphs, not beside mezuzah in the second. Lines 20-22: why not compare mezuzah to Torah study (to exempt)? 'So that your days may be increased': women need life too. Lines 22-26: the Gemara objects from sukkah (seven days): only 'the native-born' excludes women, so otherwise they would be obligated. Lines 26-29: Abaye: it was needed, since 'dwell' could mean as at home, a man and his wife. Line 29: Rava's answer opens and is cut off; line 30 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "women are obligated from time-bound positive mitzvot",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "שהזמן גרמא נשים פטורות"
+   },
+   "problem": "The Gemara asks for the source that women are exempt; the text says obligated, the reverse.",
+   "fix": "And women are exempt from time-bound positive mitzvot: from where do we know this?"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three are side by side in both paragraphs",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "תפילין לתלמוד תורה איתקיש בין בפרשה ראשונה"
+   },
+   "problem": "Only two subjects, tefillin and Torah study, are side by side in both paragraphs. The same wrong 'three' stands in the hint (the choice is between two, Torah study and mezuzah), in the learning blocker (two steps are listed, not three) and in the third step (Rashi speaks of the two placed next to each other).",
+   "fix": "since the two are side by side in both paragraphs; hint: which of the two should they be compared to?; blocker: There are two steps here; step 3: the two stand side by side"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "in sukkot you shall dwell eight days",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "בסוכות תשבו שבעת ימים"
+   },
+   "problem": "The verse says seven days, not eight. The step's own source note and the English shown also say seven.",
+   "fix": "\"in sukkot you shall dwell seven days\""
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "והרי סוכה דמצות עשה"
+   },
+   "problem": "The challenge from sukkah is raised by the anonymous Gemara. Rava is first named on line 29, where his words are cut off.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that these are the eruv of courtyards and the shituf of alleyways, and that they need something that nourishes.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "עירובי חצירות"
+   },
+   "problem": "This explanation is Rashi's (entries 31 to 34). The Gemara on lines 8 and 9 only quotes the mishnah.",
+   "fix": "Rashi explains that these are the eruv of courtyards and the shituf of alleyways, and that they need something that nourishes."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "אמר רבי יוחנן אין למדין מן הכללות"
+   },
+   "problem": "No line on the page says that the halacha follows this. The page only has Rabbi Yochanan's statement and the Gemara's repetition of it.",
+   "fix": "Rabbi Yochanan says that one does not learn from general statements, even in a place where \"except\" is said."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page, later practice",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "אמר אביי איצטריך"
+   },
+   "problem": "The Rambam is not on the page, and the page gives no ruling between Abaye and Rava, whose words are cut off.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "and subdue it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "נשים פטורות וכן פדיון הבן כדלעיל"
+   },
+   "problem": "The English belongs to entry 23. This line says that women are exempt (from Torah study) and so too redemption of the son, as above.",
+   "fix": "women are exempt, and likewise \"redemption of the son\", as above"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "women are exempt, and likewise \"redemption of the son\", as above",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "ביה וכבשוה לא קרינן ביה פרו ורבו"
+   },
+   "problem": "The English belongs to entry 17. This line completes the derivation about having children: one to whom 'and subdue it' does not apply is not addressed by 'be fruitful and multiply'.",
+   "fix": "\"and subdue it\", we do not apply to that person \"be fruitful and multiply\":"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "women are obligated from tefillin",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "תפילין נשים פטורות"
+   },
+   "problem": "Rashi says that women are exempt from tefillin; the English says obligated.",
+   "fix": "women are exempt from tefillin"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "let us say that women are liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50
+    ],
+    "quote": "ונימא נשים פטורות"
+   },
+   "problem": "Rashi says 'and let us say that women are exempt' (from mezuzah, like Torah study); the English says liable.",
+   "fix": "and let us say that women are exempt:"
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-034a-l08].en"
+   ],
+   "severity": "S3",
+   "rule": "bold words the Hebrew does not have",
+   "quote": "Rather, conclude from this",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-034a-l08",
+    "quote": "אֶלָּא אֵין לְמֵדִין מִן"
+   },
+   "problem": "The words 'conclude from this' are bold as if translated, but the Hebrew has only 'rather'. The sense is not changed.",
+   "fix": "<b>Rather,</b> conclude from this that <b>one may not learn...</b>"
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-034a-l08].en"
+   ],
+   "severity": "S3",
+   "rule": "added gloss wider than Rashi",
+   "quote": "a joining of Shabbat boundaries",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-034a-l08",
+    "quote": "בַּכֹּל מְעָרְבִין"
+   },
+   "problem": "The gloss adds the eruv of Shabbat boundaries. Rashi (entries 31 and 32) explains the word here as the eruv of courtyards only, as the write-up does.",
+   "fix": "Limit the gloss to the joining of courtyards.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 324,
+  "rashiLinesChecked": 53,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Rava's answer and what follows, which stand on 34b",
+  "Rashi's references to other tractates (Pesachim 43b, Yevamot 65b, Sukkah) were not looked up",
+  "The Hebrew letters were not checked against a printed Vilna page"
+ ]
+}

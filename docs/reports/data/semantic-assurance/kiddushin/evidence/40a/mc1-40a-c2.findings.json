@@ -1,0 +1,267 @@
+{
+ "reviewId": "mc1-40a-c2",
+ "daf": "40a",
+ "pageReading": "Lines 1-6: end of the Rabbi Chanina bar Pappi story (bearers of Caesar), teaching that one saved from forbidden relations gets a miracle, verse applied to Rabbi Tzadok. Lines 6-13: Rabbi Tzadok and the noblewoman, the oven. Lines 13-16: Rav Kahana, the roof, Elijah, dinars. Lines 16-23: Rava to Rav Nachman, the Mishnah of fruits and principal with verses, Rabbi Abbahu on pursuing. Lines 23-30: why not the mother bird; left out, rejected; Rav Idi on good and not good tzaddik and wicked. Lines 30-33: merit and sin, principal and fruits. Lines 34-45: good thought joined, evil not, verses answered (fruit, idol worship by Rav Acha bar Yaakov, Ulla citing Rav Huna). Lines 45-51: Rabbi Abbahu in the name of Rabbi Chanina on sin in secret, Rabbi Ilai, baraita objection (Rabbah, Rav Yosef), resolved by ability to control inclination. Lines 51-52: Mishnah on no credit for chillul Hashem, Mar Zutra and Mar son of Ravna. Line 52-53: a baraita begins, catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].speaker",
+    "sugyot[3].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Chanina, in the name of Rabbi Abbahu",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45
+    ],
+    "quote": "אמר רבי אבהו משום רבי חנינא"
+   },
+   "problem": "The Hebrew has Rabbi Abbahu speaking in the name of Rabbi Chanina; the write-up reverses them.",
+   "fix": "Rabbi Abbahu, in the name of Rabbi Chanina"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Chanina says in the name of Rabbi Abbahu",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45
+    ],
+    "quote": "אמר רבי אבהו משום רבי חנינא"
+   },
+   "problem": "Reversed attribution: Rabbi Abbahu reports it in the name of Rabbi Chanina.",
+   "fix": "Rabbi Abbahu says in the name of Rabbi Chanina"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "דעביד הא נפיל בהא"
+   },
+   "problem": "Nothing on the page or in Rashi mentions doubt or any rule of stringency.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "as three qualities",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "טוב לשמים ולבריות זהו צדיק טוב"
+   },
+   "problem": "Rav Idi distinguishes two qualities, good to Heaven and good to people, not three.",
+   "fix": "as two qualities"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line filled in",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "זהו צדיק טוב טוב לשמים ורע לבריות"
+   },
+   "problem": "The passage is an exposition of a verse; the page states no halachic ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of the argument",
+   "quote": "The Gemara accepts this reading.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "לו סלקא דעתך אלא נעשית"
+   },
+   "problem": "The Gemara rejects the literal reading that the sin is permitted and says it only becomes as if permitted to him.",
+   "fix": "The Gemara rejects this reading."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "the baraita's word",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     51
+    ],
+    "quote": "תנן התם אין מקיפין"
+   },
+   "problem": "Mar Zutra and Mar son of Ravna explain the wording of a Mishnah, not of the baraita.",
+   "fix": "the Mishnah's word"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "where the one who sees it makes light of the honor of God",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "שם כלי: דינרי"
+   },
+   "problem": "The line says 'name of a vessel. Dinars: gold coins. May be long'; the English belongs to another line.",
+   "fix": "the name of a vessel. \"Dinars\" - gold coins. \"May be long"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "the name of a vessel. \"Dinars\" - gold coins.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39
+    ],
+    "quote": "שהרואה מזלזל בכבוד המקום"
+   },
+   "problem": "The line says 'where the one who sees it makes light of God's honor. He should wear'; the English belongs to line 7.",
+   "fix": "where the one who sees it makes light of the honor of God. \"He should wear"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "such as chillul Hashem, where an important person",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "כולהו הבריות נהנין ממנו"
+   },
+   "problem": "The line says that people benefit from all of them and he is found good; the English belongs to line 27.",
+   "fix": "all of them, people benefit from him, and he is found to be good"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "all of them, people benefit from him, and he is found to be good",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "כגון חילול השם שאדם חשוב"
+   },
+   "problem": "The line says 'fruits: such as chillul Hashem, where an important person'; the English belongs to line 14.",
+   "fix": "fruits\" - such as chillul Hashem, where an important person"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "one who commits permitted relations",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "מגלה עריות מבזה"
+   },
+   "problem": "Megaleh arayot is one who commits forbidden relations.",
+   "fix": "one who commits forbidden relations"
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-040a-l23].en"
+   ],
+   "severity": "S3",
+   "rule": "Shown English names a speaker the Hebrew does not",
+   "quote": "Rav Naḥman answered: He",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-040a-l23",
+    "quote": "תְּנָא וְשַׁיַּיר"
+   },
+   "problem": "The Hebrew does not name who answers that the tanna left cases out; naming Rav Nachman is an inference.",
+   "fix": "The answer is: He",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 716,
+  "rashiLinesChecked": 54,
+  "segmentsChecked": 22
+ },
+ "notChecked": [
+  "Verse references were checked from memory, not against a Bible text.",
+  "Text of the previous amud beyond the context lines."
+ ]
+}

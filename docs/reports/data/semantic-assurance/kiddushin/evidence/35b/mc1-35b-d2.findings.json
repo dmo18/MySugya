@@ -1,0 +1,238 @@
+{
+ "reviewId": "mc1-35b-d2",
+ "daf": "35b",
+ "pageReading": "Lines 1-3: end of the argument why each verse equating woman and man was needed (kofer: loss of life, pity; the other two would not follow). Lines 3-7: the Mishnah's exceptions; impurity excluded by 'sons of Aaron'; source for rounding and destroying? Lines 7-16: one verse links the two; destroying excluded by reasoning (no beard) or by singular 'your beard'. Lines 16-25: baraita on a woman's or eunuch's beard; Abaye: not for destroying, corner-corner from priests; why not kal vachomer. Lines 25-33: else 'subject interrupted'; challenge that the link is needed for the razor baraita; two things learned. Lines 33-42: baraita is for nega'im (Mar Zutra: impurity, then purification), needed lest 'or on the beard' refer only to man. Lines 42-50: Isi exempts women from baldness; why not cutting; hair and non-hair; challenge about scoring, answer cut off; line 51 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "which is said about priests, and this is not the way of shaving",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     3
+    ],
+    "quote": "הם עד סמוך לגובה והצדעים מקום שער"
+   },
+   "problem": "The English belongs to another Rashi line (26). This line says they reach up to near the top, the temples are all a place of hair, and one who destroys the hair.",
+   "fix": "until near the top, and the temples are all a place of hair; and one who destroys the hair"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "until near the top, and the temples are all a place of hair",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26,
+     26
+    ],
+    "quote": "האמור בכהנים ואין דרך גילוח"
+   },
+   "problem": "The English belongs to Rashi line 3. This line says: which is said about priests, and this is not the way of shaving.",
+   "fix": "which is said about priests, and this is not the way of shaving,"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "the sons of Aaron\", and not the daughters of Aaron, it refers to the whole",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6,
+     6
+    ],
+    "quote": "דזקן ישנו בהקפת הראש"
+   },
+   "problem": "The English belongs to Rashi line 11. This line speaks of the beard being included in rounding the head, and begins 'and not the beard of'.",
+   "fix": "of the beard, is included in rounding the head: \"And not the beard of"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "of the beard, is included in rounding the head",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11,
+     11
+    ],
+    "quote": "בני אהרן ולא בנות אהרן"
+   },
+   "problem": "The English belongs to Rashi line 6. This line says: the sons of Aaron and not the daughters of Aaron, about the whole.",
+   "fix": "the sons of Aaron\", and not the daughters of Aaron, it refers to the whole"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[66].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "in this too women should be liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     66,
+     66
+    ],
+    "quote": "תימא אף היא נשים פטורות"
+   },
+   "problem": "Rashi says: do not say that in this too women are exempt. The English says liable, which reverses the point.",
+   "fix": "And do not say that from this too women are exempt"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "Abaye says that women are obligated from it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "להלן נשים פטורות אף כאן נשים פטורות"
+   },
+   "problem": "Abaye says women are exempt from the prohibition of destroying, not obligated.",
+   "fix": "Abaye says that women are exempt from it."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].quizSeeds[0].answer",
+    "sugyot[3].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the verse can be read in three parts",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "לצדדים כתיב"
+   },
+   "problem": "The verse is split in two (head for man or woman, beard for man only), and Mar Zutra offers two laws (impurity, purification). The text says three parts, 'three laws' and 'split in three'.",
+   "fix": "two parts; Mar Zutra's two laws; the verse split in two"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[6].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states: the tanna of the baraita teaches us that they are like a beard for all their matters",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     42
+    ],
+    "quote": "קמ\"ל איסי תני"
+   },
+   "problem": "The Gemara says only 'it teaches us'. The sentence about the tanna of the baraita is Rashi's, not the Gemara's.",
+   "fix": "Rashi explains: the tanna of the baraita teaches us that they are like a beard for all their matters."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "ש\"מ תרתי"
+   },
+   "problem": "The lines state no halachic ruling; they are an analytical derivation. The bottom line presents it as halacha.",
+   "fix": "(empty)"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     9
+    ],
+    "quote": "שישנו בהשחתה ישנו בהקפה"
+   },
+   "problem": "Nothing on the page speaks of later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "ושלא במקום שער ומוציא"
+   },
+   "problem": "Neither the Gemara nor Rashi on this page mentions the Rambam or a ruling.",
+   "fix": "Delete the sentence."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 190,
+  "rashiLinesChecked": 67,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "The Tosefta citation (Nega'im 4:8) in the shown English cannot be checked from the packet."
+ ]
+}

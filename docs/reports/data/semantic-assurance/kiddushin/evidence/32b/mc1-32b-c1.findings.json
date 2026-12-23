@@ -1,0 +1,235 @@
+{
+ "reviewId": "mc1-32b-c1",
+ "daf": "32b",
+ "pageReading": "Lines 1-3: Rava's astonished question, continued from 32a (is the Torah the rabbi's own?), then his reversal: yes, 'and in his Torah he meditates'. Lines 3-8: challenge from Rava, who served at his son's wedding; Rav Pappa and Rav Huna son of Rav Yehoshua stood, Rav Mari and Rav Pinchas son of Rav Chisda did not, and he was angry. Lines 8-11: the same with Rav Pappa and Rabbi Yitzchak son of Rav Yehuda; answer: even so they had to show some honor (Rashi: move a little). Lines 11-14: Rav Ashi, first version: a Nasi's honor is not forgone. Lines 14-32: objection from Rabban Gamliel serving; Rabbi Eliezer refuses and objects, Rabbi Yehoshua accepts and argues from Abraham, Rabbi Tzadok argues from the Holy One. Lines 32-36: Rav Ashi restated: a king's honor is not forgone, 'set a king over you'. Lines 36-50: baraita on Leviticus 19:32: elder is a wise man, not ashmai; Rabbi Yosei HaGelili: one who acquired wisdom; not from a distance, not with money, not in lavatory or bathhouse, no closing the eyes; Rabbi Shimon ben Elazar: an elder should not trouble; Isi ben Yehuda: every hoary head. Lines 50-55: the first tanna and Rabbi Yosei HaGelili differ on one young and wise; Rabbi Yosei's reason from the separation of the two terms; the first tanna: to place elder next to fear; his own reason is asked and its answer is cut off at the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en",
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "of their feet, as we said in Bava Metzia (86b):",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "הכבוד תלוי בתורה ואינו יכול למחול"
+   },
+   "problem": "The English of Rashi lines 1 and 11 is exchanged. Line 1 explains 'here, is it his Torah'; line 11 (רגליהם כדאמרן בבבא מציעא) is the end of the comment on the Arabs' feet.",
+   "fix": "rashi[1]: \"Here, is it his Torah?\" - in astonishment. The honor depends on the Torah, and he cannot forgo. rashi[11]: of their feet, as we said in Bava Metzia (86b):"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en",
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "Learn from this that they are two matters, and this is what it says: \"Before",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34,
+     34
+    ],
+    "quote": "לו ויודע בך שלסתור ולבטל מצותו"
+   },
+   "problem": "The English of Rashi lines 34 and 53 is exchanged. Line 34 says that He knows you meant to undo His commandment; line 53 (ש\"מ תרתי מילי נינהו) says that the verse speaks of two matters.",
+   "fix": "rashi[34]: to Him, and He knows about you that to undo and cancel His commandment. rashi[53]: Learn from this that they are two matters, and this is what it says: \"Before"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, opposite of the Hebrew",
+   "quote": "Rabbi Yosei agrees about an ashmai elder too",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58,
+     58
+    ],
+    "quote": "רבי יוסי אזקן אשמאי נמי פליג"
+   },
+   "problem": "פליג means disagrees. Rashi says it cannot be said that Rabbi Yosei disagrees about an ashmai elder too, because then he would be the same as Isi ben Yehuda.",
+   "fix": "Rabbi Yosei disagrees about an ashmai elder too, for if"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "שום תשים עליך מלך שתהא אימתו עליך"
+   },
+   "problem": "Nothing on the page speaks of doubt or stringency. The verse is brought only for the fear of a king.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number and wrong side",
+   "quote": "three Sages argue that he may",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     21
+    ],
+    "quote": "אמר לו רבי אליעזר מה זה יהושע אנו יושבין ורבן גמליאל (ברבי) עומד ומשקה עלינו"
+   },
+   "problem": "Only two of the three Sages, Rabbi Yehoshua and Rabbi Tzadok, argue that Rabban Gamliel may serve. Rabbi Eliezer refused the cup and objected.",
+   "fix": "two Sages argue that he may"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Shimon HaGelili ... Rabbi Yosei ben Elazar",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-032b-l36",
+    "quote": "רַבִּי יוֹסֵי הַגְּלִילִי אוֹמֵר"
+   },
+   "problem": "The two names are exchanged. The one who says 'one who acquired wisdom' is Rabbi Yosei HaGelili (lines 39-40), and the one who says that an elder should not trouble others is Rabbi Shimon ben Elazar (lines 48-49). Topic 4 and this topic's own tags name them correctly.",
+   "fix": "Rabbi Yosei HaGelili in the first place and in argumentFlow[1].speaker; Rabbi Shimon ben Elazar in the second place and in argumentFlow[6].speaker"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The baraita reads the words of the Mishnah side by side",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "מפני שיבה תקום"
+   },
+   "problem": "The baraita expounds the words of a verse of the Torah (Leviticus 19:32), not a Mishnah. No Mishnah is quoted on this amud.",
+   "fix": "The baraita reads the words of the verse side by side."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49,
+     50
+    ],
+    "quote": "איסי בן יהודה אומר מפני שיבה תקום אפילו כל שיבה במשמע"
+   },
+   "problem": "This step is the statement of a named sage, Isi ben Yehuda, who differs from the anonymous opening opinion of the baraita. Labelled 'Baraita', the step contradicts step 1, which has the same speaker label and limits an elder to a wise man.",
+   "fix": "Isi ben Yehuda"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "The baraita accepts this from the words",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "יכול יעצים עיניו כמי שלא ראהו ת\"ל תקום ויראת"
+   },
+   "problem": "The baraita rejects the idea that one may close his eyes; it raises it only to refute it from the verse.",
+   "fix": "The baraita rejects this from the words"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3, S2 beyond the page",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     46
+    ],
+    "quote": "לא אמרתי קימה אלא במקום שיש הידור"
+   },
+   "problem": "The page gives the baraita's derivation and does not say that the halacha follows it.",
+   "fix": "Remove 'The halacha follows this conclusion:' and name it only as the baraita's teaching, or leave the field empty."
+  },
+  {
+   "id": "F11",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-032b-l08].en"
+   ],
+   "severity": "S3",
+   "rule": "P8, P10 name given differently from the Hebrew",
+   "quote": "he poured a cup for Rav Yitzḥak, son of Rav Yehuda",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-032b-l08",
+    "quote": "לְרַבִּי יִצְחָק בְּרֵיהּ דְּרַב יְהוּדָה"
+   },
+   "problem": "The Hebrew shown (and the printed line 9, לר' יצחק) has Rabbi Yitzchak; the English in bold has Rav. The write-up follows the Hebrew, so the two parts of the screen differ on the title. He is not a speaker here and no argument depends on it.",
+   "fix": "he poured a cup for Rabbi Yitzḥak, son of Rav Yehuda",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 273,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page",
+  "The Bava Metzia 86b and Kiddushin 33a passages Rashi refers to, which are not in the packet"
+ ]
+}

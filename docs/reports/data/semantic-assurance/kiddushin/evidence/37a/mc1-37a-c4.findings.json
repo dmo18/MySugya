@@ -1,0 +1,230 @@
+{
+ "reviewId": "mc1-37a-c4",
+ "daf": "37a",
+ "pageReading": "Lines 1-2: end of the Mishnah: except orla and kilayim; R. Eliezer: also chadash. Lines 2-8: Gemara asks what depends on the land; 'coming' test fails from tefillin and peter chamor; Rav Yehuda: body obligations everywhere, land obligations only in the land. Lines 8-20: source, baraita on Deut 12:1-2: 'in the land' versus 'all the days', learned from the adjacent destruction of idolatry. Lines 20-22: is R. Eliezer lenient or stringent? Lines 22-28: stringent reading; lines 28-33: lenient reading, 'even' referring to the first clause. Lines 34-43: Abaye: the tanna disputing him is R. Yishmael (dwelling means after inheritance and settlement); R. Akiva objects from Shabbat, R. Yishmael answers by kal vachomer; so R. Eliezer is stringent. Lines 43-45: R. Yishmael refers to libations; cut off, catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "kilayim (permitted mixtures of crops)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "הערלה וכלאים"
+   },
+   "problem": "Kilayim are forbidden mixtures, not permitted ones.",
+   "fix": "kilayim (forbidden mixtures of crops)"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "חובת הגוף נוהגת בין בארץ"
+   },
+   "problem": "Nothing on the page speaks of later generations or accepted practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three readings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "לקולא פליג או"
+   },
+   "problem": "The Gemara offers two readings (lenient or stringent), not three; the learning blocker itself describes only a first and a second.",
+   "fix": "two readings"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "רבי אליעזר לחומרא פליג"
+   },
+   "problem": "The page derives no rule about doubts; it only settles which way Rabbi Eliezer disagrees.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that even in the land they were not obligated during the fourteen years",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36,
+     38
+    ],
+    "quote": "בארץ לא נתחייבו"
+   },
+   "problem": "The fourteen years of conquest and division are stated by Rashi, not by the Gemara.",
+   "fix": "Rashi states that even in the land they were not obligated during the fourteen years of conquering and dividing it."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[8].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara, for Rabbi Eliezer",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "א\"ל שבת ק\"ו"
+   },
+   "problem": "The kal vachomer about Shabbat is Rabbi Yishmael's reply to Rabbi Akiva, not the Gemara speaking for Rabbi Eliezer.",
+   "fix": "Rabbi Yishmael"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "רבי אליעזר לחומרא פליג"
+   },
+   "problem": "The page states no halachic ruling; it only concludes which way Rabbi Eliezer disagrees, and the rest of the field is an analytical remark.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "he disagrees stringently: \"To teach you that wherever and so on\" - on",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "על הקרקע או גידוליו"
+   },
+   "problem": "The line says 'on the ground or its growths, such as terumot'; the English belongs to another line.",
+   "fix": "on the ground or its growths, such as terumot"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "on the ground or its growths, such as terumot",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53
+    ],
+    "quote": "לחומרא פליג"
+   },
+   "problem": "The line says 'he disagrees stringently: to teach you that wherever and so on, regarding'; the English belongs to line 16.",
+   "fix": "he disagrees stringently: \"To teach you that wherever and so on\" - on"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[63].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "they were not exempt in libations",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     63
+    ],
+    "quote": "לא נתחייבו בנסכים"
+   },
+   "problem": "The Hebrew says they were not obligated in libations; the English says the opposite.",
+   "fix": "they were not obligated in libations"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[67].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction",
+   "quote": "does imply \"wherever\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     67
+    ],
+    "quote": "לאו כ\"מ משמע"
+   },
+   "problem": "Rashi concludes that 'dwelling' written about libations does not imply 'wherever'.",
+   "fix": "does not imply \"wherever\""
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 190,
+  "rashiLinesChecked": 72,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Printed verse and folio references outside the packet (Zevachim 111a, Kiddushin 38b) were not looked up."
+ ]
+}

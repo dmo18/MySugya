@@ -1,0 +1,297 @@
+{
+ "reviewId": "mc1-40b-d1",
+ "daf": "40b",
+ "pageReading": "Lines 1-6: end of a baraita begun on 40a: see oneself as half guilty and half meritorious; one mitzvah or one sin tips the person; verse Ecclesiastes 9:18. Lines 6-14: Rabbi Elazar son of Rabbi Shimon: world and individual are judged by majority, so one deed tips the whole world too. Lines 14-20: Rabbi Shimon ben Yochai: a righteous person who rebels at the end loses the earlier deeds; a wicked person who repents at the end is not reminded of his wickedness (Ezekiel 33:12). Lines 20-22: Gemara asks why he is not half and half; Reish Lakish: he regrets the earlier deeds. Lines 22-26: Mishnah on Bible, Mishnah and derech eretz, threefold cord; one with none is not of the settled world. Lines 26-40: Rabbi Elazar son of Rabbi Tzadok: two trees, righteous in a pure place with a branch over an impure one, wicked the reverse. Lines 40-43: Rabbi Tarfon (action), Rabbi Akiva (study), all: study, for it leads to action. Lines 43-46: baraita of Rabbi Yosei: 40, 54, 61, 103 years; 104 objection; Jubilee releases from its start. Lines 46-51: judgment about study first (Rav Hamnuna), and reward first (Psalms 105). Lines 51-52: Rabbi Yochanan: also disqualified from testimony; baraita on eating in the market, like a dog, some say disqualified; Rav Idi bar Avin: halacha like some say. Line 52: Bar Kappara opens on an angry person, cut off. Line 53: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: A person should see himself as evenly balanced",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "יראה אדם עצמו כאילו חציו חייב וחציו זכאי"
+   },
+   "problem": "No line of this topic states a halachic ruling. This is ethical advice in a baraita, and the write-up itself turns it into halacha.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "וכל שאינו לא במקרא ולא במשנה ולא בדרך ארץ אינו מן היישוב"
+   },
+   "problem": "The Rambam and later practice are not on the page. The Mishnah ends with 'not part of the settled world'.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.learnerQuestion",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].argumentFlow[5].speaker",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Tzadok son of Rabbi Elazar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "אמר רבי אלעזר ברבי צדוק"
+   },
+   "problem": "The father and son are reversed. The speaker is Rabbi Elazar son of Rabbi Tzadok, as the page summary and the topic tag also say.",
+   "fix": "Rabbi Elazar son of Rabbi Tzadok"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The comparison to three trees",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "ולמה רשעים דומים בעולם הזה לאילן"
+   },
+   "problem": "There are two trees: one for the righteous (line 28) and one for the wicked (line 34).",
+   "fix": "The comparison to two trees"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "A tree in an pure place",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "לאילן שכולו עומד במקום טומאה"
+   },
+   "problem": "The tree of the wicked stands in an impure place. The label says the opposite and contradicts its own step text.",
+   "fix": "A tree in an impure place"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     51
+    ],
+    "quote": "א\"ר יוחנן ופסול לעדות"
+   },
+   "problem": "Rabbi Yochanan says this, not a baraita. The baraita begins only afterwards with 'The Sages taught'.",
+   "fix": "Rabbi Yochanan"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "disqualified by \"some say\" in the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     51,
+     52
+    ],
+    "quote": "ת\"ר האוכל בשוק הרי זה דומה לכלב ויש אומרים פסול לעדות"
+   },
+   "problem": "The 'some say' opinion is in the baraita introduced by 'The Sages taught', not in the Mishnah.",
+   "fix": "disqualified by \"some say\" in the baraita"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "when the wicked see their peaceful life, their way",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "שעשה: למה צדיקים דומים בעולם"
+   },
+   "problem": "The English belongs to Rashi line 21. This line ends the comment on regret and opens the one on the righteous.",
+   "fix": "that he did: \"To what are the righteous similar in"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "that he did: \"To what are the righteous similar in",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "כשרואין הרשעים שלותן נראית"
+   },
+   "problem": "The English belongs to Rashi line 8. This line is about the wicked seeing their peace, so 'the righteous' is wrong here.",
+   "fix": "when the wicked see their peaceful life, their way"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "seems right in their eyes, and the end of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "כלומר מעט ממנו: נקצץ. ממנו"
+   },
+   "problem": "The English belongs to Rashi line 22. This line explains the branch as a little of the tree and opens the comment on 'is cut off'.",
+   "fix": "that is to say, a little of it: \"Is cut off\" - from it,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "that is to say, a little of it: \"Is cut off\" - from it,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "דרכם בעיניהם ישרה ואחריתה של"
+   },
+   "problem": "The English belongs to Rashi line 10. This line says their way is right in their eyes, and its end.",
+   "fix": "seems right in their eyes, and the end of"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "exempt until they entered the land",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "ובחלה לא נתחייבו עד שנכנסו לארץ"
+   },
+   "problem": "The Hebrew says they were not obligated in challah until they entered. With the previous line, the English now says they were not exempt until they entered, the opposite.",
+   "fix": "obligated until they entered the land, as it is written,"
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-040b-l26].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording, P10",
+   "quote": "And your beginning was in pain",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-040b-l26",
+    "quote": "וְהָיָה רֵאשִׁיתְךָ מִצְעָר"
+   },
+   "problem": "In Job 8:7 the word means small, set against 'shall greatly increase'. The write-up has 'small'. 'In pain' may be a deliberate homiletic rendering that fits the suffering.",
+   "fix": "And your beginning was small",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-040b-l51].en"
+   ],
+   "severity": "S3",
+   "rule": "P10",
+   "quote": "Rabbi Idi bar Avin said:",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-040b-l51",
+    "quote": "אָמַר רַבִּי אִידִי בַּר אָבִין"
+   },
+   "problem": "The printed line 52 reads Rav Idi (רב אידי), as the write-up does. The pointed segment and its English have Rabbi, so the same screen shows two titles.",
+   "fix": "Rav Idi bar Avin said:",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 170,
+  "rashiLinesChecked": 62,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "Rashi's outside references (Sifrei, Arachin 12b, Kiddushin 37a) against their sources",
+  "writeupFieldsChecked is an approximate count; every field in the packet was read"
+ ]
+}

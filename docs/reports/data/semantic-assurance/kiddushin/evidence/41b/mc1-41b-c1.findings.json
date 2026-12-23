@@ -1,0 +1,216 @@
+{
+ "reviewId": "mc1-41b-c1",
+ "daf": "41b",
+ "pageReading": "Lines 1-6: end of the Mishnah on an agent separating terumah (ten less or more is still terumah). Source? Not from divorce, which is non-sacred; \"you also\" includes the agent. The others are not learned from terumah, which works by thought. Lines 6-26: Mishnah of the group whose korban pesach was lost; source for an agent in offerings is Rabbi Yehoshua ben Korcha's reading of Exodus 12:6. The others are not learned from offerings, whose acts are mostly through agents. One from two: not offerings, not divorce, but terumah yes, indeed so. Lines 26-38: \"you also\" is then for Rabbi Yannai, agents must be members of the covenant. Why not from Rabbi Chiyya bar Abba in the name of Rabbi Yochanan on a slave? Because a gentile's own terumah counts, so a verse is needed. Lines 38-45: for Rabbi Shimon, who exempts, \"you also\" is needed so that agents are not excluded like sharecroppers, partners, a guardian and one who separates what is not his. Lines 45-49: the source for offerings works for Rabbi Yehoshua ben Korcha, but what of Rabbi Yonatan? His baraita begins and is cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "the Gemara disagrees: \"Indeed so.\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "ותיתי מהנך ה\"נ"
+   },
+   "problem": "The Gemara accepts that terumah can be learned from the other two (indeed so). 'Disagrees' reverses this and contradicts the resolution on the same screen.",
+   "fix": "but terumah can, and the Gemara agrees: \"Indeed so.\""
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "לא לכתוב רחמנא בתרומה ותיתי מהנך"
+   },
+   "problem": "Nothing on the page speaks of doubt or of treating it stringently; the lines only discuss learning one case from two.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "אימא שליח נמי עביד קמשמע לן"
+   },
+   "problem": "The lines teach that a gentile cannot be an agent for terumah. No rule about doubt is stated or derived.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[8].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that offerings too can be set aside by thought",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12,
+     15
+    ],
+    "quote": "קדשים נמי איתנהו"
+   },
+   "problem": "The explanation that offerings too are done by thought, with the example of the ox, is Rashi's. The Gemara says only that these can be done by thought.",
+   "fix": "Rashi explains that offerings too can be set aside by thought"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rabbi Yannai",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "דא\"ר חייא בר אבא א\"ר יוחנן אין העבד"
+   },
+   "problem": "The ruling about the slave is said by Rabbi Chiyya bar Abba in the name of Rabbi Yochanan, not by Rabbi Yannai.",
+   "fix": "Rabbi Chiyya bar Abba in the name of Rabbi Yochanan"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.learnerQuestion",
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three other opinions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "אלא לרבי יונתן"
+   },
+   "problem": "The topic tests two opinions, Rabbi Shimon and Rabbi Yonatan, and two verses. The title says two. The aha moment likewise names only two opinions (Rabbi Yannai's teaching and Rabbi Shimon) but says 'the three opinions', and the learner question says 'the three verses'.",
+   "fix": "two other opinions; the two verses; the two opinions"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "ור\"ש פוטר אתם גם אתם למה לי"
+   },
+   "problem": "No line rules that the halacha follows this. It is an explanation of one side of a dispute, and the topic ends with an open question about Rabbi Yonatan.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed meaning",
+   "quote": "gentile it is valid",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "כוכבים פסול"
+   },
+   "problem": "Rashi says that with a gentile the agency is invalid.",
+   "fix": "gentile it is invalid. \"Because he is not etc.\" - we see from this"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en",
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "into non-sacred produce, it makes it forbidden.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "אבל עובד כוכבים הואיל ואיתיה"
+   },
+   "problem": "The English of Rashi 35 and Rashi 45 is exchanged. Line 35 gives the reading 'But a gentile, since he is included'; line 45 says 'into non-sacred produce, it makes it forbidden. And one is liable to pay a fifth for it'.",
+   "fix": "Exchange the two English lines."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed meaning",
+   "quote": "what a gentile smoothed into a pile is not exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "אין מירוח העובד כוכבים חייב"
+   },
+   "problem": "Rashi says that for Rabbi Shimon a pile smoothed by a gentile is not obligated in terumah. 'Not exempt' says the opposite, and removes the reason why he exempts.",
+   "fix": "for he holds that what a gentile smoothed into a pile is not obligated"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 583,
+  "rashiLinesChecked": 61,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page",
+  "Verse and Mishnah references in the shown English were checked from memory only, since no outside source may be opened"
+ ]
+}

@@ -1,0 +1,276 @@
+{
+ "reviewId": "mc1-39a-d2",
+ "daf": "39a",
+ "pageReading": "Lines 1-5: the end of Ulla's challenge from 38b (teach one wording for both cases, orla and kilayim); answer that Shmuel told Rav Anan to do so; Mar son of Rabbana teaches the lenient form, gathers in both, not by hand. Lines 5-9: Levi asks Shmuel to supply doubtful fruit; Rav Avya and Rabba bar Rav Chanan do so; the sharp ones of Pumbedita say no orla abroad. Lines 9-13: Rav Yehuda asks R. Yochanan, who says conceal the doubt, destroy the certain, and curses deniers. Lines 13-19: source in R. Eliezer the Great; mishnah reworded to 'chadash'. Lines 19-25: R. Asi in R. Yochanan's name, law from Sinai; R. Zeira objects from a baraita; doubtful permitted, certain forbidden. Lines 25-29: lashes for kilayim by Torah law; R. Elazar b. R. Yosei objects; vineyard versus grafting. Lines 29-35: Shmuel derives grafting from field and animal; 'your field' excludes seeds abroad. Lines 35-43: Rav Chanan and Rav Anan see two sowers; R. Yoshiya. Lines 43-52: Rav Yosef sows mixed seeds, answers Abaye, then retracts from Rav's garden; Abaye's reply is cut off; line 53 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Ulla (continued from 38b)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "מתני ליה לקולא זה וזה"
+   },
+   "problem": "The condition 'not by hand' is part of the lenient version that Mar, son of Rabbana, taught, not Ulla's words.",
+   "fix": "Mar, son of Rabbana"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8",
+   "quote": "Shmuel son of Rabbi Yosei",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "אמר ליה רבי אלעזר"
+   },
+   "problem": "The objector is Rabbi Elazar son of Rabbi Yosei, not Shmuel son of Rabbi Yosei.",
+   "fix": "Rabbi Elazar son of Rabbi Yosei"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara, citing Rabbi Elazar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "כדשמואל דאמר שמואל"
+   },
+   "problem": "The verse comparison of field and animal is Shmuel's. The write-up credits it to Rabbi Elazar throughout (and the page summary says Shmuel).",
+   "fix": "Credit Shmuel in every listed field."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     52,
+     53
+    ],
+    "quote": "בשלמא אי אשמעינן"
+   },
+   "problem": "Nothing on the page says what later generations practised; the discussion is cut off.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     52,
+     53
+    ],
+    "quote": "בשלמא אי אשמעינן"
+   },
+   "problem": "The discussion is unresolved and cut off, so there is no bottom line, and the page states no halakhic ruling here.",
+   "fix": "Empty finalRuling."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].speaker",
+    "sugyot[3].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "One of the three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "חנן ורב ענן הוו שקלי ואזלי"
+   },
+   "problem": "Only two sages, Rav Chanan and Rav Anan, are on the road, so the speaker is one of the two.",
+   "fix": "One of the two"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states: the laws of kilayim are not clear to you.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "הלכות כלאים מחוורים לכם"
+   },
+   "problem": "The words about the laws of kilayim are Rashi's gloss; the Gemara says only that it is not clear to you.",
+   "fix": "Rashi explains: the laws of kilayim are not clear to you."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "we say in Nedarim (daf 23b), about another",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "ניתני או אידי ואידי"
+   },
+   "problem": "The English is that of line 9; this line is the lemma about orla and kilayim.",
+   "fix": "\"Let it teach either both this and that\" etc. - of orla and of kilayim; \"or in this case and in that, he goes down and gathers\" -"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "of orla and of kilayim; \"or in this case and in that, he goes down and gathers\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "בנדרים (דף כג:) במילתא"
+   },
+   "problem": "The English is that of line 1; this line cites Nedarim 23b about another matter.",
+   "fix": "we say in Nedarim (daf 23b), about another"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "it is forbidden\" - and if its certain case",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "מותר. ואי ודאה"
+   },
+   "problem": "The word is permitted, not forbidden.",
+   "fix": "it is permitted\" - and if its certain case outside the Land is a law [from Sinai], how"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "as in the Land of Israel they are forbidden by Torah law",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "השמים: ההוא למעוטי זרעים"
+   },
+   "problem": "The English is that of line 59.",
+   "fix": "Heaven: \"That comes to exclude seeds\" - of kilayim"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[59].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "Heaven: \"That comes to exclude seeds\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59
+    ],
+    "quote": "היכי דבא\"י אסירי מדאורייתא"
+   },
+   "problem": "The English is that of line 44.",
+   "fix": "as in the Land of Israel they are forbidden by Torah law: \"Kilayim of"
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-039a-l19].en"
+   ],
+   "severity": "S2",
+   "rule": "S1/S2 wrong actor in the shown English",
+   "quote": "Rabbi Zeira <b>“was dismayed for a while”</b>",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-039a-l19",
+    "quote": "אֶשְׁתּוֹמַם כְּשָׁעָה חֲדָה"
+   },
+   "problem": "The one who is taken aback for a while is the one who then answers, Rabbi Asi; no change of subject stands between. The write-up's step also reads it this way.",
+   "fix": "Rabbi Asi was dismayed for a while, and then said to him",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 662,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Scripture references and Talmud cross-references were checked from memory only, not opened.",
+  "The Vilna print itself beyond the packet's line text."
+ ]
+}

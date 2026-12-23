@@ -1,0 +1,477 @@
+{
+ "reviewId": "mc1-36a-d1",
+ "daf": "36a",
+ "pageReading": "L1: end of the 35b answer (Isi holds scratching and gashing are one). L1-3: Abaye: Isi learns korchah korchah from the sons of Aaron, women exempt. L3-7: challenge: if 'sons of Aaron' covers the whole passage, learn Israel by kal vachomer from priests. L7-8: without the gezerah shavah I would say the matter was interrupted. L8-10: say so now too, and the gezerah shavah is needed for a baraita. L10-23 baraita: liable for each bald spot; 'on their head' makes the whole head like between the eyes; Israel learned from priests by korchah korchah; and priests learn 'over the dead' from Israel. L23-24: kerach could have been written, korchah teaches two things. L24-26: Rava: Isi learns 'between your eyes' from tefillin. L26-28: Rava does not expound kerach/korchah. L28-31: Abaye: tefillin themselves are learned from baldness, the height of the head. L31-36: what do both do with 'You are sons'? Baraita: Rabbi Yehuda, called sons only when behaving as sons. L36-40: Rabbi Meir, either way, four verses. L40-44: why each added verse is needed. No decision. L45-47 Mishnah: eight acts for men and not women, except that a sota and a female nazir wave their meal-offerings. L47-53 Gemara: sources: sons of Israel for laying hands and waving; sons of Aaron for bringing near, handful, burning; pinching compared to burning; receiving, 'and the Master said' cut off. L54 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rava compares the word \"baldness\" here with the same word in the passage about the sons of Aaron",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אביי אמר היינו טעמא דאיסי דגמר קרחה קרחה מבני אהרן"
+   },
+   "problem": "Abaye and Rava are exchanged. In the Hebrew Abaye learns from \"baldness\" of the sons of Aaron (lines 1 to 3) and Rava learns \"between your eyes\" from tefillin (lines 24 to 26). The same field also says \"Abaye compares the words between your eyes\". The page summary has it the right way round.",
+   "fix": "Abaye compares the word \"baldness\" ... Rava compares the words \"between your eyes\" ..."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "אביי אמר היינו טעמא דאיסי"
+   },
+   "problem": "Abaye and Rava are exchanged. In the Hebrew Abaye learns from \"baldness\" of the sons of Aaron (lines 1 to 3) and Rava learns \"between your eyes\" from tefillin (lines 24 to 26). The step's own source note says Abaye.",
+   "fix": "Abaye"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     5
+    ],
+    "quote": "ואי סבירא לן דכי כתיב קרא בכולי עניינא הוא דכתיב נשתוק קרא"
+   },
+   "problem": "Rava does not speak until line 24. This challenge is raised in the discussion of Abaye's source, and the shown English gives it to the Gemara.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[9].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "רבא אמר היינו טעמא דאיסי דיליף בין עיניכם מתפילין"
+   },
+   "problem": "Abaye and Rava are exchanged. In the Hebrew Abaye learns from \"baldness\" of the sons of Aaron (lines 1 to 3) and Rava learns \"between your eyes\" from tefillin (lines 24 to 26). ",
+   "fix": "Rava"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[10].label",
+    "sugyot[0].argumentFlow[10].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye did not say as Rava did",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     28
+    ],
+    "quote": "ורבא מאי טעמא לא אמר כאביי קרח קרחה לא משמע ליה"
+   },
+   "problem": "The Hebrew asks why Rava did not say as Abaye did; it is Rava to whom kerach and korchah indicate nothing.",
+   "fix": "Why Rava did not say as Abaye did"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[11].label",
+    "sugyot[0].argumentFlow[11].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "ואביי מאי טעמא לא אמר כרבא אמר לך תפילין גופייהו מהכא גמר לה"
+   },
+   "problem": "The question is why Abaye did not say as Rava did, and the reply is Abaye's.",
+   "fix": "Why Abaye did not say as Rava did / Abaye would say to you ..."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[11].speaker",
+    "sugyot[0].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "for Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "ואביי מאי טעמא לא אמר כרבא אמר לך תפילין גופייהו"
+   },
+   "problem": "The Gemara gives this reply for Abaye, not for Rava.",
+   "fix": "for Abaye"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava compares \"baldness\" and Abaye compares \"between your eyes\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "רבא אמר היינו טעמא דאיסי דיליף בין עיניכם מתפילין"
+   },
+   "problem": "Abaye and Rava are exchanged. In the Hebrew Abaye learns from \"baldness\" of the sons of Aaron (lines 1 to 3) and Rava learns \"between your eyes\" from tefillin (lines 24 to 26). ",
+   "fix": "Abaye compares \"baldness\" and Rava compares \"between your eyes\""
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye learns about baldness from tefillin. For Rava the learning goes the other way",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "ואביי מאי טעמא לא אמר כרבא אמר לך תפילין גופייהו מהכא גמר לה"
+   },
+   "problem": "Abaye and Rava are exchanged. In the Hebrew Abaye learns from \"baldness\" of the sons of Aaron (lines 1 to 3) and Rava learns \"between your eyes\" from tefillin (lines 24 to 26). It is Abaye for whom tefillin are learned from baldness.",
+   "fix": "Rava learns about baldness from tefillin. For Abaye the learning goes the other way"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "In Rava's comparison at the start it is the reverse",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אביי אמר היינו טעמא דאיסי דגמר קרחה קרחה"
+   },
+   "problem": "The comparison at the start, from priests (there) to Israel (here), is Abaye's.",
+   "fix": "In Abaye's comparison at the start it is the reverse"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava: \"baldness\", \"baldness\". Abaye: \"between your eyes\", from tefillin.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "רבא אמר היינו טעמא דאיסי דיליף בין עיניכם מתפילין"
+   },
+   "problem": "Abaye and Rava are exchanged. In the Hebrew Abaye learns from \"baldness\" of the sons of Aaron (lines 1 to 3) and Rava learns \"between your eyes\" from tefillin (lines 24 to 26). ",
+   "fix": "Abaye: \"baldness\", \"baldness\". Rava: \"between your eyes\", from tefillin."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Which words does Abaye compare",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "רבא אמר היינו טעמא דאיסי דיליף בין עיניכם מתפילין"
+   },
+   "problem": "The answer given, \"between your eyes\" from tefillin, is Rava's source, not Abaye's.",
+   "fix": "Which words does Rava compare"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "Can it also teach that women are obligated?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "מה להלן נשים פטורות אף כאן נשים פטורות"
+   },
+   "problem": "The comparison is brought to teach that women are exempt, not obligated.",
+   "fix": "Can it also teach that women are exempt?"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "for whom the Mishnah added extra mitzvot",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "כהנים שריבה בהם הכתוב מצות יתירות"
+   },
+   "problem": "The Hebrew says the verse (hakatuv) added extra mitzvot for priests. No Mishnah is involved.",
+   "fix": "for whom the verse added extra mitzvot"
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "רבא אמר היינו טעמא דאיסי"
+   },
+   "problem": "These lines only give two explanations of Isi's reason. No ruling is stated, and the topic's resolution says the Gemara does not choose between them. The bottom line must be empty.",
+   "fix": "(empty)"
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "רבי מאיר אומר בין כך ובין כך אתם קרוים בנים"
+   },
+   "problem": "Nothing on the page mentions the Rambam or a ruling between Rabbi Yehuda and Rabbi Meir, and the topic's resolution says these lines do not decide.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "nine",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "הסמיכות והתנופות וההגשות והקמיצות והקטרות והמליקות והקבלות והזאות"
+   },
+   "problem": "The Mishnah lists eight acts. The same topic's step label and list say eight, and the field itself names only eight.",
+   "fix": "eight"
+  },
+  {
+   "id": "F18",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "from here, so that you should not say \"between your eyes\" literally,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "אחת היא. משמעות שתיהן בין ביד בין בכלי: מבני אהרן. דכתיב"
+   },
+   "problem": "This is the English of Rashi line 12, not of line 1.",
+   "fix": "\"Is one\" - the meaning of both, whether by hand or with an instrument. \"From the sons of Aaron\" - as it is written"
+  },
+  {
+   "id": "F19",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "\"Is one\" - the meaning of both, whether by hand or with an instrument.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "מהכא דלא תימא בין עיניכם ממש"
+   },
+   "problem": "This is the English of Rashi line 1, not of line 12.",
+   "fix": "from here, so that you should not say \"between your eyes\" literally,"
+  },
+  {
+   "id": "F20",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "women from \"And the sons of Aaron shall burn it\".",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "תשובה: מתני' הסמיכות כו'."
+   },
+   "problem": "This is the English of Rashi line 46, not of line 27.",
+   "fix": "repentance. Mishnah. \"The laying of hands\", etc. -"
+  },
+  {
+   "id": "F21",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "repentance. Mishnah. \"The laying of hands\", etc. -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "נשים מוהקטירו אותו בני אהרן"
+   },
+   "problem": "This is the English of Rashi line 27, not of line 46.",
+   "fix": "women from \"And the sons of Aaron shall burn it\"."
+  },
+  {
+   "id": "F22",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "invalid through her",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "אין העבודה כשרה בה"
+   },
+   "problem": "Rashi says the service is not valid through her. With line 29 (\"the service is not\") the English says it is not invalid, the opposite.",
+   "fix": "valid through her"
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "glossary[2].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "An argument from a stricter case to a lighter one",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "ומה כהנים שריבה בהם הכתוב מצות יתירות"
+   },
+   "problem": "This fits the case here (from priests to Israel) but is given as the general definition; such an argument also runs from a lighter case to a stricter one.",
+   "fix": "An argument from one case to another where the reason applies even more: \"all the more so\".",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 442,
+  "rashiLinesChecked": 47,
+  "segmentsChecked": 23
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna",
+  "Verse references were checked from memory only, as no Bible text is in the packet",
+  "The continuation of the last sentence on 36b was not treated as content of this page"
+ ]
+}

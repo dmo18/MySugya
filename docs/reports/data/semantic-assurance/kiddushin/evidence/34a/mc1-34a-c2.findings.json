@@ -1,0 +1,439 @@
+{
+ "reviewId": "mc1-34a-c2",
+ "daf": "34a",
+ "pageReading": "Lines 1-2: end of the 33b baraita (tefillin is time-bound), then its list of positive mitzvot not time-bound: mezuzah, parapet, lost item, sending the mother bird. Lines 2-6: Gemara challenges the rule: matza, rejoicing, hakhel are time-bound yet women obligated; Torah study, procreation, redemption of the son are not time-bound yet women exempt. Lines 6-11: R. Yochanan, one does not learn from general statements even where 'except' is said; proof from the eruv mishnah (water and salt, yet truffles and mushrooms too). Lines 12-16: source of exemption: from tefillin, and tefillin from Torah study. Lines 17-20: why not compare tefillin to mezuzah: tefillin are juxtaposed to Torah study in both paragraphs, not to mezuzah in the second. Lines 20-22: why not mezuzah to Torah study: 'that your days be multiplied', women need life too. Lines 22-26: sukkah is time-bound, the verse needed 'the native-born' to exclude women, so otherwise obligated. Lines 26-29: Abaye: it was needed, since 'dwell' means as you live, man and wife. Lines 29-30: Rava says, cut off; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava answers that the word was needed.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "אמר אביי איצטריך"
+   },
+   "problem": "The answer is Abaye's. The same field then says Abaye's statement is cut off, but the cut-off one is Rava's (ורבא אמר, line 29).",
+   "fix": "Abaye answers that the word was needed. ... Rava's statement begins at the foot of the amud and is cut off there."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye's statement begins at the foot of the amud",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "ורבא אמר"
+   },
+   "problem": "The statement cut off at the foot of the amud is Rava's, not Abaye's.",
+   "fix": "Rava's statement begins at the foot of the amud and is cut off there."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].authored.argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "הא לאו הכי נשים חייבות"
+   },
+   "problem": "The inference that without the word women would be obligated is part of the Gemara's challenge, before אמר אביי. Rava does not say it.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].authored.argumentFlow[2].speaker",
+    "sugyot[2].authored.argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "אמר אביי איצטריך"
+   },
+   "problem": "The answer and the comparison of a sukkah to a home are said by Abaye, not Rava.",
+   "fix": "Abaye"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].authored.argumentFlow[4].speaker",
+    "sugyot[2].authored.argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "ורבא אמר"
+   },
+   "problem": "The statement that begins and is cut off is Rava's; the text even quotes it as \"And Abaye said\".",
+   "fix": "Rava; \"Rava's reply begins (\\\"And Rava said\\\") and is cut off at the foot of the amud.\""
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].authored.learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava finds something in sukkah itself",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "אמר אביי איצטריך"
+   },
+   "problem": "This reasoning is Abaye's.",
+   "fix": "Abaye finds something in sukkah itself"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].authored.learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava explains why the word was needed. Abaye's statement is cut off",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "אמר אביי איצטריך"
+   },
+   "problem": "The two amoraim are swapped: Abaye explains, and Rava's statement is cut off.",
+   "fix": "Abaye explains why the word was needed. Rava's statement is cut off at the foot of the amud, so the discussion is not finished here."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].authored.learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "According to Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "אמר אביי איצטריך"
+   },
+   "problem": "This is Abaye's explanation.",
+   "fix": "According to Abaye"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].authored.learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "is not Rava's conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "אמר אביי איצטריך"
+   },
+   "problem": "The reasoning is Abaye's.",
+   "fix": "is not Abaye's conclusion"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].authored.misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava holds that women are obligated in sukkah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "אמר אביי איצטריך"
+   },
+   "problem": "The comparison this misconception is about is Abaye's; the learner is taught it is Rava's.",
+   "fix": "Abaye holds that women are obligated in sukkah"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].authored.quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "According to Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "אמר אביי איצטריך"
+   },
+   "problem": "The thought is stated by Abaye.",
+   "fix": "According to Abaye"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].authored.argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "is a Mishnah in Tractate Sukkah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52
+    ],
+    "quote": "ברייתא היא במסכת סוכה"
+   },
+   "problem": "Rashi says it is a baraita, not a Mishnah.",
+   "fix": "is a baraita in Tractate Sukkah"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].authored.argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling",
+   "quote": "which are time-bound positive mitzvot, and women are exempt",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "שהזמן גרמא ונשים חייבות"
+   },
+   "problem": "The Hebrew says women are obligated in matzah, rejoicing and hakhel.",
+   "fix": "which are time-bound positive mitzvot, and women are obligated"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].authored.learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "אין למדין מן הכללות"
+   },
+   "problem": "Nothing on the page or in Rashi speaks of doubt or stringency.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].authored.learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "since the three are side by side in both paragraphs",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "תפילין למזוזה בפרשה שניה לא"
+   },
+   "problem": "In the second paragraph tefillin are not beside mezuzah, so three are not side by side in both; only tefillin and Torah study are.",
+   "fix": "since the two are side by side in both paragraphs"
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].authored.finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "תפילין לתלמוד תורה איתקיש"
+   },
+   "problem": "The lines state no halachic ruling; this is an analytical step about which comparison to make.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].authored.argumentFlow[2].text"
+   ],
+   "severity": "S3",
+   "rule": "S3 loose wording",
+   "quote": "Rashi explains that the three stand side by side",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "דאיתקוש להדדי ושננתם לבניך"
+   },
+   "problem": "Rashi here places two things side by side, teaching Torah and binding tefillin, and quotes only those two verses.",
+   "fix": "Rashi explains that the two stand side by side",
+   "doubt": true
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].authored.display.hint"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "which of the three should they be compared to",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "ונקיש תפילין למזוזה"
+   },
+   "problem": "Tefillin are one of the three, so the choice is between two.",
+   "fix": "which of the two should they be compared to"
+  },
+  {
+   "id": "F19",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "\"Except water and salt\" - for we need something that nourishes,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "חמץ שבעת ימים תאכל עליו"
+   },
+   "problem": "The Hebrew line is the verse about chametz and matzah; the English belongs to another line.",
+   "fix": "chametz; seven days you shall eat with it matzot\": whoever"
+  },
+  {
+   "id": "F20",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "chametz; seven days you shall eat with it matzot",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "חוץ מן המים ומן המלח"
+   },
+   "problem": "The Hebrew line is about water and salt; the English belongs to another line.",
+   "fix": "\"Except water and salt\" - for we need something that nourishes,"
+  },
+  {
+   "id": "F21",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 opposite meaning",
+   "quote": "let us say that women are obligated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50
+    ],
+    "quote": "ונימא נשים פטורות"
+   },
+   "problem": "Rashi says let us say women are exempt.",
+   "fix": "and let us say that women are exempt"
+  },
+  {
+   "id": "F22",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 grammatical form",
+   "quote": "\"And make a shituf\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "ומשתתפין. שיתופי מבואות"
+   },
+   "problem": "The word is not an imperative; it means one may make a shituf.",
+   "fix": "\"And one may make a shituf\""
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 446,
+  "rashiLinesChecked": 53,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "Verse numbering in Rashi and segment English checked from memory only, not against a source text."
+ ]
+}

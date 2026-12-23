@@ -1,0 +1,234 @@
+{
+ "reviewId": "mc1-36b-c1",
+ "daf": "36b",
+ "pageReading": "Line 1: end of the Master's statement from 36a, 'and they shall bring near' is receiving the blood. Lines 1-4: the Gemara asks which sprinkling the Mishnah means; not the red heifer (Elazar is written), not the inner one (the anointed priest is written), but that of a bird. Lines 4-7: kal vachomer: a sheep has no priest set for slaughter but has one for sprinkling; a bird has a priest set even for melikah, so surely for sprinkling. Lines 7-12: on 'except for the meal offering of a sotah and a woman nazir', Rabbi Elazar asks Rabbi Yoshiya of his generation for the source of waving; the Gemara notes the verse is explicit and explains that he asks about waving by the owner. Lines 12-16: unnamed answer, hand and hand from the peace offering, each side teaching the other; the priest puts his hand under the owner's hand and waves. Lines 16-17: a woman nazir is learned from the sotah by palm and palm. Lines 18-21: new Mishnah, a mitzvah dependent on the land is practiced only in the Land, one not dependent is practiced in and outside it; cut off at 'except'.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "אינו דין שיקבע לו להזאתו"
+   },
+   "problem": "Nothing on these lines speaks of doubt or stringency. The unit ends with the kal vachomer about the priest for a bird's sprinkling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three rejected cases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "אי דפנים הכהן המשיח כתוב בה"
+   },
+   "problem": "Only two cases are rejected, the red heifer and the inner sprinkling. The bird is the accepted case.",
+   "fix": "The two rejected cases"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "compares three acts in each animal",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "שלא קבע לו כהן לשחיטתו קבע לו כהן להזאתו"
+   },
+   "problem": "The kal vachomer compares two acts in each animal, and the same field then lists only two.",
+   "fix": "compares two acts in each animal"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "The Master (continued from 36a)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "הזאה דהיכא אי דפרה אלעזר כתוב בה"
+   },
+   "problem": "The Master's statement ends with 'this is receiving the blood'. The rejection of the red heifer is part of the Gemara's own inquiry, as in the steps before and after it.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "נזירה מנלן אתיא כף כף מסוטה"
+   },
+   "problem": "Nothing in this unit speaks of doubt or stringency. It derives waving by the owner from the words hand and palm.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Elazar, to Rabbi Yoshiya of his generation",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     12
+    ],
+    "quote": "בבעלים מנלן אתיא יד יד משלמים"
+   },
+   "problem": "Rabbi Elazar is the one who asks. The derivation from hand and hand is the answer to his question, so he cannot be its speaker. The Hebrew gives it without a name.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The baraita gives each group its own rule",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "מתני' כל מצוה שהיא תלויה בארץ"
+   },
+   "problem": "The two rules are stated in the Mishnah, not in a baraita.",
+   "fix": "The Mishnah gives each group its own rule"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "בין בארץ בין בחוצה לארץ חוץ"
+   },
+   "problem": "The page never says that the halacha follows this, and the sentence is cut off at 'except', as the topic's resolution says, so the field must be empty.",
+   "fix": "Leave the field empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en",
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "about the bird sin offering (Leviticus 5[:9])",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "הזאה דפנים כגון הפרוכת ומזבח הזהב"
+   },
+   "problem": "The English of lines 3 and 7 is exchanged. Line 3 is about the inner sprinkling at the curtain and golden altar; line 7 is about the bird sin offering.",
+   "fix": "Line 3: \"If it is the one done inside\" - the inner sprinkling, such as the curtain and the golden altar, stated about the bull of the anointed. Line 7: about the bird sin offering (Leviticus 5[:9]), \"and he shall sprinkle from the blood of"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en",
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "from receiving the blood onward it is a mitzvah of the priesthood",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "החטאת ואיצטריך לאשמועינן נשים"
+   },
+   "problem": "The English of lines 8 and 14 is exchanged. Line 8 says 'the sin offering, and he needed to teach us that women'; line 14 says that from receiving onward it is a mitzvah of the priesthood.",
+   "fix": "Line 8: the sin offering\"; and he needed to teach us that women. Line 14: from receiving the blood onward it is a mitzvah of the priesthood. This taught about"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "it is invalid when done by a non-priest",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "השחיטה שכשרה בזר"
+   },
+   "problem": "Rashi says that slaughter by a non-priest is valid. The English says the opposite and contradicts line 12.",
+   "fix": "the slaughter that it is valid when done by a non-priest (Berakhot 31b)."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 100,
+  "rashiLinesChecked": 33,
+  "segmentsChecked": 9
+ },
+ "notChecked": [
+  "The printed line 8 has the name as Eliezer and the pointed segment has Elazar. Rashi's abbreviation does not settle it, so which spelling is right was not decided.",
+  "Hebrew letters were not compared with a printed Vilna page.",
+  "writeupFieldsChecked is an approximate count; every field was read."
+ ]
+}

@@ -1,0 +1,283 @@
+{
+ "reviewId": "mc1-34b-c2",
+ "daf": "34b",
+ "pageReading": "Lines 1-3: end of Rava's answer (begun 34a): the sukkah verse was needed, else 'fifteenth' from matzot would obligate women. 3-6: objection from appearing, a time-bound mitzvah needing 'your males'. 6-7: needed, else 'appearing' from hakhel. 7-9: why not derive obligation from rejoicing; Abaye: her husband gladdens her. 9-10: widow: the one she stays with. 10-12: hakhel: matzah and hakhel are two verses as one. 12-18: tefillin and appearing are both needed. 18-24: matzah would be needed, hakhel would not, so they are two as one. 24-26: what of the view that such verses teach (left open). 26-29: obligation in non-time-bound mitzvot from fear of parents. 29-32: not from Torah study, since it and procreation are two as one. 33: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning; P7",
+   "quote": "Just as there women are exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "מה להלן נשים חייבות"
+   },
+   "problem": "Rashi and the Gemara say women are obligated there (matzah), not exempt.",
+   "fix": "Just as there women are obligated"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "the other from it, together with all the other positive mitzvot",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     3
+    ],
+    "quote": "דכתיב ביה"
+   },
+   "problem": "The English does not translate this line (it is the text of another entry); the line quotes Deuteronomy 31 on appearing at hakhel.",
+   "fix": "\"Appearing\" from hakhel: for it is written about it (Deuteronomy 31), \"when all Israel comes to appear\", and there"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "appearing from hakhel",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36,
+     36
+    ],
+    "quote": "אידך מיניה עם כל שאר מצות עשה"
+   },
+   "problem": "The English does not translate this line; the line says 'the other from it, together with all the other positive mitzvot'.",
+   "fix": "the other from it, together with all the other positive mitzvot."
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction; P7",
+   "quote": "to obligated the women",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7,
+     7
+    ],
+    "quote": "לפטור את הנשים"
+   },
+   "problem": "Rashi says from tefillin to exempt the women, not to obligate them.",
+   "fix": "to exempt the women"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "as the Mishnah says",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "הא כתיב בה שמחה דכתיב"
+   },
+   "problem": "Rashi cites the Torah (Deuteronomy 16), not a Mishnah.",
+   "fix": "as it is written (Deuteronomy 16)"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S2",
+   "rule": "wrong speaker",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "מאי איכא למימר בשרויה"
+   },
+   "problem": "Only the husband answer is introduced as Abaye's; the widow question and its answer are anonymous Gemara, as the shown English also has it.",
+   "fix": "Gemara",
+   "doubt": true
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion: A verse exempting women from sukkah or from appearing was needed",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "אף כאן נשים חייבות צריכא"
+   },
+   "problem": "This is analytical derivation; the lines state no halachic ruling, so the bottom line must be empty.",
+   "fix": "(empty)"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion: Matzah and hakhel count as two verses that come as one",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "כתובים הבאים כאחד ואין מלמדים"
+   },
+   "problem": "This is analytical derivation; the lines state no halachic ruling, so the bottom line must be empty.",
+   "fix": "(empty)"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     26
+    ],
+    "quote": "הניחא למאן דאמר אין מלמדין אלא למאן דאמר מלמדין"
+   },
+   "problem": "Nothing on the page speaks of later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.title"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "women are exempt in positive mitzvot that are not time-bound",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "שלא הזמן גרמא נשים חייבות מנלן"
+   },
+   "problem": "The question is how we know women are obligated, not exempt.",
+   "fix": "How do we know that women are obligated in positive mitzvot that are not time-bound?"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].argumentFlow[3].text",
+    "sugyot[3].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three verses that come as one",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "שני כתובים הבאים כאחד"
+   },
+   "problem": "The Gemara says two verses that come as one (Torah study and procreation).",
+   "fix": "two verses that come as one (in each place)"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "speaks of three",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46,
+     46
+    ],
+    "quote": "הרי כאן שנים"
+   },
+   "problem": "Rashi says 'you shall fear' indicates two, not three.",
+   "fix": "speaks of two"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S3",
+   "rule": "P1 catchword",
+   "quote": "Rava's answer began with the last word of the amud",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "איצטריך סד\"א"
+   },
+   "problem": "The last word of 34a is the printed catchword of this amud's first word, so the answer's words begin here.",
+   "fix": "Rava began to answer at the end of 34a; the answer is given here.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 465,
+  "rashiLinesChecked": 47,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Printed Vilna page images and external verse texts; verse numbers checked from memory only",
+  "Vilna layout of segments"
+ ]
+}

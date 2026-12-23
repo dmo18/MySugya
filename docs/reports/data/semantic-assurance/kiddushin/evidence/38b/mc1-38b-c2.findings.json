@@ -1,0 +1,299 @@
+{
+ "reviewId": "mc1-38b-c2",
+ "daf": "38b",
+ "pageReading": "Lines 1-6: continuing Rabbi Elazar son of Rabbi Shimon (from 38a): mitzvot commanded before entry apply everywhere, after entry only in the Land, except release of debts and sending slaves free. 6-16: objection that release of debts is a personal duty; answered by Rabbi's baraita (two releases, land and money, linked by time); objection that they are linked by place; verse 'ki kara shemita' says in any case. 17-22: same objection for slaves; 'in the land' might limit, 'yovel hi' extends; 'in the land' teaches timing. 23-26: Mishnah on chadash, orlah, kilayim; what is halakha: Rav Yehuda in Shmuel's name, local practice; Ulla in Rabbi Yochanan's name, law to Moses at Sinai. 27-36: Ulla to Rav Yehuda: his view explains the difference between doubtful orlah and doubtful kilayim (two mishnayot); 'but according to you, let him teach' is cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[5].label",
+    "sugyot[0].argumentFlow[5].text",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three releases",
+   "problem": "The verse speaks of two releases, of land and of debts, and the statement names two exceptions, but these fields say three.",
+   "fix": "Say two releases, two different things, and two exceptions.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "בשתי שמיטות הכתוב מדבר"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: later halachic authority added",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "Nothing on this amud or its Rashi mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "בזמן שאתה משמט קרקע אתה משמט"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The lines state Rabbi's derivation; they do not say that the halacha follows it.",
+   "fix": "Leave finalRuling empty, or give it as Rabbi's teaching with no claim about the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "בזמן שאתה משמט קרקע אתה משמט"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learnerQuestion"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "when the Mishnah says \"in the land\"",
+   "problem": "The words \"in the land\" are from the verse (Leviticus 25:10) quoted by the Gemara, not from a Mishnah.",
+   "fix": "Does the freeing of slaves apply outside the Land, when the verse says \"in the land\"?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     18
+    ],
+    "quote": "וקראתם דרור בארץ"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Shmuel, in the name of Rav Yehuda",
+   "problem": "The chain is reversed: Rav Yehuda says it in the name of Shmuel. The field also has Ulla arguing to Shmuel, while the Gemara has Ulla speaking to Rav Yehuda.",
+   "fix": "Rav Yehuda, in the name of Shmuel, says the law of the country. Ulla argues to Rav Yehuda.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     25
+    ],
+    "quote": "אמר רב יהודה אמר שמואל"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].argumentFlow[9].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (addressee)",
+   "quote": "Ulla, to Shmuel",
+   "problem": "Ulla addresses Rav Yehuda, not Shmuel.",
+   "fix": "Ulla, to Rav Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     27
+    ],
+    "quote": "א\"ל עולא לרב יהודה"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (addressee)",
+   "quote": "Ulla argues to Shmuel",
+   "problem": "Ulla speaks to Rav Yehuda.",
+   "fix": "Ulla argues to Rav Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     27
+    ],
+    "quote": "א\"ל עולא לרב יהודה"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (addressee)",
+   "quote": "Ulla has begun to challenge Shmuel",
+   "problem": "Ulla is challenging Rav Yehuda, who reported Shmuel's view.",
+   "fix": "Ulla has begun to challenge Rav Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     27
+    ],
+    "quote": "א\"ל עולא לרב יהודה"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "problem": "This answer is Ulla's in the name of Rabbi Yochanan, not the anonymous Gemara's.",
+   "fix": "Ulla, in the name of Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "עולא אמר רבי יוחנן הלכה"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "is permitted outside the Land, its certain case is forbidden.",
+   "problem": "The English belongs to another Rashi line (23). This line says: it asks, they were commanded about this too before then.",
+   "fix": "it asks: about this too they were commanded before then, for it is an obligation of the body, so why \"except\"? \"It is",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "פריך הא נמי נצטוו עליה קודם לכן"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "about this too they were commanded before then",
+   "problem": "The English belongs to line 3. This line says the doubtful case is permitted outside the Land and the certain case forbidden.",
+   "fix": "is permitted outside the Land, its certain case is forbidden.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "מותר בחוצה לארץ ודאה אסור"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "the Jew, when he [the gentile]",
+   "problem": "The English belongs to line 29. This line says: known from where. \"In Syria\" is Aram.",
+   "fix": "known from where. \"In Syria\" - this is Aram",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "ידוע מהיכן: בסוריא. היא ארם"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "known from where. \"In Syria\" - this is Aram",
+   "problem": "The English belongs to line 16. This line is the heading \"provided he does not see him\" and \"a Jew, when he\".",
+   "fix": "\"As long as he does not see him\" - the Jew, when he [the gentile]",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "ובלבד שלא יראנו. ישראל כשהוא"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "\"in Syria it is forbidden\"",
+   "problem": "Rashi quotes \"in Syria it is permitted\"; the English says forbidden.",
+   "fix": "above, \"in Syria it is permitted\", is when it was already picked,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "לעיל בסוריא מותר כשנלקט כבר"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 110,
+  "rashiLinesChecked": 43,
+  "segmentsChecked": 13
+ },
+ "notChecked": [
+  "Outside-page verification of verse numbers and the Mishnah Orla citation in the shown English relies on general knowledge only."
+ ]
+}

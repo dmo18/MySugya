@@ -1,0 +1,258 @@
+{
+ "reviewId": "mc1-33a-c2",
+ "daf": "33a",
+ "pageReading": "Lines 1-2 finish the Gemara's inference (from 32b) that hoary head and elder are one. 2-12: the master's teaching from the baraita, honor not with money; pearl-piercer objection; each of standing and honor compared to the other (no stopping work, no monetary loss). 12-19: craftsmen not permitted to stand before scholars while working; Mishnah of craftsmen standing for first fruits; R. Yochanan: before them, not before scholars; R. Yosei bar Avin; perhaps different there. 20-29: bathhouse; R. Chiyya and Bar Kappara (or R. Shmuel b. R. Yosei) did not stand for R. Shimon bar Rabbi; inner vs outer rooms; support from R. Yochanan rejected. 29-36: shutting eyes; four amot; Abaye: main teacher as far as eye sees; Abaye and Rav Yosef; Rav Mesharshiyya. 36-40: R. Shimon ben Elazar: elder should not trouble; Abaye: going around; Abaye and R. Zeira; Ravina and R. Yirmeya of Difti. 40-46: Isi ben Yehuda; R. Yochanan rules like him; acts of R. Yochanan, Rava, Abaye, Rav Nachman; R. Aivu in name of R. Yannai, cut off; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Gemara, citing a Mishnah",
+   "problem": "אמר מר quotes the baraita (begun on 32b), not a Mishnah. No Mishnah teaches this.",
+   "fix": "Gemara, citing a baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "אמר מר יכול"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yochanan",
+   "problem": "The second comparison is the anonymous Gemara's. Rabbi Yochanan is not named until line 16.",
+   "fix": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "ואקיש נמי הידור לקימה"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction / reversed term",
+   "quote": "craftsmen are not forbidden to stand before Torah scholars",
+   "problem": "The Hebrew says craftsmen are not permitted to stand while working. The step says the opposite.",
+   "fix": "From here they said: craftsmen are not permitted to stand before Torah scholars while they are engaged in their work.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "אין בעלי אומניות רשאין"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "compares the three words of the verse in both directions ... Rabbi Yochanan separates the three",
+   "problem": "Two things are compared (standing and honor), and Rabbi Yochanan separates two groups (those bringing first fruits and Torah scholars), not three.",
+   "fix": "compares the two words of the verse in both directions; Rabbi Yochanan separates the two",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "ואקיש נמי הידור לקימה"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The topic's lines state no ruling that the halakha follows this answer; the write-up adds that.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     27
+    ],
+    "quote": "הא בבתי גואי הא בבתי בראי"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].argumentFlow[0].speaker",
+    "sugyot[3].argumentFlow[1].speaker",
+    "sugyot[3].argumentFlow[2].label",
+    "sugyot[3].argumentFlow[2].text",
+    "sugyot[3].misconceptions[0].correction",
+    "sugyot[3].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye ben Elazar",
+   "problem": "The names are exchanged through the topic. Rabbi Shimon ben Elazar teaches that an elder should not trouble others; Abaye states the tradition about going around, and Abaye (with Rabbi Zeira) would go around. It also contradicts the page summary.",
+   "fix": "Replace 'Abaye ben Elazar' with 'Rabbi Shimon ben Elazar', and 'Rabbi Shimon' (tradition and going around) with 'Abaye'.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     36
+    ],
+    "quote": "שמעון בן אלעזר אומר"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "problem": "Neither the Gemara nor Rashi says anything about later practice.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "הרפתקי עדו עלייהו דהני"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en",
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "fifths\" - two fifth parts of the book, for which I taught",
+   "problem": "The English of Rashi lines 5 and 24 is exchanged: line 5 is about honor without stopping work, line 24 (חומשים. שני חמישיות) about the two fifths.",
+   "fix": "Swap the two English lines.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "הידור שאין בו ביטול מלאכה"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en",
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "to stand, because we were preoccupied. \"And if he goes around\"",
+   "problem": "The English of Rashi lines 48 and 52 is exchanged: line 48 says the river separates them, line 52 says they were preoccupied.",
+   "fix": "Swap the two English lines.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48,
+     48
+    ],
+    "quote": "הנהר מפסיק ביניהם"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed meaning",
+   "quote": "schemes to be liable from His mitzvah",
+   "problem": "להפטר means to be exempt, not liable.",
+   "fix": "schemes to be exempt from His mitzvah.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45,
+     45
+    ],
+    "quote": "תחבולות להפטר ממצותו"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S3",
+   "rule": "S3 secondary detail left out",
+   "quote": "one might think that he should stand before him in the lavatory and in the bathhouse.",
+   "problem": "The step gives only the 'one might think' and not the baraita's answer that one does not, so the following 'And does one not?' has no stated basis in the steps.",
+   "fix": "Add: the verse teaches that one does not.",
+   "doubt": true
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-033a-l30].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "he will not see him,</b> such <b>that</b> he would be required <b>to stand before him",
+   "problem": "The shown English can be read as saying he would then be required to stand; the Hebrew says he will not see him so as to have to stand.",
+   "fix": "he will not see him in a way that would require him to stand before him",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-033a-l30",
+    "quote": "לָא חָזֵי לֵיהּ דְּקָאֵים מִקַּמֵּיהּ"
+   },
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 190,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "Verse numbers in shown English beyond those quoted on the page"
+ ]
+}

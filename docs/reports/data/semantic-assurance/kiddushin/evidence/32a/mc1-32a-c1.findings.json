@@ -1,0 +1,236 @@
+{
+ "reviewId": "mc1-32a-c1",
+ "daf": "32a",
+ "pageReading": "Lines 1-4: the question left at the foot of 31b, from whose property is the father honored. Rav Yehuda: the son's. Rav Natan bar Oshaya: the father's. The Sages ruled for Rav Yirmeya, or his son, like the view of the father's. 4-8: objection from the comparison of 'honor your father' with 'honor the Lord with your wealth' (loss of money); answer: loss of work. 8-12: baraita on brothers, partners, father and son, rabbi and student who redeem second tithe and feed poor man's tithe to each other; against the view of the son's, he would pay his duty from the poor; answer: an extra amount. 12-15: then why Rabbi Yehuda's curse; answer: it is still degrading. 16-19: Rabbi Eliezer and the purse, against the view of the father's; answer: a son fit to inherit. 19-26: Rav Huna tears silk before his son Rabbah; stumbling block (he forgave his honor), do not destroy (at the seam), perhaps that is why he was not angry (done at the time of his anger). 26-36: Rav Yechezkel teaches Rami the case of burned among stoned; his son Rav Yehuda objects that the majority suffices and reverses the case; the father objects from the last part; Rav Yehuda answers that the Sages speak to Rabbi Shimon's reason. 37-43: Shmuel tells Rav Yehuda not to speak so to his father, with the baraita on a father who transgresses. 43-49: Elazar ben Matya leaves his father's honor for the mitzvah since both are obligated; Isi ben Yehuda: if others can do it, they do; Rav Mattana rules like Isi. 49-54: Rav Yitzchak bar Sheila, from Rav Mattana, from Rav Chisda: a father can forgo his honor, a rabbi cannot; Rav Yosef: even a rabbi, from the verse; Rava: how can you compare, the world and the Torah are God's. Cut off; line 54 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "among many who were to be stoned, and we hold (Sanhedrin 79b):",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "בינונית ואם אביו צריך לסעודה יתירה"
+   },
+   "problem": "The English is not a translation of this line. The Hebrew speaks of an average measure of food and a father who needs an extra meal; the English shown belongs to entry 26.",
+   "fix": "measure, and if his father needs an extra meal"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "measure, and if his father needs an extra meal",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "בנסקלין הרבה וקיי\"ל"
+   },
+   "problem": "The English is not a translation of this line. The Hebrew says that he was mixed among many who were to be stoned, and cites the rule of Sanhedrin 79b; the English shown belongs to entry 13.",
+   "fix": "among many who were to be stoned, and we hold (Sanhedrin 79b):"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "all those exempt to the death penalties of the Torah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "כל חייבי מיתות שבתורה"
+   },
+   "problem": "The Hebrew says those who are liable to the death penalties, the opposite of exempt.",
+   "fix": "all those liable to the death penalties of the Torah who were mixed together"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "to which he was not exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "שלא נתחייב בו"
+   },
+   "problem": "The Hebrew says a punishment to which he was not liable. The English says the opposite.",
+   "fix": "to which he was not liable: \"Rabbi Shimon says:"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "דעבד ליה בפומבייני"
+   },
+   "problem": "Nothing on the page says that anyone later acted this way. The Gemara only explains what Rav Huna did.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "אמר ליה רב יהודה בריה אבא לא תיתנייא הכי"
+   },
+   "problem": "These words are said by Rav Yehuda to his father Rav Yechezkel, not by a baraita.",
+   "fix": "Rav Yehuda, son of Rav Yechezkel"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "in which both he and his father are exempt",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46
+    ],
+    "quote": "שאני ואבא חייבים במצוה"
+   },
+   "problem": "Elazar ben Matya says that he and his father are obligated in the mitzvah, not exempt.",
+   "fix": "in which both he and his father are obligated"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].learning.coreTension",
+    "sugyot[4].learning.takeaway.text",
+    "sugyot[4].argumentFlow[0].speaker",
+    "sugyot[4].argumentFlow[1].speaker",
+    "sugyot[4].misconceptions[0].misconception",
+    "sugyot[4].misconceptions[0].correction",
+    "sugyot[4].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Yitzchak bar Sheila",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49,
+     50
+    ],
+    "quote": "א\"ר יצחק בר שילא א\"ר מתנה אמר רב חסדא"
+   },
+   "problem": "The chain of transmission is reversed. Rav Yitzchak bar Sheila reports in the name of Rav Mattana, who reports in the name of Rav Chisda. The ruling is Rav Chisda's, as the page summary says.",
+   "fix": "Exchange the two names: Rav Yitzchak bar Sheila said in the name of Rav Mattana, who said in the name of Rav Chisda; elsewhere name Rav Chisda as the one who holds the view."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "whether the Mishnah is a fair comparison",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     52
+    ],
+    "quote": "שנאמר ויי' הולך לפניהם יומם אמר רבא הכי השתא"
+   },
+   "problem": "Rava attacks the comparison from the verse that Rav Yosef cited. No Mishnah is cited in this topic.",
+   "fix": "Rava asks whether the verse is a fair comparison"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three opinions differ here about the rabbi.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50,
+     51
+    ],
+    "quote": "ורב יוסף אמר אפי' הרב שמחל"
+   },
+   "problem": "Only two opinions about a rabbi's honor stand on the page: Rav Chisda's (not forgone) and Rav Yosef's (forgone). Rava only rejects the proof, and his sentence is cut off.",
+   "fix": "The two opinions differ here about the rabbi."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion: May a rabbi forgo his honor?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     52
+    ],
+    "quote": "אמר רבא הכי השתא"
+   },
+   "problem": "The page states no halakha here. The dispute is open and the discussion is cut off, as the topic's own resolution says, so the bottom line must be empty.",
+   "fix": "Leave finalRuling empty."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 697,
+  "rashiLinesChecked": 59,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "The shown English of l04 cites Exodus 20:11 for 'Honor your father'. Many editions number this verse 20:12; verse numbering of the Ten Commandments varies by edition, so it is not filed as an error.",
+  "The Hebrew letters were not compared with a printed page."
+ ]
+}

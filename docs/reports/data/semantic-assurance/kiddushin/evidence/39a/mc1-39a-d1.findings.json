@@ -1,0 +1,266 @@
+{
+ "reviewId": "mc1-39a-d1",
+ "daf": "39a",
+ "pageReading": "Lines 1-5: end of Ulla's challenge from 38b: teach both cases (Rashi: orla and kilayim) with one wording, both 'purchases' or both 'gathers'. Answer: Shmuel told Rav Anan to do so. Mar son of Rabbana taught it leniently: both 'gathers', only not by hand.\nLines 5-9: Levi asks Shmuel to supply him doubtful orla; Rav Avya and Rabbah bar Rav Chanan supply each other; the sharp ones of Pumbedita: no orla outside the Land. Lines 9-13: Rav Yehuda sent to Rabbi Yochanan, who answered: conceal the doubtful, destroy the certain, announce their fruit must be put away, and a curse on one who says there is no orla there. Lines 13-18: they rely on the baraita of R. Elazar b. R. Yosei, through R. Yosei b. Dormaskit, R. Yosei HaGelili, R. Yochanan b. Nuri, from R. Eliezer the Great. Lines 18-19: objection from 'even chadash'; teach 'chadash'. Lines 19-25: R. Asi in the name of R. Yochanan: law to Moses at Sinai; R. Zeira objects from the baraita on doubtful orla; R. Asi, stunned, answers: so it was said, doubtful permitted, certain forbidden.\nLines 25-35: R. Asi in the name of R. Yochanan: lashes for kilayim by Torah law (Rashi: outside the Land). R. Elazar b. R. Yosei objects from the mishnah 'words of the sofrim'. Answer: vineyard there, grafting here, like Shmuel's comparison of field to animal. 'Your field' excludes seeds outside the Land.\nLines 35-43: Rav Chanan and Rav Anan see two sowers; one proposes a ban, the other refuses, the second time citing R. Yoshiya. Lines 43-49: Rav Yosef mixes seeds and sows; Abaye objects; he separates vineyard (decree) from seeds (no decree). Lines 49-52: he retracts because Rav sowed the garden in beds; Abaye's reply is cut off. Line 53: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "Mar, son of Rabbana, taught it in the stringent direction",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     4
+    ],
+    "quote": "מתני ליה לקולא"
+   },
+   "problem": "The Gemara says he taught it leniently (לקולא). The summary says the opposite, and contradicts step 3 of the same topic.",
+   "fix": "Mar, son of Rabbana, taught it in the lenient direction"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: a single case turned into a general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "תני או זה וזה יורד ולוקח או זה וזה יורד ולוקט"
+   },
+   "problem": "Nothing on the page gives a general rule that doubt is treated stringently. Shmuel's words only set the wording, and the topic itself is lenient about doubt.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Ulla (continued from 38b)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "מר בריה דרבנא מתני ליה לקולא זה וזה יורד ולוקט ובלבד שלא ילקוט ביד"
+   },
+   "problem": "The condition about not gathering by hand is the end of the version taught by Mar, son of Rabbana, not words of Ulla.",
+   "fix": "Mar, son of Rabbana"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[3].label",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].argumentFlow[8].speaker",
+    "sugyot[1].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Yehuda sent the matter to Rabbi Yosei ... Rabbi Asi, in the name of Rabbi Yosei ... Rabbi Yosei calls orla outside Eretz Yisrael a law given to Moses at Sinai ... Rabbi Elazar son of Rabbi Yochanan, in the name of Rabbi Yochanan ben Dormaskit, in the name of Rabbi Yochanan HaGelili, in the name of Rabbi Yosei ben Nuri",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "שלחה רב יהודה לקמיה דרבי יוחנן"
+   },
+   "problem": "Rabbi Yochanan and Rabbi Yosei are exchanged through the topic. Rav Yehuda sent to Rabbi Yochanan (lines 9 to 10) and Rabbi Asi speaks in the name of Rabbi Yochanan (lines 19 to 20). The baraita's chain (lines 14 to 17) is Rabbi Elazar son of Rabbi Yosei, Rabbi Yosei ben Dormaskit, Rabbi Yosei HaGelili, Rabbi Yochanan ben Nuri.",
+   "fix": "Rabbi Yochanan everywhere in the topic for the sender of the answer and the source of Rabbi Asi's report; in step 6: Rabbi Elazar son of Rabbi Yosei, in the name of Rabbi Yosei ben Dormaskit, in the name of Rabbi Yosei HaGelili, in the name of Rabbi Yochanan ben Nuri"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "אימא כך נאמר ספיקא מותר ודאה אסור"
+   },
+   "problem": "The page never says that the halacha follows this. It is Rabbi Asi's explanation of Rabbi Yochanan's report, and the opposing view of the sharp ones of Pumbedita stands undecided on the amud.",
+   "fix": "Leave the field empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].speaker",
+    "sugyot[3].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "One of the three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "רב חנן ורב ענן הוו שקלי ואזלי באורחא"
+   },
+   "problem": "Only two sages are walking, Rav Chanan and Rav Anan.",
+   "fix": "One of the two"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states: the laws of kilayim are not clear to you.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "אין הלכות כלאים מחוורים לכם"
+   },
+   "problem": "The explanation that the laws of kilayim are what is unclear is Rashi's. The Gemara says only לא חווריתו.",
+   "fix": "Rashi explains: the laws of kilayim are not clear to you."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en",
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7: English of another line",
+   "quote": "One that is like the animal, a distinct thing, and that is ... to expound it in the public lecture. Rava said to him: The tanna",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11,
+     11
+    ],
+    "quote": "למדרשיה בפירקא א\"ל רבא תנא"
+   },
+   "problem": "The English of Rashi lines 11 and 37 is exchanged. Line 11 is about expounding in the public lecture; line 37 is דומיא דבהמה דבר המסויים והיינו.",
+   "fix": "rashi[11]: \"to expound it in the public lecture. Rava said to him: The tanna\"; rashi[37]: \"One that is like the animal, a distinct thing, and that is\""
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en",
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7: English of another line",
+   "quote": "from where he derives that we require two kinds of ... but chadash applies outside the Land, for \"dwelling\" is written about it:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24,
+     24
+    ],
+    "quote": "אבל חדש נוהג בח\"ל דכתיב בו מושב"
+   },
+   "problem": "The English of Rashi lines 24 and 52 is exchanged. Line 24 is about chadash outside the Land; line 52 is מהיכא נפקא ליה דבעינן ב' מיני.",
+   "fix": "rashi[24]: \"but chadash applies outside the Land, for 'dwelling' is written about it:\"; rashi[52]: \"from where he derives that we require two kinds of\""
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[59].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7: reversed term",
+   "quote": "as in the Land of Israel they are permitted by Torah law",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59,
+     59
+    ],
+    "quote": "דבא\"י אסירי מדאורייתא"
+   },
+   "problem": "אסירי means forbidden; the English says permitted.",
+   "fix": "as in the Land of Israel they are forbidden by Torah law"
+  },
+  {
+   "id": "F11",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-039a-l19].en"
+   ],
+   "severity": "S2",
+   "rule": "S2, P10: speaker the Hebrew does not name",
+   "quote": "Rabbi Zeira “was dismayed for a while”",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-039a-l19",
+    "quote": "אֶשְׁתּוֹמַם כְּשָׁעָה חֲדָה״\nאֲמַר לֵיהּ: אֵימָא"
+   },
+   "problem": "The Hebrew names nobody here. The one who was stunned is the one who then answers, Rabbi Asi, who had just been challenged; a new subject is not introduced before אמר ליה. The English makes it Rabbi Zeira, the challenger, and disagrees with step 11 of the topic.",
+   "fix": "Rabbi Asi “was dismayed for a while” (Daniel 4:16), and then said to him",
+   "doubt": true
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-039a-l32].en"
+   ],
+   "severity": "S2",
+   "rule": "S2: added gloss that contradicts Rashi and the next segment",
+   "quote": "and it does not apply to planting two species together",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-039a-l32",
+    "quote": "אַף שָׂדְךָ בְּהַרְכָּבָה"
+   },
+   "problem": "The added words say that the field prohibition does not cover sowing two species together at all. The next segment excludes seeds only outside Eretz Yisrael, and Rashi (entry 61) derives kilayim of seeds from this very verse, דמשדך לא תזרע כלאים נפקו.",
+   "fix": "Delete the added clause.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 646,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page",
+  "Rashi's cross-references to Nedarim 23b and Sanhedrin 60, which are not in the packet"
+ ]
+}

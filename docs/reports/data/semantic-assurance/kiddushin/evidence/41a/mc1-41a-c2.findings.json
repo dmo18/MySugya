@@ -1,0 +1,236 @@
+{
+ "reviewId": "mc1-41a-c2",
+ "daf": "41a",
+ "pageReading": "Lines 1-5: end of the aggadic teaching begun on 40b (Bar Kappara): the angry man gains only anger, a good man tastes the fruit of his deeds, one vows no benefit from a man without Mikra, Mishnah or derech eretz (seat of mockers). Line 6: hadran. Lines 7-9: Mishnah: man betroths himself or by agent, woman likewise, man betroths his daughter as naarah. Lines 10-12: Gemara asks why 'by himself'; Rav Yosef: greater mitzvah in person; Rav Safra singed a head, Rava salted shibuta. Lines 13-18: some say there is also a prohibition (Rav via Rav Yehuda: see her first). Lines 18-24: then Rav Yosef was said on the latter clause (the woman), with a mitzvah but no prohibition (Reish Lakish). Lines 24-30: from 'naarah' not minor, support for Rav (some say R. Elazar): forbidden to betroth a minor daughter. Lines 30-33: source of agency from a baraita on divorce (husband, wife, agent's agent). Lines 33-37: betrothal by juxtaposing leaving and becoming. Lines 37-38: objection from the mishnah on an agent separating terumah, one in fifty if owner's mind unknown; line 39 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].argumentFlow[5].label",
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].argumentFlow[8].label",
+    "sugyot[1].argumentFlow[8].text",
+    "sugyot[1].argumentFlow[9].speaker",
+    "sugyot[1].argumentFlow[9].text",
+    "sugyot[1].misconceptions[1].correction",
+    "sugyot[1].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged)",
+   "quote": "Rava answers that it is a mitzvah to do it himself",
+   "problem": "Rav Yosef and Rava are exchanged throughout the topic. Rav Yosef gives the teaching about the mitzvah (lines 10-11, 18, 20) and Rava is the one who salted the shibuta (line 12). The summary and glossary contradict the topic.",
+   "fix": "Give the teaching to Rav Yosef (speakers, whats, learning fields, step labels and texts, misconception) and the salting of the shibuta to Rava (steps 6 and 10, visualizable element).",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "רב יוסף מצוה בו יותר מבשלוחו"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en",
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line (exchanged between two lines)",
+   "quote": "himself and he betrothed [her] through an agent",
+   "problem": "The English of Rashi 9 and Rashi 15 is exchanged: each shows the other line's words.",
+   "fix": "rashi[9]: conduct is what it teaches us, that with a minor he should not do so in the first place. rashi[15]: himself and he betrothed [her] through an agent, for it is a mitzvah that he see her.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "ארעא אשמועינן דקטנה"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en",
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line (exchanged between two lines)",
+   "quote": "of the owner\" - according to what he knows",
+   "problem": "The English of Rashi 26 and Rashi 40 is exchanged.",
+   "fix": "rashi[26]: the betrothal to her agent and he has not seen her! Yes, that is. rashi[40]: of the owner\" - according to what he knows.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "קידושין לשלוחה ולא"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en",
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line (exchanged between two lines)",
+   "quote": "through agency as well. \"He separates according to the mind",
+   "problem": "The English of Rashi 28 and Rashi 39 is exchanged.",
+   "fix": "rashi[28]: becomes betrothed by herself or through her agent. Therefore, when it taught. rashi[39]: through agency as well. \"He separates according to the mind.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "מיקדשא בה ובשלוחה"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.hint"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "why does the baraita need to say that a person can do it in person?",
+   "problem": "\"By himself\" is said by the Mishnah, not by a baraita.",
+   "fix": "why does the Mishnah need to say that a person can do it in person?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "האיש מקדש בו ובשלוחו"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[8].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Mishnah",
+   "problem": "The statement that Rav Yosef's words were said about the latter clause, and the question that follows, are the Gemara's, not the Mishnah's.",
+   "fix": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "וכי איתמר דרב יוסף אסיפא איתמר"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "it is permitted for a person to betroth his daughter when she is a minor",
+   "problem": "The statement says it is forbidden, not permitted.",
+   "fix": "Rav, or as some say Rabbi Elazar, says that it is forbidden for a person to betroth his daughter when she is a minor, until she grows up and says, \"I want so-and-so\".",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "אסור לאדם שיקדש את בתו"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line on an aggadic topic",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The page states no halachic conclusion here. This is an aggadic teaching, and the field also presents a description as the halacha.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "דור הנאה ממנו"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "problem": "Nothing on these lines or in Rashi speaks of doubt or a rule of stringency.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "הדרן עלך האשה נקנית"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three together teach that an agent can appoint an agent",
+   "problem": "The baraita combines two expressions, \"and he sends\" and \"and he sends her\", not three. Rashi says it is said twice.",
+   "fix": "the two together teach that an agent can appoint an agent",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "ושלח ושלחה מלמד שהשליח"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].text"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording: incomplete sentence",
+   "quote": "Rashi explains: if he can betroth her himself and he betrothed her through an agent.",
+   "problem": "The sentence gives only Rashi's condition and never says what follows from it.",
+   "fix": "Rashi explains: if he can betroth her himself and betrothed her through an agent, there is a prohibition, since he should see her."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 582,
+  "rashiLinesChecked": 46,
+  "segmentsChecked": 13
+ },
+ "notChecked": [
+  "Verse wording and numbering outside the page were checked from memory only",
+  "Vilna line accuracy against the printed page"
+ ]
+}

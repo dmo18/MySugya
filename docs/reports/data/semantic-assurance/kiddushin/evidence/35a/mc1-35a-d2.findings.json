@@ -1,0 +1,283 @@
+{
+ "reviewId": "mc1-35a-d2",
+ "daf": "35a",
+ "pageReading": "Lines 1-5: for Rabbi Yochanan ben Beroka (procreation said to both), why not learn from Torah study; because Torah study and redemption of the son are two verses that come as one and do not teach. 5-14: then procreation and fear should also be two such verses; both are necessary (conquer it: a man's way; able to do it: a man, not a woman). 14-24: this suits the view that two do not teach; if they do, Rava says the Pafunyans know: Rav Acha bar Yaakov compares all the Torah to tefillin, so women are exempt from time-bound positive mitzvot and obligated in the rest. 24-34: if tefillin are not time-bound, that is Rabbi Meir, who holds two do not teach; for Rabbi Yehuda, matzah, rejoicing and assembly are three, which do not teach. 34-48: prohibitions: Rav Yehuda in Rav's name and the school of Rabbi Yishmael (punishments), school of Rabbi Eliezer (judgments), school of Chizkiyah (deaths); necessity explained, cut off at the ransom case.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[0].label",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[7].label",
+    "sugyot[1].argumentFlow[7].text",
+    "sugyot[1].argumentFlow[8].text",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three verses that come as one",
+   "problem": "The dispute about teaching, and the positions of Rabbi Meir and Rabbi Yehuda, concern two verses that come as one (lines 14-16, 28-31). Only the final answer for Rabbi Yehuda speaks of three verses, which do not teach.",
+   "fix": "Say 'two verses that come as one' in every place except the final answer that matzah, rejoicing and assembly are three.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     16
+    ],
+    "quote": "שני כתובים הבאים כאחד אין מלמדין אלא למ\"ד"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The lines state no halachic ruling; they give a derivation within an open give and take.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "ידעי לה לטעמא דהא מילתא"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "problem": "Nothing on the page says anything about later practice.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "וכל שני כתובים הבאים כאחד"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction (obligated/exempt)",
+   "quote": "women are exempt in procreation as well as in fear of parents",
+   "problem": "For Rabbi Yochanan ben Beroka women are obligated in procreation as well as in fear of parents; that is why the two are paired.",
+   "fix": "On this view women are obligated in procreation as well as in fear of parents.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     7
+    ],
+    "quote": "נמי ניהוו פריה ורביה ומורא שני כתובים הבאים כאחד"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer; P5",
+   "quote": "The Gemara states: they do not come as one",
+   "problem": "The words 'they do not come as one' are Rashi's explanation of 'necessary'; the Gemara says only that they are necessary and gives the reasons.",
+   "fix": "Rashi explains: they do not come as one, since if one had been written, the other would not be learned from it.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "כלומר לאו באין כאחד"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P8",
+   "quote": "Rabbi Eliezer",
+   "problem": "The first teaching is said by Rav Yehuda in the name of Rav, not by Rabbi Eliezer.",
+   "fix": "Rav Yehuda, in the name of Rav.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "אמר רב יהודה אמר רב"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P8",
+   "quote": "school of Rav Yehuda",
+   "problem": "The teaching from 'that you shall set before them' is from the school of Rabbi Eliezer, not of Rav Yehuda.",
+   "fix": "The school of Rabbi Eliezer.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "דבי רבי אליעזר תנא"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "and assembly for what is time-bound, and not from Torah study",
+   "problem": "This English belongs to Rashi line 27; this line speaks of procreation being written about women and how other mitzvot are learned.",
+   "fix": "of procreation is written about women. How then does he still learn the other positive mitzvot that are not time-bound",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "בפריה ורביה כתיב בנשים"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "of procreation is written about women.",
+   "problem": "This English belongs to Rashi line 3; this line says 'and assembly for time-bound, and not from Torah study'.",
+   "fix": "and assembly for what is time-bound, and not from Torah study",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "והקהל לזמן גרמא ולא מתלמוד תורה"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "from where would an exemption come",
+   "problem": "This English belongs to Rashi line 48; this line says 'at first by a general derivation, and he learned from appearing'.",
+   "fix": "at the start by a general derivation, and he learned from appearing [at the Temple], which is",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "ברישא מבנין אב וגמר מראיה"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "at the start by a general derivation, and he learned from appearing",
+   "problem": "This English belongs to Rashi line 40; this line says 'not time-bound. What is there to say: from where would an exemption come'.",
+   "fix": "time-bound. \"What is there to say\" - from where would an exemption come",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48
+    ],
+    "quote": "מא\"ל מהיכא תיתי פטורא"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "\"Should not be exempt at all\"",
+   "problem": "The Hebrew says she should not be obligated at all, the opposite of 'not be exempt'.",
+   "fix": "\"Should not be obligated at all\" - even an unmarried woman:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "לא תתחייב כלל"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-035a-l34].en"
+   ],
+   "severity": "S3",
+   "rule": "gloss against Rashi",
+   "quote": "as a woman is also required to bring an offering for atonement",
+   "problem": "The added gloss explains 'punishments' as an offering, while Rashi says the punishments for prohibitions are lashes, as our own step on this topic also says.",
+   "fix": "Drop the gloss or speak of the punishments for prohibitions (lashes).",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-035a-l34",
+    "quote": "לְכׇל עוֹנָשִׁים"
+   },
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 64,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Printed Hebrew letters against a Vilna scan",
+  "Rashi citations to other tractates (Bava Batra 16a, Shabbat 61a, Eruvin 95b, 96b, Sanhedrin 67b)"
+ ]
+}

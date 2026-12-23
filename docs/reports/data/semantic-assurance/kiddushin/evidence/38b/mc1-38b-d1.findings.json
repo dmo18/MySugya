@@ -1,0 +1,367 @@
+{
+ "reviewId": "mc1-38b-d1",
+ "daf": "38b",
+ "pageReading": "Lines 1-6: the statement of Rabbi Elazar son of Rabbi Shimon, begun at the foot of 38a: commanded before entry, applies everywhere; commanded after entry, only in the Land, except release of debts and freeing of slaves, which apply everywhere. Lines 6-7: the Gemara objects that release of debts is an obligation of the body (Rashi: so it was commanded earlier, why 'except'). Lines 7-13: needed for the baraita of Rabbi: the verse speaks of two releases, land and debts, tied by time. Lines 13-16: perhaps tied by place? 'Ki kara shemitah' teaches in any case. Lines 17-19: freeing of slaves is also an obligation of the body; one might have limited it by 'in the land', so 'it is a Jubilee' teaches in any case. Lines 20-22: 'in the land' teaches that freedom outside depends on freedom in the Land. Lines 23-27: Mishnah: chadash forbidden by Torah law everywhere, orlah halakha, kilayim from the Sages. Rav Yehuda in the name of Shmuel: law of the country. Ulla in the name of Rabbi Yochanan: law to Moses at Sinai. Lines 27-35: Ulla to Rav Yehuda: my view explains why uncertain orlah is stricter than uncertain kilayim, with the Mishnah rules for the Land, Syria and outside. Line 35: 'But according to you' and the sentence is cut off; line 36 is the catchword. Left open at the end: the meaning of halakha.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].argumentFlow[5].label",
+    "sugyot[0].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "בשתי שמיטות הכתוב מדבר אחת שמיטת קרקע ואחת שמיטת כספים"
+   },
+   "problem": "The baraita says the verse speaks of two releases, land and debts, not three. The memory anchor on the same screen says two.",
+   "fix": "two releases (and 'two different things' in learningBlocker)"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three exceptions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "חוץ מן השמטת כספים ושילוח עבדים"
+   },
+   "problem": "The statement names two exceptions, release of debts and freeing of slaves, and the correction itself lists only two.",
+   "fix": "The statement itself names two exceptions"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P15",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     6
+    ],
+    "quote": "חוץ מן השמטת כספים ושילוח עבדים"
+   },
+   "problem": "The exceptions are part of the same continued statement of Rabbi Elazar son of Rabbi Shimon (lines 1 to 6). The Gemara begins to speak only at the objection on line 6.",
+   "fix": "Rabbi Elazar son of Rabbi Shimon (continued from 38a)"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states the objection: if so, they were commanded about this too before they entered, so why is it an exception?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "פריך הא נמי נצטוו עליה קודם לכן"
+   },
+   "problem": "The Gemara on lines 6 and 7 says only that it is an obligation of the body. The reasoning that they were already commanded earlier, so why 'except', is Rashi's explanation.",
+   "fix": "Rashi explains the objection: if so, they were commanded about this too before they entered, so why is it an exception?"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 two parts of the screen contradict, P10",
+   "quote": "another verse",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-038b-l13",
+    "quote": "כִּי קָרָא שְׁמִטָּה לַה׳"
+   },
+   "problem": "The words 'ki kara shemitah' are the end of the same verse Rabbi expounds (Deuteronomy 15:2), not another verse. The English shown beside both segments cites Deuteronomy 15:2 for each.",
+   "fix": "and then uses the end of the same verse to reject tying them together by place"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.hint"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "why does the Mishnah say \"in the land\"?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     20
+    ],
+    "quote": "וכתיב וקראתם דרור בארץ"
+   },
+   "problem": "'In the land' is a phrase of the verse (Leviticus 25:10), introduced by 'it is written'. No Mishnah is quoted in this topic.",
+   "fix": "why does the verse say \"in the land\"?"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     22
+    ],
+    "quote": "אם כן מה תלמוד לומר בארץ בזמן שהדרור נוהג בארץ נוהג בחוצה לארץ"
+   },
+   "problem": "The page derives a rule from verses and never says that the halacha follows it. This is an analytical derivation with a ruling statement added by the write-up.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "is permitted by Torah law everywhere",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "החדש אסור מן התורה בכל מקום"
+   },
+   "problem": "The Mishnah says chadash is forbidden by Torah law everywhere.",
+   "fix": "is forbidden by Torah law everywhere"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     27
+    ],
+    "quote": "הלכתא מדינה עולא אמר רבי יוחנן הלכה למשה מסיני"
+   },
+   "problem": "Nothing on the page speaks of later practice. The two readings of 'halakha' remain open here.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "that has orlah trees and other trees in it,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "שגלו: ואימא במקום כו'. ולמעוטי"
+   },
+   "problem": "This is the English of Rashi line 14. Line 6 says something else entirely.",
+   "fix": "they were exiled. \"And say: in a place\" etc. - and to exclude"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "they were exiled. \"And say: in a place\" etc. - and to exclude",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "שיש בו נטיעות ערלה ושאר נטיעות"
+   },
+   "problem": "This is the English of Rashi line 6. Line 14 describes the orchard.",
+   "fix": "that has orlah trees and other trees in it,"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "actual kilayim and sells to a chaver [a Jew careful in halakha]. \"And as long",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "ובחוצה לארץ. דרחיק טפי ולא"
+   },
+   "problem": "This is the English of Rashi line 38. Line 24 explains why outside the Land is treated differently.",
+   "fix": "\"And outside the Land\" - which is farther away and is not"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "\"And outside the Land\" - which is farther away and is not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "הכלאים ממש ומוכר לחבר: ובלבד"
+   },
+   "problem": "This is the English of Rashi line 24. Line 38 speaks of the gentile picking actual kilayim and selling to a chaver.",
+   "fix": "actual kilayim and sells to a chaver [a Jew careful in halakha]. \"And as long"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "\"in Syria it is forbidden\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "לעיל בסוריא מותר כשנלקט כבר"
+   },
+   "problem": "The Hebrew says permitted. The English reverses it.",
+   "fix": "above, \"in Syria it is permitted\", is when it was already picked,"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 wording",
+   "quote": "Go down for yourself",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "אינו אומר לו לך רד"
+   },
+   "problem": "The words are two imperatives, 'go, go down' (lekh red), not 'for yourself'. The sense of the comment is unchanged.",
+   "fix": "but from the outset he does not say to him: Go, go down"
+  },
+  {
+   "id": "F16",
+   "layer": "rashiLink",
+   "paths": [
+    "rashi[11].links"
+   ],
+   "severity": "S3",
+   "rule": "S3, extra link",
+   "quote": "the Land. \"This is why we distinguish\" - uncertain orlah is stricter",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "היינו דשני לן. חמור ספק"
+   },
+   "problem": "Line 11 ends the comment on 'the law of the country' (l23) and opens the one on 'this is why we distinguish' (l27). It has no word of the Mishnah in l30, under which it is also shown. The l30 comment opens only on line 12.",
+   "fix": "Remove kiddushin-038b-l30 from the links of Rashi 11.",
+   "doubt": true
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "glossary[4].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 secondary detail left out",
+   "quote": "Rashi explains the uncertain case as doubt whether three years have passed.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "אי נמי פרדס שיש בו נטיעות ערלה ושאר נטיעות"
+   },
+   "problem": "Rashi gives two cases. The second, fruit picked from an orchard with orlah and other trees, is left out though the sentence reads as his whole explanation.",
+   "fix": "Rashi gives as cases a doubt whether three years have passed, or fruit from an orchard that has both orlah and other trees."
+  },
+  {
+   "id": "F18",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-038b-l30].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 loose gloss",
+   "quote": "fruit that is <i>orla</i> from the gentile",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-038b-l30",
+    "quote": "יוֹרֵד וְלוֹקֵחַ"
+   },
+   "problem": "The added gloss says he buys fruit that is orla. The case is uncertain orla, and Rashi 25 to 30 has him buy from a gentile picking in an orchard of young and old trees, without seeing him pick from the orla.",
+   "fix": "purchase fruit that may be orla from the gentile",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 425,
+  "rashiLinesChecked": 43,
+  "segmentsChecked": 13
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page: not possible from the packet."
+ ]
+}

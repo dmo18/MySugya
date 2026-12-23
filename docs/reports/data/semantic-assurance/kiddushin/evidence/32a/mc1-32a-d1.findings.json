@@ -1,0 +1,311 @@
+{
+ "reviewId": "mc1-32a-d1",
+ "daf": "32a",
+ "pageReading": "Lines 1-4: From whose property is a father honored? Rav Yehuda: the son's. Rav Natan bar Oshaya: the father's. The Sages ruled for Rav Yirmeya, or his son, like the one who says the father's. Lines 4-8: objection from a baraita (honor God with your wealth, so a loss of money); answer: loss of work. Lines 8-12: a baraita on two brothers, two partners, father and son, rabbi and student, who redeem second tithe and feed poor man's tithe to each other, raised against the son's; answer: for an extra amount. Lines 12-15: Rabbi Yehuda's curse; answer: it is degrading. Lines 16-19: Rabbi Eliezer's purse thrown into the sea, raised against the father's; answer: a son fit to inherit. Lines 19-26: Rav Huna tears silk before Rabbah; stumbling block (he gave up his honor), do not destroy (at the seam), perhaps that is why he was not angry (done at a time of anger). Lines 26-37: Rav Yechezkel teaches Rami that the burned among the stoned are judged with stoning per Rabbi Shimon; Rav Yehuda reverses the case because of the majority; his father objects from the Sages' clause; Rav Yehuda answers that they reply to Rabbi Shimon's words. Lines 37-43: Shmuel rebukes Rav Yehuda, with a baraita on how to tell a father who transgresses; final wording: Father, a verse is written in the Torah like this. Lines 43-49: Elazar ben Matya does the mitzvah first; Isi ben Yehuda lets others do it if possible; Rav Mattana rules like Isi. Lines 49-54: Rav Chisda (through Rav Mattana and Rav Yitzchak bar Sheila): a father can forgo his honor, a rabbi cannot; Rav Yosef: even a rabbi, from the verse of God going before them; Rava rejects the comparison, since the world and the Torah are His; cut off at the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line (P7)",
+   "quote": "burning being more severe? Derive it from the fact that it is not possible",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "לזה מעשר עני. אם יש לבן מעשר"
+   },
+   "problem": "The English belongs to entry 39 (burning more severe). This line is about feeding each other the poor man's tithe.",
+   "fix": "each other the poor man's tithe\" - if the son has poor man's"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line (P7)",
+   "quote": "each other the poor man's tithe\" - if the son has poor man's",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39
+    ],
+    "quote": "דשריפה חמורה תיפוק לי דליכא"
+   },
+   "problem": "The English belongs to entry 7 (poor man's tithe). This line is about burning being more severe.",
+   "fix": "burning being more severe? Derive it from the fact that it is not possible"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (P7)",
+   "quote": "all those exempt to the death penalties",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "כל חייבי מיתות שבתורה"
+   },
+   "problem": "חייבי means liable, not exempt.",
+   "fix": "all those liable to the death penalties of the Torah who were mixed together"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (P7)",
+   "quote": "to be stringent with them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48
+    ],
+    "quote": "בסקילה להקל עליהם"
+   },
+   "problem": "להקל means to be lenient. Rabbi Shimon means to be lenient, and the Sages reply that he is in fact stringent.",
+   "fix": "with stoning, to be lenient with them, you are not being lenient"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name (P8)",
+   "quote": "The Sages ruled for Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "אורו ליה רבנן לרב ירמיה"
+   },
+   "problem": "The Sages gave the ruling to Rav Yirmeya, or to his son, not to Rabbi Yehuda. The step's own source note also says Rav Yirmeya.",
+   "fix": "The Sages ruled for Rav Yirmeya, and some say for the son of Rav Yirmeya"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[8].speaker",
+    "sugyot[0].argumentFlow[8].text",
+    "sugyot[0].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Yirmeya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "אמר רבי יהודה תבא מאירה למי"
+   },
+   "problem": "The curse on one who feeds his father the poor man's tithe is said by Rabbi Yehuda, not Rav Yirmeya.",
+   "fix": "Rabbi Yehuda (speaker: Gemara, citing Rabbi Yehuda)"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three brothers, three partners",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "ב' אחים שני שותפין"
+   },
+   "problem": "The baraita speaks of two brothers and two partners.",
+   "fix": "two brothers, two partners"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     26
+    ],
+    "quote": "דעבד ליה בפומבייני ודילמא משום הכי לא רתח דעבד ליה בשעת ריתחיה"
+   },
+   "problem": "Nothing in these lines, or in Rashi on them, states or derives a rule that doubts are treated stringently. The unit ends with the answer about the time of anger.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "S2, P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "דמחיל ליה ליקריה והא קעבר משום בל תשחית"
+   },
+   "problem": "The lines state no halacha. The topic is a story with explanatory answers, so the bottom line must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that he causes his son to sin.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "שגורם לבנו לחטוא"
+   },
+   "problem": "The words that he causes his son to sin are Rashi's explanation. The Gemara only says that he transgresses the verse.",
+   "fix": "Rashi explains that he causes his son to sin."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "Rava accepts the comparison",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     52,
+     53
+    ],
+    "quote": "אמר רבא הכי השתא התם הקדוש ב\"ה"
+   },
+   "problem": "הכי השתא rejects the comparison: there the world and the Torah are His. The topic's own Rava step is an objection, \"How can you compare?\".",
+   "fix": "Rava objects to the comparison"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yosef",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50,
+     51
+    ],
+    "quote": "אמר רב חסדא האב שמחל על כבודו כבודו מחול הרב שמחל על כבודו אין כבודו מחול"
+   },
+   "problem": "That a rabbi's honor is not forgone is the second half of Rav Chisda's statement. Rav Yosef holds the opposite.",
+   "fix": "Rav Yitzchak bar Sheila, in the name of Rav Mattana, in the name of Rav Chisda"
+  },
+  {
+   "id": "F13",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[2].argumentFlow[0].sourceRefs[1].lineId"
+   ],
+   "severity": "S3",
+   "rule": "P2 source link on a shared line",
+   "quote": "kiddushin-032a-l28",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "אומר ידונו בסקילה שהשריפה חמורה"
+   },
+   "problem": "Rabbi Shimon's ruling is in segment l26. The link names l28, which begins later on the same Vilna line.",
+   "fix": "kiddushin-032a-l26"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-032a-l28].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "I will teach it this",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-032a-l28",
+    "quote": "אֶלָּא הָכִי אַיתְנְיֵיהּ"
+   },
+   "problem": "Rav Yehuda tells his father to teach it this way (an imperative, matching \"do not teach it this way\"). The English makes it Rav Yehuda's own teaching.",
+   "fix": "Rather, teach it this way",
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-032a-l04].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 verse number",
+   "quote": "(Exodus 20:11)",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-032a-l04",
+    "quote": "כַּבֵּד אֶת\nאָבִיךָ וְאֶת אִמֶּךָ"
+   },
+   "problem": "In the common numbering \"Honor your father and your mother\" is Exodus 20:12. Numbering of the Ten Commandments varies between editions.",
+   "fix": "(Exodus 20:12)",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 686,
+  "rashiLinesChecked": 59,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "Rashi's Sanhedrin references, against Sanhedrin itself",
+  "Which verse numbering the shown English follows for Exodus 20"
+ ]
+}

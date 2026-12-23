@@ -1,0 +1,239 @@
+{
+ "reviewId": "mc1-39b-d1",
+ "daf": "39b",
+ "pageReading": "Lines 1-3: the end of Abaye's reply from 39a. Four kinds on the sides and one in the middle would be a good proof, but here it was for beauty or to spare the attendant. Lines 3-7: Mishnah, whoever does one mitzvah has good done to him, long days and inherits the land; whoever does not, does not. Lines 7-12: contradiction from the list of mitzvot whose fruits are eaten in this world. Lines 12-14: Rav Yehuda, one mitzvah beyond his merits. Lines 14-15: is even one of the listed ones enough? Lines 15-16: Rav Shemaya, it tips an even balance. Lines 16-23: contradiction from the teaching that harm is done to one with more merits and good to one with more sins. Lines 23-24: Abaye, a good day and a bad day. Lines 24-25: Rava, that teaching is Rabbi Yaakov, no reward for a mitzvah in this world. Lines 26-36: Rabbi Yaakov's baraita, two verses, the son who fell on his return, and the world that is entirely good and long. Lines 37-43: the Gemara tests the case: he saw it; a bad thought is not joined to a deed; idol worship thoughts, but the mitzvot should have protected him. Lines 43-47: Rabbi Elazar on those sent to do a mitzvah, going, then also returning; rickety ladder, with the verse about Shmuel as proof. Lines 47-50: Rav Yosef on Acher and Rabbi Yaakov his daughter's son; two reports of what Acher saw. Lines 50-53: Rav Tuvi bar Rav Kisna asks Rava about one who sat and did not sin; Rava, a sin came to his hand and he was saved. Lines 53-56: Rabbi Chanina bar Pappi and the noblewoman; his answer is cut off after \"two\"; line 56 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added claim about later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "משום נוי ואי נמי"
+   },
+   "problem": "Nothing on the page says that this became accepted practice later. The lines only give two explanations of how the garden was planted.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3: bottom line filled in where the lines state no ruling",
+   "quote": "The halacha follows this conclusion: The way this garden was planted",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "אלא הכא משום נוי ואי נמי"
+   },
+   "problem": "The topic is purely analytical: it gives alternative explanations for a planting. No line states a ruling or that the halacha follows this.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 reversed term",
+   "quote": "it is permitted to sow kilayim outside the Land",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "שאסור לזרוע כלאים"
+   },
+   "problem": "Rashi says it is forbidden to sow kilayim outside the Land. The English says permitted, the opposite.",
+   "fix": "we would learn from it that it is forbidden to sow kilayim outside the Land. But now that he sowed each"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en",
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1: English of two Rashi lines exchanged",
+   "quote": "of our Mishnah. And if he has none of these among them,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "ונוחל את הארץ: מכלל דהני אפילו"
+   },
+   "problem": "The English of Rashi 14 belongs to line 22 (דמתני' וכי לית ליה בה חדא מהני), and the English of line 22 belongs to line 14. Each line shows a translation of other words.",
+   "fix": "rashi[14]: and he inherits the land\". \"Does it follow that with those, even; rashi[22]: of our Mishnah. And if he has none of these among them,"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en",
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1: English of two Rashi lines exchanged",
+   "quote": "of harm that is to be expected. \"If Acher had explained",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "דקתני מריעין לו רבי יעקב"
+   },
+   "problem": "The English of Rashi 38 belongs to line 53 (מהזיקא דקביעא: אלמלי דרשיה), and the English of line 53 belongs to line 38. Each line shows a translation of other words.",
+   "fix": "rashi[38]: teaching which says \"harm is done to him\" is Rabbi Yaakov's; rashi[53]: of harm that is to be expected. \"If Acher had explained"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The verses promise good and long days for three mitzvot",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     30
+    ],
+    "quote": "בשילוח הקן כתיב"
+   },
+   "problem": "The baraita cites verses for two mitzvot only, honoring parents and sending away the mother bird. The same sentence then says \"both of them\".",
+   "fix": "The verses promise good and long days for two mitzvot, and a person who had just done both of them fell and died."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer: Torah verses called Mishnahs",
+   "quote": "Rabbi Yaakov's reading of the Mishnahs",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "למען ייטב לך לעולם שכולו"
+   },
+   "problem": "Rabbi Yaakov interprets Torah verses (\"that it may be good for you\", \"that your days may be long\"), not Mishnahs.",
+   "fix": "Rabbi Yaakov's reading of the verses is that they speak of a world that is entirely good and entirely long."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[11].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yaakov, in a baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46
+    ],
+    "quote": "לא סמכינן אניסא דכתיב ויאמר שמואל"
+   },
+   "problem": "The verse about Shmuel is the Gemara's own proof for its answer about the rickety ladder. Rabbi Yaakov's baraita ended on line 36.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].speaker",
+    "sugyot[3].argumentFlow[0].text",
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.learnerQuestion",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].quizSeeds[0].question",
+    "sugyot[3].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker: two sages exchanged through the topic",
+   "quote": "Rabbi Yaakov",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "אמר רב יוסף אילמלי דרשיה אחר להאי קרא"
+   },
+   "problem": "Rav Yosef is the speaker, and Rabbi Yaakov is Acher's daughter's son who explained the verse and saw the case. The topic exchanges the two names throughout, against the Hebrew, the summary and the next-topic links.",
+   "fix": "Exchange the names: Rav Yosef says that if Acher had explained this verse as Rabbi Yaakov, his daughter's son, did, he would not have sinned; Rabbi Yaakov is the one who saw a case of this kind."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "Rashi explains: for permitted relations.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62
+    ],
+    "quote": "תבעתיה. לזנות"
+   },
+   "problem": "Rashi's word means illicit relations. The step says permitted, the opposite, and contradicts the Rashi English shown for the line.",
+   "fix": "Rashi explains: for forbidden relations."
+  },
+  {
+   "id": "F11",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-039b-l23].en"
+   ],
+   "severity": "S2",
+   "rule": "Added gloss that contradicts Rashi (brief, method 6); P10",
+   "quote": "occasionally he also has bad days which cleanse him of his sins",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-039b-l23",
+    "quote": "דְּעָבְדִין לֵיהּ"
+   },
+   "problem": "The gloss gives one man both good days and occasional bad days that cleanse him. Rashi 28 to 35 explains Abaye differently: the suffering that cleanses the man with more merits is itself the preparing of his good day in the World to Come, and the bad day is prepared for the man with more sins, who is paid for his mitzvot here. The write-up follows Rashi, so the two parts of the screen disagree.",
+   "fix": "Gloss as Rashi does: one with more merits is made to pay for his sins here, which prepares a good day for him in the World to Come; one with more sins is paid here, which prepares a bad day for him.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 684,
+  "rashiLinesChecked": 64,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page",
+  "The Pe'a 1:1 and Shabbat 84b references against their sources, which are not in the packet"
+ ]
+}

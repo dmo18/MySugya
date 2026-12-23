@@ -1,0 +1,308 @@
+{
+ "reviewId": "mc1-35a-d1",
+ "daf": "35a",
+ "pageReading": "Lines 1-5: for R. Yochanan ben Beroka (procreation said to both), why not learn from Torah study? Because Torah study and redemption of the son are two verses that come as one and do not teach. 5-7: then procreation and fear should also not teach. 7-14: both are necessary: fear alone would leave 'and conquer it' to exclude a woman; procreation alone would leave one to say she is not able to do it, so not obligated at all. 14-17: that suits the view that two do not teach; if two do teach? Rava: the people of Pafunya know. 17-24: Rav Acha bar Yaakov: the whole Torah is compared to tefillin, so women are exempt from time-bound positive mitzvot and by inference obligated in the others. 24-30: if tefillin are not time-bound? That is R. Meir, who holds two do not teach. 30-34: for R. Yehuda, matzah, rejoicing and assembly are three, and three do not teach. 34-39: source for prohibitions: Rav Yehuda in the name of Rav, and the school of R. Yishmael: equal for all punishments. 39-41: school of R. Eliezer: all judgments. 41-43: school of Chizkiyah: all deaths. 43-48: the Gemara: all are necessary; first alone, pity for atonement; judgments alone, her very life; but ransom, say: cut off at the catchword 'a man'.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "the school of Rabbi Eliezer taught the same",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "וכן תנא דבי ר' ישמעאל"
+   },
+   "problem": "The teaching that matches Rav (equal for all punishments) is from the school of Rabbi Yishmael, not Rabbi Eliezer.",
+   "fix": "the school of Rabbi Yishmael taught the same"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "The school of Rabbi Yishmael brings \"that you shall set before them\" for all judgments",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "דבי רבי אליעזר תנא אמר קרא אשר תשים לפניהם"
+   },
+   "problem": "The verse for judgments is brought by the school of Rabbi Eliezer.",
+   "fix": "The school of Rabbi Eliezer brings \"that you shall set before them\" for all judgments"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "the school of Rabbi Eliezer",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "וכן תנא דבי ר' ישמעאל"
+   },
+   "problem": "The Hebrew names the school of Rabbi Yishmael beside Rav; the step's own source note says so too.",
+   "fix": "Rav Yehuda, in the name of Rav; the school of Rabbi Yishmael"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "The school of Rabbi Yishmael",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "דבי רבי אליעזר תנא"
+   },
+   "problem": "The teaching about judgments is from the school of Rabbi Eliezer.",
+   "fix": "The school of Rabbi Eliezer"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rashi says that the teaching of the school of Rabbi Yishmael is brought along with the one about punishments",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53,
+     54
+    ],
+    "quote": "דבי ר' אליעזר תנא כו' לאו לפרושי מתני' מייתי לה"
+   },
+   "problem": "Rashi's comment is on the teaching of the school of Rabbi Eliezer. The school of Rabbi Yishmael gives the source for the Mishnah itself.",
+   "fix": "Rashi says that the teaching of the school of Rabbi Eliezer is brought along with the one about punishments"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yehuda, in the name of Rav; the school of Rabbi Yishmael",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "וצריכא דאי אשמעינן הך קמייתא"
+   },
+   "problem": "The statement that all are necessary is the Gemara's own, covering all three teachings. It is not said by Rav or the school of Rabbi Yishmael.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that this is about monetary laws.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56
+    ],
+    "quote": "מהיכא איתרבו לדיני ממון"
+   },
+   "problem": "The Gemara says only 'all judgments in the Torah'. That these are monetary laws is Rashi's explanation.",
+   "fix": "Rashi explains that this is about monetary laws."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].visualizableElements[1].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 added detail beyond the page",
+   "quote": "a business dealing between three people",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "איש דבר משא ומתן"
+   },
+   "problem": "Nothing on the page gives a number of people in the dealing; the Hebrew speaks only of a man who does business.",
+   "fix": "An offering brought for atonement, beside a business dealing",
+   "doubt": true
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "לא תתחייב כלל צריכא"
+   },
+   "problem": "The page says nothing about later practice. The unit ends with 'it is necessary'.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     26
+    ],
+    "quote": "הניחא למ\"ד תפילין מ\"ע שהזמן גרמא אלא למ\"ד תפילין מ\"ע שלא הזמן גרמא מאי איכא למימר"
+   },
+   "problem": "No line says the halacha follows this derivation. The Gemara goes on to question it for those who hold tefillin are not time-bound. A ruling is added.",
+   "fix": "Leave finalRuling empty, or give only what Rav Acha bar Yaakov learns, without a statement of halacha."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "and redemption of the son for what is not time-bound",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "פרו ורבו סיפק בידו לעשות לכבד"
+   },
+   "problem": "The English belongs to another line (28). This line ends the comment on procreation and opens 'is able to do it'.",
+   "fix": "\"be fruitful and multiply\": \"Is able to do it\" - to honor"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "\"be fruitful and multiply\": \"Is able to do it\" - to honor",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "ופדיון הבן לשלא הזמן גרמא"
+   },
+   "problem": "The English belongs to line 11. This line speaks of redemption of the son as a source for what is not time-bound.",
+   "fix": "and redemption of the son for what is not time-bound:"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed",
+   "quote": "to liable them from what is time-bound",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "למיפטרינהו מזמן גרמא"
+   },
+   "problem": "The Hebrew says to exempt them; the English says the opposite.",
+   "fix": "to exempt them from what is time-bound, it follows that in the other"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed",
+   "quote": "that the one who kills is exempt to death for them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "שיתחייב ההורגן עליהם מיתה"
+   },
+   "problem": "The Hebrew says that the killer is liable to death; the English says exempt.",
+   "fix": "that the one who kills is liable to death for them, and likewise"
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-035a-l46].en"
+   ],
+   "severity": "S3",
+   "rule": "added gloss that fits Rashi loosely",
+   "quote": "there are circumstances where engaging in business",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-035a-l46",
+    "quote": "משום דחיותה היא"
+   },
+   "problem": "The gloss rests 'her life' on occasional business. Rashi (61, 62) explains that without the protection of judgments she could not live, since everyone would rob her and keep away from her.",
+   "fix": "because it is her very life, as without the laws of judgments she could not live",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 64,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "Rashi's cross references to other tractates (Bava Batra 16a, Shabbat 61a, Eruvin 95b and 96b, Sanhedrin 67b), which are not in the packet",
+  "writeupFieldsChecked is an approximate count; every field was read"
+ ]
+}

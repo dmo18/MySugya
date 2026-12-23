@@ -1,0 +1,261 @@
+{
+ "reviewId": "mc1-34b-d1",
+ "daf": "34b",
+ "pageReading": "Lines 1-3: end of an answer begun on 34a (Rava): the verse was needed, since \"fifteenth\" \"fifteenth\" from the festival of matzot would obligate women. 3-7: Gemara objects from appearing, where only \"your males\" excludes women; answer: needed, since \"appearing\" \"appearing\" from hakhel would obligate. 7-10: why learn exemption from tefillin and not obligation from rejoicing? Abaye (8): her husband makes her rejoice. Gemara (9-10): widow? The one she is staying with. 10-12: derive obligation from hakhel? Matzah and hakhel are two verses that come as one and do not teach. 12-18: tefillin and appearing also two? Both needed (hakhel link; mezuzah comparison). 18-24: matzah and hakhel also needed? Matzah would need its verse if only hakhel were written (Sukkot link), but hakhel would not if matzah were written (children, so all the more women), so they are two verses as one. 24-26: fine for the view that they do not teach; for the view that they do, left open. 26-29: women's obligation in positive mitzvot not time-bound is derived from fear. 29-32: derive exemption from Torah study? It and procreation are two verses as one. 33: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "If women are liable from time-bound positive mitzvot",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "מתפילין לפטור את הנשים"
+   },
+   "problem": "The premise is reversed. The rule under discussion is that women are exempt from time-bound positive mitzvot; if they were liable, a verse exempting them would be no puzzle.",
+   "fix": "If women are exempt from time-bound positive mitzvot, why would the Torah need a separate verse to exempt them from one of these?"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "Rashi cites the Mishnah: \"all your males shall appear\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "מצות עשה היא יראה כל זכורך"
+   },
+   "problem": "The words Rashi cites are a Torah verse, not a Mishnah. The Gemara itself says the Torah wrote \"your males\".",
+   "fix": "Rashi cites the verse: \"all your males shall appear\"."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: A verse exempting women from sukkah or from appearing was needed",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "איצטריך סד\"א נילף ראיה ראיה"
+   },
+   "problem": "The lines only explain why a verse was needed. No halachic ruling is stated, and none is said to be followed; the topic is purely analytical.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "אלמנה מאי איכא למימר בשרויה אצלו"
+   },
+   "problem": "Abaye says only \"a woman, her husband makes her rejoice\". The widow question and its answer are the unnamed Gemara, as the summary, whats and quiz of this page also say.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title",
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].argumentFlow[5].text",
+    "sugyot[2].argumentFlow[8].text",
+    "sugyot[2].argumentFlow[9].label",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].misconceptions[1].misconception",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three verses that come as one",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "משום דהוה מצה והקהל שני כתובים הבאים כאחד"
+   },
+   "problem": "The Hebrew says two verses (shnei ketuvim) throughout. \"Three\" is wrong in every field of this topic and contradicts the glossary, the summary, topic 4 and the source notes.",
+   "fix": "two verses that come as one (and \"two\" for \"three\" everywhere in this topic, including \"three such verses\", \"any three verses\" and the label \"What if three verses do teach?\")"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "The Gemara disagrees that a verse for matzah would be needed even if hakhel were written",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "בשלמא אי כתב רחמנא הקהל ולא כתב מצה"
+   },
+   "problem": "The Gemara grants exactly this: had only hakhel been written, matzah would still need its verse because of \"fifteenth\" \"fifteenth\" from Sukkot.",
+   "fix": "The Gemara agrees that a verse for matzah would be needed even if hakhel were written."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page, later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "דיליף ממורא מה מורא נשים חייבות"
+   },
+   "problem": "Nothing on the page speaks of later practice; the lines only give the derivation from fear.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "women. \"They are needed\" - to write the exemption",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "דמה מצינו בתפילין: נילף. בנין אב"
+   },
+   "problem": "This is the English of Rashi line 24, not of this line.",
+   "fix": "as we have found with tefillin. \"Let us derive\" - by a binyan av"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "as we have found with tefillin. \"Let us derive\" - by a binyan av",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "הנשים: צריכי. למיכתב פטורא"
+   },
+   "problem": "This is the English of Rashi line 8, not of this line.",
+   "fix": "women. \"They are needed\" - to write the exemption"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "that is time-bound, and women are exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "שהזמן גרמא ונשים חייבות"
+   },
+   "problem": "Rashi says women are obligated in rejoicing; that is why it is suggested as a source to obligate.",
+   "fix": "that is time-bound, and women are obligated. \"Her husband"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "and drink and linen garments. \"If so, tefillin",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "משמחה. אין חובת השמחה תלויה"
+   },
+   "problem": "This is the English of Rashi line 19, not of this line.",
+   "fix": "makes her rejoice\" - the duty of rejoicing does not depend"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "makes her rejoice\" - the duty of rejoicing does not depend",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "ומשתה וכלי פשתן: אי הכי תפילין"
+   },
+   "problem": "This is the English of Rashi line 11, not of this line.",
+   "fix": "and drink and linen garments. \"If so, tefillin"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 482,
+  "rashiLinesChecked": 47,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Printed line breaks against a scan of the page, which is not in the packet",
+  "Verse references were checked from general knowledge of the verses, not a printed Tanakh"
+ ]
+}

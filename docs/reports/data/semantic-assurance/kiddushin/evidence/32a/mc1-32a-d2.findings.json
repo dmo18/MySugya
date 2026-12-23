@@ -1,0 +1,274 @@
+{
+ "reviewId": "mc1-32a-d2",
+ "daf": "32a",
+ "pageReading": "Lines 1-4: whose funds pay for honoring a father: Rav Yehuda the son's, Rav Natan bar Oshaya the father's; the Sages ruled for Rav Yirmeya (or his son) like the father's. 4-8: objection from the verbal analogy with 'your wealth'; answer: loss of work. 8-15: baraita on tithes, objection to 'son's' (pays duty from the poor's), answer: extra amount; Rabbi Yehuda's curse; answer: it is degrading. 16-19: Rabbi Eliezer's purse, objection to 'father's'; answer: son fit to inherit. 19-26: Rav Huna tears silk before Rabbah; before the blind (he forgave his honor), do not destroy (at the seam), perhaps that is why no anger (did it when angry). 26-37: Rav Yechezkel teaches Rami the burned among stoned mixture; Rav Yehuda reverses it; father objects from the Sages' clause; son answers that the Sages reply to Rabbi Shimon. 37-43: Shmuel tells Rav Yehuda not to speak so; baraita; Gemara: say 'a verse is written in the Torah like this'. 43-49: Elazar ben Matya and Isi ben Yehuda; Rav Mattana rules like Isi. 49-54: Rav Chisda (father yes, rabbi no), Rav Yosef (even rabbi), Rava's rejoinder cut off; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "בראוי ליורשו"
+   },
+   "problem": "Nothing on these lines states or sources any rule about treating a doubt stringently; the answer is only about a son who is fit to inherit.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "four",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     26
+    ],
+    "quote": "ודלמא רתח וקעבר"
+   },
+   "problem": "The Gemara raises three difficulties (before the blind, do not destroy, perhaps that is why he was not angry), not four. The quoted word stands in 'four times' and 'four questions'.",
+   "fix": "three times / the three questions"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "when people exempt to different deaths are mixed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "כל חייבי מיתות שבתורה שנתערבו"
+   },
+   "problem": "Rashi speaks of people liable to death penalties, not exempt from them.",
+   "fix": "when people liable to different deaths are mixed"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[8].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "אלא אומר לו אבא"
+   },
+   "problem": "The closing wording answers the Gemara's difficulty 'he causes him pain'; it is the Gemara's conclusion about the baraita, not a statement of Shmuel.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "he cites the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     52,
+     52
+    ],
+    "quote": "שנאמר ויי' הולך לפניהם"
+   },
+   "problem": "Rav Yosef cites a verse (Exodus 13:21), not a Mishnah.",
+   "fix": "he cites the verse"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line on an undecided dispute",
+   "quote": "The halacha follows this conclusion: May a rabbi forgo his honor?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50,
+     53
+    ],
+    "quote": "ורב יוסף אמר אפי' הרב"
+   },
+   "problem": "The amud states no ruling on a rabbi's honor; the dispute is cut off in Rava's reply, and the field even calls a question a conclusion.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "and he himself will understand that he was mistaken",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15,
+     15
+    ],
+    "quote": "ואי אמרת כבוד האב"
+   },
+   "problem": "The line is about the purse and 'if you say the honor of the father'; the English belongs to Rashi line 56.",
+   "fix": "a purse, etc.\" - and if you say that the honor of the father"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "a purse, etc.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56,
+     56
+    ],
+    "quote": "והוא עצמו יבין שטעה"
+   },
+   "problem": "The line says he himself will understand that he erred, then opens 'Father says'; the English belongs to Rashi line 15.",
+   "fix": "and he himself will understand that he was mistaken: \"Father says:"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "forbidden to draw the one with the lighter penalty",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29,
+     31
+    ],
+    "quote": "רשאי למשוך את הקל לעונש חמור"
+   },
+   "problem": "רשאי means permitted; with line 29 ('you are not') the English now says one is not forbidden, the opposite of Rashi.",
+   "fix": "permitted to draw the one with the lighter penalty to a severe punishment"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "to do, such as burying the dead, or escorting",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37,
+     37
+    ],
+    "quote": "הנשרפין בנסקלין והוו נסקלין"
+   },
+   "problem": "The line is about those to be burned among those to be stoned; the English belongs to Rashi line 58.",
+   "fix": "this way\", those to be burned among those to be stoned, so that those to be stoned are"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "those to be burned among those to be stoned, so that those to be stoned are",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58,
+     58
+    ],
+    "quote": "כגון לקבור את המת או לויה"
+   },
+   "problem": "The line gives examples of the other mitzvah; the English belongs to Rashi line 37.",
+   "fix": "to do, such as burying the dead, or escorting:"
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-032a-l04].en"
+   ],
+   "severity": "S3",
+   "rule": "wrong verse number in shown English",
+   "quote": "(Exodus 20:11)",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-032a-l04",
+    "quote": "כַּבֵּד אֶת\nאָבִיךָ"
+   },
+   "problem": "In the common numbering 'Honor your father and your mother' is Exodus 20:12. Numbering conventions differ and I could not look it up.",
+   "fix": "(Exodus 20:12)",
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-032a-l28].en"
+   ],
+   "severity": "S3",
+   "rule": "added gloss inconsistent within the segment",
+   "quote": "The wording of the <i>baraita</i>, which states",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-032a-l28",
+    "quote": "לָא תַּיתְנְיֵיהּ הָכִי"
+   },
+   "problem": "The same segment calls the text being taught a mishna and then a baraita.",
+   "fix": "The wording of the mishna, which states",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 659,
+  "rashiLinesChecked": 59,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Verse numbering and verse wording could not be looked up outside the packet.",
+  "Vilna page layout and printed letters against a scan."
+ ]
+}

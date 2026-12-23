@@ -1,0 +1,212 @@
+{
+ "reviewId": "mc1-41b-d2",
+ "daf": "41b",
+ "pageReading": "Lines 1-6: end of the Mishnah on terumah by agent (lessened or added ten); source of agency for terumah: not from divorce (non-sacred), from 'you also'; could terumah teach the others: no, terumah can be done by thought. Lines 6-12: Mishnah of the lost korban pesach; source for offerings: not from the others (non-sacred relative to offerings). Lines 12-18: Rabbi Yehoshua ben Korcha from 'the whole assembly shall slaughter it'. Lines 18-26: offerings cannot teach the others (most acts by agent); one from two: not offerings, not divorce, but terumah indeed. Lines 26-29: then 'you also' is for Rabbi Yannai, agents must be members of the covenant. Lines 29-38: why a verse, given Rabbi Yochanan on the slave; needed because a gentile has a part in his own terumah. Lines 38-45: for Rabbi Shimon, needed so agents are not excluded like sharecroppers, partners, guardian, one separating what is not his. Lines 45-49: works for Rabbi Yehoshua ben Korcha; for Rabbi Yonatan what is the source; baraita begins and is cut off; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].authored.display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "reading of the Mishnah that the whole assembly slaughters it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "שנאמר ושחטו"
+   },
+   "problem": "Rabbi Yehoshua ben Korcha expounds a verse (Exodus 12:6, introduced by שנאמר), not a Mishnah.",
+   "fix": "reading of the verse that the whole assembly slaughters it"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].authored.learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "terumah is the one that could be learned from the other two, and the Gemara rejects this",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "ותיתי מהנך ה\"נ"
+   },
+   "problem": "The Gemara accepts this (הכי נמי, indeed so); it does not reject it.",
+   "fix": "terumah is the one that could be learned from the other two, and the Gemara accepts this"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].authored.display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 adds a claim beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38
+    ],
+    "quote": "שליח נמי עביד קמשמע לן"
+   },
+   "problem": "Nothing on the page says anything about practice in later generations.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].authored.argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Chiyya bar Abba, in the name of Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "אתם גם אתם למה לי"
+   },
+   "problem": "The question why \"you also\" is needed is the Gemara's own; Rabbi Chiyya bar Abba is cited only later, on lines 30-31.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].authored.argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yonatan, in a baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38
+    ],
+    "quote": "קמשמע לן ולר' שמעון"
+   },
+   "problem": "The question about Rabbi Shimon is asked by the Gemara; Rabbi Yonatan's baraita begins only on line 47.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].authored.display.whats",
+    "sugyot[3].authored.learning.ahaMoment",
+    "sugyot[3].authored.learning.learnerQuestion"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "הניחא לרבי יהושע בן קרחה"
+   },
+   "problem": "The topic tests two other opinions, Rabbi Shimon and Rabbi Yonatan (as its own title says), and discusses two verses (\"you also\" and \"they shall slaughter it\"), not three.",
+   "fix": "two other opinions; for the two opinions; the two verses"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].authored.finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "ולא שלוחכם נמי קמ\"ל"
+   },
+   "problem": "The page states no halachic decision here; this is an analytical answer for Rabbi Shimon's opinion, and the following question is left open.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en",
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate its line",
+   "quote": "agency for offerings from \"and they shall slaughter it\":",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "ונחשב: ואמרו לאחד"
+   },
+   "problem": "The English of Rashi 4 and Rashi 60 is exchanged: entry 4 is about \"and it shall be considered\", \"and they said to one\" and \"go and search\"; entry 60 is about the source of agency for offerings.",
+   "fix": "Swap the two English lines back."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en",
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate its line",
+   "quote": "This is what we read: \"But a gentile, since he is included",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "דמסברא אית לן למימר"
+   },
+   "problem": "The English of Rashi 30 and Rashi 35 is exchanged: entry 30 says a verse is not needed since reasoning suffices; entry 35 gives the reading \"but a gentile, since he is included\".",
+   "fix": "Swap the two English lines back."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "one is exempt to pay a fifth for it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "וחייבין עליה חומש"
+   },
+   "problem": "חייבין means one is liable, not exempt.",
+   "fix": "\"And one is liable to pay a fifth for it\""
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 583,
+  "rashiLinesChecked": 61,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Outside references cited by page (Pesachim 98b, Terumot 3:9, Shevuot 26b, Menachot 67a) were not checked against a source; only the page text is available.",
+  "Layout and printed line breaks were not compared with a scan."
+ ]
+}

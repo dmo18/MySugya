@@ -1,0 +1,289 @@
+{
+ "reviewId": "mc1-32b-c2",
+ "daf": "32b",
+ "pageReading": "L1-3: Rava (continued from 32a) asks whether the Torah is his, then says it is (Psalms 1:2). L3-8: challenge from Rava at his son's wedding: Rav Pappa and Rav Huna b. R. Yehoshua stood, Rav Mari and Rav Pinchas b. R. Chisda did not, he was angry. L8-11: Rav Pappa at Abba Mar's wedding, R. Yitzchak b. R. Yehuda did not stand; answer: even so some honor is needed. L11-14: Rav Ashi: a Nasi cannot forgo honor. L14-32: objection from Rabban Gamliel serving drinks: R. Eliezer, R. Yehoshua (Abraham), R. Tzadok (the Holy One). L32-36: restated: a king cannot forgo honor (Deut 17:15). L36-50: baraita on Lev 19:32: elder is a sage; R. Yosei HaGelili: acquired wisdom; not from afar, not with money, not in lavatory or bathhouse, not closing eyes; R. Shimon b. Elazar: elder should not trouble; Isi b. Yehuda: every hoary head. L50-55: Gemara: R. Yosei and first tanna differ on young and wise; R. Yosei's reason; first tanna's reply on juxtaposition; first tanna's reason cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name",
+   "quote": "Rav Pinchas son of Rav Yehoshua",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "ולרב הונא בריה דרב יהושע"
+   },
+   "problem": "The one who stood with Rav Pappa is Rav Huna son of Rav Yehoshua, not Rav Pinchas.",
+   "fix": "Rav Huna son of Rav Yehoshua"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name",
+   "quote": "Rav Huna son of Rav Chisda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "ולרב פנחס בריה דרב חסדא"
+   },
+   "problem": "The one who did not stand is Rav Pinchas son of Rav Chisda, not Rav Huna.",
+   "fix": "Rav Pinchas son of Rav Chisda"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "angry at three Sages who did not stand before him",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "לרב מרי ולרב פנחס בריה דרב חסדא"
+   },
+   "problem": "At Rava's son's wedding two Sages did not stand (Rav Mari and Rav Pinchas), and the Gemara tells of two weddings (Rava's and Rav Pappa's), not three. The same field also says 'three wedding celebrations'.",
+   "fix": "The Gemara asks from two wedding celebrations. ... was angry at two Sages who did not stand before him."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three Sages stand before him and three do not",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     6
+    ],
+    "quote": "ולרב הונא בריה דרב יהושע וקמו מקמיה לרב מרי ולרב פנחס"
+   },
+   "problem": "Two Sages stood (Rav Pappa, Rav Huna) and two did not (Rav Mari, Rav Pinchas).",
+   "fix": "two Sages stand before him and two do not"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page, later ruling added",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "אפ\"ה הידור מיעבד ליה בעו"
+   },
+   "problem": "Nothing on the page or in Rashi mentions the Rambam or a later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "אפ\"ה הידור מיעבד ליה בעו"
+   },
+   "problem": "The Gemara gives an answer to a challenge; the page does not say that the halacha follows it.",
+   "fix": "Even so, those who are served need to show him honor (the Gemara's answer)."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "from the Mishnah \"you shall set a king over you\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "שנאמר שום תשים עליך מלך"
+   },
+   "problem": "The words are a Torah verse (Deuteronomy 17:15), not a Mishnah.",
+   "fix": "from the verse \"you shall set a king over you\""
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Eliezer",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "אלא אי איתמר הכי איתמר אמר רב אשי"
+   },
+   "problem": "The restatement of Rav Ashi's words is made by the Gemara, not by Rabbi Eliezer.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction",
+   "quote": "The baraita accepts this",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "יכול יעצים עיניו כמי שלא ראהו"
+   },
+   "problem": "The baraita rejects the idea that he may close his eyes (ת\"ל), it does not accept it.",
+   "fix": "The baraita rejects this from the words \"and you shall fear your God\""
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "who stood before me, not Sages? And in an expression",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "ה' חפצו ובתורתו יהגה"
+   },
+   "problem": "This English belongs to another line (entry 6); the line says the Torah of Hashem is his delight and is first called Hashem's Torah.",
+   "fix": "of Hashem is his delight, and in his Torah he meditates\": at first it is called the Torah of Hashem, and once he has learned it"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "of Hashem is his delight",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "דקמו מפני לאו רבנן נינהו"
+   },
+   "problem": "This English belongs to entry 3; the line says those who stood before me, are they not Sages, and in an expression.",
+   "fix": "who stood before me, not Sages? And in an expression"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "is included\" - and even an ashmai elder. \"The first tanna",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "ללבו של עושה הדבר"
+   },
+   "problem": "This English belongs to entry 39; the line is about the heart of the one doing the matter, who knows whether he saw.",
+   "fix": "to the heart of the one who does the matter: he knows whether"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "to the heart of the one who does the matter",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39
+    ],
+    "quote": "במשמע. ואפי' זקן אשמאי"
+   },
+   "problem": "This English belongs to entry 29.",
+   "fix": "is included\" - and even an ashmai elder. \"The first tanna"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction, P7",
+   "quote": "Rabbi Yosei agrees about an ashmai elder too",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "רבי יוסי אזקן אשמאי נמי פליג"
+   },
+   "problem": "פליג means disputes, not agrees; Rashi says one cannot say Rabbi Yosei also disputes about an ashmai elder.",
+   "fix": "Rabbi Yosei disputes about an ashmai elder too, for if"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 170,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Printed Vilna letters against a scan"
+ ]
+}

@@ -1,0 +1,306 @@
+{
+ "reviewId": "mc1-35b-c1",
+ "daf": "35b",
+ "pageReading": "Lines 1-3: end of the need for each comparison begun on 35a: one might say a man, bound by mitzvot, yes, a woman no; if only this case (loss of life, kofer) were taught, one might say the Merciful One pitied her, but not the other two; all needed.\nLines 3-16: Mishnah's exceptions. Impurity for the dead is clear from 'sons of Aaron'. Rounding is tied to destroying in one verse; women are not in destroying, by reason (no beard) or by the shift to singular 'your beard', not your wife's.\nLines 16-33: a baraita says the beard of a woman or eunuch is like a beard for all matters. Abaye: not for destroying, by corner-corner from the sons of Aaron. Gemara: if 'sons of Aaron' covers the whole passage, a kal vachomer would do. Answer: without the gezeirah shavah I would say the subject was interrupted. Say so now too, and the link is needed for the baraita on scissors, malket and rahitni (razor only). Answer: 'corner of your beard' rather than 'that in your beard' teaches two things.\nLines 33-42: Mar Zutra: the baraita is for impurity of nega'im; that is explicit; rather for purification; also obvious; needed, since one might split the verse and return to the man for the beard (Rashi: this goes back to impurity).\nLines 42-51: Isi exempts women from making a bald spot: sons and not daughters. Cutting is included by 'holy people', since it applies with and without hair. Challenge: exclude both, and 'holy people' is about scoring. Isi holds scoring and cutting... cut off; line 51 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "teaches three things",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "ש\"מ תרתי"
+   },
+   "problem": "The Gemara says to learn two things (tartei) from the words, not three. The summary and the step label on the same screen say two.",
+   "fix": "teaches two things"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Gemara learns three things from",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "ש\"מ תרתי"
+   },
+   "problem": "The Hebrew says two (tartei), not three.",
+   "fix": "The Gemara learns two things from"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[9].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Learn three things from it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "ש\"מ תרתי"
+   },
+   "problem": "The Hebrew says two (tartei), not three; the step's own label and source note say two.",
+   "fix": "Learn two things from it"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "a link between three passages that share a word",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "דיליף פאת פאת מבני אהרן"
+   },
+   "problem": "A gezeirah shavah here links two passages, the one about Israelites and the one about the sons of Aaron. The glossary also says two.",
+   "fix": "a link between two passages that share a word"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "for whom the Mishnah added extra mitzvot",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "שריבה בהם הכתוב מצות יתירות"
+   },
+   "problem": "The Gemara says Scripture (hakatuv) added extra mitzvot for priests, not the Mishnah.",
+   "fix": "for whom Scripture added extra mitzvot"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "זקנך ולא זקן אשתך"
+   },
+   "problem": "Nothing on the page, in the Gemara or Rashi, mentions the Rambam or a later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "סד\"א לצדדים כתיב"
+   },
+   "problem": "Nothing on the page mentions the Rambam or a later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "איצטריך סד\"א לצדדים כתיב"
+   },
+   "problem": "The lines state no halachic ruling. They explain why a baraita was needed, and the field presents a possible misreading of a verse as the halacha.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "when she becomes impure, she needs the purification of a metzora",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "לכשתטהר תטען דין טהרת מצורע"
+   },
+   "problem": "Rashi says that when she becomes pure she needs the purification process, not when she becomes impure.",
+   "fix": "when she becomes pure, she needs the purification of a metzora"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Mar Zutra",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     42
+    ],
+    "quote": "איצטריך סד\"א לצדדים"
+   },
+   "problem": "The closing kamashma lan ends the Gemara's own answer that began with itztrikh. Mar Zutra's last words are 'for purification from nega'im' on line 38. The step before, part of the same answer, is labelled Gemara.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 (English of another line)",
+   "quote": "for the corner of the beard among Israelites",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "בזה ושל זה בזה דלא נתחייב אלא"
+   },
+   "problem": "The English does not translate this line. It belongs to Rashi line 38.",
+   "fix": "to that one, and of that one to this one, so that one is liable only"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 (English of another line)",
+   "quote": "to that one, and of that one to this one, so that one is liable only",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "פאת זקן בישראל: מאי פאת"
+   },
+   "problem": "The English does not translate this line. It belongs to Rashi line 19.",
+   "fix": "for the corner of the beard among Israelites: \"What is 'corner'? Learn from it"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "he is exempt for the corner of the beard among priests",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "חייב פאת זקן בכהנים וחייב"
+   },
+   "problem": "Rashi writes chayav, liable, for priests as well as for Israelites. The English says exempt.",
+   "fix": "he is liable for the corner of the beard among priests, and liable"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[66].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "in this too women should be liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     66
+    ],
+    "quote": "תימא אף היא נשים פטורות"
+   },
+   "problem": "Rashi says: do not say that in this too women are exempt (peturot), since the verse comes to include them. The English says liable, the opposite.",
+   "fix": "say that in this too women should be exempt"
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-035b-l29].en"
+   ],
+   "severity": "S3",
+   "rule": "S3, gloss at odds with Rashi",
+   "quote": "which uproot hairs",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-035b-l29",
+    "quote": "בְּמַלְקֵט וּבְרָהִיטְנֵי"
+   },
+   "problem": "The shown English takes malket as tweezers that uproot hairs. Rashi lines 22 to 24 explain malket as a plane of sword polishers used for smoothing.",
+   "fix": "with a malket (Rashi: a sword polishers' plane)",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 623,
+  "rashiLinesChecked": 67,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Hebrew letters against a scan of the printed page",
+  "The Tosefta reference in the shown English of segment l16, which the packet cannot confirm"
+ ]
+}

@@ -1,0 +1,368 @@
+{
+ "reviewId": "mc1-33a-d1",
+ "daf": "33a",
+ "pageReading": "Lines 1-2: end of the argument from 32b for the first tanna: had the Torah meant two separate people it would have written \"stand and honor\" with each; so they are one. 2-7: the baraita's \"honor with money?\" is answered by comparing honor to standing; objection: a pearl piercer who stands loses by it. 8-12: two way comparison in the verse: standing without stopping work, honor without monetary loss. 12-14: from here, craftsmen may not stand before scholars while working. 14-17: a Mishnah has craftsmen standing before those who bring first fruits; Rabbi Yochanan: before them yes, before scholars no. 17-19: Rabbi Yosei bar Avin: how beloved is a mitzvah in its time; rejected: perhaps so as not to make them stumble in the future. 20-26: bathhouse: Rabbi Chiyya, then Bar Kappara or Rabbi Shmuel bar Rabbi Yosei, did not stand before Rabbi Shimon bar Rabbi, who complained to his father; the father: perhaps he was thinking about them; so otherwise he should have stood. 27-29: inner against outer rooms; support from Rabbi Yochanan's rule on thinking of Torah, rejected: one who cannot help it differs. 29-31: shutting the eyes: not of wicked people, but before the obligation comes; \"and you shall fear\". 31-33: standing with honor is four amot; Abaye: for a main teacher as far as he can see. 33-36: Rav Yosef's donkey; Abaye across the river from Rav Mesharshiyya and the rabbis. 36-38: Rabbi Shimon ben Elazar: an elder should not trouble others; Abaye's tradition on going around. 38-40: Ravina and Rabbi Yirmeya of Difti, the man with uncovered head, speakers not named. 40-43: Isi ben Yehuda: any gray hair; Rabbi Yochanan rules so and stood before Aramean elders; Rava did not stand but honored them. 43-45: Abaye gave a hand, Rava sent a messenger, Rav Nachman sent gozaei and spoke of the Torah. 45-46: Rabbi Aivu in the name of Rabbi Yannai, cut off; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "Rather, the Mishnah compares standing to honor",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "אלא אקיש קימה להידור"
+   },
+   "problem": "The comparison is between two words of the verse (Leviticus 19:32), made by the Gemara. No Mishnah is involved here, and the next step says \"the verse also compares\".",
+   "fix": "Rather, the verse compares standing to honor"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].display.hint",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].argumentFlow[6].text",
+    "sugyot[1].misconceptions[1].misconception",
+    "sugyot[1].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name (P8)",
+   "quote": "Rabbi Shmuel bar Rabbi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "רבי שמעון בר רבי ולא קם"
+   },
+   "problem": "The son of Rabbi who passed by, was offended and complained is Rabbi Shimon bar Rabbi in both incidents (lines 21 and 24), also in Rashi 31 and 34. The topic calls him Rabbi Shmuel throughout.",
+   "fix": "Rabbi Shimon bar Rabbi (Rabbi Shimon in every place)"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name (P8)",
+   "quote": "some say Rabbi Shimon bar Rabbi Yosei",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "ואמרי לה ר' שמואל בר ר' יוסי"
+   },
+   "problem": "The alternative to Bar Kappara is Rabbi Shmuel bar Rabbi Yosei, not Rabbi Shimon.",
+   "fix": "some say Rabbi Shmuel bar Rabbi Yosei"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: a single case turned into a general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "טעמא דבהן יושב ומהרהר הא לאו הכי לא"
+   },
+   "problem": "The Gemara only infers that without this excuse he should have stood. Nothing on the page speaks of a general rule about doubts.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "לא קשיא הא בבתי גואי הא בבתי בראי"
+   },
+   "problem": "The lines hold an answer to a contradiction, not a halakhic ruling. No one here says that the halakha follows it.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].argumentFlow[7].text",
+    "sugyot[2].quizSeeds[1].question",
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "five amot",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "הוי אומר זה ד' אמות"
+   },
+   "problem": "The distance is four amot, not five (also Rashi 42 and 50). The topic also contradicts its own label \"Four amot\", its first misconception and the page summary.",
+   "fix": "four amot"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Isi ben Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42
+    ],
+    "quote": "ר' יוחנן הוה קאי מקמי סבי דארמאי"
+   },
+   "problem": "The Gemara tells of Rabbi Yochanan, who stood and said these words. Isi ben Yehuda is not the speaker, and the step reads as if he stood before the Aramean elders.",
+   "fix": "Gemara, about Rabbi Yochanan"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction (reversed)",
+   "quote": "Rashi mentions this explanation and accepts it.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     64
+    ],
+    "quote": "וליתא דכל היכא"
+   },
+   "problem": "Rashi rejects the explanation: \"But this is not so\". Giving a hand means letting others lean on him.",
+   "fix": "Rashi mentions this explanation and rejects it."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 (English of another line)",
+   "quote": "(Genesis 43) \"and he washed\": \"ve'aschei\". \"Two",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "יכול יהדרנו בממון"
+   },
+   "problem": "This is the English of Rashi line 23. Line 1 is about honoring with money.",
+   "fix": "\"One might think that he should honor him with money\" - as it is written (Leviticus 19), \"you shall not honor the face of the great\", which implies"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 (English of another line)",
+   "quote": "\"One might think that he should honor him with money\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "וירחץ ואסחי"
+   },
+   "problem": "This is the English of Rashi line 1. Line 23 brings the Targum of \"and he washed\" and opens \"two fifths\".",
+   "fix": "(Genesis 43) \"and he washed\": \"ve'aschei\". \"Two"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 (English of another line)",
+   "quote": "and it was not because of love of the mitzvah. But as for",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "למעוטי עמידה מרחוק ולמעוטי בית"
+   },
+   "problem": "This is the English of Rashi line 19. Line 14 says what the word \"honor\" excludes.",
+   "fix": "to exclude standing from far away, and to exclude the"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 (English of another line)",
+   "quote": "to exclude standing from far away, and to exclude the",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "ולאו משום חיבוב מצוה"
+   },
+   "problem": "This is the English of Rashi line 14. Line 19 says that they stood not because of love of the mitzvah.",
+   "fix": "and it was not because of love of the mitzvah. But as for"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 (reversed)",
+   "quote": "schemes to be obligated from His mitzvah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "תחבולות להפטר ממצותו"
+   },
+   "problem": "להפטר means to be exempt, the opposite of obligated.",
+   "fix": "schemes to be exempt from His mitzvah. \"That has"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-033a-l33].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 added gloss that contradicts Rashi",
+   "quote": "i.e., we did not see you at all",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-033a-l33",
+    "quote": "לָאו אַדַּעְתִּין"
+   },
+   "problem": "Rashi 51 and 52 explain: we did not remember to stand, because we were preoccupied. The gloss gives a different reason, and it disagrees with step 9 of the topic.",
+   "fix": "i.e., we did not remember to stand, because we were preoccupied"
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-033a-l01].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 bold words the Hebrew does not have",
+   "quote": "Before the hoary head of an elder you shall stand and revere",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-033a-l01",
+    "quote": "מִפְּנֵי שֵׂיבָה תָּקוּם וְהָדַרְתָּ"
+   },
+   "problem": "The first clause of the wording not written has only \"the hoary head\". The bold \"of an elder\" is not in it, and adding it blurs the point, which is that this wording would have separated the hoary head from the elder.",
+   "fix": "Before the hoary head you shall stand and revere",
+   "doubt": true
+  },
+  {
+   "id": "F16",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-033a-l38].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 speaker the Hebrew does not name",
+   "quote": "said: How rude is this man",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-033a-l38",
+    "quote": "אָמַר: כַּמָּה חֲצִיף הָא גַּבְרָא"
+   },
+   "problem": "The Hebrew says only \"he said\" and \"he said to him\". The English assigns the remark to Ravina and the reply to Rabbi Yirmeya of Difti. The names are outside the bold, so they are a gloss, but the page does not decide who spoke.",
+   "fix": "He said ... The other said to him",
+   "doubt": true
+  },
+  {
+   "id": "F17",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-033a-l40].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 added reason",
+   "quote": "due to the wisdom they have garnered from their long lives",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-033a-l40",
+    "quote": "כַּמָּה\nהַרְפַּתְקֵי עֲדוֹ עֲלַיְיהוּ"
+   },
+   "problem": "Rashi 58 and 59 explain the words as troubles they went through and miracles they saw. Wisdom is not mentioned.",
+   "fix": "due to the troubles they went through and the miracles they saw",
+   "doubt": true
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[5].speaker"
+   ],
+   "severity": "S3",
+   "rule": "S3 loose speaker label",
+   "quote": "Rav Nachman",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44
+    ],
+    "quote": "רב נחמן משדר גוזאי אמר"
+   },
+   "problem": "The step opens with the Gemara telling what Rav Nachman did. Only the second half is his own words.",
+   "fix": "Gemara, quoting Rav Nachman"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 671,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page or another edition.",
+  "The cross references outside the page (Bikkurim 3:3, Yoma 9b), because only the packet was open."
+ ]
+}

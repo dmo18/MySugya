@@ -1,0 +1,250 @@
+{
+ "reviewId": "mc1-37a-c2",
+ "daf": "37a",
+ "pageReading": "Lines 1-2: end of the Mishnah, exceptions orla and kilayim; Rabbi Eliezer adds the new crop. 2-6: Gemara asks what is dependent on the land; 'coming' as the test is refuted by tefillin and firstborn donkey. 6-8: Rav Yehuda: obligation of the body applies everywhere, of the land only in the land. 8-20: baraita on the verse; statutes, ordinances, keep, do; in the land versus all the days; learned from idol worship. 20-22: is Rabbi Eliezer lenient or stringent? 22-28: stringent reading; 28-33: lenient reading, 'even' refers to the first clause. 34-43: Abaye: Rabbi Yishmael disagrees with him; baraita on moshav; Rabbi Akiva from Shabbat; answer by kal vachomer; so Rabbi Eliezer is stringent. 43-45: Rabbi Yishmael was speaking of libations; sentence cut off, catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "ר\"א אומר אף"
+   },
+   "problem": "The step 'Even the new crop' is Rabbi Eliezer's statement in the Mishnah, not Rav Yehuda's; Rav Yehuda first speaks on line 6.",
+   "fix": "Rabbi Eliezer (Mishnah)"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three phrases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     14
+    ],
+    "quote": "בארץ יכול כל המצות"
+   },
+   "problem": "The baraita sets two phrases against each other, 'in the land' and 'all the days that you live on the earth', not three.",
+   "fix": "It then sets two phrases against each other."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three features",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     19
+    ],
+    "quote": "מה עבודת כוכבים מיוחדת"
+   },
+   "problem": "The comparison names that idol worship is an obligation of the body and applies in and outside the land; the answer on the same card does not give three features.",
+   "fix": "Which features of idol worship does the baraita use for its comparison? (drop 'three')"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Gemara, citing a Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "מנה\"מ דת\"ר"
+   },
+   "problem": "The exposition of the verse is from a baraita (דת\"ר), not a Mishnah.",
+   "fix": "Baraita"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "רבי אליעזר לחומרא פליג"
+   },
+   "problem": "The page only settles which way Rabbi Eliezer disagrees; it states no general rule about treating doubts stringently.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yishmael",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "מושב לאחר"
+   },
+   "problem": "The reason given for the first tanna on lines 25-26 is the Gemara's explanation; Rabbi Yishmael is not named until Abaye's statement on lines 34-35.",
+   "fix": "Gemara, for the first tanna"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[9].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction",
+   "quote": "the tanna who agrees with Rabbi Eliezer",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "תנא דפליג עליה"
+   },
+   "problem": "Abaye identified the tanna who disagrees with Rabbi Eliezer, not one who agrees.",
+   "fix": "Since Abaye said that the tanna who disagrees with Rabbi Eliezer is Rabbi Yishmael, ..."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "לחומרא פליג שמע מינה"
+   },
+   "problem": "The page states no halachic ruling; it only concludes which way Rabbi Eliezer disagrees.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "to say that even the new crop applies like orla",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "בכ\"מ שאתם יושבים אלא לומר שאף"
+   },
+   "problem": "The line reads 'wherever you dwell, but to say that even'; it mentions neither the new crop nor orla. The English appears exchanged with line 51.",
+   "fix": "\"wherever you dwell\", but to say that even"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "\"wherever you dwell\", but to say that even",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "למימר אף החדש נוהג כערלה"
+   },
+   "problem": "The line reads 'Rabbi Eliezer to say: even the new crop applies like orla'; the English belongs to line 35.",
+   "fix": "Rabbi Eliezer to say: even the new crop applies like orla"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "they were not exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "בארץ לא נתחייבו"
+   },
+   "problem": "לא נתחייבו means they were not obligated, the opposite of 'not exempt'.",
+   "fix": "in the land they were not obligated all the fourteen years that they were"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[64].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "they were exempt in libations",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     64
+    ],
+    "quote": "נתחייבו בנסכים ושוב לא"
+   },
+   "problem": "נתחייבו בנסכים means they became obligated in libations, not exempt.",
+   "fix": "from when they came to Shiloh, which is after inheritance and settlement, they were obligated in libations, and from then on"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 72,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Rashi's cross-references to 38b and Zevachim 111a, not in the packet",
+  "Verse citations in the shown English checked from memory only"
+ ]
+}

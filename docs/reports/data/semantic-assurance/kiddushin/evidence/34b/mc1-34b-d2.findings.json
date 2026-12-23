@@ -1,0 +1,225 @@
+{
+ "reviewId": "mc1-34b-d2",
+ "daf": "34b",
+ "pageReading": "Lines 1-3: the answer (Rava, begun at 34a) why a verse was needed to exempt women from sukkah: fifteenth-fifteenth from matzot. Lines 3-6: objection from appearing, exempted only by 'your males'. Lines 6-7: needed, else appearing-appearing from hakhel. Lines 7-10: derive from rejoicing to obligate; Abaye: her husband makes her rejoice; widow: the one she stays with. Lines 10-12: derive from hakhel; matzah and hakhel are two verses as one. Lines 12-18: tefillin and appearing are both needed. Lines 18-24: matzah and hakhel: matzah needed (else from Sukkot), hakhel not (children, all the more so women), so they do not teach. Lines 24-26: open question for the view that they teach. Lines 26-29: obligation in non time-bound mitzvot from fear. Lines 29-32: not from Torah study, since it and procreation are two verses as one. Line 33: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].authored.learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "problem": "Nothing on the amud or in Rashi states a general rule about treating doubts stringently. The lines only say why each verse was needed.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "נילף ראיה ראיה"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].authored.argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "Rashi cites the Mishnah",
+   "problem": "Rashi 2 quotes the verse 'all your males shall appear', not a Mishnah.",
+   "fix": "Rashi cites the verse: \"all your males shall appear\".",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "יראה כל זכורך"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].authored.argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye",
+   "problem": "The objection to derive from rejoicing is the Gemara's own question; Abaye speaks only from the answer that follows.",
+   "fix": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "לפטורא נילף"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].authored.argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "from tefillin to liable",
+   "problem": "The Hebrew says the derivation from tefillin is to exempt, not to make liable.",
+   "fix": "Instead of deriving from tefillin to exempt, let us derive from rejoicing to obligate.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "מתפילין לפטורא"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].authored.learning.learningBlocker",
+    "sugyot[1].authored.learning.coreTension",
+    "sugyot[1].authored.learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "are the three directions of the question",
+   "problem": "Only two directions (exempt, obligate) and two models (tefillin, rejoicing) are in this topic, and only two things are contrasted in the aha moment; all three fields say three.",
+   "fix": "Use two: 'two possible models', 'the two directions of the question', 'two different things'.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "מתפילין לפטורא"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en",
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong helper English",
+   "quote": "it was not to say that they do not teach that it was written",
+   "problem": "The English of Rashi 3 and Rashi 26 is exchanged: Rashi 3 reads 'Appearing from hakhel, for it is written about it', and Rashi 26 reads 'it was not written to say that they do not teach'.",
+   "fix": "Swap the English of entries 3 and 26.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "ראיה מהקהל"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en",
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong helper English",
+   "quote": "from the other, as it goes on to explain.",
+   "problem": "The English of Rashi 23 and Rashi 28 is exchanged: Rashi 23 is about appearing and 'your males', and Rashi 28 is 'one from the other, as it goes on to explain'.",
+   "fix": "Swap the English of entries 23 and 28.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "בין בראיה דכתיב"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong helper English, reversed term",
+   "quote": "derive from tefillin to liable?",
+   "problem": "Rashi says 'to exempt', not 'to liable'.",
+   "fix": "and how do you derive from tefillin to exempt? For the exemption is written",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "מתפילין לפטור"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].authored.misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "It is the Mishnah for hakhel that is not needed if matzah is written.",
+   "problem": "What would not be needed is the verse of the Torah for hakhel, not a Mishnah.",
+   "fix": "It is the verse for hakhel that is not needed if matzah is written.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "ולא בעי הקהל"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].authored.finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The amud states no halachic ruling; this is an analytical step, and it is followed by the other view that two such verses do teach.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "כתובים הבאים כאחד ואין מלמדים"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].authored.display.whats"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "The amud opens with the end of an answer about sukkah.",
+   "problem": "The answer's body begins with the first word of this amud, so the amud carries the whole argument, not just its end.",
+   "fix": "The amud opens with Rava's answer about sukkah.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 250,
+  "rashiLinesChecked": 47,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Rashi links were checked by content only, not against page layout",
+  "Source link vilnaLine values were checked against the printed line list only"
+ ]
+}

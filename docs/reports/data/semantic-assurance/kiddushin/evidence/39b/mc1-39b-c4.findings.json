@@ -1,0 +1,299 @@
+{
+ "reviewId": "mc1-39b-c4",
+ "daf": "39b",
+ "pageReading": "Lines 1-3: end of Abaye's reply begun on 39a: had it been four kinds on the four sides of a bed and one in the middle it would be a proof, but here it is for beauty or to spare the attendant. Line 3-7: Mishnah, one mitzvah brings good, long days and the land. Lines 7-11: Gemara contradicts from the list of mitzvot whose fruits are eaten here. 12-16: Rav Yehuda (one beyond merits), question whether one of the listed suffices, Rav Shemaya (tips an even balance). 16-23: second contradiction, more merits harmed, more sins rewarded. 23-25: Abaye (good day and bad day), Rava (Rabbi Yaakov, no reward in this world). 26-37: Rabbi Yaakov's baraita and the son who fell. 37-43: did it happen; sin thoughts; idolatrous thoughts. 43-47: Rabbi Elazar, going and returning, rickety ladder, Shmuel. 47-50: Rav Yosef on Acher and Rabbi Yaakov; two reports, Chutzpit's tongue. 50-53: Rav Tuvi bar Rav Kisna to Rava, sat and did not sin; Rava answers. 53-55: Rabbi Chanina bar Pappi story, cut off at 'two'; line 56 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "problem": "The text speaks of three ways of planting, three other reasons and three reasons. The page gives two arrangements and two reasons: beauty, or the attendant's trouble.",
+   "fix": "'two ways of planting', 'two other reasons', 'What two reasons are given'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "משום נוי ואי נמי"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "we would learn that it is permitted to sow kilayim outside the Land",
+   "problem": "Rashi says we would learn that sowing kilayim outside the Land is forbidden, not permitted.",
+   "fix": "we would learn that it is forbidden to sow kilayim outside the Land",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "שאסור לזרוע כלאים"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The lines state no halachic ruling; the passage is aggadic and gives two amoraim's readings.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "הכי קאמר כל העושה"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states: when he did no deed, and so he should not have been punished.",
+   "problem": "These words are Rashi's (entries 45 to 47), not the Gemara's.",
+   "fix": "Rashi explains: when he did no deed, and so he should not have been punished.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "אין הקב\"ה מצרפה למעשה ולא היה לו ללקות"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[0].speaker",
+    "sugyot[3].argumentFlow[0].text",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, two sages exchanged",
+   "quote": "Rabbi Yaakov",
+   "problem": "The names are exchanged: Rav Yosef makes the statement, and Rabbi Yaakov is Acher's daughter's son whose reading Acher lacked.",
+   "fix": "Rav Yosef says that if Acher had explained this verse as Rabbi Yaakov, his daughter's son, did, he would not have sinned.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "אמר רב יוסף אילמלי דרשיה אחר להאי קרא"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.learnerQuestion",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].quizSeeds[0].question",
+    "sugyot[3].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, two sages exchanged",
+   "quote": "Rav Yosef",
+   "problem": "The exchange of names continues: the reading in question is Rabbi Yaakov's (and he is the one who saw the incident), while Rav Yosef only comments on it; the quiz asks and answers it backwards.",
+   "fix": "Use 'Rabbi Yaakov's reading'; 'Rabbi Yaakov and, by one report, Acher both saw'; 'According to Rav Yosef ... as Rabbi Yaakov, his daughter's son, did.'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "כרבי יעקב בר ברתיה לא חטא"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added content beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "problem": "Nothing on the page or in Rashi says anything about later practice.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "כרבי יעקב בר ברתיה לא חטא"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "problem": "The answer is Rava's: it follows 'he said to him' in reply to Rav Tuvi's contradiction raised to Rava.",
+   "fix": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     52,
+     53
+    ],
+    "quote": "אמר ליה התם כגון שבא דבר עבירה לידו"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 helper English wrong",
+   "quote": "and his heart was not directed to Heaven. And it answers: a bad",
+   "problem": "The line reads 'world. And he inherits the land - the life of the World'. The English belongs to entry 45.",
+   "fix": "world. \"And he inherits the land\" - the life of the World",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "ונוחל את הארץ. חיי העולם"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 helper English wrong",
+   "quote": "world. \"And he inherits the land\" - the life of the World",
+   "problem": "The line says his heart was not to Heaven, and it answers: a bad thought. The English belongs to entry 10.",
+   "fix": "and his heart was not directed to Heaven. And it answers: a bad",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "ולא היה לבו לשמים ומשני מחשבה"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed statement",
+   "quote": "\"he would have sinned\"",
+   "problem": "The Hebrew says he would not have sinned.",
+   "fix": "in the World to Come, \"he would not have sinned\", for he too",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55
+    ],
+    "quote": "לא חטא דאיהו נמי"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed statement",
+   "quote": "for permitted relations",
+   "problem": "Rashi's word is liznot, for licentious (forbidden) relations.",
+   "fix": "\"Demanded him\" - for forbidden relations.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62
+    ],
+    "quote": "תבעתיה. לזנות"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en",
+    "sugyot[2].argumentFlow[5].text"
+   ],
+   "severity": "S3",
+   "rule": "P7 who does what, doubtful",
+   "quote": "held in their heart thoughts",
+   "problem": "Rashi explains 'in order to seize': they are seized (held to account) for the thoughts of idol worship in their heart. The English makes them the ones holding the thoughts and drops the seizing.",
+   "fix": "that He may seize them for the thoughts of idol worship in their heart",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48
+    ],
+    "quote": "שתפשו בלבם הרהורי"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-039b-l53].en"
+   ],
+   "severity": "S3",
+   "rule": "S2/S3 gloss beyond the page",
+   "quote": "There were angels who appeared like",
+   "problem": "The Hebrew of this amud has only 'two' before the catchword; angels are not mentioned and the sentence is only completed on the next amud.",
+   "fix": "two ... (the sentence continues on the next amud)",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-039b-l53",
+    "quote": "אֲמַר לְהוּ: שְׁנֵי"
+   },
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 330,
+  "rashiLinesChecked": 64,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Verse references checked from memory only, not looked up in an outside source",
+  "Printed Vilna page scan and Sefaria source not consulted"
+ ]
+}

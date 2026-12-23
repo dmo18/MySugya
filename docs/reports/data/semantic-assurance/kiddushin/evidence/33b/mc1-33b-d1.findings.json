@@ -1,0 +1,273 @@
+{
+ "reviewId": "mc1-33b-d1",
+ "daf": "33b",
+ "pageReading": "L1-3: end of the statement begun on 33a (Rabbi Aivu in the name of Rabbi Yannai): a scholar stands before his teacher only morning and evening, so his honor is not more than Heaven's. L3-6: objection from Rabbi Shimon ben Elazar, an elder should not trouble people; if only twice a day it is an obligation, so it must be all day. L7-8: no, only morning and evening, and even so he should spare them where he can. L8-14: Rabbi Elazar: a scholar who does not stand before his teacher is called wicked, does not live long, forgets his learning, from Ecclesiastes 8:13; that fear is standing, from 'and you shall fear your God'. L15-16: perhaps the fear of interest or weights? He learned penei, penei (Rashi names the two verses). L16-23: does a son who is his father's teacher stand before his father? Shmuel to Rav Yehuda, stand before your father; rejected, Rav Yechezkel was a man of deeds; Shmuel meant do not worry about my honor. L23-29: does the father stand before such a son? Rabbi Yehoshua ben Levi: not fit to stand before my son, but for the house of the Nasi; inference that if the son were the teacher he would stand; rejected, even if he is my teacher, for I am his father. Neither question is decided. L29-32: is a rider like a walker? Abaye brings the teaching on impure and pure under a tree and the stone; Rav Nachman bar Kohen: this says a rider is like a walker; conclude so. L32-34: standing before a Torah scroll: Rabbi Chilkiya, Rabbi Simon, Rabbi Elazar, kal vachomer. L34-38: Rabbi Ilai and Rabbi Yaakov bar Zavdi stood for Rabbi Shimon bar Abba; his two reasons against; he holds like Rabbi Elazar, no standing for a teacher while engaged in Torah; Abaye cursed over it. L38-40: 'they looked after Moses', Rabbi Ami and Rabbi Yitzchak Nappacha, one discredit, one praise, not said who. L40-44: Chizkiyah from Rabbi Chanina son of Rabbi Abbahu, from Rabbi Abbahu, from Rabbi Avdimi of Haifa: sage four cubits; head of court as far as the eye sees until four cubits past; Nasi until he sits in his place, from the verse. L44-46: Mishnah phrase quoted; baraita: which are time-bound positive mitzvot: sukkah, lulav, shofar, tzitzit; catchword tefillin, list open at the end.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three sides",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     9
+    ],
+    "quote": "לזקן שלא יטריח"
+   },
+   "problem": "The sentence says three sides but only two exist here and only two are named: Rabbi Elazar to the student and Rabbi Shimon ben Elazar to the elder.",
+   "fix": "The same standing is looked at from two sides"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[8].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that \"before\" is written here",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "כתיב הכא מלפני וכתיב התם"
+   },
+   "problem": "The Gemara says only 'penei, penei he learned'. The spelling out of which two verses are compared is Rashi's.",
+   "fix": "Rashi explains that \"before\" is written here, about fearing before God, and there, in \"before the aged\"."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "איני כדי לעמוד מפני בני ואפילו הוא רבאי"
+   },
+   "problem": "Nothing on these lines, in the Gemara or Rashi, speaks of a rule about doubts. The unit ends with the explanation of Rabbi Yehoshua ben Levi's words.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "אמר אביי ת\"ש"
+   },
+   "problem": "The Hebrew names Abaye as the one who says 'come and hear' and brings this teaching. The topic's next steps and its 'whats' also say Abaye.",
+   "fix": "Abaye, citing a baraita"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].learning.takeaway.text",
+    "sugyot[4].argumentFlow[4].speaker",
+    "sugyot[4].argumentFlow[5].speaker",
+    "sugyot[4].argumentFlow[6].speaker",
+    "sugyot[4].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P8",
+   "quote": "Rabbi Abbahu",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "א\"ר אבדימי דמן חיפא"
+   },
+   "problem": "The teaching is by Rabbi Avdimi of Haifa. Rabbi Abbahu only passes it on, and he is not called 'of Haifa'. The two names are exchanged through the topic, against the topic's own source notes and tag.",
+   "fix": "Rabbi Avdimi of Haifa (in the takeaway: Rabbi Avdimi's teaching)"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P8",
+   "quote": "Rabbi Chanina son of Rabbi Avdimi told me that Rabbi Avdimi said in the name of Rabbi Abbahu of Haifa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "ר' חנינא בריה דר' אבהו א\"ר אבהו"
+   },
+   "problem": "The chain is reversed: Rabbi Chanina is the son of Rabbi Abbahu, and Rabbi Abbahu quotes Rabbi Avdimi of Haifa.",
+   "fix": "Rabbi Chanina son of Rabbi Abbahu told me that Rabbi Abbahu said in the name of Rabbi Avdimi of Haifa."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45
+    ],
+    "quote": "ת\"ר איזוהי מצות עשה שהזמן גרמא"
+   },
+   "problem": "No ruling is stated on these lines. The baraita only opens a list, which is cut off at the foot of the amud.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "P7; English belongs to another line",
+   "quote": "greatness in Torah; rather, it is because he is",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "מפני שנתחתן בנשיא ומדקאמר אני"
+   },
+   "problem": "This is the English of Rashi line 28. Line 24 says that his son married into the family of the Nasi.",
+   "fix": "that he married into the family of the Nasi. And since he said, \"I"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "P7; English belongs to another line",
+   "quote": "that he married into the family of the Nasi. And since he said, \"I",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "גדולת תורה הוא אלא מפני שהוא"
+   },
+   "problem": "This is the English of Rashi line 24. Line 28 says: greatness in Torah, but because he is (his father). As shown, Rashi's explanation of the final answer becomes false.",
+   "fix": "greatness in Torah; rather, it is because he is"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term; P7",
+   "quote": "a impure person sits, he is pure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "וטהור יושב טהור"
+   },
+   "problem": "The Hebrew says the pure person sits and stays pure. The English calls him impure.",
+   "fix": "stands under the tree and a pure person sits, he is pure."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "P7; English belongs to another line",
+   "quote": "or on the shoulder of the one who carries it. \"What about standing\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49
+    ],
+    "quote": "שישב נושא האבן ואם ישב נושא האבן"
+   },
+   "problem": "This is the English of Rashi line 58. Line 49 says: (until) the carrier of the stone sits, and if the carrier of the stone sat.",
+   "fix": "the one carrying the stone sits. And if the one carrying the stone sat,"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "P7; English belongs to another line",
+   "quote": "the one carrying the stone sits. And if the one carrying the stone sat,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "תורה עומדת מפני לומדיה"
+   },
+   "problem": "This is the English of Rashi line 49. Line 58 finishes the comment on the stone, then explains 'what about standing' and that 'the Torah stands before those who study it' is said in wonder.",
+   "fix": "or on the shoulder of the one who carries it. \"What about standing\" - is one obligated to stand or not? \"The Torah stands before those who study it\" - said in wonder. Since they were engaged in a matter of halakha,"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "\"Or not\" - like someone walking, but rather like someone sitting",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "כמהלך דמי אלא כיושב"
+   },
+   "problem": "The negation in the heading runs on into the comment (he is not like someone walking, but like someone sitting). With the dash the English reads as if he is like someone walking.",
+   "fix": "\"Or not\" like someone walking, but rather like someone sitting,",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 687,
+  "rashiLinesChecked": 62,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "The wording of the Midrash Tanchuma passage and of the Torat Kohanim baraita beyond what Rashi quotes.",
+  "The Hebrew letters against a printed Vilna page.",
+  "Sefaria's explanatory glosses that neither the Gemara nor Rashi on this page confirms or contradicts."
+ ]
+}

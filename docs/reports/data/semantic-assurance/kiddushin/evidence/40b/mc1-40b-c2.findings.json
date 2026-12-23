@@ -1,0 +1,241 @@
+{
+ "reviewId": "mc1-40b-c2",
+ "daf": "40b",
+ "pageReading": "L1-6 baraita continued from 40a: see oneself half guilty, half meritorious; one mitzva or sin tips the scale (Eccl 9:18). L6-14 R. Elazar b. R. Shimon: world and individual judged by majority, so one deed tips the whole world. L14-20 R. Shimon b. Yochai: rebel at end loses earlier deeds, repenter at end is not reminded of wickedness. L20-22 why not half and half; Reish Lakish: he regrets the earlier ones. L22-26 Mishnah: Bible, Mishnah, derech eretz; none means not of the settled world. L26-40 R. Elazar b. R. Tzadok: two trees, suffering of righteous and good of wicked. L40-43 Lod: study or action; study, for it leads to action. L43-46 R. Yosei: study preceded challah 40, terumot and tithes 54, shemittot 61, yovel 103; why not 104: yovel releases from its start. L46-51 judgment and reward of study precede action. L51-52 R. Yochanan: and disqualified as witness; baraita: eating in the market, some say disqualified; R. Idi b. Avin: halakha as some say. L52 bar Kappara: an angry person, cut off; L53 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].learning.coreMove",
+    "sugyot[4].learning.resolution",
+    "sugyot[4].learning.takeaway.text",
+    "sugyot[4].argumentFlow[1].speaker",
+    "sugyot[4].argumentFlow[4].speaker",
+    "sugyot[4].misconceptions[0].misconception",
+    "sugyot[4].misconceptions[0].correction",
+    "sugyot[4].quizSeeds[0].question",
+    "sugyot[4].quizSeeds[1].question",
+    "sugyot[4].quizSeeds[1].answer",
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Idi bar Avin adds that such a person is also disqualified from testimony",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     51,
+     52
+    ],
+    "quote": "א\"ר יוחנן ופסול לעדות"
+   },
+   "problem": "The two sages are exchanged throughout the topic. Rabbi Yochanan says 'and he is disqualified from testimony'; Rav Idi bar Avin says the halakha follows 'some say'.",
+   "fix": "Rabbi Yochanan adds that such a person is disqualified from testimony; Rav Idi bar Avin rules that the halakha follows \"some say\"."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker and layer",
+   "quote": "Gemara, quoting the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     51
+    ],
+    "quote": "ת\"ר האוכל בשוק"
+   },
+   "problem": "The line about eating in the marketplace is a baraita (tanu rabbanan), not the Mishnah.",
+   "fix": "Baraita"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "חציו חייב וחציו"
+   },
+   "problem": "The scale has two halves, merit and guilt, not three sides.",
+   "fix": "two sides / the two halves are not even"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Mishnah applies the Mishnah about a cord of three strands",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "שנאמר והחוט המשולש"
+   },
+   "problem": "The cord of three strands is a verse (Ecclesiastes 4:12), not a Mishnah.",
+   "fix": "The Mishnah applies the verse about a cord of three strands"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "לא במהרה הוא חוטא"
+   },
+   "problem": "The page states no halakhic ruling here; this is an aggadic-ethical statement.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim about later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "אלעזר ברבי צדוק"
+   },
+   "problem": "Nothing on the page says anything about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "A tree in a impure place",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "טהרה ונופו נוטה למקום טומאה"
+   },
+   "problem": "This step is the tree of the righteous, which stands in a pure place; only its branch leans over an impure place.",
+   "fix": "A tree in a pure place"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en",
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English exchanged between lines",
+   "quote": "and fields return, and there have not yet passed but",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "ועל ידו כל העולם"
+   },
+   "problem": "Rashi 4 and 42 carry each other's English.",
+   "fix": "rashi[4]: and he is righteous, and through him the whole world has been tipped to be mostly righteous: \"Let it be\"; rashi[42]: and fields return, and there have not yet passed but"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en",
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English exchanged between lines",
+   "quote": "by forty years\" - when they left Egypt the Torah was given",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "לחריצין שסביבות המגדלים"
+   },
+   "problem": "Rashi 19 and 27 carry each other's English.",
+   "fix": "rashi[19]: for the trenches around towers when they raise; rashi[27]: \"by forty years\" - when they left Egypt the Torah was given"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed meaning",
+   "quote": "exempt until they entered the land",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "נתחייבו עד שנכנסו לארץ"
+   },
+   "problem": "The Hebrew says (they were not) obligated until they entered the land; 'exempt' reverses it.",
+   "fix": "obligated until they entered the land, as it is written,"
+  },
+  {
+   "id": "F11",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-040b-l26].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 verse wording; disagrees with write-up",
+   "quote": "your beginning was in pain",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-040b-l26",
+    "quote": "רֵאשִׁיתְךָ מִצְעָר"
+   },
+   "problem": "The verse word mitzar means small; the write-up has 'your beginning was small'.",
+   "fix": "your beginning was small",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 230,
+  "rashiLinesChecked": 62,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "The Old French gloss on Rashi 18 cannot be verified from the page.",
+  "Cited external places (Sifrei, Arachin 12b) not checked beyond Rashi's text."
+ ]
+}

@@ -1,0 +1,148 @@
+{
+  "reviewId": "mc1-40b-d3",
+  "daf": "40b",
+  "pageReading": "Vilna 1-21 (segments l01, l06, l14, l20): the Baraita (continued from 40a) says a person should see himself as half guilty and half meritorious; one mitzva tips him to merit (l2), one sin tips him to guilt (l3); the verse 'one sinner destroys much good' (l4-5). Rabbi Elazar son of Rabbi Shimon (l6-13): the world is judged by its majority and the individual (היחיד, l8) is judged by his majority; one act tips himself and the whole world. Rabbi Shimon ben Yochai (l14-19): a completely righteous man who rebels at the end loses his earlier merits (l15); a completely wicked man who repents at the end is no longer reminded of his wickedness (l18). Gemara asks (l20) why he is not like half sins and half merits; Reish Lakish (l21) says it speaks of one who regrets the earlier deeds. Mishna (l22-26): one who has Bible, Mishna and derech eretz does not quickly sin (l23-24); one who has none is not of the settled world (l25-26). Gemara (l26-39): Rabbi Elazar son of Rabbi Tzadok (l26-27) compares the righteous to a tree (l28-30) and the wicked to a tree (l33-36); suffering of the righteous and good of the wicked (l30-38); verse Prov 14:12 (l39). Rabbi Elazar's 'way' verse ends l39-40. l40-42: Rabbi Tarfon and the elders in Lod; Rabbi Tarfon (l42) says action, Rabbi Akiva (l42) says study, all say study (l43). l43-45: Baraita of Rabbi Yosei: 40 years before challah, 54 before terumot and tithes, 61 before shemitot, 103 before yovel. l46a: Gemara asks why not 104; answer that yovel releases from its start (kasvar). l46b-48: 'And just as study precedes action so its judgment precedes' - the Gemara cites Rav Hamnuna (l47, כדרב המנונא דאמר רב) and the verse 'the beginning of judgment is as one lets out water' (l48-49). l49-50: Psalms 105:44-45; reward of Torah study precedes reward of action (no speaker named; the Gemara's own chain). l51-52: Rabbi Yochanan (l51) says the one with no Bible or Mishna is disqualified from testimony; baraita: one who eats in the marketplace is like a dog; 'some say' he is disqualified; Rav Idi bar Avin (l52): halakha like 'some say'. Bar Kappara (l52) on the angry person, cut off at the foot of the amud (l53 catchword 'לא').",
+  "findings": [
+    {
+      "id": "F1",
+      "layer": "writeup",
+      "paths": ["sugyot[0].argumentFlow[3].text"],
+      "severity": "S1",
+      "rule": "S1 wrong term reverses the statement (individual to communal)",
+      "quote": "the communal is judged by his majority",
+      "hebrew": {"src": "g", "lines": [8], "quote": "והיחיד נידון אחר רובו"},
+      "problem": "The Hebrew says the individual (היחיד) is judged by his majority. The write-up says the communal is judged by his majority, which turns the statement about one person into one about the community and contradicts the line.",
+      "fix": "...and the individual is judged by his majority, so if he did one mitzvah..."
+    },
+    {
+      "id": "F2",
+      "layer": "writeup",
+      "paths": ["sugyot[3].argumentFlow[2].speaker", "sugyot[3].argumentFlow[2].text", "sugyot[3].display.whats", "sugyot[3].learning.coreTension", "sugyot[3].misconceptions[0].misconception"],
+      "severity": "S1",
+      "rule": "S1 wrong speaker (P8 names); the answer 'study is greater' on line 42 is Rabbi Akiva's, as the note on the same step and the shown English both say",
+      "quote": "Rav Hamnuna answered and said: study is greater.",
+      "hebrew": {"src": "g", "lines": [42], "quote": "נענה ר\"ע ואמר תלמוד"},
+      "problem": "On line 42 the answer 'study is greater' is given by Rabbi Akiva (נענה ר\"ע ואמר תלמוד), not Rav Hamnuna. Rav Hamnuna appears only later, on line 47 (כדרב המנונא דאמר רב). The step's own sourceRef note says 'Rabbi Akiva: study', and the shown English on l40 says Rabbi Akiva answered study. The same wrong name recurs in the display, the coreTension and the misconception.",
+      "fix": "Speaker 'Rabbi Akiva'; text 'Rabbi Akiva answered and said: study is greater.'; display.whats 'Rabbi Akiva says study'; coreTension 'Rabbi Tarfon and Rabbi Akiva give opposite answers'; misconception 'Everyone agreed with Rabbi Akiva that study is greater...'."
+    },
+    {
+      "id": "F3",
+      "layer": "writeup",
+      "paths": ["sugyot[3].argumentFlow[7].speaker", "sugyot[3].argumentFlow[7].text"],
+      "severity": "S1",
+      "rule": "S1 wrong speaker; the Gemara on line 47 cites Rav Hamnuna, not Rabbi Akiva (P8)",
+      "quote": "This is like Rabbi Akiva, who said that the beginning of a person's judgment",
+      "hebrew": {"src": "g", "lines": [47], "quote": "כדרב המנונא דאמר רב"},
+      "problem": "Line 47 reads 'as Rav Hamnuna, as Rav Hamnuna says' (כדרב המנונא דאמר רב) and the Gemara's own sourceRef note on this step says 'Rav Hamnuna'. The step's speaker and text name Rabbi Akiva, which attributes the saying to the wrong sage. The shown English on l46b also says 'the statement of Rav Hamnuna'.",
+      "fix": "Speaker 'Gemara, citing Rav Hamnuna'; text '...This is like Rav Hamnuna, who said that the beginning of a person's judgment is only about words of Torah...'."
+    },
+    {
+      "id": "F4",
+      "layer": "writeup",
+      "paths": ["sugyot[3].argumentFlow[8].speaker"],
+      "severity": "S1",
+      "rule": "S1 wrong speaker; line 49 has no speaker formula and continues the Gemara's own chain",
+      "quote": "Rabbi Tarfon",
+      "hebrew": {"src": "g", "lines": [49], "quote": "וכשם שדינו קודם למעשה כך שכרו קודם למעשה"},
+      "problem": "Lines 49-50 open with 'and just as its judgment precedes action, so its reward precedes action' with no speaker named; the step is the Gemara's own conclusion of the chain. Naming Rabbi Tarfon, who spoke on line 42 about action, attributes the reward chain to a sage who does not say it here.",
+      "fix": "Speaker 'Gemara'."
+    },
+    {
+      "id": "F5",
+      "layer": "rashiEn",
+      "paths": ["rashi[35].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English exchanged with the line for n=48 (P7)",
+      "quote": "against him is: why did you not engage in Torah:",
+      "hebrew": {"src": "r", "lines": [35], "quote": "תבואת זרעך שיהא כל אחד מכיר"},
+      "problem": "Rashi 35's Hebrew explains 'the produce of your seed' (תבואת זרעך, Deuteronomy 14:22) and that each one should know his portion. The English shown is the translation of Rashi 48 (שעליו מפני מה לא עסקת בתורה), so the English says something the Hebrew does not say.",
+      "fix": "\"the produce of your seed\" [Deuteronomy 14:22], that each one should recognize his portion."
+    },
+    {
+      "id": "F6",
+      "layer": "rashiEn",
+      "paths": ["rashi[48].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English exchanged with the line for n=35 (P7)",
+      "quote": "\"the produce of your seed\" [Deuteronomy 14:22], that each one should recognize",
+      "hebrew": {"src": "r", "lines": [48], "quote": "שעליו מפני מה לא עסקת בתורה"},
+      "problem": "Rashi 48's Hebrew is 'against him: why did you not engage in Torah' (שעליו מפני מה לא עסקת בתורה). The English shown is the translation of Rashi 35 (the produce of your seed), so it does not match the line.",
+      "fix": "against him is: why did you not engage in Torah:"
+    },
+    {
+      "id": "F7",
+      "layer": "rashiEn",
+      "paths": ["rashi[44].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English exchanged with the line for n=54 (P7)",
+      "quote": "its reward, if he engaged in Torah, comes before the reward",
+      "hebrew": {"src": "r", "lines": [44], "quote": "אלא בסופה דכתיב"},
+      "problem": "Rashi 44 reads 'except at its end, as it is written (Deuteronomy 15)' (אלא בסופה דכתיב), the Sabbatical year releases only at its end. The English shown is the translation of Rashi 54 (its reward, if he engaged in Torah, comes before the reward), which is a different point.",
+      "fix": "except at its end, as it is written (Deuteronomy 15[:1]),"
+    },
+    {
+      "id": "F8",
+      "layer": "rashiEn",
+      "paths": ["rashi[54].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English exchanged with the line for n=44 (P7)",
+      "quote": "except at its end, as it is written (Deuteronomy 15[:1]),",
+      "hebrew": {"src": "r", "lines": [54], "quote": "שכרו אם עסק בתורה קודם לשכר"},
+      "problem": "Rashi 54's Hebrew says its reward comes before the reward for action if one engaged in Torah (שכרו אם עסק בתורה קודם לשכר). The English shown is the translation of Rashi 44 (except at its end, as written in Deuteronomy 15), so it does not match the line.",
+      "fix": "its reward, if he engaged in Torah, comes before the reward"
+    },
+    {
+      "id": "F9",
+      "layer": "writeup",
+      "paths": ["sugyot[2].argumentFlow[1].text"],
+      "severity": "S2",
+      "rule": "S2 wrong layer credited (Rashi credited as Gemara)",
+      "quote": "The Gemara states: the few sins that they have are collected from them",
+      "hebrew": {"src": "r", "lines": [11], "quote": "נפרעין מן הצדיקים מעט"},
+      "problem": "The statement that the few sins are collected from the righteous and they are then wholly clean is Rashi's explanation of 'its branch is cut off' (Rashi 11-12), not Gemara text. The write-up credits the Gemara with Rashi's gloss.",
+      "fix": "Rashi explains: the few sins that they have are collected from them, and they are then wholly clean."
+    },
+    {
+      "id": "F10",
+      "layer": "writeup",
+      "paths": ["sugyot[2].finalRuling"],
+      "severity": "S2",
+      "rule": "S2 P3 bottom line filled in on an aggadic topic, and the halacha claim is not stated by the lines",
+      "quote": "The halacha follows this conclusion",
+      "hebrew": {"src": "g", "lines": [27], "quote": "אלעזר ברבי צדוק למה צדיקים נמשלים"},
+      "problem": "This topic is a parable (the tree comparison) about reward and suffering in this world. Its lines state no halachic ruling, and the topic's own learning.resolution does not call one. P3 says finalRuling must be empty for narrative or analytical topics; here it attributes a halacha to the lines.",
+      "fix": "Leave finalRuling empty (\"\")."
+    },
+    {
+      "id": "F11",
+      "layer": "writeup",
+      "paths": ["sugyot[2].learning.takeaway.text"],
+      "severity": "S2",
+      "rule": "S2 claim that rests outside the page (beyond the page), a later-practice claim not on these lines",
+      "quote": "This became the accepted practice in later generations.",
+      "hebrew": {"src": "g", "lines": [27], "quote": "אלעזר ברבי צדוק למה צדיקים נמשלים"},
+      "problem": "Nothing on lines 26-40 says that the view of Rabbi Elazar son of Rabbi Tzadok became accepted practice in later generations. The sentence is outside knowledge presented as the content of the page, and no line or Rashi entry supports it.",
+      "fix": "Delete the second sentence; the takeaway ends at 'by what they lead to in the end.'"
+    },
+    {
+      "id": "F12",
+      "layer": "writeup",
+      "paths": ["sugyot[0].learning.coreMove", "sugyot[0].visualizableElements[0].item"],
+      "severity": "S3",
+      "rule": "S3 wording (a scale has two pans, merit and guilt; the Hebrew speaks of two sides, half and half)",
+      "quote": "the three sides are not even",
+      "hebrew": {"src": "g", "lines": [20], "quote": "וניהוי כמחצה עונות"},
+      "problem": "The coreMove and the visual both speak of three sides or three even sides for the scale. The Hebrew speaks of two sides, half sins and half merits. A learner could be misled about the picture, but the meaning of the Gemara is not changed.",
+      "fix": "'the two sides are not even' and 'A scale with two even pans, merit and guilt'.",
+      "doubt": true
+    }
+  ],
+  "counts": {"writeupFieldsChecked": 572, "rashiLinesChecked": 62, "segmentsChecked": 15},
+  "notChecked": [
+    "The list docs/terminology.md is not in my folder, so P18 was not checked against it. I looked for stiff translation words in our text; 'Sabbatical years' and 'Jubilee' are used and I could not judge them against the list.",
+    "Verse references (Ecclesiastes 9:18, 4:12; Ezekiel 33:12; Job 8:7; Proverbs 14:12, 17:14; Psalms 105:44-45; Isaiah 55:1; Numbers 15:18; Deuteronomy 14:22, 15:1) were checked from my own knowledge of the text, not by looking them up in a source in this folder.",
+    "The Rashi placement of n=1 (its opening words 'לפי שהעולם נידון אחר רובו' are on l06 while its lemma 'יראה אדם עצמו' is on l01) was read as acceptable and not filed; it is shown under l06 only.",
+    "Rashi n=62 (the catchword 'לא') and the Gemara catchword l53 were treated as the page-end catchword under P1 and P14, not as findings.",
+    "The Gemara English of the segments was read against the Hebrew for speakers, verse numbers and bold words; no error was found there (no segmentEn finding filed)."
+  ]
+}

@@ -1,0 +1,347 @@
+{
+ "reviewId": "mc1-35b-d1",
+ "daf": "35b",
+ "pageReading": "Lines 1-3: end of the necessity argument begun on the previous amud: a man bound by mitzvot yes, a woman no; if only this case were taught, loss of life explains the pity on her, but not the other two; so it was needed. Lines 3-7: the Mishnah's exceptions are quoted; impurity for the dead is clear from \"sons of Aaron\"; the Gemara asks for the source of rounding and destroying. Lines 7-11: the two are in one verse, whoever is in destroying is in rounding, women are not in destroying so not in rounding. Lines 11-16: not in destroying by reasoning (no beard) or by the change from plural to singular: your beard and not your wife's. Lines 16-18: objection from a baraita that the beard of a woman or eunuch is a beard for all their matters. Lines 18-21: Abaye: not for destroying, since corner is learned from corner of the sons of Aaron, where women are exempt. Lines 21-25: Gemara: if \"sons of Aaron\" covers the whole passage, a kal vachomer from priests is enough. Lines 25-26: without the gezeirah shavah one would say the subject was interrupted. Lines 26-32: say so now too, and the gezeirah shavah is needed for the baraita of scissors, malket and rahitni, and razor. Lines 32-33: \"corner of your beard\" teaches two things. Lines 33-42: Mar Zutra: the baraita is for impurity of nega'im; that is explicit; rather for purification; that is obvious; it was needed since one might split the verse and return to the man for the beard (Rashi: back to impurity). Lines 42-46: Isi: women are exempt from making a bald spot, from sons and not daughters, while \"a holy people\" covers cutting. Lines 46-49: cutting is included since it applies with and without hair. Lines 49-50: perhaps sons excludes from both and \"holy people\" is about scoring; Isi holds that scoring and cutting... cut off. Line 51: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "אימא לא צריכא"
+   },
+   "problem": "The passage ends with \"it was necessary\". Nothing on the page speaks of later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states: because of this the Merciful One made him liable to pay kofer.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "משום הכי חייביה רחמנא לשלם כופר"
+   },
+   "problem": "The statement about paying kofer is Rashi's comment, not words of the Gemara. The topic's own display.whats credits it to Rashi.",
+   "fix": "Rashi explains: because of this the Merciful One made him liable to pay kofer."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three stand in one verse",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "לא תקיפו פאת ראשכם ולא תשחית את פאת זקנך"
+   },
+   "problem": "The verse holds two prohibitions, rounding and destroying. Impurity for the dead is in another verse.",
+   "fix": "The two stand in one verse"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three prohibitions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "לא תקיפו פאת ראשכם ולא תשחית את פאת זקנך"
+   },
+   "problem": "The Gemara joins two prohibitions that stand in one verse, not three.",
+   "fix": "two prohibitions"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The source for the other three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "אלא בל תקיף ובל תשחית מנלן"
+   },
+   "problem": "The question is about the other two, rounding and destroying.",
+   "fix": "The source for the other two"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[0].item",
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "לא תקיפו פאת ראשכם ולא תשחית את פאת זקנך"
+   },
+   "problem": "Both fields say that three prohibitions are in one verse. The verse quoted has two.",
+   "fix": "One verse with two prohibitions side by side; The two are in one verse"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "אלא בל תקיף ובל תשחית מנלן"
+   },
+   "problem": "\"From where do we know it?\" is the Gemara's question about the Mishnah, not words of the Mishnah.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "just as women are obligated there, they are exempt here",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "מה להלן נשים פטורות אף כאן נשים פטורות"
+   },
+   "problem": "Abaye says women are exempt there, among the priests. The word \"obligated\" reverses the premise and breaks the comparison.",
+   "fix": "just as women are exempt there, they are exempt here"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "אי לאו ג\"ש הוה אמינא הפסיק הענין"
+   },
+   "problem": "The answer is given by the unnamed Gemara. Abaye is named only for the statement on lines 18 to 21, and the write-up's own summary of this step says the Gemara answers.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: Isi includes women in cutting",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49,
+     50
+    ],
+    "quote": "קסבר איסי שריטה וגדידה"
+   },
+   "problem": "No ruling is stated on these lines. This is the explanation of one tanna's view, and it is still under challenge with the answer cut off at the end of the amud.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English for the line",
+   "quote": "on her chin, the signs of her affliction are by the law of scalls of the beard",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "דאיכא איבוד נשמה משום הכי חייביה רחמנא לשלם כופר"
+   },
+   "problem": "The English belongs to Rashi line 45. This line explains \"loss of life\" and kofer, and opens the comment on rounding.",
+   "fix": "\"Because there is loss of life\" - because of this the Merciful One made him liable to pay kofer [ransom]: \"Rounding"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English for the line",
+   "quote": "because of this the Merciful One made him liable to pay kofer [ransom]",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "בזקנה הוו סימני נגעה כדין נתקי זקן"
+   },
+   "problem": "The English belongs to Rashi line 1. This line says that the signs of her affliction follow the law of scalls of the beard.",
+   "fix": "on her chin, the signs of her affliction are by the law of scalls of the beard:"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English for the line",
+   "quote": "and the gezeirah shavah comes to apply what is said of priests",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "בהשחתה שע\"י גילוח וכיון דאיכא"
+   },
+   "problem": "The English belongs to Rashi line 27. This line says \"for destroying that is done by shaving; and since there is\".",
+   "fix": "for destroying that is done by shaving; and since there is something"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English for the line",
+   "quote": "for destroying that is done by shaving; and since there is something",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "ואתיא ג\"ש ליתן האמור של כהנים"
+   },
+   "problem": "The English belongs to Rashi line 20. This line says that the gezeirah shavah comes to apply what is said of priests.",
+   "fix": "and the gezeirah shavah comes to apply what is said of priests"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "when she becomes impure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47
+    ],
+    "quote": "לטהרת נגעים לכשתטהר"
+   },
+   "problem": "The Hebrew says \"when she becomes pure\". The comment is about the purification of a metzora.",
+   "fix": "that when she becomes pure"
+  },
+  {
+   "id": "F16",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-035b-l21].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording slip",
+   "quote": "with regard to the entire manner",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-035b-l21",
+    "quote": "אכוליה ענינא כתיב"
+   },
+   "problem": "The Hebrew means the entire matter or passage. \"Manner\" is a slip for \"matter\".",
+   "fix": "with regard to the entire matter"
+  },
+  {
+   "id": "F17",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-035b-l29].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 gloss differs from Rashi on the page",
+   "quote": "with tweezers,</b> which uproot hairs",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-035b-l29",
+    "quote": "במלקט וברהיטני"
+   },
+   "problem": "Rashi lines 22 to 24 explain malket as a plane used by sword polishers, not tweezers that uproot hairs. The point of the baraita is unchanged.",
+   "fix": "with a malket, a plane used by sword polishers",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 79,
+  "rashiLinesChecked": 67,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page",
+  "The Old French word in Rashi line 64, beyond its general sense",
+  "The Tosefta reference in the shown English of segment l16"
+ ]
+}

@@ -1,0 +1,305 @@
+{
+ "reviewId": "mc1-39b-d2",
+ "daf": "39b",
+ "pageReading": "Lines 1-3: end of the Gemara on Rav's garden beds (four sides and middle would be well; here for beauty or the attendant). 3-7: Mishnah, one mitzvah. 7-12: contradiction from the list of fruits in this world. 12-16: Rav Yehuda, one beyond merits; challenge; Rav Shemaya, tips an even balance. 16-23: contradiction from merits versus sins. 23-25: Abaye, good day and bad day; Rava, Rabbi Yaakov's view. 26-36: baraita of Rabbi Yaakov and the son who fell. 37-43: was there such an incident, thoughts of sin or idolatry. 43-47: Rabbi Elazar, messengers not harmed; rickety ladder; Shmuel. 47-50: Rav Yosef on Acher; two reports. 50-53: Rav Tuvi bar Rav Kisna and Rava. 53-56: Rabbi Chanina bar Pappi, cut off at 'two'; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "it is permitted to sow kilayim outside the Land",
+   "problem": "Rashi says forbidden (שאסור), not permitted.",
+   "fix": "we would learn from it that it is forbidden to sow kilayim outside the Land. But now that he sowed each",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     3
+    ],
+    "quote": "שאסור לזרוע כלאים"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "we would then learn that sowing kilayim outside the Land is permitted",
+   "problem": "Rashi says we would learn it is forbidden; the same topic's whats and quiz say forbidden.",
+   "fix": "we would then learn that sowing kilayim outside the Land is forbidden.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     3
+    ],
+    "quote": "שאסור לזרוע כלאים"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 later practice added",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "Nothing on the page or in Rashi mentions the Rambam or any ruling.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "משום טרחא"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "bad day, in that he is paid the reward of his mitzvot here,",
+   "problem": "The English belongs to another Rashi line (34); this line is the Mishnah heading and 'one who does one mitzvah, it is explained'.",
+   "fix": "Mishnah. \"One who does one mitzvah\" - it is explained",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8,
+     8
+    ],
+    "quote": "העושה מצוה אחת"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "Mishnah. \"One who does one mitzvah\" - it is explained",
+   "problem": "The English belongs to line 8; this line says a bad day, in that he is paid the reward of his mitzvot here.",
+   "fix": "bad day, in that he is paid the reward of his mitzvot here,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34,
+     34
+    ],
+    "quote": "שמשלמין לו שכר מצותיו כאן"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "that he takes reward for it, is about a sin that came to his hand,",
+   "problem": "The English belongs to line 60; this line says his sins, and this is the preparing of a good day for him for the World to Come.",
+   "fix": "his sins, and this is the preparing of a good day for him for the World to Come.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31,
+     31
+    ],
+    "quote": "וזהו תקון"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "his sins, and this is the preparing of a good day for him for the World to Come.",
+   "problem": "The English belongs to line 31; this line says he takes reward for it, refers to a sin that came to his hand.",
+   "fix": "that he takes reward for it, is about a sin that came to his hand,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60,
+     60
+    ],
+    "quote": "בעבירה שבא לידו"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yaakov",
+   "problem": "The answer that it tips an even balance is Rav Shemaya's, not Rabbi Yaakov's.",
+   "fix": "Rav Shemaya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "אמר רב שמעיה"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].argumentFlow[7].label",
+    "sugyot[1].argumentFlow[7].text",
+    "sugyot[1].misconceptions[1].correction",
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Shemaya",
+   "problem": "Rava says the other teaching follows Rabbi Yaakov, who holds there is no reward for a mitzvah in this world, not Rav Shemaya. Rashi says the same.",
+   "fix": "Rabbi Yaakov",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "הא מני רבי יעקב"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three reports",
+   "problem": "The Gemara gives only two reports (two 'some say') of what Acher saw.",
+   "fix": "two reports",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "איכא דאמרי כי האי גוונא"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Acher",
+   "problem": "The step is the Gemara's report of what some say; Acher does not speak it.",
+   "fix": "Gemara, citing those who say",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "איכא דאמרי כי האי גוונא"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The passage is aggadic; nothing states a halachic ruling.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "אילמלי דרשיה אחר להאי קרא"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states: for forbidden relations.",
+   "problem": "The Gemara says only that a noblewoman demanded him; 'for forbidden relations' is Rashi's gloss.",
+   "fix": "Rashi explains: for forbidden relations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     53,
+     53
+    ],
+    "quote": "תבעתיה ההיא מטרוניתא"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-039b-l47].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 loose gloss",
+   "quote": "where a son went up to the roof on his father",
+   "problem": "The story on this page has the son climb to the top of a building (birah) for chicks; 'roof' is a loose added detail.",
+   "fix": "where a son climbed the building at his father's word",
+   "doubt": true,
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-039b-l47",
+    "quote": "כִּי הַאי גַוְונָא"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 170,
+  "rashiLinesChecked": 64,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Printed Vilna letters against a scan",
+  "Verse wording checked from memory only, not against a Tanakh text"
+ ]
+}

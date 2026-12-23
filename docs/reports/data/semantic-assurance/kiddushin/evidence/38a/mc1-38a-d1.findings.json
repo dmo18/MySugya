@@ -1,0 +1,355 @@
+{
+ "reviewId": "mc1-38a-d1",
+ "daf": "38a",
+ "pageReading": "Lines 1-3: end of a statement begun on 37b: they offered the omer, then ate. Objection to the view that the prohibition starts after inheritance and settlement: let them eat at once. Answer: they did not need to. Lines 3-11: the manna verse has two end points, reconciled: Moses died on 7 Adar and the manna stopped falling, and what was in the vessels lasted until 16 Nisan. Lines 11-15: another baraita: forty years less thirty days, explained by the taste of manna in the cakes from Egypt. Lines 15-27: another baraita: Moses died on 7 Adar, derived by counting thirty-three days (thirty of weeping, three before the crossing) back from 10 Nisan. Lines 27-33: he was born on 7 Adar, from the word today; God fills the years of the righteous. Lines 33-40: baraita, Rabbi Shimon ben Yochai: three mitzvot commanded on entry apply in the Land and outside; a fortiori from chadash (lighter in three points) to kilayim, and to orlah in two. Line 40: Rabbi Elazar son of Rabbi Shimon begins to speak. Line 41: catchword; his statement is left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added general rule beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "עוגות שהוציאו ממצרים טעמו בהם טעם מן"
+   },
+   "problem": "Nothing in the topic speaks of doubt or stringency. The baraita only explains the forty years through the taste of manna in the cakes.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "לא הוו צריכי"
+   },
+   "problem": "The page says only that the people did not need the produce. It says nothing about any practice in later generations.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "If the new crop was not yet permitted, why did the people not eat",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "ניכול לאלתר"
+   },
+   "problem": "The question is raised on the view that the prohibition begins only after inheritance and settlement, so the new crop was not yet forbidden. \"Not yet permitted\" reverses the premise and makes the question senseless.",
+   "fix": "If the new crop was not yet forbidden, why did the people not eat from the produce of the land at once?"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S3",
+   "rule": "S3 added gloss",
+   "quote": "the barley offering",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "אקרוב עומר"
+   },
+   "problem": "The page does not say that the omer is of barley. It is a correct gloss, placed unmarked in the step that renders the Gemara.",
+   "fix": "They offered the omer, and then they ate."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Mishnah starts from the tenth of the first month",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15
+    ],
+    "quote": "תניא אידך"
+   },
+   "problem": "The passage is a baraita, introduced by \"it was taught in another\"; there is no Mishnah here.",
+   "fix": "The baraita starts from the tenth of the first month"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three dates come from different kinds of evidence",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "בשבעה באדר מת משה ובשבעה באדר"
+   },
+   "problem": "The baraita establishes two dates, the death and the birth. The sentence itself goes on to list only two.",
+   "fix": "The two dates come from different kinds of evidence"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Which three periods make up the thirty-three days",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "צא מהן שלשים ושלשה ימים"
+   },
+   "problem": "The thirty-three days are made of two periods, thirty days of weeping and three days before the crossing, as the answer beside it says.",
+   "fix": "Which two periods make up the thirty-three days that are counted back?"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "הא למדת שבשבעה באדר מת"
+   },
+   "problem": "The topic derives dates from verses. No halachic ruling is stated on its lines, so the bottom line must be empty.",
+   "fix": "Leave the field empty."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Elazar ben Yochai",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "תניא ר\"ש בן יוחי אומר"
+   },
+   "problem": "The speaker is Rabbi Shimon ben Yochai. The page summary and the shown English also name him so.",
+   "fix": "Rabbi Shimon ben Yochai"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].argumentFlow[4].label",
+    "sugyot[2].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Shimon son of Rabbi Elazar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "רבי אלעזר ברבי שמעון אומר"
+   },
+   "problem": "The Hebrew names Rabbi Elazar son of Rabbi Shimon. The names of father and son are exchanged, also in what is presented as the closing words of the amud.",
+   "fix": "Rabbi Elazar son of Rabbi Shimon"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 English of another line",
+   "quote": "[of twenty-nine days]: \"Three mitzvot\" - chadash",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "הכינו להם צדה לדרך ג' ימים ובשלישי"
+   },
+   "problem": "The English belongs to Rashi line 23. This line speaks of preparing provisions for three days.",
+   "fix": "they prepared provisions for themselves for the journey for three days, and on the third"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 English of another line",
+   "quote": "they prepared provisions for themselves for the journey",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "שלש מצות. חדש וערלה"
+   },
+   "problem": "The English belongs to Rashi line 16. This line ends the note on short Adar and opens the comment naming the three mitzvot.",
+   "fix": "[of twenty-nine days]: \"Three mitzvot\" - chadash [the new crop], orlah [the fruit of a tree's first years]"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 English of another line",
+   "quote": "if one sowed wheat and grape seed, the vines are forbidden",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "בכניסתן לארץ. שהרי במדבר"
+   },
+   "problem": "The English belongs to Rashi line 36. This line reads: and kilayim; when they entered the Land, for in the wilderness.",
+   "fix": "and kilayim [forbidden mixtures of species]: \"When they entered the Land\" - for in the wilderness"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 English of another line",
+   "quote": "\"When they entered the Land\" - for in the wilderness",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "זרע חטה וחרצן אסורים הגפנים"
+   },
+   "problem": "The English belongs to Rashi line 24. This line speaks of sowing wheat and grape seed, by which the vines are forbidden.",
+   "fix": "if one sowed wheat and grape seed, the vines are forbidden"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 reversed term",
+   "quote": "\"And they are permitted for benefit\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "ואסורין בהנאה"
+   },
+   "problem": "The Hebrew says that they are forbidden for benefit. The English says the opposite.",
+   "fix": "forever: \"And they are forbidden for benefit\" - as it is written"
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 correct clarifying word without brackets",
+   "quote": "for the weeping over Moses",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "מואב לבכי ומשנצטוה"
+   },
+   "problem": "The words \"over Moses\" are not in this line. They are correct but should be in brackets.",
+   "fix": "for the weeping [over Moses]"
+  },
+  {
+   "id": "F17",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-038a-l35].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 added gloss that departs from Rashi",
+   "quote": "as it does not apply to grain that grows after the",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-038a-l35",
+    "quote": "שֶׁאֵין אִיסּוּרוֹ אִיסּוּר\nעוֹלָם"
+   },
+   "problem": "The gloss says the prohibition is not permanent because grain that grows after the omer is outside it. Rashi (entries 29 and 30) gives another reason: the prohibition lasts only until the sixteenth of Nisan, as the verse says \"until this very day\". The gloss suggests that later grain is never forbidden.",
+   "fix": "as it lasts only until the sixteenth of Nisan",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 380,
+  "rashiLinesChecked": 47,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page: no scan in the packet.",
+  "Verse citations and quotations were checked from memory only, since no other source may be opened."
+ ]
+}

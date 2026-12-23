@@ -1,0 +1,368 @@
+{
+ "reviewId": "mc1-32b-d1",
+ "daf": "32b",
+ "pageReading": "Lines 1-3: Rava's words continue from 32a: here, is it his Torah? Rava then goes back and says yes, it is his, from Psalms 1:2. Lines 3-11: the Gemara objects from Rava, who served at his son's wedding and was angry at Rav Mari and Rav Pinchas son of Rav Chisda for not standing, and from Rav Pappa, angry at Rabbi Yitzchak son of Rav Yehuda. Answer: even so, they had to show honor (Rashi: move slightly as if to stand). Lines 11-14: Rav Ashi: even if a rabbi can forgo his honor, a Nasi cannot. Lines 14-32: objection from Rabban Gamliel serving at his son's wedding: Rabbi Eliezer declines, Rabbi Yehoshua accepts and argues from Abraham, Rabbi Tzadok argues from God, who sets a table for all. Lines 32-36: Rav Ashi is restated: even if a Nasi can, a king cannot (Deuteronomy 17:15). Lines 36-50: baraita on Leviticus 19:32: an elder is a wise man, not an ashmai; Rabbi Yosei HaGelili: one who acquired wisdom; not from a distance, not with money, not in lavatory or bathhouse, not closing the eyes; Rabbi Shimon ben Elazar: an elder should not trouble others; Isi ben Yehuda: every hoary head. Lines 50-54: first tanna and Rabbi Yosei HaGelili differ on young and wise. Rabbi Yosei HaGelili reasons from the separation of the two terms; the first tanna says it is to place elder next to fear. The first tanna's own reason is begun and cut off. Line 55 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line (P7)",
+   "quote": "holds: young and wise, no\" - and this is what the first tanna",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "שלא עמדתם מפני ורבנן חביריכם"
+   },
+   "problem": "The English is not a translation of this Hebrew line; it belongs to Rashi line 40.",
+   "fix": "so that you did not stand before me, and are the Sages, your colleagues"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line (P7)",
+   "quote": "so that you did not stand before me, and are the Sages, your colleagues",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "סבר יניק וחכים לא"
+   },
+   "problem": "The English is not a translation of this Hebrew line; it belongs to Rashi line 5.",
+   "fix": "holds: young and wise, no\" - and this is what the first tanna"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line (P7)",
+   "quote": "Rabbi Yosei disagrees about an ashmai elder too, for if",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "אמרו לו בערביים חשדתנו שמשתחוים"
+   },
+   "problem": "The English is not a translation of this Hebrew line; it belongs to Rashi line 58.",
+   "fix": "They said to him, \"Did you suspect us of being Arabs, who bow down"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line (P7)",
+   "quote": "They said to him, \"Did you suspect us of being Arabs, who bow down",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "רבי יוסי אזקן אשמאי נמי פליג"
+   },
+   "problem": "The English is not a translation of this Hebrew line; it belongs to Rashi line 12.",
+   "fix": "Rabbi Yosei disagrees about an ashmai elder too, for if"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line (P7)",
+   "quote": "Learn from this that they are two matters, and this is what it says: \"Before",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "אין זקן אלא זקן שהוא חכם"
+   },
+   "problem": "The English is not a translation of this Hebrew line; it belongs to Rashi line 53.",
+   "fix": "is saying: An elder is none other than an old man who is wise,"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line (P7)",
+   "quote": "is saying: An elder is none other than an old man who is wise,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53
+    ],
+    "quote": "תרתי מילי נינהו"
+   },
+   "problem": "The English is not a translation of this Hebrew line; it belongs to Rashi line 41.",
+   "fix": "Learn from this that they are two matters, and this is what it says: \"Before"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states this as moving a little, as if wanting to stand.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "לנוע מעט כאילו רוצה לעמוד מפניו"
+   },
+   "problem": "The Gemara says only that they needed to show him honor. The description of moving a little is Rashi's.",
+   "fix": "Rashi explains this as moving a little, as if wanting to stand."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara, citing an incident",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "אמר להם רבי צדוק"
+   },
+   "problem": "These words are spoken by Rabbi Tzadok, not by the Gemara.",
+   "fix": "Rabbi Tzadok"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rabbi Shimon HaGelili",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "רבי יוסי הגלילי אומר"
+   },
+   "problem": "The Sage who says that an elder is one who acquired wisdom is Rabbi Yosei HaGelili.",
+   "fix": "Rabbi Yosei HaGelili"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rabbi Yosei ben Elazar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "רבי שמעון בן אלעזר אומר"
+   },
+   "problem": "The teaching that an elder should not trouble others is by Rabbi Shimon ben Elazar.",
+   "fix": "Rabbi Shimon ben Elazar"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49
+    ],
+    "quote": "מנין לזקן שלא יטריח"
+   },
+   "problem": "Nothing on the page mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "The baraita accepts this from the words",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "יכול יעצים עיניו כמי שלא ראהו ת\"ל תקום ויראת"
+   },
+   "problem": "The baraita raises closing one's eyes as a possibility and rejects it from the verse. It does not accept it.",
+   "fix": "The baraita rejects this from the words \"and you shall fear your God\", said about a matter given over to the heart."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "מה קימה שאין בה חסרון כיס"
+   },
+   "problem": "The page states no halachic decision. The baraita's derivation is presented as decided halacha, while the topic's resolution leaves more than one opinion.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three separate terms mean three separate matters",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     53
+    ],
+    "quote": "דהאי לאו האי והאי לאו האי"
+   },
+   "problem": "The argument concerns two terms, hoary head and elder. Rashi says they are two matters (תרתי מילי נינהו).",
+   "fix": "two separate terms mean two separate matters"
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Gemara does not decide between the three views on this amud.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50,
+     51
+    ],
+    "quote": "רבי יוסי הגלילי היינו תנא קמא איכא בינייהו"
+   },
+   "problem": "This topic compares two views only, those of the first tanna and Rabbi Yosei HaGelili.",
+   "fix": "The Gemara does not decide between the two views on this amud."
+  },
+  {
+   "id": "F16",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-032b-l08].en"
+   ],
+   "severity": "S2",
+   "rule": "P8 and P10, person named differently from the Hebrew",
+   "quote": "for Rav Yitzḥak, son of Rav Yehuda, and he did not stand",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-032b-l08",
+    "quote": "לְרַבִּי יִצְחָק"
+   },
+   "problem": "The Hebrew, pointed and printed (לר' יצחק), names him Rabbi Yitzchak. The shown English calls him Rav, and so disagrees with the write-up, which follows the Hebrew.",
+   "fix": "he poured a cup for Rabbi Yitzḥak, son of Rav Yehuda",
+   "doubt": true
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "After an objection from Rabban Gamliel, who served drinks at his son's wedding",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "מיתיבי מעשה ברבי אליעזר"
+   },
+   "problem": "It can be read as if Rabban Gamliel raised the objection. The Gemara objects from an incident about him.",
+   "fix": "After an objection from an incident in which Rabban Gamliel served drinks at his son's wedding"
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].speaker"
+   ],
+   "severity": "S3",
+   "rule": "S3 loose speaker label",
+   "quote": "Rav Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "אלא אי איתמר הכי איתמר אמר רב אשי"
+   },
+   "problem": "The opening words of this step, \"Rather, if it was said, it was said like this\", are the Gemara's restatement, not Rav Ashi's own words.",
+   "fix": "Gemara, restating Rav Ashi",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 506,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "What the cut-off last sentence says beyond the neighbouring lines in the packet"
+ ]
+}

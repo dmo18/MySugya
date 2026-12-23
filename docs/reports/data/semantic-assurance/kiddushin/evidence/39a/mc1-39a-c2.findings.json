@@ -1,0 +1,270 @@
+{
+ "reviewId": "mc1-39a-c2",
+ "daf": "39a",
+ "pageReading": "Lines 1-5: continuation of Ulla's challenge (teach orla and kilayim with one wording); Shmuel told Rav Anan to do so; Mar son of Rabbana teaches leniently 'gathers' for both, not by hand. 5-9: Levi asks Shmuel to supply doubtful fruit; Rav Avya and Rabba bar Rav Chanan supply each other; the sharp ones of Pumbedita say no orla abroad. 9-13: Rabbi Yochanan's reply to Rav Yehuda. 13-19: baraita from Rabbi Eliezer the Great; mishnah 'even chadash' reread as 'chadash'. 19-25: Rabbi Asi: law to Moses; Rabbi Zeira objects from baraita; doubtful permitted, certain forbidden. 25-35: lashes for kilayim, vineyard vs grafting, Shmuel's comparison, 'your field' excludes seeds. 35-43: Rav Chanan and Rav Anan and two sowers; Rabbi Yoshiya. 43-52: Rav Yosef mixes seeds, distinguishes vineyard, retracts from Rav's garden; Abaye's reply cut off. 53 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].display.hint",
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "problem": "The page and Rashi (orla and kilayim) speak of two cases, 'this and that', not three.",
+   "fix": "two cases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "או זה וזה"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction",
+   "quote": "Rabbi Zeira challenges him from the stringent treatment of doubtful orla",
+   "problem": "Rabbi Zeira's challenge rests on the lenient treatment of doubtful orla outside Eretz Yisrael (permitted in Syria, one goes down and gathers outside).",
+   "fix": "Rabbi Zeira challenges him from the lenient treatment of doubtful orla.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "ספק ערלה בארץ אסור בסוריא מותר"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The page states no halakhic decision that the law follows this; it is one view, and the sharp ones of Pumbedita and Rabbi Eliezer the Great differ.",
+   "fix": "Empty, or name it only as Rabbi Yochanan's view without saying the halacha follows it.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "ספיקא מותר ודאה אסור"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "problem": "The statement is made by Rabbi Asi in the name of Rabbi Yochanan, not by the anonymous Gemara.",
+   "fix": "Rabbi Asi, in the name of Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "אמר רבי אסי אמר רבי יוחנן"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that Noah and his sons were already commanded about them",
+   "problem": "The Gemara here says only 'statutes I have already laid down for you'; Noah and his sons come from Rashi.",
+   "fix": "Rashi explains that Noah and his sons were already commanded about them.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "שהזהיר את נח ובניו"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations",
+   "problem": "The amud ends with Abaye's reply unfinished and says nothing about later practice.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     52
+    ],
+    "quote": "אמר ליה אביי בשלמא אי אשמעינן"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye, citing a mishnah",
+   "problem": "The proposal is made by one of Rav Chanan and Rav Anan to the other; Abaye is not present and no mishnah is cited.",
+   "fix": "One of Rav Chanan and Rav Anan, unnamed",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38
+    ],
+    "quote": "ניתי מר נשמתיה"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed meaning",
+   "quote": "since they are stringent about it",
+   "problem": "מקילין means they are lenient, not stringent.",
+   "fix": "in public, since they are lenient about it. And similarly",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "הואיל ומקילין בה"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "from \"you shall not sow your vineyard",
+   "problem": "This line says 'we say in Nedarim (23b), about another'; the English shown belongs to Rashi line 54.",
+   "fix": "we say in Nedarim (daf 23b), about another",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "אמרי' בנדרים"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "we say in Nedarim (daf 23b), about another",
+   "problem": "This line reads 'him (Deuteronomy 22) from you shall not sow your vineyard'; the English shown belongs to Rashi line 9.",
+   "fix": "him (Deuteronomy 22[:9]) from \"you shall not sow your vineyard",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54
+    ],
+    "quote": "מלא תזרע כרמך"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "grafting. And from here we derive in Sanhedrin",
+   "problem": "This line says 'about it, that it must be put away: Even chadash'; the English shown belongs to Rashi line 38.",
+   "fix": "about it, that it must be put away: \"Even chadash [the new crop]\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "שטעונין גניזה"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "about it, that it must be put away",
+   "problem": "This line says 'grafting. And from here we derive in Sanhedrin'; the English shown belongs to Rashi line 19.",
+   "fix": "grafting. And from here we derive in Sanhedrin",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "ומהכא נפקא לן בסנהדרין"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-039a-l05].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 overbroad added gloss",
+   "quote": "There is no reason for concern with regard to",
+   "problem": "Levi asks only for fruit of doubtful status; the gloss reads as if orla outside Eretz Yisrael raises no concern at all, though certain orla is forbidden in Rashi.",
+   "fix": "There is no reason for concern with doubtful orla outside Eretz Yisrael.",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-039a-l05",
+    "quote": "סַפֵּק לִי, וַאֲנָא"
+   },
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Verse and tractate references (Nedarim 23b, Sanhedrin 60a, Orla 3:9) not checked against outside texts.",
+  "Pointed text of the printed page was not compared with a scan."
+ ]
+}

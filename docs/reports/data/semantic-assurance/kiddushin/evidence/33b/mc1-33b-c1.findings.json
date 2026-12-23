@@ -1,0 +1,242 @@
+{
+ "reviewId": "mc1-33b-c1",
+ "daf": "33b",
+ "pageReading": "L1-3: continuing the statement of Rabbi Aivu in the name of Rabbi Yannai (33a end), a scholar may stand before his teacher only morning and evening, so his honor is not more than Heaven's. L3-8: objection from Rabbi Shimon ben Elazar (an elder should not trouble people): if only twice a day it is an obligation; answer: only twice, and even so he should spare people as far as he can. L8-14: Rabbi Elazar: a scholar who does not stand before his teacher is called wicked, does not live long, forgets his learning, from Ecclesiastes; that fear is standing. L15-16: perhaps the fear of interest or weights? He learned penei penei. L16-23: does a son who is his father's teacher stand before the father? Shmuel told Rav Yehuda to stand before his father; rejected: Rav Yechezkel was a man of deeds and even Mar Shmuel stood; Shmuel meant that Rav Yehuda should stand even when the father comes from behind Shmuel, without worry for Shmuel's honor. L23-29: does the father stand before the son? Rabbi Yehoshua ben Levi: not fit to stand before my son, only for the house of the Nasi; inference that he would stand if the son were his teacher; rejected: even then no, since he is the father. L29-32: is a rider like a walker? Abaye brings the impure person under a tree and the afflicted stone; Rav Nachman bar Kohen: this says a rider is like a walker; conclude so. L32-34: standing before a Torah scroll, kal vachomer of Rabbi Chilkiya, Rabbi Simon and Rabbi Elazar. L34-38: Rabbi Ilai and Rabbi Yaakov bar Zavdi stood for Rabbi Shimon bar Abba, who gave two reasons against it; he holds like Rabbi Elazar; Abaye cursed over it. L38-44: they looked after Moses, discredit or praise; Rabbi Avdimi of Haifa's three levels: sage, head of court, Nasi. L44-46: baraita begins the list of time-bound positive mitzvot: sukkah, lulav, shofar, tzitzit; the catchword tefillin follows.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 wrong translation",
+   "quote": "is his dwelling' [Leviticus 13:46] - his dwelling [literally: his sitting] is impure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "ולא יאריך ימים אלא כצל"
+   },
+   "problem": "The English belongs to Rashi line 42 (the metzora baraita). This line is about the Ecclesiastes verse on the wicked person's days.",
+   "fix": "\"And he shall not lengthen his days\", but is like a shadow. What is the reason?"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 wrong translation",
+   "quote": "\"And he shall not lengthen his days\", but is like a shadow. What is the reason?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "מושבו מושבו טמא מכאן אמרו הטמא"
+   },
+   "problem": "The English belongs to Rashi line 6. This line says that the metzora's dwelling (sitting) is impure and introduces the impure person who sits under the tree.",
+   "fix": "is his dwelling' [Leviticus 13:46] - his dwelling [literally: his sitting] is impure. From here they said: If the impure person"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 reversed term",
+   "quote": "a impure person is sitting",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47
+    ],
+    "quote": "ואדם נושאה תחת האילן וטהור יושב"
+   },
+   "problem": "The Hebrew says a pure person (tahor) is sitting; the English says impure.",
+   "fix": "and a person is carrying it under the tree, and a pure person is sitting"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 reversed term",
+   "quote": "is one exempt to stand or not?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "מי מיחייב למיקם או לא"
+   },
+   "problem": "Rashi asks whether one is obligated to stand; the English says exempt.",
+   "fix": "is one obligated to stand or not?"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "is one exempt to stand, or not?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "מי מיחייב למיקם או לא"
+   },
+   "problem": "Rashi's words are 'is one obligated to stand or not'; the step reports the opposite term in his name.",
+   "fix": "Rashi explains: is one obligated to stand, or not?"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[3].label",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].visualizableElements[0].item",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     20
+    ],
+    "quote": "ליה שמואל לרב יהודה שיננא קום מקמי"
+   },
+   "problem": "The two sages are exchanged through the whole topic. Shmuel speaks to Rav Yehuda; Rav Yechezkel is Rav Yehuda's father, Rav Yehuda was his father's teacher (Rashi 15 and 16), and it is Mar Shmuel who stood before Rav Yechezkel. It also contradicts the summary, the glossary and the source notes.",
+   "fix": "Exchange the names back in every listed field: Shmuel said to Rav Yehuda, \"Stand before your father\"; even Mar Shmuel stood before Rav Yechezkel; Shmuel told Rav Yehuda not to worry about Shmuel's honor."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Chizkiyah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     43
+    ],
+    "quote": "א\"ר אבדימי דמן חיפא חכם עובר"
+   },
+   "problem": "The rule of the Nasi is part of the same teaching of Rabbi Avdimi of Haifa as the sage and the head of the court; Chizkiyah only passes it on. The steps before and after name Rabbi Avdimi.",
+   "fix": "Rabbi Avdimi of Haifa"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "עומד מלפניו מלא עיניו ואינו יושב עד שישב במקומו"
+   },
+   "problem": "Nothing on this amud mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: Standing before a teacher is an obligation",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "אלא שחרית וערבית כדי שלא יהיה כבודו"
+   },
+   "problem": "The page never says that the halacha follows this statement. The field turns the write-up's own takeaway into a ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong count, screen contradicts itself",
+   "quote": "looked at from three sides",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "כל ת\"ח שאין עומד מפני רבו"
+   },
+   "problem": "The sentence names only two sides, the student (Rabbi Elazar) and the elder (Rabbi Shimon ben Elazar), and the lines show no third side in this comparison.",
+   "fix": "The same standing is looked at from two sides"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name, P8",
+   "quote": "Shmuel's father was a man of good deeds",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "אבוך שאני רב יחזקאל דבעל מעשים הוה"
+   },
+   "problem": "The man of good deeds is Rav Yechezkel, the father of Rav Yehuda, not of Shmuel (same exchange of names as F6).",
+   "fix": "Rav Yehuda's father was a man of good deeds"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 230,
+  "rashiLinesChecked": 62,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "writeupFieldsChecked is an approximate count; every field was read.",
+  "Hebrew letters against a printed Vilna page.",
+  "What Midrash Tanchuma and Torat Kohanim say beyond Rashi's quotation of them."
+ ]
+}

@@ -1,0 +1,283 @@
+{
+ "reviewId": "mc1-36a-c2",
+ "daf": "36a",
+ "pageReading": "Lines 1: end of 35b sentence (scratching and gashing are one). 1-3: Abaye: Isi compares korchah with sons of Aaron, women exempt. 3-7: if 'sons of Aaron' governs the whole section, the comparison could be dropped, by kal vachomer. 7-9: without it one would say the matter was interrupted. 9-10: say so anyway, and the comparison is needed for a baraita. 10-23: baraita: liable for each bald spot, the whole head, Israel from priests by korchah, and over the dead. 23-24: kerach could have been written, so two things are learned. 24-27: Rava compares 'between your eyes' with tefillin; he does not derive from korchah. 28-31: Abaye: tefillin's place is learned from here, height of the head. 31-36: what do Abaye and Rava do with 'You are sons'? Baraita, Rabbi Yehuda: sons only when behaving as sons. 36-39: Rabbi Meir: sons either way, four verses. 40-44: Gemara shows why each further verse is needed. 45-47: Mishnah: eight offering acts apply to men not women, except sota and nazirite wave. 47-53: Gemara sources each: sons of Israel (laying, waving), sons of Aaron (bringing near, handful, burning), pinching compared to burning; receiving, cut off at 53-54.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "women are obligated from the ban on baldness",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "מה להלן נשים פטורות אף כאן נשים פטורות"
+   },
+   "problem": "The page says Isi holds that women are exempt, not obligated.",
+   "fix": "Which shared words show Isi that women are exempt from the ban on baldness: \"baldness\" or \"between your eyes\"?"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "since a Mishnah uses it for other details",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "מיבעי ליה לכדתניא"
+   },
+   "problem": "The source that uses the comparison is a baraita (כדתניא), not a Mishnah.",
+   "fix": "since a baraita uses it for other details"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "רבא אמר היינו טעמא דאיסי"
+   },
+   "problem": "The page only gives two amoraic sources for Isi and states no halacha; this invents a halachic ruling from an analytical topic.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[1].misconception",
+    "sugyot[1].visualizableElements[1].item",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava says that either way you are called sons",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "רבי מאיר אומר בין כך ובין כך אתם קרוים בנים"
+   },
+   "problem": "The baraita's second opinion, with its four verses, is Rabbi Meir's, but the topic gives it to Rava throughout.",
+   "fix": "Rabbi Meir says that either way you are called sons (and Rabbi Meir in every listed field)."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name",
+   "quote": "Abaye and Rabbi Meir",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "ובין לאביי ובין לרבא"
+   },
+   "problem": "The Gemara asks what Abaye and Rava learn from \"You are sons\"; Rabbi Meir is the tanna in the baraita.",
+   "fix": "Abaye and Rava"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Meir",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "כי פלחו לעבודת כוכבים לא מיקרו בנים"
+   },
+   "problem": "The \"You might say\" about idol worship and its answer are the Gemara explaining the verses, not Rabbi Meir speaking.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "nine",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "הסמיכות והתנופות וההגשות והקמיצות והקטרות והמליקות"
+   },
+   "problem": "The Mishnah lists eight acts, not nine, and the screen's own list has eight.",
+   "fix": "eight"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "ואין בנות ישראל סומכות"
+   },
+   "problem": "Nothing on the page states or derives any rule about treating doubts stringently.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "women from \"And the sons of Aaron shall burn it\".",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "לא יקרחו קרחה בראשם"
+   },
+   "problem": "This English belongs to Rashi line 46; line 2 quotes 'They shall not make baldness on their head' regarding the priests.",
+   "fix": "(Leviticus 21), \"They shall not make baldness on their head\", regarding \"Speak to the priests\". \"That when"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "regarding \"Speak to the priests\". \"That when",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "נשים מוהקטירו אותו בני אהרן"
+   },
+   "problem": "This English belongs to Rashi line 2; line 46 says women are excluded from 'And the sons of Aaron shall burn it'.",
+   "fix": "women from \"And the sons of Aaron shall burn it\"."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "bringing near, in chapter 2 of Sota (there). \"Pinching is compared",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "מנחתן בעצמן בין כהנות בין ישראליות"
+   },
+   "problem": "This English belongs to Rashi line 44; line 36 speaks of their own meal-offerings, priestly or Israelite women alike.",
+   "fix": "their meal-offerings themselves, whether they are of priestly or of Israelite families,"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "their meal-offerings themselves, whether they are of priestly or of Israelite families,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "הגשה בפ\"ב דסוטה"
+   },
+   "problem": "This English belongs to Rashi line 36; line 44 says 'bringing near, in chapter 2 of Sota (there). Is compared'.",
+   "fix": "bringing near, in chapter 2 of Sota (there). \"Pinching is compared"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "invalid through her",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "כשרה בה להגיש"
+   },
+   "problem": "Rashi says the service is not valid (כשרה) through her; with line 29 the English says the service is 'not invalid', the opposite.",
+   "fix": "valid through her: to bring a meal-offering near at the"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 543,
+  "rashiLinesChecked": 47,
+  "segmentsChecked": 23
+ },
+ "notChecked": [
+  "Rashi's Sota page reference (14b) against that tractate, not on this page",
+  "Verse chapter numbers checked from knowledge, not from a Bible text on the page"
+ ]
+}

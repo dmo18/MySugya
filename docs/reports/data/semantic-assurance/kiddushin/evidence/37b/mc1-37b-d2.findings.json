@@ -1,0 +1,215 @@
+{
+ "reviewId": "mc1-37b-d2",
+ "daf": "37b",
+ "pageReading": "L1-3 (continuing 37a's objection that coming and dwelling are written there): the Gemara restates Rabbi Yishmael: wherever both are stated, only after inheritance and settlement. L3-8: then why did he answer Akiva's Shabbat challenge with a kal vachomer and not say he speaks of both? He gave both answers. L9-11: their dispute is whether libations were offered in the wilderness (Yishmael no, Akiva yes). L11-16: Abaye: this tanna departs from another tanna of that school, who learns every unqualified coming from the one specified. L16-26: the first says king and first fruits are two verses as one; the second says both are needed; the first says first fruits follow a fortiori from a king; the second says one would have compared them to challah. L27-38: given that bodily duties apply everywhere, why dwelling at Shabbat (else sanctification like festivals), fat and blood (else only with offerings), matzah and maror (else only with korban pesach). L38-41: coming at tefillin and firstborn donkey is for the school of Rabbi Yishmael's teaching. L41-44: fine for the one who says dwelling means wherever you dwell, that they ate of the produce on the day after Pesach and not before; 'alma' is cut off. L45 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rabbi Yishmael had three answers to the question from Shabbat",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "חדא ועוד קאמר ליה"
+   },
+   "problem": "Rabbi Yishmael gives two answers (one and another), not three. The same topic also says 'what the three disagree about', but the dispute is between two, Rabbi Yishmael and Rabbi Akiva.",
+   "fix": "two answers; 'what the two disagree about'; 'gave Rabbi Akiva two answers to the same question'."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Akiva",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "חדא ועוד קאמר ליה חדא דאנא"
+   },
+   "problem": "The step explains that Rabbi Yishmael said one thing and another to Rabbi Akiva. Rabbi Akiva is the one answered, not the speaker.",
+   "fix": "Gemara, explaining Rabbi Yishmael"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction",
+   "quote": "agrees with another tanna of the school of Rabbi Yishmael",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "מפיק מאידך תנא דבי ר' ישמעאל"
+   },
+   "problem": "Abaye says this tanna departs from (disagrees with) the other tanna. This also contradicts argumentFlow step 1 and the summary.",
+   "fix": "disagrees with another tanna of the school of Rabbi Yishmael"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed meaning",
+   "quote": "\"agrees",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "מפיק מאידך תנא מוצא מדעתו"
+   },
+   "problem": "Mapik here means departs from or disagrees with, as Rashi's next words say; the English says agrees.",
+   "fix": "where \"dwelling\" is written with \"coming\", \"departs from"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en",
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "all the seekings that you seek shall be",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "דמפרש ביה ביאת הארץ"
+   },
+   "problem": "The English of Rashi 2 and Rashi 45 is exchanged. Line 2 speaks of the verse that spells out coming to the land; line 45 cites Sanhedrin 11b on all the seekings.",
+   "fix": "rashi[2]: in which the coming to the land is spelled out, is the one that does not mean to say \"every place where you dwell\"; rashi[45]: (11b): all the seekings that you seek shall be"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en",
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "from all the comings in the Torah, for about them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "לגלגל כל י\"ד שנה ובא הכתוב להטעינם"
+   },
+   "problem": "The English of Rashi 22 and Rashi 39 is exchanged. Line 22 speaks of Gilgal and the fourteen years; line 39 of all the comings in the Torah.",
+   "fix": "rashi[22]: to Gilgal, all fourteen years, and the verse came to require; rashi[39]: from all the comings in the Torah, for about them it is stated"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "חובת הגוף נוהגת בין בא\"י"
+   },
+   "problem": "No ruling by the Rambam appears on the page.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "הואיל ובענינא דמועדות כתיבא תיבעי קידוש"
+   },
+   "problem": "Nothing on the page speaks of later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "בשלמא למ\"ד מושב כל מקום שאתם יושבים"
+   },
+   "problem": "The page states no ruling: it only says the verse is well for one view, and the discussion is cut off. The topic's own resolution says it is unfinished.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "the Mishnah is well for the one who holds that view",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "היינו דכתיב ויאכלו מעבור הארץ"
+   },
+   "problem": "What the Gemara finds well understood for that view is the verse in Joshua, not a Mishnah.",
+   "fix": "It says that the verse is well for the one who holds that view."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 53,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Verse references and Sanhedrin 11b cross reference were checked from memory only, not against a source text."
+ ]
+}

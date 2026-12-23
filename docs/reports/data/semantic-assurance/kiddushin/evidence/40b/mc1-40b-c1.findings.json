@@ -1,0 +1,329 @@
+{
+ "reviewId": "mc1-40b-c1",
+ "daf": "40b",
+ "pageReading": "Lines 1-6: the baraita begun on 40a: see yourself as half guilty and half meritorious, one deed tips you; verse of one sinner. 6-14: R. Elazar son of R. Shimon: world and individual are each judged by the majority, so one deed tips the whole world; same verse. 14-20: R. Shimon ben Yochai: righteous who rebelled at the end loses the earlier deeds, wicked who repented is not reminded; two halves of a verse. 20-22: Gemara asks why not half and half; Reish Lakish: he regrets the earlier ones. 22-26: Mishnah: Bible, Mishnah, derech eretz, threefold cord; one with none is not of the settled world. 26-40: R. Elazar son of R. Tzadok: two trees, righteous and wicked, each with a verse. 40-43: R. Tarfon (action), R. Akiva (study), all: study, since it leads to action. 43-46: baraita of R. Yosei: 40, 54, 61, 103 years; 104 asked, Jubilee releases from its start. 46-51: judgment (Rav Hamnuna) and reward of study come first, with verses. 51-52: R. Yochanan: disqualified from testimony; baraita on eating in the marketplace, some say disqualified; Rav Idi bar Avin rules like some say. 52-53: Bar Kappara on an angry person, cut off; line 53 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "יראה אדם עצמו כאילו חציו חייב וחציו"
+   },
+   "problem": "Nothing on the page speaks of later practice. The baraita only says how a person should see himself.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Shimon ben Yochai",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "שנאמר וחוטא אחד יאבד טובה הרבה"
+   },
+   "problem": "This proof is still the opening baraita. Rabbi Shimon ben Yochai first speaks on line 14.",
+   "fix": "Baraita (continued from 40a)"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "the communal is judged by his majority",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "והיחיד נידון אחר רובו"
+   },
+   "problem": "The Hebrew says the individual (hayachid), not the communal, is judged by his majority.",
+   "fix": "the individual is judged by his majority"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 under P7, English of another line",
+   "quote": "eshaloyi [steps, in Old French], the way steps are made",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "ונמצא צדיק ועל ידו כל העולם הוכרע"
+   },
+   "problem": "This English belongs to Rashi 18. Rashi 4 says that he is righteous and through him the whole world is tipped to be mostly righteous, then opens the comment on \"Let it be\".",
+   "fix": "and he is righteous, and through him the whole world has been tipped to be mostly righteous: \"Let it be\" -"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 under P7, English of another line",
+   "quote": "and he is righteous, and through him the whole world has been tipped to be mostly righteous",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "כדרך שעושין מדרגות"
+   },
+   "problem": "This English belongs to Rashi 4. Rashi 18 gives an Old French word for steps and says \"the way steps are made\".",
+   "fix": "eshaloyi [steps, in Old French], the way steps are made"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 under P7, English of another line",
+   "quote": "\"the produce of your seed\" [Deuteronomy 14:22], that each one should recognize",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "לידי מעשה. נמצאו שניהם בידו"
+   },
+   "problem": "This English belongs to Rashi 35. Rashi 25 says that both study and action are then in his hand.",
+   "fix": "to action\" - then both of them are in his hand:"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 under P7, English of another line",
+   "quote": "to action\" - then both of them are in his hand:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "תבואת זרעך שיהא כל אחד מכיר"
+   },
+   "problem": "This English belongs to Rashi 25. Rashi 35 quotes \"the produce of your seed\" and says each one should recognize his portion.",
+   "fix": "\"the produce of your seed\" [Deuteronomy 14:22], that each one should recognize"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 under P7, reversed term",
+   "quote": "exempt until they entered the land",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "נתחייבו עד שנכנסו לארץ"
+   },
+   "problem": "The Hebrew says they were not obligated in challah until they entered the land. With line 28 the English says they were not exempt until then, the opposite.",
+   "fix": "obligated until they entered the land, as it is written,"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.learnerQuestion",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].argumentFlow[5].speaker",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name, P8",
+   "quote": "Rabbi Tzadok son of Rabbi Elazar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "אמר רבי אלעזר ברבי צדוק"
+   },
+   "problem": "The speaker is Rabbi Elazar son of Rabbi Tzadok. The topic turns father and son around, against the Hebrew, the page summary and its own tag.",
+   "fix": "Rabbi Elazar son of Rabbi Tzadok"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three trees",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "ולמה רשעים דומים בעולם הזה לאילן"
+   },
+   "problem": "There are two trees, one for the righteous and one for the wicked, as the title says.",
+   "fix": "two trees"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that receiving their reward is the cutting of the branch",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "קבלת שכרם היא קציצת נופם"
+   },
+   "problem": "This is Rashi's explanation. The Gemara does not say it.",
+   "fix": "Rashi explains that receiving their reward is the cutting of the branch of the wicked"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "נענו כולם ואמרו תלמוד גדול שהתלמוד מביא לידי מעשה"
+   },
+   "problem": "No halachic ruling is stated on these lines. The elders answer a question about which is greater, and nobody says the halacha follows it.",
+   "fix": "Leave the field empty."
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-040b-l26].en"
+   ],
+   "severity": "S2",
+   "rule": "P10, mistranslated word",
+   "quote": "And your beginning was in pain",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-040b-l26",
+    "quote": "וְהָיָה רֵאשִׁיתְךָ מִצְעָר"
+   },
+   "problem": "In Job 8:7 mitz'ar means small, set against \"shall greatly increase\". The bold English has \"in pain\", which also disagrees with the write-up (\"your beginning was small\").",
+   "fix": "And your beginning was small",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-040b-l01].en"
+   ],
+   "severity": "S2",
+   "rule": "P10, mistranslated word",
+   "quote": "“But one sin destroys much good”",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-040b-l01",
+    "quote": "וְחוֹטֶא\nאֶחָד יְאַבֵּד טוֹבָה הַרְבֵּה"
+   },
+   "problem": "The verse says one sinner (vechote), not one sin. The next segment shows the same words as \"But one sinner\", and the write-up also has \"one sinner\".",
+   "fix": "“But one sinner destroys much good”",
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-040b-l51].en"
+   ],
+   "severity": "S3",
+   "rule": "P8, title differs from the print",
+   "quote": "Rabbi Idi bar Avin said:",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-040b-l51",
+    "quote": "אָמַר רַבִּי אִידִי בַּר אָבִין"
+   },
+   "problem": "The printed line 52 has Rav Idi bar Avin, as the write-up does. The pointed segment and its English have Rabbi.",
+   "fix": "Rav Idi bar Avin said:"
+  },
+  {
+   "id": "F16",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-040b-l51].en"
+   ],
+   "severity": "S3",
+   "rule": "added gloss differs from Rashi",
+   "quote": "as this individual cannot be trusted",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-040b-l51",
+    "quote": "וּפָסוּל לְעֵדוּת"
+   },
+   "problem": "The added reason is not in the Hebrew. Rashi 58 and 59 give another: he is not careful about himself and has no shame.",
+   "fix": "as he is not careful about himself and has no shame",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 572,
+  "rashiLinesChecked": 62,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page",
+  "Statements about other pages cited by Rashi or the shown English (37a, Arachin 12b, Sifrei)"
+ ]
+}
