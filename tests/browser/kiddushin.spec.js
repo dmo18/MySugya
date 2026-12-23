@@ -2,8 +2,8 @@
 import { readFileSync } from 'node:fs';
 import { test, expect } from '@playwright/test';
 
-// Kiddushin is a partial tractate that grows page by page. This spec checks what
-// is particular to that. Which pages there are, and how many topics each has,
+// Kiddushin came in page by page. This spec checks what is particular to that, and
+// holds both while pages are missing and once the tractate is whole. Which pages there are, and how many topics each has,
 // comes from the page files, so a new page is covered the day it lands. Fields
 // and Rashi associations are checked on every page by `npm run test:browser:kiddushin`.
 const DAFS = JSON.parse(readFileSync('modules/kiddushin/coverage.json', 'utf8')).enrichedDaf;
@@ -92,14 +92,26 @@ test('a page that is not here yet is never offered', async ({ page }) => {
   }
 });
 
-test('the home page says that Kiddushin is here in part', async ({ page }) => {
+// The build drops `partial` from manifest.js when the last page is in.
+const WHOLE = DAFS.length === num('82b') - num('2a') + 1;
+test(`the home page says that Kiddushin is here ${WHOLE ? 'in full' : 'in part'}`, async ({ page }) => {
   await page.goto('/index.html');
   const button = page.locator('.landing-cta-row a[href="?module=kiddushin"]');
-  await expect(button).toContainText(`Kiddushin ${SPAN}`);
+  await expect(button).toContainText(WHOLE ? 'Kiddushin' : `Kiddushin ${SPAN}`);
   await expect(button).toBeInViewport();
   const cell = page.locator('.shas-cell-live[href="?module=kiddushin"]');
-  await expect(cell).toContainText(SPAN);
-  await expect(page.locator('.tractate-card[href="?module=kiddushin"]')).toContainText('In part');
+  await expect(cell).toContainText(WHOLE ? 'Kiddushin' : SPAN);
+  const card = page.locator('.tractate-card[href="?module=kiddushin"]');
+  await expect(card).toContainText(RUN_STARTS[0]);
+  const note = page.locator('.landing-beta-note');
+  if (WHOLE) {
+    await expect(card).not.toContainText('In part');
+    await expect(note).toContainText('All of Yoma and Kiddushin are live.');
+  } else {
+    await expect(card).toContainText('In part');
+    await expect(note).toContainText('All of Yoma is live.');
+    await expect(note).toContainText('is here too');
+  }
 });
 
 test('the Kiddushin button at the top of the home page opens its first page, on a phone too', async ({ page }) => {
