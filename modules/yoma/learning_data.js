@@ -135465,7 +135465,7 @@ const DAF_CONTENT = {
   "49b": {
     canonicalRef: "Yoma 49b",
     daf: "49b",
-    summary: "The amud opens with how the High Priest acts with the incense: he holds the ladle with his fingertips, or some say with his teeth, raises it with his thumb until it reaches between his elbows, turns it back into his handfuls and heaps the incense so that its smoke is slow to come; some say he scatters it so that its smoke comes quickly. Rashi explains that this is the second scooping, the one done inside. The words 'this is the difficult service in the Temple' are revised to 'a difficult service among the difficult services in the Temple', and the Gemara learns that he scoops and scoops again. A question is then raised: if he slaughtered and died, may another enter with the blood? Rabbi Chanina and Rabbi Ami read 'with a bull' as not including its blood; Reish Lakish and Rabbi Yitzchak read it as including even its blood. Rabbi Ami objects from the Paschal offering and Mar Zutra from an animal used for redemption (Rashi: of a firstborn donkey). Each objection is answered by a verse or derivation particular to its case, and this amud does not decide the dispute.",
+    summary: "The amud opens with how the High Priest acts with the incense: he holds the ladle with his fingertips, or some say with his teeth, raises it with his thumb until it reaches between his elbows, turns it back into his handfuls and heaps the incense so that its smoke is slow to come; some say he scatters it so that its smoke comes quickly. Rashi explains that this is the second scooping, the one done inside. The words 'this is the difficult service in the Temple' are revised to 'a difficult service among the difficult services in the Temple', and the Gemara learns that he scoops and scoops again. A question is then raised: if he slaughtered and died, may another enter with the blood? Rabbi Chanina and Rabbi Ami read 'with a bull' as not including its blood; Reish Lakish and Rabbi Yitzchak read it as including even its blood. Rabbi Ami objects from the korban pesach and Mar Zutra from an animal used for redemption (Rashi: of a firstborn donkey). Each objection is answered by a verse or derivation particular to its case, and this amud does not decide the dispute.",
     sugyot: [
       {
         id: "yoma-049b-s01",
@@ -135700,22 +135700,22 @@ const DAF_CONTENT = {
           endVilnaLine: 22
         },
         display: {
-          whats: "If he slaughtered and died, may another enter with the blood? The question turns on the words 'with a bull': do they include even the blood of the bull, or not its blood? Rabbi Chanina and Rabbi Ami say not its blood; Reish Lakish and Rabbi Yitzchak say even its blood. Rabbi Ami objects from the Paschal offering, where people may withdraw only until it is slaughtered; the answer is that a verse there speaks of the life of the sheep. Mar Zutra objects from the rule that one may not redeem with a slaughtered animal; the answer is that the rule there is derived from the Paschal offering. The dispute is not decided on this amud.",
-          hint: "Once the bull has been slaughtered, does its blood still count as entering 'with a bull'?",
+          whats: "If he slaughtered and died, may another enter with the blood? The question turns on the words 'with a bull': do they include even the blood of the bull, or not its blood? Rabbi Chanina and Rabbi Ami say not its blood; Reish Lakish and Rabbi Yitzchak say even its blood. Rabbi Ami objects from the korban pesach, where people may withdraw only until it is slaughtered; the answer is that a verse there speaks of the life of the sheep. Mar Zutra objects from the rule that one may not redeem with a slaughtered animal; the answer is that the rule there is derived from the korban pesach. The dispute is not decided on this amud.",
+          hint: "If the one who slaughtered the bull died, does its blood still count as 'with a bull' for another to enter?",
           title: "'With a bull': may another enter with the blood?"
         },
         learning: {
           ahaMoment: "Both objections test the same point, whether a slaughtered animal still has its name. Both are met with 'it is different there', so neither one decides what 'with a bull' means.",
           memoryAnchor: "'With a bull': Chanina and Ami, not its blood; Reish Lakish and Yitzchak, even its blood. Pesach and the redemption are each 'different there'.",
           learnerQuestion: "If the one who slaughtered the bull died, may another enter with its blood?",
-          coreTension: "The words are 'with a bull'. After the slaughter there is blood, and it is unclear whether entering with the blood counts as 'with a bull'.",
-          coreMove: "Four sages divide over 'with a bull'. Two objections are then raised against 'even with the blood of the bull'. Rabbi Ami: people may withdraw from a Paschal offering only until it is slaughtered, not until the blood is sprinkled. Mar Zutra: one may not redeem with a slaughtered animal; Rashi spells out the point, that a slaughtered animal is evidently not a 'sheep'. Each is answered 'it is different there': the Paschal rule rests on 'mihyot miseh', read as 'from the life of the sheep', and the redemption rule is derived 'seh', 'seh' from the Paschal offering. Two follow-up questions then test how far that derivation goes.",
+          coreTension: "The words are 'with a bull'. If the one who slaughtered it died, only its blood is left, and it is unclear whether another who enters with the blood enters 'with a bull'.",
+          coreMove: "Four sages divide over 'with a bull'. Two objections are then raised against 'even with the blood of the bull'. Rabbi Ami: people may withdraw from a korban pesach only until it is slaughtered, not until the blood is sprinkled. Mar Zutra: one may not redeem with a slaughtered animal; Rashi spells out the point, that a slaughtered animal is evidently not a 'sheep'. Each is answered 'it is different there': the korban pesach rule rests on 'mihyot miseh', read as 'from the life of the sheep', and the redemption rule is derived 'seh', 'seh' from the korban pesach. Two follow-up questions then test how far that derivation goes.",
           resolution: "Unresolved on this amud: both objections are answered, and the dispute between the four sages is not decided. The discussion continues on the next amud.",
           takeaway: {
             type: "conceptual",
-            text: "The sages dispute whether 'with a bull' includes the blood of the bull. The rules of the Paschal offering and of the redemption, where slaughter matters, are each explained by their own source and do not settle the dispute here."
+            text: "The sages dispute whether 'with a bull' includes the blood of the bull. The rules of the korban pesach and of the redemption, where slaughter matters, are each explained by their own source and do not settle the dispute here."
           },
-          learningBlocker: "Learners may take the Paschal rule as proof that another may not enter with the blood. It is Rabbi Ami's objection, and it is answered: 'it is different there', because of the words 'mihyot miseh'."
+          learningBlocker: "Learners may take the korban pesach rule as proof that another may not enter with the blood. It is Rabbi Ami's objection, and it is answered: 'it is different there', because of the words 'mihyot miseh'."
         },
         lines: [
           { id: "yoma-049b-l11", kind: "gemara", he: "אִיבַּעְיָא לְהוּ: שָׁחַט וָמֵת, מַה הוּא שֶׁיִּכָּנֵס\nאַחֵר בְּדָמוֹ? מִי אָמְרִינַן: ״בְּפַר״ — וַאֲפִילּוּ בְּדָמוֹ שֶׁל\nפַּר, אוֹ דִילְמָא: ״בְּפַר״ — וְלֹא בְּדָמוֹ שֶׁל פַּר.",
@@ -135793,8 +135793,8 @@ const DAF_CONTENT = {
             id: "yoma-049b-l16",
             type: "objection",
             speaker: "Rabbi Ami",
-            label: "Rabbi Ami: the Paschal offering, until it is slaughtered",
-            text: "Rabbi Ami objected to Rabbi Yitzchak Nappacha: people register for it and withdraw their hands from it until it is slaughtered. If it is so, it should have said 'until he sprinkles'. Rashi: this is the Paschal offering, and 'if it is so' means that after slaughter too we would still apply to it 'for the sheep'.",
+            label: "Rabbi Ami: the korban pesach, until it is slaughtered",
+            text: "Rabbi Ami objected to Rabbi Yitzchak Nappacha: people register for it and withdraw their hands from it until it is slaughtered. If it is so, it should have said 'until he sprinkles'. Rashi: this is the korban pesach, and 'if it is so' means that after slaughter too we would still apply to it 'for the sheep'.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -135850,8 +135850,8 @@ const DAF_CONTENT = {
             id: "yoma-049b-l20a",
             type: "answer",
             speaker: "Gemara",
-            label: "It is different there: derived from the Paschal offering",
-            text: "It is different there, for the rule derives 'seh', 'seh' from the Paschal offering.",
+            label: "It is different there: derived from the korban pesach",
+            text: "It is different there, for the rule derives 'seh', 'seh' from the korban pesach.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -135926,7 +135926,7 @@ const DAF_CONTENT = {
         requiresUnderstanding: [],
         misconceptions: [
           {
-            misconception: "The Paschal rule proves that another may not enter with the blood of the bull.",
+            misconception: "The korban pesach rule proves that another may not enter with the blood of the bull.",
             correction: "It is raised by Rabbi Ami as an objection and is answered: 'it is different there', because the verse says 'mihyot miseh', read as 'from the life of the sheep' (line 18)."
           },
           {
@@ -135941,7 +135941,7 @@ const DAF_CONTENT = {
             type: "contrast"
           },
           {
-            item: "Two objections, each with its answer: the Paschal offering ('from the life of the sheep') and the redemption (derived from the Paschal offering)",
+            item: "Two objections, each with its answer: the korban pesach ('from the life of the sheep') and the redemption (derived from the korban pesach)",
             type: "relationship"
           }
         ],
@@ -135968,7 +135968,7 @@ const DAF_CONTENT = {
             ]
           },
           {
-            question: "What is Rabbi Ami's objection from the Paschal offering, and how is it answered?",
+            question: "What is Rabbi Ami's objection from the korban pesach, and how is it answered?",
             answer: "People may withdraw until it is slaughtered; if it still counted as the sheep after slaughter, it should have said 'until he sprinkles'. The answer: it is different there, for it is written 'mihyot miseh', read as 'from the life of the sheep'.",
             sourceRefs: [
               {
@@ -135985,7 +135985,7 @@ const DAF_CONTENT = {
           },
           {
             question: "Why does the rule against redeeming with a slaughtered animal not settle the dispute about the bull?",
-            answer: "Because it is different there: that rule is derived 'seh', 'seh' from the Paschal offering.",
+            answer: "Because it is different there: that rule is derived 'seh', 'seh' from the korban pesach.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -136002,8 +136002,8 @@ const DAF_CONTENT = {
           "with-a-bull",
           "blood-of-the-bull",
           "high-priest",
-          "paschal-offering",
-          "withdrawing-from-the-paschal-offering",
+          "korban-pesach",
+          "withdrawing-from-the-korban-pesach",
           "redemption-of-a-firstborn-donkey"
         ],
         review: "reviewed"
