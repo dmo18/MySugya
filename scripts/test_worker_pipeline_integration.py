@@ -26,6 +26,9 @@ import pathlib
 from concurrent.futures import ThreadPoolExecutor
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
+# The fixture is its own repository with no origin. On a pull request GitHub sets
+# this variable, and a gate run in the fixture would look there for the base branch.
+os.environ.pop("GITHUB_BASE_REF", None)
 FAILED = []
 FIXTURE = None
 
