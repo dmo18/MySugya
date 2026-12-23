@@ -1,0 +1,309 @@
+{
+ "reviewId": "mc1-61b-c3",
+ "daf": "61b",
+ "pageReading": "1-6: Continuing R. Yochanan (named at the foot of 61a): a metzora's asham slaughtered not for its own sake falls under the dispute of R. Meir (brings another and slaughters) and R. Elazar and R. Shimon (no remedy). 6-7: Rav Chisda objects from 'oto'; difficult. 7-11: baraita in accord with R. Yochanan: goes on the altar, needs libations, requires another asham. 11-12: Rav Chisda reads 'requires, and has no remedy'. 12-16: does a tanna speak so? Yes, the bald nazir, Beit Shammai as R. Avina explains. 16-22: this disagrees with R. Pedat, who equates Beit Shammai with R. Elazar on one with no thumb or big toe (first view never pure, R. Elazar on its place, R. Shimon the left). 22-30: baraita: taking is like putting, by the priest himself; for the altar a vessel, like a sin-offering; so two priests. 30-35: mishna: R. Elazar and R. Shimon, all make garments impure and are burned at the place of the ashes; the Sages, only the last. 35-36: Rava asks Rav Nachman how many goats he sends; 'does he send his flock?'; Rava's reply is cut off. 37: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says the opposite (P7)",
+   "quote": "it was completed - for it did not count",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "ולא נגמרה"
+   },
+   "problem": "Rashi says the service was NOT completed, since it did not count toward the obligation. The negative is dropped.",
+   "fix": "and it was not completed - for it did not count as fulfilling"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "that 'this is the law' applies to the burnt-offering",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "תניא כוותיה דרבי יוחנן"
+   },
+   "problem": "The English belongs to Rashi line 52, not to this line, which opens the comment on the baraita in accord with Rabbi Yochanan.",
+   "fix": "'It was taught in accordance with Rabbi Yochanan' - that there is"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "'It was taught in accordance with Rabbi Yochanan' - that there is",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52
+    ],
+    "quote": "דזאת התורה לעולה ולמנחה לחטאת ולאשם"
+   },
+   "problem": "The English belongs to Rashi line 22. This line cites the verse that compares the offerings.",
+   "fix": "that 'this is the law' applies to the burnt-offering, the meal-offering, the sin-offering, and the guilt-offering; and regarding the burnt-offering and the peace-offerings it is written,"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says the opposite (P7)",
+   "quote": "and this agrees'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "ופליגא. הא דרבי אבינא"
+   },
+   "problem": "ופליגא means 'and this disagrees'; the same line goes on to say that Rabbi Avina's statement disagrees with Rabbi Pedat.",
+   "fix": "and this disagrees' - this statement of Rabbi Avina disagrees with that of Rabbi Pedat,"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "Rabbi Pedat agrees with Rabbi Avina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "ופליגא דר' פדת"
+   },
+   "problem": "The Gemara says Rabbi Avina's explanation disagrees with Rabbi Pedat; the step's own text says so too.",
+   "fix": "Rabbi Pedat disagrees with Rabbi Avina"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "מאי צריך צריך ואין לו תקנה"
+   },
+   "problem": "Nothing on the page speaks of later practice, and the topic is left undecided.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "one guilt-offering and not three",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "אשם אחד אמרתי לך ולא שתי אשמות"
+   },
+   "problem": "Rashi says one guilt-offering and not two.",
+   "fix": "one guilt-offering and not two"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "do not decide between the three sides",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "ורב חסדא אמר לך מאי צריך צריך ואין לו תקנה"
+   },
+   "problem": "Two sides are left standing: Rabbi Yochanan with the baraita, and Rav Chisda, who can read it his way. There is no third.",
+   "fix": "do not decide between the two sides"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "'Requires' three ways",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "מאי צריך צריך ואין לו תקנה"
+   },
+   "problem": "Only two readings of 'requires' exist on the page, and the anchor itself lists only two.",
+   "fix": "'Requires' two ways"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "נמצאת אתה אומר אשם מצורע שני כהנים"
+   },
+   "problem": "The page has no Rambam and no later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Mishnah: two priests receive its blood",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     27
+    ],
+    "quote": "תנו רבנן"
+   },
+   "problem": "These lines are the conclusion of the baraita opened by תנו רבנן, not a Mishnah.",
+   "fix": "The baraita: two priests receive its blood"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].argumentFlow[0].label",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].visualizableElements[0].item",
+    "sugyot[2].glossary[0].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "אבית הדשן דברי ר\"א ור' שמעון"
+   },
+   "problem": "The mishna's first view is that of Rabbi Elazar and Rabbi Shimon. Rava is the amora who later asks Rav Nachman.",
+   "fix": "Rabbi Elazar and Rabbi Shimon"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].argumentFlow[2].label",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].visualizableElements[1].item",
+    "sugyot[2].quizSeeds[1].question",
+    "sugyot[2].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Elazar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "בעא מיניה רבא מרב נחמן"
+   },
+   "problem": "It is Rava who asks Rav Nachman how many goats are sent and who begins to answer back, not Rabbi Elazar.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     33
+    ],
+    "quote": "דברי ר\"א ור' שמעון וחכמים אומרים"
+   },
+   "problem": "The mishna's dispute is not decided here and the goat exchange is cut off, so no halacha is stated. The field contradicts the topic's own resolution.",
+   "fix": "Leave finalRuling empty."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 362,
+  "rashiLinesChecked": 67,
+  "segmentsChecked": 10
+ },
+ "notChecked": [
+  "Segment yoma-061b-l16: the shown English says 'as it was taught in a mishna' where the Hebrew has the bracketed word (דתניא), which usually opens a baraita. Which source it is cannot be decided from the packet.",
+  "The Zevachim, Yevamot and Sanhedrin references in Rashi were not looked up."
+ ]
+}
