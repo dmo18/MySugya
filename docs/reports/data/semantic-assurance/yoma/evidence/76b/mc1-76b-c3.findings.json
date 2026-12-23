@@ -1,0 +1,245 @@
+{
+ "reviewId": "mc1-76b-c3",
+ "daf": "76b",
+ "pageReading": "Line 1: 'liable' ends the baraita from 76a (Rashi: because of shekhar, do not drink). Lines 1-2: rather, shekhar is learned from the nazir, so it is wine. Lines 2-4: is tirosh wine? A baraita (והתניא) forbids sweet things and permits wine to one who vows off tirosh. Lines 4-7: the Gemara counters from Zechariah and Proverbs; both are answered as speaking of what comes from tirosh, the grapes per Rashi. Lines 7-10: Hosea leads to 'rather': all agree tirosh is wine, and vows follow the way people speak; Rashi: people do not call wine tirosh, so he is permitted wine. Lines 10-13: why the names yayin and tirosh. Lines 13-14: Rav Kahana, tirash and tirosh. Lines 15-17: Rava, desolates and gladdens, wine and scents. Lines 17-22: source that bathing and anointing are affliction, Daniel 10:3; Rav Yehuda son of Rav Shmuel bar Shilat explains the pleasant bread. Lines 22-27: Daniel 10:12 shows it is affliction. Lines 27-31: bathing, Rav Zutra son of Rabbi Toviya from Psalms 109:18; perhaps drinking? No, like oil, from outside. Lines 31-34: the tanna (דתנן) uses the verse the opposite way, with only a hint and no proof. Lines 34-36: Rav Ashi learns bathing from the Daniel verse itself; Rashi: extra wording. Lines 36-40: what is 'I have come because of your words'? Ezekiel 8:11 and 8:3 are quoted and the quotation is cut off; line 41 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "דאמר רבא חמרא וריחני פקחין"
+   },
+   "problem": "The topic ends with Rava's saying about wine and scents. Nothing on this page speaks of doubts or gives a rule of stringency.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Mishnah permits wine to one who vows off tirosh",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "והתניא הנודר מן התירוש"
+   },
+   "problem": "The source is introduced with והתניא, so it is a baraita, not a Mishnah. The rest of the topic also calls it a baraita.",
+   "fix": "The baraita permits wine to one who vows off tirosh"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "the baraita forbids wine because in vows one follows the way people speak",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "ומותר ביין"
+   },
+   "problem": "The baraita permits wine to the one who vowed off tirosh; it forbids sweet things. The sentence reverses the ruling.",
+   "fix": "the baraita permits wine because in vows one follows the way people speak"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita (continued from 76a)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "ולאו חמרא הוא והכתיב"
+   },
+   "problem": "The challenge from Zechariah and its answer are the Gemara's own discussion. The baraita continued from 76a ended with the word 'liable' on line 1.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Gemara, citing a mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "אמר רב יהודה בריה דרב שמואל בר שילת"
+   },
+   "problem": "The explanation of 'pleasant bread' is said by Rav Yehuda son of Rav Shmuel bar Shilat. No mishnah is quoted on these lines.",
+   "fix": "Rav Yehuda son of Rav Shmuel bar Shilat"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "One verse is used in three opposite directions.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "והא תנא איפכא קא נסיב לה"
+   },
+   "problem": "There are two opposite directions: Rav Zutra learns water from oil, and the tanna learns oil from water. The field itself lists only two.",
+   "fix": "One verse is used in two opposite directions."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The verse about water and oil is used for three different things",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "והא תנא איפכא קא נסיב לה"
+   },
+   "problem": "The verse has two uses, bathing (Rav Zutra) and anointing being like drinking (the tanna). 'If the three uses' repeats the wrong number.",
+   "fix": "The verse about water and oil is used for two different things ... If the two uses are not kept apart"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "אמר רב אשי רחיצה מגופיה דקרא"
+   },
+   "problem": "The page states no halachic ruling here. It gives derivations of what is called affliction, and the write-up turns its own takeaway into a ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation, P7",
+   "quote": "I did not anoint,' when it could have written simply 'nor did I anoint.'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "אשר ינובב בתולות: ותירוש יקביך"
+   },
+   "problem": "The English belongs to Rashi line 38. This line ends the comment on 'makes maidens speak' and opens the comment on the vats.",
+   "fix": "that makes maidens speak. 'And your vats will overflow"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation, P7",
+   "quote": "that makes maidens speak. 'And your vats will overflow",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "לא סכתי ומצי למכתב ולא סכתי"
+   },
+   "problem": "The English belongs to Rashi line 7. This line says that the verse could have written 'and I did not anoint'.",
+   "fix": "I did not anoint,' when it could have written simply 'nor did I anoint.'"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "and it is their way to call",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "ואין דרכן לקרות"
+   },
+   "problem": "The negative ואין is dropped. Rashi says that people do not usually call wine tirosh.",
+   "fix": "and it is not their way to call"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "therefore it is forbidden with wine",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "לכך מותר ביין"
+   },
+   "problem": "Rashi says that he is permitted wine; the English says forbidden.",
+   "fix": "wine 'tirosh,' therefore he is permitted wine."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 197,
+  "rashiLinesChecked": 44,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed page or another edition.",
+  "Which source the formula דתנן on line 31 quotes, since only the packet was used.",
+  "Verse references were checked from memory only, not against a Bible text."
+ ]
+}
