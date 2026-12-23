@@ -173034,7 +173034,7 @@ const DAF_CONTENT = {
   "62a": {
     canonicalRef: "Yoma 62a",
     daf: "62a",
-    summary: "The amud opens with the objection 'And does he burn his flock?' and its reply: of burning, 'it' is not written, while of sending, 'it' is written. Rav Pappi says in the name of Rava that he sends the first goat; Rav Shimi says in the name of Rava that he sends the last. The Gemara explains Rav Shimi's version by 'since atonement was completed with it' and Rav Pappi's by Rabbi Yosei's view that the mitzvah is with the first. It first suggests Rabbi Yosei's statement about the baskets of the Temple chamber, answers that perhaps there the last was not yet fit when the first became fit, and turns to Rabbi Yosei's statement about a lost Paschal offering that was found. There the chapter ends, and the Mishnah of the next chapter begins: the two Yom Kippur goats should be alike in appearance, height and price and be acquired together, though they are valid even if they are not. It then rules on a goat that died before or after the lots, and on the second goat, which the Mishnah says grazes until it becomes unfit and Rabbi Yehuda says dies. The Mishnah closes with a further statement of Rabbi Yehuda linking the blood and the goat that is sent.",
+    summary: "The amud opens with the objection 'And does he burn his flock?' and its reply: of burning, 'it' is not written, while of sending, 'it' is written. Rav Pappi says in the name of Rava that he sends the first goat; Rav Shimi says in the name of Rava that he sends the last. The Gemara explains Rav Shimi's version by 'since atonement was completed with it' and Rav Pappi's by Rabbi Yosei's view that the mitzvah is with the first. It first suggests Rabbi Yosei's statement about the baskets of the Temple chamber, answers that perhaps there the last was not yet fit when the first became fit, and turns to Rabbi Yosei's statement about a lost korban pesach that was found. There the chapter ends, and the Mishnah of the next chapter begins: the two Yom Kippur goats should be alike in appearance, height and price and be acquired together, though they are valid even if they are not. It then rules on a goat that died before or after the lots, and on the second goat, which the Mishnah says grazes until it becomes unfit and Rabbi Yehuda says dies. The Mishnah closes with a further statement of Rabbi Yehuda linking the blood and the goat that is sent.",
     sugyot: [
       {
         id: "yoma-062a-s01",
@@ -173049,7 +173049,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "'And does he burn his flock?': the word 'it' separates sending from burning",
-          whats: "Rava (continued from 61b) objects: 'And does he burn his flock?' Rashi explains that he is answering Rav Nachman by his own reasoning: did Scripture require him to burn his flock? Yet we learned that all of them are burned at the place of the ashes. The reply: is it comparable? There, of burning, 'it' is not written; here, of sending, 'it' is written. Rashi quotes the verse: 'to send it to Azazel'.",
+          whats: "Rava objects: 'And does he burn his flock?' Rashi explains that he is answering Rav Nachman by his own reasoning: did Scripture require him to burn his flock? Yet we learned that all of them are burned at the place of the ashes. The reply: is it comparable? There, of burning, 'it' is not written; here, of sending, 'it' is written. Rashi quotes the verse: 'to send it to Azazel'.",
           hint: "If several goats can be burned, why does that not show that several can be sent?"
         },
         learning: {
@@ -173146,7 +173146,7 @@ const DAF_CONTENT = {
           },
           {
             question: "According to Rashi, who says 'And does he burn his flock?' and to whom?",
-            answer: "Rashi says it is Rava (continued from 61b) answering Rav Nachman: by your reasoning, did Scripture require him to burn his flock? Yet we learned that all of them are burned at the place of the ashes.",
+            answer: "Rashi says it is Rava answering Rav Nachman: by your reasoning, did Scripture require him to burn his flock? Yet we learned that all of them are burned at the place of the ashes.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -173180,21 +173180,21 @@ const DAF_CONTENT = {
         },
         display: {
           title: "First goat or last? And the Mishnah of the two Yom Kippur goats",
-          whats: "Rav Pappi says in the name of Rava that he sends the first goat; Rav Shimi says in the name of Rava that he sends the last. Rav Shimi's version is clear to the Gemara: atonement was completed with the last. Rav Pappi's follows Rabbi Yosei, who says the mitzvah is with the first. Which Rabbi Yosei? Not necessarily the one about the three baskets of the chamber, for perhaps there the last was not yet fit when the first became fit; rather, the one about the Paschal offering that was lost and found. Here the chapter ends and a new Mishnah begins. The two Yom Kippur goats should be alike in appearance, height and price and be acquired together, yet they are valid if they are not alike, or if one was acquired today and one tomorrow. If one died before the lots, he takes a mate for the second; if after, he brings another pair and draws lots anew, and the goat with the matching lot stands in place of the dead one. The second grazes until it becomes unfit and is sold, and its money goes to a gift offering; Rabbi Yehuda says it dies. Rabbi Yehuda also says that if the blood spilled, the goat that is sent dies, and if that goat died, the blood is spilled.",
+          whats: "Rav Pappi says in the name of Rava that he sends the first goat; Rav Shimi says in the name of Rava that he sends the last. Rav Shimi's version is clear to the Gemara: atonement was completed with the last. Rav Pappi's follows Rabbi Yosei, who says the mitzvah is with the first. Which Rabbi Yosei? Not necessarily the one about the three baskets of the chamber, for perhaps there the last was not yet fit when the first became fit; rather, the one about the korban pesach that was lost and found. Here the chapter ends and a new Mishnah begins. The two Yom Kippur goats should be alike in appearance, height and price and be acquired together, yet they are valid if they are not alike, or if one was acquired today and one tomorrow. If one died before the lots, he takes a mate for the second; if after, he brings another pair and draws lots anew, and the goat with the matching lot stands in place of the dead one. The second grazes until it becomes unfit and is sold, and its money goes to a gift offering; Rabbi Yehuda says it dies. Rabbi Yehuda also says that if the blood spilled, the goat that is sent dies, and if that goat died, the blood is spilled.",
           hint: "Which goat is sent, the first or the last, and what does the Mishnah have him do when one of the two goats dies?"
         },
         learning: {
           learnerQuestion: "What reason stands behind sending the last goat, what reason behind sending the first, and which statement of Rabbi Yosei supports the first?",
           coreTension: "Two reports in Rava's name disagree. The last goat has in its favor that atonement was completed with it; the first has in its favor Rabbi Yosei's view that the mitzvah is with the first.",
-          coreMove: "The Gemara explains each report and then looks for the Rabbi Yosei whom Rav Pappi's version follows. The baskets marked alef, bet, gimmel are set aside, since perhaps when the first became fit the last was not yet fit. Rashi spells out the difference: the first basket is fit from when the withdrawal is made, but the goat of the first pair is not fit to be sent until all the blood placements are finished, and then the last is as fit as the first. The Gemara therefore turns to the Paschal offering, where Rashi says both animals become fit together at midday. After the chapter ends, the Mishnah goes case by case: unequal goats, a death before the lots, a death after them, the second goat, and the link between the blood and the goat that is sent.",
+          coreMove: "The Gemara explains each report and then looks for the Rabbi Yosei whom Rav Pappi's version follows. The baskets marked alef, bet, gimmel are set aside, since perhaps when the first became fit the last was not yet fit. Rashi spells out the difference: the first basket is fit from when the withdrawal is made, but the goat of the first pair is not fit to be sent until all the blood placements are finished, and then the last is as fit as the first. The Gemara therefore turns to the korban pesach, where Rashi says both animals become fit together at midday. After the chapter ends, the Mishnah goes case by case: unequal goats, a death before the lots, a death after them, the second goat, and the link between the blood and the goat that is sent.",
           resolution: "The Gemara gives a basis for each report in Rava's name and does not decide between them on these lines. In the Mishnah, Rabbi Yehuda disagrees about the second goat; Rashi notes that the Gemara will explain which goat 'the second' is.",
           takeaway: {
             type: "conceptual",
-            text: "Rav Shimi's report (send the last) rests on 'since atonement was completed with it'; Rav Pappi's (send the first) rests on Rabbi Yosei's 'the mitzvah is with the first', taken from the Paschal offering and not from the baskets. The Mishnah then says that the two Yom Kippur goats should be alike but are valid when they are not, and tells what is done when one of them dies."
+            text: "Rav Shimi's report (send the last) rests on 'since atonement was completed with it'; Rav Pappi's (send the first) rests on Rabbi Yosei's 'the mitzvah is with the first', taken from the korban pesach and not from the baskets. The Mishnah then says that the two Yom Kippur goats should be alike but are valid when they are not, and tells what is done when one of them dies."
           },
-          ahaMoment: "Rabbi Yosei says 'the mitzvah is with the first' in both sources, but the baskets may not help: perhaps there the first became fit when the last was not yet fit. In the Paschal case, Rashi explains, even when the second was set aside before midday, both animals become fit together at midday, and Rabbi Yosei still prefers the first.",
+          ahaMoment: "Rabbi Yosei says 'the mitzvah is with the first' in both sources, but the baskets may not help: perhaps there the first became fit when the last was not yet fit. In the korban pesach case, Rashi explains, even when the second was set aside before midday, both animals become fit together at midday, and Rabbi Yosei still prefers the first.",
           learningBlocker: "The words 'first' and 'second' shift meaning. In the dispute, 'first' and 'last' are the goats that might be sent. In the Mishnah, the 'second' that needs a mate is the goat left alive, while the 'second' that grazes is the extra goat after a new pair was brought; Rashi says the Gemara will explain whether that is the second of the second pair or of the first pair.",
-          memoryAnchor: "Rav Pappi: first, like Rabbi Yosei's Paschal offering. Rav Shimi: last, since atonement was completed with it."
+          memoryAnchor: "Rav Pappi: first, like Rabbi Yosei's korban pesach. Rav Shimi: last, since atonement was completed with it."
         },
         lines: [
           { id: "yoma-062a-l02", kind: "gemara", he: "אִיתְּמַר, רַב פַּפִּי מִשְּׁמֵיהּ\nדְּרָבָא אָמַר: רִאשׁוֹן מְשַׁלֵּחַ, וְרַב שִׁימִי מִשְּׁמֵיהּ\nדְּרָבָא אָמַר: אַחֲרוֹן מְשַׁלֵּחַ. בִּשְׁלָמָא רַב שִׁימִי\n(בַּר אָשֵׁי) מִשְּׁמֵיהּ דְּרָבָא, דְּאָמַר אַחֲרוֹן מְשַׁלֵּחַ\n— קָסָבַר: הוֹאִיל וְגָמַר בּוֹ כַּפָּרָה. אֶלָּא רַב פַּפִּי\nמִשְּׁמֵיהּ דְּרָבָא, מַאי קָסָבַר? סָבַר לַהּ כְּרַבִּי יוֹסֵי,\nדְּאָמַר: מִצְוָה בָּרִאשׁוֹן.",
@@ -173358,8 +173358,8 @@ const DAF_CONTENT = {
             id: "yoma-062a-l15",
             type: "answer",
             speaker: "Gemara, citing the Sages and Rabbi Yosei",
-            label: "Rather, Rabbi Yosei of the Paschal offering",
-            text: "One who set aside his Paschal offering and it was lost, set aside another in its place, and then the first was found, so that both stand before him: the Sages say he offers whichever he wants. Rabbi Yosei says the mitzvah is with the first, but if the second is choicer than it, he brings the second. Rashi: both become fit together when midday arrives.",
+            label: "Rather, Rabbi Yosei of the korban pesach",
+            text: "One who set aside his korban pesach and it was lost, set aside another in its place, and then the first was found, so that both stand before him: the Sages say he offers whichever he wants. Rabbi Yosei says the mitzvah is with the first, but if the second is choicer than it, he brings the second. Rashi: both become fit together when midday arrives.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -173528,10 +173528,10 @@ const DAF_CONTENT = {
         misconceptions: [
           {
             misconception: "The Gemara proves Rav Pappi's version from Rabbi Yosei's statement about the baskets.",
-            correction: "The Gemara sets that source aside: perhaps when the first basket became fit the last was not yet fit. It turns to Rabbi Yosei's statement about the Paschal offering."
+            correction: "The Gemara sets that source aside: perhaps when the first basket became fit the last was not yet fit. It turns to Rabbi Yosei's statement about the korban pesach."
           },
           {
-            misconception: "Rabbi Yosei says the first Paschal animal must be offered even if the second is better.",
+            misconception: "Rabbi Yosei says the first korban pesach must be offered even if the second is better.",
             correction: "Rabbi Yosei says the mitzvah is with the first, but if the second is choicer than it, he brings the second."
           },
           {
@@ -173659,7 +173659,7 @@ const DAF_CONTENT = {
           "rabbi-yosei",
           "mitzvah-with-the-first",
           "chamber-baskets",
-          "paschal-offering",
+          "korban-pesach",
           "two-goats",
           "lots",
           "rabbi-yehuda"
@@ -173681,7 +173681,7 @@ const DAF_CONTENT = {
       {
         he: "מִצְוָה בָּרִאשׁוֹן",
         translit: "mitzvah barishon",
-        en: "'The mitzvah is with the first': Rabbi Yosei's view, stated on this amud about the baskets of the chamber and about the Paschal offering."
+        en: "'The mitzvah is with the first': Rabbi Yosei's view, stated on this amud about the baskets of the chamber and about the korban pesach."
       }
     ],
     rashiLines: [
@@ -183904,7 +183904,7 @@ const DAF_CONTENT = {
   "66a": {
     canonicalRef: "Yoma 66a",
     daf: "66a",
-    summary: "The amud opens with the end of a statement: if the year was intercalated, it was intercalated for the seller. The Gemara is asking why a goat and a bull should be left to die. A decree about the bull because of the goat is rejected: should an animal die because of a decree? And a sin-offering whose year has passed goes to graze, as Reish Lakish says. Rava answers that it is a decree because of a mishap, and a teaching is cited that nowadays one may not consecrate, valuate or devote, and that an animal so consecrated is shut in until it dies. The mishap is that of offering the animal: a person is preoccupied with an animal fit for offering, but not with the animals left to graze. The Gemara then concludes, from two baraitot about a Paschal lamb and a teaching about money, that tannaim disagree about concern for a mishap. The Mishnah turns to the scapegoat: the High Priest lays both hands on it and confesses the sins of the house of Israel, and the priests and people who hear the Explicit Name kneel, bow, fall on their faces and respond. The goat is handed to the one who leads it; all are fit for this, but the High Priests made a fixed practice of not letting an Israelite do it. Rabbi Yosei reports that Arsela, an Israelite, once led it. A ramp was made because of the Babylonians. In the Gemara, Rabbi Yirmeya says the Mishnah does not follow Rabbi Yehuda, since the confession does not name the children of Aaron; Abaye says it can, since priests are included in 'Your people Israel'. A baraita on who leads the goat begins, and the amud ends in the middle of it.",
+    summary: "The amud opens with the end of a statement: if the year was intercalated, it was intercalated for the seller. The Gemara is testing a reason why a goat and a bull should die. A decree about the bull because of the goat is rejected: should an animal die because of a decree? And a sin-offering whose year has passed goes to graze, as Reish Lakish says. Rava answers that it is a decree because of a mishap, and a teaching is cited that nowadays one may not consecrate, valuate or devote, and that an animal so consecrated is shut in until it dies. The mishap is that of offering the animal: a person is preoccupied with an animal fit for offering, but not with the animals left to graze. The Gemara then concludes, from two baraitot about a korban pesach and a teaching about money, that tannaim disagree about concern for a mishap. The Mishnah turns to the scapegoat: the High Priest lays both hands on it and confesses the sins of the house of Israel, and the priests and people who hear the Explicit Name kneel, bow, fall on their faces and respond. The goat is handed to the one who leads it; all are fit for this, but the High Priests made a fixed practice of not letting an Israelite do it. Rabbi Yosei reports that Arsela, an Israelite, once led it. A ramp was made because of the Babylonians. In the Gemara, Rabbi Yirmeya says the Mishnah does not follow Rabbi Yehuda, since the confession does not name the children of Aaron; Abaye says it can, since priests are included in 'Your people Israel'. A baraita on who leads the goat begins, and the amud ends in the middle of it.",
     sugyot: [
       {
         id: "yoma-066a-s01",
@@ -183918,14 +183918,14 @@ const DAF_CONTENT = {
           endVilnaLine: 24
         },
         display: {
-          whats: "The amud opens at the end of a statement: if the year was intercalated, it was intercalated for the seller. The Gemara says the reason under discussion suits the goat but not the bull (Rashi: the bull is three years old), and suggests a decree about the bull because of the goat. It objects: should an animal die because of a decree? Besides, a sin-offering whose year has passed goes to graze, as Reish Lakish says. Rava answers: it is a decree because of a mishap. A teaching is cited: at this time one may not consecrate, valuate or devote; if one did, an animal is 'uprooted' (locked in until it dies on its own), produce, garments and vessels rot, and the benefit of money and metal vessels goes to the Dead Sea. Which mishap? Offering the animal: a person is not preoccupied with grazing animals, which are not fit for offering, but is preoccupied with this one, which is. Concern for a mishap is then said to be a dispute of tannaim, from two baraitot on a Paschal lamb that was not offered. A suggestion that they follow the dispute of Rabbi and the Rabbis is set aside because of the teaching 'and likewise the money'.",
+          whats: "The amud opens at the end of a statement: if the year was intercalated, it was intercalated for the seller. The Gemara says the reason under discussion suits the goat but not the bull (Rashi: the bull is three years old), and suggests a decree about the bull because of the goat. It objects: should an animal die because of a decree? Besides, a sin-offering whose year has passed goes to graze, as Reish Lakish says. Rava answers: it is a decree because of a mishap. A teaching is cited: at this time one may not consecrate, valuate or devote; if one did, an animal is 'uprooted' (locked in until it dies on its own), produce, garments and vessels rot, and the benefit of money and metal vessels goes to the Dead Sea. Which mishap? Offering the animal: a person is not preoccupied with grazing animals, which are not fit for offering, but is preoccupied with this one, which is. Concern for a mishap is then said to be a dispute of tannaim, from two baraitot on a korban pesach that was not offered. A suggestion that they follow the dispute of Rabbi and the Rabbis is set aside because of the teaching 'and likewise the money'.",
           hint: "Why should an animal still fit for offering be left to die, when a sin-offering whose year has passed is left to graze?",
           title: "Rava's decree because of a mishap, and whether tannaim dispute it"
         },
         learning: {
           learnerQuestion: "What mishap is Rava's decree meant to prevent, and why does it not apply to the animals that are left to graze?",
           coreTension: "Rava explains the death of the animal as a decree because of a mishap. But if we fear a mishap, whether of offering or of shearing and working the animal, the same fear should apply to all the animals that are left to graze.",
-          coreMove: "The Gemara first rejects a decree about the bull because of the goat, and notes that a sin-offering whose year has passed grazes and does not die. Rava then gives his reason, a decree because of a mishap, with the teaching about consecrating at this time. The Gemara defines the mishap as offering the animal and separates two cases: grazing animals are not fit for offering, so a person is not preoccupied with them; this one is fit, so he is. Rashi: he is preoccupied with offering it on the coming Yom Kippur and might offer it before Yom Kippur. Last, the Gemara asks whether concern for a mishap is agreed. Two baraitot differ on whether a Paschal lamb not offered on the second date is offered the next year. The Gemara first deflects this to the dispute of Rabbi and the Rabbis, then cites 'and likewise the money' and concludes that the dispute is about a mishap.",
+          coreMove: "The Gemara first rejects a decree about the bull because of the goat, and notes that a sin-offering whose year has passed grazes and does not die. Rava then gives his reason, a decree because of a mishap, with the teaching about consecrating at this time. The Gemara defines the mishap as offering the animal and separates two cases: grazing animals are not fit for offering, so a person is not preoccupied with them; this one is fit, so he is. Rashi: he is preoccupied with offering it on the coming Yom Kippur and might offer it before Yom Kippur. Last, the Gemara says that concern for a mishap is itself a dispute of tannaim. Two baraitot differ on whether a korban pesach not offered on the second date is offered the next year. The Gemara first deflects this to the dispute of Rabbi and the Rabbis, then cites 'and likewise the money' and concludes that the dispute is about a mishap.",
           resolution: "The mishap is that of offering, and it applies to an animal fit for offering, not to grazing animals. The Gemara concludes that concern for a mishap is itself disputed by tannaim (שמע מינה), and does not decide between them here.",
           takeaway: {
             type: "conceptual",
@@ -184103,7 +184103,7 @@ const DAF_CONTENT = {
             type: "proof",
             speaker: "Gemara, citing two baraitot",
             label: "Concern for a mishap is a dispute of tannaim",
-            text: "One baraita: a Paschal lamb not offered on the first date is offered on the second; if not on the second, it is offered the next year. Another baraita: it is not offered. Is it not about a mishap that they disagree?",
+            text: "One baraita: a korban pesach not offered on the first date is offered on the second; if not on the second, it is offered the next year. Another baraita: it is not offered. Is it not about a mishap that they disagree?",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -184146,7 +184146,7 @@ const DAF_CONTENT = {
             type: "conclusion",
             speaker: "Gemara",
             label: "'And likewise the money' shows they dispute a mishap",
-            text: "But it was taught: 'and likewise the money'. Rashi: money set aside for a Paschal lamb is not to be used for an offering the next year, and there is one who says it is. Rather, learn from this that they disagree about a mishap. Learn from this.",
+            text: "But it was taught: 'and likewise the money'. Rashi: money set aside for a korban pesach is not to be used for an offering the next year, and there is one who says it is. Rather, learn from this that they disagree about a mishap. Learn from this.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -184236,7 +184236,7 @@ const DAF_CONTENT = {
             ]
           },
           {
-            question: "How does the Gemara first try to explain the two baraitot on the Paschal lamb without a dispute about a mishap, and what does it cite against this?",
+            question: "How does the Gemara first try to explain the two baraitot on the korban pesach without a dispute about a mishap, and what does it cite against this?",
             answer: "It says all agree that we are not concerned about a mishap, and that one baraita follows Rabbi and the other the Rabbis. Against this it cites the teaching 'and likewise the money', and concludes that they do disagree about a mishap.",
             sourceRefs: [
               {
@@ -184265,7 +184265,7 @@ const DAF_CONTENT = {
           "sin-offering-whose-year-passed",
           "animals-left-to-graze",
           "consecration-at-this-time",
-          "paschal-lamb",
+          "korban-pesach",
           "dispute-of-tannaim"
         ],
         review: "reviewed"

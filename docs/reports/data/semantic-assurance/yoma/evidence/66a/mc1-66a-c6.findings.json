@@ -1,0 +1,235 @@
+{
+ "reviewId": "mc1-66a-c6",
+ "daf": "66a",
+ "pageReading": "Lines 1-2: end of the Sages' statement on an intercalated year (from 65b), then the anonymous Gemara: fine for the goat, what of the bull; a decree about the bull because of the goat. 3-6: should it die for a decree, and a sin-offering whose year passed grazes (Reish Lakish). 6-12: Rava, a decree because of a mishap; quoted teaching on consecrating at this time, ikkur. 13-17: which mishap; offering, since this animal is fit and on his mind. 17-24: mishap concern is a tannaitic dispute: two baraitot on korban pesach; rejected via Rabbi and the Rabbis; 'and likewise the money' proves it. 24-43: Mishnah: confession, response to the Name, handing over, Rabbi Yosei on Arsela, ramp. 43-46: Gemara: no 'children of Aaron'; Rabbi Yirmeya: not Rabbi Yehuda; Abaye: can be. 47-48: baraita on 'ish' and 'iti', cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[7].speaker",
+    "sugyot[0].misconceptions[1].correction",
+    "sugyot[0].quizSeeds[2].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three baraitot",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     20
+    ],
+    "quote": "ותניא אידך לא יקרב"
+   },
+   "problem": "There are two baraitot on the korban pesach (חדא and אידך); the teaching about money is cited afterwards. The summary, coreMove and this step's own text say two.",
+   "fix": "two baraitot"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "separates three cases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "לעולם תקלה דהקרבה והנך"
+   },
+   "problem": "The answer separates only two cases, the grazing animals that are not fit for offering and this one that is fit, and the sentence itself lists only two.",
+   "fix": "separates two cases"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "לעולם תקלה דהקרבה והנך"
+   },
+   "problem": "The question which mishap and the answer beginning לעולם are the anonymous Gemara; Rava is not named on these lines.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[8].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "The cited teaching",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "לא דכ\"ע [לא] חיישינן לתקלה"
+   },
+   "problem": "The rejection is the anonymous Gemara's own answer, not part of any cited teaching.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "לא טריד בהו הך"
+   },
+   "problem": "Nothing on the page or in Rashi says anything about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46
+    ],
+    "quote": "אביי אמר אפילו תימא רבי יהודה"
+   },
+   "problem": "Nothing on the page says either reading became accepted practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en",
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; English exchanged between two Rashi lines",
+   "quote": "a mishap' - the Gemara will explain below what this mishap is.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "אבל לא מחטאות המתות היא"
+   },
+   "problem": "The English of Rashi 8 and Rashi 11 is exchanged: line 8 says it is not one of the sin-offerings that die, and line 11 (תקלה. לקמן מפרש מאי תקלה) holds the explanation of mishap.",
+   "fix": "Swap the two: rashi 8 'it, but it is not among the sin-offerings that must die,'; rashi 11 'a mishap' - the Gemara will explain below what this mishap is."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "to one who is pure or was on a distant journey",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "לטמא ושהיה בדרך רחוקה"
+   },
+   "problem": "The Hebrew says the animal is sold to one who was impure (טמא), the opposite of pure.",
+   "fix": "to one who was impure or was on a distant journey"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "with the Mishnah 'For on this day'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "ככתוב בתורת משה"
+   },
+   "problem": "'For on this day' is a verse of the Torah (Leviticus 16:30), as the confession itself says, not a Mishnah.",
+   "fix": "with the verse 'For on this day'"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "בשעיר המשתלח אביי אמר"
+   },
+   "problem": "The amud states no halachic decision, and the field then reports an undecided difference between Rabbi Yirmeya and Abaye as the ruling.",
+   "fix": "Leave finalRuling empty, or give only the Mishnah's rule: all are fit to lead the goat."
+  },
+  {
+   "id": "F11",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-066a-l06].en"
+   ],
+   "severity": "S3",
+   "rule": "P19 layer of a quoted source",
+   "quote": "As it was taught in a <i>baraita</i>",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-066a-l06",
+    "quote": "אֵין\nמַקְדִּישִׁין"
+   },
+   "problem": "The print (line 7, in parentheses) and Rashi 12 introduce the quotation with דתנן, the Mishnah formula, while the English calls it a baraita. The page alone cannot settle it, so it should go to the outside check.",
+   "fix": "Check the source; keep baraita only if it is not found in the Mishnah.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 110,
+  "rashiLinesChecked": 54,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Source of the quoted teaching on lines 7-12 (Mishnah or baraita): not decidable from the page.",
+  "Rashi's cross-reference to Arakhin 28b and daf 41b was not looked up."
+ ]
+}

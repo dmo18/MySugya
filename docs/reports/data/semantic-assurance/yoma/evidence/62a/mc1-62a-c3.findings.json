@@ -1,0 +1,249 @@
+{
+ "reviewId": "mc1-62a-c3",
+ "daf": "62a",
+ "pageReading": "Lines 1-2: Rava's counter to Rav Nachman (from the foot of 61b), 'does he burn his flock?', and Rav Nachman's reply: 'it' is not written of burning, but is written of sending. Lines 2-8: Rav Pappi in Rava's name, send the first; Rav Shimi in Rava's name, send the last, since atonement was completed with it; Rav Pappi holds like Rabbi Yosei, the mitzvah is with the first. Lines 8-14: is it Rabbi Yosei of the three baskets marked alef bet gimmel? Lines 14-15: perhaps there the last was not yet fit when the first was. Lines 15-20: rather Rabbi Yosei of the lost and found korban pesach (the Sages: whichever he wants; Rabbi Yosei: the first, unless the second is choicer). The Gemara does not decide between the reports. Line 21: chapter ends. Lines 22-25 Mishnah: the two goats should be alike in appearance, height, price and bought together, valid if not. Lines 25-31: one died before the lots, a mate for the second; after, a new pair and new lots, the matching goat stands in for the dead one. Lines 31-33: the second grazes, is sold, money to a gift offering, as a communal sin offering does not die; Rabbi Yehuda: it dies. Lines 34-35: Rabbi Yehuda: blood spilled, the sent goat dies; sent goat died, the blood is spilled. Line 36: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P15)",
+   "quote": "Rava (continued from 61b)",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "רבא קא מהדר ליה לרב נחמן"
+   },
+   "problem": "The step's words are the reply 'is it comparable?' to Rava's objection. Rashi says Rava speaks 'And does he burn his flock?' to Rav Nachman, so the reply rejecting it (line 1, 'מי דמי') is Rav Nachman's, not Rava's.",
+   "fix": "Rav Nachman (continued from 61b)"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The reply says the three are not comparable",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "התם לא כתיב אותו הכא כתיב אותו"
+   },
+   "problem": "The reply compares two things only, burning (there) and sending (here). There is no third.",
+   "fix": "The reply says the two are not comparable"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "מי דמי התם לא כתיב אותו הכא כתיב אותו"
+   },
+   "problem": "These lines state no halachic ruling. This is an analytical exchange about a word in the verse, and the field repeats the takeaway as if the page ruled so.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "ועוד אמר רבי יהודה נשפך הדם ימות המשתלח"
+   },
+   "problem": "Nothing on the page speaks of the Rambam or decides for Rabbi Yehuda. The sentence adds a later ruling and presents an open dispute as decided.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "ואף על פי שאין שוין כשרין"
+   },
+   "problem": "The page does not mention the Rambam or any later ruling, and 'this view' has no referent in a takeaway that covers two reports and a Mishnah.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "Rabbi Yehuda agrees about the second goat",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     33
+    ],
+    "quote": "שאין חטאת צבור מתה רבי יהודה אומר תמות"
+   },
+   "problem": "The Mishnah has the second goat graze because a communal sin offering does not die; Rabbi Yehuda says it dies. He disagrees.",
+   "fix": "Rabbi Yehuda disagrees about the second goat"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].prerequisiteKnowledge[1]"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states the baskets: shekels brought in Adar were cast into the chamber",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "שהשליכו לתוכה שקלים שהביאו באדר וממלאין הגזברין"
+   },
+   "problem": "The account of the shekels of Adar and the treasurers filling the baskets is Rashi's. The Gemara only quotes three baskets of three se'ah and their letters.",
+   "fix": "Rashi explains the baskets: shekels brought in Adar were cast into the chamber"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (P7)",
+   "quote": "the individual offerings",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "קרבנות צבור תמידין"
+   },
+   "problem": "Rashi says communal offerings (korbanot tzibbur); the English says the opposite.",
+   "fix": "to purchase from them the communal offerings, the daily"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "owner died, that you do not find them in a community, so too",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "הדרן עלך הוציאו לו"
+   },
+   "problem": "The line is the formula closing the chapter. The English shown belongs to Rashi line 38.",
+   "fix": "'We shall return to you, [the chapter] \"They Brought Out for Him\"' [the formula that closes the chapter]."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "'We shall return to you, [the chapter]",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "בעליה שלא תמצאם בצבור אף"
+   },
+   "problem": "The line continues Rashi's comment on sin offerings whose owners died, which are not found in a community. The English shown is the chapter closing formula of Rashi line 19.",
+   "fix": "owner died, that you do not find them in a community, so too"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong addition, P14 (a catchword is not a comment)",
+   "quote": "it is a comment of its own",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "גמ'"
+   },
+   "problem": "The entry is only the catchword, the first word of the next amud's Rashi. It is not a comment, and the sentence contradicts its own opening word 'Catchword'.",
+   "fix": "it is not a comment of its own"
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-062a-l15].en"
+   ],
+   "severity": "S2",
+   "rule": "P19, S2 wrong layer",
+   "quote": "as it was taught</b> in a <i>baraita</i>: With regard to",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-062a-l15",
+    "quote": "דְּפֶסַח (דִּתְנַן): הַמַּפְרִישׁ פִּסְחוֹ"
+   },
+   "problem": "The Hebrew opens the quotation with the Mishnah formula ditnan (in parentheses), while the English calls it a baraita. The page alone cannot decide which is right, so the line needs the outside check of P19.",
+   "fix": "If the outside check finds a Mishnah: 'as we learned in a mishna'. Otherwise keep and record under P19.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 346,
+  "rashiLinesChecked": 44,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "Whether the korban pesach passage quoted on lines 16-20 is a Mishnah or a baraita: outside sources were not allowed.",
+  "The doubtful printed colour word in Rashi 22, and the Horayot and Temurah page references in Rashi 35-36, against their sources: only the packet was available."
+ ]
+}
