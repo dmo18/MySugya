@@ -1,0 +1,288 @@
+{
+ "reviewId": "mc1-79b-d1",
+ "daf": "79b",
+ "pageReading": "Lines 1-5: a disputed gift of all one's property. Rabbi Yaakov: he takes from them without proof and they do not take from him without proof. Rabbi Natan: if he is healthy (Rashi: now) he must prove he was gravely ill; if ill, they must prove he was healthy. Lines 6-7: Gemara suggests Rav is like Rabbi Natan and Shmuel like Rabbi Yaakov. Lines 7-10: Rav fits even Rabbi Yaakov, since money can be left in its presumption but the body here cannot. Lines 10-15: Shmuel fits even Rabbi Natan, since all are presumed healthy and one leaving that presumption brings proof, but she leaves no presumption. Lines 15-19: two baraitas on a daughter betrothed by her father on the road and by herself in the city; perhaps one is like Rav and one like Shmuel. Lines 19-20: both like Shmuel, where she contradicts him or does not. Lines 20-26: then perhaps the amoraim agree too; objection from Rav Yosef son of Rav Menashya, who acted like Rav and upset Shmuel. Lines 26-27: perhaps he acted where she contradicts him. Lines 27-30: Ameimar (via Mar Zutra) like Shmuel, Rav Ashi like Rav, closing ruling like Rav. Lines 30-39: Mishnah, four cases: left with wife and she is here, no proof; she died, proof for children only; married overseas and she is here, proof for woman only; she died, proof for both. Lines 40-41: Rabba bar Rav Huna, all about children who cling to her. Lines 41-47: baraita, adults need proof and minors do not, with one wife; with two wives proof for the woman and all children. Lines 47-48: Reish Lakish begins; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].argumentFlow[1].speaker",
+    "sugyot[0].argumentFlow[2].speaker",
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].argumentFlow[4].text",
+    "sugyot[0].argumentFlow[5].text",
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].misconceptions[1].misconception",
+    "sugyot[0].misconceptions[1].correction",
+    "sugyot[0].quizSeeds[0].question",
+    "sugyot[0].quizSeeds[1].question",
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Natan says he takes the property from them without proof",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "דברי ר' יעקב רבי נתן אומר אם בריא הוא עליו"
+   },
+   "problem": "The two tannaim are exchanged through the whole topic. The Hebrew gives 'he takes from them without proof' to Rabbi Yaakov and the rule that goes by his present condition to Rabbi Natan. Lines 6 to 12 match Rav with Rabbi Natan and Shmuel with Rabbi Yaakov, then Rav answers that he fits even Rabbi Yaakov and Shmuel that he fits even Rabbi Natan. The topic says the reverse, and also contradicts the page summary and the English shown.",
+   "fix": "Exchange Rabbi Natan and Rabbi Yaakov everywhere in this topic: Rabbi Yaakov needs no proof from the giver; Rabbi Natan goes by his condition now; Rav is matched with Rabbi Natan and answers even Rabbi Yaakov; Shmuel is matched with Rabbi Yaakov and answers even Rabbi Natan."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].argumentFlow[3].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three cases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "התם דאיכא למימר העמד ממון על חזקתו אבל הכא"
+   },
+   "problem": "Only two cases are compared, 'there' (the gift) and 'here' (the girl), and only two disputes are matched (Rav and Shmuel, Rabbi Yaakov and Rabbi Natan). The text says three.",
+   "fix": "\"the two cases\" in coreMove and the takeaway; \"Matching the two disputes\" in the label."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "נימא רב דאמר כרבי נתן ושמואל דאמר כר' יעקב"
+   },
+   "problem": "No halacha is stated in lines 1 to 15. The topic is analytical, and its own resolution says the dispute is not decided. The field turns the write-up's takeaway into a ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three baraitas",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "תנא חדא הרי היא בוגרת לפנינו ותניא אידך"
+   },
+   "problem": "The Gemara quotes two baraitas, one and another (חדא, אידך), not three. The topic's own whats, steps and quiz speak of two.",
+   "fix": "\"the two baraitas\" in all three fields."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "ותסברא הא רב יוסף בריה דרב מנשיא מדוויל"
+   },
+   "problem": "The objection is the anonymous Gemara's. Rav Ashi speaks only from line 29, with his ruling. The topic's whats also says 'The Gemara objects'.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "אמר ריש לקיש לא"
+   },
+   "problem": "Nothing on the page mentions the Rambam or a later ruling, and Reish Lakish's view is not even stated on this amud.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "the children. \"About those who cling to her\" - they are attached",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "אם בריא הוא. עכשיו בשעת חזרה"
+   },
+   "problem": "This line explains Rabbi Natan's \"if he is healthy\": now, when he takes the gift back. The English belongs to Rashi 59.",
+   "fix": "If he is healthy\" - now, at the time he takes it back,"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "proof for the children\" - that they were the children of that",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "בשעת מתנה שכיב מרע היה"
+   },
+   "problem": "This line says he was gravely ill at the time of the gift, then opens the comment on \"there\". The English belongs to Rashi 48.",
+   "fix": "at the time of the gift he was gravely ill. \"There"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "since there is no evidence here at all, he brings proof for",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "עבד עובדא: מתני' אינו צריך"
+   },
+   "problem": "This line ends the comment on Rav Yosef's act and opens the Mishnah comment \"he does not need\". The English belongs to Rashi 55 and says the opposite (brings proof).",
+   "fix": "performed the act. MISHNAH \"He does not need"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "at the time of the gift he was gravely ill. \"There",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48
+    ],
+    "quote": "ראיה על הבנים. שהיו בני אותה"
+   },
+   "problem": "This line explains proof for the children: that they were the children of that woman. The English belongs to Rashi 16.",
+   "fix": "proof for the children\" - that they were the children of that"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "performed the act. MISHNAH \"He does not need",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55
+    ],
+    "quote": "שאין כאן שום הוכחה מביא ראיה על"
+   },
+   "problem": "This line says there is no evidence here at all, so he brings proof. The English belongs to Rashi 42 and says he does not need to.",
+   "fix": "since there is no evidence here at all, he brings proof for"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[59].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "If he is healthy\" - now, at the time he takes it back,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59
+    ],
+    "quote": "הבנים: בכרוכין אחריה. נדבקין"
+   },
+   "problem": "This line explains \"cling to her\" as attached. The English belongs to Rashi 11.",
+   "fix": "the children. \"About those who cling to her\" - they are attached"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker"
+   ],
+   "severity": "S3",
+   "rule": "S3 minor: layer label",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "מי מוציא מיד מי הוא מוציא מידם"
+   },
+   "problem": "The question 'who takes from whom' reads as the opening of the tannaitic source that Rabbi Yaakov and Rabbi Natan answer, not as the anonymous Gemara's own question. The page has no formula that settles it.",
+   "fix": "Gemara, citing a baraita",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 412,
+  "rashiLinesChecked": 67,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "The background item's statement of what Rashi on 79a says: Rashi of the previous amud is not in the packet.",
+  "Hebrew letters against a printed Vilna page."
+ ]
+}

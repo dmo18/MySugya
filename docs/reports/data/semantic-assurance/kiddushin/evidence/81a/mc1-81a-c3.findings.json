@@ -1,0 +1,244 @@
+{
+ "reviewId": "mc1-81a-c3",
+ "daf": "81a",
+ "pageReading": "L1: end of the 80b answer, 'to warn him'. L1-4: Rav Yehuda in Rav's name: two men suffice only in town, on the road three, since one may need to urinate. L4-7: suggested support from the two scholars sent with the sotah's husband; answer: they are there as witnesses. L7-12: Rav and Rav Yehuda on the road; fit men means Rabbi Chanina bar Pappi and his colleagues. L12-16: Rav: lashes for yichud, no prohibition; Rav Ashi: only with an unmarried woman, so as not to bring talk on a married woman's children. L16-18: Mar Zutra lashes and announces; Rav Nachman of Parhatya asks Rav Ashi to do so; he answers that some hear one and not the other. L19-22: Rav: lashes for a bad report; Mar Zutra's halter. L22-29: Rabba, husband in town; Rav Yosef, open door; Rav Beivai and the ladder. L29-33: Rav Kahana and an opposite baraita on two rooms; Abaye is strict; jugs, reeds; Avin on the festival. L33-40: captives and Rav Amram. L40-46: Satan with Rabbi Meir and with Rabbi Akiva, two ma'a each. L46-52: Peleimu and the poor man on Yom Kippur eve, cut off at 'he said to him'; L52 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en",
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 under P7: the English is not a translation of this line",
+   "quote": "\"The sore spot of the year is the festival\" - the weak point of the days of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "להתרחק לצניעות"
+   },
+   "problem": "The English of Rashi 3 and Rashi 51 is exchanged. Line 3 is about moving away for modesty and the witnesses; line 51 is about the sore spot of the year.",
+   "fix": "Rashi 3: to move away for modesty: \"So that they will be witnesses about him\" - if he has relations with her, they will testify before Rashi 51: \"The sore spot of the year is the festival\" - the weak point of the days of"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en",
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 under P7: the English is not a translation of this line",
+   "quote": "and they deal with one another. \"Sore spot\" [sakva]",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "מלקין על היחוד"
+   },
+   "problem": "The English of Rashi 7 and Rashi 54 is exchanged. Line 7 gives the chapter reference and the lemma about lashes for yichud; line 54 says that they deal with one another and opens \"sakva\".",
+   "fix": "Rashi 7: in the first chapter (above, 40a): \"Lashes are given for yichud\" - Rashi 54: and they deal with one another. \"Sore spot\" [sakva]"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en",
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 under P7: the English is not a translation of this line",
+   "quote": "[meaning] lines and lines: \"Set out rows of reeds\" - he arranges",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "איפכא. אנשים בחוץ ונשים"
+   },
+   "problem": "The English of Rashi 35 and Rashi 49 is exchanged. Line 35 ends \"the women\" and opens the comment on \"the opposite\"; line 49 says \"lines and lines\" and opens the comment on the reeds.",
+   "fix": "Rashi 35: the women: \"The opposite\" - with men outside and women Rashi 49: [meaning] lines and lines: \"Set out rows of reeds\" - he arranges"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "אמר רב יהודה אמר רב"
+   },
+   "problem": "The limit \"only in town\" is stated by Rav Yehuda in the name of Rav, not by the Gemara. The step note itself says \"Rav's statement opens\".",
+   "fix": "Rav Yehuda in the name of Rav"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].argumentFlow[5].speaker",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Nachman limits the lashes to yichud with an unmarried woman",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "אמר רב אשי לא אמרן אלא בייחוד פנויה"
+   },
+   "problem": "Rav Ashi and Rav Nachman of Parhatya are exchanged through the whole topic. Rav Ashi limits the lashes to an unmarried woman and gives the answer about people who hear only half; Rav Nachman of Parhatya is the one who asks him (lines 16 to 18). The page summary has it right.",
+   "fix": "Put Rav Ashi wherever the topic has Rav Nachman, and Rav Nachman of Parhatya wherever it has Rav Ashi of Parhatya."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "the woman is not made permitted because of yichud",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "ואין אוסרין על הייחוד"
+   },
+   "problem": "The Hebrew says that yichud does not make her forbidden. \"Not made permitted\" reverses it.",
+   "fix": "but the woman is not made forbidden because of yichud"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "אנא נעביד לחומרא"
+   },
+   "problem": "The page never says that the halacha follows any of this. Abaye only says what he himself will do, and the topic says the dispute of Rav Kahana and the baraita is not decided.",
+   "fix": "Remove the sentence about the halacha; leave the field empty, or name only Rabba's and Rav Yosef's own rulings as theirs."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "ואנא עדיפנא מינך"
+   },
+   "problem": "The Rambam is nowhere on the page, and this is a story with no ruling. The story ends with \"I am better than you\".",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that he had given orders to redeem them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57
+    ],
+    "quote": "שצוה עליהם לפדותם ונתנום בעלייתו"
+   },
+   "problem": "The orders to redeem them and the upper story are from Rashi, not from the Gemara, which says only that they were brought up to his house.",
+   "fix": "Rashi explains that he had given orders to redeem them and that they were put in his upper story."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].argumentFlow[2].text",
+    "sugyot[4].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "I would have set your blood at three ma'a",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "שויתיה לדמך תרתי מעי"
+   },
+   "problem": "The Hebrew says two ma'a (tartei), for Rabbi Meir and again for Rabbi Akiva on line 46. The glossary also says two.",
+   "fix": "I would have set your blood at two ma'a"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.ahaMoment",
+    "sugyot[4].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the first three stories",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "אידמי ליה כעניא"
+   },
+   "problem": "Satan appears as a woman and breaks off halfway only in the first two stories, Rabbi Meir and Rabbi Akiva. In the third, Peleimu, he appears as a poor man.",
+   "fix": "the first two stories"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 455,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "The exact form and sense of the Old French words in Rashi 19, 55 and 69, which cannot be settled from the packet.",
+  "What 39b, 40a, Megillah 12a and Bava Metzia 27b say, since those pages are not in the packet."
+ ]
+}

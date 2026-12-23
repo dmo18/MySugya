@@ -1,0 +1,268 @@
+{
+ "reviewId": "mc1-80a-c3",
+ "daf": "80a",
+ "pageReading": "L1-2: end of Reish Lakish's statement from 79b: the teaching applies to holy food of the outlying areas, not lineage; Rabbi Yochanan: even lineage. L2-5: he follows his own reasoning, per Rabbi Chiyya bar Abba in his name: lashes, stoning and burning on presumptions, but terumah is not burned on them. L6-8: lashes as Rav Yehuda (woman presumed niddah among neighbors, husband flogged). L8-11: stoning and burning as Rabba bar Rav Huna (household of man, woman, boy, girl). L11-16: Rabbi Shimon ben Pazi, Rabbi Yehoshua ben Levi, Bar Kappara: the woman in Jerusalem, stoned because he clung to her, not because he was certainly her son. L16-19: terumah: Reish Lakish burns, Rabbi Yochanan does not. L19-22: Mishnah of the child beside dough: Rabbi Meir pure, Sages impure. L22-26: Rabbi Meir joins minority to presumption; for the Sages minority is nothing and majority beats presumption. L26-29: Reish Lakish for Rabbi Oshaya: this is the presumption for burning; Rabbi Yochanan: it is not. L29-33: his presumption: creeping creatures and frogs, pieces in dough, follow the majority. L33-36: baraita like Rabbi Yochanan: two things without understanding to be asked treated as if they had it: a child and one other. L36-38: the child is the case above; the other is dough with chickens and impure liquids, and there were found (cut off). L39: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "\"And Rabbi Yochanan follows his own reasoning\" - for he said",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "לא שנו. דסמכינן אכרוכין אלא לקדשי הגבול"
+   },
+   "problem": "The English is that of Rashi line 7. This line explains 'they did not teach' and the limit to holy food of the outlying areas.",
+   "fix": "\"They did not teach [this]\" - that we rely on [children] who cling [to her] - \"except\" for the holy food of the outlying areas: if he is a priest, they [the children] eat"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "that we rely on [children] who cling [to her]",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "ואזדא רבי יוחנן לטעמיה. דאמר"
+   },
+   "problem": "The English is that of Rashi line 1. The Hebrew says only 'And Rabbi Yochanan follows his own reasoning, for he said'.",
+   "fix": "\"And Rabbi Yochanan follows his own reasoning\" - for he said"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "dressed in the clothes of her niddah days.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "ואין שורפין תרומה על החזקות"
+   },
+   "problem": "The English belongs to Rashi line 26. This line ends the previous comment and opens the comment on terumah not being burned.",
+   "fix": "to explain. \"But terumah is not burned on the basis of presumptions\" -"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "\"But terumah is not burned on the basis of presumptions\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "מלובשת בגדי נדותה: איש ואשה"
+   },
+   "problem": "The English belongs to Rashi line 15. This line says she was dressed in her niddah clothes and opens the comment on a man and a woman.",
+   "fix": "dressed in the clothes of her niddah days. \"A man and a woman,"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "it is pure, even",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55
+    ],
+    "quote": "יותר מצפרדעים טמא אף"
+   },
+   "problem": "Rashi says impure, even to be burned. The English reverses it.",
+   "fix": "the house is presumed to have creeping creatures in it more commonly than frogs, it is impure, even"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[4].speaker",
+    "sugyot[0].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Shimon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "כרב יהודה דאמר רב יהודה"
+   },
+   "problem": "The niddah statement is by Rav Yehuda, not Rabbi Shimon. The page summary and the source note also say Rav Yehuda.",
+   "fix": "Rav Yehuda"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].speaker",
+    "sugyot[0].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Yehuda ben Pazi",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-080a-l11",
+    "quote": "אָמַר רַבִּי שִׁמְעוֹן בֶּן פַּזִּי"
+   },
+   "problem": "The report is given by Rabbi Shimon ben Pazi. No Rav Yehuda ben Pazi is on the page.",
+   "fix": "Rabbi Shimon ben Pazi, in the name of Rabbi Yehoshua ben Levi, in the name of Bar Kappara"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "איזו חזקה לרבי יוחנן ששורפין עליה את התרומה"
+   },
+   "problem": "The page asks only what Rabbi Yochanan's presumption is. It says nothing about later practice.",
+   "fix": "Delete the last sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "Rabbi Meir declares it impure.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "ר\"מ מטהר"
+   },
+   "problem": "Rabbi Meir declares the dough pure. The text says the opposite and contradicts the topic's own overview and source note.",
+   "fix": "Rabbi Meir declares it pure."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "ר' יוחנן אמר אין זו חזקה ששורפין עליה תרומה"
+   },
+   "problem": "No line rules the halacha. This is one side of a dispute that the topic's own resolution says stays divided, so a bottom line is unsupported.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Mishnah does not claim that these two can be asked.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "תניא כותיה דרבי יוחנן שני דברים"
+   },
+   "problem": "The source is introduced with תניא, a baraita, as the rest of the topic says. It is not a Mishnah.",
+   "fix": "The baraita does not claim that these two can be asked."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer or speaker",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "ועוד אחרת מאי היא עיסה בתוך הבית"
+   },
+   "problem": "The baraita only said 'and one other'. The Gemara asks what it is and itself answers with the case of the dough, as the topic's overview and core move say. The step credits the answer to the baraita, which contradicts them.",
+   "fix": "Gemara",
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-080a-l22].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 bold words not in the Hebrew",
+   "quote": "and the presumptive status of purity</b> of the dough",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-080a-l22",
+    "quote": "רוּבָּא וַחֲזָקָה"
+   },
+   "problem": "The bold marks 'of purity' as translated text, but the Hebrew here says only 'majority and presumption'. The sense is right.",
+   "fix": "Move 'of purity' out of the bold."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 60,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "The source of the dough, creeping creatures and frogs quotation (L30-33) outside the page; P19 followed.",
+  "writeupFieldsChecked is an approximate count; every field was read."
+ ]
+}

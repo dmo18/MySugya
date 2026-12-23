@@ -1,0 +1,275 @@
+{
+ "reviewId": "mc1-75a-d2",
+ "daf": "75a",
+ "pageReading": "Lines 1-3: the end of Rabban Shimon ben Gamliel's words begun on 74b (daughter permitted, widow permitted; daughter forbidden, widow forbidden). Lines 3-13: first tanna against Rabbi Yosei. Rabbi Yochanan: they differ about a second-generation Egyptian; both learn from a High Priest with a widow, the first tanna from sinful relations, Rabbi Yosei from unfit offspring, which leaves out the Egyptian by Deuteronomy 23:9. Lines 13-25: Rabbi Yosei against Rabban Shimon ben Gamliel. Ulla: they differ about an Ammonite or Moabite convert; Rabban Shimon ben Gamliel requires all the offspring, females too, to be unfit. Lines 25-32: Rav Chisda: all agree that an almanat isah is unfit; the Gemara shows it from the most lenient tanna, against the testimony of Rabbi Yehoshua and Rabbi Yehuda ben Beteira, who hold her fit as a double doubt. Lines 32-35: Rav rules like Rabbi Eliezer; Shmuel objects from Hillel's teaching. Lines 35-41: contradictions of Rav and of Shmuel from the betrothed woman who became pregnant; first solution, reverse the names, and why both disputes are needed. Lines 41-52: second solution, keep the names; mamzer means forbidden to a Jewish woman; shetuki means silenced from priesthood (rejected as obvious), from the father's property where he seized it, or beduki, the mother is examined and believed, like Rabban Gamliel, and why Shmuel had to say it twice. Lines 52-55: Rabbi Elazar, a Kuti may not marry a Kutit; Rav Yosef compares a convert after ten generations; Abaye rejects this; Rav Dimi says Rabbi Elazar holds like Rabbi Yishmael, cut off at the foot of the page. Line 56: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Ulla",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "א\"ר יוחנן מצרי שני איכא בינייהו"
+   },
+   "problem": "The second-generation Egyptian answer is Rabbi Yochanan's, not Ulla's.",
+   "fix": "Rabbi Yochanan (in whats: \"Rabbi Yochanan answers: a second-generation Egyptian.\")"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[8].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "אמר עולא גר עמוני ומואבי איכא בינייהו"
+   },
+   "problem": "The Ammonite or Moabite convert answer is Ulla's, not Rabbi Yochanan's. The two names are exchanged through the topic.",
+   "fix": "Ulla (in whats: \"Ulla answers: an Ammonite or Moabite convert.\")"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that this is addressed to a priest.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "לכהן קאמר"
+   },
+   "problem": "The Gemara never says this. It is Rashi's explanation, as the summary and whats of the same topic say.",
+   "fix": "Rashi explains that this is addressed to a priest."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "מאי איכא בין ר' יוסי לרשב\"ג"
+   },
+   "problem": "The lines only analyse how the three views differ. No halacha is stated, and the topic's resolution says the Gemara does not decide between them.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "מאי טעמא הוי ספק ספיקא וספק ספיקא לקולא"
+   },
+   "problem": "Nothing on the page mentions the Rambam or a later ruling, and the topic's resolution says the matter is not decided here.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Chisda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "למעוטי מאי"
+   },
+   "problem": "The question belongs to the Gemara's explanation of Rav Chisda's statement. He said only that all agree she is unfit. The steps before and after, and whats, credit the Gemara.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "who forbids those in doubt with those who are certain",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "כתנא קמא דאמר ספיקן בודאן מותר"
+   },
+   "problem": "Rashi says the first tanna permits those in doubt with those who are certain. The text says the reverse, and then the comparison to Rav, who permits the child to a mamzeret, makes no sense.",
+   "fix": "who permits those in doubt with those who are certain"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.hint",
+    "sugyot[3].learning.learnerQuestion",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].learning.memoryAnchor",
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three Kutim",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     55
+    ],
+    "quote": "הכא אידי ואידי כי הדדי נינהו"
+   },
+   "problem": "The rule concerns two people, a Kuti man and a Kuti woman (\"this one and that one\"), and Abaye compares two couples or cases. \"Three\" is wrong in every one of these fields (three Kutim, three people, three couples, three cases).",
+   "fix": "Change three to two throughout: two Kutim, two people, two couples, two cases."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "the widow of a man who is a doubtful chalal, and she was mixed up",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "כל שאתה נושא בתו לכהן קאמר ולקמן מפרש"
+   },
+   "problem": "This is the translation of line 17, not of this line.",
+   "fix": "\"Anyone whose daughter you may marry\" - he is speaking to a priest, and below it explains. \"A second-generation Egyptian is"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "he is speaking to a priest, and below it explains",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "אלמנת ספק חלל שהיתה מעורבת"
+   },
+   "problem": "This is the translation of line 1, not of this line. The definition of almanat isah is lost.",
+   "fix": "the widow of a man who is a doubtful chalal, and she was mixed up"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "any Egyptian at all who is permitted to the congregation",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "כל מצרי סתם האסור בקהל קאמר"
+   },
+   "problem": "The Hebrew says forbidden to the congregation, not permitted.",
+   "fix": "any Egyptian at all who is forbidden to the congregation"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "that he is forbidden to a Jewish woman is because a shetuki",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "אם מארוס אם מאיש אחר"
+   },
+   "problem": "This is the translation of line 40, not of this line.",
+   "fix": "whether it is from the betrothed man or from another man. \"The child is"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "whether it is from the betrothed man or from another man",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "דאסור בבת ישראל משום דשתוקי"
+   },
+   "problem": "This is the translation of line 29, not of this line.",
+   "fix": "that he is forbidden to a Jewish woman is because a shetuki"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 621,
+  "rashiLinesChecked": 61,
+  "segmentsChecked": 22
+ },
+ "notChecked": [
+  "Tosefta, Ketubot and Eduyyot reference numbers in the shown English: those texts are not in the packet.",
+  "Hebrew letters against a printed Vilna page."
+ ]
+}

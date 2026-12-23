@@ -1,0 +1,284 @@
+{
+ "reviewId": "mc1-76b-d1",
+ "daf": "76b",
+ "pageReading": "Lines 1-2: continuing from 76a, the count of twelve is explained as speaking of a Levite or Israelite woman; the Gemara asks whether the baraita disagrees with the Mishnah and answers that \"one more\" means one pair. Lines 3-7: Rav Yehuda in Rav's name says the Mishnah is Rabbi Meir and the Sages presume all families fit; Rav Chama bar Gurya's report of Rav is raised against this, and the answer is that different reporters taught them. Lines 7-12: a second version in which both reports stand, and an objection requires checking. Lines 12-15: altar and platform. Lines 15-20: Sanhedrin, taught by Rav Yosef, verse by Mareimar, objection of an actual blemish, Rav Acha bar Yaakov from \"with you\", objection of the Divine Presence, Rav Nachman from the verse in the Yitro passage. Lines 20-24: public officers, contradiction from the inclusion of a mamzer for monetary cases, Abaye: in Jerusalem, and so taught Rav Shimon bar Zeira. Lines 24-26: charity collectors quarrel, so a flaw would be known. Lines 26-34: Rav Adda bar Ahava's host, a convert, and Rav Beivai quarrel; Rav Yosef teaches from \"from among your brothers\", accepts one whose mother is from Israel, and divides the work; Abaye's advice. Lines 34-36: practices about converts. Lines 36-37: Rabbi Yosei, they check and then have people sign. Lines 37-40: Shmuel, troops of the House of David; Rav Yosef's verse; Rav's reason of merit. Lines 40-46: objections from Zelek and Uriah (they lived there), Ittai (no separate reply), and four hundred youths, who went to frighten people. Line 47: catchword of the next Mishnah.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yehuda, in the name of Rav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אלא מתניתא נימא פליגא"
+   },
+   "problem": "The question whether the baraita disagrees is asked by the anonymous Gemara. Rav Yehuda in the name of Rav first speaks on line 3.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Nachman",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "דתני רב יוסף כשם שבית דין מנוקין בצדק"
+   },
+   "problem": "The teaching that a court is clean of any blemish as it is clean in justice is taught by Rav Yosef, not Rav Nachman.",
+   "fix": "Rav Yosef"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].argumentFlow[7].speaker",
+    "sugyot[1].misconceptions[1].correction",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Yosef",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "אמר רב נחמן אמר קרא והקל"
+   },
+   "problem": "The second verse, \"and make it lighter for you, and they shall bear with you\", is brought by Rav Nachman, not Rav Yosef.",
+   "fix": "Rav Nachman"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "Say that the Mishnah means an actual blemish!",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "ומום אין בך אימא מומא ממש"
+   },
+   "problem": "The objection is about the word blemish in the verse Mareimar has just cited for the teaching about the court. The Mishnah does not speak of a blemish. The topic itself says elsewhere that the verse might mean an actual blemish.",
+   "fix": "Say that it means an actual blemish!"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "אמר אביי בירושלים"
+   },
+   "problem": "Nothing on the page, in the Gemara or Rashi, mentions the Rambam or a later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "Rav Yosef disagrees that the verse's words fit him",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "אמו מישראל מקרב אחיך קרינא ביה"
+   },
+   "problem": "Rav Yosef says that one whose mother is from Israel is called \"from among your brothers\", so he agrees that the words fit him.",
+   "fix": "Rav Yosef agrees that the verse's words fit him"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].learning.coreMove",
+    "sugyot[4].learning.resolution",
+    "sugyot[4].learning.takeaway.text",
+    "sugyot[4].learning.learningBlocker",
+    "sugyot[4].argumentFlow[9].label",
+    "sugyot[4].argumentFlow[9].text",
+    "sugyot[4].misconceptions[0].misconception",
+    "sugyot[4].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "five hundred youths",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "ארבע מאות ילדים היו לו לדוד"
+   },
+   "problem": "The Gemara says four hundred youths, not five hundred. Other fields of the same topic say four hundred.",
+   "fix": "four hundred youths"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "כדי שתהא זכותן וזכות אבותם מסייעתן"
+   },
+   "problem": "The page states no halacha here. These lines give a reason for tracing the troops and an answer about the youths, so the topic is analytical and narrative and has no bottom-line ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement, P7",
+   "quote": "Shall we say it agrees",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "מי לימא פליגא. אמתניתין"
+   },
+   "problem": "The word means \"disagrees\". The English says the opposite.",
+   "fix": "\"Shall we say it disagrees\" - with our Mishnah."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "to the start; and this is the meaning of the word \"istratya\" [army]. And they write",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "ואמוראי נינהו רב יהודה ורב"
+   },
+   "problem": "This English belongs to Rashi line 51. Line 9 says that the two reporters are amoraim, Rav Yehuda and Rav (Chama).",
+   "fix": "that\" - and they are amoraim, Rav Yehuda and Rav"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "that\" - and they are amoraim, Rav Yehuda and Rav",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "חלילה והוא לשון איסטרטיא וכותבין"
+   },
+   "problem": "This English belongs to Rashi line 9. Line 51 speaks of the troops returning in rotation, the word istratya, and writing.",
+   "fix": "to the start; and this is the meaning of the word \"istratya\" [army]. And they write"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "and they appoint an officer over it, so that no one waters",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "משימות ואפי' סנהדרי קטנה"
+   },
+   "problem": "This English belongs to Rashi line 48. Line 37 says all appointments, even a small Sanhedrin, and opens the next comment.",
+   "fix": "appointments, and even a small Sanhedrin. \"To matters"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "appointments, and even a small Sanhedrin. \"To matters",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48
+    ],
+    "quote": "וממנים שוטר עליו שלא ישקה איש"
+   },
+   "problem": "This English belongs to Rashi line 37. Line 48 says that an officer is appointed over the water so that no one waters on another person's day.",
+   "fix": "and they appoint an officer over it, so that no one waters"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 663,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "The Tosefta chapter and paragraph number given in the shown English of kiddushin-076b-l12: the packet does not contain the Tosefta.",
+  "The Hebrew letters against a printed Vilna page."
+ ]
+}

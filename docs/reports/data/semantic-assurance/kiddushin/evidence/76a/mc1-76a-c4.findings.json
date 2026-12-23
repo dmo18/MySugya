@@ -1,0 +1,252 @@
+{
+ "reviewId": "mc1-76a-c4",
+ "daf": "76a",
+ "pageReading": "Lines 1-4: end of the sentence from 75b: the Kutim exempt married widows, reading 'outside' as the woman who sits outside. 5-6: Rabbi Akiva holds there is a mamzer from plain prohibitions. 6-13: some say they are not expert in details of mitzvot; Rav Idi bar Avin: Rabbi Eliezer, baraita on a Kuti's matzah, with Rabban Shimon ben Gamliel. 13-15: here it means betrothal and divorce. 15-18: Rav Nachman in the name of Rabba bar Avuh, two mamzerim mixed in; Gemara asks what it teaches, then why two; that is what happened. 19-21: Rava, slave and maidservant; same question and answer. 21-33: Mishnah: four mothers who are eight, one more for Levite or Israelite; no checking above altar, platform, Sanhedrin; officers and collectors; Rabbi Yosei (archei of Yeshana); Rabbi Chanina ben Antigonus (king's army list). 33-38: why women and not men: quarrels. 38-41: why not check him: supports Rav (Rav Yehuda) that fit women were not warned. 41-43: Rav Adda bar Ahava twelve; baraita sixteen; 'granted according to Rav Adda' cut off; 44 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "they obligated the married women",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "ופוטרים את הנשואות"
+   },
+   "problem": "The Hebrew says they exempt the married women, the opposite of obligated. The same step then explains it as exempting.",
+   "fix": "and they exempted the married women"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "And they obligated the married women",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "ופוטרין את הנשואות"
+   },
+   "problem": "Rashi's lemma is 'and they exempt', not 'obligated'.",
+   "fix": "\"And they exempt the married women\" - from chalitza."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[17].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / layer",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "איסורא משום מאי"
+   },
+   "problem": "The question about the maidservant is the Gemara's own; no baraita is cited on line 20.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "בדקדוקי מצות"
+   },
+   "problem": "The page states no halachic ruling here; it lists alternative explanations without choosing, as learning.resolution says.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "And her father's mother",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "ויש אומרים. היינו רבי אליעזר"
+   },
+   "problem": "The English belongs to another Rashi line; this line says 'for marriage: and some say, this is Rabbi Eliezer, because they are not expert'.",
+   "fix": "for marriage: \"And some say\" - this is Rabbi Eliezer: \"Because they are not expert\" -"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "this is Rabbi Eliezer",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48
+    ],
+    "quote": "ואם אביה. של זו שהוא נושא"
+   },
+   "problem": "The English belongs to another Rashi line; this line explains 'and her father's mother' of the woman he is marrying.",
+   "fix": "\"And her father's mother\" - of this one whom he is marrying:"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "those exempt to death by the court",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "אלא מחייבי מיתות בית דין"
+   },
+   "problem": "Rashi says those liable to court-imposed death, not exempt.",
+   "fix": "except from those liable to death by the court"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].argumentFlow[6].speaker",
+    "sugyot[1].argumentFlow[6].text",
+    "sugyot[1].argumentFlow[7].speaker",
+    "sugyot[1].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yosei ben Antigonus",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "רבי יוסי אומר אף מי שהיה חתום"
+   },
+   "problem": "The names are exchanged: Rabbi Yosei says the witness signed in the archei of Yeshana, and Rabbi Chanina ben Antigonus says the one written in the king's army list.",
+   "fix": "Rabbi Yosei adds the archei of Yeshana; Rabbi Chanina ben Antigonus adds the king's army list."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three sages each add another one",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "רבי יוסי אומר אף"
+   },
+   "problem": "Only two sages add a case: Rabbi Yosei and Rabbi Chanina ben Antigonus.",
+   "fix": "two sages each add another one"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three on the father's side and three on the mother's side",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "אמהות שתים מצד האב ושתים מצד"
+   },
+   "problem": "Rashi says two mothers on the father's side and two on the mother's side, each with her own mother, making eight.",
+   "fix": "two on the father's side and two on the mother's side"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "ביוחסין הוא דמינצי"
+   },
+   "problem": "Nothing on the amud or in Rashi says anything about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "A Mishnah teaches: four mothers who are sixteen",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42
+    ],
+    "quote": "במתניתא תנא ד' אמהות"
+   },
+   "problem": "This is a baraita (matnita), not a Mishnah; the Mishnah on this page counts eight.",
+   "fix": "A baraita teaches: four mothers who are sixteen"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 569,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 13
+ },
+ "notChecked": [
+  "Citations outside the page (Tosefta Pesachim 2:2, Yevamot 49a, Eruvin 59a, Pesachim 40a, Joshua 15) were not looked up in their sources."
+ ]
+}

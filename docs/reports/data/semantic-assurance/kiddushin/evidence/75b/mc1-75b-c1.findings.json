@@ -1,0 +1,313 @@
+{
+ "reviewId": "mc1-75b-c1",
+ "daf": "75b",
+ "pageReading": "Lines 1-5: continuing Rav Dimi from 75a, R. Elazar holds like R. Yishmael (Kutim are lion converts) and R. Yishmael like R. Akiva (child of a gentile or slave and a Jewish woman is a mamzer). 5-13: the Gemara objects from R. Yochanan in R. Yishmael's name, who needs a verse to show a gentile or slave disqualifies the woman; if the child is a mamzer that is obvious. 13-16: rather, R. Elazar himself holds both views. 16-19: objection from R. Elazar: Beit Shammai and Beit Hillel agree a mamzer comes only from an ervah prohibition punished by karet; no answer is given. 19-23: rather, Ravin's report, in three chains: three opinions. 23-28: R. Yishmael: lion converts, unfit priests, Rabba bar bar Chana in R. Yochanan's name: from the thorns; therefore disqualified. 28-33: R. Akiva: true converts, fit priests, same verse: from the chosen ones; forbidden because they did yibum with betrothed women. 34: catchword, sentence cut off. The third opinion is not on this amud.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "He learns from the Mishnah about a priest's daughter who is a widow or divorced",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "שנאמר ובת כהן כי תהיה אלמנה וגרושה"
+   },
+   "problem": "The source is a verse (Leviticus 22:13), introduced by 'as it is stated', not a Mishnah. Step 5 and the summary say verse.",
+   "fix": "He learns from the verse about a priest's daughter who is a widow or divorced"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     19
+    ],
+    "quote": "שאין ממזר אלא ממי שאיסורו איסור ערוה וענוש כרת"
+   },
+   "problem": "Nothing on these lines states or derives a general rule that doubts are treated stringently.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Dimi (continued from 75a)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "ומי סבר לה רבי אלעזר כרבי עקיבא והאמר ר' אלעזר"
+   },
+   "problem": "This is the Gemara's objection to the explanation, quoting Rabbi Elazar. Rav Dimi is the one whose explanation is attacked, not the objector.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 speaker; same screen contradiction (P10)",
+   "quote": "Rav Dimi (continued from 75a)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "אלא ר' אלעזר סבר לה כר' ישמעאל"
+   },
+   "problem": "After the Gemara's challenge, 'rather' opens the Gemara's corrected explanation. Rav Dimi's continued statement ended at line 5. The summary and display.whats credit this change to the Gemara, so the screen contradicts itself.",
+   "fix": "Gemara",
+   "doubt": true
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[1].label",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].misconceptions[1].misconception",
+    "sugyot[1].visualizableElements[1].item",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabba holds that",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     25
+    ],
+    "quote": "ר' ישמעאל סבר כותים גירי אריות הן"
+   },
+   "problem": "The view that Kutim are lion converts and the priests were unfit is Rabbi Yishmael's, not Rabba's. The name is wrong throughout the topic (also 'Rabba and Rabbi Akiva', 'Rabba: lion converts, unfit priests', 'on Rabba's opinion').",
+   "fix": "Rabbi Yishmael, in every listed field"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[5].speaker",
+    "sugyot[1].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yishmael bar bar Chana",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "ואמר רבה בר בר חנה אמר רבי יוחנן"
+   },
+   "problem": "The transmitter of both explanations of the verse is Rabba bar bar Chana. No Rabbi Yishmael bar bar Chana exists on the page.",
+   "fix": "Rabba bar bar Chana, in every listed field"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learnerQuestion"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "why were they permitted?",
+   "hebrew": {
+    "src": "g",
+    "lines": 33,
+    "quote": "ואלא מפני מה אסרום"
+   },
+   "problem": "The Gemara asks why they were forbidden, not permitted.",
+   "fix": "why were they forbidden?"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: In this report, Rabbi Yishmael holds",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     29
+    ],
+    "quote": "ורבי עקיבא סבר כותים גירי אמת הן"
+   },
+   "problem": "The lines report two opposed opinions with no decision, and the topic's own resolution says so. A halachic ruling is invented; both sides cannot be the halacha.",
+   "fix": "Empty string"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "in a case of mitzvah [of yibum], who is forbidden under karet. But the children of",
+   "hebrew": {
+    "src": "r",
+    "lines": 18,
+    "quote": "ואע\"ג דלא תפסי ליה בה קידושין"
+   },
+   "problem": "The English belongs to Rashi line 30. Line 18 says that his betrothal of her does not take effect.",
+   "fix": "even though his betrothal of her does not take effect."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "even though his betrothal of her does not take effect.",
+   "hebrew": {
+    "src": "r",
+    "lines": 30,
+    "quote": "במקום מצוה שהיא בכרת אבל בני"
+   },
+   "problem": "The English belongs to Rashi line 18. Line 30 completes 'a brother's wife not in a case of mitzvah'.",
+   "fix": "in a case of mitzvah [of yibum], who is forbidden under karet. But the children of"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "who mixed among them. \"As it is written: 'And they made for themselves,",
+   "hebrew": {
+    "src": "r",
+    "lines": 28,
+    "quote": "ובני העושים כב\"ש ממזרים"
+   },
+   "problem": "The English belongs to Rashi line 35. Line 28 says that children of those who act like Beit Shammai are mamzerim.",
+   "fix": "etc.\" And the children of those who act like Beit Shammai are mamzerim"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "And the children of those who act like Beit Shammai are mamzerim",
+   "hebrew": {
+    "src": "r",
+    "lines": 35,
+    "quote": "שנטמעו בהם: כדכתיב ויעשו להם"
+   },
+   "problem": "The English belongs to Rashi line 28. Line 35 is about the priests who mixed among them and opens the verse.",
+   "fix": "who mixed among them. \"As it is written: 'And they made for themselves,"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "children of those permitted by a negative commandment",
+   "hebrew": {
+    "src": "r",
+    "lines": 32,
+    "quote": "לפי שהן בני חייבי לאוין"
+   },
+   "problem": "Those liable for a negative commandment are forbidden by it, not permitted.",
+   "fix": "because they are children of those forbidden by a negative commandment"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "It is first said that Rabbi Yishmael holds like Rabbi Akiva about the mamzer, then says that",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "אלא ר' אלעזר סבר לה כר' ישמעאל"
+   },
+   "problem": "The verbs 'then says' and 'then challenges' have no subject after 'It is first said'.",
+   "fix": "It is first said that Rabbi Yishmael holds like Rabbi Akiva about the mamzer; the Gemara then says that it is Rabbi Elazar who does, and then challenges that too"
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-075b-l05].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 gloss",
+   "quote": "that they have disqualified her from marrying a priest?",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-075b-l05",
+    "quote": "וְעַל בַּת יִשְׂרָאֵל שֶׁפְּסָלוּהָ"
+   },
+   "problem": "The gloss limits the disqualification to marrying a priest, while the verse quoted and Rashi 14 to 15 (he does not disqualify her from returning) concern a priest's daughter returning to her father's house to eat teruma, as the next segment's gloss also says.",
+   "fix": "that they have disqualified her [from the priesthood, including eating teruma]?",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 155,
+  "rashiLinesChecked": 41,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "Hebrew letters against a printed page",
+  "Verse and Yevamot references checked from general knowledge only, no outside source opened"
+ ]
+}

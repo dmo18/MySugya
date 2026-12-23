@@ -1,0 +1,249 @@
+{
+ "reviewId": "mc1-81b-d2",
+ "daf": "81b",
+ "pageReading": "Lines 1-8: end of the Peleimu story. Satan, seated as a poor man, is told to sit properly, asks for a cup, throws phlegm in it, is scolded, sinks and seems to die (Rashi). A cry says Peleimu killed a man; he flees and hides in an outhouse. Satan follows, falls before him, sees his distress, reveals himself, asks why he speaks so, and tells him to say: may the Merciful One rebuke Satan.\nLines 8-17: Rabbi Chiya bar Ashi prays to be saved from the evil inclination. His wife, from whom he has kept apart for years, disguises herself as Charuta. He propositions her and fetches a pomegranate, then sits in the oven. She proves it was she; he says he still intended a prohibition, and fasts until he dies.\nLines 17-26: baraita on Numbers 30:13, a woman whose nazir vow was cancelled without her knowledge. Rabbi Akiva cries and argues from pork and lamb to pork and pork, and again on Leviticus 5:17 from permitted fat and forbidden fat to forbidden and forbidden. Isi ben Yehuda: over this all who grieve should grieve.\nLines 26-34: Rav Yehuda in the name of Rav Asi: alone with a sister, living with mother and daughter. Shmuel forbids all arayot and even an animal. The Mishnah is raised against him; he cites a baraita requiring witnesses; it is a dispute of tannaim, shown by Rabbi Meir and Rabbi Tarfon. The mocking student stumbled.\nLines 34-37: Abaye, Rav Sheshet and Rav Kahana with animals. Lines 37-39: Rava's list of women whose joint presence permits yichud.\nLines 39-45: age of being grown, Rav Adda bar Rav Azza in the name of Rav Asi: 9 and 12, or 12 and 13, each with the signs of the verse. Rafram bar Pappa in the name of Rav Chisda: only if she is not ashamed; if ashamed it is forbidden.\nLines 45-51: Rav Acha bar Abba seats his granddaughter on his lap at Rav Chisda's house. Rav Chisda: she is betrothed. Rav Acha: you went against Rav. Rav Chisda: you went against Shmuel. Rav Acha: I follow another statement of Shmuel, cut off at the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three of them talk",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "גלי ליה נפשיה אמר ליה"
+   },
+   "problem": "Only two speak once Satan reveals himself: Satan and Peleimu. No third person takes part.",
+   "fix": "and then the two of them talk about the wording itself."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: The words Satan gives Peleimu ask the Merciful One to do the rebuking.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "לימא מר רחמנא נגער ביה בשטן"
+   },
+   "problem": "This is a story, and the lines state no halachic ruling. A narrative topic must have an empty bottom line.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page, single case turned into a general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "אלא תנאי היא"
+   },
+   "problem": "The Gemara only says that it is a dispute of tannaim. Nothing on the page speaks of a general rule about doubts or derives one from here.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited to the Gemara)",
+   "quote": "The Gemara states that with a sister it is only from time to time",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "לפרקים אבל אינו דר תמיד ביחוד אצלה"
+   },
+   "problem": "The Gemara only uses two different verbs. The explanation that it is from time to time and not permanent is Rashi's, as the first step and the misconception on the same screen say.",
+   "fix": "Rashi explains that with a sister it is only from time to time, not living alone with her permanently."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Asi Azza",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "אמר רב אדא בר רב עזא אמר רב אסי"
+   },
+   "problem": "The names are exchanged and mangled. The speaker is Rav Adda bar Rav Azza, and he reports in the name of Rav Asi.",
+   "fix": "Rav Adda bar Rav Azza in the name of Rav Asi"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "When the girl is ashamed to stand undressed before him, because the inclination has come upon her.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "אבל בושה לעמוד לפניו ערום אסור"
+   },
+   "problem": "The question asks when it is permitted, and the answer gives the forbidden case. It is permitted only when she is not ashamed.",
+   "fix": "Only when the girl is not ashamed to stand undressed before him. If she is ashamed it is forbidden, because the inclination has come upon her."
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "intercourse is, so that she will know how to tell of things",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "לאנשי ביתו קול יוצא מבחוץ ואומרים פלימו קטל גברא"
+   },
+   "problem": "The English belongs to another Rashi line (entry 44). This line is about the voice heard outside and Peleimu fleeing and hiding.",
+   "fix": "the people of his house hear a voice coming from outside and saying: Peleimu killed a man. \"He fled\" - Peleimu, thinking that the king's officers were coming upon him to kill him. \"He hid\" - he concealed himself in an outhouse"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "the people of his house hear a voice coming from outside and saying: Peleimu killed a man.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "היא ביאה שתדע לספר דברים"
+   },
+   "problem": "The English belongs to another Rashi line (entry 3). This line explains the young girl who knows what intercourse is and can tell of it.",
+   "fix": "intercourse is, so that she will know how to tell of things"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "in his study, to be by himself, he would keep the animals away",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "אבל אינו דר תמיד ביחוד אצלה"
+   },
+   "problem": "The English belongs to another Rashi line (entry 33). This line says that a man does not live permanently alone with his sister.",
+   "fix": "but he does not live permanently alone with her"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "but he does not live permanently alone with her",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "בגירסא לייחוד היה מונע הבהמות"
+   },
+   "problem": "The English belongs to another Rashi line (entry 23). This line says that Abaye kept the animals away while studying alone in the field.",
+   "fix": "in his study, to be by himself, he would keep the animals away"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "meant to do something permitted, she needs forgiveness.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "לאיסור נתכוונה צריכה סליחה"
+   },
+   "problem": "The Hebrew says she intended a prohibition. The English says the opposite and removes the reason she needs forgiveness.",
+   "fix": "meant to do something forbidden, she needs forgiveness."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "a woman who broke her nazir vow without knowing that her husband had already cancelled it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "והפר לה והיא לא ידעה שהפר לה בעלה"
+   },
+   "problem": "The vow was already cancelled, so she did not actually break it; she only acted against what she thought was a binding vow. The rest of the sentence makes this clear.",
+   "fix": "a woman who drank wine against her nazir vow, not knowing that her husband had already cancelled it",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 768,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page, and Rashi's cross references to Sanhedrin, Yevamot and Niddah against those pages: only the packet was available."
+ ]
+}

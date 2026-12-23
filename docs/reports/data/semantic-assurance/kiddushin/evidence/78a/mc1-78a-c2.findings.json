@@ -1,0 +1,272 @@
+{
+ "reviewId": "mc1-78a-c2",
+ "daf": "78a",
+ "pageReading": "Lines 1-2: end of a statement (Rav Ashi, from 77b): he makes her a zonah, not a chalalah; if he has relations again, a chalalah. 2-6: Rav Yehuda, a High Priest with a widow is lashed twice (not take, not profane); why not also profaning offspring: he did not complete the act. 6-9: Rava objects from 'widow and divorcee, two names'; answered as two names for each. 9-11: objection from 'divorcee and chalutzah, only one'; answered one count, still two names. 11-14: chalutzah is rabbinic, the baraita's verse is only a support. 14-19: Abaye (lashed for betrothal and for relations) vs Rava (only with relations). 19-25: Abaye concedes (taking back divorcee, betrothal alone exempt), Rava concedes (High Priest with widow, relations alone liable), both concede (taking back divorcee, relations alone exempt). 25-37: Rabbi Yehuda, daughter of a male convert like daughter of a chalal; baraita derivation with chalal, High Priest with widow, then first-generation Egyptian; last objection answered that a convert also disqualifies by relations. 37-40: Rabbi Eliezer ben Yaakov quoted; Rabbi Shimon ben Yochai on a girl under three years and a day, Pinchas; the Rabbis read slaves. 40-44: one verse, Rabbi Yehuda all the seed, Rabbi Eliezer ben Yaakov some, Rabbi Yosei seeded in Israel, Rabbi Shimon virginity seeded in Israel. 44-45: Rav Nachman to Rava; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].argumentFlow[5].speaker",
+    "sugyot[4].quizSeeds[1].question",
+    "sugyot[4].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Nachman",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42
+    ],
+    "quote": "רבי יהודה סבר"
+   },
+   "problem": "The view that all the seed must be from Israel is Rabbi Yehuda's on line 42, not Rav Nachman's.",
+   "fix": "Rabbi Yehuda"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].learning.resolution",
+    "sugyot[4].argumentFlow[9].label",
+    "sugyot[4].argumentFlow[9].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44
+    ],
+    "quote": "אמר ליה רב נחמן לרבא"
+   },
+   "problem": "The speaker who begins to address Rava at the foot of the page is Rav Nachman, not Rabbi Yehuda; the summary and the source note on the same step say Rav Nachman.",
+   "fix": "Rav Nachman"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "וקרא אסמכתא בעלמא"
+   },
+   "problem": "Nothing on the page discusses doubt or gives a rule that a doubt is treated stringently.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[8].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "the Mishnah is only a support for it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "וקרא אסמכתא בעלמא"
+   },
+   "problem": "The Gemara says the verse (the word 'and a woman') is a mere support, not the Mishnah.",
+   "fix": "The prohibition is from the Rabbis, and the verse is only a support for it."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "אמר רב יהודה כהן גדול"
+   },
+   "problem": "The page reports Rav Yehuda's statement and answers objections to it; it never says the halacha follows it.",
+   "fix": "Name it only as Rav Yehuda's ruling, without saying the halacha follows it."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "has forbidden relations",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "תאמר בגר שנשא ישראלית שביאתו בהיתר"
+   },
+   "problem": "Rashi says a convert who married an Israelite woman has permitted relations, the opposite of what is stated.",
+   "fix": "Rashi adds that a convert who married an Israelite woman has permitted relations."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[5].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer and same-screen contradiction",
+   "quote": "Baraita: Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "חלל יוכיח"
+   },
+   "problem": "This step is credited to the baraita while the steps around it in the same exchange, including the same reply 'A chalal will prove it' at step 11, are credited to the Gemara.",
+   "fix": "Label it consistently with the neighbouring steps (Gemara).",
+   "doubt": true
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "daughter of three converts",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     65
+    ],
+    "quote": "אפי' גר שנשא גיורת בתו כשרה"
+   },
+   "problem": "Rashi's case for Rabbi Yosei is the daughter of a male convert who married a female convert, two converts, not three.",
+   "fix": "he permits even the daughter of two converts"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "is permitted to him as a zonah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "אסורה לו משום זונה"
+   },
+   "problem": "Rashi says she is forbidden to him as a zonah, not permitted.",
+   "fix": "is forbidden to him as a zonah"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of a different line",
+   "quote": "the Torah, and he has profaned",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "דכיון דקיחה הוא קידושין להיות"
+   },
+   "problem": "This English belongs to Rashi line 47; line 40 says 'wife: since taking is betrothal, to be'.",
+   "fix": "wife: since 'taking' is betrothal, 'to be"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of a different line",
+   "quote": "since \"taking\" is betrothal",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47
+    ],
+    "quote": "רחמנא והרי חילל"
+   },
+   "problem": "This English belongs to Rashi line 40; line 47 says 'the Torah, and he has profaned: And both concede'.",
+   "fix": "the Torah, and he has profaned: \"And both of them concede"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of a different line",
+   "quote": "so his son profanes his offspring",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43
+    ],
+    "quote": "תרתי דוקא ביאה אחר קידושין הוא"
+   },
+   "problem": "This English belongs to Rashi line 57; line 43 says 'both, it is only relations after betrothal'.",
+   "fix": "both, it is only relations after betrothal"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of a different line",
+   "quote": "both, it is only relations after betrothal",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57
+    ],
+    "quote": "זרעו אף בנו מחלל זרעו"
+   },
+   "problem": "This English belongs to Rashi line 43; line 57 says 'his offspring, so his son profanes his offspring: His formation was through a sin...'.",
+   "fix": "his offspring, so his son profanes his offspring: \"His formation was through a sin\" - because his mother became pregnant through a prohibition; but when a gentile man is with a gentile woman, his conception is not through a prohibition: \"In that"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 200,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 23
+ },
+ "notChecked": [
+  "Verse references and page citations inside Rashi (74b, 77a, 53b, Deuteronomy 23:9 and 24:4) were not looked up in outside texts.",
+  "Printed letters were not compared with a scan of the Vilna page."
+ ]
+}

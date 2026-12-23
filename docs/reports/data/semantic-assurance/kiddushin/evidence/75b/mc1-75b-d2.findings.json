@@ -1,0 +1,273 @@
+{
+ "reviewId": "mc1-75b-d2",
+ "daf": "75b",
+ "pageReading": "Lines 1-5: continuing Rav Dimi from 75a, Rabbi Elazar (a Kuti may not marry a Kutit) holds like Rabbi Yishmael that Kutim are lion converts, and Rabbi Yishmael holds like Rabbi Akiva that the child of a gentile or slave and a Jewish woman is a mamzer. Lines 5-13: the Gemara objects from Rabbi Yochanan in the name of Rabbi Yishmael, who derives from the verse on a widowed or divorced priest's daughter that a gentile or slave disqualifies her; if the child were a mamzer this would be needless. Lines 13-16: rather, Rabbi Elazar himself holds both views. Lines 16-19: the Gemara objects from Rabbi Elazar's own words that Beit Shammai and Beit Hillel agree a mamzer comes only from a forbidden relation punished by karet. Lines 19-23: rather, Ravin's report, with three chains of tradition, of three disputes. Lines 23-28: Rabbi Yishmael, lion converts, unfit priests, from the thorns, therefore disqualified. Lines 28-34: Rabbi Akiva, true converts, fit priests, from the chosen ones; they were forbidden because they did yibum with betrothed women; the sentence is cut off, with a catchword on line 34. The third opinion is not on this amud.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "in a case of mitzvah [of yibum], who is forbidden under karet. But the children of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "דהא חייבי לאוין הן הילכך כותי לא"
+   },
+   "problem": "The English is not a translation of this line; it belongs to Rashi line 30. The Hebrew says they are forbidden by a negative commandment, so a Kuti may not.",
+   "fix": "for these are [unions] forbidden by a negative commandment. Therefore a Kuti may not"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "for these are [unions] forbidden by a negative commandment. Therefore a Kuti may not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "במקום מצוה שהיא בכרת אבל בני"
+   },
+   "problem": "The English belongs to Rashi line 6. This line says that a brother's wife not in a case of mitzvah is under karet, the opposite category from a negative commandment.",
+   "fix": "in a case of mitzvah [of yibum], who is forbidden under karet. But the children of"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "may be taken in yibum, and Beit Hillel forbid her to the yavam [the dead husband's brother]; rather,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "והא דתנן (לעיל דף סו:) כל שאין לה"
+   },
+   "problem": "The English belongs to Rashi line 25. This line introduces the Mishnah on 66b about a woman who cannot have betrothal with him.",
+   "fix": "And that which we learned in a Mishnah (above, page 66b): \"Any woman who cannot have"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "And that which we learned in a Mishnah (above, page 66b): \"Any woman who cannot have",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "מתיבמת וב\"ה אוסרים ליבם אלא"
+   },
+   "problem": "The English belongs to Rashi line 19. This line says she may be taken in yibum and Beit Hillel forbid her to the yavam.",
+   "fix": "may be taken in yibum, and Beit Hillel forbid her to the yavam [the dead husband's brother]; rather,"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "the co-wife of a permitted relation",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "שב\"ש אומרים צרת ערוה"
+   },
+   "problem": "The Hebrew ervah is a forbidden relation, not a permitted one.",
+   "fix": "the co-wife of a forbidden relation"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that they are like other gentiles",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "והרי הן כשאר עובדי כוכבים"
+   },
+   "problem": "The Gemara says only that they are lion converts. That they are like other gentiles is Rashi's explanation.",
+   "fix": "Rashi explains that they are like other gentiles"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Dimi (continued from 75a)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "ומי סבר לה רבי אלעזר כרבי עקיבא"
+   },
+   "problem": "This is the Gemara's objection to the explanation it has just given (Rather, Rabbi Elazar), not a continuation of Rav Dimi's statement.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "a mamzer comes only from someone whose prohibition is that of a permitted relation",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "שאין ממזר אלא ממי שאיסורו איסור ערוה"
+   },
+   "problem": "Rabbi Elazar says the prohibition is that of a forbidden relation. The word permitted reverses it.",
+   "fix": "a mamzer comes only from someone whose prohibition is that of a forbidden relation"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "ומי סבר לה רבי אלעזר כרבי עקיבא והאמר"
+   },
+   "problem": "No halacha is ruled here. The topic is analytical and ends in an unanswered objection, as its own resolution says, so the bottom line must be empty.",
+   "fix": "Leave the field empty."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "מפני שהיו מייבמים את הארוסות"
+   },
+   "problem": "Nothing on the page speaks of later practice. The amud ends inside the reason for the prohibition.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "מן הבחירים שבעם"
+   },
+   "problem": "The Rambam is not mentioned on the page, and no ruling between the opinions is given.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].visualizableElements[0].item",
+    "sugyot[1].misconceptions[1].misconception",
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "are explained in three opposite ways ... but only three of them ... as three explanations of one verse ... rely on three different verses ... The three opinions stand side by side",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     33
+    ],
+    "quote": "מן הקוצים שבעם"
+   },
+   "problem": "The number three is wrong through the topic. Only two explanations of the verse are given (thorns, chosen ones), and only two of the three reported opinions appear on this amud. The same wrong number stands in \"only three of them\", \"three explanations of one verse\", \"three different verses\" and \"The three opinions stand side by side\".",
+   "fix": "Two in each place: in two opposite ways; only two of them; two explanations of one verse; two different verses; the two opinions stand side by side."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S3",
+   "rule": "P15, speaker named loosely",
+   "quote": "The Gemara first says that Rabbi Yishmael holds like Rabbi Akiva about the mamzer",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "ור' ישמעאל סבר לה כר' עקיבא"
+   },
+   "problem": "Steps 1 and 2 credit this first explanation to Rav Dimi, continued from 75a, while the takeaway credits it to the Gemara. It is a loose way of speaking, not a false claim.",
+   "fix": "It is first said that Rabbi Yishmael holds like Rabbi Akiva about the mamzer",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 154,
+  "rashiLinesChecked": 41,
+  "segmentsChecked": 10
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page",
+  "The Mishnah on 66b and Yevamot 13a that Rashi cites, which are outside the packet"
+ ]
+}

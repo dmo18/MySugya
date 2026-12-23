@@ -1,0 +1,246 @@
+{
+ "reviewId": "mc1-80a-d2",
+ "daf": "80a",
+ "pageReading": "Lines 1-2: the teaching about clinging children is limited to holy food of the outlying areas, not lineage (speaker named at the foot of 79b, Reish Lakish); Rabbi Yochanan: even lineage. Lines 2-5: he follows his own view, reported by Rabbi Chiyya bar Abba: lashes, stoning and burning on presumptions, but terumah is not burned on them. Lines 6-8: lashes as Rav Yehuda (presumed niddah among her neighbors). Lines 8-11: stoning and burning as Rabba bar Rav Huna (household). Lines 11-16: Rabbi Shimon ben Pazi, Rabbi Yehoshua ben Levi, Bar Kappara: the woman in Jerusalem, stoned because he clung to her. Lines 16-19: terumah: Reish Lakish burns, Rabbi Yochanan does not. Lines 19-26: Mishnah of the child beside the dough, Rabbi Meir pure, Sages impure, with the reasons of each. Lines 26-29: Reish Lakish in the name of Rabbi Oshaya: on this terumah is burned; Rabbi Yochanan: it is not. Lines 29-33: the presumption on which he does burn: creeping creatures and frogs, by the majority. Lines 33-36: baraita like Rabbi Yochanan: two things without understanding to be asked, made like those that have it: a child and one other. Lines 36-39: the child is the case above; the other is dough with chickens and impure liquids, cut off at the foot of the page.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction of the argument",
+   "quote": "The opening view rejects children clinging to a woman for holy food but not for lineage.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "לא שנו אלא בקדשי הגבול אבל ביוחסין לא"
+   },
+   "problem": "The opening view accepts the children's clinging for holy food and refuses it only for lineage. 'Rejects' reverses the view and contradicts step 1 of the same topic.",
+   "fix": "The opening view accepts children clinging to a woman for holy food but not for lineage."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara, quoting a teaching",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "ור' יוחנן אומר אין שורפין"
+   },
+   "problem": "The words of this step are Rabbi Yochanan's own statement, as the step's text says. They are not a teaching quoted by the Gemara.",
+   "fix": "Rabbi Yochanan"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56,
+     57
+    ],
+    "quote": "אבל ההיא דתינוק רובא דליתיה קמן הוא"
+   },
+   "problem": "Neither the Gemara nor Rashi on this page says anything about later practice. Rashi only explains the difference between the two majorities.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: For Rabbi Yochanan, the presumption about children is not one on which terumah is burned",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "ר' יוחנן אמר אין זו חזקה ששורפין עליה תרומה"
+   },
+   "problem": "The page never rules between Reish Lakish and Rabbi Yochanan, and the topic's own resolution says they stay divided. One side of an open dispute is presented as the halacha.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later authority)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "ועשאום חכמים כמה שיש בהם דעת לישאל"
+   },
+   "problem": "The page has only the baraita's statement. No ruling of the Rambam appears in the Gemara or in Rashi here.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that in a private domain a doubt is ruled impure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58,
+     59
+    ],
+    "quote": "ברה\"י ספיקו טמא"
+   },
+   "problem": "The rule about a doubt in a private domain is Rashi's explanation. The Gemara lines do not mention a private domain, and the topic's display text credits it to Rashi.",
+   "fix": "Rashi explains that in a private domain a doubt is ruled impure"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "because of one another\" - if the son had relations with the woman,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "סמכינן אחזקה שהוחזקו ליכרך אצלה"
+   },
+   "problem": "The Hebrew says that we rely on the presumption, since they are known to cling to her. The English belongs to Rashi line 30.",
+   "fix": "that we rely on a presumption, when they are known to cling to her,"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "that we rely on a presumption, when they are known to cling to her,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "אם בא הבן על האשה"
+   },
+   "problem": "The Hebrew says 'because of one another: if the son had relations with the woman'. The English belongs to Rashi line 8.",
+   "fix": "because of one another\" - if the son had relations with the woman,"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, opposite of the Hebrew",
+   "quote": "who is ordinarily presumed pure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "סתמא מוחזק טמא"
+   },
+   "problem": "The Hebrew says the child is ordinarily presumed impure, and the next line gives the reason: he searches in the garbage.",
+   "fix": "a child, who is ordinarily presumed impure"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, opposite of the Hebrew",
+   "quote": "more commonly than frogs, it is pure, even",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55
+    ],
+    "quote": "יותר מצפרדעים טמא אף"
+   },
+   "problem": "The Hebrew says that when creeping creatures are more common the dough is impure, even to be burned.",
+   "fix": "the house is presumed to have creeping creatures in it more commonly than frogs, it is impure, even"
+  },
+  {
+   "id": "F11",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-080a-l36].en"
+   ],
+   "severity": "S2",
+   "rule": "S2, added gloss that contradicts Rashi",
+   "quote": "All of the dough is deemed impure, since the child cannot be asked whether or not he rendered the dough impure.",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-080a-l36",
+    "quote": "הָא דַּאֲמַרַן"
+   },
+   "problem": "The gloss gives the reason backwards. In Rashi 58 to 59, a doubt about something that cannot be asked is pure even in a private domain; the dough is impure because the Sages made the child like one who can be asked (lines 34 to 35).",
+   "fix": "All of the dough is deemed impure, since although the child cannot be asked, the Sages treated him like one who can be asked.",
+   "doubt": true
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-080a-l22].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording, bold words not in the Hebrew",
+   "quote": "<b>and the presumptive status of purity</b>",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-080a-l22",
+    "quote": "רוּבָּא וַחֲזָקָה"
+   },
+   "problem": "The Hebrew here has only 'majority and presumption'. 'Of purity' is a correct explanation but is shown in bold as if it were translated text.",
+   "fix": "<b>and the presumptive status</b> of purity"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 472,
+  "rashiLinesChecked": 60,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Whether the creeping creatures and frogs text (line 30, introduced by the word for a Mishnah) is a Mishnah or, as the shown English says, a baraita: this cannot be settled from the packet.",
+  "The Talmud references inside Rashi (Niddah 32a, Niddah 4b) were compared with the Hebrew line only, not looked up.",
+  "The Hebrew letters were not compared with a printed page."
+ ]
+}

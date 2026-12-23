@@ -1,0 +1,278 @@
+{
+ "reviewId": "mc1-81b-c1",
+ "daf": "81b",
+ "pageReading": "Lines 1-8: Satan, disguised as a guest, is told to sit properly, spits in the cup, is scolded and feigns death; a cry says Peleimu killed a man; Peleimu hides in an outhouse; Satan reveals himself and gives him the words 'May the Merciful One rebuke Satan'. Lines 8-17: Rabbi Chiya bar Ashi prays to be saved from the evil inclination; his wife wonders, disguises herself as Charuta, he propositions her; at home he sits in the oven; she proves it was she; he says he still meant a forbidden act and fasts until he dies. Lines 17-19: baraita on 'her husband has cancelled them', a nazir vow cancelled without her knowledge. Lines 19-25: Rabbi Akiva cries over this verse (pork and lamb) and over 'he did not know' (permitted and forbidden fat). Lines 25-26: Isi ben Yehuda. Lines 26-28: Rav Yehuda in the name of Rav Asi permits being alone with a sister and living with mother and daughter; Shmuel forbids all, even an animal. Lines 28-31: the Mishnah is an objection to Shmuel; he cites a baraita requiring witnesses; it is a dispute of tannaim. Lines 31-34: Rabbi Meir, Rabbi Tarfon, the student who mocked. Lines 34-37: Abaye, Rav Sheshet, Rav Kahana and animals. Lines 37-39: Rava's list of pairs. Lines 39-43: what age is grown, two versions (9 and 12, or 12 and 13), both with the signs. Lines 43-45: Rav Chisda, if she is ashamed it is forbidden. Lines 45-50: Rav Acha bar Abba and Rav Chisda exchange objections from Rav and Shmuel; Rav Acha cites another statement of Shmuel, cut off at the foot. Line 51: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that the people of his house were made to hear a voice from outside",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "לאנשי ביתו קול יוצא מבחוץ"
+   },
+   "problem": "The Gemara says only that they heard people saying it. That the people of the house were made to hear a voice from outside is Rashi's explanation.",
+   "fix": "Rashi explains that the people of his house were made to hear a voice from outside saying this."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: The words Satan gives Peleimu ask the Merciful One to do the rebuking.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "לימא מר רחמנא נגער ביה בשטן"
+   },
+   "problem": "The topic is a story. Its lines state no ruling and nothing about the halacha following it.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Akiva",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "שמעתינהו דביתהו אמרה מכדי הא כמה שני"
+   },
+   "problem": "The question is asked by Rabbi Chiya bar Ashi's wife, as the step's own text says. Rabbi Akiva first appears on line 19.",
+   "fix": "Rabbi Chiya bar Ashi's wife"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava in the name of Rav Asi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "אמר רב יהודה אמר רב אסי מתייחד אדם עם אחותו"
+   },
+   "problem": "The statement in the name of Rav Asi is Rav Yehuda's, not Rava's. (In whats the wording is \"Rava says in the name of Rav Asi\".)",
+   "fix": "Rav Yehuda in the name of Rav Asi"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].argumentFlow[9].speaker",
+    "sugyot[2].argumentFlow[10].speaker",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "אמר רבא מתייחד אדם עם שתי יבמות"
+   },
+   "problem": "The list of pairs of women, and the woman with a young girl, are said by Rava, not Rav Yehuda. The page summary and the source note of this step rightly name Rava.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "Shmuel permits",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "דשמואל אמר אסור להתייחד עם כל עריות שבתורה"
+   },
+   "problem": "Shmuel forbids. The label reverses his view and contradicts the step's own text.",
+   "fix": "Shmuel forbids"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "לא היו ימים מועטים עד שנכשל אותו תלמיד בחמותו"
+   },
+   "problem": "Nothing on the page speaks of later practice. The baraita ends with the student who stumbled.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three versions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     43
+    ],
+    "quote": "איכא דאמרי תינוקת בת שתים עשרה שנה ויום אחד תינוק בן שלש עשרה ויום אחד וזה וזה"
+   },
+   "problem": "There are two versions, not three: the first statement and the one opened by \"some say\". The rest of the topic says \"both versions\".",
+   "fix": "two versions"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "What are the three ages given for a boy?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "תינוק בן שתים עשרה שנה ויום אחד איכא דאמרי"
+   },
+   "problem": "Only two ages are given for a boy, twelve and a day or thirteen and a day, as the answer itself says.",
+   "fix": "What are the two ages given for a boy?"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, opposite of the Hebrew",
+   "quote": "even though it is in a forbidden way",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "ואף על פי שבהיתר כיון שהיא"
+   },
+   "problem": "Rashi says she drinks in a permitted way, since the vow was already cancelled.",
+   "fix": "at once, and even though it is in a permitted way, since she"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, opposite of the Hebrew",
+   "quote": "meant to do something permitted",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "לאיסור נתכוונה צריכה סליחה"
+   },
+   "problem": "Rashi says she meant to do something forbidden, and that is why she needs forgiveness.",
+   "fix": "meant to do something forbidden, she needs forgiveness."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "of nine years and one day\" - and she has grown",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "עון מתייחד עם אחותו לפרקים"
+   },
+   "problem": "This English belongs to Rashi line 49. Line 22 ends the comment on bearing of sin and begins the one on being alone with a sister.",
+   "fix": "sin. \"He may be alone with his sister\" - from time to time,"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "sin. \"He may be alone with his sister\" - from time to time,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49
+    ],
+    "quote": "בת תשע שנים ויום אחד והביאה"
+   },
+   "problem": "This English belongs to Rashi line 22. Line 49 speaks of a girl of nine years and one day who has grown hairs.",
+   "fix": "of nine years and one day\" - and she has grown"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 766,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page",
+  "The Old French word in Rashi line 1",
+  "Rashi's references to Sanhedrin, Niddah and Yevamot against those tractates"
+ ]
+}

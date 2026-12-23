@@ -1,0 +1,268 @@
+{
+ "reviewId": "mc1-82b-d1",
+ "daf": "82b",
+ "pageReading": "Line 1: end of Rav Yehuda's answer from 82a, a needle of furrows. Lines 1-8: baraita, Rabbi: no trade passes from the world; fortunate one who sees his parents in a fine trade, woe if flawed; perfumer and tanner; males and females. Lines 8-12: Rabbi Meir: teach a clean and easy trade and ask mercy of the One who owns wealth, for neither poverty nor wealth is from the trade; verse, Mine is the silver. Lines 12-16: Mishnah lemma, then baraita of R. Shimon ben Elazar: never saw a deer drying figs, lion porter, fox shopkeeper, yet supported without pain; created to serve me, I to serve my Maker; a fortiori; but I spoiled my deeds; verse. Lines 16-20: Mishnah lemma, then baraita of R. Nehorai: sets aside every trade for Torah; trade serves in youth only, in old age hunger; Torah serves in youth and gives hope in old age; one verse for each. Line 21: close of chapter and tractate. Nothing is ruled.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later ruling added)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "שנאמר לי הכסף ולי הזהב"
+   },
+   "problem": "Nothing on the page mentions the Rambam or any later ruling. The unit ends with Rabbi Meir's verse.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yehuda (continued from 82a)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "ר\"מ אומר לעולם ילמד אדם לבנו אומנות"
+   },
+   "problem": "The Hebrew names Rabbi Meir as the speaker of this teaching, not Rav Yehuda, whose words end with the needle on line 1. The display and the next two steps also say Rabbi Meir.",
+   "fix": "Rabbi Meir"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer: a verse called a Mishnah",
+   "quote": "supports this with the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "שנאמר עונותיכם הטו"
+   },
+   "problem": "The words are introduced by \"as it is said\" and are a verse (Jeremiah 5:25), not a Mishnah. The display and step 6 correctly call them a verse.",
+   "fix": "supports this with the verse \"Your iniquities have turned away.\""
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Which four animals",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "צבי קייץ וארי סבל ושועל חנוני"
+   },
+   "problem": "He names three animals: a deer, a lion and a fox. The answer itself lists three.",
+   "fix": "Which three animals"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "בזקנותו מהו אומר עוד ינובון בשיבה"
+   },
+   "problem": "Rabbi Nehorai speaks of two stages, youth and old age, and brings two verses, one for each. The fields say three stages, three verses, three jobs and three verse images, while each lists only two.",
+   "fix": "Two stages of life; two verses that do two different jobs; the two verse images."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker and layer",
+   "quote": "Gemara, quoting the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "שכל אומנות שבעולם אין עומדת לו אלא בימי ילדותו"
+   },
+   "problem": "This sentence is part of Rabbi Nehorai's words in the baraita introduced on line 17, not the Gemara's quotation of the Mishnah, which ended with \"etc.\".",
+   "fix": "Rabbi Nehorai, in a baraita"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "מניח אני כל אומנות שבעולם ואיני מלמד את בני אלא תורה"
+   },
+   "problem": "The page states no halachic ruling. Rabbi Nehorai describes his own practice, and Rabbi Meir on the same amud says to teach a trade.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate this line",
+   "quote": "As it is said: They shall still bear fruit in old age",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "שבטילה מן העולם בין שהיא נקיה"
+   },
+   "problem": "The English shown here translates Rashi line 10, not this line.",
+   "fix": "\"from the world\" - that ceases from the world. Whether it is clean or whether it is repulsive,"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate this line",
+   "quote": "But Torah, the giving of its reward comes by itself for length of days",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "יש בה צורך ואם לא ילמדנה זה"
+   },
+   "problem": "The English shown here translates Rashi line 8, not this line.",
+   "fix": "there is a need for it, and if this one does not learn it, another will learn it. \"Fortunate is the one who sees\""
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate this line",
+   "quote": "They shall be full of sap and fresh",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "אין להן מתן שכר לאחר זמן"
+   },
+   "problem": "The English shown here translates Rashi line 11, not this line.",
+   "fix": "\"trade\" - they have no giving of reward after a time, only the reward that is available to them"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate this line",
+   "quote": "if this one does not learn it, another will learn it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "אבל תורה מתן שכרה בא מאליו"
+   },
+   "problem": "The English shown here translates Rashi line 4, not this line.",
+   "fix": "at their time. But Torah, the giving of its reward comes by itself for length of days, and even"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate this line",
+   "quote": "that ceases from the world",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "עוד ינובון בשיבה"
+   },
+   "problem": "The English shown here translates Rashi line 3, not this line.",
+   "fix": "\"As it is said: They shall still bear fruit in old age\" - they will sprout growth, and their reward will be set aside for the time of their old age."
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate this line",
+   "quote": "they have no giving of reward after a time",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "דשנים ורעננים יהיו"
+   },
+   "problem": "The English shown here translates Rashi line 7, not this line.",
+   "fix": "\"They shall be full of sap and fresh,\" etc."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 12,
+  "segmentsChecked": 6
+ },
+ "notChecked": [
+  "Tosefta paragraph numbers in the shown English (5:12, 5:13, 5:14): the Tosefta is not in the packet.",
+  "The writeupFieldsChecked count is approximate; all fields were read."
+ ]
+}

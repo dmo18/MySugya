@@ -1,0 +1,228 @@
+{
+ "reviewId": "mc1-80b-c2",
+ "daf": "80b",
+ "pageReading": "L1-8: baraita (from 80a) pecked dough is held in suspense; R. Yehoshua ben Levi limits to white liquids, with red it would be known; perhaps absorbed; R. Yochanan: Beribi heard it but not its explanation, only clear liquids, not murky. L8-15 Mishnah: man not alone with two women, woman may be with two men; R. Shimon permits one man with two women if his wife is there; man with mother and daughter in bodily contact, when grown each in own garment. L15-16 Gemara reason: school of Eliyahu. L16-25: R. Yochanan in the name of R. Yishmael, hint to yichud from Deut 13:7; Abaye on the plain sense. L25-37: baraita on burying a newborn, Abba Shaul; answer mourning breaks urge; Rabbis follow R. Yitzchak; Abba Shaul reads the verse of one who complains; Rabbis also from the incident of a woman. L38-46: Rav Yehuda in Rav's name, only decent men; incident of ten; Rav Yosef's beam; proof from two Torah scholars, answer cut off at L45; L46 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (pure for impure)",
+   "quote": "they drank pure liquids",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "ממשקין הטמאים"
+   },
+   "problem": "Rashi says the worry is that the chickens drank impure liquids, not pure ones; step 1 of the same topic says impure.",
+   "fix": "the worry is that they drank impure liquids"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yishmael, in the name of Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "א\"ר יוחנן משום ר' ישמעאל"
+   },
+   "problem": "The two sages are reversed: Rabbi Yochanan says it in the name of Rabbi Yishmael.",
+   "fix": "Rabbi Yochanan, in the name of Rabbi Yishmael"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.title",
+    "sugyot[4].learning.learnerQuestion",
+    "sugyot[4].learning.coreTension",
+    "sugyot[4].learning.coreMove",
+    "sugyot[4].learning.resolution",
+    "sugyot[4].learning.takeaway.text",
+    "sugyot[4].learning.learningBlocker",
+    "sugyot[4].argumentFlow[0].text",
+    "sugyot[4].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "מתייחדת עם שני אנשים"
+   },
+   "problem": "The Mishnah permits one woman with two men, and the court sends two Torah scholars; the topic says three throughout (step 5 itself says two).",
+   "fix": "two men; two Torah scholars"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "תדע דמיחברי בי עשרה וגנבי כשורא"
+   },
+   "problem": "Nothing on the page speaks of later practice; this is an added claim.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "אפילו תימא אבא שאול"
+   },
+   "problem": "The page states no ruling on the dispute about mourning, and the topic's resolution says it is not decided here.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "ואם הגדילו זו ישנה בכסותה"
+   },
+   "problem": "The rule for grown children is part of the Mishnah, before the Gemara begins, but it is credited to the Gemara.",
+   "fix": "Mishnah"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en",
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English of another line",
+   "quote": "bring death upon him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "ולא תירא זו מחבירתה"
+   },
+   "problem": "The English of Rashi lines 12 and 50 is exchanged: line 12 says one woman will not fear the other, and line 50 says 'bring death upon him: And has he overpowered'.",
+   "fix": "rashi[12]: and this one will not fear her companion, for she too; rashi[50]: bring death upon him: \"And has he overpowered"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en",
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English of another line",
+   "quote": "he needs to be master over his sins",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "דישן עמה בקירוב בשר"
+   },
+   "problem": "The English of Rashi lines 17 and 43 is exchanged: line 17 speaks of sleeping with her in bodily contact, line 43 of being master over his sins.",
+   "fix": "rashi[17]: that it says he sleeps with her in bodily contact,; rashi[43]: he needs to be master over his sins, for if"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "she has become permitted to him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62
+    ],
+    "quote": "שהרי נאסרה עליו"
+   },
+   "problem": "Rashi says she has become forbidden to him, not permitted.",
+   "fix": "for she has become forbidden to him,"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[6].label"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording; label differs from step text",
+   "quote": "How does Abba Shaul read the Mishnah?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "ואבא שאול כי כתיב ההוא"
+   },
+   "problem": "The question is how Abba Shaul reads the verse, not the Mishnah; the step's own text says verse.",
+   "fix": "How does Abba Shaul read the verse?",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 653,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Printed letters against a Vilna scan",
+  "Line breaks and layout",
+  "Outside sources cited by Rashi (Sotah and Moed Katan page numbers) and the Old French gloss"
+ ]
+}

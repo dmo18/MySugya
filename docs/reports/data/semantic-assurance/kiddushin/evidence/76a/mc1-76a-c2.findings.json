@@ -1,0 +1,302 @@
+{
+ "reviewId": "mc1-76a-c2",
+ "daf": "76a",
+ "pageReading": "Lines 1-5: end of the sentence from 75b (Kutim exempted married widows), with their reading of the verse about the outside woman. 5-6: Rabbi Akiva follows his view that there is a mamzer from chayvei lavin. 6-13: some say they are not expert in the details of mitzvot; Rav Idi bar Avin says this is Rabbi Eliezer, from the baraita on a Kuti's matzah, with Rabban Shimon ben Gamliel's view. 13-15: in what are they not expert here: betrothal and divorce. 15-18: Rav Nachman in the name of Rabba bar Avuh: mamzer from a sister and from a brother's wife mixed in; teaches mamzer from chayvei keritot; why two: it happened so. 19-21: Rava: slave and maidservant; why both: it happened so. 21-33: Mishnah on four mothers who are eight, one more for Levite or Israelite, limits of checking, additions of Rabbi Yosei and Rabbi Chanina ben Antigonus. 33-38: why women and not men (quarrels). 38-41: let her check him; supports Rav. 41-44: Rav Adda bar Ahava twelve, baraita sixteen, and an unfinished 'granted' sentence; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].argumentFlow[6].speaker",
+    "sugyot[1].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Chanina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "רבי יוסי אומר אף מי שהיה חתום"
+   },
+   "problem": "The witness signed in the archei of Yeshana is added by Rabbi Yosei in the Mishnah, not by Rabbi Chanina.",
+   "fix": "Rabbi Yosei"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].argumentFlow[7].speaker",
+    "sugyot[1].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yosei ben Antigonus",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "רבי חנינא בן אנטיגנוס אומר"
+   },
+   "problem": "The one written in the king's army list is added by Rabbi Chanina ben Antigonus; there is no Rabbi Yosei ben Antigonus on the page.",
+   "fix": "Rabbi Chanina ben Antigonus"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[13].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "מאי קא משמע לן יש ממזר מחייבי"
+   },
+   "problem": "No baraita is quoted here; this is the Gemara answering its own question about what Rabba bar Avuh's statement teaches.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[13].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "There is a mamzer from those exempt to karet",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "יש ממזר מחייבי כריתות"
+   },
+   "problem": "The Hebrew says from those liable to karet, not exempt.",
+   "fix": "There is a mamzer from those liable to karet (being cut off)."
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "There is a mamzer from those exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "ומשני יש ממזר מחייבי"
+   },
+   "problem": "מחייבי means from those liable, not those exempt.",
+   "fix": "And it answers: \"There is a mamzer from those liable"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "and doughs of idol worshippers that did not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7,
+     7
+    ],
+    "quote": "בנישואי אבותיו והשני משאינן בקיאין"
+   },
+   "problem": "The English belongs to entry 15 and says nothing this line says.",
+   "fix": "in the marriages of his ancestors, and the other is from those who are not expert,"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "in the marriages of his ancestors, and the other is from those who are not expert",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15,
+     15
+    ],
+    "quote": "ובציקות של עובדי כוכבים שלא"
+   },
+   "problem": "The English belongs to entry 7; this line speaks of the doughs of idol worshippers that did not (leaven).",
+   "fix": "and doughs of idol worshippers that did not"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "as the later clause teaches: a Levite or Israelite woman, they add",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11,
+     11
+    ],
+    "quote": "מותרת. לאכלה בפסח ואין בה"
+   },
+   "problem": "The English belongs to entry 39; this line says the matzah is permitted to be eaten on Pesach.",
+   "fix": "\"is permitted\" - to eat on Pesach, and it is not"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "is permitted\" - to eat on Pesach, and it is not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39,
+     39
+    ],
+    "quote": "כדקתני סיפא לויה וישראלית מוסיפין"
+   },
+   "problem": "The English belongs to entry 11; this line says as the later clause teaches, a Levite or Israelite woman, they add.",
+   "fix": "as the later clause teaches: a Levite or Israelite woman, they add"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "A Mishnah teaches: four mothers who are sixteen",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "במתניתא תנא ד' אמהות"
+   },
+   "problem": "במתניתא תנא introduces a baraita, not a Mishnah; the topic's own steps say baraita.",
+   "fix": "A baraita teaches: four mothers who are sixteen."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "בשלמא לרב אדא בר אהבה"
+   },
+   "problem": "The page states no halachic ruling and the discussion is cut off; two totals are only quoted.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (added rule)",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "מעשה שהיה כך היה"
+   },
+   "problem": "The page only says the incident happened this way; it states no source for any rule about doubts.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong number",
+   "quote": "The three questions get different kinds of answers",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "ואיהי נמי תבדוק"
+   },
+   "problem": "The Gemara asks two questions here (why women and not men, and let her check him too), and the field itself describes only a first and a second.",
+   "fix": "The two questions get different kinds of answers."
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker"
+   ],
+   "severity": "S2",
+   "rule": "P15 speaker of a continued statement",
+   "quote": "Rabbi Akiva (continued from 75b)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "ורבי עקיבא לטעמיה דאמר"
+   },
+   "problem": "The words continue an amora's statement on 75b (the three disputes, reported in the name of Rabbi Yehoshua ben Levi among others) that explains Rabbi Akiva's view; Rabbi Akiva is not the one speaking them.",
+   "fix": "Name the amoraic statement as the speaker, continued from 75b, explaining Rabbi Akiva's view.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 13
+ },
+ "notChecked": [
+  "Tosefta citation and verse numbers added in the Sefaria English were not checked against outside texts (Deuteronomy 25:5 matches the quoted verse from memory)."
+ ]
+}

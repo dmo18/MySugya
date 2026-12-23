@@ -1,0 +1,283 @@
+{
+ "reviewId": "mc1-76a-c3",
+ "daf": "76a",
+ "pageReading": "Lines 1-5: conclusion of the 75b sentence: the Kutim exempt the married women; they read 'outside' as the woman who sits outside, and only she may not go to a stranger; Rabbi Akiva follows his view that there is a mamzer from those liable for a prohibition. 6-15: some say they are not expert in details of mitzvot; Rav Idi bar Avin: this is Rabbi Eliezer, from a baraita on Kuti matzah (first view permits, Rabbi Eliezer prohibits, Rabban Shimon ben Gamliel says they are more exacting than Israel in what they took on); here it means betrothal and divorce. 15-18: Rav Nachman in the name of Rabba bar Avuh: a mamzer from a sister and one from a brother's wife were mixed in; it teaches a mamzer from karet unions; why two cases, that is what happened. 19-21: Rava: a slave and a maidservant; same question and answer. 21-33 Mishnah: four mothers who are eight, one more for a Levite or Israelite woman; no checking from altar, platform, Sanhedrin and above; public officers and charity collectors; Rabbi Yosei adds the archei of Yeshana, Rabbi Chanina ben Antigonus adds the king's army list. 33-38 Gemara: women quarrel over sexual conduct so a lineage flaw has no voice, men quarrel over lineage so it has. 38-41: let her check him; supports Rav via Rav Yehuda that fit women were not warned against marrying disqualified men. 41-44: Rav Adda bar Ahava twelve, a baraita sixteen; 'granted, for Rav Adda bar Ahava' is cut off, with a catchword on 44.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (added claim about later practice)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     21
+    ],
+    "quote": "מעשה שהיה כך היה"
+   },
+   "problem": "Nothing on the page speaks of later practice; the topic ends with Rava's explanation and the answer that this is what happened.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "and they obligated the married women",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "ופוטרים את הנשואות"
+   },
+   "problem": "The Hebrew says they exempted the married women. 'Obligated' is the opposite and contradicts the rest of the same step.",
+   "fix": "\"and they exempted the married women.\""
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[9].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Mishnah speaks about matzah.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     8
+    ],
+    "quote": "דתניא מצת כותי"
+   },
+   "problem": "The matzah teaching is introduced by דתניא, so it is a baraita, not a Mishnah.",
+   "fix": "The baraita speaks about matzah."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].speaker",
+    "sugyot[1].argumentFlow[6].text",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Chanina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "רבי יוסי אומר אף מי שהיה חתום עד בערכי הישנה של ציפורי"
+   },
+   "problem": "The addition about one signed in the archei of Yeshana is Rabbi Yosei's. The two sages' names are exchanged through the topic.",
+   "fix": "Rabbi Yosei"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].speaker",
+    "sugyot[1].argumentFlow[7].text",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yosei ben Antigonus",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     33
+    ],
+    "quote": "רבי חנינא בן אנטיגנוס אומר אף מי שהיה מוכתב באסטרטיא של מלך"
+   },
+   "problem": "The army list addition is by Rabbi Chanina ben Antigonus. No Rabbi Yosei ben Antigonus is on the page.",
+   "fix": "Rabbi Chanina ben Antigonus"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three more women are added to each pair ... it adds three women",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     67,
+     67
+    ],
+    "quote": "על כל זוג של משנתינו מוסיף אמה של עליונה ואם אמה"
+   },
+   "problem": "Rashi adds two women to each pair: the mother of the upper woman and her mother's mother. Four pairs of two plus two each make sixteen; three would make twenty.",
+   "fix": "two more women are added to each pair / it adds two women"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Adda bar Ahava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "במתניתא תנא ד' אמהות שהם שש עשרה"
+   },
+   "problem": "The count of sixteen is taught in a baraita, not by Rav Adda bar Ahava, who teaches twelve. The step's own text says so.",
+   "fix": "Baraita"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: Rav Adda bar Ahava counts twelve and the baraita counts sixteen",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "בשלמא לרב אדא בר אהבה מוקים"
+   },
+   "problem": "The page states no halacha here; the two counts stand side by side and the discussion is cut off. The topic's own resolution says it stays open.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "and her father's father, that they were not mamzerim",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12,
+     12
+    ],
+    "quote": "משום חששא דחימוץ ואדם יוצא"
+   },
+   "problem": "The line speaks of a concern of leavening and opens the comment on fulfilling the obligation. The English belongs to Rashi line 63.",
+   "fix": "under a concern of having become chametz: \"And a person fulfills"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[63].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "under a concern of having become chametz",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     63,
+     63
+    ],
+    "quote": "ואבי אביה שלא היו ממזרים בעריות הוא דמנצו"
+   },
+   "problem": "The line speaks of her father's father and of how women quarrel. The English belongs to Rashi line 12.",
+   "fix": "and her father's father, that they were not mamzerim: \"They quarrel over forbidden relations\" - one does not insult the other over a flaw of lineage, but over sexual immorality: \"And if there is a matter in them\" - of a flaw"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "other matzah at the end, for they are expert in the mitzvah of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15,
+     15
+    ],
+    "quote": "ובציקות של עובדי כוכבים שלא"
+   },
+   "problem": "The line says 'and doughs of idol worshippers that did not'. The English belongs to Rashi line 21.",
+   "fix": "and doughs of idol worshippers that did not"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "and doughs of idol worshippers that did not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21,
+     21
+    ],
+    "quote": "מצה אחרת באחרונה דבקיאי במצות"
+   },
+   "problem": "The line says other matzah at the end, because they are expert in the mitzvah of. The English belongs to Rashi line 15.",
+   "fix": "other matzah at the end, for they are expert in the mitzvah of"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "except from those exempt to death by the court",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29,
+     29
+    ],
+    "quote": "אלא מחייבי מיתות בית דין"
+   },
+   "problem": "מחייבי means those liable to death by the court, the opposite of exempt.",
+   "fix": "except from those liable to death by the court: \"And let him teach"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 630,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 13
+ },
+ "notChecked": [
+  "The Tosefta reference (Pesachim 2:2) in the shown English of segment l06, and the tractate page references inside Rashi: they need sources outside the packet.",
+  "The Hebrew letters against a printed Vilna page."
+ ]
+}

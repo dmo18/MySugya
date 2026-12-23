@@ -1,0 +1,286 @@
+{
+ "reviewId": "mc1-82a-c1",
+ "daf": "82a",
+ "pageReading": "Lines are Vilna lines. Line 1: the close of a statement begun on 81b, \"all for the sake of Heaven\"; Rashi: family affection, not that of husband and wife, and to please her mother. Lines 1 to 6, Mishnah: a bachelor and a woman should not become teachers of children; Rabbi Elazar: even one who has no wife; Rabbi Yehuda: a bachelor should not herd animals and two bachelors should not sleep under one cloak; the Sages permit. Lines 6 to 10, Gemara: the reason is not the children, since a baraita says to Rabbi Yehuda that Jews are not suspected of this, but the mothers (bachelor) and the fathers (woman). Lines 10 to 14: does Rabbi Elazar mean no wife at all or a wife not living with him; come and hear: even one who has a wife who does not live with him. Lines 14 to 15: the baraita's reply to Rabbi Yehuda. Lines 15 to 26, Mishnah: one whose business is with women is not alone with them and does not teach his son a women's trade; Rabbi Meir: a clean and easy trade, prayer, all by merit; Rabbi Shimon ben Elazar: animals are fed without distress, I corrupted my deeds; Abba Guryan in the name of Abba Gurya: six trades of robbers; Rabbi Yehuda in his name: donkey drivers, camel drivers, sailors, doctors, butchers. Lines 26 to 35: Rabbi Nehorai teaches only Torah; verses for youth and old age; Abraham kept the whole Torah. Lines 35 to 38, Gemara: baraita on workers whose business is with women, no king or High Priest from them, because the trade is lowly and not because they are unfit. Lines 38 to 40: baraita, ten things about a bloodletter. Lines 40 to 42: Bar Kappara, a clean and easy trade; what is it; Rav Yehuda said, and the answer is cut off, with the catchword on line 42.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[6].text",
+    "sugyot[1].argumentFlow[8].label",
+    "sugyot[1].argumentFlow[8].text",
+    "sugyot[1].argumentFlow[10].label",
+    "sugyot[1].argumentFlow[10].text",
+    "sugyot[1].misconceptions[1].misconception",
+    "sugyot[1].visualizableElements[1].item",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rabbi Yehuda says that even a man who has no wife should not. Rabbi Elazar adds that a bachelor should not herd animals",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     4
+    ],
+    "quote": "רבי אלעזר אומר אף מי שאין לו אשה לא ילמד סופרים ר' יהודה אומר לא ירעה רווק בהמה"
+   },
+   "problem": "Rabbi Elazar and Rabbi Yehuda are exchanged throughout the topic. Rabbi Elazar says \"even one who has no wife\" (and the Gemara's dilemma on lines 10 to 13 is about his words); Rabbi Yehuda forbids herding and sharing a cloak, and the baraita's reply (lines 7 and 14) is addressed to him.",
+   "fix": "Exchange the two names in every listed field: Rabbi Elazar for \"even one who has no wife\" and the question about it, Rabbi Yehuda for herding, sleeping under one cloak and the baraita's reply."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rashi sets three kinds of affection apart",
+   "hebrew": {
+    "src": "r",
+    "lines": 1,
+    "quote": "ואין דעתי אחריה לחיבת אישות אלא לחיבת קורבה"
+   },
+   "problem": "Rashi contrasts two kinds of affection, and names two aims (family affection and pleasing the mother). The text says three in both places and then lists only two.",
+   "fix": "\"Rashi sets two kinds of affection apart\" and \"Rashi finds two aims in the man's words\"."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: As Rashi explains this line",
+   "hebrew": {
+    "src": "g",
+    "lines": 1,
+    "quote": "הכל לשם שמים"
+   },
+   "problem": "Neither the line nor Rashi states a halachic ruling. A bottom line is filled in from Rashi's explanation of a phrase, with an invented statement that the halacha follows it.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that they should not accustom themselves to being teachers of children.",
+   "hebrew": {
+    "src": "r",
+    "lines": 4,
+    "quote": "כלומר לא ירגיל רווק עצמו להיות מן הסופרים"
+   },
+   "problem": "The explanation that they should not accustom themselves to being teachers is Rashi's, not the Gemara's. The Gemara says nothing like it.",
+   "fix": "\"Rashi explains that they should not accustom themselves to being teachers of children.\""
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "The Gemara accepts that reason from a baraita.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     9
+    ],
+    "quote": "אילימא משום ינוקי והתניא אמרו לו לר' יהודה לא נחשדו ישראל על משכב זכור ולא על הבהמה אלא"
+   },
+   "problem": "The Gemara rejects the children as the reason, using the baraita, and then says \"rather\". The correction says the opposite.",
+   "fix": "\"The Gemara rejects that reason from a baraita.\""
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Bar Kappara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "מאי טעמא לא משום דפסילי"
+   },
+   "problem": "The question \"what is the reason\" about the king and High Priest is asked by the Gemara. Bar Kappara speaks only from line 40, on another matter.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "לא משום דפסילי אלא משום דזיל אומנותיהו"
+   },
+   "problem": "Nothing on the page mentions the Rambam or later halachic practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "to heal the poor person and does not heal him.",
+   "hebrew": {
+    "src": "r",
+    "lines": 15,
+    "quote": "אמרו לו לר' יהודה"
+   },
+   "problem": "This is the English of Rashi line 54 (doctors, butchers, Torah). Line 15 ends the thought about relations with the children and quotes \"They said to Rabbi Yehuda\".",
+   "fix": "between males with the children. \"They said to Rabbi Yehuda\" -"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "\"In his name\" - of Abba Gurya. \"The donkey drivers,",
+   "hebrew": {
+    "src": "r",
+    "lines": 17,
+    "quote": "בטלית אחת משום אמהתא דינוקי"
+   },
+   "problem": "This is the English of Rashi line 43. Line 17 says \"under one cloak\" and quotes \"because of the mothers of the children\".",
+   "fix": "under one cloak. \"Because of the mothers of the children\" -"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "under one cloak. \"Because of the mothers of the children\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": 43,
+    "quote": "משמו של אבא גוריא החמרים"
+   },
+   "problem": "This is the English of Rashi line 17. Line 43 explains \"in his name\" as Abba Gurya's and opens the comment on donkey drivers.",
+   "fix": "\"In his name\" - of Abba Gurya. \"The donkey drivers,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "between males with the children. \"They said to Rabbi Yehuda\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": 54,
+    "quote": "לרפאות העני ואינו מרפא"
+   },
+   "problem": "This is the English of Rashi line 15. Line 54 is about the doctor who does not heal the poor, the butcher with doubtful tereifot, and the Torah not being like this.",
+   "fix": "to heal the poor person and does not heal him. \"The best of butchers\" - animals that are doubtfully tereifah [unfit to eat because of an injury or defect] come into his hands, and he is concerned for his money and feeds them to people. \"But the Torah is not like this\" - for even one who comes to old age or"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[63].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "And he is suspected of permitted relations",
+   "hebrew": {
+    "src": "r",
+    "lines": 63,
+    "quote": "וחשוד על העריות"
+   },
+   "problem": "Arayot are forbidden relations. The English says permitted, the opposite.",
+   "fix": "\"And he is suspected of forbidden relations\""
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[6].text"
+   ],
+   "severity": "S3",
+   "rule": "P5, outside information",
+   "quote": "Kadar is the word for a potter, but Rashi explains it here as wagon owners.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "קדר בעלי קרנות"
+   },
+   "problem": "Rashi supports \"wagon owners\". That the word ordinarily means a potter is dictionary information that is not on the page, though it is worded as the write-up's own note.",
+   "fix": "\"Rashi explains kadar here as wagon owners.\"",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-082a-l22].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 gloss differs from Rashi",
+   "quote": "since they engage in deceit",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-082a-l22",
+    "quote": "הַחַמָּרִין רוּבָּן\nרְשָׁעִים"
+   },
+   "problem": "The gloss gives deceit as the reason most donkey drivers are wicked. Rashi (line 44) gives robbery: מפני ליסטיות.",
+   "fix": "since they engage in robbery",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 742,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "The Tosefta 5:10 references in the shown English: the Tosefta is not in the packet.",
+  "The Hebrew letters against a printed Vilna page.",
+  "The Ketubot 59b and Kiddushin 80b citations in Rashi, beyond what the lines themselves say."
+ ]
+}

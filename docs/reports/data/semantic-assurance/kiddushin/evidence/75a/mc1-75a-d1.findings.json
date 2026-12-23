@@ -1,0 +1,291 @@
+{
+ "reviewId": "mc1-75a-d1",
+ "daf": "75a",
+ "pageReading": "Lines 1-3: end of Rabban Shimon ben Gamliel's words (begun on 74b; repeated under his name at 13-15): daughter permitted, widow permitted, and the reverse; Rashi: said to a priest. 3-13: what separates the first tanna from Rabbi Yosei? Rabbi Yochanan: a second-generation Egyptian. Both learn from a High Priest with a widow: the first tanna compares sinful relations, Rabbi Yosei compares unfit offspring, which leaves out the second-generation Egyptian because of the verse on the third generation. 13-25: what separates Rabbi Yosei from Rabban Shimon ben Gamliel? Ulla: an Ammonite or Moabite convert; Rabban Shimon ben Gamliel needs all the offspring unfit, females too, and Ammonite and Moabite females are fit. 25-32: Rav Chisda: all agree the widow of an isah is unfit for the priesthood; the Gemara proves it from Rabban Shimon ben Gamliel, the most lenient, and contrasts the testimony of Rabbi Yehoshua and Rabbi Yehuda ben Beteira that she is fit, because of a double doubt. No decision. 32-35: certain with certain is permitted; Rav Yehuda in the name of Rav: halacha like Rabbi Eliezer; Shmuel objects from Hillel. 35-38: Rav against Rav and Shmuel against Shmuel from the betrothed woman who became pregnant; first solution, reverse. 38-41: why both disputes are needed. 41-46: second solution, do not reverse: mamzer means forbidden to a Jewish woman; shetuki means silenced from priesthood (rejected as obvious), or from his father's property where he seized it. 46-52: or shetuki means beduki, the mother is examined and believed, like Rabban Gamliel; Shmuel had to say it twice. 52-56: Rabbi Elazar: a Kuti may not marry a Kutit. Rav Yosef: like a convert after ten generations, with a baraita. Abaye rejects the comparison. Rav Dimi: Rabbi Elazar holds like Rabbi Yishmael; the amud ends there with the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer credited",
+   "quote": "for the Mishnah says",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "דאמר קרא בנים אשר יולדו להם"
+   },
+   "problem": "The proof is a verse (de'amar kra, Deuteronomy 23:9), not a Mishnah.",
+   "fix": "for the verse says"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Chisda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "לאפוקי מדהני תנאי דתנן"
+   },
+   "problem": "This is the Gemara's comment that Rav Chisda's statement does not fit these sages and its citation of their testimony. Rav Chisda himself said only that all agree she is unfit; the topic's own summary also credits the Gemara.",
+   "fix": "Gemara, citing the testimony of Rabbi Yehoshua and Rabbi Yehuda ben Beteira"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: The reason given for holding the almanat isah fit for the priesthood is that hers is a double doubt",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "העיד רבי יהושע ור' יהודה בן בתירא על אלמנת עיסה שכשירה לכהונה"
+   },
+   "problem": "The page states no halachic decision between the two views, and the topic's resolution says so. The bottom line presents an undecided dispute as decided.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "those whose status is certain with those whose status is certain are forbidden",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "ודאן בודאן מותר"
+   },
+   "problem": "The Hebrew says permitted, not forbidden. The step's own source note and the topic summary say permitted.",
+   "fix": "those whose status is certain with those whose status is certain are permitted"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Gemara offers three solutions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "ואי בעית אימא לעולם לא תיפוך"
+   },
+   "problem": "There are two solutions: reverse the names, or keep them and reinterpret the words. The same field says three meanings of shetuki remain and lists only two (seized property, mother examined).",
+   "fix": "The Gemara offers two solutions ... In the second solution it also leaves two meanings for shetuki"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "each of the three seems to contradict himself",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "ורמי דרב אדרב ורמי דשמואל אדשמואל"
+   },
+   "problem": "Only two sages, Rav and Shmuel, are set against themselves, and for each of them one statement is set against one other. \"Shmuel's three statements\" and \"each man's three statements\" are wrong in the same way.",
+   "fix": "each of the two seems to contradict himself; Shmuel's two statements; each man's two statements"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].argumentFlow[6].label",
+    "sugyot[3].argumentFlow[6].speaker",
+    "sugyot[3].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, names exchanged",
+   "quote": "when Rabbi Yishmael came he said: Rabbi Elazar holds like Rav Dimi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     55
+    ],
+    "quote": "כי אתא רב דימי אמר רבי אלעזר סבר לה כרבי ישמעאל"
+   },
+   "problem": "The names are exchanged. Rav Dimi came and spoke, and he said that Rabbi Elazar holds like Rabbi Yishmael. The page summary and the source note have it right.",
+   "fix": "When Rav Dimi came he said: Rabbi Elazar holds like Rabbi Yishmael. Speaker: Rav Dimi. Label and resolution: Rav Dimi's explanation."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     54,
+     55
+    ],
+    "quote": "הכא אידי ואידי כי הדדי נינהו"
+   },
+   "problem": "Nothing on the page, Gemara or Rashi, mentions the Rambam or a later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "to be fit take this woman to be fit as well.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "את אשה בביאתו: אף כל כו'"
+   },
+   "problem": "The English belongs to another line (Rashi 60). This line ends the comment on disqualifying a woman by relations and opens the lemma \"so too anyone\".",
+   "fix": "a woman by his relations with her. \"So too anyone\" etc. -"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "a woman by his relations with her. \"So too anyone\" etc. -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60
+    ],
+    "quote": "בכשרות מחזיקין גם את זו בכשרות"
+   },
+   "problem": "The English belongs to another line (Rashi 7). This line says that those who presume the man fit presume the woman fit too.",
+   "fix": "to be fit take this woman to be fit as well."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "does not know him from before, for he thinks that he is",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "הבא מן הפנויה: בההוא קאמר רב"
+   },
+   "problem": "The English belongs to another line (Rashi 53). This line speaks of the shetuki born of an unmarried woman and opens the lemma about Rav.",
+   "fix": "who comes from an unmarried woman. \"About that one Rav said\" -"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "who comes from an unmarried woman. \"About that one Rav said\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53
+    ],
+    "quote": "אינו מכירו לפנים דסבור שהוא"
+   },
+   "problem": "The English belongs to another line (Rashi 37). This line says the onlooker does not know the old convert's past and thinks he is an Israelite.",
+   "fix": "does not know him from before, for he thinks that he is"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "that he is permitted to a mamzeret",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "הלכה כרבי אליעזר דאסור בממזרת"
+   },
+   "problem": "Rashi says that according to Rabbi Eliezer the shetuki is forbidden to a mamzeret. The English says the opposite.",
+   "fix": "that the halacha is like Rabbi Eliezer, that he is forbidden to a mamzeret,"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-075a-l32].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 gloss against Rashi",
+   "quote": "the mishna as stating: Jews with",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-075a-l32",
+    "quote": "הִלֵּל שׁוֹנֶה עֲשָׂרָה יוּחֲסִים"
+   },
+   "problem": "The added gloss calls Hillel's teaching the mishna. Rashi 26 says it is a teaching found in a baraita (mishnah achat bebaraita).",
+   "fix": "Hillel the Elder teaches in a baraita: Jews with",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 628,
+  "rashiLinesChecked": 61,
+  "segmentsChecked": 22
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "Tosefta, Eduyyot and Ketubot locations cited in the shown English, beyond general knowledge, because no outside source was allowed"
+ ]
+}

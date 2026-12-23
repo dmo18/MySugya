@@ -1,0 +1,268 @@
+{
+ "reviewId": "mc1-76a-d1",
+ "daf": "76a",
+ "pageReading": "Lines 1-4: end of the reason begun on 75b; they exempt the married women, and the Gemara gives their reading of \"outside\" (she who sits outside may not marry a stranger, she who does not may). 5-6: Rabbi Akiva follows his view that a mamzer comes from those liable for plain prohibitions. 6-13: some say they are not expert in mitzvot; Rav Idi bar Avin identifies Rabbi Eliezer from the baraita on a Kuti's matzah (first view permits, Rabbi Eliezer prohibits, Rabban Shimon ben Gamliel says they are more exacting than Israel in what they took on). 13-15: here it means betrothal and divorce. 15-18: Rav Nachman in the name of Rabba bar Avuh, a mamzer from a sister and one from a brother's wife were mixed in; what does it teach, a mamzer from karet unions (an answer, per Rashi); name one; so it happened. 19-21: Rava, a slave and a maidservant; name one; so it happened. 21-33 Mishnah: four mothers who are eight, one more for a Levite or Israelite woman; no checking above altar, platform, Sanhedrin; officers and charity collectors; Rabbi Yosei on the archei of Yeshana; Rabbi Chanina ben Antigonus on the king's army list. 33-38 Gemara: women quarrel over arayot so a lineage matter has no voice, men over lineage so it has. 38-41: let her check him; this supports Rav, fit women were not warned against disqualified men. 41-43: Rav Adda bar Ahava twelve, baraita sixteen; \"granted, according to Rav Adda bar Ahava\" is cut off. 44: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "a union permitted by a plain Torah prohibition can produce a mamzer",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "יש ממזר מחייבי לאוין"
+   },
+   "problem": "Rabbi Akiva speaks of unions for which one is liable for a prohibition, so the union is forbidden, not permitted.",
+   "fix": "a union forbidden by a plain Torah prohibition can produce a mamzer"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "ויש אומרים לפי שאין בקיאין בדקדוקי מצות"
+   },
+   "problem": "The lines list several explanations side by side and state no halachic decision; the topic's own resolution says the page does not choose. The bottom line must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "אף מי שהיה מוכתב באסטרטיא של מלך"
+   },
+   "problem": "Nothing on the page (Gemara or Rashi) mentions the Rambam or a later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yosei",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "מתני' הנושא אשה כהנת צריך לבדוק אחריה ארבע אמהות"
+   },
+   "problem": "The opening rule is the anonymous Mishnah. Rabbi Yosei speaks only from line 30, about the archei of Yeshana.",
+   "fix": "Mishnah"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "רבי חנינא בן אנטיגנוס אומר"
+   },
+   "problem": "The step is the statement of a named sage, as its own text says; the speaker label credits the anonymous Mishnah.",
+   "fix": "Rabbi Chanina ben Antigonus"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that they do not insult one another over flawed lineage",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     63
+    ],
+    "quote": "אין זו מגנה את זו בפסול ייחוס אלא בזנות"
+   },
+   "problem": "The statement that women do not insult one another over flawed lineage is Rashi's explanation. The Gemara says only that they quarrel over forbidden relations and that the matter has no voice.",
+   "fix": "Rashi explains that they do not insult one another over flawed lineage"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three more women are added to each pair in our Mishnah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     67
+    ],
+    "quote": "על כל זוג של משנתינו מוסיף אמה של עליונה ואם אמה"
+   },
+   "problem": "Rashi adds two women to each pair, the mother of the upper woman and that mother's mother (4 pairs of 2 plus 2 each make 16). Three would give twenty. The quiz answer repeats it: \"it adds three women\".",
+   "fix": "two more women are added to each pair; quiz answer: it adds two women"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "married one of their daughters, and a maidservant was married to one",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "אליעזר כותי לא ישא כותית שמא"
+   },
+   "problem": "The English belongs to Rashi line 32. This line says that according to Rabbi Eliezer a Kuti may not marry a Kuti woman, lest.",
+   "fix": "Eliezer, a Kuti may not marry a Kuti woman, lest"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "Eliezer, a Kuti may not marry a Kuti woman, lest",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "נשא מבנותיהם ושפחה נשאת לאחד"
+   },
+   "problem": "The English belongs to Rashi line 5. This line says the slave married one of their daughters and a maidservant was married to one of them.",
+   "fix": "married one of their daughters, and a maidservant was married to one"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "the altar: it is known that he is of good lineage",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47
+    ],
+    "quote": "נושא: ואמה. של אם אבי אמה"
+   },
+   "problem": "The English belongs to Rashi line 57. This line finishes \"whom he is marrying\" and explains \"and her mother\".",
+   "fix": "is marrying: \"And her mother\" - of the mother's father's mother:"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "\"And her mother\" - of the mother's father's mother",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57
+    ],
+    "quote": "המזבח בידוע שמיוחס הוא: ולא מן הדוכן ולמעלה"
+   },
+   "problem": "The English belongs to Rashi line 47. This line explains the altar, the platform and the Sanhedrin.",
+   "fix": "the altar: it is known that he is of good lineage: \"And not from the platform and above\" - if it was testified about him that he stood among the Levites on the platform to sing the song: \"And not from the Sanhedrin and above\" -"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[63].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "They quarrel over permitted relations",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     63
+    ],
+    "quote": "בעריות הוא דמנצו"
+   },
+   "problem": "The word arayot means forbidden relations; the English says the opposite.",
+   "fix": "They quarrel over forbidden relations"
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-076a-l15].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 gloss that fits loosely with Rashi",
+   "quote": "He did not mention these details to teach us a",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-076a-l15",
+    "quote": "מַאי קָא מַשְׁמַע לַן, יֵשׁ מַמְזֵר מֵחַיָּיבֵי\nכָרֵיתוֹת"
+   },
+   "problem": "Rashi 26 and 27 read \"there is a mamzer from those liable to karet\" as the answer: that is what he teaches us. The added gloss says no halakha is being taught. It can be read as speaking only of the second example, so it is minor.",
+   "fix": "He mentioned both cases not because the second teaches a further halakha, but rather",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 662,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 13
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page",
+  "Outside references named by Rashi or the shown English (Pesachim 40a, Yevamot 49a, Eruvin 59a, Tosefta Pesachim 2:2), since only this folder was open"
+ ]
+}

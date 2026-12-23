@@ -1,0 +1,256 @@
+{
+ "reviewId": "mc1-79a-d2",
+ "daf": "79a",
+ "pageReading": "Lines 1-6: end of the Mishnah begun on 78b (both men give a get, or one gives and one marries), then the parallel case of a woman and her agent: first betrothal is valid, unknown order as above. Lines 7-12: Gemara: both cases needed; a man is expert in lineage and a woman is not, a woman is careful whom she marries and he may not care. Lines 12-15: father betrothed her on the road, she betrothed herself in the city, she is a bogeret; Rav: she is a bogeret before us; Shmuel: concern for both. Lines 15-24: not within six months (Rav), not after six (Shmuel's own statement), but on the day completing six; Rav reads now back to the morning, Shmuel says the signs came now. Lines 24-32: challenge to Shmuel from a mikveh found lacking (all impure in both domains); exchange of presumptive statuses; answer: two against there, one here. Lines 32-42: challenge from the barrel found to be vinegar (three days certain, then doubt); contradiction with the mikveh; Rav Chanina from Surya: the barrel is Rabbi Shimon, who holds public pure, private suspended; but for the Rabbis it is tevel retroactively; same exchange; two against one. Line 42: suggestion that this is a tannaitic dispute, left open. Line 43: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / wrong layer",
+   "quote": "baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "ואם אינן יודעין שניהם נותנים לה גט"
+   },
+   "problem": "These lines are still the Mishnah; the Gemara opens only at line 7 and no baraita is cited in this topic.",
+   "fix": "Mishnah"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Mishnah (continued from 78b)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "לא איכפת ליה צריכא"
+   },
+   "problem": "The closing 'it is necessary' is the Gemara's conclusion, as the step's own text says, not the Mishnah's.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "If her agent's betrothal came before hers, his is the invalid one.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "ואם של שלוחה קדמו קידושיו קידושין"
+   },
+   "problem": "The Mishnah says that if the agent's betrothal came first, his is the valid betrothal. The text says the opposite.",
+   "fix": "If her agent's betrothal came before hers, his is the valid one."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three betrothals on the day she matures",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "קידשה אביה בדרך וקידשה עצמה בעיר"
+   },
+   "problem": "There are two betrothals, the father's and her own; Shmuel is concerned about both of them.",
+   "fix": "Rav and Shmuel: two betrothals on the day she matures"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line of an undecided dispute",
+   "quote": "The halacha follows this conclusion: Rav and Shmuel disagree about the day that completes the six months.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     24
+    ],
+    "quote": "ושמואל אמר השתא הוא דאייתי סימנים"
+   },
+   "problem": "The page gives no halachic decision between Rav and Shmuel, and the topic's own resolution says the dispute stays open. The bottom line must be empty.",
+   "fix": "(empty)"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     42
+    ],
+    "quote": "הכא חדא לריעותא הוא דאיכא נימא כתנאי"
+   },
+   "problem": "Nothing on the amud speaks of later practice; the topic ends with an open suggestion.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     42
+    ],
+    "quote": "הכא חדא לריעותא הוא דאיכא נימא כתנאי"
+   },
+   "problem": "Nothing on the amud speaks of later practice; the topic ends with an open suggestion.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "first days after the check, when he checked it and found it to be wine",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24,
+     24
+    ],
+    "quote": "פגה בוחל וצמל"
+   },
+   "problem": "The Hebrew is the Niddah 47a reference for the stages of maturing and the next opening word; the English is about the barrel of wine and belongs to entry 59.",
+   "fix": "Niddah (47a): an unripe fig, a ripening fig and a ripe fig [stages of maturing]: \"In that case"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[59].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "an unripe fig, a ripening fig and a ripe fig",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59,
+     59
+    ],
+    "quote": "ימים הראשונים שאחר הבדיקה שבדקה ומצאה יין"
+   },
+   "problem": "The Hebrew is about the first three days after the check that found wine; the English is the translation of entry 24.",
+   "fix": "first days after the check, when he checked it and found it to be wine, it is presumed to be certainly wine, and all the tevel whose terumah he made depend on it in those three days is fixed."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "And so he did regularly, and afterwards it was found to be vinegar",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36,
+     36
+    ],
+    "quote": "אין בין נערות לבגרות פחות מששה"
+   },
+   "problem": "The Hebrew speaks of the time between naarah and bogeret; the English is about terumah from the barrel and belongs to entry 57.",
+   "fix": "There is not between being a naarah and being a bogeret less than six"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "There is not between being a naarah and being a bogeret less than six",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57,
+     57
+    ],
+    "quote": "תרומה על מאה לוגין הללו וכן עושה תדיר"
+   },
+   "problem": "The Hebrew is about terumah for a hundred log from a barrel later found to be vinegar; the English is the translation of entry 36.",
+   "fix": "terumah for these hundred log. And so he did regularly, and afterwards it was found to be vinegar, and it is not known when it turned. And any terumah for which he relied on it after it turned to vinegar did not fix [the produce],"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "it is terumah in that it is permitted to non-priests",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60,
+     60
+    ],
+    "quote": "והויא תרומה ליאסר לזרים ויחזור ויתרום"
+   },
+   "problem": "ליאסר means to be forbidden. In the doubtful period it is treated as terumah so that it is forbidden to non-priests (entry 63 says the same).",
+   "fix": "it is terumah in that it is forbidden to non-priests"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 715,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Whether the place name in 'Rav Chanina from Syria' (line 35) means Syria or Sura: the page does not decide it.",
+  "Sources cited by Rashi (Niddah, Bava Batra) were not opened."
+ ]
+}

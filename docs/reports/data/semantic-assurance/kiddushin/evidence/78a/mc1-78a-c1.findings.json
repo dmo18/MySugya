@@ -1,0 +1,240 @@
+{
+ "reviewId": "mc1-78a-c1",
+ "daf": "78a",
+ "pageReading": "Lines 1-2: end of Rav Ashi's statement from 77b: the first act makes her a zonah and not a chalalah; if he has relations again he makes her a chalalah. Lines 2-14: Rav Yehuda: a High Priest with a widow is lashed twice (not take, not profane). Why not also for profaning offspring? He did not complete the act. Rava objects from a source on a widow and divorcee, \"two names\"; answer: two for this and two for that. The end of the source, divorcee and chalutzah, only one: one count, still two names, since chalutzah is rabbinic. A baraita derives chalutzah from a verse; it is only a support. Lines 14-25: Abaye: lashed for betrothal and lashed for relations; Rava: only if he had relations, since not take is because of not profane. Abaye concedes about one who takes back his divorcee and only betrothed; Rava concedes about a High Priest who had relations with a widow without betrothal; both concede about taking back a divorcee with relations and no betrothal. Lines 25-37: Rabbi Yehuda on the daughter of a male convert, argued from a chalal; High Priest with a widow, then a first-generation Egyptian, as second case; shared side; last objection that they disqualify by relations, and Rabbi Yehuda holds a convert does too. Lines 37-44: Rabbi Eliezer ben Yaakov's words quoted; baraita of Rabbi Shimon ben Yochai on a convert under three, from Numbers 31:18 and Pinchas; the Rabbis read it as slaves and maidservants; all expound one verse in Ezekiel, four readings. Lines 44-45: Rav Nachman said to Rava, cut off; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "חזר ובא עליה עשאה חללה"
+   },
+   "problem": "The page says nothing about later practice. It only states the two acts and their results.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: In this case the first act makes the woman a zonah only",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "חללה לא משוי לה חזר ובא עליה עשאה חללה"
+   },
+   "problem": "Nothing on these lines says the halacha follows this. It is the end of one sage's statement, presented here as decided law.",
+   "fix": "Leave finalRuling empty (or, at most, give it only as Rav Ashi's statement, without any claim that the halacha follows it)."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].misconceptions[1].misconception",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava says that a High Priest with a widow is lashed twice",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "אמר רב יהודה כהן גדול באלמנה לוקה שתים"
+   },
+   "problem": "The two sages are exchanged through the whole topic. Rav Yehuda states the two sets of lashes, and Rava raises the objection (line 6, מתיב רבא). The page summary, the source notes and the English beside the lines name them correctly, so the screen also contradicts itself.",
+   "fix": "Exchange the names back everywhere in the topic: Rav Yehuda gives the ruling and is defended, Rava objects from the source."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "Gemara, citing a Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "והתניא גרושה אין לי אלא גרושה"
+   },
+   "problem": "The source is introduced by והתניא, so it is a baraita, not a Mishnah. The step's own text calls it a baraita.",
+   "fix": "Gemara, citing a baraita"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "his mother became pregnant through a permitted union",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57
+    ],
+    "quote": "שנתעברה אמו באיסור"
+   },
+   "problem": "Rashi says the opposite: the chalal's mother became pregnant through a prohibition. That is why his formation is through a sin.",
+   "fix": "his mother became pregnant through a prohibited union"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "וכולן מקרא אחד דרשו"
+   },
+   "problem": "The statement that all of them drew from one verse is the Gemara's own. Rabbi Yehuda is only one of the four sages it goes on to list.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "he permits even the daughter of three converts",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     65
+    ],
+    "quote": "אפי' גר שנשא גיורת בתו כשרה"
+   },
+   "problem": "Rashi speaks of a male convert who married a female convert: two converts, not three.",
+   "fix": "he permits even the daughter of two converts"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "once: \"And Abaye concedes\" - even though he imposes",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "איכא לא יחלל לא יקח משום קידושין"
+   },
+   "problem": "This English belongs to Rashi line 30. Line 8 says that there is \"he shall not profane\" for an ordinary priest too, and that \"he shall not take\" is for the betrothal.",
+   "fix": "there is \"he shall not profane\": \"He shall not take\" - for the betrothal,"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "there is \"he shall not profane\": \"He shall not take\" - for the betrothal,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "ומודה אביי אע\"ג דמחייב"
+   },
+   "problem": "This English belongs to Rashi line 8. Line 30 ends the previous comment with \"once\" and opens the comment on Abaye's concession.",
+   "fix": "once: \"And Abaye concedes\" - even though he imposes"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "(page 77a), it compares his offspring to him: just as he profanes",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "אלמנה וגרושה בא על אלמנה שהיא"
+   },
+   "problem": "This English belongs to Rashi line 56. Line 16 explains that he had relations with a widow who is also a divorcee.",
+   "fix": "\"A widow and divorcee\" - he had relations with a widow who is [also]"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "\"A widow and divorcee\" - he had relations with a widow who is [also]",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56
+    ],
+    "quote": "מקיש זרעו לו מה הוא מחלל"
+   },
+   "problem": "This English belongs to Rashi line 16. Line 56 gives the comparison of his offspring to him, cited from page 77a.",
+   "fix": "(page 77a), it compares his offspring to him: just as he profanes"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 792,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 23
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page",
+  "Sources cited but not in the packet (Makkot 13a, Yevamot 53b, Kiddushin 74b and 77a) beyond the words quoted here",
+  "Verses were checked from general knowledge, since the packet does not contain them"
+ ]
+}

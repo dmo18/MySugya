@@ -1,0 +1,230 @@
+{
+ "reviewId": "mc1-80a-c4",
+ "daf": "80a",
+ "pageReading": "Lines 1-3: continuing Reish Lakish from 79b, the teaching is only for holy food of the outlying areas, not lineage; Rabbi Yochanan says even lineage, following his own view (Rabbi Chiyya bar Abba in his name): lashes, stoning and burning on presumptions, terumah not burned on them (lines 3-5). Lines 6-8 lashes: Rav Yehuda (presumed niddah). Lines 8-11 stoning and burning: Rabba bar Rav Huna (household). Lines 11-16: Rabbi Shimon ben Pazi, Rabbi Yehoshua ben Levi, Bar Kappara: the woman in Jerusalem, stoned because he clung to her. Lines 16-19: Rabbi Shimon ben Lakish says terumah is burned on presumptions, Rabbi Yochanan says not. Lines 19-26: Mishnah of child and dough, Rabbi Meir pure, Sages impure; analysis of majority and presumption. Lines 26-33: Reish Lakish (Rabbi Oshaya): this is the presumption to burn; Rabbi Yochanan: no; his example is creeping creatures and frogs. Lines 33-38: baraita for Rabbi Yochanan, two things without understanding to be asked treated as having it: child, and another (dough, chickens, impure liquids), cut off; line 39 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[8].speaker",
+    "sugyot[1].argumentFlow[9].text",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8",
+   "quote": "Rabbi Yochanan ben Lakish (Reish Lakish)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     19
+    ],
+    "quote": "דאמר ר' שמעון בן לקיש שורפין על החזקות ור' יוחנן אומר אין שורפין"
+   },
+   "problem": "Throughout topic 2 the names are exchanged: the one who holds terumah is not burned is Rabbi Yochanan, not 'Rabbi Shimon', and Reish Lakish is Rabbi Shimon ben Lakish, not 'Rabbi Yochanan ben Lakish'.",
+   "fix": "Rabbi Shimon ben Lakish (Reish Lakish) says it is burned; Rabbi Yochanan says it is not (and replace 'Rabbi Shimon' with 'Rabbi Yochanan' in every listed field)."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 direction of the argument reversed",
+   "quote": "The Gemara gives one that he rejects",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "אלא איזו חזקה לרבי יוחנן ששורפין עליה את התרומה"
+   },
+   "problem": "The house with creeping creatures and frogs is the presumption on which he does burn terumah, not one he rejects.",
+   "fix": "The Gemara gives one that he accepts: the dough in a house of creeping creatures and frogs, when most are creeping creatures."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Reish Lakish (continued from 79b)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "מלקין על החזקות כרב יהודה דאמר רב"
+   },
+   "problem": "Matching the lashes to Rav Yehuda's case is the anonymous Gemara on this amud; Reish Lakish does not speak here.",
+   "fix": "Gemara, citing Rav Yehuda"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later ruling added)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "לא מפני שבנה ודאי אלא מפני שכרוך אחריה"
+   },
+   "problem": "Nothing on the page or in Rashi says anything about a later ruling of the Rambam.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "According to the Mishnah, the Sages made two things",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "תניא כותיה דרבי יוחנן שני דברים"
+   },
+   "problem": "The teaching is a baraita (tanya), not a Mishnah, and the same topic calls it a baraita.",
+   "fix": "According to the baraita, the Sages made two things that have no understanding to be asked like things that do have it."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "תניא כותיה דרבי יוחנן"
+   },
+   "problem": "The page states no halachic conclusion; it only brings a baraita in support of Rabbi Yochanan and breaks off while analysing it.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en",
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation / P7",
+   "quote": "But terumah is not burned on the basis of presumptions",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "של זו: ור' יוחנן אמר אפילו ליוחסין"
+   },
+   "problem": "The English of entries 5 and 15 is exchanged: entry 5 reads 'of this woman. And Rabbi Yochanan said: even for lineage', and entry 15 (ואזיל: ואין שורפין תרומה) is the one about terumah not being burned.",
+   "fix": "rashi[5]: of this woman. \"And Rabbi Yochanan said: even for lineage\" - ; rashi[15]: on [to explain]. \"But terumah is not burned on the basis of presumptions\" -"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term / P7",
+   "quote": "a child, who is ordinarily presumed pure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18,
+     18
+    ],
+    "quote": "תינוק שהוא סתמא מוחזק טמא"
+   },
+   "problem": "Rashi says a child is ordinarily presumed impure, not pure.",
+   "fix": "a child, who is ordinarily presumed impure"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en",
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation / P7",
+   "quote": "for this \"declare impure\" that the Sages said, that it is to be burned",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41,
+     41
+    ],
+    "quote": "דחייש למיעוטא הילכך"
+   },
+   "problem": "The English of entries 41 and 50 is exchanged: entry 41 says '32a) that he takes a minority into account. Therefore', and entry 50 says 'for this declare impure that the Sages said, to be burned'.",
+   "fix": "rashi[41]: 32a) that he takes a minority into account. Therefore ; rashi[50]: for this \"declare impure\" that the Sages said, that it is to be burned"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S3",
+   "rule": "S3 secondary detail garbled",
+   "quote": "does not need to bring proof about the children, or about the young ones among them",
+   "hebrew": {
+    "src": "p",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "ומביא ראיה על הגדולים ואין צריך להביא ראיה על הקטנים"
+   },
+   "problem": "The summary of the 79b teaching leaves out that proof is needed for the adult children, so 'the children, or about the young ones' reads as confused.",
+   "fix": "brings proof about the woman and need not bring proof about the children; he brings proof about the adult ones but not about the young ones."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 60,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "External texts cited by the English (Teharot 3:8, Niddah 32a and 4b) were not looked up."
+ ]
+}

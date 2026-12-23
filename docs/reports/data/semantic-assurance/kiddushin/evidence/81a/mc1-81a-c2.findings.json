@@ -1,0 +1,288 @@
+{
+ "reviewId": "mc1-81a-c2",
+ "daf": "81a",
+ "pageReading": "L1 end of answer from 80b (lehatruyei bei). L1-7 Rav Yehuda in Rav's name: two men suffice only in town, three on the road; support from two scholars given to the sotah's husband rejected (they are witnesses). L7-12 Rav and Rav Yehuda and the woman ahead; fit men means like R. Chanina bar Pappi. L12-19 Rav: lashes for yichud but no prohibition; Rav Ashi: lashes only for unmarried woman; Mar Zutra lashes and announces; R. Nachman of Parhatya's question and Rav Ashi's reply. L19-22 Rav: lashes for bad report; Mar Zutra's halter. L22-29 Rabba: husband in town; Rav Yosef: open door; Rav Beivai at Rav Yosef's house, ladder; Rav Beivai differs. L29-33 Rav Kahana vs baraita, Abaye stringent; Abaye jugs, Rava reeds, Avin on festival. L33-40 Rav Amram and the captives. L40-46 R. Meir and R. Akiva with Satan. L46-51 Peleimu, cut off at 'he said to him'; L52 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].argumentFlow[4].label",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / exchanged names",
+   "quote": "Rav Beivai says the same when a door is open to the public domain",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     26
+    ],
+    "quote": "אמר רב יוסף פתח"
+   },
+   "problem": "Rav Yosef and Rav Beivai are exchanged through the topic: it is Rav Yosef who states the open-door rule, Rav Beivai who came to Rav Yosef's house (ladder taken from under Beivai), and the answer is that Rav Beivai is different (line 28 שאני רב ביבי).",
+   "fix": "Rav Yosef states the open-door rule; Rav Beivai came to Rav Yosef's house; Rav Beivai is different, because Rav Yosef's wife was his friend and familiar with him."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "which twelve men could not lift",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     36
+    ],
+    "quote": "יכלין בי עשרה"
+   },
+   "problem": "The Gemara says ten men could not lift the ladder, not twelve.",
+   "fix": "which ten men could not lift"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "The Sages",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "אמר להו מוטב תיכספו"
+   },
+   "problem": "The answer 'better that you be shamed' is said by Rav Amram to the Sages (אמר להו), not by the Sages.",
+   "fix": "Rav Amram"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited to the Gemara)",
+   "quote": "The Gemara states that he said it was easy to overcome one's inclination",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     40
+    ],
+    "quote": "מתלוצץ בעוברי"
+   },
+   "problem": "The Gemara says only that Rabbi Meir would mock transgressors; that he called it easy to overcome one's inclination is Rashi's explanation.",
+   "fix": "Rashi explains that he would say it was easy to overcome one's inclination."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice added)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     18
+    ],
+    "quote": "אמר רב אשי לא אמרן"
+   },
+   "problem": "Nothing on the page or in Rashi says how the Rambam rules.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line: undecided practice presented as halacha",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     18
+    ],
+    "quote": "מר זוטרא מלקי ומכריז"
+   },
+   "problem": "The page states no halachic conclusion; Mar Zutra gives lashes to one alone with a married woman with an announcement, and the topic's own resolution says the Gemara does not say which to follow.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 a single case turned into a general rule",
+   "quote": "a man on the road is given two Torah scholars",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "מוסרים לו שני תלמידי חכמים"
+   },
+   "problem": "The two scholars are given only to a husband taking his wife (the sotah) to be tested, not to any man on the road; the page's answer 'there' marks this special case (and the background item says so).",
+   "fix": "a husband taking his wife to be tested by the waters is given two Torah scholars for the journey"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (Rashi English on the wrong line)",
+   "quote": "in the upper story. \"Take away the ladder from under Beivai\", so that he would not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14,
+     14
+    ],
+    "quote": "ומכריז עליה שלא זינתה"
+   },
+   "problem": "Rashi helper English of two printed lines is exchanged: this entry shows the English of the other line. It belongs to Rashi 26.",
+   "fix": "and he announces about her that she was not unfaithful but was only alone [with him]:"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (Rashi English on the wrong line)",
+   "quote": "and he announces about her that she was not unfaithful but was only alone",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26,
+     26
+    ],
+    "quote": "בעליה שקולו דרגא"
+   },
+   "problem": "Rashi helper English of two printed lines is exchanged: this entry shows the English of the other line. It belongs to Rashi 14.",
+   "fix": "in the upper story. \"Take away the ladder from under Beivai\", so that he would not"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (Rashi English on the wrong line)",
+   "quote": "into the house by way of the mouth of the upper story, for her face was",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18,
+     18
+    ],
+    "quote": "בבני עלי אל בני"
+   },
+   "problem": "Rashi helper English of two printed lines is exchanged: this entry shows the English of the other line. It belongs to Rashi 61.",
+   "fix": "about the sons of Eli, \"No, my sons\"; there is a prohibition here about"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (Rashi English on the wrong line)",
+   "quote": "about the sons of Eli, \"No, my sons\"; there is a prohibition here about",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61,
+     61
+    ],
+    "quote": "דרך פי העליה"
+   },
+   "problem": "Rashi helper English of two printed lines is exchanged: this entry shows the English of the other line. It belongs to Rashi 18.",
+   "fix": "into the house by way of the mouth of the upper story, for her face was"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (Rashi English on the wrong line)",
+   "quote": "a gathering of men and women to hear a sermon,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36,
+     36
+    ],
+    "quote": "שמא יכנס האחד לפנים"
+   },
+   "problem": "Rashi helper English of two printed lines is exchanged: this entry shows the English of the other line. It belongs to Rashi 53.",
+   "fix": "inside there is concern that one may go in"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (Rashi English on the wrong line)",
+   "quote": "inside there is concern that one may go in",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53,
+     53
+    ],
+    "quote": "קבוצת אנשים ונשים לשמוע"
+   },
+   "problem": "Rashi helper English of two printed lines is exchanged: this entry shows the English of the other line. It belongs to Rashi 36.",
+   "fix": "a gathering of men and women to hear a sermon,"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 200,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Rashi's Old French glosses were not checked against an outside source.",
+  "The 39b/40a cross reference and the Megillah and Bava Metzia citations were not looked up."
+ ]
+}

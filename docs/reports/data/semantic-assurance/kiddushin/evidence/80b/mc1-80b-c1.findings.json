@@ -1,0 +1,284 @@
+{
+ "reviewId": "mc1-80b-c1",
+ "daf": "80b",
+ "pageReading": "Lines 1-2: end of the baraita begun on 80a: peck marks in the dough, held in suspense, not eaten and not burned. 2-4: Rabbi Yehoshua ben Levi: only with white liquids; with red it would be known. 4-5: Gemara: perhaps the dough absorbed them? 5-8: Rabbi Yochanan: Beribi heard this but not its explanation; it applies to clear liquids that show a child's reflection, not murky ones. 8-15: Mishnah: one man not with two women, one woman may be with two men; Rabbi Shimon permits one man with two women when his wife is there, since she guards him; a man may be alone with his mother and daughter and sleep in bodily contact, and once grown each in his or her own garment. 15-16: reason, school of Eliyahu: women's minds are light. 16-21: Rabbi Yochanan in the name of Rabbi Yishmael: hint from \"the son of your mother\": a son may be alone with his mother and not with the other forbidden women. 21-25: Abaye on the plain sense: not only a father's son who hates him, but even a mother's son. 25-29: is the Mishnah against Abba Shaul, who permits one man and two women to bury a newborn within thirty days? 29-30: no, in mourning the urge is broken. 30-33: the Rabbis hold like Rabbi Yitzchak, that the urge overpowers even in mourning. 33-36: Abba Shaul reads the verse of one who complains about what befalls him. 36-37: the Rabbis: the incident of the woman who took him out. 38-41: Rav Yehuda in the name of Rav: only decent men, with loose men not even ten; incident of ten with a bier. 41-42: Rav Yosef: ten join to steal a beam without shame. 42-46: suggested support from the two Torah scholars; the reply, that scholars are different since they know, is cut off, with the catchword on line 46.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "in his garment, etc.\" - and likewise the daughter with her father",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "שנקרו תרנגולים בעיסה"
+   },
+   "problem": "This line explains the peck marks chickens made in the dough. The English shown belongs to Rashi line 19 (each sleeping in his garment, the daughter with her father).",
+   "fix": "\"Peck marks\" - bekrurs in Old French, [marks] that chickens pecked in the dough: \"Held in suspense\" - if"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "\"Peck marks\" - bekrurs in Old French, [marks] that chickens pecked in the dough: \"Held in suspense\" - if",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "וכן הבת עם אביה"
+   },
+   "problem": "This line ends the quoted words \"in his garment\" and adds \"and likewise the daughter with her father\". The English shown is that of Rashi line 1 about peck marks.",
+   "fix": "in his garment, etc.\" - and likewise the daughter with her father"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "that come upon him, after all the kindness that I",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "להכי נקט קרא בן אמך"
+   },
+   "problem": "This line explains why the verse says \"the son of your mother\". The English shown belongs to Rashi line 48.",
+   "fix": "\"Rather\" - this is why the verse used the words \"the son of your mother,\" to say"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "\"Rather\" - this is why the verse used the words \"the son of your mother,\" to say",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48
+    ],
+    "quote": "אחר כל החסד שאני"
+   },
+   "problem": "This line says \"that come upon him, after all the kindness that I\". The English shown belongs to Rashi line 24.",
+   "fix": "that come upon him, after all the kindness that I"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "for she has become permitted to him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62
+    ],
+    "quote": "שהרי נאסרה עליו"
+   },
+   "problem": "Rashi says she has become forbidden to him, which is why the scholars are sent. The English says the opposite, and contradicts sugyot[4].learning.learningBlocker.",
+   "fix": "for she has become forbidden to him"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita (continued from 80a)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "א\"ר יוחנן דבר זה שמע בריבי ופירושו לא שמע לא שנו אלא במשקים צלולים"
+   },
+   "problem": "The clear and murky distinction is the explanation Rabbi Yochanan himself supplies, in the same statement as the previous step. It is not the baraita speaking.",
+   "fix": "Rabbi Yochanan"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "א\"ר יוחנן דבר זה שמע בריבי"
+   },
+   "problem": "The page gives Rabbi Yochanan's statement and never says that the halacha follows it.",
+   "fix": "According to Rabbi Yochanan, this ruling was taught only for clear liquids, in which a child's reflection can be recognized, and not for murky ones."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yishmael, in the name of Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "א\"ר יוחנן משום ר' ישמעאל"
+   },
+   "problem": "The transmission is reversed. Rabbi Yochanan is the one who speaks, in the name of Rabbi Yishmael. The shown English for the segment has it right.",
+   "fix": "Rabbi Yochanan, in the name of Rabbi Yishmael"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "The page accepts this",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "וכי בן אם מסית בן אב אינו מסית"
+   },
+   "problem": "The page rejects the idea that only a mother's son entices: it asks this as a rhetorical question and answers \"rather\". The correction also contradicts its own next words.",
+   "fix": "The page rejects this: a father's son can entice too. The words come to teach something else."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].display.hint",
+    "sugyot[3].learning.learnerQuestion",
+    "sugyot[3].argumentFlow[0].text",
+    "sugyot[3].argumentFlow[1].text",
+    "sugyot[3].argumentFlow[2].label",
+    "sugyot[3].argumentFlow[2].text",
+    "sugyot[3].misconceptions[1].correction",
+    "sugyot[3].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three women",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "באיש אחד ושתי נשים"
+   },
+   "problem": "The Hebrew says two women throughout (the baraita, Abba Shaul, and Rashi 32 and 38). The write-up says three, and contradicts the page summary and the shown English.",
+   "fix": "two women"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[1].text",
+    "sugyot[3].misconceptions[1].misconception",
+    "sugyot[3].misconceptions[1].correction",
+    "sugyot[3].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three men",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "באשה אחת ושני אנשים"
+   },
+   "problem": "The baraita says one woman and two men; the write-up says three men. Rashi 38 counts three people in all.",
+   "fix": "two men"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "בשעת אנינות תביר יצריה"
+   },
+   "problem": "Nothing on these lines speaks of a general rule about doubts. The dispute is only about a person's urge in a time of mourning.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[4].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that the court sends them with a man who warned his wife",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61,
+     62
+    ],
+    "quote": "בית דין מי שקנא לאשתו ונסתרה"
+   },
+   "problem": "The Gemara's lines 43 and 44 say only that two Torah scholars are handed over to him lest he have relations with her on the way. The court, the warning, the seclusion and the drinking come from Rashi.",
+   "fix": "Rashi explains that the court sends them with a man who warned his wife"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 653,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "Sotah and Moed Katan passages cited by Rashi were not looked up; only the packet was used"
+ ]
+}

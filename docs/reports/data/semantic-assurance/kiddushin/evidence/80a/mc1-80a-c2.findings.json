@@ -1,0 +1,339 @@
+{
+ "reviewId": "mc1-80a-c2",
+ "daf": "80a",
+ "pageReading": "Lines 1-2: Reish Lakish (from 79b) limits the teaching to holy food of the border, not lineage; Rabbi Yochanan: even lineage. 2-5: Gemara says R. Yochanan follows his view (R. Chiyya bar Abba): lashes, stoning, burning on presumptions; terumah not burned. 6-8: lashes like Rav Yehuda (niddah). 8-11: stoning and burning like Rabba bar Rav Huna. 11-16: incident told via R. Shimon ben Pazi. 16-22: terumah: Reish Lakish burns, R. Yochanan does not; Mishnah of child and dough, R. Meir pure, Sages impure. 22-26: reasons. 26-30: Reish Lakish in the name of R. Oshaya: this is the presumption; R. Yochanan: not; which one? 30-33: Mishnah of creeping creatures and frogs. 33-39: baraita supporting R. Yochanan, two things; child, and the second (dough, chickens, impure liquids), cut off; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[4].label",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].argumentFlow[5].speaker",
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].misconceptions[1].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Oshaya",
+   "problem": "The sage who declares the dough pure in the Mishnah, and whose reason is explained, is Rabbi Meir, not Rabbi Oshaya.",
+   "fix": "Rabbi Meir",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "ר\"מ מטהר"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "in the name of Rabbi Meir",
+   "problem": "Reish Lakish speaks in the name of Rabbi Oshaya (lines 26-27), not Rabbi Meir.",
+   "fix": "Reish Lakish, in the name of Rabbi Oshaya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "אר\"ל משום"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "he disagrees that most children do",
+   "problem": "The Gemara says Rabbi Meir holds that most children do handle such things; the correction says the opposite.",
+   "fix": "The Gemara says he agrees that most children do. He joins the minority who do not to the dough's presumption of purity, and this weakens the majority.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "קסבר רוב"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Reish Lakish (continued from 79b)",
+   "problem": "The remark that Rabbi Yochanan follows his own reasoning is the Gemara's own, not a continuation of Reish Lakish.",
+   "fix": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "ואזדא רבי"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice added)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "Nothing on the page or in its Rashi mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "לא מפני"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The page records a dispute about lineage and does not rule for either side; the write-up's own resolution says so.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "ורבי יוחנן אמר אפילו ביוחסין"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].argumentFlow[2].label",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "problem": "The baraita speaks of two things (a child and one other), not three; other fields on the same screen say two.",
+   "fix": "two",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "שני דברים"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that in a private domain a doubt is ruled impure",
+   "problem": "The private domain rule is Rashi's explanation; the Gemara on this page does not state it.",
+   "fix": "Rashi explains that in a private domain a doubt is ruled impure, ...",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "ברה\"י ספיקו טמא"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[59].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 opposite of the Hebrew",
+   "quote": "even in a private domain its doubt is impure",
+   "problem": "Rashi says the doubt is pure even in a private domain.",
+   "fix": "even in a private domain its doubt is pure.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59
+    ],
+    "quote": "ספיקו טהור"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "dressed in the clothes of her niddah days",
+   "problem": "This English belongs to another line; the Hebrew speaks of the children who cling to her and are not chalalim.",
+   "fix": "on the children who cling to her, to say that they are her children and are not chalalim. \"But for lineage\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "על הבנים הכרוכין אחריה"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "on the children who cling to her, to say that they are her children",
+   "problem": "This English belongs to line 3; the Hebrew here is about the clothes of her niddah days and the lemma a man and a woman.",
+   "fix": "dressed in the clothes of her niddah days. \"A man and a woman,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "מלובשת בגדי נדותה"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "and creeping creatures, and he touched terumah",
+   "problem": "This English belongs to another line; the Hebrew says daughters among them may not marry priests until proof is brought.",
+   "fix": "if there are daughters among them, they may not marry priests until proof is brought that they are the daughters",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "אם יש בהן בנות"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "if there are daughters among them, they may not marry priests",
+   "problem": "This English belongs to line 4; the Hebrew says creeping creatures, and he touched terumah: it is not burned.",
+   "fix": "and creeping creatures, and he touched terumah: it is not burned, but rather",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "ושרצים ונגע בתרומה"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-080a-l29].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "in a <i>baraita</i>: In a case where",
+   "problem": "The Hebrew introduces this source with כדתנן, which cites a Mishnah, not a baraita.",
+   "fix": "As we learned in a mishna",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-080a-l29",
+    "quote": "כְּדִתְנַן: עִיסָּה"
+   }
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[10].speaker"
+   ],
+   "severity": "S3",
+   "rule": "S3 loose wording",
+   "quote": "quoting a teaching",
+   "problem": "The source quoted is a Mishnah (כדתנן), which the speaker label leaves vague.",
+   "fix": "Gemara, quoting a Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "כדתנן עיסה"
+   }
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "\"They taught\"",
+   "problem": "The lemma is 'they taught ... only' (literally 'they did not teach'); the negation is dropped from the quoted lemma, though 'only' keeps the sense.",
+   "fix": "\"They did not teach [this] except\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "לא שנו"
+   },
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 60,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "Accuracy of Rashi's external citations (Niddah 32a, 4b) and Mishnah Teharot numbering, which are outside the packet",
+  "The Rambam's actual ruling"
+ ]
+}

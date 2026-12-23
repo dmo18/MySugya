@@ -1,0 +1,271 @@
+{
+ "reviewId": "mc1-77a-d1",
+ "daf": "77a",
+ "pageReading": "Lines 1-9 Mishnah: a male chalal's daughter is unfit forever; Israelite with chalalah, daughter fit; chalal with Israelite woman, daughter unfit; Rabbi Yehuda equates a male convert's daughter with a male chalal's; Rabbi Eliezer ben Yaakov requires one Israelite parent, also for freed slaves to ten generations; Rabbi Yosei permits even with two convert parents. Lines 9-11: forever excludes a three generation limit as with an Egyptian and an Edomite. Lines 11-17: Rabbi Yochanan for Rabbi Shimon compares the two verses with among his people, males and not females; a High Priest's daughter is unfit by the word offspring, his son's daughter by the link of offspring to him, his daughter's daughter is fit or the comparison is useless. Lines 17-19: the repeated clause is there to match its partner. Lines 19-23: the Gemara says the Mishnah is not like Rabbi Dostai ben Yehuda and gives his verse. Lines 23-29: a baraita learns that the woman herself is profaned by kal vachomer, defends it from the man's case, then from the verse; the Gemara supplies the refutation about the offspring formed in transgression. Lines 29-37: a baraita defines a chalalah as born from the unfit; not unfit for him, from one who takes back his divorced wife; Rav Yehuda: unfit for the priesthood; objection from widow, divorced woman, zonah; Rabba: one who had no time of fitness; Rav Yitzchak bar Avin explains mentioned as rooted in the Torah. Lines 37-40: baraita on lashes for triple widow, triple divorced woman, four statuses in order (each) and in the reverse order (one). Lines 40-42: the Gemara asks for the case of the triple widow; three men's widows would not give only one. Line 43 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[8].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "The Gemara asks that the daughter of his daughter should be permitted",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "בת בתו תיתסר"
+   },
+   "problem": "The Hebrew says תיתסר, she should be forbidden. The text reverses the objection and contradicts the step's own label and the next step.",
+   "fix": "The Gemara asks that the daughter of his daughter should be forbidden"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[12].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yochanan in the name of Rabbi Shimon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "מתניתין דלא כרבי דוסתאי בן יהודה דתניא"
+   },
+   "problem": "The statement that the Mishnah is not like Rabbi Dostai ben Yehuda is the anonymous Gemara's, citing a baraita. Rabbi Yochanan's statement was on lines 12 to 14.",
+   "fix": "Gemara, citing a baraita"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that she becomes disqualified through other forbidden relations as well",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55
+    ],
+    "quote": "והואיל ונפסלת בשאר ביאות איסור תיפסל אף כאן"
+   },
+   "problem": "This explanation is Rashi's. The Gemara text on line 26 says only that she is profaned in any case.",
+   "fix": "Rashi explains that she becomes disqualified through other forbidden relations as well"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[3].speaker",
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yitzchak bar Avin",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "אמר רב יהודה הכי קאמר איזו היא חללה כל שנולדה מן פסול כהונה"
+   },
+   "problem": "The first explanation, that the unfit means unfit for the priesthood, is Rav Yehuda's. Rav Yitzchak bar Avin speaks only on line 35.",
+   "fix": "Rav Yehuda"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[7].speaker",
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "מאי מוזכרת אמר רב יצחק בר אבין"
+   },
+   "problem": "The explanation of the word mentioned is Rav Yitzchak bar Avin's, not Rav Yehuda's. The step's own source note also names Rav Yitzchak bar Avin.",
+   "fix": "Rav Yitzchak bar Avin"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "כל שנולדה מן פסולי כהונה"
+   },
+   "problem": "Nothing on the page speaks of later practice. The unit ends with the explanation of the baraita.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The same four statuses give three different counts",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "חייב על כל אחת ואחת זינתה ונתחללה ונתגרשה ונתארמלה אינו חייב אלא אחת"
+   },
+   "problem": "The baraita gives two counts for the four statuses: one for each status in order, and a single one in the other order. The next sentence also lists only two.",
+   "fix": "The same four statuses give two different counts"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "אמאי אינו חייב אלא אחת"
+   },
+   "problem": "No ruling is stated here. The topic is cut off on an open question and its resolution says so, so the bottom line must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed meaning",
+   "quote": "for every child born from relations that are permitted to priests is a chalal",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "דכל ולד הנולד בביאת איסור כהונה הוי חלל"
+   },
+   "problem": "Rashi says relations that are forbidden to the priesthood. The English says the opposite.",
+   "fix": "for every child born from relations that are forbidden to priests is a chalal"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "As it is written \"they shall not take\" [Leviticus 21:7], to warn the woman by",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "בנות ישראל מקוה טהרה לחללים"
+   },
+   "problem": "The English does not translate this line. It belongs to Rashi line 42.",
+   "fix": "the daughters of Israel are a mikveh of purity for chalalim,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "the daughters of Israel are a mikveh of purity for chalalim,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "דכתיב לא יקחו להזהיר אשה על"
+   },
+   "problem": "The English does not translate this line. It belongs to Rashi line 33.",
+   "fix": "As it is written \"they shall not take\" [Leviticus 21:7], to warn the woman by"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[64].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed meaning",
+   "quote": "He is exempt only",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     64
+    ],
+    "quote": "אינו חייב אלא"
+   },
+   "problem": "The quoted words mean he is liable only [once]. Exempt reverses them.",
+   "fix": "He is liable only"
+  },
+  {
+   "id": "F13",
+   "layer": "layout",
+   "paths": [
+    "segments[kiddushin-077a-l28].layout"
+   ],
+   "severity": "S3",
+   "rule": "S3 pointing detail in an owner-only layer",
+   "quote": "לֹא יְחוֹלֵל",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-077a-l28",
+    "quote": "לֹא יְחוֹלֵל"
+   },
+   "problem": "The same exposition is pointed as passive (yechulal) in segment l27 and here as yecholel, which is not the passive that the reading of one who was fit and became profaned needs. The shown English is correct.",
+   "fix": "Point as in segment l27.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 804,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "Rashi's references to other tractates and to 74b and 78a: the cited pages are not in the packet.",
+  "The Hebrew letters against a printed Vilna page: no scan in the packet."
+ ]
+}

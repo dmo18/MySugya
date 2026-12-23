@@ -1,0 +1,279 @@
+{
+ "reviewId": "mc1-79a-c2",
+ "daf": "79a",
+ "pageReading": "Lines 1-6 end of the Mishnah: both give a get or one gives and the other marries; a woman who appointed an agent and betrothed herself, earlier one counts, if unknown both give a get or one marries. Lines 7-12 Gemara: both the father case and the woman case are needed (lineage expertise, care in marrying). Lines 12-24: Rav and Shmuel on a father's and daughter's betrothal when she is now a bogeret; placed on the day completing six months; Rav reads back to morning, Shmuel says signs came only now. Lines 24-32: challenge to Shmuel from a mikveh found lacking; two things against there, one here. Lines 32-42: challenge to Shmuel from a barrel found vinegar; contradiction with mikveh, Rav Chanina from Syria assigns barrel to Rabbi Shimon; according to the Rabbis tevel retroactively; answered two against one. Line 42-43: opens 'let us say it is like tannaim', catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.title",
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.learnerQuestion",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].argumentFlow[0].text",
+    "sugyot[3].argumentFlow[14].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8",
+   "quote": "Rav Chanina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "ושמואל מאי שנא"
+   },
+   "problem": "The barrel challenge is put to Shmuel, and the dispute Rashi names is that of Rav and Shmuel; Rav Chanina from Syria only identifies the tanna of the barrel baraita.",
+   "fix": "Use Shmuel in all these fields."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[3].speaker",
+    "sugyot[3].misconceptions[0].correction",
+    "sugyot[3].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8",
+   "quote": "Shmuel from Syria",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "רב חנינא מסוריא"
+   },
+   "problem": "The one who says the barrel ruling is Rabbi Shimon's is Rav Chanina from Syria, not Shmuel.",
+   "fix": "Rav Chanina from Syria"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer / speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "וכן האשה שנתנה רשות"
+   },
+   "problem": "The woman and agent ruling on lines 2 to 5 is the Mishnah, not the Gemara.",
+   "fix": "Mishnah"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "The baraita goes by which came first",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "וכן האשה שנתנה רשות"
+   },
+   "problem": "The rule that the earlier betrothal counts is the Mishnah's, not a baraita's.",
+   "fix": "The Mishnah goes by which came first."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three betrothals",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15
+    ],
+    "quote": "לקידושי שניהם"
+   },
+   "problem": "There are two betrothals, the father's and the daughter's.",
+   "fix": "Rav and Shmuel: two betrothals on the day she matures"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "her betrothal is invalid and her father's is not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "וקדושיה קידושין ולא של"
+   },
+   "problem": "Rashi says her betrothal is valid and her father's is not.",
+   "fix": "her betrothal is valid and her father's is not."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "ושמואל אמר השתא הוא"
+   },
+   "problem": "Nothing on the page says anything about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "רב אמר הרי היא בוגרת"
+   },
+   "problem": "The page states no halachic ruling; the dispute of Rav and Shmuel is left open, as the topic's own resolution says.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "where it teaches that from then on it is a doubt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "וקדושיה קידושין ולא של"
+   },
+   "problem": "This English belongs to another line (entry 66); the Hebrew says that her betrothal is a betrothal and not that of her father.",
+   "fix": "\"before us\" - and her betrothal is a betrothal, and not that of"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[66].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "and her betrothal is a betrothal, and not that of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     66
+    ],
+    "quote": "מכאן ולהלן ספק"
+   },
+   "problem": "This English belongs to entry 14; the Hebrew is about the barrel being a doubt from then on and about private domain doubts.",
+   "fix": "where it teaches that from then on it is a doubt, and we do not say that from the moment he stopped checking it, it turned to vinegar: \"And Rav Chanina said\" is the text: \"In a private domain they are suspended\" - any doubt of impurity, according to Rabbi Shimon,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "with regard to the father's betrothal, one thing against",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "חדשים והא ודאי משמלאו"
+   },
+   "problem": "This English belongs to entry 51; the Hebrew speaks of the six months being completed.",
+   "fix": "six - months. But surely, once there were completed for her"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "But surely, once there were completed for her",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "גבי קידושי האב חדא לריעותא"
+   },
+   "problem": "This English belongs to entry 31; the Hebrew is about the father's betrothal having one thing against.",
+   "fix": "\"Here\" - with regard to the father's betrothal, one thing against"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term / P7",
+   "quote": "it is terumah in that it is permitted to non-priests",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60
+    ],
+    "quote": "ליאסר לזרים"
+   },
+   "problem": "The Hebrew says it is terumah so as to be forbidden to non-priests.",
+   "fix": "it is terumah in that it is forbidden to non-priests"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 190,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Cited outside sources (Niddah 47a, Niddah 3a, Bava Batra 96a, Mikvaot, Tosefta) were not looked up."
+ ]
+}

@@ -1,0 +1,270 @@
+{
+ "reviewId": "mc1-76a-d2",
+ "daf": "76a",
+ "pageReading": "Lines 1-4: end of the sentence from 75b: the Kutim exempted the fully married widows (Rashi: from chalitza), because they read 'outside' in the verse as the woman who sits outside, the betrothed one. 5-6: Rabbi Akiva follows his view that a union under a plain prohibition produces a mamzer. 6-13: 'some say' they are not expert in details of mitzvot; Rav Idi bar Avin: this is Rabbi Eliezer of the baraita on Kuti matzah (first view permits, Rabbi Eliezer prohibits, Rabban Shimon ben Gamliel: exacting in what they took on). 13-15: here it means betrothal and divorce. 15-18: Rav Nachman in the name of Rabba bar Avuh: a mamzer from a sister and one from a brother's wife were mixed in; what does it teach, a mamzer from karet unions (Rashi: an answer); teach one; so it happened. 19-21: Rava: a slave and a maidservant; same objection and answer. 21-33: Mishnah: four mothers who are eight, one more for a Levite or Israelite; no checking past altar, platform, Sanhedrin; public officers and charity collectors; Rabbi Yosei: archei of Yeshana; Rabbi Chanina ben Antigonus: king's army list. 33-38: why women and not men: women quarrel over forbidden relations, so a flaw has no voice, men over lineage, so it has. 38-41: let her check him; supports Rav via Rav Yehuda. 41-44: Rav Adda bar Ahava twelve, baraita sixteen; 'Granted, according to Rav Adda bar Ahava' is cut off; catchword mokim.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[11].speaker",
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15
+    ],
+    "quote": "אמר רב נחמן אמר רבה בר אבוה"
+   },
+   "problem": "The statement about the mamzer from a sister and from a brother's wife is given to Rava. The Hebrew says Rav Nachman in the name of Rabba bar Avuh. The two names are exchanged through the whole topic (see the next finding).",
+   "fix": "Rav Nachman, in the name of Rabba bar Avuh"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[16].speaker",
+    "sugyot[0].argumentFlow[16].text",
+    "sugyot[0].display.whats",
+    "sugyot[0].misconceptions[1].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Nachman",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "ורבא אמר עבד ושפחה"
+   },
+   "problem": "The statement that a slave and a maidservant were mixed in is given to Rav Nachman. The Hebrew says Rava. This is the other half of the same exchange of names.",
+   "fix": "Rava says that a slave and a maidservant were mixed in (and Rava in the misconception and the overview)."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "and they obligated the married women",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "ופוטרים את הנשואות"
+   },
+   "problem": "The Hebrew says they exempted the married women. \"Obligated\" says the opposite, and contradicts the next sentence of the same step and the step label.",
+   "fix": "The amud opens with the words \"and they exempted the married women.\""
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "except from those exempt to death by the court",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "אלא מחייבי מיתות בית דין"
+   },
+   "problem": "The Hebrew says those liable to death by the court. \"Exempt\" reverses it.",
+   "fix": "except from those liable to death by the court: \"And let him teach"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en",
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English belongs to another line, P7",
+   "quote": "as the later clause teaches: a Levite or Israelite woman, they add",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "עובד כוכבים ועבד הבא על"
+   },
+   "problem": "The English of Rashi 35 and Rashi 39 is exchanged. Line 35 speaks of an idol worshipper or slave who has relations with a daughter of Israel; its English gives the Mishnah clause about a Levite or Israelite woman, which is what line 39 says, and line 39 carries the English of line 35.",
+   "fix": "35: for necessarily, when an idol worshipper or a slave has relations with. 39: as the later clause teaches: a Levite or Israelite woman, they add"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en",
+    "rashi[59].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English belongs to another line, P7",
+   "quote": "of her father\" - of this one whom he is marrying, and her mother:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59
+    ],
+    "quote": "אף מי שהיה חתום בערכי הישנה של ציפורי"
+   },
+   "problem": "The English of Rashi 50 and Rashi 59 is exchanged. Line 59 explains the archei of Yeshana near Tzippori, but its English is about the mother of the bride's father's father; line 50 (אביה. של זו שהוא נושא ואמה) carries the Yeshana comment.",
+   "fix": "50: of her father\" - of this one whom he is marrying, and her mother. 59: in the Gemara: \"Even one who was signed in the archei of Yeshana of Tzippori\" - a town near Tzippori whose name is Yeshana ..."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "אף מי שהיה מוכתב באסטרטיא של מלך"
+   },
+   "problem": "The Mishnah ends with the king's army list. Nothing in the Mishnah or in Rashi here speaks of later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yosei",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "אין בודקין לא מן המזבח ולמעלה"
+   },
+   "problem": "The rule about the altar, the platform and the Sanhedrin is the Mishnah's unnamed text. Rabbi Yosei speaks only from line 30, about the archei of Yeshana.",
+   "fix": "Mishnah"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three questions get different kinds of answers",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "ואיהי נמי תבדוק"
+   },
+   "problem": "The Gemara asks two questions in this topic: why women and not men (lines 33 to 34), and why she does not check him (lines 38 to 39). The field itself then describes only a first and a second.",
+   "fix": "The two questions get different kinds of answers."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[1].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states the disqualified men here as chalalim, converts and freed slaves",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     65
+    ],
+    "quote": "כגון חללי גירי וחרורי"
+   },
+   "problem": "The Gemara says only לפסולים, disqualified men. The list of chalalim, converts and freed slaves is Rashi's, as the rest of the topic says.",
+   "fix": "Rashi explains the disqualified men here as chalalim, converts and freed slaves."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: Rav Adda bar Ahava counts twelve and the baraita counts sixteen",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "בשלמא לרב אדא בר אהבה"
+   },
+   "problem": "The page gives no ruling between twelve and sixteen and is cut off in mid sentence; the topic's own resolution says it stays open. A bottom line must be empty here.",
+   "fix": "Leave the field empty."
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-076a-l15].en"
+   ],
+   "severity": "S3",
+   "rule": "S3, P10",
+   "quote": "If he intended to incidentally teach us the",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-076a-l15",
+    "quote": "יֵשׁ מַמְזֵר מֵחַיָּיבֵי\nכָרֵיתוֹת"
+   },
+   "problem": "The shown English folds \"there is a mamzer from those liable to karet\" into the question. Rashi 26 to 27 (ומשני) reads these words as the Gemara's answer, as the write-up does in step 14. The sense of the exchange stays the same.",
+   "fix": "The Gemara answers: he teaches us that there is a mamzer from those liable to karet. The Gemara asks: if so, let him teach one.",
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S3",
+   "rule": "S3 follows from F1 and F2",
+   "quote": "When Rava and Rav Nachman each name two cases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15
+    ],
+    "quote": "אמר רב נחמן אמר רבה בר אבוה"
+   },
+   "problem": "The order of the names follows the exchange above: Rav Nachman speaks first (line 15) and Rava second (line 19). The sentence itself stays true.",
+   "fix": "When Rav Nachman and Rava each name two cases"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 564,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 13
+ },
+ "notChecked": [
+  "Citations to other tractates (Tosefta Pesachim 2:2, Pesachim 40a, Yevamot 49a, Eruvin 59a) could not be looked up inside the packet.",
+  "The Hebrew letters were not compared with a printed Vilna page."
+ ]
+}

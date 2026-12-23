@@ -1,0 +1,256 @@
+{
+ "reviewId": "mc1-76b-d2",
+ "daf": "76b",
+ "pageReading": "Lines 1-2: end of the 76a sentence (explained of a Levite or Israelite woman); does the baraita disagree with the Mishnah? No, 'one more' is one pair. 3-7: Rav Yehuda in Rav's name: the Mishnah is Rabbi Meir, the Sages presume all families fit; objection from Rav Chama bar Gurya in Rav's name that the Mishnah speaks of an objection raised; different transmitters. 7-12: second version, both reports stand. 12-15: reasons for the altar and the platform. 15-20: Sanhedrin: Rav Yosef's teaching, Mareimar's verse, objection (actual blemish), Rav Acha bar Yaakov from 'with you', objection (Divine Presence), Rav Nachman from 'they shall bear with you'. 20-24: public officers; contradiction from all being fit for monetary cases, including a mamzer (Rav Yehuda); Abaye: the Mishnah is in Jerusalem; so taught Rav Shimon bar Zeira. 24-26: charity collectors quarrel, so a flaw would be known. 26-34: Rav Adda bar Ahava's host, a convert, and Rav Beivai; Rav Yosef: all appointments from your brothers, and a mother from Israel suffices; work divided; Abaye's advice. 34-36: practices of Rabbi Zeira, Rabba bar Avuh, the West, Neharde'a. 36-37: Rabbi Yosei: they check and then have sign. 37-40: Rabbi Chanina ben Antigonus: Rav Yehuda in Shmuel's name, troops of the House of David; Rav Yosef's verse; Rav Yehuda in Rav's name, merit helps. 40-46: objections from Zelek and Uriah (they lived there), Ittai (Rav Nachman: he annulled the idol; no separate answer), and the four hundred youths (Rav Yehuda in Rav's name), who went to frighten people. 47: catchword of the next Mishnah.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: later ruling added",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     12
+    ],
+    "quote": "אם קורא עליו ערער צריך לבדוק אחריה"
+   },
+   "problem": "Neither the Gemara nor Rashi on this page mentions the Rambam or any later ruling. The topic ends with Rav Chama bar Gurya's report, and the write-up itself says no version is chosen.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 false: wrong layer",
+   "quote": "Abaye limits the baraita's line to Jerusalem.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     23
+    ],
+    "quote": "למימרא דלא מוקמינן מפסולים"
+   },
+   "problem": "Abaye limits the Mishnah's line about public officers to Jerusalem, not the contrasting teaching that all may judge monetary cases. The topic's own resolution, misconception and quiz say it is the Mishnah.",
+   "fix": "Abaye limits the Mishnah's line to Jerusalem."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three groups are explained differently",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     24
+    ],
+    "quote": "וגבאי צדקה משיאים"
+   },
+   "problem": "The topic deals with two groups only, public officers and charity collectors, and the sentence itself lists only two.",
+   "fix": "The two groups are explained differently"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "speaker: Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "אמר אביי בירושלים"
+   },
+   "problem": "The answer 'in Jerusalem' is said by Abaye by name, not by the anonymous Gemara.",
+   "fix": "Abaye"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: The two groups are explained differently",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "אמר אביי בירושלים"
+   },
+   "problem": "The lines state no halachic conclusion. This is an analytical takeaway presented as a ruling, and nothing on the page says 'the halacha follows' it.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of the argument",
+   "quote": "Rav Yosef disagrees that the verse's words fit him",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "אמו מישראל מקרב אחיך קרינא ביה"
+   },
+   "problem": "Rav Yosef says the opposite: one whose mother is from Israel is called 'from among your brothers', so the words do fit him.",
+   "fix": "Rav Yosef agrees that the verse's words fit him."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].argumentFlow[1].text",
+    "sugyot[4].argumentFlow[1].speaker",
+    "sugyot[4].argumentFlow[3].speaker",
+    "sugyot[4].argumentFlow[9].speaker",
+    "sugyot[4].argumentFlow[9].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "On the words of Rav Yehuda ben Antigonus ... Rabbi Chanina, in the name of Shmuel ... Rabbi Chanina, in the name of Rav ... Gemara, citing Rabbi Chanina in the name of Rav ... Rabbi Chanina said in the name of Rav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "רבי חנינא בן אנטיגנוס וכו' אמר רב יהודה אמר שמואל"
+   },
+   "problem": "Two sages are exchanged through the topic. The Mishnah's sage is Rabbi Chanina ben Antigonus. The one who reports in the name of Shmuel (line 38) and of Rav (lines 39 and 43) is Rav Yehuda.",
+   "fix": "Rabbi Chanina ben Antigonus in the Mishnah; Rav Yehuda, in the name of Shmuel, in step 2; Rav Yehuda, in the name of Rav, in steps 4 and 10."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning, P7",
+   "quote": "Shall we say it agrees",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "מי לימא פליגא"
+   },
+   "problem": "The Hebrew word means 'disagrees'. The English says the opposite.",
+   "fix": "\"Shall we say it disagrees\" - with our Mishnah."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "gates [of the city]. \"Should host\" - like \"to seek out for them a resting place\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "נאספו שם כדכתיב"
+   },
+   "problem": "This English belongs to Rashi line 42. Line 22 says that they were gathered there for prophecy, and cites Numbers 11.",
+   "fix": "they were gathered there, as it is written (Numbers 11), \"and I will draw"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "they were gathered there, as it is written (Numbers 11), \"and I will draw",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "לאשרי. כמו לתור להם מנוחה"
+   },
+   "problem": "This English belongs to Rashi line 22. Line 42 ends the list of city needs and explains the word for hosting.",
+   "fix": "gates [of the city]. \"Should host\" - like \"to seek out for them a resting place\""
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "Rav Nachman say\" - in tractate Avodah Zarah (page 44a):",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "מריבוייא דמשמעות דקרא קא יליף"
+   },
+   "problem": "This English belongs to Rashi line 59. Line 35 says that the rule about all appointments is derived from the verse's added wording.",
+   "fix": "he derives it from the added wording that the verse conveys,"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[59].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "he derives it from the added wording that the verse conveys,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59
+    ],
+    "quote": "רב נחמן. במס' עבודה זרה"
+   },
+   "problem": "This English belongs to Rashi line 35. Line 59 gives the place of Rav Nachman's statement, Avodah Zarah 44a.",
+   "fix": "Rav Nachman say\" - in tractate Avodah Zarah (page 44a):"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 759,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page",
+  "The Tosefta reference in the shown English of segment l12 (no outside source allowed)",
+  "Whether 'on each side' in the shown English of segment l01 is the right count of added mothers; the page and Rashi say only one pair, two mothers"
+ ]
+}

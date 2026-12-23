@@ -1,0 +1,281 @@
+{
+ "reviewId": "mc1-78b-c4",
+ "daf": "78b",
+ "pageReading": "Lines 1-3: Rav Nachman (continued from 78a) asks Rava whether the verse's first clause is about a High Priest and its end about an ordinary priest; yes; does a verse write so; yes, as in the lamp of God verse (1 Sam 3:3). Lines 3-7: only Davidic kings may sit in the courtyard, so the lamp was in the heichal and Samuel lay in his place. Lines 7-11: 'a widow of a priest' means of the other priests, also a baraita. Lines 11-15: Rabbi Yehuda: of those who marry daughters into the priesthood, per his view on a male convert's daughter. Lines 15-23: Rabbi Yosei; Rav Hamnuna for Ulla and Rabba bar bar Chana rule like him; since the Destruction priests act like Rabbi Eliezer ben Yaakov; Rav Nachman quoting Huna: ask first, rule like R. Eliezer ben Yaakov; married, not removed, like R. Yosei. Lines 24-27 Mishnah on mamzer testimony, R. Yehuda dissents. Lines 27-32 Gemara on 'even both'. Lines 32-46: baraita on yakir, Sages' need for the verse: property that comes later, and per R. Meir when dying. Lines 46-50 Mishnah on father and agent betrothals, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].quizSeeds[0].answer",
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name",
+   "quote": "Rav Nachman ben Yaakov",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "כרבי אליעזר בן"
+   },
+   "problem": "The page follows Rabbi Eliezer ben Yaakov (lines 20-21 and 22), not Rav Nachman ben Yaakov.",
+   "fix": "Rabbi Eliezer ben Yaakov"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Eliezer",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "אמר רב נחמן אמר לי הונא"
+   },
+   "problem": "The one who reports what Huna told him is Rav Nachman, not Rabbi Eliezer.",
+   "fix": "Rav Nachman, citing Huna"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yosei",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "וכן אמר רבה בר בר חנה"
+   },
+   "problem": "This step's ruling is said by Rabba bar bar Chana (followed by the report about the priests), not by Rabbi Yosei.",
+   "fix": "Rabba bar bar Chana (then the Gemara on the priests' practice)"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion: Here the verse is read with its beginning about the High Priest and its end about an ordinary priest, just as the verse about the lamp and Samuel is divided between the Temple and Samuel's own place.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "רישא בכהן גדול וסיפא בכהן"
+   },
+   "problem": "The topic states no halachic ruling; an exegetical reading is presented as the halacha.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "a child of a permitted union",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "בני זה ממזר אינו נאמן"
+   },
+   "problem": "A mamzer is a child of a forbidden union, not a permitted one.",
+   "fix": "a child of a forbidden union"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "those permitted under penalty of karet",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "שנולד לו מחייבי כריתות"
+   },
+   "problem": "Rashi says born from unions liable to karet; 'permitted' reverses it.",
+   "fix": "who was born to him from [a union] forbidden under penalty of karet"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "What three new points",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     31
+    ],
+    "quote": "מיבעיא קאמר לא מיבעיא איהו"
+   },
+   "problem": "The Gemara gives two points (even the mother, and even an unborn child), and the answer itself lists two.",
+   "fix": "What two new points does the Gemara find in \"even both of them\"?"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "It is obvious that he is believed; why do I need a verse? \"Since, if he wanted",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "בעזרת ליואי והיכל אנר קאי"
+   },
+   "problem": "The English belongs to a different Rashi line and does not translate this one.",
+   "fix": "in the courtyard of the Levites. And \"Temple\" refers to the lamp, for the menorah"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "\"in the courtyard of the Levites\". And \"Temple\" refers to the lamp, for the menorah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56
+    ],
+    "quote": "פשיטא דנאמן"
+   },
+   "problem": "The English belongs to a different Rashi line and does not translate this one.",
+   "fix": "It is obvious that he is believed; why do I need a verse? \"Since, if he wanted"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "to him in his lifetime, this one shall take the firstborn's share of it. For this, had the verse not taught us, there is no \"since, if he wanted to give it\", because now he cannot give it, for a person cannot transfer",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "אסמכתא בבת גר זכר דכתיב מזרע"
+   },
+   "problem": "The English belongs to a different Rashi line and does not translate this one.",
+   "fix": "as a support, about the daughter of a male convert, as it is written: \"from the seed of"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[63].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "as a support, about the daughter of a male convert, as it is written: \"from the seed of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     63
+    ],
+    "quote": "לפניו בחייו יטול זה בהן חלק בכורה"
+   },
+   "problem": "The English belongs to a different Rashi line and does not translate this one.",
+   "fix": "to him in his lifetime, this one shall take the firstborn's share of it. For this, had the verse not taught us, there is no \"since, if he wanted to give it\", because now he cannot give it, for a person cannot transfer"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states the surprise: the verse does not say openly that it has moved on to a different man",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "בתמיה דלא פריש ביה בהדיא"
+   },
+   "problem": "This explanation is Rashi's; the Gemara only asks whether a verse is written this way.",
+   "fix": "Rashi explains the surprise: the verse does not say openly that it has moved on to a different man."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "קדמו קידושיו קידושין ואם"
+   },
+   "problem": "Nothing on the page or in Rashi mentions the Rambam or later rulings.",
+   "fix": "Delete the sentence."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 180,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Rashi and write-up claims about other pages not shown in the packet"
+ ]
+}

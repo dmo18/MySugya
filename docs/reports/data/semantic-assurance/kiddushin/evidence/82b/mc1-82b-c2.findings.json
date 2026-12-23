@@ -1,0 +1,267 @@
+{
+ "reviewId": "mc1-82b-c2",
+ "daf": "82b",
+ "pageReading": "Line 1: end of Rav Yehuda's answer from 82a (needle of furrows). Lines 1-8: baraita of Rabbi: no trade passes from the world; fortunate and woe for fine and flawed trade, perfumer and tanner, sons and daughters. Lines 8-12: Rabbi Meir: teach a son a clean and easy trade, ask mercy from the owner of wealth, since poverty and wealth are not from the trade; verse Haggai 2:8. Lines 12-16: quote of Rabbi Shimon ben Elazar from the Mishnah and his baraita: deer, lion, fox are sustained without pain though created to serve him; he has spoiled his deeds and cut off his livelihood (Jeremiah 5:25). Lines 16-20: Rabbi Nehorai from the Mishnah and baraita: only Torah, which stands by a person in youth (Isaiah 40:31) and old age (Psalms 92:15). Line 21: end of chapter and tractate.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation / P7",
+   "quote": "there is a need for it, and if this one does not learn it, another will learn it.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "מחט תלמיית"
+   },
+   "problem": "The English under line 1 is that of another line (line 4). Line 1 explains the needle of furrows.",
+   "fix": "\"A needle of furrows\" - a furrow needle, \"brosder\" [embroidery] in the vernacular [Old French], whose stitches"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation / P7",
+   "quote": "\"A needle of furrows\" - a furrow needle",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "יש בה צורך"
+   },
+   "problem": "The English under line 4 is that of line 1. Line 4 says there is a need for the trade and another will learn it.",
+   "fix": "there is a need for it, and if this one does not learn it, another will learn it. \"Fortunate is the one who sees\""
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation / P7",
+   "quote": "We will return to you, [chapter] \"Ten lineages,\" and Tractate Kiddushin is finished.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "עשויות תלמים תלמים"
+   },
+   "problem": "Line 2 says the stitches are made in rows like furrows; the English is the closing formula of line 12.",
+   "fix": "are made furrow by furrow, row by row, like the furrows of a plow. \"That passes\""
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation / P7",
+   "quote": "are made furrow by furrow, row by row, like the furrows of a plow.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "הדרן עלך עשרה יוחסין"
+   },
+   "problem": "Line 12 is the closing formula; the English is that of line 2.",
+   "fix": "We will return to you, [chapter] \"Ten lineages,\" and Tractate Kiddushin is finished."
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation / P7",
+   "quote": "\"They shall be full of sap and fresh,\" etc.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "אבל תורה מתן שכרה"
+   },
+   "problem": "Line 8 speaks of trade rewards at their time and Torah reward coming by itself; the English is that of line 11.",
+   "fix": "at their time. But Torah, the giving of its reward comes by itself for length of days, and even"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation / P7",
+   "quote": "at their time. But Torah, the giving of its reward comes by itself",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "דשנים ורעננים יהיו"
+   },
+   "problem": "Line 11 quotes the verse; the English is that of line 8.",
+   "fix": "\"They shall be full of sap and fresh,\" etc."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added statement beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "ילמד אדם לבנו אומנות"
+   },
+   "problem": "Nothing on the page or in Rashi says anything about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added rule beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "שאין עניות מן האומנות"
+   },
+   "problem": "The page says nothing about doubts or stringency; the claim is invented.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "אומר לעולם ילמד אדם"
+   },
+   "problem": "The page states only Rabbi Meir's view in a baraita and makes no halachic ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yehuda (continued from 82a)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "שאין עניות מן האומנות"
+   },
+   "problem": "These words are part of Rabbi Meir's statement, not Rav Yehuda's.",
+   "fix": "Rabbi Meir"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker and layer",
+   "quote": "Gemara, quoting the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "לשמשני ואני נבראתי"
+   },
+   "problem": "These words are Rabbi Shimon ben Elazar's in the baraita, not the Gemara's quotation of the Mishnah, which is only the opening words.",
+   "fix": "Rabbi Shimon ben Elazar, in a baraita"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Which four animals",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "צבי קייץ וארי סבל ושועל חנוני"
+   },
+   "problem": "Only three animals are named: a deer, a lion and a fox. The answer itself lists three.",
+   "fix": "Which three animals"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.resolution"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "ends with the Mishnah about old age",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "בזקנותו מהו אומר עוד ינובון בשיבה"
+   },
+   "problem": "The statement ends with the verse about old age (Psalms 92:15), not with a Mishnah.",
+   "fix": "Rabbi Nehorai's statement ends with the verse about old age"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 110,
+  "rashiLinesChecked": 12,
+  "segmentsChecked": 6
+ },
+ "notChecked": [
+  "Tosefta chapter and halakha numbers in the shown English are not on the page",
+  "Tanach verse wording was checked from memory only, not against an outside text"
+ ]
+}
