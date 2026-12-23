@@ -3410,6 +3410,9 @@ function partialModulesText() {
 function wholeModulesText() {
   return joinWords(MYSUGYA_MANIFEST.filter(mod => !mod.partial).map(mod => mod.title));
 }
+function wholeModulesVerb() {
+  return MYSUGYA_MANIFEST.filter(mod => !mod.partial).length > 1 ? "are" : "is";
+}
 
 // ----- Daf of the Day -----------------------------------------------------
 function DafOfDay({ featured }) {
@@ -3553,7 +3556,7 @@ function HelpOverlay({ open, onClose }) {
         </div>
         <span className="help-beta-pill">Open beta · work in progress</span>
         <p className="help-lead">
-          A free Talmud study companion, in active development. All of {wholeModulesText()} is
+          A free Talmud study companion, in active development. All of {wholeModulesText()} {wholeModulesVerb()}
           live, its learning notes are being re-checked against the Hebrew source
           {partialModulesText() ? ", and " + partialModulesText() + " is here too. " : ". "}
           More is being added over time.
@@ -3676,7 +3679,7 @@ function LandingPage() {
   const betaNote = (
       <p className="landing-beta-note">
         <span className="lbn-pill">Beta</span>
-        All of {wholeModulesText()} is live. Its learning notes are being re-checked against the
+        All of {wholeModulesText()} {wholeModulesVerb()} live. The learning notes are being re-checked against the
         Hebrew source, page by page. {partialModulesText() ? partialModulesText() + " is here too, and more" : "More"} is
         on the way. A section that is not yet checked says so. This is an early,
         evolving release.
