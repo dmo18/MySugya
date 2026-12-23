@@ -1,0 +1,279 @@
+{
+ "reviewId": "mc1-21b-c1",
+ "daf": "21b",
+ "pageReading": "Line 1: the answer: that verse sets it as an obligation, even for R. Yehoshua. 1-8: a baraita on \"may redeem him\" three times includes all redemptions in this order; the Gemara suggests walled-city houses and a Hebrew slave sold to a Jew, rejects this for open-area houses and an ancestral field, objects that the former are explicit, and Rav Nachman bar Yitzchak answers: the nearest relative comes first. 8-12: sources for the mishna on the pierced slave: piercing from \"and his master shall pierce\", master's death from \"and he shall serve him\" (not son or daughter), Jubilee from \"forever\". 12-17: baraita on tools: R. Yosei b. R. Yehuda includes anything taken in the hand, Rabbi requires metal; another reading: the large awl. 17-23: R. Elazar reports Yudan Beribbi: only the lobe; the Sages: a priest is not pierced since he becomes blemished, so it must be the upper ear. 23-30: Rabbi reads generalization/detail/generalization, R. Yosei amplification/restriction/amplification, excluding only a caustic. 30-32: the large awl from \"the\", as Rava on \"the thigh\". 32-35: let him be blemished; Rabba bar Rav Sheila: \"and he shall return to his family\", to his established standing. 35-41: may a priest slave be given a Canaanite maidservant: Rav permits, Shmuel forbids; Rav Nachman tells Rav Anan of a proof against Shmuel from the Sages' reason; nothing more to say. 41-51: a priest and a beautiful captive: Rav permits, Shmuel forbids; version one, dispute on the second intercourse; version two, on the first. 51-53: baraita on the verse: at the time of capture, even a married woman, the Torah spoke only against the evil inclination; the closing sentence is cut off, line 53 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[9].label",
+    "sugyot[2].argumentFlow[9].text",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].visualizableElements[0].item",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Elazar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15
+    ],
+    "quote": "דברי ר' יוסי בר' יהודה"
+   },
+   "problem": "The view that includes anything taken in the hand, and that reads the verse as amplification, restriction and amplification, belongs to Rabbi Yosei son of Rabbi Yehuda (lines 15 and 27), not Rabbi Elazar. The page summary, the shown English and the note on step 10 all say Rabbi Yosei.",
+   "fix": "Rabbi Yosei (son of Rabbi Yehuda) everywhere in this topic"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yosei",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "אמר רבי אלעזר יודן בריבי היה דורש"
+   },
+   "problem": "The one who reports the teaching of Yudan Beribbi is Rabbi Elazar, not Rabbi Yosei. Topic 4 itself says \"reported by Rabbi Elazar\".",
+   "fix": "Yudan Beribbi, reported by Rabbi Elazar; in the overview: Rabbi Elazar reports that Yudan Beribbi taught"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three ways of reading the same three phrases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     28
+    ],
+    "quote": "ר' יוסי דריש ריבויי ומיעוטי"
+   },
+   "problem": "The Gemara gives two ways of reading the phrases, generalizations and details for Rabbi and amplifications and restrictions for Rabbi Yosei, not three.",
+   "fix": "two ways of reading the same three phrases"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: later halachic practice",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "וליכא תו לא מידי"
+   },
+   "problem": "Nothing on the page mentions the Rambam or a later ruling; the topic's own resolution says no ruling is stated in so many words.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "the Mishnah \"I love my master, my wife and my children\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "דבעינא אהבתי את אדוני את אשתי ואת בני"
+   },
+   "problem": "\"I love my master, my wife and my children\" is a Torah verse (Exodus 21:5), not a Mishnah.",
+   "fix": "the verse \"I love my master, my wife and my children\""
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav and Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "או דילמא שאני כהנים"
+   },
+   "problem": "This is the second side of the anonymous question (איבעיא להו). Rav and Shmuel speak only afterward, with their rulings.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "Shmuel, who permits",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "רב אמר מותר ושמואל אמר אסור"
+   },
+   "problem": "Shmuel forbids giving a priest a Canaanite maidservant; it is Rav who permits. This also contradicts the rest of the topic and makes the correction senseless.",
+   "fix": "Shmuel, who forbids"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: Is the dispute of Rav and Shmuel about the first intercourse or the second?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "א\"ד בביאה שניה כ\"ע לא פליגי"
+   },
+   "problem": "The Gemara leaves both the versions and the dispute undecided, as the topic's resolution says, so no bottom line may be given. The text presents an open question as halacha.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, says the opposite of the Hebrew",
+   "quote": "here he disagrees that it is an obligation",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "הכא מודה דחובה"
+   },
+   "problem": "מודה means he agrees: Rabbi Yehoshua concedes that redeeming the slave is an obligation.",
+   "fix": "here he agrees that it is an obligation"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "\"The Torah spoke\" - it permitted her only because of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "שחוקקין בפנקסיהן: מרצע הגדול"
+   },
+   "problem": "The line is about a stylus used to engrave on tablets and the large awl. The English shown belongs to Rashi line 58.",
+   "fix": "with which they engrave on their writing tablets. \"The large awl\" -"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "with which they engrave on their writing tablets. \"The large awl\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "דברה תורה. לא התירתה אלא בשביל"
+   },
+   "problem": "The line explains \"the Torah spoke\": it permitted her only because of the evil inclination. The English shown belongs to Rashi line 6.",
+   "fix": "\"The Torah spoke\" - it permitted her only because of"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "among the thighs. \"Let him become blemished\" - and what",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "מכח אדם אלא מאליו: הירך מיומן"
+   },
+   "problem": "The line says the caustic makes the hole not by human force but by itself, then opens the comment on the thigh. The English shown belongs to Rashi line 45.",
+   "fix": "by human force but by itself. \"'The thigh', the distinguished one"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "by human force but by itself.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "שבירכות: ויעשה בעל מום. ומה"
+   },
+   "problem": "The line ends \"the important one among the thighs\" and opens the comment \"let him become blemished\". The English shown belongs to Rashi line 40.",
+   "fix": "among the thighs. \"Let him become blemished\" - and what"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 721,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 22
+ },
+ "notChecked": [
+  "The Old French words in Rashi 4, 5 and 50 were not checked against an outside source.",
+  "The Hebrew letters were not checked against a scan of the printed page."
+ ]
+}

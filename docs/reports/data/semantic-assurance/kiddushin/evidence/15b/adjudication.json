@@ -1,0 +1,404 @@
+{
+ "module": "kiddushin",
+ "daf": "15b",
+ "leadModel": "opus",
+ "reviews": {
+  "mc1-15b-d1": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at sugyot[0].display.title. The clean text there reads: \"not present\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at sugyot[0].argumentFlow[3].speaker. The clean text there reads: \"not present\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports a planted change at sugyot[0].finalRuling. The clean text there reads: \"not present\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at sugyot[1].argumentFlow[0].label. The clean text there reads: \"not present\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports a planted change at sugyot[1].learning.ahaMoment. The clean text there reads: \"not present\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at sugyot[2].display.whats. The clean text there reads: \"not present\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports a planted change at sugyot[2].learning.learningBlocker. The clean text there reads: \"not present\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at rashi[9].en. The clean text there reads: \"goes out at six [years]. \"Rabbi Yosei HaGelili\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at rashi[46].en. The clean text there reads: \"\"Rabbi Yosei HaGelili holds: it is reasonable\" - [that redemption by] others\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at rashi[23].en. The clean text there reads: \"teaches only about redemption by relatives, which is\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at rashi[37].en. The clean text there reads: \"it is because \"by these\" is written, \"the difficulty returns\"."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at rashi[54].en. The clean text there reads: \"[the slave] is not redeemed, [the non-Jew] has him serve until the Jubilee, and you are not permitted to come at [the non-Jew] with trickery.\"."
+   },
+   "F13": {
+    "verdict": "CONFIRMED",
+    "severity": "S2",
+    "reason": "The Hebrew says only 'to servitude'. The added limit does not fit the next lines: the redeemed slave goes out from his redeemer in the Jubilee year (line 16, Rashi 12-15), and the shown English of the next segment itself says 'not earlier'. Corrected in a later version of the page."
+   }
+  },
+  "mc1-15b-d2": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports a planted change at sugyot[0].display.whats. The clean text there reads: \"not present\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports a planted change at sugyot[0].learning.coreTension. The clean text there reads: \"not present\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports a planted change at sugyot[0].argumentFlow[1].text. The clean text there reads: \"not present\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at sugyot[1].argumentFlow[0].text. The clean text there reads: \"not present\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at sugyot[1].argumentFlow[12].speaker. The clean text there reads: \"not present\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at sugyot[2].display.whats. The clean text there reads: \"not present\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at sugyot[2].display.whats. The clean text there reads: \"not present\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports a planted change at sugyot[2].finalRuling. The clean text there reads: \"not present\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at rashi[3].en. The clean text there reads: \"to a Jew: redemption by relatives is not written about him, for we derive (above, daf 14b)\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at rashi[33].en. The clean text there reads: \"\"I would say\" etc. - but now that \"by these\" is written,\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at rashi[7].en. The clean text there reads: \"\"As one hired year by year he shall be with him\" [Leviticus 25:53]. \"Who disagrees\"."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at rashi[48].en. The clean text there reads: \"so that the servitude of \"and he goes out in the Jubilee year\" is about others,\"."
+   },
+   "F13": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at rashi[54].en. The clean text there reads: \"[the slave] is not redeemed, [the non-Jew] has him serve until the Jubilee, and you are not permitted to come at [the non-Jew] with trickery.\"."
+   }
+  },
+  "mc1-15b-c1": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at sugyot[0].display.title. The clean text there reads: \"not present\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports a planted change at sugyot[0].finalRuling. The clean text there reads: \"not present\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports a planted change at sugyot[1].display.whats. The clean text there reads: \"not present\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports a planted change at sugyot[1].argumentFlow[4].label. The clean text there reads: \"not present\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at sugyot[1].argumentFlow[12].speaker. The clean text there reads: \"not present\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at sugyot[2].display.whats. The clean text there reads: \"not present\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at sugyot[2].display.whats. The clean text there reads: \"not present\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports a planted change at sugyot[2].argumentFlow[4].text. The clean text there reads: \"not present\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at rashi[2].en. The clean text there reads: \"as it is written above it: \"or his uncle\" etc. \"Now, if one who is not redeemed by these\" - one sold\"."
+   },
+   "F10": {
+    "verdict": "REJECTED",
+    "severity": "S1",
+    "reason": "Rashi 3 and 4 are one sentence. \"We derive ... only her redemption of herself\" says the same as the Hebrew \"we do not derive ... but\". The wording was still made closer to the Hebrew in the next version."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at rashi[4].en. The clean text there reads: \"from \"he shall let her be redeemed\" [Exodus 21:8] only her redemption of herself. \"Let him derive 'hired worker' 'hired worker'\" - redemption by relat\"."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at rashi[7].en. The clean text there reads: \"\"As one hired year by year he shall be with him\" [Leviticus 25:53]. \"Who disagrees\"."
+   },
+   "F13": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at rashi[8].en. The clean text there reads: \"with Rabbi [Yehuda HaNasi]\" - and they say that one sold to a non-Jew\"."
+   },
+   "F14": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at rashi[51].en. The clean text there reads: \"and the servitude of \"and he goes out in the Jubilee\" refers to relatives,\"."
+   }
+  },
+  "mc1-15b-c2": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at sugyot[0].display.title. The clean text there reads: \"not present\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at sugyot[0].argumentFlow[4].speaker. The clean text there reads: \"not present\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports a planted change at sugyot[0].finalRuling. The clean text there reads: \"not present\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at sugyot[1].argumentFlow[0].label. The clean text there reads: \"not present\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports a planted change at sugyot[1].argumentFlow[11].text. The clean text there reads: \"not present\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports a planted change at sugyot[2].display.whats. The clean text there reads: \"not present\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports a planted change at sugyot[2].learning.ahaMoment. The clean text there reads: \"not present\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at rashi[1].en. The clean text there reads: \"\"And if he is not redeemed by these\" - this is written about one sold to a non-Jew. \"By these\" - by relatives,\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at rashi[39].en. The clean text there reads: \"of \"and he goes out in the Jubilee year\" understood to be about relatives? \"Rather,\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at rashi[38].en. The clean text there reads: \"to its place\", the one about Rabbi Akiva: how is the servitude\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at rashi[41].en. The clean text there reads: \"that this \"by these\" refers to relatives, then necessarily\"."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at rashi[54].en. The clean text there reads: \"[the slave] is not redeemed, [the non-Jew] has him serve until the Jubilee, and you are not permitted to come at [the non-Jew] with trickery.\"."
+   }
+  },
+  "mc1-15b-c3": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at sugyot[0].display.title. The clean text there reads: \"not present\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports a planted change at sugyot[0].argumentFlow[3].text. The clean text there reads: \"not present\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at sugyot[1].display.whats. The clean text there reads: \"not present\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at sugyot[1].display.whats. The clean text there reads: \"not present\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at sugyot[1].argumentFlow[7].speaker. The clean text there reads: \"not present\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports a planted change at sugyot[2].learning.ahaMoment. The clean text there reads: \"not present\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports a planted change at sugyot[2].finalRuling. The clean text there reads: \"not present\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at sugyot[2].argumentFlow[3].speaker. The clean text there reads: \"not present\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at rashi[7].en. The clean text there reads: \"\"As one hired year by year he shall be with him\" [Leviticus 25:53]. \"Who disagrees\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at rashi[10].en. The clean text there reads: \"etc.\" - who takes this \"by these\" for another\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at rashi[13].en. The clean text there reads: \"in the Jubilee year\" - from that other person who redeems him\"."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at rashi[17].en. The clean text there reads: \"may redeem him from the hand of the non-Jew, and the non-Jew\"."
+   },
+   "F13": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at rashi[48].en. The clean text there reads: \"so that the servitude of \"and he goes out in the Jubilee year\" is about others,\"."
+   }
+  },
+  "mc1-15b-c4": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at sugyot[0].display.title. The clean text there reads: \"not present\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at sugyot[1].display.whats. The clean text there reads: \"not present\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports a planted change at sugyot[0].learning.ahaMoment. The clean text there reads: \"not present\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports a planted change at sugyot[2].display.whats. The clean text there reads: \"not present\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at sugyot[2].argumentFlow[1].speaker. The clean text there reads: \"not present\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports a planted change at sugyot[2].finalRuling. The clean text there reads: \"not present\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports a planted change at sugyot[1].argumentFlow[10].text. The clean text there reads: \"not present\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at rashi[7].en. The clean text there reads: \"\"As one hired year by year he shall be with him\" [Leviticus 25:53]. \"Who disagrees\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at rashi[18].en. The clean text there reads: \"cannot prevent it; and it is of a non-Jew\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at rashi[9].en. The clean text there reads: \"goes out at six [years]. \"Rabbi Yosei HaGelili\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at rashi[27].en. The clean text there reads: \"to learn from it, because it teaches about what is before it.\"."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at rashi[54].en. The clean text there reads: \"[the slave] is not redeemed, [the non-Jew] has him serve until the Jubilee, and you are not permitted to come at [the non-Jew] with trickery.\"."
+   }
+  }
+ }
+}

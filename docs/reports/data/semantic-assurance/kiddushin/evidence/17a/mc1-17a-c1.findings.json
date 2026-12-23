@@ -1,0 +1,285 @@
+{
+ "reviewId": "mc1-17a-c1",
+ "daf": "17a",
+ "pageReading": "1: end of the baraita begun on 16b: might even a sick slave have to complete his time? The verse \"and in the seventh he shall go out\". 1-5: Rav Sheshet answers the objection about the runaway: he fled and the Jubilee met him; one might have said this counts as sent away \"from you\" and he should get the gift, so we are taught not. 5-9: even if sick all six? A baraita says three sick and three worked need not complete, all six must. Rav Sheshet: the exemption is for one who does needlework. 9-14: the baraita seems to contradict itself about four years; answer: four is like all six and he must complete. 14-18: baraita on the sum: Rabbi Meir five sela of each kind, fifteen; Rabbi Yehuda thirty as for a slave; Rabbi Shimon fifty as in valuations. 18-22: why the total? Only the total may not be reduced. 23-29: Rabbi Meir learns \"empty\" from the firstborn; \"empty\" is written first so it applies to each kind; not from the burnt offering of appearance because of \"has blessed you\". 29-36: Rabbi Yehuda learns \"giving\" from the slave, not from valuations, for two reasons. 36-44: Rabbi Shimon first by \"giving\" from valuations, not the lowest because of \"has blessed you\"; objection from the slave with the same two reasons; answer: he learned \"becomes poor\". 44-49: why flock, threshing floor and winepress for Rabbi Yehuda and Rabbi Shimon? A baraita: every thing included in blessing; Rabbi Shimon excludes money, Rabbi Eliezer ben Yaakov mules. 49-50: mules improve in their bodies; money is used for business. 50-52: flock and threshing floor are both needed; why winepress? Left open on this amud. 53: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning (P7)",
+   "quote": "he should be exempt to complete the days of his sickness",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "יהא חייב להשלים ימי חליו"
+   },
+   "problem": "Rashi says the thought to be rejected is that he should be OBLIGATED to complete the days he was sick. The English says exempt.",
+   "fix": "he should be obligated to complete the days of his sickness"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong Rashi English (P7)",
+   "quote": "a person does not make a gezerah shavah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "סלעים מכל אחד שהן ט\"ו סלעים"
+   },
+   "problem": "This is the English of Rashi line 37. Line 9 speaks of five sela from each kind, fifteen in all.",
+   "fix": "five sela from each one, which are fifteen sela;"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong Rashi English (P7)",
+   "quote": "five sela from each one, which are fifteen sela;",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "מיכה מיכה גמר. אין אדם דן"
+   },
+   "problem": "This is the English of Rashi line 9. Line 37 ends the previous objection and begins the comment that a person does not make a gezerah shavah on his own.",
+   "fix": "learned\". \"He learned 'becomes poor' 'becomes poor'\" - a person does not make a gezerah shavah [a link through a shared word]"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong Rashi English (P7)",
+   "quote": "thirty shekels of silver he shall give to his master",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "כחמשים של ערכין. הוא ערך גדול"
+   },
+   "problem": "This is the English of Rashi line 33. Line 13 explains the fifty of valuations as the largest valuation.",
+   "fix": "\"Like the fifty of valuations\" - that is the largest valuation"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong Rashi English (P7)",
+   "quote": "\"Like the fifty of valuations\" - that is the largest valuation",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "כסף שלשים שקלים יתן לאדוניו"
+   },
+   "problem": "This is the English of Rashi line 13. Line 33 quotes the verse about thirty shekels for the slave.",
+   "fix": "\"thirty shekels of silver he shall give to his master\""
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita, cited by the Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "רב ששת הכא במאי עסקינן"
+   },
+   "problem": "The case of one who fled and was met by the Jubilee is Rav Sheshet's explanation, not the words of a baraita.",
+   "fix": "Rav Sheshet"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "he is not exempt to complete the time",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "חלה שלש ועבד שלש אינו חייב להשלים"
+   },
+   "problem": "The baraita says that one who was sick three years and worked three is NOT OBLIGATED to complete the time. \"Not exempt\" says the opposite.",
+   "fix": "he is not obligated to complete the time"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "קרא אשר ברכך"
+   },
+   "problem": "The page only answers why Rabbi Meir does not learn from the burnt offering of appearance. No general rule about doubt is stated by the Gemara or Rashi.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title",
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.learnerQuestion",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].argumentFlow[8].text",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].misconceptions[1].correction",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, two sages exchanged",
+   "quote": "Rabbi Shimon, who says thirty",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "רבי יהודה אומר שלשים כשלשים של עבד"
+   },
+   "problem": "The two sages are exchanged through the whole topic. Rabbi Yehuda says thirty and learns from the slave. Rabbi Shimon says fifty (lines 36-37), first from valuations by \"giving\" and in the end by \"becomes poor\" (lines 43-44). This also contradicts the summary and topic 2.",
+   "fix": "Exchange the names throughout the topic: Rabbi Yehuda for thirty and the slave, Rabbi Shimon for fifty, valuations and \"becomes poor\"."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "תפשתה מועט תפשתה ועוד עבד מעבד"
+   },
+   "problem": "No ruling is stated on these lines. The Gemara only gives reasons for one side of a dispute, and the topic's own resolution says it is not decided here.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].argumentFlow[0].label",
+    "sugyot[3].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the four named kinds",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47
+    ],
+    "quote": "מה צאן גורן ויקב מיוחדים"
+   },
+   "problem": "The verse names three kinds: flock, threshing floor and winepress. The topic says four throughout.",
+   "fix": "Three in every place: \"the three named kinds\", \"Why name the three kinds?\", \"the three words\"."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states: sheep are fruitful and multiply",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53
+    ],
+    "quote": "צאן פרה ורבה וכן גידולי קרקע"
+   },
+   "problem": "This explanation is Rashi's. Neither the Gemara nor the baraita says it.",
+   "fix": "Rashi explains: sheep are fruitful and multiply, and so too what grows from the ground."
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-017a-l40].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 bold words the Hebrew does not have",
+   "quote": "if you grasped a bit, you grasped</b> something. <b>And furthermore, one should derive</b> the <i>halakha</i> <b>of a slave from</b>",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-017a-l40",
+    "quote": "חֲדָא, דְּתָפַשְׂתָּה מְרוּבֶּה לֹא תָּפַשְׂתָּה, וְעוֹד"
+   },
+   "problem": "Bold marks translated words, but in this segment the Hebrew has only the first half of the saying. \"If you grasped a bit, you grasped\" stands only in lines 34-35. The meaning is not changed.",
+   "fix": "Take the second half of the saying out of bold, or put it in as an unbolded gloss."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 386,
+  "rashiLinesChecked": 54,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "Whether the Hebrew letters match a printed Vilna page."
+ ]
+}

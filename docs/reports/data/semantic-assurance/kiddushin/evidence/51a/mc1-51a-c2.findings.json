@@ -1,0 +1,264 @@
+{
+ "reviewId": "mc1-51a-c2",
+ "daf": "51a",
+ "pageReading": "Lines 1-5: the objection Abaye began on 50b (one who sets aside too much tithe: why is the produce fixed, given Rabbah's rule), and Rabbah's answer that tithe takes effect by halves. Lines 5-9: animal tithe cannot be halved or done in sequence, yet Rava says the tenth and eleventh are mixed; answer: it takes effect in error, per the mishnah of three animals. Lines 9-15: thanks offering with eighty loaves, Chizkiyah (forty sanctified) against Rabbi Yochanan (not); Rabbi Yehoshua ben Levi: they differ only when unspecified (backup or large offering). Lines 15-16: why did Rava need Rabbah's reason rather than betrothal not open to relations; he spoke according to Rami bar Chama. Lines 17-20: Abaye says such betrothal is valid, Rava says not, from bar Ahina's reading of the verse. Lines 20-22: difficulty for Rava from the first clause of the Mishnah. Lines 22-26: Rava answers from the latter clause (five women, two sisters), asking what the case is; if 'all of you', it is like you and the donkey. Line 27: catchword; discussion left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].argumentFlow[0].label",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].quizSeeds[0].answer",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker: Abaye and Rava exchanged throughout the topic",
+   "quote": "Why did Abaye need to give an answer that follows Rabbah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "אביי אמר הוו קידושין רבא אמר"
+   },
+   "problem": "The Hebrew asks about Rava (line 15, ורבא למה ליה), says Abaye holds it is a betrothal and Rava that it is not, and it is Rava who cites bar Ahina. The topic exchanges the two sages in the question, the dispute, the derivation, the takeaway and the quiz.",
+   "fix": "Rava needed the answer and spoke according to Rami bar Chama; Abaye says it is a betrothal, Rava says it is not and reports bar Ahina's explanation."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "אביי אמר הוו קידושין רבא אמר"
+   },
+   "problem": "The lines record an undecided dispute and state no ruling; this presents one side as the halacha and contradicts the topic's resolution.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].display.hint",
+    "sugyot[3].learning.learnerQuestion",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.memoryAnchor",
+    "sugyot[3].argumentFlow[3].text",
+    "sugyot[3].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three of them sisters",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "ובהן שתי אחיות"
+   },
+   "problem": "The Mishnah's five women include two sisters, not three; correspondingly the first clause concerns one of two relatives, not one of three.",
+   "fix": "Five women, two of them sisters; one of two relatives."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / wrong layer",
+   "quote": "The Mishnah, quoted for Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "אמר לך רבא ולטעמיך"
+   },
+   "problem": "This step (Rava could say to you: by your reasoning, say the latter clause) is the Gemara speaking on Rava's behalf, not the Mishnah.",
+   "fix": "Gemara, on behalf of Rava"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[5].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited to the Gemara)",
+   "quote": "The Gemara states that here too there is one who is not fit for him at all",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59
+    ],
+    "quote": "והכא נמי איכא חדא דלא חזיא ליה"
+   },
+   "problem": "This sentence is Rashi's explanation; the Gemara on this amud stops at the donkey comparison.",
+   "fix": "Rashi explains that here too there is one who is not fit for him at all."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited to the Gemara)",
+   "quote": "The Gemara states that this speaks of the loaves of the thanks offering",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "והרי תודה. לחמי תודה"
+   },
+   "problem": "The Gemara says only הרי תודה; the gloss that this means the loaves is Rashi's.",
+   "fix": "Rashi explains that this speaks of the loaves of the thanks offering."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "לא נחלקו אלא בסתם"
+   },
+   "problem": "Nothing on the page states or derives any rule that a doubt is treated stringently.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (helper English of another line)",
+   "quote": "\"his offering with the sacrifice\" teaches that the bread is sanctified only by the slaughter",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "נמי בזה אחר זה שאחר שקרא לעשירי"
+   },
+   "problem": "The English belongs to Rashi line 45; this line says: also one after the other, for after he called the tenth.",
+   "fix": "also one after the other, for after he called the tenth"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (helper English of another line)",
+   "quote": "one after the other, for after he called the tenth",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "קרבנו על זבח מלמד שאין הלחם קדוש"
+   },
+   "problem": "The English belongs to Rashi line 23; this line quotes the derivation that the bread is sanctified only by slaughter.",
+   "fix": "(78b): \"his offering with the sacrifice\" teaches that the bread is sanctified only by slaughter ... \"With eighty"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed polarity",
+   "quote": "betrothal, which does take effect in error",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "אבל קידושין דליתנהו בטעות"
+   },
+   "problem": "דליתנהו means which do not take effect in error; the English says the opposite.",
+   "fix": "But betrothal, which does not take effect in error"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (pure for impure)",
+   "quote": "lost or become pure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49
+    ],
+    "quote": "שאם יאבדו או יטמאו"
+   },
+   "problem": "יטמאו means become impure.",
+   "fix": "so that if these are lost or become impure"
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-051a-l15].en"
+   ],
+   "severity": "S3",
+   "rule": "Added gloss at odds with Rashi",
+   "quote": "as elsewhere (9b) he establishes",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-051a-l15",
+    "quote": "קִידּוּשִׁין שֶׁאֵין מְסוּרִין לְבִיאָה"
+   },
+   "problem": "The added reference sends the reader to 9b for Rava's principle, while Rashi (line 53) says Rava states it below, in the dispute on this amud.",
+   "fix": "as he states below (in the dispute that follows)",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 180,
+  "rashiLinesChecked": 60,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "External references (Nazir 31a, Menachot 76a and 78b, Eruvin 24a, Kiddushin 9b and 2a) were not opened"
+ ]
+}

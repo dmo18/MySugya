@@ -1,0 +1,161 @@
+{
+ "schemaVersion": "1.1",
+ "standardVersion": "1.2",
+ "module": "kiddushin",
+ "daf": "13b",
+ "candidateFingerprint": "d4c6ca479b3885c60a1dd643034c2b8dbd93c4180995ec9d1e9cca4cda1248af",
+ "layerFingerprints": {
+  "writeup": "ae9215a6acda8fedb73b4a7097183470b511b516aa0ea5651a681de078085a5c",
+  "rashiEn": "fe30ecba9b8a39cf93abcbc531563352b7988456204888f5ce0640fa9d171af7",
+  "rashiLink": "e1f9e7785e38f88425f67faaee7264d8942c2d35394075b8175f70839cc9f304",
+  "segmentEn": "35c715e31d51b868fa4d6939fc75ecfa607fc530706e32ff08a1e96ad61532a5",
+  "layout": "812828e87f91ae4b37e6a07e033a53e34498941f8b1426a0717e8e615b34155c",
+  "rashiHe": "5c1f2444c8f0c68e51b6c0dabbbb97f186cbfbad3ba231e329fe5739c95da57c"
+ },
+ "reviews": [
+  {
+   "reviewId": "mc1-13b-d1",
+   "contextId": "a9a5f58e3d6e72595",
+   "role": "discovery",
+   "candidateFingerprint": "db0cbaafaddf03c37c93ae7992a62faa1121eb4079a39d3f56149ac71c7fadf2",
+   "reviewerModel": "opus",
+   "agentId": "a9a5f58e3d6e72595",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1,
+    "ownerFlagged": 1,
+    "ownerFlaggedIds": [
+     "F13"
+    ]
+   },
+   "evidence": {
+    "findings": "da18d9e87cc0b7eb5f355dc36cb074da4958aaa84818f286cd2dc5b798a57924",
+    "handback": "ca3df9d743e4c8c57dcb5f32639deed8c0a0ba6367cc248f8104c05daa4a37d0",
+    "key": "93a2d5e17ca881494af8fd1e149d896e2ea38efed323daa4f6d96524a7d5541d"
+   }
+  },
+  {
+   "reviewId": "mc1-13b-d2",
+   "contextId": "a7991a3097e112a8a",
+   "role": "discovery",
+   "candidateFingerprint": "db0cbaafaddf03c37c93ae7992a62faa1121eb4079a39d3f56149ac71c7fadf2",
+   "reviewerModel": "sonnet",
+   "agentId": "a7991a3097e112a8a",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "79b5a988e81ef7304c27051c126ea573552d886a38b69faf5d56b0df6c5d816d",
+    "handback": "074bc131aa1fc59be48a0db2bb1648a1de2ddaec48b88bfc01b705e862198bc1",
+    "key": "70ac257f149cad3f06d368d5fb2c30513690122e5aaa15693bfc962c9a7b752c"
+   }
+  },
+  {
+   "reviewId": "mc1-13b-c1",
+   "contextId": "afb5d46abe47a40fc",
+   "role": "confirmation",
+   "candidateFingerprint": "d4c6ca479b3885c60a1dd643034c2b8dbd93c4180995ec9d1e9cca4cda1248af",
+   "reviewerModel": "opus",
+   "agentId": "afb5d46abe47a40fc",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "204546ad75c4ac70ace3846285c031e75307b9a3b1109c645db8987d8bf06b81",
+    "handback": "094011b4744b7801b132a39b840e831549eea9508ec95b8c842288c906b366cb",
+    "key": "eb233f888fc9df8976540821dd2701523cf32effa3940e5e5327e10435d9c6f1"
+   }
+  },
+  {
+   "reviewId": "mc1-13b-c2",
+   "contextId": "a44656e7ff294d368",
+   "role": "confirmation",
+   "candidateFingerprint": "d4c6ca479b3885c60a1dd643034c2b8dbd93c4180995ec9d1e9cca4cda1248af",
+   "reviewerModel": "sonnet",
+   "agentId": "a44656e7ff294d368",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1,
+    "ownerFlagged": 1,
+    "ownerFlaggedIds": [
+     "F12"
+    ]
+   },
+   "evidence": {
+    "findings": "04aa4fbf0da50449b709f317d80fac901e2b4e5224d5ba7255644e27f37357e6",
+    "handback": "641abf39a4a74a7c1d2ad447f9eb0858967044f7449be5ad70b1d9248b144831",
+    "key": "88ee3ca6a881c133f1fceee2cd5de29788e4faef6f421bc174dcf35e9fa5a5ac"
+   }
+  },
+  {
+   "reviewId": "mc1-13b-l1",
+   "contextId": "a5cfb428b1e97de8e",
+   "role": "ledger",
+   "candidateFingerprint": "d4c6ca479b3885c60a1dd643034c2b8dbd93c4180995ec9d1e9cca4cda1248af",
+   "reviewerModel": "opus",
+   "agentId": "a5cfb428b1e97de8e",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "8b87718b908cbacaeb573b1f954b0ede2103d4e50fb93f8180f03849b9c8c474",
+    "handback": "e6618f2293374f9627d32095a1ced3bf58c5c65cc2bff66501fe821fa1673f1c"
+   },
+   "ledgerEntries": 272,
+   "ledgerClaims": 381,
+   "ledgerCheck": "PASS"
+  }
+ ],
+ "adjudicationSha256": "b0ebb858b6b5e7abfa8e28e080f24a6aa386b454497059c873c1d021f4efbba3",
+ "independentRulingsSha256": "b62e2715114d8b99ddbfc4ac7cbd8cd2aab382dbb2aeaf6bf659fb6ecae3ec82",
+ "openFindings": {
+  "S1": 0,
+  "S2": 0,
+  "S3": 2
+ },
+ "ownerFlaggedFindings": [
+  "mc1-13b-d1 F13",
+  "mc1-13b-c2 F12"
+ ],
+ "ownerLayerFlags": [
+  "mc1-13b-d1 F13: segments[kiddushin-013b-l01a].en: The added gloss says that the punishment applies separately to each of the listed sins. Rashi lines 1-2 explain that without 'and', 'they burst out' is a matter by itself and 'therefore the land mourns' is written about it alone (ועלה לחודה כתיב). The write-up's first step follows Rashi, so the two disagree on the same screen. (still shown. It stands in Sefaria's English, the owner's layer. The two outside checkers split on a new wording, so the text was left.)",
+  "mc1-13b-c2 F12: segments[kiddushin-013b-l01a].en: Rashi (lines 2-3) says 'therefore the land mourns' is written about the matter of 'they burst out' alone, not about each of the listed sins separately. (still shown. It stands in Sefaria's English, the owner's layer. The two outside checkers split on a new wording, so the text was left.)"
+ ],
+ "limitations": [
+  "New page: written from the Hebrew, then read in full a second time by another reader before the first measured version.",
+  "The Hebrew letters were compared with one scan of the Vilna page by program and by eye at the flagged spots, not letter by letter by a person.",
+  "Planted errors are mechanical, so recall on real errors is lower than recall on planted ones.",
+  "S3 (minor) findings left on the page are logged; they do not fail a page under the standard."
+ ],
+ "notes": [
+  "Versions without a claim ledger are named by the digest of their stored packet."
+ ]
+}

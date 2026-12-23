@@ -1,0 +1,248 @@
+{
+ "reviewId": "mc1-16a-c2",
+ "daf": "16a",
+ "pageReading": "Lines 1-4: end of a baraita begun on 15b: the verse speaks of a non-Jew under your authority, not one outside it, since nothing could be done to him. Lines 5-8: source for a document: Ulla, from 'if he takes another' (she is compared to another wife). Lines 8-13: that works for Rav Huna (master writes it), not Rav Chisda (father writes it). Lines 13-20: Rav Acha bar Yaakov: 'she shall not go out as slaves' implies she is acquired as slaves are, by document; chazakah excluded by 'them'; why not exclude document instead. Lines 20-24: what did you see; document releases a Jewish woman; chazakah acquires a convert's property; not in marriage; or 'if another' serves for this. Lines 24-29: Rav Huna uses the verse for limbs; Rav Chisda learns both. Lines 29-33: sources for years, Jubilee, deduction (Chizkiya). Lines 33-42: baraita: money, its worth, document; what document; release; why not say 'go' before two or a court; Rava: his body is owned, waived deduction is not waived. Lines 42-47: Mishnah quote; Reish Lakish: father's death frees her from the master, a fortiori. Lines 47-55: Rav Hoshaya objects; taught and omitted; master's death is not an omission; tanna teaches only things with a set limit; signs? Rav Safra: no limit above but a limit (below), continues on 16b.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[5].speaker",
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Acha bar Yaakov learns it from \"if he takes another for himself\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "אמר עולא אמר קרא אם אחרת יקח לו"
+   },
+   "problem": "The two amoraim are swapped. Ulla says the 'another' comparison (lines 5-8); Rav Acha bar Yaakov says the inference from 'she shall not go out' (lines 13-15). The page summary has it right, so the screen also contradicts itself.",
+   "fix": "Give the 'if he takes another' derivation to Ulla and the 'she shall not go out as the slaves go out' derivation to Rav Acha bar Yaakov in every listed field (speakers of steps 2 and 6 included)."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "וכי מה אפשר לעשות לו"
+   },
+   "problem": "Nothing on the page speaks of doubt or stringency; the lines only settle which non-Jew the verse means.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added ruling",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     29
+    ],
+    "quote": "ש\"מ תרתי"
+   },
+   "problem": "The page says nothing about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "before three people",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "לימא ליה באפי תרי"
+   },
+   "problem": "The Hebrew says before two (באפי תרי), not three.",
+   "fix": "before two people"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that the slave needs release, and otherwise the master may make him serve again if he wishes.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "וצריך שחרור ואם לאו חוזר ומשתעבד"
+   },
+   "problem": "That the master may make him serve again if he wishes is Rashi's explanation, not something the Gemara states.",
+   "fix": "Rashi explains that the slave needs release, and otherwise the master may make him serve again if he wishes."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S2",
+   "rule": "wrong speaker; P15 reasoning (another field names the speaker)",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     32
+    ],
+    "quote": "אמר חזקיה דאמר קרא והפדה"
+   },
+   "problem": "The derivation from 'he shall let her be redeemed' is Chizkiya's, as this topic's own summary says, but the step is labelled Gemara.",
+   "fix": "Chizkiya"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     55,
+     55
+    ],
+    "quote": "אין להם קצבה למעלה אבל יש להם קצבה"
+   },
+   "problem": "The page states no halachic ruling on Reish Lakish's view, and the discussion is cut off unfinished.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en",
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate its line",
+   "quote": "for land it is learned, like the document for a Canaanite slave, and the father",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "בתך קנויה לי ונותנו לאב כדרך שאר קידושין שהבעל כותב בתך"
+   },
+   "problem": "The helper English of Rashi 2 and Rashi 23 is exchanged: each shows the translation of the other line.",
+   "fix": "Rashi 2: \"your daughter is acquired by me\", and he gives it to the father, in the way of other betrothals, where the husband writes \"your daughter / Rashi 23: for land it is learned, like the document for a Canaanite slave, and the father"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en",
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate its line",
+   "quote": "slaves are acquired\", for any verse that is needed for itself does not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6,
+     6
+    ],
+    "quote": "עיניה וכן עינו של עבד עברי אינו"
+   },
+   "problem": "The helper English of Rashi 6 and Rashi 29 is exchanged: each shows the translation of the other line.",
+   "fix": "Rashi 6: her eyes, and likewise the eye of a Hebrew slave, he does not / Rashi 29: slaves are acquired\", for any verse that is needed for itself does not"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[54].en",
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate its line",
+   "quote": "etc. - for there is one who is early to bring [them] and there is one",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54,
+     54
+    ],
+    "quote": "שייר מיתת אדון. דקי\"ל לקמן (דף יז:)"
+   },
+   "problem": "The helper English of Rashi 54 and Rashi 62 is exchanged: each shows the translation of the other line.",
+   "fix": "Rashi 54: \"He left out the master's death\" - for we hold further on (17b) / Rashi 62: etc. - for there is one who is early to bring [them] and there is one"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S3",
+   "rule": "wording: idiom taken literally",
+   "quote": "within reach of an outstretched hand",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "בעובד כוכבים שישנו תחת ידך"
+   },
+   "problem": "'Under your hand' means under your authority (as the shown English says), not physically within arm's reach.",
+   "fix": "Picture a non-Jew subject to Jewish rule and one who is not.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 589,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "Verse references in the shown English were checked from memory of the verses, as no Tanakh text is in the packet."
+ ]
+}

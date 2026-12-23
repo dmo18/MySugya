@@ -1,0 +1,265 @@
+{
+ "reviewId": "mc1-17a-d2",
+ "daf": "17a",
+ "pageReading": "Lines 1: end of the baraita begun on 16b (even if sick? 'in the seventh he shall go out'). 1-5: Rav Sheshet: here he fled and the Jubilee met him; one might have said he gets the gift; it teaches otherwise. 5-9: Gemara quotes 'even if sick': even all six? A baraita: sick three and worked three, not obligated; sick all six, obligated. Rav Sheshet: needlework. 9-14: the baraita is self-contradictory about four years; four is like all six, obligated. 14-18: baraita on the sum: R. Meir 5 sela per kind (15), R. Yehuda 30 like a slave, R. Shimon 50 like valuations. 18-23: why R. Meir states the total: total may not be reduced, shifting between kinds is fine. 23-29: R. Meir learns 'empty' from firstborn; five for all? 'empty' written first applies to each; why not from olat re'iyah? 'has blessed you'. 29-36: R. Yehuda learns 'giving' from slave; why not valuations? two reasons. 36-44: R. Shimon: 'giving' from valuations; lowest valuation? 'has blessed you'; why not from slave? R. Shimon learns 'becomes poor'. 44-53: why name flock, threshing floor, winepress for R. Yehuda and R. Shimon: baraita: any thing included in blessing; R. Shimon excludes money, R. Eliezer ben Yaakov excludes mules; each's reason; need for flock and threshing floor; why winepress? left open; catchword lemar.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[0].text",
+    "sugyot[3].argumentFlow[3].speaker",
+    "sugyot[3].argumentFlow[4].speaker",
+    "sugyot[3].argumentFlow[5].label",
+    "sugyot[3].argumentFlow[5].text",
+    "sugyot[3].argumentFlow[6].label",
+    "sugyot[3].argumentFlow[6].text",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].learning.memoryAnchor",
+    "sugyot[3].visualizableElements[0].item",
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P8",
+   "quote": "Rabbi Eliezer",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "דברי ר' שמעון רבי אליעזר בן"
+   },
+   "problem": "Throughout topic 4, Rabbi Shimon is called Rabbi Eliezer and Rabbi Eliezer ben Yaakov is called Rabbi Shimon ben Yaakov. The page has Rabbi Shimon exclude money, Rabbi Eliezer ben Yaakov exclude mules, and asks about Rabbi Yehuda and Rabbi Shimon on line 44-45.",
+   "fix": "Replace 'Rabbi Eliezer' with 'Rabbi Shimon' and 'Rabbi Shimon ben Yaakov' with 'Rabbi Eliezer ben Yaakov' (step 1 and whats: 'Rabbi Yehuda and Rabbi Shimon')."
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction; P7",
+   "quote": "he should be exempt to complete the days of his sickness",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "יהא חייב להשלים"
+   },
+   "problem": "Rashi says he would be obligated (חייב) to make up the sick days, not exempt.",
+   "fix": "within the six [years], he should be obligated to complete the days of his sickness."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction",
+   "quote": "he is exempt to complete the time",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "וחייב להשלים"
+   },
+   "problem": "The Gemara says one sick for four years is obligated to complete; the answer says exempt, contradicting its own 'Yes'.",
+   "fix": "he is obligated to complete the time."
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en",
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation; P7",
+   "quote": "were saying that Rabbi Shimon learned from his teacher",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "בכור בניך תפדה"
+   },
+   "problem": "The English of Rashi lines 23 and 41 is exchanged: line 23 is the verse about the firstborn, line 41 is 'we said that Rabbi Shimon learned from his teacher'.",
+   "fix": "rashi[23]: 'firstborn of your sons you shall redeem, and they shall not appear before Me empty'. rashi[41]: 'were saying that Rabbi Shimon learned from his teacher'."
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en",
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation; P7",
+   "quote": "and from Sinai, which word was written for a gezerah shavah, in every",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "מעולת ראיה. דליתיה אלא שתי כסף"
+   },
+   "problem": "The English of Rashi lines 28 and 39 is exchanged.",
+   "fix": "rashi[28]: '\"From the burnt offering of appearance\" - which is only two silver [coins].' rashi[39]: 'and from Sinai, which word was written for a gezerah shavah, as with every'."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "סלעים דברי ר' מאיר"
+   },
+   "problem": "Five sela of each kind is Rabbi Meir's opinion in the baraita, not the Gemara's.",
+   "fix": "Rabbi Meir"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "The Mishnah itself brings three opinions about the sum",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "תנו רבנן כמה מעניקים"
+   },
+   "problem": "The three opinions are in a baraita (תנו רבנן), not a Mishnah.",
+   "fix": "The baraita itself brings three opinions about the sum"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice added)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "הא קמ\"ל מיבצר הוא"
+   },
+   "problem": "Nothing on the amud or in its Rashi says anything about later accepted practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line derived by the write-up",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "ר' שמעון מיכה"
+   },
+   "problem": "The topic states no halachic ruling and does not decide between Rabbi Yehuda and Rabbi Shimon (its own resolution says so).",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "four years of sickness and three of work",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "חלה ד' נעשה כמי שחלה כל שש"
+   },
+   "problem": "The item describes rows of six years, but four of sickness and three of work make seven. Nothing on the page says that three were worked alongside four of sickness.",
+   "fix": "in the other, four years of sickness and two of work, with time still to complete"
+  },
+  {
+   "id": "F11",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-017a-l28].en"
+   ],
+   "severity": "S3",
+   "rule": "gloss contradicting Rashi",
+   "quote": "The burnt-offering of appearance has no fixed value.",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-017a-l28",
+    "quote": "מֵעוֹלַת רְאִיָּה"
+   },
+   "problem": "Rashi on these words says the burnt offering of appearance is only two silver coins, which is the point of the objection; the added gloss says it has no fixed value.",
+   "fix": "The burnt-offering of appearance need be worth only two silver ma'a.",
+   "doubt": true
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 added bracketed word",
+   "quote": "[but] it is taught above",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "מעשה קל קתני לעיל"
+   },
+   "problem": "The added '[but]' suggests a contrast. Rashi says it is of this case (needlework) that it was taught above that even all six need not be completed.",
+   "fix": "in his sickness, which is light work, it is taught above that [even if he was sick] all six he is not",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 700,
+  "rashiLinesChecked": 54,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "Page layout and line breaks against a scan"
+ ]
+}

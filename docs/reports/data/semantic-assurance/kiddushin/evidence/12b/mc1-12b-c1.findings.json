@@ -1,0 +1,268 @@
+{
+ "reviewId": "mc1-12b-c1",
+ "daf": "12b",
+ "pageReading": "Lines 1-4: the amud opens inside Rav Chisda's reply (12a), citing Yehudit wife of Rabbi Chiya: her mother said her father had accepted betrothal for her when small; Rabbi Chiya answered that her mother cannot forbid her to him. 4-7: the Sages object that witnesses in Idit know it was worth a peruta that day; he answers they are not before us. 7-9: he compares Rabbi Chanina, her witnesses are in the north and should she be forbidden (Rashi: captive women). 9-11: Abaye and Rava disagree: leniency for a captive, who makes herself repulsive, does not extend to a married woman. 11-14: some of that family remained in Sura and the Sages kept apart, holding not like Shmuel but like Abaye and Rava. 14-17: betrothal with a myrtle branch in the market; Rav Acha bar Huna asks Rav Yosef: flog like Rav, require a divorce like Shmuel. 17-23: list of those Rav flogs. 23-25: objection from Rav Sheshet's son-in-law case, answered by suspicion. 26-28: Nehardea: only intercourse without prior arrangement; some say even with. 28-33: mat of myrtle, people object it is not worth a peruta, he says the four zuz in it; she took it and was silent; Rava: silence after the money is given is nothing. 33-37: Rava's proof from the baraita of the sela deposit. 37-39: the Gemara asks what wanted and did not want mean; proposal yes/no, inference about the first clause cut off. 40: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states: from another man, so that this husband is forbidden to you.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "מאיש אחר ובעל זה אסור לך"
+   },
+   "problem": "These words are Rashi's explanation; the Gemara says only that her father accepted betrothal for her.",
+   "fix": "Rashi explains: from another man, so that this husband is forbidden to you."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "If they were stringent about a captive woman",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "אם הקילו בשבויה"
+   },
+   "problem": "The Hebrew says they were lenient about a captive woman. 'Stringent' reverses the premise and destroys the argument; it also contradicts the topic's other fields.",
+   "fix": "If they were lenient about a captive woman"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rav Yosef gives three separate answers about one act",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "נגדיה כרב ואצטריך גיטא כשמואל"
+   },
+   "problem": "Rav Yosef's reply has two parts, flogging like Rav and a bill of divorce like Shmuel, as the same sentence goes on to list.",
+   "fix": "Rav Yosef gives two separate answers about one act"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "between the three versions about a prior arrangement",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "דמקדש בביאה בלא שידוכי ואיכא דאמרי ואפילו בשידוכי נמי"
+   },
+   "problem": "There are two versions: only without a prior arrangement, or even with one. No third version is on the page.",
+   "fix": "between the two versions about a prior arrangement"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52
+    ],
+    "quote": "ולאו כלום היא דהאי דשתקה משום דלא איכפת לה"
+   },
+   "problem": "Neither the Gemara nor Rashi says this. The passage says the silence is nothing, which is not a rule about treating doubts stringently.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "וכל שתיקותא דלאחר מתן מעות לאו כלום היא"
+   },
+   "problem": "The page gives Rava's statement but never says that the halacha follows it, and the topic's resolution says his proof is unfinished on this amud, so the field must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[8].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita, cited by Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "אילימא רצתה דאמרה אין"
+   },
+   "problem": "'If we say that she wanted means she said yes' is the Gemara's analysis of the baraita's terms, not the baraita's own words. The baraita ended on line 37.",
+   "fix": "Gemara, on Rava's proof"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong speaker label, contradicts the same screen",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "אמרו ליה והא לית בה"
+   },
+   "problem": "The objection is spoken to the man by unnamed people in the story (they said to him), as display.whats says, not raised by the Gemara. The step text does say 'They said to him', which softens the error.",
+   "fix": "People, to the man",
+   "doubt": true
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "witnesses in Idit, we are not lenient about her.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "קבל ביך אבוך קידושי"
+   },
+   "problem": "This is the English of Rashi line 23, not of this line.",
+   "fix": "are sisters. \"Your father accepted betrothal for you\" - from another man, and this husband is forbidden to you."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "are sisters. \"Your father accepted betrothal for you\" - from another man, and this husband is forbidden to you.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "סהדי באידית לא מקילינן בה"
+   },
+   "problem": "This is the English of Rashi line 3, not of this line.",
+   "fix": "witnesses in Idit, we are not lenient about her."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "he forbidden them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "וכן אידך והתירם"
+   },
+   "problem": "והתירם means he permitted them. The English says the opposite, and lines 9 to 14 make sense only if he permitted them.",
+   "fix": "and he permitted them"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "a son-in-law who lives in his father-in-law's house\" - perhaps he will stumble",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "שנשאת לאחר וילדה לו"
+   },
+   "problem": "This is the English of Rashi line 39, not of this line.",
+   "fix": "family\" - for she had married another man and borne him [children]."
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "family\" - for she had married another man and borne him [children].",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39
+    ],
+    "quote": "חתנא דדייר בבית חמוה"
+   },
+   "problem": "This is the English of Rashi line 19, not of this line.",
+   "fix": "a son-in-law who lives in his father-in-law's house\" - perhaps he will stumble"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 469,
+  "rashiLinesChecked": 57,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "Rashi's citations (Yevamot 65b, Ketubot, Pesachim 113a, Sotah 27a) against the cited pages, which are not in the packet"
+ ]
+}

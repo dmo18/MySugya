@@ -1,0 +1,257 @@
+{
+ "reviewId": "mc1-17b-c4",
+ "daf": "17b",
+ "pageReading": "L1 the Gemara: one master excludes money, the other mules. L2-9 baraita on 'asher berakhekha': first view gives the gift in any case, in accordance with the blessing; R. Elazar ben Azarya only if the house was blessed (torah spoke as people speak). L10-15 baraita on who serves son and daughter, Gemara asks the source for the Hebrew slave. L16-25 baraita: serve you, not an heir; six years he shall serve includes the son; son preferred over brother, yibum answered. L25-29 Gemara: two against one; the field also rests on that refutation. L29-36 R. Padda for the maidservant; Gemara objects the verse is needed for a baraita. L36-39 baraita: severance, not piercing; L39-40 two lessons. L40-43 pierced slave and sold slave (Chizkiyah). L43-52 Rava on inheritance of non-Jew and convert, mishnah on idols, decree, baraita on partners, neither law for inheriting a convert. L52-54 mishnah on repaying a convert's sons vs baraita, first half of answer. L55 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[9].text",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[1].question",
+    "sugyot[1].quizSeeds[1].answer",
+    "sugyot[1].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "here there are three, and here there is one",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "דהכא תרתי והכא חדא"
+   },
+   "problem": "The Hebrew says two here (designation and the ancestral field) against one, not three. The topic repeats 'three supports' and also speaks of 'three verses' although the baraita weighs only two verses.",
+   "fix": "here there are two, and here there is one (and 'two supports', 'two verses' in the other fields)"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "I include the brother, because he stands in the place of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "כתיב יעבדך: שכן קם תחת אביו"
+   },
+   "problem": "The line says 'written yaavdekha (he shall serve you): for he stands in his father's place'. The English speaks of including the brother, which is not on the line and reverses who stands in the father's place.",
+   "fix": "written \"he shall serve you\". \"For he stands in his father's place"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "written \"he shall serve you\". \"For he stands in his father's place",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "מרבה אני את האח שכן קם תחת"
+   },
+   "problem": "The line says 'I include the brother, for he stands in the place of'; the English gives another line's content and names the father instead of the brother.",
+   "fix": "I include the brother, because he stands in the place of"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "non-Jew died, he [the convert] acquired half, and now he is",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "ואם לא פדאה ומכרה גזבר לאחר"
+   },
+   "problem": "The line is about the consecrated field not redeemed and sold by the treasurer to another; the English is about a non-Jew dying and a convert.",
+   "fix": "and if he did not redeem it and the [Temple] treasurer sold it to another,"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "and if he did not redeem it and the [Temple] treasurer sold it to another,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60
+    ],
+    "quote": "עובד כוכבים זכה בחצאין והשתא קא"
+   },
+   "problem": "The line says the non-Jew('s death) gave him half and now he is (exchanging); the English is about the Temple treasurer and a field.",
+   "fix": "non-Jew died, he [the convert] acquired half, and now he is"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling (P7)",
+   "quote": "it is permitted",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "אסור. להחליפם"
+   },
+   "problem": "The Hebrew says forbidden to exchange them; the English says permitted.",
+   "fix": "it is forbidden"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "the exchange would be permitted even before the idols came into his possession",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "כי לא באו לרשותו נמי כי שקיל חילופי עבודת כוכבים"
+   },
+   "problem": "The Gemara argues that if he inherited by Torah law the exchange would be forbidden even before the items came into his possession, not permitted.",
+   "fix": "the exchange would be forbidden even before the idols came into his possession"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Padda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "להכי הוא דאתא הא מיבעי ליה"
+   },
+   "problem": "The objection 'does this verse come for that? it is needed for the baraita' is the anonymous Gemara's challenge to Rabbi Padda, not Rabbi Padda speaking.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "Why does the Mishnah say",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "לכדתניא ואף לאמתך תעשה"
+   },
+   "problem": "The teaching that the verse is not about piercing is a baraita (ketanya), not a Mishnah.",
+   "fix": "Why does the baraita say"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later ruling)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "ולא אמה העבריה הרי רציעה אמור"
+   },
+   "problem": "Nothing on the page or in Rashi mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "ר' אלעזר בן עזריה אומר דברים ככתבן"
+   },
+   "problem": "The page leaves the first tanna and Rabbi Elazar ben Azarya in dispute and states no halakhic ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "הכל לפי ברכה תן לו"
+   },
+   "problem": "Neither the page nor Rashi says anything about a rule for doubts; the claim is invented.",
+   "fix": "Delete the sentence."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 664,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Other editions and printed page images; only the packet was used."
+ ]
+}

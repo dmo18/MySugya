@@ -1,0 +1,261 @@
+{
+ "reviewId": "mc1-13a-c2",
+ "daf": "13a",
+ "pageReading": "Lines 1-4: end of the proof (begun on 12b) that 'she did not want' means silence, so silence after the money is given is nothing. 5-10: in Pum Nahara, in Rav Huna b. Rav Yehoshua's name, a deposit differs from betrothal money, which she should throw away. 10-12: Rav Achai: not all women know the law. 12-15: Rav Acha bar Rav asks Ravina; those who heard Rav Huna's statement should be concerned. 15-20: the snatched belt; Rav Nachman: she took her own. 20-22: Rava objects from a snatched sela; there he had arranged the match. 23-33: baraita on a sela owed; 'did not want' is silence, not betrothed. 34-37: so one case is arranged, the other not. 37-41: after Rav Asi's death R. Yaakov reports Rav Asi in R. Mani's name on land and a peruta; the baraita objection is answered as exchange. 41-48: Shmuel on those not versed in gittin and kiddushin; R. Asi in R. Yochanan's name: harder than the flood; Hosea verses; swearing alone; last question open. 49: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later authority added)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "אתון דשמיע לכו חושו לה"
+   },
+   "problem": "Nothing on the page mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].argumentFlow[1].label"
+   ],
+   "severity": "S2",
+   "rule": "S1 wrong number",
+   "quote": "three different cases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     8
+    ],
+    "quote": "מי דמי התם בתורת"
+   },
+   "problem": "There are two cases ('there', the deposit, and 'here', the betrothal), and the step explains two phrases, 'she wanted' and 'she did not want' (the label says 'three phrases').",
+   "fix": "\"two different cases\"; label \"What the two phrases mean\".",
+   "doubt": true
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].argumentFlow[0].label",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].visualizableElements[0].item",
+    "sugyot[2].quizSeeds[1].question",
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8 names",
+   "quote": "Rabbi Mani",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "כי נח נפשיה דרב אסי"
+   },
+   "problem": "Rabbi Asi and Rabbi Mani are exchanged: it is Rabbi Asi who died, and Rabbi Yaakov reports that Rabbi Asi said in the name of Rabbi Mani.",
+   "fix": "Rabbi Asi died; the statement is Rabbi Mani's, reported by Rabbi Asi (speaker: \"Rabbi Mani, reported by Rabbi Asi and cited by Rabbi Yaakov\")."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[10].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S1 wrong speaker / P5 words put in a named speaker's mouth",
+   "quote": "Rav Nachman",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "טעמא יכולה למימר אין שקלי"
+   },
+   "problem": "The question 'What is the reason?' and its answer about the baraita are the Gemara's analysis, like the steps around it; they borrow Rav Nachman's wording but he is not named here.",
+   "fix": "Gemara",
+   "doubt": true
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "and accepts this from the verse",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48
+    ],
+    "quote": "לא סלקא דעתך דכתיב"
+   },
+   "problem": "The Gemara rejects the suggestion that all the sins are needed; the text says it accepts it.",
+   "fix": "and rejects this from the verse \"because of swearing the land mourns\""
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states: judges who give rulings",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "דיינים המורים הוראה בעריות"
+   },
+   "problem": "That judges who are not expert are meant is Rashi's explanation; the Gemara does not say it (the same topic's learningBlocker credits Rashi).",
+   "fix": "Rashi explains: judges who give rulings on forbidden relations and are not expert."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "לא יהא לו עסק עמהן"
+   },
+   "problem": "The page states no ruling about what the halacha follows; this is added.",
+   "fix": "Remove the opening words; give only Shmuel's statement, named as his."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en",
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English of two lines exchanged)",
+   "quote": "they gathered in the study hall and said: whoever heard",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "התקדשי לי בו סברה"
+   },
+   "problem": "The English of Rashi lines 5 and 35 is exchanged.",
+   "fix": "Line 5: \"be betrothed to me with it\", she thought: if I throw it, and so on. Line 35: they gathered in the study hall and said: whoever heard"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en",
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English of two lines exchanged)",
+   "quote": "he then said \"let her be betrothed with the zuz that are in it\", if",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "משום דלא איכפת לה"
+   },
+   "problem": "The English of Rashi lines 7 and 10 is exchanged.",
+   "fix": "Line 7: is because she does not care. But in the case of the mat. Line 10: he then said \"let her be betrothed with the zuz that are in it\", if"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "rulings on permitted relations",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "הוראה בעריות ואינם בקיאין"
+   },
+   "problem": "עריות are forbidden relations, not permitted ones.",
+   "fix": "rulings on forbidden relations and are not expert, more"
+  },
+  {
+   "id": "F11",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-013a-l28].en"
+   ],
+   "severity": "S3",
+   "rule": "speaker the Hebrew does not name",
+   "quote": "Rav Naḥman clarifies",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-013a-l28",
+    "quote": "מַאי ״רָצְתָה״ וּמַאי"
+   },
+   "problem": "The Hebrew names no speaker here; it is the Gemara's analysis of the baraita.",
+   "fix": "The Gemara clarifies",
+   "doubt": true
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-013a-l48].en"
+   ],
+   "severity": "S3",
+   "rule": "added gloss that fits the Hebrew loosely",
+   "quote": "this great tragedy will result only if one performs all of them",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-013a-l48",
+    "quote": "אָלָה לְחוּד, וְהָנָךְ לְחוּדֵיהוֹן"
+   },
+   "problem": "If swearing is distinct, the gloss should say that the need for all of them applies only to the other sins; as worded it seems to cover swearing too.",
+   "fix": "swearing alone suffices, while the other sins bring this only when all are done",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 674,
+  "rashiLinesChecked": 54,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Printed Vilna page scan and line breaks against the print (not in the packet).",
+  "Verse texts and references were checked from memory, not against a source."
+ ]
+}

@@ -1,0 +1,319 @@
+{
+ "reviewId": "mc1-46b-d2",
+ "daf": "46b",
+ "pageReading": "L1: close of the previous discussion (Rava from 46a): money in general is returned. L1-9: one who betroths his sister, Rav: money returned (deposit), Shmuel: gift; each asked why he did not say so. L10-25: Ravina objects from 'separating challah as flour is not challah and is theft in the priest's hand'; first answer: ruin, the priest may mix it with his own and eat tevel; he knows the rule not the reason; let it be terumah as in perforated to unperforated; two vessels vs one. L25-34: alternative, the priest listens but the householder thinks his dough is fixed; same know/not know with the priest having accepted the trouble; let him separate again as unperforated for perforated; same two/one vessels answer. L34-42: bitter cucumber and spoiled melon Mishnah; there it is Torah-level terumah, from Rabbi Ilai's derivation from 'you shall bear no sin'. L42-43: Rava said, catchword 'not'.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer: Rashi's words credited to the Gemara",
+   "quote": "The Gemara states: in any betrothal that is not a betrothal",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "כל קידושין שאינן קידושין"
+   },
+   "problem": "The generalization about any betrothal that is not a betrothal (gift versus deposit) is Rashi's explanation; the Gemara says only that money in general is returned.",
+   "fix": "Rashi explains: in any betrothal that is not a betrothal"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (obligated / exempt)",
+   "quote": "obligated for what is liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53
+    ],
+    "quote": "מן החיוב על הפטור"
+   },
+   "problem": "Rashi says this separates from what is obligated for what is exempt, not for what is liable.",
+   "fix": "separating from what is obligated for what is exempt"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "with three vessels he listens",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "בתרי מאני צאית"
+   },
+   "problem": "The Gemara says two vessels, not three.",
+   "fix": "with two vessels he listens"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "בעל הבית נתקנה"
+   },
+   "problem": "Nothing on the page states or derives a general rule about treating doubts stringently.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line the page does not state",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "ואיבעית אימא לעולם"
+   },
+   "problem": "This is only an alternative answer (if you wish, say); no ruling is stated in the topic's lines.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].argumentFlow[3].speaker",
+    "sugyot[3].argumentFlow[4].speaker",
+    "sugyot[3].quizSeeds[1].question",
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged)",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "אלעאי מנין לתורם"
+   },
+   "problem": "The question and the derivation from the verse are Rabbi Ilai's, not Rava's.",
+   "fix": "Rabbi Ilai"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].text",
+    "sugyot[3].argumentFlow[2].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "From Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "מדרבי אלעאי"
+   },
+   "problem": "The Gemara supports its answer from the statement of Rabbi Ilai, not of Rava.",
+   "fix": "This is from the statement of Rabbi Ilai."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[5].speaker",
+    "sugyot[3].argumentFlow[5].label",
+    "sugyot[3].argumentFlow[5].text",
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Ilai",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42
+    ],
+    "quote": "אמר רבא"
+   },
+   "problem": "The statement that begins at the end of the amud is Rava's, not Rabbi Ilai's.",
+   "fix": "The amud ends with the words \"Rava said\"."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Ilai",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "שאני התם דמדאורייתא"
+   },
+   "problem": "The answer that there it is proper terumah by Torah law is the Gemara's own; Rabbi Ilai is cited only afterwards as its source.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate its line",
+   "quote": "a chaver [one known to be careful with these laws]",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "בעלמא מתנה ואי לא גמיר"
+   },
+   "problem": "The English belongs to a different Rashi line; this one says that money in general is a gift and if the betrothal is not completed.",
+   "fix": "in general is a gift, and that if the betrothal is not completed"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[64].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate its line",
+   "quote": "in general is a gift, and that if the betrothal is not completed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     64
+    ],
+    "quote": "ולמה הצריכוהו להחזירה"
+   },
+   "problem": "The English belongs to a different Rashi line; this one says chaver, and why they required him to return it, because of the householder.",
+   "fix": "a chaver. And why did they require him to return it? Because of the householder, for if the priest keeps it,"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate its line",
+   "quote": "of Tzippori, for those of Tzippori are larger than",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "מלגאו נתנו שש"
+   },
+   "problem": "The English belongs to line 38; this line says 'from the inside; put the first six into five'.",
+   "fix": "from the inside [a fifth of the old measure]. Put the first six [lugin] into five;"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate its line",
+   "quote": "from the inside [a fifth of the old measure]. Put the first six [lugin] into five;",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "שהציפוריים עודפות על"
+   },
+   "problem": "The English belongs to line 28; this line says Tzippori ones, for those of Tzippori exceed.",
+   "fix": "of Tzippori, for those of Tzippori are larger than"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning (obligated / exempt)",
+   "quote": "for the priest is not exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54
+    ],
+    "quote": "שאין הכהן חייב"
+   },
+   "problem": "The Hebrew says the priest is not obligated (to return it); 'not exempt' says the opposite.",
+   "fix": "\"It is terumah\" - for the priest is not obligated"
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].text"
+   ],
+   "severity": "S3",
+   "rule": "Wording: can be read with the reason reversed",
+   "quote": "there we do not tell the priest to return it for fear that the householder will say his produce is in order",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     67,
+     68
+    ],
+    "quote": "ולא אמרי' נהדריה כהן"
+   },
+   "problem": "The sentence can be read as saying that fear of the householder's error is why the priest is not told to return it; Rashi means we do not require a return on account of that fear.",
+   "fix": "there we do not say that the priest must return it lest the householder think his produce is in order",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 170,
+  "rashiLinesChecked": 71,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Mishnah tractate and chapter numbers and terumah law outside the page were not verified against outside sources",
+  "Vilna layout against a scan"
+ ]
+}

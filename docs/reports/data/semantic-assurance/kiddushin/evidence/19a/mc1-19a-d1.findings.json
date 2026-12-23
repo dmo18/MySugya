@@ -1,0 +1,272 @@
+{
+ "reviewId": "mc1-19a-d1",
+ "daf": "19a",
+ "pageReading": "Lines 1-6: \"Is it different?\" closes the challenge from 18b (Rashi: marriage is by Torah law, so she has left his authority). Then: how does Rav Nachman bar Yitzchak, for whom the original money was for betrothal even according to Rabbi Yosei son of Rabbi Yehuda, establish the source? By Rabbi Eliezer: no sale into slavery after slavery, but a sale into slavery after marriage is possible.\nLines 6-18: Reish Lakish asks about designating for a minor son. Rabbi Zeira brings the exclusion of a minor's wife from the adultery verse; the Gemara turns it around (why exclude what cannot exist?); Rav Ashi: the verse is about a yavam aged nine years and a day.\nLines 18-29: What came of it? Rabbi Aivu in the name of Rabbi Yannai: designation only by an adult, only with da'at; either a rule and its reason, or her knowledge, as Abaye son of Rabbi Abbahu taught, who placed it by Rabbi Yosei son of Rabbi Yehuda; Rav Nachman bar Yitzchak: it fits the other view too, from \"ye'adah\".\nLines 29-35: baraita, time in the day for redemption; Rabbi Yosei son of Rabbi Yehuda: a peruta's worth of work, betrothed, otherwise not. Inference: the original money was not for betrothal; Rav Nachman bar Yitzchak: even if it was, the verse says \"vehefdah\".\nLines 35-41: Rava in the name of Rav Nachman, two rulings from Rabbi Yosei son of Rabbi Yehuda: a father tells his minor daughter to accept her betrothal; betrothal with a loan that has collateral. The second explanation is cut off at the foot; line 41 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (added later practice)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "אבל לשפחות אחר אישות מצי מזבין לה"
+   },
+   "problem": "Nothing on the page speaks of later practice. The page only quotes Rabbi Eliezer's view, and the topic's own resolution says these lines do not say the law follows him.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "Rabbi Eliezer permits the first and allows the second.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "לשפחות אחר שפחות הוא דלא מצי מזבין לה"
+   },
+   "problem": "The first case is slavery after slavery, which Rabbi Eliezer says the father cannot do. The text says he permits it.",
+   "fix": "Rabbi Eliezer bars the first and allows the second."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Rav Ashi answers that the Mishnah deals with a yavam",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "הכא ביבם בן תשע שנים ויום אחד"
+   },
+   "problem": "Rav Ashi explains the verse about adultery (\"why does the verse exclude it\"), not a Mishnah. No Mishnah is under discussion here, and the topic elsewhere says \"the verse\".",
+   "fix": "Rav Ashi answers that the verse deals with a yavam"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yehuda son of Rabbi Yosei",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "א\"ר יוסי ברבי יהודה אם יש שהות ביום"
+   },
+   "problem": "The names of father and son are exchanged through the whole topic. The Hebrew names Rabbi Yosei son of Rabbi Yehuda, as do the summary, the other topics and the shown English.",
+   "fix": "Rabbi Yosei son of Rabbi Yehuda, in every listed field."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "צריך שיהא שהות ביום כדי פדייה"
+   },
+   "problem": "The lines give a baraita's derivation and never say that the halacha follows it. The topic is an analysis whose resolution leaves the two explanations undecided, so the bottom line must be empty.",
+   "fix": "Empty string."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rava reports three rulings in the name of Rav Nachman",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38
+    ],
+    "quote": "ואמר רבא א\"ר נחמן המקדש במלוה"
+   },
+   "problem": "Rava reports two rulings here (lines 35 and 38). The same sentence goes on with \"both\", and the title and summary say two.",
+   "fix": "Rava reports two rulings in the name of Rav Nachman"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "only one of these three rulings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "אמר רבא אמר רב נחמן אומר אדם לבתו קטנה"
+   },
+   "problem": "There are two rulings, not three (lines 35 and 38); the correction beside it says \"Both rulings\".",
+   "fix": "only one of these two rulings"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong speaker; same screen contradicts itself",
+   "quote": "Rav Nachman, cited by Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": 38,
+    "quote": "הכא נמי ל\"ש"
+   },
+   "problem": "The step is the Gemara's elaboration of how the ruling follows from Rabbi Yosei son of Rabbi Yehuda. The topic itself says \"Here too, the Gemara says, it is no different\", the shown English says \"The Gemara elaborates\", and the exactly parallel step 4 is labelled Gemara.",
+   "fix": "Gemara",
+   "doubt": true
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "therefore the father's consent is not in it from the start,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "הוא תני לה והוא אמר לה"
+   },
+   "problem": "This is the translation of Rashi line 23, not of line 17, which quotes the Gemara's words and begins to explain them.",
+   "fix": "\"He taught it and he said it\" - he taught"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "\"He taught it and he said it\" - he taught",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "לפיכך אין דעת האב בהן מתחילה"
+   },
+   "problem": "This is the translation of Rashi line 17. Line 23 says that therefore the father's consent is not in the money from the start.",
+   "fix": "therefore the father's consent is not in it from the start,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed, P7",
+   "quote": "so that she rejects it upon herself",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "ואם אינו מודיעה שתקבל עליה אין"
+   },
+   "problem": "שתקבל means that she accept, not reject. The English reverses the point: without informing her so that she accepts, there is no betrothal.",
+   "fix": "and if he does not inform her so that she accepts it upon herself, there is no"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "he said within the six [years] \"let her be designated to me\", it would be",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "מינה דהוה ליה מכר את בתו לאישות"
+   },
+   "problem": "This is the translation of Rashi line 38. Line 26 says the practical difference is that he is as one who sold his daughter for marriage.",
+   "fix": "difference is that it is as if he sold his daughter for marriage,"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "difference is that it is as if he sold his daughter for marriage,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "דאמר בתוך שש תתייעד לי הוה"
+   },
+   "problem": "This is the translation of Rashi line 26. Line 38 says that since he said within the six years \"let her be designated to me\", it would be a designation.",
+   "fix": "he said within the six [years] \"let her be designated to me\", it would be"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 563,
+  "rashiLinesChecked": 40,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page: no scan in the packet.",
+  "How the second ruling of the last topic is completed: it stands on 19b, outside the lines shown."
+ ]
+}

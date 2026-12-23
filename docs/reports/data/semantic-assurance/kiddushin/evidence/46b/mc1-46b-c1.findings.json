@@ -1,0 +1,339 @@
+{
+ "reviewId": "mc1-46b-c1",
+ "daf": "46b",
+ "pageReading": "Lines 1: end of Rava's third inference from 46a: money in general is returned (Rashi: failed betrothal money is a deposit). Lines 1-9: one who betroths his sister: Rav, money returned (deposit; he thought she would not accept it openly); Shmuel, gift (he thought it would embarrass her). Lines 10-13: Ravina objects from the Mishnah that flour separated as challah is not challah and is stolen property in the priest's hand; let it be a gift. Lines 13-17: a ruin may result, the priest may knead it with his own less than five fourths and eat tevel. Lines 17-20: he knows the rule but not the reason, thinks it is the priest's trouble, which he waived. Lines 20-24: let it be terumah not eaten until challah is separated, as in the Mishnah of perforated for unperforated (obligated for exempt). Lines 24-25: in two vessels he listens, in one he does not. Lines 25-31: alternatively the priest listens and the householder errs, thinking the priest accepted the trouble. Lines 31-34: let him separate again, as in the Mishnah of unperforated for perforated; same answer. Lines 34-37: objection from the Mishnah of bitter cucumber and spoiled melon; there it is proper terumah by Torah law. Lines 37-42: from Rabbi Ilai, who derives from Numbers 18:32 that bad for good is terumah. Lines 42-43: Rava begins a statement, cut off after the catchword 'not'.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava (continued from 46a)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "ונימא לה לשום מתנה סבר כסיפא לה מילתא"
+   },
+   "problem": "This is the Gemara's answer within its explanation of Shmuel. Rava's statement from 46a ended on line 1, before 'It was stated'; he does not speak here.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "with three vessels he listens",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "בתרי מני צאית"
+   },
+   "problem": "The Hebrew says two vessels, not three.",
+   "fix": "with two vessels he listens"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "With three vessels he listens",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "בתרי מני צאית"
+   },
+   "problem": "The Hebrew says two vessels, not three.",
+   "fix": "With two vessels he listens"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the perforated and the unperforated are three vessels",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58,
+     59
+    ],
+    "quote": "נקוב ושאינו נקוב שני כלים הם"
+   },
+   "problem": "Rashi says the perforated and unperforated are two vessels.",
+   "fix": "the perforated and the unperforated are two vessels"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The first is a case of three vessels",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "בתרי מני צאית"
+   },
+   "problem": "The Hebrew says two vessels, not three.",
+   "fix": "The first is a case of two vessels"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: a single case turned into a general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "יודע ואינו יודע"
+   },
+   "problem": "The page speaks only of someone who knows a rule but not its reason. It states no general rule about doubts and is not presented as a source for one.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "separating from what is obligated for what is liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53
+    ],
+    "quote": "מן החיוב על הפטור"
+   },
+   "problem": "Rashi says from the obligated for the exempt. 'Liable' is the opposite of patur and removes the point of the case.",
+   "fix": "separating from what is obligated for what is exempt"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 opposite meaning",
+   "quote": "for what is liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53
+    ],
+    "quote": "מן החיוב על הפטור"
+   },
+   "problem": "Patur means exempt; the English says the opposite.",
+   "fix": "which is from what is obligated for what is exempt."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 opposite meaning",
+   "quote": "for the sake of something liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56
+    ],
+    "quote": "בשביל דבר פטור הפרישה"
+   },
+   "problem": "Patur means exempt; the English says the opposite.",
+   "fix": "for he separated it for the sake of something exempt"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of a different line",
+   "quote": "to return it because of this fear? Let them say: \"One who separates his challah as flour, it is terumah\", and he decided",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "חלה עליו ואינו חייב בחלה להצטרף"
+   },
+   "problem": "This English belongs to Rashi 66. Line 42 says the priest thinks the name of challah is on the flour and it is not obligated in challah, to join.",
+   "fix": "of challah is on it and it is not obligated in challah, to join"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[66].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of a different line",
+   "quote": "of challah is on it and it is not obligated in challah, to join",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     66
+    ],
+    "quote": "להחזיר מיראה זו יאמרו המפריש חלתו קמח הרי זו תרומה וגמר"
+   },
+   "problem": "This English belongs to Rashi 42. Line 66 asks why he must return it because of this fear, and suggests saying it is terumah.",
+   "fix": "to return it because of this fear? Let them say: \"One who separates his challah as flour, it is terumah\", and he decided"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "as in a baraita about one who separates",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "מי לא תנן משאינו נקוב על הנקוב תרומה"
+   },
+   "problem": "The formula 'did we not learn' (tenan) cites a Mishnah, not a baraita. The topic's own step 4 says Mishnah, so the screen contradicts itself.",
+   "fix": "as in a Mishnah about one who separates"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "ואיבעית אימא לעולם כהן מיצת ציית"
+   },
+   "problem": "The page gives this only as an alternative answer ('if you wish, say'). It states no halachic ruling, and none in favour of this answer.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].argumentFlow[2].label",
+    "sugyot[3].argumentFlow[2].text",
+    "sugyot[3].argumentFlow[3].speaker",
+    "sugyot[3].argumentFlow[4].speaker",
+    "sugyot[3].quizSeeds[1].question",
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "מדרבי אלעאי דא\"ר אלעאי מנין לתורם מן הרעה על היפה"
+   },
+   "problem": "The derivation from the verse is Rabbi Ilai's, not Rava's. Rava only begins to speak on line 42, after it. The summary and source notes correctly say Rabbi Ilai.",
+   "fix": "Rabbi Ilai, in every listed field"
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "The amud ends as a statement of Rabbi Ilai begins.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42
+    ],
+    "quote": "תרומה אמר רבא"
+   },
+   "problem": "The statement that begins at the end of the amud is Rava's.",
+   "fix": "The amud ends as a statement of Rava begins."
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[5].label",
+    "sugyot[3].argumentFlow[5].speaker",
+    "sugyot[3].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Ilai",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42
+    ],
+    "quote": "תרומה אמר רבא"
+   },
+   "problem": "The closing words of the amud are 'Rava said', not 'Rabbi Ilai said'.",
+   "fix": "Label 'Rava begins'; speaker 'Rava'; text 'The amud ends with the words \"Rava said\", and his statement continues on the next amud.'"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 468,
+  "rashiLinesChecked": 71,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "Rashi's Old French word for melon (line 68) beyond its transliteration",
+  "Citations of Mishnah tractates and verses were checked from memory only, as outside sources are not allowed"
+ ]
+}

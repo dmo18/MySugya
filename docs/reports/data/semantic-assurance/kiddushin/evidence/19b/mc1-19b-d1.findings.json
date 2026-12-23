@@ -1,0 +1,326 @@
+{
+ "reviewId": "mc1-19b-d1",
+ "daf": "19b",
+ "pageReading": "Lines 1-2: end of Rava's statement in Rav Nachman's name from 19a: when a peruta's worth is left and he designates, it is betrothal; here too. Lines 2-9: baraita on how designation is done: before two, with either of two formulas, even at the end of six and near sunset; he treats her as a wife, not a maidservant. Rabbi Yosei son of Rabbi Yehuda requires time for a peruta's worth of work. Lines 9-16: comparison to 'from now, after thirty days', betrothed to the first; not like Rabbi Yosei son of Rabbi Yehuda; Rav Acha son of Rava: like the Rabbis; obvious? one might have said that he did not say 'from now'. Lines 16-26: second baraita: father sells and then betroths her to another; Rabbi Yosei son of Rabbi Yehuda: he mocked the master and she is betrothed to the second; Sages: the master may designate. Comparison to 'after thirty days', betrothed to the second; Rav Acha: like Rabbi Yosei son of Rabbi Yehuda; obvious? he did not say 'after thirty days'. Lines 26-31: third baraita: sale on condition not to designate: Rabbi Meir, the condition stands; Sages, void as against the Torah. Lines 31-35: contradiction from Rabbi Meir on food, clothing and conjugal rights; Rabbi Yehuda: in money matters the condition stands. Lines 35-37: Chizkiyah: 'le'amah', sometimes only as a maidservant. Lines 37-44: the Rabbis use the word for sale to disqualified men; logic from betrothal refuted, since he can betroth but not sell a na'arah. Lines 44-48: Rabbi Eliezer: that is known from 'ra'ah'; 'le'amah' teaches that he may sell her ... cut off at the catchword 'to relatives'. No dispute is decided.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[2].label",
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "before three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "אומר לה בפני שנים"
+   },
+   "problem": "The baraita says the master speaks before two, not three. The summary and the source link note on the same screen say two.",
+   "fix": "before two people (visual: before two men)"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "using either of three words for betrothal",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "הרי את מקודשת לי הרי את מאורסת לי"
+   },
+   "problem": "The baraita gives two formulas, mekudeshet and me'oreset, not three.",
+   "fix": "using either of two words for betrothal"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "which of the three views",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     15
+    ],
+    "quote": "אילימא משל לרבי יוסי ברבי יהודה"
+   },
+   "problem": "The baraita has two views, the first opinion (the Rabbis) and Rabbi Yosei son of Rabbi Yehuda; the Gemara tests only these two.",
+   "fix": "which of the two views"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "אמר רב אחא בריה דרבא משל לרבנן"
+   },
+   "problem": "Rav Acha only identifies whose view the comparison follows. The page gives no halachic ruling, and the topic's own resolution says the dispute is not decided.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "משל לר' יוסי בר' יהודה"
+   },
+   "problem": "Nothing in the Gemara or Rashi here mentions the Rambam or a ruling; the topic's resolution says the dispute is not decided.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states why the two cases are alike",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "דדמו אהדדי דכיון דתלה הכתוב יעוד במעות הללו"
+   },
+   "problem": "The explanation is Rashi's. The Gemara says only 'it teaches us'.",
+   "fix": "Rashi explains why the two cases are alike"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed action",
+   "quote": "rejects her betrothal from another man",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "המוכר את בתו והלך וקידשה לאחר"
+   },
+   "problem": "The father himself betroths her to the other man; he does not reject that betrothal.",
+   "fix": "A father who has sold his daughter to a master accepts her betrothal from another man"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Eliezer",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "נתקיים התנאי דברי ר\"מ"
+   },
+   "problem": "The view that the condition stands is Rabbi Meir's. Rabbi Eliezer speaks only from line 44, on another point.",
+   "fix": "Rabbi Meir"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that money can be waived",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "דניתן למחילה הוי תנאי קיים אבל עונה דצערא דגופא הוא"
+   },
+   "problem": "The distinction between money and conjugal rights is Rashi's explanation. The Gemara quotes only 'in a matter of money, his condition stands'.",
+   "fix": "Rashi explains that money can be waived"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "from whose words do we learn it? \"According to Rabbi Yosei",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "לו עליה דהוה מלוה שהרי היא חייבת לו"
+   },
+   "problem": "This is the translation of Rashi line 28. Line 4 speaks of the loan she owes and of her being the collateral.",
+   "fix": "on her, which is a loan, for she owes him either that [money] or its worth, and she herself is"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "on her, which is a loan, for she owes him either that [money] or its worth, and she herself is",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "מדברי מי אנו למידים לרבי יוסי"
+   },
+   "problem": "This is the translation of Rashi line 4. Line 28 asks whose words the comparison is learned from and opens the comment on Rabbi Yosei.",
+   "fix": "from whose words do we learn it? \"According to Rabbi Yosei"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line; first / second reversed",
+   "quote": "she is betrothed to the second. \"And according to Rabbi Meir",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "לראשון אם ירצה בסוף שלשים"
+   },
+   "problem": "The line says 'to the first, if he wants at the end of thirty'. The English belongs to line 43 and reverses the outcome.",
+   "fix": "to the first if he wants at the end of thirty."
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line; first / second reversed",
+   "quote": "to the first if he wants at the end of thirty",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43
+    ],
+    "quote": "אמר מעכשיו מקודשת לשני"
+   },
+   "problem": "The line says 'say \"from now\", she is betrothed to the second' and opens the comment on Rabbi Meir. The English belongs to line 38 and reverses the outcome.",
+   "fix": "say \"from now\", she is betrothed to the second. \"And according to Rabbi Meir"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 permitted / forbidden reversed",
+   "quote": "that she is permitted to him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62
+    ],
+    "quote": "שאסורה לו מיהא תפסי ליה בה"
+   },
+   "problem": "Rashi says she is forbidden to him, yet betrothal takes hold.",
+   "fix": "that she is forbidden to him"
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-019b-l15].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 added gloss against Rashi; P10",
+   "quote": "if the master did not state this term when acquiring her as a Hebrew maidservant, then she is not betrothed to him",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-019b-l15",
+    "quote": "הָא לָא אֲמַר לֵיהּ ״מֵעַכְשָׁיו״"
+   },
+   "problem": "The gloss makes 'from now' a term the master must state at the purchase. Rashi 20-25 takes it as given that the master did not say it to the father and may still designate; what is taught is that another man, who says only 'after thirty days', does not have the woman unless he said 'from now'. The write-up (misconception of topic 1) says the opposite of this gloss, correctly.",
+   "fix": "The master did not say 'from now' to the father, so one might have thought that a man who says only 'after thirty days' also has the woman betrothed to him; the baraita teaches that this is so only if he said 'from now'."
+  },
+  {
+   "id": "F16",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-019b-l25].en"
+   ],
+   "severity": "S3",
+   "rule": "S2 or S3, added gloss that differs from Rashi",
+   "quote": "even if the master had said at the time of the acquisition that designation should take effect in thirty days",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-019b-l25",
+    "quote": "לַהּ ״לְאַחַר שְׁלֹשִׁים יוֹם״ קָא מַשְׁמַע לַן"
+   },
+   "problem": "The gloss applies the lesson to a master who states a term at the purchase. Rashi 35-43 applies it to an ordinary man who says 'be betrothed to me after thirty days': she is still betrothed to the second.",
+   "fix": "The baraita teaches that a man who says 'after thirty days' without 'from now' is in the same position: she is betrothed to the second.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 586,
+  "rashiLinesChecked": 64,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Rashi's cross-references to daf 4b and Arakhin 29b were not looked up; only their translation was checked.",
+  "Printed-page images are not in the packet, so the Hebrew letters were not checked against the print."
+ ]
+}

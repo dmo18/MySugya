@@ -1,0 +1,271 @@
+{
+ "reviewId": "mc1-13b-c2",
+ "daf": "13b",
+ "pageReading": "Lines 1: conclusion of the 13a verse point (paratzu, not u-faratzu). Lines 1-5: they sat again; mishnah of the woman who brought her chatat and died, heirs bring her olah; Rav Yehuda in Shmuel's name: only if set aside in her lifetime, so the lien is not Torah law. 6-8: Rav Asi in R. Yochanan's name: even if not set aside, lien is Torah law. 8-18: they already disputed this about an oral loan (Rav and Shmuel vs R. Yochanan and Reish Lakish); both needed. 18-22: Rav Pappa: collected from heirs, not purchasers. 22-47: mishnah: acquires herself by get or husband's death; get has a verse; death: logic, rejected by arayot; yevama inference, rejected; High Priest inference, rejected (positive command, like disqualified consecrated animals); verse of war; Rav Sheisha: the other is the yavam; Rav Ashi: two answers, death juxtaposed to divorce. 47-49: yevama acquired by intercourse, from where: the verse says (cut off; catchword yevama).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[2].speaker",
+    "sugyot[0].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Asi in the name of Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "אמר רב יהודה אמר שמואל"
+   },
+   "problem": "The two transmitters are exchanged: Rav Yehuda reports Shmuel (lines 3-4) and Rabbi Asi reports Rabbi Yochanan (lines 6-7). The whats sentences and both speaker fields have them the other way round.",
+   "fix": "Rav Yehuda in the name of Shmuel; Rabbi Asi in the name of Rabbi Yochanan."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument; Rashi on lines 6-10",
+   "quote": "Rashi explains the view he accepts: that a person's property is like a guarantor for him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "לומר דנכסוהי דאינש ערבין ביה"
+   },
+   "problem": "Rashi gives the guarantor idea as what it would mean for the lien to be Torah law, which this view rejects (then an oral loan and a loan with a document would be equal). The text says Shmuel accepts it.",
+   "fix": "Rashi explains the view he rejects: that by Torah law a person's property is his guarantor; he holds that it is bound only when the borrower bound it in a document."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "in only one of the three cases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     15
+    ],
+    "quote": "דאי איתמר בהא"
+   },
+   "problem": "The Gemara compares only two cases, the burnt offering and the oral loan.",
+   "fix": "in only one of the two cases"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed meaning",
+   "quote": "for the property did not become exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "שלא נתחייבו הנכסים"
+   },
+   "problem": "נתחייבו means became liable, not exempt.",
+   "fix": "to offer it, for the property did not become liable."
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "and karet that were upon her have lapsed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "דיולדת דמצות המלך"
+   },
+   "problem": "Line 25 reads 'of the woman who gave birth, where it is the King's commandment upon her'; the English shown is that of line 43.",
+   "fix": "of the woman who gave birth, where it is the King's commandment upon her,"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "of the woman who gave birth, where it is the King's commandment upon her",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43
+    ],
+    "quote": "וכרת שבה פקעו"
+   },
+   "problem": "Line 43 is about the karet that has lapsed and whether the husband's death has an effect; the English shown is that of line 25.",
+   "fix": "and karet that were upon her have lapsed? \"If the husband's death has an effect"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "they are forbidden for eating to every",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54
+    ],
+    "quote": "ומותרין לאכילה"
+   },
+   "problem": "מותרין means permitted, not forbidden.",
+   "fix": "and they are permitted to be eaten by every"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "אף מיתה שריא וגומרת"
+   },
+   "problem": "Nothing on the page or in Rashi mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The words of the baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "וקונה את עצמה בגט"
+   },
+   "problem": "The quoted words are the Mishnah's, as the same step's speaker says; no baraita is quoted.",
+   "fix": "The words of the Mishnah"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[8].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "האי עשה מאי עבידתיה"
+   },
+   "problem": "This question is the Gemara's own analysis, not a Mishnah.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line on a cut-off discussion",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "אמר קרא"
+   },
+   "problem": "The topic is cut off before the proof and states no ruling in these words; the field also adds that the halacha follows a conclusion that was not reached.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-013b-l01a].en"
+   ],
+   "severity": "S3",
+   "rule": "added gloss against Rashi",
+   "quote": "this punishment is given separately for each one of these sins",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-013b-l01a",
+    "quote": "פָּרָצוּ״ כְּתִיב"
+   },
+   "problem": "Rashi (lines 2-3) says 'therefore the land mourns' is written about the matter of 'they burst out' alone, not about each of the listed sins separately.",
+   "fix": "from which it may be inferred that the punishment is stated about this matter by itself.",
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[60].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 words moved between lines",
+   "quote": "written after it, \"her first husband",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60
+    ],
+    "quote": "לא יוכל"
+   },
+   "problem": "Line 60 ends 'may not' (לא יוכל); 'her first husband' stands on line 61. The two are exchanged across the lines.",
+   "fix": "of the verse that is written after it, \"may not"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 508,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "The mishnah citation Kinnim 2:5 in the shown English (not on the page)"
+ ]
+}

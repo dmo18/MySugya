@@ -1,0 +1,277 @@
+{
+ "reviewId": "mc1-20b-c1",
+ "daf": "20b",
+ "pageReading": "Lines 1-6: end of the statement begun on 20a (sold to idol worship itself); Abaye replies that the verse brought him back, citing the school of Rabbi Yishmael. 6-9: perhaps the verse only prevents assimilation and the redemption itself should be strict. 9-13: Rav Nachman bar Yitzchak: risen value goes by the purchase money, fallen value by his years. 13-16: perhaps the verses only count years left. 16-19: rejected from \"in the years\". 20: Rav Yosef praises it. 20-25: mnemonic; Rav Huna bar Chinana asks Rav Sheshet about redeeming a slave sold to a non-Jew by halves (ancestral field, or only for leniency); Rav Sheshet: all of him and not half. 26-33: Abaye works out a lenient case (100, paid 50, rose to 200: 100 or 150), with the objection and answer of rose, fell, rose, and a strict case (200, paid 100, fell to 100: 50 more, or the deposit covers it). 33-36: Rav Huna asks Rav Sheshet about a walled city house. 36-43: Rav Sheshet answers from Rabbi Shimon: seller of a field strong then weak, consecrator weak then strong, house seller like the consecrator. 44-50: objection from a baraita: kal vachomer, refutation (redeeming at once), and the walled city house as proof, which may not borrow or redeem by halves. 50-51: \"not difficult\", left open; line 51 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "and accepts this because the verses say \"in the years\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "א\"כ נכתוב קרא אם עוד רבות שנים"
+   },
+   "problem": "The Gemara rejects the proposal that the verses only count the years left (\"if so, let the verse write...\"). The field says it accepts it, against the resolution and step 7 of the same topic.",
+   "fix": "and rejects this because the verses say \"in the years\""
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Rashi given as Gemara)",
+   "quote": "The Gemara states: to all Israel, to have mercy on him.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "לכל ישראל לרחם עליו"
+   },
+   "problem": "These words are Rashi's comment on \"the verse brought him back\". The Gemara does not say them.",
+   "fix": "Rashi explains: to all Israel, to have mercy on him."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "מאי בשנים נתרבה כספו בשנים מכסף מקנתו"
+   },
+   "problem": "No line of the topic states a halachic ruling in these words. The field turns a reading of verses, copied from the takeaway, into a declared halacha.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Sheshet asks Rav Huna bar Chinana",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "בעא מיניה רב הונא בר חיננא מרב ששת"
+   },
+   "problem": "Asker and answerer are swapped throughout the topic. Rav Huna bar Chinana asks Rav Sheshet, and Rav Sheshet answers \"all of him and not half\". The page summary has it right.",
+   "fix": "Rav Huna bar Chinana asks Rav Sheshet; speaker of steps 2 to 4 is Rav Huna bar Chinana; speaker of step 5, and the one who answers in coreMove, resolution and the quiz question, is Rav Sheshet."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Huna bar Chinana",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "א\"ל ממדרשו של ר\"ש נשמע"
+   },
+   "problem": "This is the reply to Rav Huna bar Chinana's question, so the speaker is Rav Sheshet, as the other fields of the topic say.",
+   "fix": "Rav Sheshet"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "הואיל והורע כחו שאם מלאה לו שנה תמימה ולא נגאלה נחלט יפה כחו"
+   },
+   "problem": "Nothing on the page speaks of a rule that doubts are treated stringently. The answer here is a leniency for the seller, drawn from Rabbi Shimon's reason.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].text",
+    "sugyot[3].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three years",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     67
+    ],
+    "quote": "עד שתהא שתי שנים ביד הלוקח"
+   },
+   "problem": "Rashi says the sold field must be two years with the buyer, not three.",
+   "fix": "two years, in both fields"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 misleading (wrong number)",
+   "quote": "How the three fit together",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49,
+     50
+    ],
+    "quote": "מוכר בית בבתי ערי חומה יוכיח שיפה כחו ליגאל מיד ואין לוה וגואל"
+   },
+   "problem": "Two positions stand against each other: the baraita and Rav Sheshet's answer. \"Three\" implies a further position that is not on the page.",
+   "fix": "How the two fit together",
+   "doubt": true
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English says the opposite",
+   "quote": "to be stringent",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "חשוב כמשעת קנייה להקל"
+   },
+   "problem": "להקל means to be lenient: a risen value is reckoned at the lower purchase price.",
+   "fix": "to be lenient"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, wrong translation",
+   "quote": "that we need a redemption of all of it, it revealed; \"and where\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "דהוי חומרא אמרינן דאינו נגאל"
+   },
+   "problem": "The English belongs to entry 50, not this line. The two translations are swapped.",
+   "fix": "there is a stringency, we say that he is not redeemed [by halves],"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, wrong translation",
+   "quote": "there is a stringency, we say that he is not redeemed [by halves],",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50
+    ],
+    "quote": "דכולה גאולה בעינן גלי"
+   },
+   "problem": "The English belongs to entry 13, not this line. This line says that the verse revealed that a redemption of all of it is needed.",
+   "fix": "that we need a redemption of all of it, it revealed; \"and where\" -"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English says the opposite",
+   "quote": "\"You find it to be stringent\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "משכחת לה לקולא"
+   },
+   "problem": "The lemma says לקולא, to be lenient, and the next line explains it as a leniency for him.",
+   "fix": "\"You find it to be lenient\" -"
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-020b-l26].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 added gloss, secondary detail",
+   "quote": "and the redeemer <b>gives him fifty",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-020b-l26",
+    "quote": "יְהַב לֵיהּ חַמְשִׁין"
+   },
+   "problem": "The unnamed payer is supplied as \"the redeemer\". Rashi entry 23 says it is the slave himself who gave the fifty (ויהיב ליה האי עבד). The sums are not affected.",
+   "fix": "and the slave gives him fifty",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 628,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 23
+ },
+ "notChecked": [
+  "Verse citations were checked from memory of the Torah text, since no other file or site may be opened.",
+  "The printed Hebrew was not compared with a scan of the page."
+ ]
+}

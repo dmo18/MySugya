@@ -1,0 +1,302 @@
+{
+ "reviewId": "mc1-13b-d1",
+ "daf": "13b",
+ "pageReading": "Lines 1: end of the point begun on 13a: the verse has 'partzu', not 'u-fartzu' (Rashi: it stands alone, and 'therefore the land mourns' is written about it alone).\nLines 1-8: they again sat and cited a mishna: a woman who brought her sin offering and died, her heirs bring her burnt offering. Rav Yehuda in the name of Shmuel: only if she set it aside alive, so the lien is not Torah law. Rabbi Asi in the name of Rabbi Yochanan: even if she did not, so the lien is Torah law.\nLines 8-12: the Gemara objects that they already disputed this: Rav and Shmuel, an oral loan is not collected from heirs or purchasers; Rabbi Yochanan and Reish Lakish, it is collected from both. Lines 13-18: both cases are needed. Lines 18-22: Rav Pappa rules: from heirs (Torah lien), not from purchasers (no publicity).\nLines 22-25: the Mishnah, she acquires herself by a bill of divorce and the husband's death; divorce has a verse, death is from logic. Lines 25-26: refuted from forbidden relatives. Lines 26-30: from the yevama, refuted. Lines 30-39: from the High Priest; perhaps others are barred by a positive command; what would that command do; it could be like disqualified consecrated animals, which after redemption lose me'ilah but stay forbidden for shearing and work. Lines 39-42: the war verse; Rav Sheisha son of Rav Idi: 'another' is the yavam. Lines 42-47: Rav Ashi: a yavam is not called 'another', and death is compared to divorce in a verse: both permit and complete.\nLines 47-49: the yevama is acquired by intercourse; from where; the verse says, cut off; catchword 'yevama'.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].argumentFlow[2].speaker",
+    "sugyot[0].argumentFlow[3].label",
+    "sugyot[0].argumentFlow[4].speaker",
+    "sugyot[0].argumentFlow[5].label",
+    "sugyot[0].argumentFlow[6].text",
+    "sugyot[0].argumentFlow[7].text",
+    "sugyot[0].argumentFlow[8].text",
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].quizSeeds[0].question",
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yehuda in the name of Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     8
+    ],
+    "quote": "אמר רב יהודה אמר שמואל והוא שהפרישתה מחיים"
+   },
+   "problem": "Shmuel and Rabbi Yochanan are exchanged through the whole topic. The Hebrew has Rav Yehuda in the name of Shmuel (only if she set it aside; lien not Torah law) and Rabbi Asi in the name of Rabbi Yochanan (even if she did not; lien is Torah law). Likewise Rav and Shmuel, not Rav and Rabbi Yochanan, say an oral loan is not collected, and Rabbi Yochanan and Reish Lakish say it is (lines 9-12). The page summary has it right, so the screen also contradicts itself.",
+   "fix": "Exchange the two names back in every listed field: Rav Yehuda in the name of Shmuel; Rabbi Asi in the name of Rabbi Yochanan; Rav and Shmuel; Rabbi Yochanan and Reish Lakish."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Asi in the name of Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "והא פליגי בה חדא זימנא"
+   },
+   "problem": "The objection that they already disagreed once is the anonymous Gemara's, not a statement of Rabbi Asi or Rabbi Yochanan, who is himself one of the disputants spoken about.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "only one of the three cases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     18
+    ],
+    "quote": "דאי איתמר בהא בהך קאמר שמואל"
+   },
+   "problem": "The Gemara compares two cases only, the oral loan and the burnt offering; the same sentence itself says 'both'.",
+   "fix": "only one of the two cases"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     22
+    ],
+    "quote": "ואינו גובה מן הלקוחות דלית ליה קלא"
+   },
+   "problem": "Nothing on the page speaks of doubt or of a general rule of stringency. Rav Pappa's reasons are that the lien is Torah law and that an oral loan has no publicity.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "so death too forbids and completes",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "אף מיתה שריא וגומרת"
+   },
+   "problem": "The Hebrew says death permits and completes, like divorce. 'Forbids' reverses the conclusion.",
+   "fix": "so death too permits and completes"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Death is compared to divorce in the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     46
+    ],
+    "quote": "ועוד כתיב ושנאה האיש האחרון"
+   },
+   "problem": "The comparison is made in a verse of the Torah (Deuteronomy 24:3), as cited by Rav Ashi. The Mishnah only lists the two ways.",
+   "fix": "Death is compared to divorce in the verse"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "בביאה מנלן אמר קרא"
+   },
+   "problem": "The topic is cut off on this amud (its own resolution says so), so the bottom line must be empty. No halachic conclusion is stated on these lines, and the text itself says that the proof is not finished.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "is bound for a debt that lies on the dead person,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     3
+    ],
+    "quote": "האשה יולדת והוא שהפרישתה מחיים"
+   },
+   "problem": "This is the English of Rashi line 7. Line 3 ends the verse quotation and explains 'the woman' and 'only if she set it aside while alive'.",
+   "fix": "[the land] mourns\" [Hosea 4:3]. \"The woman\" - one who gave birth. \"Only if she set it aside while alive\" - and he teaches us that it is offered"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "\"The woman\" - one who gave birth",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7,
+     7
+    ],
+    "quote": "משתעבדי על חוב המוטל על המת"
+   },
+   "problem": "This is the English of Rashi line 3. Line 7 says that the property is bound for a debt lying on the dead person.",
+   "fix": "is bound for a debt that lies on the dead person,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "and not through death, for \"and he sends her\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25,
+     25
+    ],
+    "quote": "דיולדת דמצות המלך היא עליה"
+   },
+   "problem": "This is the English of Rashi line 39. Line 25 is about the woman who gave birth, on whom it is the King's commandment.",
+   "fix": "of the woman who gave birth, where it is the King's commandment upon her,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "of the woman who gave birth, where it is the King's commandment upon her,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39,
+     39
+    ],
+    "quote": "ולא ע\"י מיתה דושלחה לזו ולא"
+   },
+   "problem": "This is the English of Rashi line 25. Line 39 says 'and not through death, for and he sends her implies this one and not'.",
+   "fix": "and not through death, for \"and he sends her\" [Deuteronomy 24:1] implies this one and not"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "they are permitted for shearing",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55,
+     55
+    ],
+    "quote": "אדם ואסירי בגיזה כדאמרינן בבכורות"
+   },
+   "problem": "The Hebrew says they are forbidden (ואסירי) for shearing after redemption; the English says the opposite, and contradicts the next line ('and not shear') and the Gemara on line 39.",
+   "fix": "person, and they are forbidden for shearing, as we say in Bechorot"
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-013b-l01a].en"
+   ],
+   "severity": "S2",
+   "rule": "P10, added gloss that contradicts Rashi",
+   "quote": "this punishment is given separately for each one of these sins",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-013b-l01a",
+    "quote": "פרצו כתיב"
+   },
+   "problem": "The added gloss says that the punishment applies separately to each of the listed sins. Rashi lines 1-2 explain that without 'and', 'they burst out' is a matter by itself and 'therefore the land mourns' is written about it alone (ועלה לחודה כתיב). The write-up's first step follows Rashi, so the two disagree on the same screen.",
+   "fix": "from which it may be inferred that 'they break all bounds' is a separate matter, and the punishment is stated about it alone.",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-013b-l42].en"
+   ],
+   "severity": "S3",
+   "rule": "bold words the Hebrew does not have",
+   "quote": "and gives it in her hand and sends her out of his house, or if the latter husband dies",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-013b-l42",
+    "quote": "או כי ימות האיש האחרון"
+   },
+   "problem": "The words 'and gives it in her hand and sends her out of his house' are shown in bold as translation, but the Gemara's quotation skips them. The verse itself does have them, so the sense is unharmed.",
+   "fix": "Show those words unbolded."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 441,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Verse and tractate citations (Hosea 4:3; Deuteronomy 12:15, 15:19, 20:7, 24:1-4; Kinnim 2:5; Bechorot 15a) were checked from memory only, since no other source may be opened."
+ ]
+}

@@ -1,0 +1,281 @@
+{
+ "reviewId": "mc1-15b-c4",
+ "daf": "15b",
+ "pageReading": "L1-5: baraita, Rabbi on 'if he is not redeemed by these': by these he is redeemed, not at six; a kal vachomer would have said otherwise, so the verse says 'by these'. L5-7: Gemara: if he derives sachir sachir, why speak of one not redeemed by these; derive it. L8-10: Rav Nachman bar Yitzchak: he does derive, but 'redeem him', this one and not another. L10-14: who disagrees with Rabbi: R. Yosei HaGelili and R. Akiva (baraita): Yosei, 'these' to freedom, others to servitude; Akiva the reverse. L14-18: Yosei's verse reading versus Akiva's; 'is except written?'. L18-27: rather the verse of relatives/self/others; Yosei expounds toward what precedes, Akiva toward what follows. L27-29: why 'by these': else both ways and all to freedom; if so the difficulty returns. L30-35: rather reasoning: others would refrain (Yosei); he would sell himself daily (Akiva). L35-37: R. Chiya bar Abba in R. Yochanan's name: these are their words, Sages say all to freedom. L37-39: Gemara: the Sages are Rabbi, who uses 'by these' otherwise and expounds both ways. L39-41: what does Rabbi do with 'he goes out in the Jubilee'? For a baraita, which is cut off; L42 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title",
+    "sugyot[0].display.whats",
+    "sugyot[0].display.hint",
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].argumentFlow[0].label",
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].visualizableElements[0].item",
+    "sugyot[0].quizSeeds[0].question",
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "after seven",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "ואין נגאל בשש"
+   },
+   "problem": "The whole first topic says the slave is (or is not) redeemed or released after seven years; the Hebrew says six (בשש).",
+   "fix": "after six (years) in every listed field"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].argumentFlow[0].label",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[3].label",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[5].speaker",
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].argumentFlow[7].speaker",
+    "sugyot[1].argumentFlow[13].speaker",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[1].correction",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[0].answer",
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8",
+   "quote": "Yehuda HaGelili",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "ר' יוסי הגלילי"
+   },
+   "problem": "Throughout the second topic the names are exchanged: the Galilean is called 'Rabbi Yehuda HaGelili' and Rabbi is called 'Rabbi Yosei HaNasi'. The page has Rabbi Yosei HaGelili disagreeing with Rabbi (Yehuda HaNasi).",
+   "fix": "Rabbi Yosei HaGelili; Rabbi Yehuda HaNasi"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "לעולם יליף שכיר"
+   },
+   "problem": "Nothing on the page or in Rashi says anything about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "לכדתניא ויצא בשנת היובל"
+   },
+   "problem": "The baraita is about a slave sold to a non-Jew going out at the Jubilee; neither the page nor Rashi says anything about a rule for doubts.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Chiya bar Abba, citing Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "מאן חכמים רבי היא"
+   },
+   "problem": "The question 'Who are the Sages?' and its answer are the Gemara's own, not part of Rabbi Yochanan's reported statement, which ends at הכל לשחרור.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "חכ\"א הכל לשחרור"
+   },
+   "problem": "The page states no halachic ruling; this topic reports views and identifies the Sages.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[10].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited as Gemara)",
+   "quote": "The Gemara states that \"by these\" shows that there is a difference between these and others, for each tanna according to his view.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "לומר שיש חילוק"
+   },
+   "problem": "The Gemara's answer ends at והכל לשחרור; the statement that 'by these' shows a difference between these and others, for each Sage as he holds, is Rashi's.",
+   "fix": "Rashi explains that \"by these\" shows that there is a difference between these and others, for each tanna according to his view."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation / P7",
+   "quote": "cannot prevent it; and it is of a non-Jew",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "כשכיר שנה בשנה"
+   },
+   "problem": "The English does not translate this line (it is the English of line 18).",
+   "fix": "\"As one hired year by year he shall be with him\" [Leviticus 25:53]. \"Who disagrees"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation / P7",
+   "quote": "\"As one hired year by year he shall be with him\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "יכול לעכב עליו"
+   },
+   "problem": "The English does not translate this line (it is the English of line 7).",
+   "fix": "cannot prevent it; and it is of a non-Jew"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation / P7",
+   "quote": "to learn from it, because it teaches about what is before it.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "כוכבים יוצא לשש"
+   },
+   "problem": "The English does not translate this line (it is the English of line 27).",
+   "fix": "goes out at six [years]. \"Rabbi Yosei HaGelili"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation / P7",
+   "quote": "goes out at six [years]",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "ללמד הימנו לפי"
+   },
+   "problem": "The English does not translate this line (it is the English of line 9).",
+   "fix": "to learn from it, because it teaches about what is before it."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed permitted/forbidden",
+   "quote": "you are not forbidden to come at [the non-Jew] with trickery",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54
+    ],
+    "quote": "ואי אתה רשאי"
+   },
+   "problem": "Rashi says you are NOT permitted to act against him by trickery; the English says the opposite.",
+   "fix": "and you are not permitted to come at [the non-Jew] with trickery."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 224,
+  "rashiLinesChecked": 55,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Text of the next amud's baraita beyond the context lines; Hebrew letters against a printed Vilna."
+ ]
+}

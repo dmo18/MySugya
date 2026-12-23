@@ -1,0 +1,231 @@
+{
+ "reviewId": "mc1-18a-c1",
+ "daf": "18a",
+ "pageReading": "Lines 1: the second case, conception not in holiness and birth in holiness (end of an answer begun earlier). 2-6: Rav Chiya bar Avin in Rabbi Yochanan's name: a non-Jew inherits his father by Torah law, from Esau; objection (apostate Jew differs); rather from the children of Lot. 6-10: the Gemara explains why he did not use Rava's verse (it does not say 'not with the heirs') and why Rava did not use his (honor of Abraham). 10-15: baraita, what applies to a Hebrew slave and not a maidservant, and the reverse. 15-21: contradiction from 'she has more than he'; Rav Sheshet: he designated her; obvious?; her laws might not be cancelled; signs apply if he did not designate her. 21-25: a male slave is then sold again, against a baraita: not for double payment, not for plotting, only once. 25-29: Rava, one theft or two; Abaye objects, one person or two. 29-33: baraita on theft 1000/worth 500 and the reverse; Rabbi Eliezer: only if equal. 33-37: Rava: Rabbi Eliezer defeated the Rabbis, whole of him and not half, so for his theft and not half his theft. 37-41: against his will: Rava, the master; Abaye, pearl and shard, rather the father, family blemish. 42-45: force a slave's family too? he would sell himself again; she too? she is not sold again, Rabbi Shimon. 45-50: baraita, first tanna allows servitude after servitude but not after marriage; Rabbi Shimon forbids both. 51: linked to a dispute of tannaim on bevigdo vah, left open. 52: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Chiya bar Avin, in the name of Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "מי כתיב וחשב עם קונהו"
+   },
+   "problem": "The rhetorical question 'Is it written...' is the Gemara's own answer to its question why Rav Chiya bar Avin did not say as Rava did. No speaker formula gives it to Rav Chiya bar Avin, and nothing presents it as said in Rabbi Yochanan's name.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The baraita's three halves speak of three different maidservants",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "אם לא יעדה יוצאה אף בסימנין"
+   },
+   "problem": "The baraita has two parts and the Gemara reads them of two maidservants: one who was designated and one who was not. There are no three halves or three maidservants, and the sentence itself lists only two.",
+   "fix": "The baraita's two halves speak of two different maidservants"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3, ruling the page does not state",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "אמר רב ששת כגון שיעדה"
+   },
+   "problem": "The page gives Rav Sheshet's explanation of which case the baraita means. No line says that the halacha follows it; the write-up declares a ruling of its own.",
+   "fix": "Leave finalRuling empty"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[6].speaker",
+    "sugyot[2].argumentFlow[7].label",
+    "sugyot[2].argumentFlow[7].speaker",
+    "sugyot[2].argumentFlow[7].text",
+    "sugyot[2].argumentFlow[8].speaker",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[0].answer",
+    "sugyot[2].quizSeeds[1].question",
+    "sugyot[2].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Eliezer",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "אמר רבא בהא זכנהו ר\"א לרבנן"
+   },
+   "problem": "Rava and Rabbi Eliezer are exchanged through the whole topic. Rava gives the one theft / two thefts answer (lines 25-27) and says that Rabbi Eliezer defeated the Rabbis (line 33); Rabbi Eliezer is the tanna who says he is sold only if the theft equals his sale price (lines 31-33). The page summary has it right.",
+   "fix": "Exchange the names back everywhere in the topic: Rava for the one theft / two thefts answer and the closing argument, Rabbi Eliezer for the opinion in the baraita and as the one who defeated the Rabbis"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed position",
+   "quote": "and the first opinion agrees",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "ושונה לשפחות ושונה"
+   },
+   "problem": "The first opinion in the baraita says that a man sells his daughter for servitude and does so again, so it disagrees with Rabbi Shimon. The topic's own overview and misconception say so too.",
+   "fix": "The rule that she is not sold again is Rabbi Shimon's, and the first opinion disagrees."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "הא קתני אינה נמכרת ונשנית"
+   },
+   "problem": "The lines only answer that she is not sold again. Nothing on the page speaks of doubt or of a general rule of stringency.",
+   "fix": "Delete the sentence"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[7].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that the father sells her for servitude again when she went out by six years",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58,
+     59
+    ],
+    "quote": "ויצאה בשש או ביובל או במיתת"
+   },
+   "problem": "This detail (she went out by six years, Jubilee or the master's death and is still a minor) is Rashi's explanation, not a statement of the Gemara or the baraita.",
+   "fix": "Rashi explains that the father sells her for servitude again when she went out by six years, the Jubilee year or the master's death and is still a minor."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en",
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "his theft, and he would have to work only half of them.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "אם עמד על שתיהן בדין"
+   },
+   "problem": "The English of Rashi lines 25 and 44 is exchanged. Line 25 says that if he stood in one court case for both, the word implies many; line 44 (בגניבתו ואין עליו לעבוד אלא חציין) is about working only half the years.",
+   "fix": "rashi[25]: many\" - if he stood in one court case for both of them, / rashi[44]: his theft, and he would have to work only half of them."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en",
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "he accepted betrothal for her, and she was widowed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "וגנב משיצא חפשי חוזר ונמכר"
+   },
+   "problem": "The English of Rashi lines 36 and 54 is exchanged. Line 36 is about a thief who stole again after going free and is sold again; line 54 (קיבל בה קידושין ונתארמלה) is about a father who accepted betrothal for his daughter.",
+   "fix": "rashi[36]: and stole after he went out free: he is sold once again. This is the text we read: / rashi[54]: and does so again\" - he accepted betrothal for her, and she was widowed"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en",
+    "rashi[65].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "who is not sold, is it not logical that she should not be sold?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49
+    ],
+    "quote": "איהו נקיט מרגניתא גופה המשועבד"
+   },
+   "problem": "The English of Rashi lines 49 and 65 is exchanged. Line 49 says the master holds a pearl, her person pledged to him; line 65 (שאינה מכורה אינו דין שלא תמכר) is the a fortiori argument about a na'arah and the start of the comment on marriage after servitude.",
+   "fix": "rashi[49]: He holds a pearl, her person, which is pledged / rashi[65]: who is not sold, is it not logical that she should not be sold? \"For marriage after servitude\" - he sells her"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 620,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Quotations from sources outside the packet (Arakhin 29b, the mishnah behind 'she has more than he') were not compared with those sources",
+  "The printed page itself was not compared with a scan; the packet's Hebrew was taken as given"
+ ]
+}

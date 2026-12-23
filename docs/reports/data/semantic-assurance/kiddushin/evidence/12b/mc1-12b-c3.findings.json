@@ -1,0 +1,276 @@
+{
+ "reviewId": "mc1-12b-c3",
+ "daf": "12b",
+ "pageReading": "Lines 1-4: Rav Chisda, continuing from 12a, compares his case to Yehudit, wife of Rabbi Chiya: her mother said her father accepted betrothal for her when small, and Rabbi Chiya said the mother has no power to forbid her. 4-7: the Sages object that witnesses in Idit know it was worth a peruta that day; he answers that they are not before us. 7-9: he compares Rabbi Chanina's 'her witnesses are in the north, and should she be forbidden?' (Rashi: captive women). 9-11: Abaye and Rava disagree: leniency for a captive does not carry over to a married woman. 11-14: some of the family remained in Sura and the Sages kept apart, because they held like Abaye and Rava, not Shmuel. 14-17: a man betrothed with a myrtle branch in the market; Rav Acha bar Huna asks Rav Yosef, who answers: flog like Rav, require a get like Shmuel. 17-23: list of those Rav flogs. 23-25: objection from Rav Sheshet's son-in-law who passed the door, answered by suspicion. 26-28: Nehardea limits it to betrothal by intercourse without an arrangement; some say even with one. 28-33: mat of myrtle, four zuz, she is silent; Rava: silence after the money is given is nothing. 33-37: his proof, the baraita of the deposited sela. 37-39: what are 'wanted' and 'did not want'? If yes and no, it follows about the first clause; left open. 40: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yosef",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "שלחה רב אחא בר הונא לקמיה דרב יוסף"
+   },
+   "problem": "Rav Acha bar Huna sent the question to Rav Yosef. The step makes Rav Yosef the one who asks.",
+   "fix": "Rav Acha bar Huna"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, roles reversed",
+   "quote": "He sent the case to Rav Acha bar Huna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "שלחה רב אחא בר הונא לקמיה דרב יוסף"
+   },
+   "problem": "The case was sent to Rav Yosef, not to Rav Acha bar Huna.",
+   "fix": "He sent the case to Rav Yosef: In a case like this, what is the law?"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].display.hint",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Acha bar Huna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "שלחה רב אחא בר הונא לקמיה דרב יוסף"
+   },
+   "problem": "The two sages are exchanged through the whole topic. Rav Acha bar Huna asked; the answer (flog him like Rav, require a bill of divorce like Shmuel) is Rav Yosef's. The page summary has it right, so the screen also contradicts itself.",
+   "fix": "Rav Yosef gives the answer; in display.whats: Rav Acha bar Huna sent to ask Rav Yosef about it. Rav Yosef answered: ..."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Chiya, cited by Rav Chisda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     14
+    ],
+    "quote": "ולאו משום דסבירא להו דשמואל אלא משום דסבירא להו כאביי ורבא"
+   },
+   "problem": "This is the Gemara's own explanation of why the Sages kept apart from the family in Sura. Rabbi Chiya and Rav Chisda do not say it.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "does not mean that we should be stringent about a married woman",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "אם הקילו בשבויה דמנוולה נפשה גבי שבאי ניקיל באשת איש"
+   },
+   "problem": "Abaye and Rava ask whether we should be LENIENT about a married woman. 'Stringent' reverses the argument.",
+   "fix": "so leniency about her does not mean that we should be lenient about a married woman."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "אביי ורבא לא סבירא להו להא דרב חסדא"
+   },
+   "problem": "Nothing on this amud, in the Gemara or in Rashi, mentions the Rambam or a later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "whose concern, The Gemara states, is that the item might be worth a peruta in Media",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "למיחש שמא ש\"פ במדי"
+   },
+   "problem": "On these lines the Gemara only names Shmuel. The explanation that the concern is that it may be worth a peruta in Media is Rashi's here.",
+   "fix": "whose concern, Rashi explains, is that the item might be worth a peruta in Media"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "לאו כלום היא אמר רבא מנא אמינא לה"
+   },
+   "problem": "The page does not say that the halacha follows Rava, and his proof is still being discussed when the amud ends (learning.resolution says so too). Under P3 this field must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[7].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "What do the three terms mean?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "מאי רצתה ומאי לא רצתה"
+   },
+   "problem": "The Gemara asks about two terms, 'she wanted' and 'she did not want', not three.",
+   "fix": "What do the two terms mean?"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "I am impure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "אומרת טהורה אני אינה נאמנת"
+   },
+   "problem": "The Hebrew says 'I am pure'. The English says the opposite.",
+   "fix": "says \"I am pure\", she is not believed. And he said"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "and should she be permitted",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "ומעידים ותאסר בתמיה"
+   },
+   "problem": "The word is ותאסר, 'and should she be forbidden'. The English says the opposite.",
+   "fix": "and testify; \"and should she be forbidden\" is said in astonishment. \"They do not hold"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "afterward and was silent, it is silence after the giving of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "שליח דרבנן. שמזמינו לדין מפי"
+   },
+   "problem": "The English belongs to Rashi 51. This line explains the messenger of the Sages who summons a man to judgment.",
+   "fix": "a messenger of the Sages\" - who summons him to judgment on the word of"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "a messenger of the Sages\" - who summons him to judgment on the word of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "אחר כן ושתקה שתיקה דלאחר מתן"
+   },
+   "problem": "The English belongs to Rashi 37. This line says that she was silent afterward, so it is silence after the giving of the money.",
+   "fix": "afterward and was silent, it is silence after the giving of"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 469,
+  "rashiLinesChecked": 57,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Rashi 1, 'Rav Chisda says to her': the unpointed words can also mean 'Rav Chisda says it'. The page does not settle which, so it is not filed.",
+  "Hebrew letters against a printed page, and Rashi's references to other tractates beyond what the lines themselves say."
+ ]
+}

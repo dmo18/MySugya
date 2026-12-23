@@ -1,0 +1,237 @@
+{
+ "reviewId": "mc1-45a-c4",
+ "daf": "45a",
+ "pageReading": "Lines 1-9: end of the baraita cited by Rav Hamnuna from 44b (they agree he may sell her, widow to a High Priest, divorcee or chalutzah to an ordinary kohen). Which widow? Not betrothed by her father, since no servitude after marriage; so she betrothed herself (lines 1-6). Rav Amram in the name of Rabbi Yitzchak: betrothal by designation, per Rabbi Yosei son of Rabbi Yehuda (lines 6-9). Lines 9-23: it was stated, he died and she came for yibum; Rav Huna in the name of Rav: refusal for ma'amar, not for the bond. With ma'amar: get (father may have consented to the second), chalitzah (to the first), refusal (to neither, lest people say betrothal does not take with her sister). Without ma'amar: chalitzah only; everyone knows a chalutzah's sister is rabbinic, as Reish Lakish said. Lines 23-28: two men drinking wine; one hands a cup to betroth the other's daughter to his son; Ravina begins 'even according to the one who says we are concerned the father consented', cut off; catchword at 28.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].argumentFlow[4].speaker",
+    "sugyot[0].argumentFlow[5].speaker",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yitzchak",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "אמר רב עמרם אמר ר' יצחק"
+   },
+   "problem": "The chain is reversed throughout the topic: Rav Amram says it in the name of Rabbi Yitzchak, not Rabbi Yitzchak in the name of Rav Amram. It also contradicts the summary and the shown English.",
+   "fix": "Rav Amram, in the name of Rabbi Yitzchak"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (permitted/forbidden)",
+   "quote": "the sister of a chalutzah is permitted by rabbinic law",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "אחות חלוצה דרבנן"
+   },
+   "problem": "The page says the sister of a chalutzah is forbidden, by rabbinic law only.",
+   "fix": "the sister of a chalutzah is forbidden only by rabbinic law"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (added sentence)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "ממאנת למאמרו ואינה ממאנת לזיקתו"
+   },
+   "problem": "Nothing on the page or in Rashi says anything about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that one who sees that a get was required will say that the betrothal was a complete one.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "והרואה שהצרכנוה גט אומר שהקידושין"
+   },
+   "problem": "This reasoning is Rashi's; the Gemara only says that people will say betrothal does not take effect with her sister.",
+   "fix": "Rashi explains that one who sees that a get was required will say that the betrothal was a complete one."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[9].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer/speaker credited",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "דאמר ריש לקיש כאן שנה רבי"
+   },
+   "problem": "The 'Here Rabbi taught' statement is Reish Lakish's, cited by name; the step credits it to the Gemara and never names him, leaving 'he said this' without a referent.",
+   "fix": "Reish Lakish"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "הנהו בי תרי דהוו"
+   },
+   "problem": "The story is about two people, not three.",
+   "fix": "There were two people; speaker: One of the two"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "למאן דאמר חיישינן שמא נתרצה האב"
+   },
+   "problem": "The topic is a case whose discussion is cut off at the foot of the amud; the page states no ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says something else than its Hebrew",
+   "quote": "\"Here Rabbi taught\" - in Yevamot we learned",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "לאותו שנתאלמנה הימנו לפני מכירה זו"
+   },
+   "problem": "The English of this line belongs to another Rashi line (the Here Rabbi taught comment), not to this Hebrew.",
+   "fix": "to that man from whom she was widowed, before this sale. \"With betrothal by designation\" - that she was widowed"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says something else than its Hebrew",
+   "quote": "to that man from whom she was widowed, before this sale.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "כאן שנה רבי. ביבמות שנינו"
+   },
+   "problem": "The English of this line belongs to another Rashi line (the betrothal by designation comment), not to this Hebrew.",
+   "fix": "\"Here Rabbi taught\" - in Yevamot we learned: if one performed chalitzah with his yevamah, and his brother married her sister"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negation",
+   "quote": "and she did need either a get or chalitzah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "ולא היתה צריכה לא גט ולא חליצה"
+   },
+   "problem": "Rashi says she needed neither a get nor chalitzah.",
+   "fix": "and she did not need either a get or chalitzah"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (exempt/liable)",
+   "quote": "she is liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "הרי זו פטורה"
+   },
+   "problem": "Rashi (the mishnah) says she is exempt.",
+   "fix": "she is exempt"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 51,
+  "segmentsChecked": 7
+ },
+ "notChecked": [
+  "The Yevamot 50a and 41a page references against those pages (not in the packet)."
+ ]
+}

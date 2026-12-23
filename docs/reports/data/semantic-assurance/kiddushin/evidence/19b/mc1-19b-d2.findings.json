@@ -1,0 +1,358 @@
+{
+ "reviewId": "mc1-19b-d2",
+ "daf": "19b",
+ "pageReading": "L1-2: end of the continued 19a argument: when a peruta's worth is left and he designates, it is betrothal; here too. L2-8: baraita: how is designation done: before two, 'mekudeshet' or 'me'oreset', even at end of six and near sunset, treats her as wife; R. Yosei b'R. Yehuda: only if a peruta's worth of work remains in the day. L9-16: parable 'from now after thirty days', another betroths within: hers to the first. Whose view? Not R. Yosei; R. Acha b. Rava: the Rabbis; obvious? one might say he did not say 'from now'. L16-26: second baraita: sells then betroths to another: R. Yosei b'R. Yehuda: mocked the master, she is the second's; Sages: master may designate. Parable 'after thirty days', she is the second's; not Rabbis; R. Acha: R. Yosei; obvious? he did not say 'after thirty days'. L26-35: third baraita: sale on condition not to designate: R. Meir: condition stands; Sages: void, against the Torah. Objection from R. Meir's ruling on she'er kesut ve'onah (R. Yehuda: money matters stand). L35-37: Chizkiyah: 'le'amah' - sometimes only as maidservant. L37-44: Rabbis use it for sale to disqualified; kal vachomer rejected (betroths when na'arah, cannot sell). L44-47: R. Eliezer: already learned from 'ra'ah'; what does 'le'amah' teach? that he sells her [to relatives, next amud]. L48 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "before three",
+   "problem": "The baraita says the master addresses her before two, not three (the visualizable element also says 'three men').",
+   "fix": "before two people / two men",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "בפני שנים"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "using either of three words for betrothal",
+   "problem": "The baraita gives only two formulas: mekudeshet and me'oreset.",
+   "fix": "using either of two words for betrothal",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "מקודשת לי הרי את מאורסת לי"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "which of the three views",
+   "problem": "The baraita records two views (the first opinion and Rabbi Yosei son of Rabbi Yehuda), not three.",
+   "fix": "which of the two views",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "משל לרבי יוסי ברבי יהודה הא אם"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava, in the name of Rav Nachman (continued from 19a)",
+   "problem": "This step is the baraita opened by 'tanu rabbanan' on line 2, not Rava's statement from 19a.",
+   "fix": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "כיצד מצות יעוד אומר לה"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Eliezer",
+   "problem": "The view that the condition not to designate stands is Rabbi Meir's, not Rabbi Eliezer's.",
+   "fix": "Rabbi Meir",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "דברי ר\"מ וחכ\"א"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].argumentFlow[3].label",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Eliezer",
+   "problem": "The Tanna who upholds the condition not to designate, voids the food/clothing/conjugal condition, and whom Chizkiyah explains is Rabbi Meir, not Rabbi Eliezer.",
+   "fix": "Rabbi Meir",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "ולר\"מ תנאו קיים"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].argumentFlow[11].speaker",
+    "sugyot[2].argumentFlow[12].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Meir",
+   "problem": "The objection from 'if she is bad in the eyes of her master' and the other reading of 'le'amah' are Rabbi Eliezer's, not Rabbi Meir's.",
+   "fix": "Rabbi Eliezer",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "ר' אליעזר אומר"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[11].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited to the Gemara)",
+   "quote": "The Gemara states that she is forbidden to him, yet betrothal takes hold.",
+   "problem": "The Gemara says only that she is bad in her marriage; 'forbidden to him, yet betrothal takes hold' is Rashi's explanation.",
+   "fix": "Rashi explains that she is forbidden to him, yet betrothal takes hold.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62,
+     63
+    ],
+    "quote": "שאסורה לו מיהא תפסי"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "The baraita disagrees that he may",
+   "problem": "The baraita agrees that he may sell her to disqualified men; it rejects only the proof from logic.",
+   "fix": "The baraita does not disagree that he may",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "לאמה מלמד שמוכרה לפסולין"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice added)",
+   "quote": "This became the accepted practice in later generations.",
+   "problem": "Nothing on the amud or in Rashi speaks of any later accepted practice.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "לה לאחר שלשים יום"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The Gemara only identifies which Tanna the comparison follows; no ruling is stated.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "משל לר' יוסי בר' יהודה"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "\"It teaches us\" - that they are like each other, for since the verse made",
+   "problem": "This is the English of another line; the Hebrew speaks of the loan she owes him.",
+   "fix": "on her, which is a loan, for she owes him either that [money] or its worth, and she herself is",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "לו עליה דהוה מלוה"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "on her, which is a loan, for she owes him either that [money] or its worth, and she herself is",
+   "problem": "This is the English of line 4; line 39 is 'It teaches us, that they are alike, for since the verse made'.",
+   "fix": "\"It teaches us\" - that they are like each other, for since the verse made",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39
+    ],
+    "quote": "דדמו אהדדי דכיון דתלה הכתוב"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "already sold goes out, now that she is not sold, is it not logical that she should not be sold? In tractate",
+   "problem": "This is the English of line 61; line 23 is about betrothal to the first after thirty days.",
+   "fix": "thirty, she should be betrothed to the first. \"It teaches us\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "תהא מקודשת לראשון"
+   }
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "thirty\", she should be betrothed to the first. \"It teaches us\" -",
+   "problem": "This is the English of line 23; line 61 is the kal vachomer about one already sold.",
+   "fix": "already sold goes out, now that she is not sold, is it not logical that she should not be sold? In tractate",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61
+    ],
+    "quote": "מכורה כבר יוצאה עכשיו"
+   }
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "who is not forbidden to designate [her]",
+   "problem": "Rashi says they are NOT PERMITTED to designate her; the English says the opposite.",
+   "fix": "who is not permitted to designate [her]",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48
+    ],
+    "quote": "שאין רשאי לייעד"
+   }
+  },
+  {
+   "id": "F17",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-019b-l15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicts Rashi on these lines",
+   "quote": "if the master did not state this term when acquiring her as a Hebrew maidservant, then she is not betrothed to him",
+   "problem": "Per Rashi 20-25 the master did not say 'from now' and the Rabbis still let him designate her; 'from now' is what the baraita requires of an ordinary man betrothing after thirty days.",
+   "fix": "The parable teaches that only a man who said 'from now' is like the master; one who said only 'after thirty days' does not acquire her.",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-019b-l15",
+    "quote": "הָא לָא אֲמַר לֵיהּ ״מֵעַכְשָׁיו״"
+   },
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 586,
+  "rashiLinesChecked": 64,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Exodus 21 verse numbers beyond the page's quotations and the Rashi cross-references to 4b and Arakhin 29b were not checked against those pages."
+ ]
+}

@@ -1,0 +1,294 @@
+{
+ "reviewId": "mc1-12a-c1",
+ "daf": "12a",
+ "pageReading": "Lines 1-4: the suggestion left from 11b is rejected: deduction is like designation; where he cannot designate, and so where she cannot deduct, the sale is no sale. 4-7: Beit Shammai derive betrothal from the Hebrew maidservant, not acquired with a peruta. 7-9: why not half a dinar or two perutot? Once a peruta is excluded it is set at a dinar. 9-10: Rava: so that the daughters of Israel not be like hefker. 10-12: Beit Hillel, a peruta; Rav Yosef thought any amount; Abaye objects from the stated figure, 1/8 issar. 12-15: Abaye rejects limiting it to Moses' generation from the reports of Rav Dimi (R. Simai, 1/8) and Ravin (1/6). 15-19: Rav Yosef objects from \"more than two thousand\" in two sela; an old man learned \"close to two thousand\"; the Gemara asks that it is 1,536 and answers that it passed the half. 19-23: the reports again; Abaye asks Rav Dimi if they follow a tannaitic dispute. 23-28: baraita: first tanna 1/8, Rabban Shimon ben Gamliel 1/6. 28-31: Rav Dimi: both follow the first tanna; issars dear (24 to a zuz) or cheap (32). 31-33: Shmuel: a date, perhaps worth a peruta in Media; certain versus doubtful betrothal. 34-36: bundle of rags, Rav Shimi bar Chiya before Rav, same answer. 36-39: stone of kuchla, Rav Chisda, who does not hold as Shmuel. 39-40: his mother says it was worth a peruta that day; Rav Chisda: not in your power to forbid her to the later man. 41: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three perutot",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "ואימא שתי פרוטות"
+   },
+   "problem": "The Gemara asks about two perutot, not three. The step's own source note and the shown English say two.",
+   "fix": "two perutot"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three explanations of Beit Shammai stand side by side",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "רבא אמר היינו טעמא דב\"ש"
+   },
+   "problem": "The topic holds two explanations: the derivation from the Hebrew maidservant and Rava's reason. There is no third on these lines.",
+   "fix": "The two explanations of Beit Shammai stand side by side"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice added)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "אשה לב\"ש נפקא להו מאמה העבריה"
+   },
+   "problem": "Nothing on the page (Gemara or Rashi) mentions the Rambam or a ruling like Beit Shammai.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Dimi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "א\"ל אביי והא עלה קתני"
+   },
+   "problem": "The one who objects to Rav Yosef, cites the figure and rejects the \"generation of Moses\" idea is Abaye, not Rav Dimi. Rav Dimi is only the source of one report he cites. The page summary correctly says Abaye.",
+   "fix": "Abaye"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name, P8",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "והא כי אתא רב דימי אמר"
+   },
+   "problem": "The one who came and reported Rabbi Simai's estimate is Rav Dimi, not Abaye (\"when Abaye came he said\"; \"Abaye and Ravin report\").",
+   "fix": "But when Rav Dimi came he said ...; Rav Dimi and Ravin report"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "A certain old man",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "סוף סוף אלפא וחמש מאה ותלתין ושיתא"
+   },
+   "problem": "This is the Gemara's objection to the old man's wording, not his own statement. The topic's summary says \"The Gemara points out that the number is really 1,536\".",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer (baraita called Mishnah)",
+   "quote": "In a Mishnah (a teaching from that time that is not in the Mishnah)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "דתניא פרוטה שאמרו חכמים"
+   },
+   "problem": "The source is introduced by \"detanya\", a baraita. The sentence also contradicts itself and the topic's other fields.",
+   "fix": "In a baraita (a teaching from that time that is not in the Mishnah)"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[8].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "Rav Chisda agrees with Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "רב חסדא לא סבר ליה דשמואל"
+   },
+   "problem": "The Gemara says Rav Chisda does not hold as Shmuel does. The label says the opposite of the Hebrew and of its own step text.",
+   "fix": "Rav Chisda does not agree with Shmuel"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "רב חסדא לא סבר ליה דשמואל"
+   },
+   "problem": "The page leaves Shmuel and Rav Chisda undecided, as the topic's resolution says, and states no halacha. The field presents an undecided dispute as a ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "that are less than a dinar. \"Any amount\" - whatever [amount]",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "אין אביה רשאי למוכרה לקרובים"
+   },
+   "problem": "The English belongs to Rashi 12. This line says that he needs no other money and that her father may not sell her to relatives forbidden to her.",
+   "fix": "other money; and it says further on (18b) that her father may not sell her to relatives to whom she is forbidden as a close relative, since I cannot fulfill with her \"who did not designate her\";"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "other money; and it says further on (18b) that her father may not sell her",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "הפחותין מדינר: כל דהו"
+   },
+   "problem": "The English belongs to Rashi 3. This line ends the comment on betrothals of less than a dinar and opens the comment on \"any amount\".",
+   "fix": "that are less than a dinar. \"Any amount\" - whatever [amount]"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "for the issar is one twenty-fourth of a dinar, as you said,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "שנויה אצל נהנה מן ההקדש שמביא"
+   },
+   "problem": "The English belongs to Rashi 45. This line says the teaching was taught about one who benefits from consecrated property.",
+   "fix": "was taught about one who benefits from consecrated property, who brings"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "was taught about one who benefits from consecrated property, who brings",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "שהאיסר אחד מכ\"ד בדינר כדקאמרת"
+   },
+   "problem": "The English belongs to Rashi 27. This line says that the issar is one twenty-fourth of a dinar.",
+   "fix": "for the issar is one twenty-fourth of a dinar, as you said,"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "she is forbidden to the first",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56
+    ],
+    "quote": "מותרת לראשון ואינה צריכה גט משני"
+   },
+   "problem": "Rashi says she is permitted to the first man: his betrothal is certain, so the second's has no effect.",
+   "fix": "she is permitted to the first"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 678,
+  "rashiLinesChecked": 61,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page",
+  "Rashi's cross-references outside the packet (18b, Torat Kohanim)"
+ ]
+}

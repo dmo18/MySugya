@@ -1,0 +1,295 @@
+{
+ "reviewId": "mc1-48b-c4",
+ "daf": "48b",
+ "pageReading": "L1-2: end of first explanation begun on 48a: wage owed only at end vs from start to end. L2-7: alternative: all agree wage from start, loan does not betroth; dispute whether craftsman acquires in the improvement. L7-12: alternative: craftsman does not acquire; he added a nofech; loan and perutah, mind on which. L12-19: baraita: first tanna (past work no, future yes), R. Natan (neither), R. Yehuda HaNasi (neither, yes with added nofech). L20-23: tanna kamma vs R. Natan: wage; R. Natan vs R. Yehuda HaNasi: loan and perutah. L24-29: Mishnah: cup, dinar, rich/poor mismatches, not betrothed; R. Shimon: betrothed if misled to advantage. L29-33: three baraitot on 'this cup'; water, wine, tzihara. L33-38: objection to R. Shimon from wine and vinegar. L39-44: Rav Shimi bar Ashi found Abaye: man's agent lent gold; strict or showing a place. L44-46: difficulties from the wording. L47-52: Rava (with R. Chiyya bar Avin): woman's agent; found = wrapped coin. L52-53: Abaye: R. Shimon, RSbG, R. Elazar hold it is showing a place; 'as we learned' then cut off; L54 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "Rabbi Shimon does not disagree. \"And what is 'found'?\" - for",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26,
+     26
+    ],
+    "quote": "מלוה ופרוטה דעתיה אמלוה"
+   },
+   "problem": "The English belongs to another Rashi line; this line speaks of a loan and a perutah and opens the lemma \"there is between them\".",
+   "fix": "that with a loan and a perutah, his mind is on the loan. \"There is"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[63].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "that with a loan and a perutah, his mind is on the loan. \"What is",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     63,
+     63
+    ],
+    "quote": "לא פליג ר\"ש: ומאי נמצא"
+   },
+   "problem": "The English belongs to another line; this line says Rabbi Shimon does not disagree and opens \"And what is found\".",
+   "fix": "herself, Rabbi Shimon does not disagree. \"And what is 'found'?\" - this"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "from the start it was so. \"That it was wrapped in a cloth\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31,
+     31
+    ],
+    "quote": "ולא במה שבתוכו אינה זוכה בו"
+   },
+   "problem": "The English belongs to another line; this line is \"and not with what is in it, she does not acquire it\".",
+   "fix": "and not with what is in it - she does not acquire that, and it does not"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[64].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "\"and not with what is in it\" - she does not acquire that, and it does not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     64,
+     64
+    ],
+    "quote": "מעיקרא הכי הוה: דהוה צייר בבליתא"
+   },
+   "problem": "The English belongs to another line; this line says it was so from the start and opens the lemma about the cloth.",
+   "fix": "from the start it was so. \"That it was wrapped in a cloth\" -"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "to him, \"a silver dinar\", is showing him a place,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43,
+     43
+    ],
+    "quote": "לחומץ: הכא במאי עסקינן"
+   },
+   "problem": "The English belongs to another line; this line is \"vinegar. What are we dealing with here\".",
+   "fix": "vinegar. \"What are we dealing with here, etc.\" -"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "vinegar. \"What are we dealing with here, etc.\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51,
+     51
+    ],
+    "quote": "ליה דינר כסף מראה מקום הוא לו"
+   },
+   "problem": "The English belongs to another line; this line is \"to him, a silver dinar, he is showing him a place\".",
+   "fix": "to him, \"a silver dinar\", is showing him a place,"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "their teaching outside the baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     13
+    ],
+    "quote": "דהני תנאי דתניא"
+   },
+   "problem": "A baraita is a tannaitic teaching outside the Mishnah; \"outside the baraita\" is false and self-contradictory.",
+   "fix": "their teaching outside the Mishnah"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "Rabbi Yehuda HaNasi disagrees with Rabbi Natan about the wage itself",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "בין רבי נתן לר' יהודה הנשיא איכא בינייהו מלוה ופרוטה"
+   },
+   "problem": "Both hold that the wage alone does not betroth; they differ only on a loan with a perutah. The next sentence contradicts this one.",
+   "fix": "Rabbi Yehuda HaNasi agrees with Rabbi Natan about the wage itself"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "ר\"ש אומר אם הטעה לשבח מקודשת"
+   },
+   "problem": "The Mishnah records a dispute and states no halachic decision; the field claims a ruling and then gives both sides.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The four baraitot",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     32
+    ],
+    "quote": "תני חדא בו ובמה שבתוכו ותניא אידך בו ולא במה שבתוכו ותניא אידך במה שבתוכו ולא בו"
+   },
+   "problem": "There are three baraitot giving three answers, not four (also \"four different answers\" and \"four ways\").",
+   "fix": "three baraitot, three different answers, three ways"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "ולא קשיא הא במיא הא בחמרא הא בציהרא"
+   },
+   "problem": "Nothing on the page or in Rashi speaks of doubt or a general stringency rule.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "ת\"ר התקדשי לי בכוס זה"
+   },
+   "problem": "The case is taught by a baraita (Tanu Rabbanan), not by Rashi.",
+   "fix": "Baraita"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].argumentFlow[2].speaker",
+    "sugyot[3].argumentFlow[2].text",
+    "sugyot[3].argumentFlow[3].speaker",
+    "sugyot[3].argumentFlow[5].speaker",
+    "sugyot[3].argumentFlow[5].text",
+    "sugyot[3].argumentFlow[6].speaker",
+    "sugyot[3].argumentFlow[7].speaker",
+    "sugyot[3].argumentFlow[8].speaker",
+    "sugyot[3].argumentFlow[9].speaker",
+    "sugyot[3].misconceptions[0].misconception",
+    "sugyot[3].misconceptions[0].correction",
+    "sugyot[3].quizSeeds[0].question",
+    "sugyot[3].quizSeeds[0].answer",
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P8",
+   "quote": "Rav Shimi bar Ashi said that he found Rava sitting",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     39
+    ],
+    "quote": "אמר רב שימי בר אשי אשכחתיה לאביי"
+   },
+   "problem": "Abaye and Rava are exchanged through the topic: Rav Shimi found Abaye (man sends agent); Rava (line 47) gives the woman-sends-agent case; Abaye (line 52) names the three Sages. The page summary and shown English have it correctly.",
+   "fix": "Swap the names back: Abaye for the first case and the list of three Sages, Rava for the second case."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 526,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Tosefta and Bava Batra citation numbers in the shown English (not on the page)"
+ ]
+}

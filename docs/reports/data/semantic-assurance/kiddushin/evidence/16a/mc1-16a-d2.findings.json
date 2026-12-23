@@ -1,0 +1,320 @@
+{
+ "reviewId": "mc1-16a-d2",
+ "daf": "16a",
+ "pageReading": "Lines 1-4: end of the baraita begun on 15b: the verse speaks only of a non-Jew under your hand, since nothing can be done to one who is not. 5-7: source for 'and by a document': Ulla, 'if another', maidservant compared to a wife. 8-13: that fits whoever says the master writes it (Rav Huna) but not the father (Rav Chisda). 13-15: Rav Acha bar Yaakov: 'she shall not go out as slaves go out', but is acquired as they are, by document. 16-23: why not chazakah ('them'), why not exclude document, why include document rather than chazakah; not found in marriage; 24: or 'if another' shows it. 25-29: Rav Huna uses the verse for limbs; Rav Chisda learns two. 29-33: years, Jubilee, deduction (Chizkiya). 33-42: baraita money, its worth, document; which document; release; why not say go before two or a court; Rava: his body is owned, waiver of deduction ineffective. 42-47: Reish Lakish: father's death frees her from master, a fortiori. 47-56: Rav Hoshaya objects from the Mishnah; taught and omitted; master's death is no omission; tanna lists only things with a set limit; signs; Rav Safra: no limit above, but a limit (below, on 16b). Line 56 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[4].label",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].argumentFlow[5].speaker",
+    "sugyot[1].argumentFlow[17].label",
+    "sugyot[1].argumentFlow[17].text",
+    "sugyot[1].misconceptions[1].misconception",
+    "sugyot[1].quizSeeds[0].answer",
+    "sugyot[1].quizSeeds[1].question",
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Chisda offers another source",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     13
+    ],
+    "quote": "רב חסדא אמר אב כותבו"
+   },
+   "problem": "Rav Chisda and Rav Acha bar Yaakov are exchanged through the topic. Rav Chisda says the father writes the document and is the one the Gemara asks about; Rav Acha bar Yaakov offers the inference from 'she shall not go out'. The summary has them correctly, so the screen contradicts itself.",
+   "fix": "Swap the two names in all the listed fields: Rav Chisda holds that the father writes it and learns two things; Rav Acha bar Yaakov brings the derivation."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[15].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Huna and Rav Chisda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "האי לא תצא כצאת העבדים מאי דריש ביה"
+   },
+   "problem": "The question 'and Rav Huna, what does he learn from it?' is asked by the Gemara; neither amora speaks it.",
+   "fix": "Gemara",
+   "doubt": true
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "אי בעית אימא להכי אהני אם אחרת"
+   },
+   "problem": "Nothing on the page or in Rashi says how the Rambam rules.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     55
+    ],
+    "quote": "אין להם קצבה למעלה אבל יש להם קצבה"
+   },
+   "problem": "Later codification is added; the amud breaks off mid-sentence and says nothing about the Rambam.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Mishnah settles its own question",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "הא אין הכתוב מדבר אלא"
+   },
+   "problem": "The text is the baraita continued from 15b, not a Mishnah.",
+   "fix": "The baraita settles its own question: the verse speaks only of a non-Jew who is under your hand."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "אין הכתוב מדבר אלא בעובד כוכבים שישנו תחת ידך"
+   },
+   "problem": "The lines give a baraita's reading of a verse and state no halachic ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "before three people",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "לימא ליה באפי תרי"
+   },
+   "problem": "The Gemara says to tell him 'go' before two, not three.",
+   "fix": "before two people"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "the work of her hands does not go to his heirs, as we hold",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "בשטר כדלקמן"
+   },
+   "problem": "This English does not translate Rashi line 10; it belongs to line 46 (the two are exchanged).",
+   "fix": "Use the English now on line 46."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "by a document, as [is said] further on (22b), for they are compared",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "מעשה ידיה ליורשיו"
+   },
+   "problem": "This English does not translate Rashi line 46; it belongs to line 10 (the two are exchanged).",
+   "fix": "Use the English now on line 10."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "\"Let him say to him before two: go\" - \"I have no claim on you",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "ולא אחר: בנכסי הגר"
+   },
+   "problem": "This English does not translate Rashi line 16; it belongs to line 35 (the two are exchanged).",
+   "fix": "Use the English now on line 35."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "and not another. \"The property of the convert\" - who died and has no",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "נימא ליה באפי תרי זיל"
+   },
+   "problem": "This English does not translate Rashi line 35; it belongs to line 16 (the two are exchanged).",
+   "fix": "Use the English now on line 16."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "who is late. \"Above\" - whenever she brings [them]",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "בראשי איברים. ולגופיה איצטריך"
+   },
+   "problem": "This English does not translate Rashi line 27; it belongs to line 63 (the two are exchanged).",
+   "fix": "Use the English now on line 63."
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[63].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "through the tips of the limbs\" - and it is needed for itself,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     63
+    ],
+    "quote": "שמאחרת: למעלה"
+   },
+   "problem": "This English does not translate Rashi line 63; it belongs to line 27 (the two are exchanged).",
+   "fix": "Use the English now on line 27."
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-016a-l34].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 misleading gloss",
+   "quote": "he can be acquired through",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-016a-l34",
+    "quote": "״מִכֶּסֶף מִקְנָתוֹ״"
+   },
+   "problem": "The passage is about how the slave acquires himself (goes free), as the baraita on lines 33-34 says; the unbolded gloss says he 'can be acquired' through money, the reverse transaction.",
+   "fix": "he can acquire himself (be redeemed) through money / with an item worth money",
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-016a-l34].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "note for his own money",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-016a-l34",
+    "quote": "דִּכְתַב לֵיהּ שְׁטָרָא אַדְּמֵיהּ"
+   },
+   "problem": "אדמיה means for his value (the price of his redemption), not 'his own money'.",
+   "fix": "note for his value"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 713,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "Verse citations in the shown English were checked from memory of the verses, not against a source text.",
+  "Rashi's page references (9a, 14b, 17b, 22b, Ketubot 43a) were not checked."
+ ]
+}

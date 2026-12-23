@@ -1,0 +1,272 @@
+{
+ "reviewId": "mc1-14b-c1",
+ "daf": "14b",
+ "pageReading": "Lines 1-2: the end of a baraita begun on 14a (a mesulyam with no heel). The Gemara answers: if so, the verse should write 'shoe'; why 'the shoe'? Learn two things. Lines 2-7: Mishnah: a Hebrew slave is acquired by money or document and goes free by years, Jubilee or deduction; a maidservant adds signs; a pierced slave is acquired by piercing and freed by Jubilee or the master's death. Lines 7-21: the source for money: sold to a non-Jew (7-10), sold to a Jew, from the maidservant's deduction (10-12), a male slave, by comparison (12-16), one who sells himself, by 'hired worker' (16-18), and for one who does not derive that, 'and if' joins the passages (18-21). Lines 21-31: which tanna does not derive it: a baraita, in which the first tanna separates one who sells himself from one sold by the court in four laws and Rabbi Elazar equates them. Lines 31-33: the Gemara suggests they dispute 'hired worker'. Lines 33-38: Rav Tavyumei in Abaye's name: all derive it, and they dispute 'he shall serve you six years'. Lines 38-41: the other side: you and not an heir; another 'he shall serve you'; that one is to appease the master. Lines 41-44: the first tanna on piercing: his ear, not that of one who sells himself. Line 45: 'and the other' is the catchword; the discussion is open.",
+ "findings": [
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three things",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "שמעת מינה תרתי"
+   },
+   "problem": "The Gemara says \"learn two from it\". These fields say three, and contradict the step label, the quiz answer and the page summary, which say two.",
+   "fix": "two things (and \"the two\" wherever the text says \"the three\")",
+   "id": "F1"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita (continued from 14a)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אם כן ניכתוב קרא"
+   },
+   "problem": "The baraita ends with \"which has no heel\". \"If so, let the verse write\" is the Gemara's answer to the challenge from the baraita, as this topic's own \"whats\" says.",
+   "fix": "Gemara",
+   "id": "F2"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong source: a verse called the Mishnah",
+   "quote": "let the Mishnah write",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "ניכתוב קרא"
+   },
+   "problem": "The Hebrew says \"let the verse write\". The argument is about the wording of a Torah verse, not of a Mishnah.",
+   "fix": "If so, let the verse write \"shoe\".",
+   "id": "F3"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "points to a Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "האי תנא הוא דתניא"
+   },
+   "problem": "The source is introduced by \"detanya\", so it is a baraita, as the summary and the steps say. The page calls it a Mishnah here.",
+   "fix": "points to a baraita",
+   "id": "F4"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "והכא בהאי קרא קמיפלגי"
+   },
+   "problem": "Nothing on the page speaks of later practice, and the same field says the amud does not decide.",
+   "fix": "Delete the sentence.",
+   "id": "F5"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "דכולי עלמא יליף שכיר שכיר"
+   },
+   "problem": "The lines state no ruling. The dispute is undecided and the discussion is unfinished on this amud, so the field must be empty. The added claim that the halacha follows this is invented.",
+   "fix": "Leave finalRuling empty.",
+   "id": "F6"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[10].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 speaker the lines do not name; same screen disagreement (P10)",
+   "quote": "Rav Tavyumei, in the name of Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "מאי טעמא דתנא קמא דאמר"
+   },
+   "problem": "After the back and forth of steps 8 to 10, given to the Gemara, a new question opens with no speaker named. The summary (\"The Gemara also gives the first tanna's source that one who sells himself is not pierced\") and the shown English (\"The Gemara asks\") give it to the Gemara. It could be read as a continuation of Rav Tavyumei's explanation, so this is doubtful.",
+   "fix": "Gemara",
+   "doubt": true,
+   "id": "F7"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "the severance gift, for they are written about \"is sold to you\". \"His master",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "והיה כסף ממכרו"
+   },
+   "problem": "The English belongs to Rashi line 50. This line quotes Leviticus 25 on the price of his sale.",
+   "fix": "as it is written (Leviticus 25), \"and the money of his sale shall be",
+   "id": "F8"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "as it is written (Leviticus 25), \"and the money of his sale shall be",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50
+    ],
+    "quote": "הענקה דגבי ימכר לך כתיבי"
+   },
+   "problem": "The English belongs to Rashi line 6. This line says that the severance gift too is written about \"is sold to you\", and opens the comment \"his master\".",
+   "fix": "the severance gift, for they are written about \"is sold to you\". \"His master",
+   "id": "F9"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "to appease [him] about the severance gift he gives him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57
+    ],
+    "quote": "דכולי עלמא יליף שכיר"
+   },
+   "problem": "The English belongs to Rashi line 62. This line ends the comment on \"does not derive\" and opens \"everyone derives\".",
+   "fix": "written about him. \"Everyone derives from 'hired worker',",
+   "id": "F10"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "written about him. \"Everyone derives from 'hired worker',",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62
+    ],
+    "quote": "להרצות על הענקו שלא יקשה בעיניו"
+   },
+   "problem": "The English belongs to Rashi line 57. This line explains \"to appease the master\" about the severance gift.",
+   "fix": "the master\" - to appease [him] about the severance gift he gives him, so that it should not be hard in his eyes, as the verse explains.",
+   "id": "F11"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 reversed word",
+   "quote": "there is a stringent side to him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "ויש בו צד קל שנמכר בעל כרחו"
+   },
+   "problem": "\"Tzad kal\" is a lenient (light) side, the opposite of stringent. Because of it he can be acquired more easily, with money alone.",
+   "fix": "there is a lenient side to him, that he is sold against his will.",
+   "id": "F12"
+  },
+  {
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-014b-l10].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 added gloss contradicted by the page",
+   "quote": "that applies to a male slave as well",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-014b-l10",
+    "quote": "מְלַמֵּד שֶׁמְּגָרַעַת"
+   },
+   "problem": "The Hebrew here says only that she deducts from her redemption. The added gloss says the rule already applies to a male slave, but the next segment says it is found only for a maidservant and asks \"a Hebrew slave, from where?\" (line 13).",
+   "fix": "Delete \"a halakha that applies to a male slave as well\".",
+   "doubt": true,
+   "id": "F13"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 585,
+  "rashiLinesChecked": 64,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Printed line breaks and letters against a scan of the page: no scan in the packet.",
+  "The rest of the baraita's discussion on 14a and the continuation on 15a, beyond the context lines."
+ ]
+}

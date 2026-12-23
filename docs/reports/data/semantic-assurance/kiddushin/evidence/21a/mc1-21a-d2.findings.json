@@ -1,0 +1,246 @@
+{
+ "reviewId": "mc1-21a-d2",
+ "daf": "21a",
+ "pageReading": "L1-3: resolution carried from 20b (this is the Rabbis, this Rabbi Shimon); two baraitot on borrowing and halves, same resolution. L3-4 mnemonic. L4-7 Rav Acha son of Rava to Rav Ashi refutes house/consecrator. L7-17 Rav Acha Sava rebuilds by common factor of field and house. L17-20 Mar Zutra to Ravina refutes (second year). L20-23 Ravina: Hebrew slave sold to gentile. L23-31 Rav Huna bar Chinana asks Rav Sheshet about relatives redeeming a walled-city house; answer: not redeemed. L31-35 objection from baraita; unwalled towns; written already; obligation per R. Eliezer. L36-43 baraita R. Yehoshua vs R. Eliezer. L43-46 Rabbis/Ravina to Rav Ashi: what is 'in all'; difficult. L46-49 Abaye objects; unwalled houses and field; closer relative first. L50-56 Hebrew slave sold to a Jew: Rabbi no; Rabbis open; baraita proof deflected to gentile's slave; objection that this is explicit; L57 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[4].speaker",
+    "sugyot[0].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8",
+   "quote": "Rav Acha son of Rav Ashi",
+   "problem": "The speaker is Rav Acha son of Rava and he addresses Rav Ashi; Rav Acha Sava also addresses Rav Ashi. The write-up swaps Rava and Rav Ashi.",
+   "fix": "Rav Acha son of Rava, to Rav Ashi; Rav Acha Sava, to Rav Ashi.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "רב אחא בריה דרבא לרב אשי"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "One Mishnah teaches",
+   "problem": "The two sources are baraitot (תני חדא ... ותניא אידך), not Mishnayot; the step's own label says baraitot.",
+   "fix": "One baraita teaches ... Another teaches ...",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "ותניא אידך אין לוה וגואל"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The page states no ruling. The topic is analytical and the field holds the write-up's own takeaway presented as halacha.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "עבד עברי הנמכר לעובד כוכבים יוכיח"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations",
+   "problem": "Nothing on the page or in Rashi speaks of later practice.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "בקרובים לא כתיב"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[10].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Huna bar Chinana, from a baraita",
+   "problem": "This question is asked by the Rabbis, or some say Ravina, to Rav Ashi. It is not Rav Huna bar Chinana and not a baraita.",
+   "fix": "The Rabbis (some say Ravina), to Rav Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "אמרי ליה רבנן לרב אשי"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[15].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehoshua, in a baraita",
+   "problem": "The answer is the Gemara's, citing Rav Nachman bar Yitzchak. Rabbi Yehoshua does not speak here.",
+   "fix": "Gemara, citing Rav Nachman bar Yitzchak",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49
+    ],
+    "quote": "כדאמר רב נחמן בר יצחק"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "is redeemed by seven",
+   "problem": "Rabbi's words are redeemed by six (נגאל בשש), not seven.",
+   "fix": "is redeemed by six",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     52
+    ],
+    "quote": "מי שאינו נגאל באלה נגאל בשש"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en",
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "\"An obligation\" - and this [verse]",
+   "problem": "The English of Rashi lines 3 and 52 is exchanged: each translates the other line's Hebrew.",
+   "fix": "rashi[3]: cities we learn \"redemption\", \"redemption\" from an ancestral field. And that which I said, that [for] a house; rashi[52]: \"An obligation\" - and this [verse], \"if he has no redeemer\", he expounds",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "חומה גמרינן גאולה גאולה משדה אחוזה"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en",
+    "rashi[66].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "\"One who is not redeemed by these is redeemed by six\" -",
+   "problem": "The English of Rashi lines 17 and 66 is exchanged.",
+   "fix": "rashi[17]: without redemption. \"I too will bring one who consecrates\" -; rashi[66]: \"One who is not redeemed by these is redeemed by six\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "בלא פדיון: אף אני אביא מקדיש"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en",
+    "rashi[64].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "comes first, as here, where it specifies his uncle first",
+   "problem": "The English of Rashi lines 37 and 64 is exchanged.",
+   "fix": "rashi[37]: a gezerah shavah to learn from, it was written about one matter,; rashi[64]: comes first, as here, where it specifies his uncle first, and if",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "למגמר אחדא מילתא הוא דכתיב"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-021a-l50].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation that changes the meaning",
+   "quote": "Rabbi Yehuda HaNasi holds that a Hebrew slave sold to a gentile",
+   "problem": "The dilemma and Rabbi's statement concern a Hebrew slave sold to a Jew: the conclusion that he is not redeemed (לא מיפרק) is about that slave. A slave sold to a gentile is redeemed by relatives (Leviticus 25:48-49). Rashi 67 and the write-up agree.",
+   "fix": "Rabbi Yehuda HaNasi holds that a Hebrew slave sold to a Jew cannot be redeemed by his relatives.",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-021a-l50",
+    "quote": "אַלְמָא לָא מִיפְּרֵק"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[59].en"
+   ],
+   "severity": "S3",
+   "rule": "P7",
+   "quote": "it comes to teach us that they are redeemed by relatives",
+   "problem": "The words 'comes to teach us' (בא ללמדנו) are printed on Rashi line 60, not on line 59, and line 60's English omits them.",
+   "fix": "Move 'it comes to teach us' to line 60."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 581,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Hebrew letters against a scan of the printed page",
+  "Verse texts were checked from memory, not against an external source"
+ ]
+}

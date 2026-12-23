@@ -1,0 +1,218 @@
+{
+ "reviewId": "mc1-21a-c2",
+ "daf": "21a",
+ "pageReading": "Lines 1-3: the Gemara (closing 20b's answer) says one source is the Rabbis, one R. Shimon; two baraitot on borrowing to redeem and redeeming in halves, same resolution. Lines 3-4 mnemonic. 4-7: R. Acha b. Rava to Rav Ashi refutes house->consecration (house weak: not redeemable forever). 7-16: R. Acha Sava to Rav Ashi: rebuild by common factor of ancestral field and walled-city house. 17-20: Mar Zutra b. R. Mari to Ravina: both weak in second year. 20-23: Ravina: Hebrew slave sold to non-Jew proves it. 23-31: R. Huna b. Chinana asks R. Sheshet whether relatives redeem a walled-city house (gezerah shavah geulato); answer: not. 31-35: objection from baraita 'in all' (houses, slave); answer unwalled towns; written explicitly; answer: makes it obligatory per R. Eliezer. 36-43: baraita: R. Yehoshua optional, R. Eliezer obligation. 43-46: Sages/Ravina to Rav Ashi: what is 'in all' on the unwalled reading; kashya. 46-49: Abaye objects from 'yigalenu' x3; answer unwalled houses and ancestral field; written explicitly; answer per R. Nachman b. Yitzchak: closer relative first. 50-56: where was that said: on whether a Hebrew slave sold to a Jew is redeemed by relatives; not a question per Rabbi; per Rabbis open; proof from 'in all' rejected (sold to non-Jew); objection that it is explicit; page breaks off at catchword (57).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: sentence about later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "ואין לוה וגואל וגואל לחצאין"
+   },
+   "problem": "Nothing on the amud or in its Rashi says any later practice followed; the lines end with Ravina's reply and move on to Rav Huna's question.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer: baraita called Mishnah",
+   "quote": "One Mishnah teaches",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "ותניא אידך אין לוה וגואל"
+   },
+   "problem": "The two sources are baraitot (תני חדא ... ותניא אידך), not Mishnayot; the step's own label and speaker say baraitot.",
+   "fix": "One baraita teaches: ... Another teaches: ..."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Acha son of Rava, to Rav Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "הא רבנן הא ר\"ש"
+   },
+   "problem": "The answer 'not difficult: Rabbis / Rabbi Shimon' is the anonymous Gemara's. Rav Acha son of Rava first speaks after the mnemonic, on line 4, to raise a refutation.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].argumentFlow[8].speaker",
+    "sugyot[1].argumentFlow[10].speaker",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[1].question",
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker: Rav Ashi and Rabbi Yehoshua exchanged",
+   "quote": "A baraita gives his dispute with Rav Ashi, who says that it is optional.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "שהרשות בידו דברי רבי יהושע"
+   },
+   "problem": "The baraita's view that redemption is optional is Rabbi Yehoshua's, not Rav Ashi's; and the 'in all' question is put to Rav Ashi (lines 43-44), not to Rabbi Yehoshua.",
+   "fix": "Name Rabbi Yehoshua as the disputant of Rabbi Eliezer (steps and quiz included), and 'The Sages, or some say Ravina, to Rav Ashi' for step 11."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "a link between three verses that share a word",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "גאולתו גאולתו משדה"
+   },
+   "problem": "The gezerah shavah links two occurrences of 'his redemption' (the house and the ancestral field), not three verses.",
+   "fix": "a link between two verses that share a word"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[12].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara, citing Rav Nachman bar Yitzchak",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46
+    ],
+    "quote": "איתיביה אביי מה ת\"ל"
+   },
+   "problem": "The objection from the baraita on 'shall redeem him' three times is raised by Abaye; Rav Nachman bar Yitzchak appears only in the final answer on line 49.",
+   "fix": "Abaye, from a baraita"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line on an unresolved, open discussion",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     53
+    ],
+    "quote": "או דילמא יגאלנו לזה ולא"
+   },
+   "problem": "The amud states no ruling; the question according to the Rabbis is left open at the foot of the page, and the field even presents a question as the halacha.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en",
+    "rashi[65].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English exchanged between two lines",
+   "quote": "he has no uncle, his uncle's son, and if not, one of his other blood relatives.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "כדאשכחן בשדה אחוזה"
+   },
+   "problem": "The English of Rashi lines 28 and 65 is swapped: line 28 says 'as we find with an ancestral field: and his redeemer', line 65 lists uncle's son and other blood relatives.",
+   "fix": "Exchange the two English lines back."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en",
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English exchanged between two lines",
+   "quote": "Israel exists, he is a relative of his.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "ומצא כדי גאולתו"
+   },
+   "problem": "The English of Rashi lines 35 and 49 is swapped: line 35 quotes 'and he finds enough for his redemption', line 49 says 'Israel exists, he is his relative; rather, he has'.",
+   "fix": "Exchange the two English lines back."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[54].en",
+    "rashi[59].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English exchanged between two lines",
+   "quote": "It might enter your mind [that] it comes to teach us that they are redeemed by relatives.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54
+    ],
+    "quote": "ואין הגאולה מוטלת אלא"
+   },
+   "problem": "The English of Rashi lines 54 and 59 is swapped: line 54 says redemption is placed only on the closest relative, line 59 says 'in this order; it might enter your mind they are redeemed by relatives'.",
+   "fix": "Exchange the two English lines back."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 276,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 23
+ },
+ "notChecked": [
+  "Verse wording beyond what the page and Rashi quote was checked from memory of Leviticus 25 only; print letters were not compared with a scan."
+ ]
+}

@@ -1,0 +1,274 @@
+{
+ "reviewId": "mc1-14a-d2",
+ "daf": "14a",
+ "pageReading": "Lines 1-8: the verse 'yevamah yavo aleha ... le-isha'; suggestion that she is like a wife in all ways, rejected by a baraita from 'veyibmah' (intercourse, not money or document, completes); then the suggestion that the word teaches against her will; answer: the verse would have said 'veyibem', so two lessons. Lines 8-18: source for chalitza from 'and his name shall be called in Israel'; objection that 'Israel' is for Rav Shmuel bar Yehuda's teaching (Jewish court), answered that it is written twice; objection from Rabbi Yehuda's account before Rabbi Tarfon, answered from 'venikra shemo'. Lines 18-25: death of the yavam permits by kal vachomer from a married woman; objection from get, answered by chalitza; objection that the one who forbids permits, answered by Rav Ashi. Lines 25-33: kal vachomer for chalitza of a wife, rejected by 'sefer keritut'; kal vachomer for get of a yevama, rejected by 'kacha'. Lines 33-42: challenge from Yom Kippur goats and the baraita. Lines 42-45: 'lah' and not for a yevama; needed for lishmah and not for her and another. Lines 45-49: 'naal'; challenged from the baraita on 'naalo', listing unfit shoes, cut off; line 50 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rabbi Yehuda taught",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "רב שמואל בר יהודה"
+   },
+   "problem": "The teaching that 'in Israel' means a court of Israel is taught by Rav Shmuel bar Yehuda, not Rabbi Yehuda.",
+   "fix": "It is needed for what Rav Shmuel bar Yehuda taught; speaker: Gemara, citing Rav Shmuel bar Yehuda."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Shmuel bar Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "אמר רבי יהודה פעם אחת היינו"
+   },
+   "problem": "The account of sitting before Rabbi Tarfon is told by Rabbi Yehuda, not by Rav Shmuel bar Yehuda.",
+   "fix": "Rabbi Yehuda said: once we were sitting before Rabbi Tarfon; speaker: Rabbi Yehuda, in a baraita cited by the Gemara."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "שכן יוצאה בגט"
+   },
+   "problem": "The objection from the bill of divorce is the anonymous Gemara's. Rav Ashi is named only later (line 24), answering the second objection.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "why the Mishnah chose",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "לימא קרא ויבם"
+   },
+   "problem": "The Gemara asks about the wording of the verse, not of the Mishnah.",
+   "fix": "the Gemara asks why the verse says \"veyibmah\"."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "between the three women",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "יבמה שהיא בלאו"
+   },
+   "problem": "Only two women are compared, a married woman and a yevama.",
+   "fix": "between the two women"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learnerQuestion"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "becomes forbidden when the yavam dies",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "מיתת הבעל מתירתה יבמה"
+   },
+   "problem": "The yavam's death permits the yevama; it does not forbid her.",
+   "fix": "How do we know that a yevama becomes permitted when the yavam dies?"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "יבם אוסרה יבם שרי לה"
+   },
+   "problem": "Nothing on the page speaks of doubt or of a rule of stringency.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "מיתת הבעל מתירתה יבמה"
+   },
+   "problem": "The lines give a kal vachomer and objections to it; they state no halachic ruling in so many words.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "and if he cast a lot on them they are not fixed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "מאי ויבמה למילף"
+   },
+   "problem": "The line says: 'veyibem'; why 'veyibmah'? To learn also against her will. The English belongs to another line.",
+   "fix": "\"veyibem\". Why \"veyibmah\"? To learn also \"against her will\"."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "To learn also \"against her will\".",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "ואם הטיל עליהם גורל"
+   },
+   "problem": "The line says that if he cast a lot on them (the birds) they are not fixed. The English belongs to line 6.",
+   "fix": "and if he cast a lot on them they are not fixed"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed meaning",
+   "quote": "does she become forbidden",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "ולעולם לא משתריא"
+   },
+   "problem": "משתריא means she becomes permitted; with line 12 the English says she never becomes forbidden.",
+   "fix": "does she become permitted."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed meaning",
+   "quote": "she would have been forbidden",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "מיית הבעל אישתריא לה"
+   },
+   "problem": "אישתריא means she would have been permitted.",
+   "fix": "the husband died she would have been permitted."
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-014a-l23].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 added gloss that contradicts Rashi",
+   "quote": "renders her permitted</b> through <i>ḥalitza</i>",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-014a-l23",
+    "quote": "יָבָם אוֹסְרָהּ, יָבָם שָׁרֵי לַהּ"
+   },
+   "problem": "The argument concerns the yavam's death, and Rashi (lines 23-25) explains that the yavam permits her when he dies. The added 'through halitza' says otherwise.",
+   "fix": "the yavam permits her, by his death.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 610,
+  "rashiLinesChecked": 57,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Printed Hebrew letters against a Vilna scan.",
+  "Layout of line breaks against the print."
+ ]
+}

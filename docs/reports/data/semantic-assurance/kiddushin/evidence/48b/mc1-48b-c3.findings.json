@@ -1,0 +1,337 @@
+{
+ "reviewId": "mc1-48b-c3",
+ "daf": "48b",
+ "pageReading": "Lines 1-2: continuing from 48a, one holds a wage is owed only at the end, the other from beginning to end. 2-7: second version: all agree on wage from beginning to end and that a loan does not betroth; dispute is whether a craftsman acquires in the improvement of the vessel. 7-12: third version: all agree he does not acquire; he added a jewel of his own, and the dispute is whether his mind is on the perutah or the loan. 12-20: this is a dispute of tannaim: first tanna, past work not betrothed, future work betrothed; Rabbi Natan, neither; Rabbi Yehuda HaNasi, neither, but with an added jewel betrothed. 20-23: first tanna and Rabbi Natan differ on the wage; Rabbi Natan and Rabbi Yehuda HaNasi differ on loan and perutah. 24-29: Mishnah: wine/honey, silver/gold, rich/poor, each both ways, not betrothed; Rabbi Shimon: misled to her advantage, betrothed. 29-33: three baraitot on 'this cup' (both; cup only; contents only), resolved as water, wine, tzihara; Rashi does the matching. 33-38: question on Rabbi Shimon from wine and vinegar. 39-44: Rav Shimi bar Ashi reports Abaye: a man's agent told to lend a silver dinar lent gold; strict or showing a place. 44-47: three wording difficulties. 47-52: Rava with Rabbi Chiyya bar Avin: the woman's agent for receiving; 'found' because it was wrapped in a cloth. 52-54: Abaye: Rabbi Shimon, Rabban Shimon ben Gamliel and Rabbi Elazar all hold showing a place; the Mishnah for Rabban Shimon ben Gamliel is cut off; line 54 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "Rabbi Yehuda HaNasi disagrees with Rabbi Natan about the wage itself",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     19
+    ],
+    "quote": "בין בשכר שעשיתי בין בשכר שאעשה עמך אינה מקודשת"
+   },
+   "problem": "On the wage itself both say she is not betrothed, for past and for future work. The Gemara names only a loan and a perutah as what divides them. It also contradicts this topic's own misconception correction.",
+   "fix": "In the baraita, Rabbi Yehuda HaNasi agrees with Rabbi Natan about the wage itself."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added general rule beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "ולא קשיא הא במיא הא בחמרא הא בציהרא"
+   },
+   "problem": "Nothing on these lines speaks of doubt or of stringency. The Gemara only assigns each baraita to a different liquid.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "give four different answers",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     32
+    ],
+    "quote": "תני חדא בו ובמה שבתוכו ותניא אידך בו ולא במה שבתוכו ותניא אידך במה שבתוכו ולא בו"
+   },
+   "problem": "There are three baraitot and three answers, not four.",
+   "fix": "Three baraitot on the same words give three different answers."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "four baraitot",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     32
+    ],
+    "quote": "תני חדא בו ובמה שבתוכו ותניא אידך בו ולא במה שבתוכו ותניא אידך במה שבתוכו ולא בו"
+   },
+   "problem": "The Gemara brings three baraitot (one, another, another) and answers with three liquids. The takeaway also says 'four ways'.",
+   "fix": "three baraitot (and in the takeaway: taken in three ways)"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.resolution"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Rashi's explanation given to the Gemara)",
+   "quote": "The Gemara states that with water it is the cup",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "במיא. דלא חשיבא (היא) ולא היתה דעתה אלא בכלי"
+   },
+   "problem": "The Gemara only says that one speaks of water, one of wine and one of tzihara. Which liquid goes with which baraita is said by Rashi.",
+   "fix": "Rashi explains that with water it is the cup, with wine it is the contents, and with tzihara it is both."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "ולא קשיא הא במיא הא בחמרא הא בציהרא"
+   },
+   "problem": "The lines state no halachic ruling; they only reconcile the baraitot. The bottom line must be empty.",
+   "fix": "Empty string."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[2].speaker",
+    "sugyot[3].argumentFlow[2].text",
+    "sugyot[3].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Chiyya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "אמר רב שימי בר אשי אשכחתיה לאביי"
+   },
+   "problem": "The one who found Abaye explaining it to his son is Rav Shimi bar Ashi, not Rabbi Chiyya.",
+   "fix": "Rav Shimi bar Ashi"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[5].speaker",
+    "sugyot[3].argumentFlow[5].text",
+    "sugyot[3].argumentFlow[6].speaker",
+    "sugyot[3].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name, P8",
+   "quote": "Rav Shimi bar Ashi bar Avin",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "אני וארי שבחבורה תרגימנא ומנו ר' חייא בר אבין"
+   },
+   "problem": "The lion of the group who explained it with Rava is Rabbi Chiyya bar Avin.",
+   "fix": "Rabbi Chiyya bar Avin"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[9].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava, with Rabbi Chiyya bar Avin",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     52,
+     53
+    ],
+    "quote": "אמר אביי ר\"ש ורשב\"ג ור\"א כולהו סבירא להו מראה מקום הוא לו ר\"ש הא דאמרן רשב\"ג דתנן"
+   },
+   "problem": "These words are the continuation of Abaye's statement about the three Sages, with no new speaker.",
+   "fix": "Abaye"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 (English belongs to another line)",
+   "quote": "she wanted only one of silver, for there is",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "דכל מה שמשביח אינו מלוה על"
+   },
+   "problem": "The English does not translate this line; it is the English of Rashi line 59.",
+   "fix": "etc.\", for whatever he improves is not a loan owed by"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[59].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 (English belongs to another line)",
+   "quote": "for whatever he improves is not a loan owed by",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59
+    ],
+    "quote": "לא היתה חפיצה אלא בשל כסף"
+   },
+   "problem": "The English does not translate this line; it is the English of Rashi line 10.",
+   "fix": "she wanted only one of silver, for there is"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 (English belongs to another line)",
+   "quote": "on his side, where he said to an agent, etc. The first tanna",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "ובמה שבתוכו. בשניהם זכתה"
+   },
+   "problem": "The English does not translate this line; it is the English of Rashi line 46.",
+   "fix": "and with what is in it\" - she acquired both of them,"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 (English belongs to another line)",
+   "quote": "she acquired both of them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "גבי דידיה דאמר לשליח כו'"
+   },
+   "problem": "The English does not translate this line; it is the English of Rashi line 29.",
+   "fix": "on his side, where he said to an agent, etc. The first tanna"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 (English belongs to another line)",
+   "quote": "\"if he misled him\" is what it should say",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "ומוכר ומשנה בבבא בתרא היא"
+   },
+   "problem": "The English does not translate this line; it is the English of Rashi line 56.",
+   "fix": "and the seller; and it is a Mishnah in Bava Batra."
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 (English belongs to another line)",
+   "quote": "and the seller; and it is a Mishnah in Bava Batra.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56
+    ],
+    "quote": "אם הטעהו מבעי ליה ועוד נמצא של"
+   },
+   "problem": "The English does not translate this line; it is the English of Rashi line 40.",
+   "fix": "\"if he misled him\" is what it should say. And also, \"it was found to be of"
+  },
+  {
+   "id": "F16",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-048b-l07].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 gloss does not match the Hebrew pronoun",
+   "quote": "whether her intention is to become betrothed with the payment for the work",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-048b-l07",
+    "quote": "מִלְוָה וּפְרוּטָה, דַּעְתֵּיהּ"
+   },
+   "problem": "The Hebrew speaks of his mind (masculine), as the bold words of the same segment say; the unbolded gloss turns it into the woman's intention.",
+   "fix": "whether his intention is to betroth her with the payment for the work",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 607,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Tosefta citation numbers in the shown English (3:4 and 2:3): the Tosefta is not in the packet.",
+  "The Bava Batra page numbers in the shown English were judged only from general knowledge, not from a text in the packet."
+ ]
+}

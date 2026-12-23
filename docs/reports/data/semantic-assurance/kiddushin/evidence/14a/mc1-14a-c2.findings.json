@@ -1,0 +1,223 @@
+{
+ "reviewId": "mc1-14a-c2",
+ "daf": "14a",
+ "pageReading": "L1-8: the verse 'yevamah yavo aleha... le-ishah'; the Gemara suggests she is like a wife in all respects; a baraita learns from veyibmah that intercourse, not money or document, completes her; the Gemara suggests veyibmah teaches against her will, and answers that veyibem would have sufficed, so two things. L8-18: chalitza, source 'venikra shemo beYisrael': she is permitted to all Israel; objection from Rav Shmuel bar Yehuda (court of Israel), answered by two 'beYisrael'; objection from Rabbi Yehuda's baraita on Rabbi Tarfon, answered from 'venikra shemo'. L18-25: death of the yavam by kal vachomer from a married woman; two objections (get; she who forbids permits), answered by chalitza and by Rav Ashi. L25-33: reverse kal vachomer for a married woman via chalitza, rejected by 'sefer keritut'; get for a yevama, rejected by 'kacha'. L33-42: challenge from Yom Kippur goats (baraita: lot, not name), so a verse is needed. L42-45: 'lah' for her and not a yevama; lishmah objection; two 'lah', both needed. L45-50: 'naal'; needed for the baraita on any person's shoe and a fitting shoe; list breaks off; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7: reversed permitted / forbidden",
+   "quote": "the husband died she would have been forbidden",
+   "problem": "Rashi says אישתריא, she would have been permitted. The English says the opposite and destroys Rav Ashi's answer.",
+   "fix": "the husband died she would have been permitted.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "הבעל אישתריא לה"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7: reversed indispensable / dispensable",
+   "quote": "makes the matter dispensable",
+   "problem": "Rashi says every 'statute' is עיכובא, which makes the matter indispensable.",
+   "fix": "and every \"statute\" makes the matter indispensable.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "וכל חוקה עיכובא הוא"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en",
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7: the English of two Rashi lines is exchanged",
+   "quote": "\"Excluding\" - a large shoe in which he cannot walk.",
+   "problem": "Line 31 (the goat named sin offering) shows the English of line 56 (the large shoe), and line 56 shows the English of line 31.",
+   "fix": "rashi[31]: \"it by the name 'sin offering', it is not fixed by that,\"; rashi[56]: \"'Excluding' - a large shoe in which he cannot walk.\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "עליו שם חטאת אינו נקבע בכך"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title"
+   ],
+   "severity": "S1",
+   "rule": "S1: reversed permitted / forbidden",
+   "quote": "Chalitza forbids her to all of Israel",
+   "problem": "The Gemara says that once the shoe is removed she is permitted to all of Israel.",
+   "fix": "Chalitza permits her to all of Israel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "הותרה לכל ישראל"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer: Rashi's explanation credited to the Gemara",
+   "quote": "The Gemara states the question: perhaps chalitza is only a commandment placed on her",
+   "problem": "The Gemara asks only מנלן. The 'perhaps it is only a commandment' framing is Rashi's.",
+   "fix": "Rashi explains the question: perhaps chalitza is only a commandment placed on her, and she never becomes permitted.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "דילמא מצות חליצה"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "a difference between the three women",
+   "problem": "Only two women are compared, a married woman and a yevama.",
+   "fix": "Each time a difference between the two women is raised",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "מיתת הבעל מתירתה יבמה"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "problem": "Nothing on the page or in Rashi concerns doubts or any rule of stringency.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "יבם אוסרה יבם שרי לה"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "problem": "This step is Rav Ashi's answer (אמר רב אשי); the step is labelled as the anonymous Gemara.",
+   "fix": "Rav Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "אמר רב אשי"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1: direction of the argument reversed",
+   "quote": "and accepts it from the words \"a document of severance\"",
+   "problem": "The Gemara rejects the kal vachomer because of 'a document of severance'; it does not accept it.",
+   "fix": "and rejects it from the words \"a document of severance\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "ספר כריתות ספר כורתה ואין דבר אחר כורתה"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3: bottom line must be empty for an unresolved discussion",
+   "quote": "The halacha follows this conclusion:",
+   "problem": "The amud states no ruling and the topic is left open (the resolution says so); the bottom line presents an open question as halacha.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "והאי נעל להכי הוא דאתא"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S3",
+   "rule": "S3 secondary image detail not on the page",
+   "quote": "bringing his yevama into his home as his wife",
+   "problem": "The lines speak of intercourse completing the acquisition, not of bringing her into his home.",
+   "fix": "A yavam and his yevama as husband and wife, beside a coin and a document set aside",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 610,
+  "rashiLinesChecked": 57,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna scan",
+  "the previous amud beyond the context lines given"
+ ]
+}

@@ -1,0 +1,270 @@
+{
+ "reviewId": "mc1-46b-c2",
+ "daf": "46b",
+ "pageReading": "Line 1: end of Rava's inference from 46a that money in general (of a betrothal that did not take effect) is returned. Lines 1-9: it was stated, one who betroths his sister: Rav says the money is returned (he knows betrothal does not take effect and gave it as a deposit; he did not say so because he thought she would not accept), Shmuel says it is a gift (he did not say so because it would embarrass her). Lines 10-13: Ravina objects from the teaching that challah separated as flour is not challah and is stolen property in the priest's hand; why not a gift. Lines 13-16: a ruin would come of it: the priest may knead it with less than the measure and eat tevel. Lines 17-20: but he knows; he knows the rule, not the reason (priest's trouble, which he waived). Lines 20-25: let it be terumah and separate from elsewhere, as in the perforated vessel case; two vessels he listens, one vessel not. Lines 25-31: alternatively the priest listens but the householder thinks his dough is in order; same know-and-not-know, the priest accepted the trouble. Lines 31-34: let it be terumah and separate again, as from unperforated for perforated; already answered. Lines 34-37: but from the cucumber and melon Mishnah he does listen; there it is proper terumah by Torah law. Lines 37-42: from Rabbi Ilai, who derives from Numbers 18:32 that bad separated for good is terumah. Lines 42-43: Rava said, left open; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].argumentFlow[2].label",
+    "sugyot[3].argumentFlow[2].text",
+    "sugyot[3].argumentFlow[3].speaker",
+    "sugyot[3].argumentFlow[4].speaker",
+    "sugyot[3].argumentFlow[5].label",
+    "sugyot[3].argumentFlow[5].speaker",
+    "sugyot[3].argumentFlow[5].text",
+    "sugyot[3].finalRuling",
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P8",
+   "quote": "This follows Rava, who asks how we know",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "מדרבי אלעאי דא\"ר אלעאי מנין לתורם"
+   },
+   "problem": "Rabbi Ilai and Rava are exchanged throughout the topic. The derivation from the verse is Rabbi Ilai's, and the statement that begins at the foot of the amud is Rava's (line 42, אמר רבא). The summary says this correctly, so the screen also contradicts itself.",
+   "fix": "Attribute the derivation (question, verse, conclusion, ruling, quiz) to Rabbi Ilai, and the closing 'said' to Rava."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Ilai",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "ולא צאית והתנן התורם"
+   },
+   "problem": "The objection from the Mishnah about the cucumber and melon is raised by the anonymous Gemara, not by Rabbi Ilai.",
+   "fix": "Gemara, citing a Mishnah"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[4].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states: if you set apart the bad part of it, you will bear sin.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     70,
+     70
+    ],
+    "quote": "את חלבו. לא תשאו חטא הא אם תרימו את הרעה"
+   },
+   "problem": "The Gemara does not say this; it is Rashi's inference from the verse.",
+   "fix": "Rashi explains: if you set apart the bad part of it, you will bear sin."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "with three vessels he listens",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "בתרי מאני צאית"
+   },
+   "problem": "The Gemara says two vessels (בתרי מאני), not three.",
+   "fix": "with two vessels he listens"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line the lines do not state",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     27
+    ],
+    "quote": "ואיבעית אימא לעולם כהן מיצת ציית"
+   },
+   "problem": "This is an alternative explanation (ואיבעית אימא); the page states no halachic ruling that follows it.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "יודע ואינו יודע יודע שאין מפריש"
+   },
+   "problem": "Nothing on the page speaks of doubt or a general rule of stringency.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "separating from what is obligated for what is liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53,
+     53
+    ],
+    "quote": "מן החיוב על הפטור"
+   },
+   "problem": "Rashi says from what is obligated for what is exempt; 'liable' reverses it.",
+   "fix": "separating from what is obligated for what is exempt"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term; P7",
+   "quote": "for the priest is not exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54,
+     55
+    ],
+    "quote": "שאין הכהן חייב להחזירה"
+   },
+   "problem": "The Hebrew says the priest is not obligated (to return it), the opposite of 'not exempt'.",
+   "fix": "for the priest is not obligated"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not match the line",
+   "quote": "to return it. \"And it may not be eaten\" - by the priest",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18,
+     18
+    ],
+    "quote": "לגולגולת והעומר עשירית האיפה"
+   },
+   "problem": "The English belongs to line 55; this line is about the omer per head being a tenth of an ephah.",
+   "fix": "for each head\". And the omer is a tenth of the eifah,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not match the line",
+   "quote": "for each head\". And the omer is a tenth of the eifah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55,
+     55
+    ],
+    "quote": "להחזירה: ולא תאכל. לכהן דהא טבל גמור הוא"
+   },
+   "problem": "The English belongs to line 18; this line says it may not be eaten by the priest because it is complete tevel.",
+   "fix": "to return it. \"And it may not be eaten\" - by the priest, for it is complete tevel, on which there did not take effect the name of"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not match the line",
+   "quote": "for it has been exempted. \"When you set apart its best\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45,
+     45
+    ],
+    "quote": "תרומה ולא תאכל עד שיפרוש עליה"
+   },
+   "problem": "The English belongs to line 70; this line reads 'terumah, and let it not be eaten until he separates for it'.",
+   "fix": "terumah, and let it not be eaten until he separates for it"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[70].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not match the line",
+   "quote": "terumah, and let it not be eaten until he separates for it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     70,
+     70
+    ],
+    "quote": "דהא איפטרו: בהרימכם את חלבו"
+   },
+   "problem": "The English belongs to line 45; this line is about the rest having been exempted and the verse about bearing sin.",
+   "fix": "for it has been exempted. \"When you set apart its best\" - you shall not bear sin; so if you set apart the bad part of it, you will bear sin. If it is not holy, why would there be bearing of sin?"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 250,
+  "rashiLinesChecked": 71,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "The text of the Mishnayot and verses outside the packet was not looked up; checked only against the page and Rashi.",
+  "Rashi's measure arithmetic was checked as translation, not recalculated against outside sources."
+ ]
+}

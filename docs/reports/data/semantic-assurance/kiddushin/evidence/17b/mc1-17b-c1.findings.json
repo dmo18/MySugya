@@ -1,0 +1,283 @@
+{
+ "reviewId": "mc1-17b-c1",
+ "daf": "17b",
+ "pageReading": "Line 1 ends the 17a discussion: one master excludes money, the other mules. Lines 2-10: baraita on the severance gift; first opinion, a gift in any case (doubled verb) with 'has blessed you' setting it according to the blessing; Rabbi Elazar ben Azarya, only if the house was blessed because of him, and the doubled verb is ordinary speech. Lines 10-14: baraita, Hebrew slave serves son not daughter; maidservant, pierced slave and one sold to a non-Jew serve neither. Lines 14-29: source for the first law, a baraita: 'serve you' excludes heirs, 'six years he shall serve' includes the son; son preferred over brother (designation, ancestral field) against yibum, which applies only without a son; Gemara asks why not two against one, and answers that the field too is learned from that refutation. Lines 29-40: maidservant, Rabbi Padda from the comparison to the pierced slave; objection, the verse is needed for the severance gift (baraita, which rules out piercing from 'the slave'); answer, 'you shall do' teaches both. Lines 40-43: pierced slave from 'he shall serve him forever'; sold to a non-Jew, Chizkiyah from 'with his purchaser'. Lines 43-55: Rava, a non-Jew inherits his father by Torah law; a convert inherits a non-Jew by the law of the Sages, shown from the mishnah on dividing idols and money, a decree lest he return to his ways, supported by a baraita (heirs yes, partners forbidden); a non-Jew or convert does not inherit a convert at all, shown from the mishnah on a debt to a convert; a baraita says the Sages are pleased, and the answer distinguishes cases: conception and birth not in sanctity; the second case is cut off at the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three opinions are set side by side",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "ר' אלעזר בן עזריה אומר"
+   },
+   "problem": "The baraita has two opinions, the first opinion (lines 2-6) and Rabbi Elazar ben Azarya (lines 6-10), not three. The rest of the topic also speaks of two.",
+   "fix": "The two opinions are set side by side, and these lines do not decide between them."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states it differently: if the house was blessed greatly because of him, add to his gift",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "אם נתברך הבית בשבילו הרבה תוסיף על הענקו"
+   },
+   "problem": "This explanation is Rashi's (Rashi 2-4). The baraita in the Gemara says only \"all in accordance with the blessing, give him\".",
+   "fix": "Rashi explains it differently: if the house was blessed greatly because of him, add to his gift, and if not, do not give less than what is written."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim, nothing beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "שדה אחוזה נמי מהאי פירכא הוא דקא נפקא ליה לתנא"
+   },
+   "problem": "Nothing on these lines states or derives a general rule about doubts. The unit ends with the source of the ancestral field law.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Mishnah raises this possibility and rejects it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "דתנו רבנן ועבדך שש שנים לך ולא ליורש אתה אומר לך ולא ליורש או אינו אלא לך"
+   },
+   "problem": "The passage is a baraita (דתנו רבנן), not a Mishnah. The argument steps correctly say Baraita.",
+   "fix": "The baraita raises this possibility and rejects it"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Chizkiyah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "אמר רבי פדא דאמר קרא"
+   },
+   "problem": "The comparison of the maidservant to the pierced slave is said by Rabbi Padda. Chizkiyah speaks only on line 42, about the slave sold to a non-Jew.",
+   "fix": "Rabbi Padda"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "But when they became partners, it is permitted.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     51
+    ],
+    "quote": "כשירשו אבל כשנשתתפו אסור"
+   },
+   "problem": "The baraita says it is forbidden for partners. The rest of the topic also says forbidden.",
+   "fix": "But when they became partners, it is forbidden."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: In Rava's statement",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "אמר רבא דבר תורה"
+   },
+   "problem": "The page never says that the halacha follows Rava. The topic's own resolution also says that the discussion stays open on this amud, so under P3 the field should be empty.",
+   "fix": "Leave the field empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 wrong line translated",
+   "quote": "\"and he shall serve him\": him and not a son. \"To grant a severance gift\" - in the verse",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "ייעדנה: ולשדה אחוזה. המקדיש"
+   },
+   "problem": "The English belongs to Rashi 50. This line ends the verse about designating her for his son and opens the comment on the ancestral field.",
+   "fix": "he designates her\". \"And for an ancestral field\" - one who consecrates"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 wrong line translated",
+   "quote": "he designates her\". \"And for an ancestral field\" - one who consecrates",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50
+    ],
+    "quote": "ועבדו לו ולא לבן: להעניק. בקרא"
+   },
+   "problem": "The English belongs to Rashi 13. This line says \"and he shall serve him\", him and not a son, and opens the comment on the severance gift.",
+   "fix": "\"and he shall serve him\": him and not a son. \"To grant a severance gift\" - in the verse"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 wrong line translated",
+   "quote": "about the severance gift. \"By Torah law\" - since it was necessary",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "חומר שעורים בחמשים שקל כסף"
+   },
+   "problem": "The English belongs to Rashi 56. This line gives the redemption price of the field: a chomer of barley for fifty shekels of silver.",
+   "fix": "a chomer of barley, for fifty shekels of silver,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 wrong line translated",
+   "quote": "a chomer of barley, for fifty shekels of silver,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56
+    ],
+    "quote": "אהענק: דבר תורה. מדאיצטריך"
+   },
+   "problem": "The English belongs to Rashi 15. This line ends the comment on the severance gift and opens the one on \"By Torah law\".",
+   "fix": "about the severance gift. \"By Torah law\" - since it was necessary"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 reversed ruling",
+   "quote": "it is permitted\" - to exchange them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "אסור. להחליפם דקמתהני מאיסורי"
+   },
+   "problem": "Rashi's heading word is אסור, forbidden. The reason he gives, benefit from forbidden things, also shows this.",
+   "fix": "it is forbidden\" - to exchange them, because he benefits from things forbidden"
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-017b-l16].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 loose layer label in an added gloss",
+   "quote": "The Gemara answers: <b>When it says: “Six years he shall labor”</b>",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-017b-l16",
+    "quote": "כְּשֶׁהוּא אוֹמֵר"
+   },
+   "problem": "These words are still inside the baraita opened by דתנו רבנן, not a reply by the Gemara. The same loose label stands in the next two segments (l20, l22), while the write-up says Baraita.",
+   "fix": "The baraita answers: When it says",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-017b-l51].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 added gloss",
+   "quote": "With regard to the same issue it is taught:",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-017b-l51",
+    "quote": "וְגֵר אֶת הַגֵּר"
+   },
+   "problem": "The Hebrew has no \"it is taught\" here. The line continues Rava's list of cases from line 43, as the write-up says.",
+   "fix": "Rava continues:",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 596,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "The Hebrew letters against a scan of the printed page.",
+  "The wording of the mishnah and Arakhin sources cited, beyond what this page quotes."
+ ]
+}

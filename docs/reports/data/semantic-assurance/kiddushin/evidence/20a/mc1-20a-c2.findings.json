@@ -1,0 +1,305 @@
+{
+ "reviewId": "mc1-20a-c2",
+ "daf": "20a",
+ "pageReading": "Lines 1-5: end of Rabbi Eliezer's baraita (from 19b): leamah, to relatives; a logical argument from sale to unfit men is rejected because an unfit man can designate. 5-7: Rabbi Meir learns unfit men where Rabbi Eliezer does, and on relatives holds like the Rabbis. 7-13: two baraitot (to father not son; to neither); the first follows the Rabbis, who concede where designation is possible. 13-18: baraita on begapo (body) and Rabbi Eliezer ben Yaakov (alone); Rava: not freed by limbs; Abaye: known from lo tetze. 19-20: otherwise I would say pay for the eye and go free. 20-24: Rav Nachman bar Yitzchak on 'alone'. 25-31: baraita: sold at 100 rose to 200, or sold at 200 fell to 100, count 100; non-Jew, then Jew by sachir. 31-34: Abaye like ben Azzai; a Rabbi asks why lenient; the Torah was lenient. 34-38: ki tov lo imach, food, drink, bedding; acquiring a master. 38-40: perhaps only food; on redemption be strict, from Rabbi Yosei b. R. Chanina. 40-54: chain of losses through Sabbatical produce; 45-48 Gemara asks about wording, Rav Huna; 48-51 daughter; 51-53 interest, self; 53-54 ger, breaks off at le'eker; 55 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 direction of an argument reversed",
+   "quote": "about relatives he disagrees with the Rabbis",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "בקרובים סבר לה כרבנן"
+   },
+   "problem": "The Gemara says Rabbi Meir holds like the Rabbis about relatives; the text says he disagrees with them (argumentFlow[5] on the same screen says the opposite).",
+   "fix": "about relatives he agrees with the Rabbis"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "A Mishnah gives two readings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "ת\"ר אם"
+   },
+   "problem": "The source is a baraita (tanu rabbanan), not a Mishnah.",
+   "fix": "A baraita gives two readings"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "אי מהתם הוה אמינא"
+   },
+   "problem": "Nothing on these lines or in Rashi speaks of doubt or of a general rule of stringency.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "הכי קאמר יש לו אשה"
+   },
+   "problem": "The page states no ruling; the field turns two readings in a baraita into halacha.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three hundred",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "ועמד על מאתים"
+   },
+   "problem": "The baraita's higher value is two hundred (matayim), both when he rose and when he was sold high and fell.",
+   "fix": "two hundred"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.hint",
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three verses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "הני קראי איכא למידרשינהו"
+   },
+   "problem": "The verses in question are the two the baraita used, 'from the money of his purchase' and 'according to his years'.",
+   "fix": "two verses"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].argumentFlow[1].speaker",
+    "sugyot[3].argumentFlow[2].speaker",
+    "sugyot[3].argumentFlow[3].speaker",
+    "sugyot[3].argumentFlow[4].speaker",
+    "sugyot[3].argumentFlow[8].speaker",
+    "sugyot[3].argumentFlow[11].speaker",
+    "sugyot[3].argumentFlow[12].speaker",
+    "sugyot[3].argumentFlow[13].speaker",
+    "sugyot[3].argumentFlow[14].speaker",
+    "sugyot[3].argumentFlow[15].speaker",
+    "sugyot[3].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8",
+   "quote": "Rav Huna son of Rabbi Chanina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "מדרבי יוסי בר' חנינא"
+   },
+   "problem": "The baraita is Rabbi Yosei son of Rabbi Chanina's; Rav Huna is a different sage, quoted only about the repeated sin.",
+   "fix": "Rabbi Yosei son of Rabbi Chanina"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].argumentFlow[6].speaker",
+    "sugyot[3].argumentFlow[6].text",
+    "sugyot[3].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yosei",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46
+    ],
+    "quote": "כדרב הונא דאמר רב הונא"
+   },
+   "problem": "The statement that a sin repeated becomes permitted to him is Rav Huna's, not Rabbi Yosei's.",
+   "fix": "Rav Huna"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yosei son of Rabbi Chanina, in a baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45
+    ],
+    "quote": "מאי שנא התם דאמר"
+   },
+   "problem": "The question why the wording changes is the Gemara's own question about the baraita, not part of Rabbi Yosei's baraita.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 meaning reversed",
+   "quote": "for she is permitted",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "אין מוכרה לאביו. שאסורה"
+   },
+   "problem": "Rashi says she is forbidden to him (she is his son's daughter); the English says permitted.",
+   "fix": "for she is forbidden"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "let him give according to his years; if he lost value",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "לכל שנה של שש שנים"
+   },
+   "problem": "This English belongs to another line (entry 42); the Hebrew says: for each year of the six years, a sixth of a maneh, and how much.",
+   "fix": "for each year of six years? A sixth of a maneh, and that much"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "to each year of six years? A sixth of a maneh",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "יתן כפי שניו הכסיף"
+   },
+   "problem": "This English belongs to entry 22; the Hebrew says: he should give according to his years; if he lost value he returns according to the money of.",
+   "fix": "let him give according to his years; if he lost value, let him give back according to the money of"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "I forbade you in it, in the end you will sell your merchandise",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "משעת מקנתו ישיב"
+   },
+   "problem": "This English belongs to entry 51; the Hebrew says: 'from the money of his purchase', from the time of his purchase he shall give back.",
+   "fix": "\"From the money of his purchase\" - from the time of his purchase he shall give back"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "from the time of his purchase he shall give back",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "שאסרתי לכם בו"
+   },
+   "problem": "This English belongs to entry 28; the Hebrew says: that I forbade you in it, in the end you will sell your wares.",
+   "fix": "I forbade you in it, in the end you will sell your merchandise"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 755,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 23
+ },
+ "notChecked": [
+  "Rashi's reference to daf 66b and the Tosefta reading were not checked beyond the page."
+ ]
+}

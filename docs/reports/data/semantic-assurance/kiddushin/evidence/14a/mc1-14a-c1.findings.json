@@ -1,0 +1,291 @@
+{
+ "reviewId": "mc1-14a-c1",
+ "daf": "14a",
+ "pageReading": "1-2: the verse 'yevama yavo aleha' continues from the foot of 13b; suggestion that she is wholly like a wife. 2-6: a baraita rejects this: from veyibmah, intercourse completes her acquisition, money and document do not. 6-8: perhaps veyibmah teaches yibum against her will? Then write veyibem; learn two things. 8-10: chalitza: from 'his name shall be called in Israel', once the shoe is removed she is permitted to all Israel. 10-14: needed for Rav Shmuel bar Yehuda (court of Israel); 'in Israel' is written twice. 14-18: still needed for Rabbi Yehuda's report about Rabbi Tarfon; that is from 'his name shall be called'. 18-21: death of the yavam: kal vachomer from a married woman (strangulation) to a yevama (prohibition). 21-23: objection from get, answered by chalitza. 23-25: the Gemara's objection that the one who forbids permits; Rav Ashi: so too the yavam. 25-30: let a wife leave by chalitza; 'sefer keritut', nothing else severs. 30-33: let a yevama leave by get; 'kacha' is indispensable. 33-42: challenge from Yom Kippur, where lot and statute are written and a baraita still needs 'and he shall make it a sin offering' to exclude a kal vachomer that the name should work. 42-45: 'lah' and not a yevama; needed for lishmah; written twice; both needed (for her and not for her and another). 45-46: 'shoe', nothing else. 46-50: but shoe is needed for the baraita: any person's shoe, and 'his shoe' fit for him, excluding too large, too small, and a further item cut off at the catchword. The objection is open at the foot.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "A baraita accepts this.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "ואין כסף ושטר גומרים"
+   },
+   "problem": "The baraita rejects the suggestion that money and a document work for a yevama; it is brought after 'this should not enter your mind'. The next sentence of the same field also contradicts it.",
+   "fix": "A baraita rejects this."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states: his intercourse with her is his taking of her.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "כלומר ביאתה הן ליקוחיה"
+   },
+   "problem": "The Gemara only quotes the verse. The explanation that his intercourse is his taking of her is Rashi's comment.",
+   "fix": "Rashi explains: his intercourse with her is his taking of her."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "what Rabbi Yehuda taught",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "לכדתני רב שמואל בר יהודה"
+   },
+   "problem": "The teaching 'in a court of Israel and not of non-Jews' is by Rav Shmuel bar Yehuda, not Rabbi Yehuda.",
+   "fix": "what Rav Shmuel bar Yehuda taught"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Gemara, citing Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "לכדתני רב שמואל בר יהודה"
+   },
+   "problem": "The sage cited on these lines is Rav Shmuel bar Yehuda; Rabbi Yehuda is the speaker of the later baraita on line 15.",
+   "fix": "Gemara, citing Rav Shmuel bar Yehuda"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Shmuel bar Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15
+    ],
+    "quote": "אמר רבי יהודה פעם אחת"
+   },
+   "problem": "The story of sitting before Rabbi Tarfon is told by Rabbi Yehuda, not Rav Shmuel bar Yehuda.",
+   "fix": "Rabbi Yehuda, in a baraita cited by the Gemara; Rabbi Yehuda said: once we were sitting before Rabbi Tarfon"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "כיון שחלץ בה נעל הותרה לכל ישראל"
+   },
+   "problem": "Nothing on these lines or in Rashi speaks of doubts or a rule of stringency. The verse is used only to permit her after chalitza.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "אלא מה לאשת איש שכן אוסרה מתירה אמר רב אשי"
+   },
+   "problem": "The objection is the Gemara's, before 'Rav Ashi said'. Rav Ashi answers it; he does not raise it.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[12].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three women are not divorced with one bill of divorce",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51,
+     52
+    ],
+    "quote": "שאין שתי נשים מתגרשות בגט אחד"
+   },
+   "problem": "Rashi says two women, not three.",
+   "fix": "two women are not divorced with one bill of divorce"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "והאי נעל להכי הוא דאתא האי מיבעי ליה"
+   },
+   "problem": "The topic ends with an open objection, as its own resolution says, and no line states a halachic conclusion. The field presents an open question as a ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "on the other one, this one shall be for Azazel.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "והכי תניא ליה בהדיא ביבמות בפ'"
+   },
+   "problem": "The English belongs to Rashi line 33 (the goats). This line says that it is taught explicitly in Yevamot.",
+   "fix": "And so it is taught explicitly in Yevamot, in the chapter"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "And so it is taught explicitly in Yevamot, in the chapter",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "על חבירו יהא זה לעזאזל"
+   },
+   "problem": "The English belongs to Rashi line 7. This line says that if the lot falls on the other goat, this one is for Azazel, and then opens the comment 'for one might have'.",
+   "fix": "on the other one, this one shall be for Azazel. \"For one might have\" -"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "(41a): pairs of birds are specified only either",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "הבעל אישתריא לה: ככה. יעשה"
+   },
+   "problem": "The English belongs to Rashi line 40. This line ends the comment about the yavam and opens the comment on 'so'.",
+   "fix": "the husband died she would have been permitted. \"So\" - \"shall be done"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "the husband died she would have been permitted.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "אין הקנין מתפרשות אלא או"
+   },
+   "problem": "The English belongs to Rashi line 25. This line cites Yoma 41a on when pairs of birds are specified.",
+   "fix": "(41a): pairs of birds are specified only either"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "it repeated it to make it dispensable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "שנה עליו לעכב"
+   },
+   "problem": "לעכב means to make it indispensable. The English says the opposite.",
+   "fix": "it repeated it to make it indispensable"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 602,
+  "rashiLinesChecked": 57,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Verse and Talmud citations were checked from memory, not looked up, because only the packet could be opened.",
+  "The printed Hebrew was not compared with a scan of the page."
+ ]
+}

@@ -1,0 +1,312 @@
+{
+ "reviewId": "mc1-18a-c2",
+ "daf": "18a",
+ "pageReading": "L1: end of the 17b answer (born in holiness). L2-6: R. Chiya bar Avin in R. Yochanan's name, a gentile inherits by Torah law; Esau verse, objected (apostate), Lot verse instead. L6-10: why neither Rava nor R. Chiya bar Avin used the other's source (verse not explicit; honor of Abraham). L10-15: baraita on differences between Hebrew slave and maidservant. L15-21: contradiction with the mishnah; Rav Sheshet: designated; obvious?; why signs; answered. L21-29: slave sold again? baraita says once; Rava: one or two thefts; Abaye objects, one or two persons. L29-33: baraita on theft value vs thief value, R. Eliezer. L33-37: Rava: R. Eliezer bested the Rabbis. L37-41: redeemed against whose will: Rava master, Abaye objects, father. L41-45: force slave's family? he would resell himself; here too? not sold again, R. Shimon. L45-50: baraita, first view vs R. Shimon. L51-52: link to another tannaitic dispute (bevigdo vah), cut off; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Eliezer said to him",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "א\"ל אביי בגניבתו טובא משמע"
+   },
+   "problem": "The objection to Rava and the one-person or two-people answer are Abaye's; the write-up gives them to Rabbi Eliezer.",
+   "fix": "Replace Rabbi Eliezer with Abaye for the objection and the second answer (e.g. 'Abaye said to him')."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[6].speaker",
+    "sugyot[2].argumentFlow[7].label",
+    "sugyot[2].argumentFlow[7].text",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].quizSeeds[1].question",
+    "sugyot[2].quizSeeds[1].answer",
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye, in the baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     33
+    ],
+    "quote": "ר' אליעזר אומר"
+   },
+   "problem": "The minority view in the baraita is Rabbi Eliezer's, and Rava says Rabbi Eliezer defeated the Rabbis; the write-up says Abaye.",
+   "fix": "Replace Abaye with Rabbi Eliezer for the baraita's opinion and Rava's 'defeated the Rabbis'."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three halves speak of three different maidservants",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     21
+    ],
+    "quote": "אם לא יעדה יוצאה אף בסימנין"
+   },
+   "problem": "The answer distinguishes only two cases, a designated maidservant and one not designated.",
+   "fix": "The baraita's two parts speak of two different maidservants: ..."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     18
+    ],
+    "quote": "אמר רב ששת כגון שיעדה"
+   },
+   "problem": "The lines state no halachic ruling; this is Rav Sheshet's explanation of the baraita, turned into a bottom line with 'The halacha follows'.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "and the first opinion agrees",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     47
+    ],
+    "quote": "מוכר אדם את בתו לאישות ושונה לשפחות ושונה"
+   },
+   "problem": "The first opinion allows selling into servitude again after servitude, so it disagrees with the rule that she is not sold again.",
+   "fix": "The rule that she is not sold again is Rabbi Shimon's; the first opinion disagrees."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     45
+    ],
+    "quote": "נמכרת ונשנית ומני ר\"ש היא"
+   },
+   "problem": "Nothing on the page speaks of doubt or of any general rule of stringency.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "הא קתני אינה"
+   },
+   "problem": "The objection 'here too' and its answer are unattributed Gemara; no 'Abaye said' stands there.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[9].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited as Gemara)",
+   "quote": "The Gemara states that the first opinion and Rabbi Shimon differ in how to expound this verse, about which Rabbi Eliezer and Rabbi Akiva differ",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     68,
+     69
+    ],
+    "quote": "ור\"ש בדרשה דהאי קרא דפליגי בה ר\"א ור\"ע"
+   },
+   "problem": "The Gemara on this amud names neither Rabbi Eliezer nor Rabbi Akiva here; that explanation is Rashi's.",
+   "fix": "Rashi explains that the first opinion and Rabbi Shimon differ ..."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "the principal and does not have [the means] to pay the double payment",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7,
+     7
+    ],
+    "quote": "הילכתא. הלכות אמה העבריה"
+   },
+   "problem": "The English on line 7 translates the Hebrew of line 10, not its own line.",
+   "fix": "Translate line 7: use the English now on line 10."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "\"The laws\" - the laws of a Hebrew maidservant; and if",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10,
+     10
+    ],
+    "quote": "את הקרן ואין לו ממה לשלם"
+   },
+   "problem": "The English on line 10 translates the Hebrew of line 7, not its own line.",
+   "fix": "Translate line 10: use the English now on line 7."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "He holds a pearl, her person, which is pledged",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23,
+     23
+    ],
+    "quote": "האחת נמכר וחוזר ונמכר"
+   },
+   "problem": "The English on line 23 translates the Hebrew of line 49, not its own line.",
+   "fix": "Translate line 23: use the English now on line 49."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "one, he is sold and sold again, for about each",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49,
+     49
+    ],
+    "quote": "איהו נקיט מרגניתא"
+   },
+   "problem": "The English on line 49 translates the Hebrew of line 23, not its own line.",
+   "fix": "Translate line 49: use the English now on line 23."
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "at all, and she showed signs, he does not sell her",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27,
+     27
+    ],
+    "quote": "ובהמה רבה"
+   },
+   "problem": "The English on line 27 translates the Hebrew of line 61, not its own line.",
+   "fix": "Translate line 27: use the English now on line 61."
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "and many animals",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61,
+     61
+    ],
+    "quote": "מעולם והביאה סימנין"
+   },
+   "problem": "The English on line 61 translates the Hebrew of line 27, not its own line.",
+   "fix": "Translate line 61: use the English now on line 27."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 553,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Vocalization and line breaks against a printed scan (only the packet was available)."
+ ]
+}

@@ -1,0 +1,251 @@
+{
+ "reviewId": "mc1-19a-c2",
+ "daf": "19a",
+ "pageReading": "L1-6: מי שאני (end of the 18b question). For Rav Nachman bar Yitzchak, who says the original money was given for betrothal even per R. Yosei b. R. Yehuda: he follows R. Eliezer (no sale into servitude after servitude, but yes after marriage). L6-9: Reish Lakish asks whether one designates for a minor son. L9-14: R. Zeira proves from the exclusion of a minor's wife; the Gemara turns it around. L14-18: Rav Ashi: a yavam of nine years and a day; one might think her adulterer liable. L18-22: conclusion: R. Aivu in the name of R. Yannai: designation only by an adult and only with knowledge; explained as rule and reason. L22-29: or her knowledge, as Abaye b. R. Abbahu taught; he follows R. Yosei b. R. Yehuda; Rav Nachman bar Yitzchak: even if for betrothal, the verse says ye'adah. L29-35: baraita: time in the day for redemption; R. Yosei b. R. Yehuda: a peruta's worth of work; inference and Rav Nachman bar Yitzchak's answer (vehefdah). L35-40: Rava in the name of Rav Nachman: a minor daughter accepts her betrothal; betrothal with a loan that has a pledge; explanation continues onto 19b. L41 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "בעי ריש לקיש"
+   },
+   "problem": "The question about a minor son is Reish Lakish's (line 6), not Abaye's.",
+   "fix": "Reish Lakish (in whats: 'Reish Lakish asks whether...')"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[12].speaker",
+    "sugyot[1].argumentFlow[13].speaker",
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Reish Lakish son of Rabbi Abbahu",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "אביי בריה"
+   },
+   "problem": "The teaching is by Abaye son of Rabbi Abbahu (lines 23-24), not Reish Lakish.",
+   "fix": "Abaye son of Rabbi Abbahu"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added later ruling, beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "אין יעוד אלא מדעת"
+   },
+   "problem": "Nothing on the page or in Rashi says how the Rambam rules; a later ruling is added.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "another man who has relations with her is exempt for relations with a married woman",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "מתחייב באשת איש"
+   },
+   "problem": "The mistaken assumption is that one who has relations with her is liable as for a married woman, not exempt.",
+   "fix": "another man who has relations with her is liable for relations with a married woman"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "why does the Mishnah exclude the wife of a minor?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "ממעט ליה קרא"
+   },
+   "problem": "The exclusion is made by the verse (קרא), not by a Mishnah.",
+   "fix": "why does the verse exclude the wife of a minor?"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "is explained in three ways",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "אפילו תימא לקידושין"
+   },
+   "problem": "There are only two accounts: the inference that the money was not given for betrothal, and Rav Nachman bar Yitzchak's that it can have been.",
+   "fix": "is explained in two ways"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 ruling not stated on the page",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "אומר אדם לבתו"
+   },
+   "problem": "The page reports Rav Nachman's rulings but never says the halacha follows them.",
+   "fix": "Leave finalRuling empty, or name them only as Rav Nachman's rulings."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en",
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation (two lines exchanged)",
+   "quote": "and if he does not inform her so that she accepts it upon herself",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "ועד השתא מהדרינן"
+   },
+   "problem": "The English of Rashi lines 6 and 24 is exchanged: line 6 says 'since he betrayed her. And until now we were trying'; line 24 says 'and if he does not inform her...'.",
+   "fix": "Swap the English of rashi 6 and 24."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en",
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation (two lines exchanged)",
+   "quote": "act of relations for every matter, and he has acquired her so as to inherit her",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "הואיל וליתא"
+   },
+   "problem": "The English of Rashi lines 9 and 12 is exchanged.",
+   "fix": "Swap the English of rashi 9 and 12."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en",
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation (two lines exchanged)",
+   "quote": "to the reckoning of her deduction, there will still be for her a deduction",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "ברבי יהודה היא"
+   },
+   "problem": "The English of Rashi lines 20 and 33 is exchanged.",
+   "fix": "Swap the English of rashi 20 and 33."
+  },
+  {
+   "id": "F11",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-019a-l29].en"
+   ],
+   "severity": "S3",
+   "rule": "Added gloss contradicts Rashi (no designation without redemption)",
+   "quote": "the master does not have the option of redeeming her",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-019a-l29",
+    "quote": "שְׁהוּת בַּיּוֹם כְּדֵי"
+   },
+   "problem": "When too little time remains, what the master cannot do is designate her; the gloss speaks of the master redeeming her.",
+   "fix": "the master does not have the option of designating her",
+   "doubt": true
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S3",
+   "rule": "Wrong layer label (baraita shown as Gemara)",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "דתניא יעדה והפדה"
+   },
+   "problem": "This derivation is the baraita's (דתניא), as the takeaway itself says.",
+   "fix": "Baraita",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 579,
+  "rashiLinesChecked": 40,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Claims about later halachic codes cannot be checked from the packet.",
+  "Vocalization and printed letters were not compared with a scan."
+ ]
+}

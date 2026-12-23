@@ -1,0 +1,259 @@
+{
+ "reviewId": "mc1-12b-c4",
+ "daf": "12b",
+ "pageReading": "1-4: Rav Chisda's statement continues from 12a: the case of Yehudit, wife of Rabbi Chiya. 4-7: the Sages ask why, witnesses in Idit know it was worth a peruta; he says they are not before us. 7-9: compares Rabbi Chanina, witnesses in the north. 9-11: Abaye and Rava reject: leniency for a captive does not extend to a married woman. 11-14: family remained in Sura, the Sages kept apart, because they held with Abaye and Rava, not Shmuel. 14-17: a man betroths with a myrtle branch in the marketplace; Rav Acha bar Huna asks Rav Yosef: flog him like Rav, require a get like Shmuel. 17-25: whom Rav flogs; son-in-law, Rav Sheshet's case. 26-28: Nehardea narrow to intercourse without shidduchin; some say even with. 28-33: mat of myrtle, four zuz, silence; Rava: silence after the money is nothing. 33-37: Rava's proof from a baraita of a sela deposit. 37-40: the Gemara asks what wanted and did not want mean; cut off at the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged)",
+   "quote": "Rav Acha bar Huna sent to ask Shmuel about it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "לקמיה דרב יוסף"
+   },
+   "problem": "The question was sent to Rav Yosef, who answered; the bill of divorce is required in accordance with Shmuel. The topic exchanges Rav Yosef and Shmuel throughout, and contradicts the summary and the shown English.",
+   "fix": "Rav Yosef answered: flog him in accordance with Rav, and require a bill of divorce in accordance with Shmuel."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "we are not stringent about her",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "לא מקילינן בה"
+   },
+   "problem": "Rashi says the opposite: since there are witnesses in Idit, we are not lenient about her.",
+   "fix": "since there are witnesses in Idit, we are not lenient about her."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "אביי ורבא לא סבירא להו"
+   },
+   "problem": "The page states no ruling: Abaye and Rava dispute Rav Chisda and the topic's resolution says the Gemara gives no ruling. The field declares Rav Chisda's side the halacha.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "support in a Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "מנא אמינא לה דתניא"
+   },
+   "problem": "Rava's source is a baraita (דתניא), not a Mishnah.",
+   "fix": "He then looks for support in a baraita that separates words said when the money is given from words said afterward."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "דלאחר מתן מעות לאו כלום היא"
+   },
+   "problem": "Nothing on the page says anything about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[7].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "What do the three terms mean?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "רצתה ומאי לא רצתה"
+   },
+   "problem": "The Gemara asks about two expressions, she wanted and she did not want.",
+   "fix": "What do the two terms mean?"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "says \"I am impure\", she is not believed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "אומרת טהורה אני"
+   },
+   "problem": "Rashi says she says 'I am pure' and is not believed.",
+   "fix": "says \"I am pure\", she is not believed. And he said"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English of another line)",
+   "quote": "after he nullified it, and she will marry on the strength of it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "משום פריצותא דקדיש"
+   },
+   "problem": "The helper English belongs to a different Rashi line and does not translate this one.",
+   "fix": "\"Flog him, in accordance with Rav\" - because of indecency, for he betrothed"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English of another line)",
+   "quote": "\"Flog him, in accordance with Rav\" - because of indecency, for he betrothed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "לאחר שבטלו ותנשא בו"
+   },
+   "problem": "The helper English belongs to a different Rashi line and does not translate this one.",
+   "fix": "after he nullified it, and she will marry on the strength of it. \"And for one who makes"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English of another line)",
+   "quote": "afterward and was silent, it is silence after the giving of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "דילמא לא ידעי ליה אינשי"
+   },
+   "problem": "The helper English belongs to a different Rashi line and does not translate this one.",
+   "fix": "Perhaps people will not know that he nullified it"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English of another line)",
+   "quote": "Perhaps people will not know that he nullified it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "שתיקה דלאחר מתן"
+   },
+   "problem": "The helper English belongs to a different Rashi line and does not translate this one.",
+   "fix": "afterward and was silent, it is silence after the giving of"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S3",
+   "rule": "P15 speaker of a continued statement",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "אמר לה לאו כל"
+   },
+   "problem": "The reply is Rabbi Chiya's, told inside Rav Chisda's continued statement; the step is labelled only Gemara.",
+   "fix": "Rav Chisda (continued from 12a), quoting Rabbi Chiya",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 160,
+  "rashiLinesChecked": 57,
+  "segmentsChecked": 13
+ },
+ "notChecked": [
+  "Verses and cross-references cited by Rashi (Yevamot 65b, Ketubot, Pesachim 113a, Sotah 27a) were not looked up; only their rendering from the printed Rashi was checked."
+ ]
+}

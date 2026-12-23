@@ -1,0 +1,267 @@
+{
+ "reviewId": "mc1-12a-c4",
+ "daf": "12a",
+ "pageReading": "Lines 1-4: the Gemara rejects the suggestion of 11b: deduction is like designation; where deduction is impossible the sale is not a sale. 4-7: Beit Shammai learn betrothal from the Hebrew maidservant, who is not acquired with a peruta. 7-9: why not half a dinar or two perutot? Once a peruta is excluded, a dinar. 9-10: Rava's reason, daughters of Israel not as hefker. 10-15: Beit Hillel a peruta; Rav Yosef: any amount; Abaye: one eighth of an issar, not only for Moses' time, since Rav Dimi (1/8) and Ravin (1/6) report later estimates. 15-19: Rav Yosef from the two sela teaching; old man: close to two thousand; 1,536 passed the half. 19-23: the reports restated; Abaye asks if they follow a tannaitic dispute. 23-28: baraita, first tanna 1/8, Rabban Shimon ben Gamliel 1/6. 28-31: Rav Dimi: both follow the first tanna, expensive (24 per zuz) and cheap (32) issars. 31-34: Shmuel: a date, concern for Media; objection from Beit Hillel; certain versus doubtful. 34-36: bundle of rags, Rav Shimi bar Chiya before Rav; objection from Shmuel; same answer. 36-39: kuchla stone, Rav Chisda; does not hold as Shmuel. 39-40: his mother says it was worth a peruta that day; he says she cannot forbid her to the later man. 41: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three perutot",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "ואימא שתי פרוטות"
+   },
+   "problem": "The Gemara asks why not two perutot, not three.",
+   "fix": "two perutot"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "He also accepts the idea that this amount was only for the generation of Moses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "וכ\"ת ה\"מ בדורו של משה"
+   },
+   "problem": "Abaye raises this idea in order to reject it, with the estimates of later Sages reported by Rav Dimi and Ravin.",
+   "fix": "He also rejects the idea that this amount was only for the generation of Moses"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "כיון דנפקא להו מפלגא קרוב לאלפים קרי ליה"
+   },
+   "problem": "Neither the Gemara nor Rashi here says that anything became accepted practice in later generations.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "כמה היא פרוטה אחד משמנה"
+   },
+   "problem": "The lines state no halachic ruling, and Ravin's report gives a different figure (one sixth).",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].argumentFlow[0].speaker",
+    "sugyot[3].argumentFlow[4].label",
+    "sugyot[3].argumentFlow[4].text",
+    "sugyot[3].argumentFlow[7].label",
+    "sugyot[3].argumentFlow[7].text",
+    "sugyot[3].argumentFlow[8].label",
+    "sugyot[3].argumentFlow[8].text",
+    "sugyot[3].misconceptions[0].misconception",
+    "sugyot[3].misconceptions[0].correction",
+    "sugyot[3].quizSeeds[0].question",
+    "sugyot[3].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P8",
+   "quote": "Rav Shimi bar Chiya says that a woman is betrothed even with a date",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "אמר שמואל קידשה בתמרה"
+   },
+   "problem": "The statement about the date, and the concern raised from it for the rags and the stone, are Shmuel's, not Rav Shimi bar Chiya's.",
+   "fix": "Shmuel says that a woman is betrothed even with a date (and replace Rav Shimi bar Chiya with Shmuel in every listed field)."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Shmuel sat before Rav and examined it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "יתיב רב שימי בר חייא קמיה דרב"
+   },
+   "problem": "It was Rav Shimi bar Chiya who sat before Rav and examined the bundle.",
+   "fix": "Rav Shimi bar Chiya sat before Rav and examined it"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[10].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "אמר לה לאו כל כמינך"
+   },
+   "problem": "The reply to the mother is Rav Chisda's, the sage judging the stone, not Shmuel's.",
+   "fix": "Rav Chisda"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "\"According to the first tanna\" - which is like the anonymous mishna.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "פלגא דדינר. ואיכא גירוע"
+   },
+   "problem": "This line's English is that of a different Rashi line (53); the Hebrew is about half a dinar and deduction.",
+   "fix": "designation. \"Half a dinar\" - and there is a deduction"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "designation. \"Half a dinar\" - and there is a deduction",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53
+    ],
+    "quote": "אליבא דת\"ק. דהיינו כסתם מתני'"
+   },
+   "problem": "This line's English is that of Rashi line 6; the Hebrew is about the first tanna, cheap issars and 192 perutot.",
+   "fix": "\"According to the first tanna\" - which is like the anonymous mishna. And that of Ravin is not because they added to the perutot; rather, the issars became cheaper and stood at thirty-two to a dinar in their days, and there are always 192"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "helps, to know which are full betrothal",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "הפחותין מדינר: כל דהו"
+   },
+   "problem": "This line's English is that of Rashi line 58; the Hebrew says 'less than a dinar' and opens 'any amount'.",
+   "fix": "that are less than a dinar. \"Any amount\" - whatever [amount]"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "that are less than a dinar. \"Any amount\" - whatever",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "אהני לדעת אלו הן קידושין גמורים"
+   },
+   "problem": "This line's English is that of Rashi line 12; the Hebrew is about knowing which are full betrothals and the bundle of rags.",
+   "fix": "helps, to know which are full betrothal, for once he has betrothed with a peruta in their place there is no hesitation about the matter. \"With a bundle of rags\" - a bundle of soft rags. \"But"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement; P7",
+   "quote": "she is forbidden to the first and does not need a bill of divorce from the second",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56
+    ],
+    "quote": "מותרת לראשון ואינה צריכה גט משני"
+   },
+   "problem": "Rashi says she is permitted to the first man, not forbidden.",
+   "fix": "she is permitted to the first and does not need a bill of divorce from the second"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 662,
+  "rashiLinesChecked": 61,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Identity of 'his mother' on line 39 cannot be settled from this amud."
+ ]
+}

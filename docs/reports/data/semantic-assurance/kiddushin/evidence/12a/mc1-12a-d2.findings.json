@@ -1,0 +1,243 @@
+{
+ "reviewId": "mc1-12a-d2",
+ "daf": "12a",
+ "pageReading": "L1-4: deduction is compared to designation; where she cannot be deducted the sale is no sale. L4-9: Beit Shammai learn betrothal from the Hebrew maidservant (no acquisition with a peruta); why not half a dinar or two perutot; once a peruta is excluded it is set at a dinar. L9-10: Rava: daughters of Israel not like hefker. L10-12: Beit Hillel: a peruta; Rav Yosef thought any amount; Abaye cites the mishna's eighth of an Italian issar. L12-15: Abaye rejects 'only in Moses' generation' from Rav Dimi (1/8) and Ravin (1/6). L15-19: Rav Yosef objects from the two sela; an old man reads 'close to two thousand'; 1,536 is past half. L19-31: Abaye asks Rav Dimi whether he and Ravin follow the baraita's dispute (first tanna 1/8, Rabban Shimon ben Gamliel 1/6); Rav Dimi: both follow the first tanna, issar dear (24 a zuz) or cheap (32). L31-34: Shmuel: a date, perhaps worth a peruta in Media; certain vs doubtful betrothal. L34-36: bundle of rags, Rav Shimi bar Chiya before Rav; same objection and answer. L36-39: kuchla stone, Rav Chisda does not hold as Shmuel. L39-40: 'his mother' says it was worth a peruta that day; not in your power to forbid her to the later man. L41 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three perutot",
+   "problem": "The Gemara asks why not two perutot, not three.",
+   "fix": "two perutot",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "ואימא שתי פרוטות"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "problem": "The question is the Gemara's own; Rava is first named on line 9.",
+   "fix": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "ואימא פלגא דדינר ואימא שתי פרוטות"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].argumentFlow[5].speaker",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye thought to say that a peruta means any amount",
+   "problem": "Rav Yosef and Abaye are exchanged through the topic. Rav Yosef proposes 'any amount'; Abaye objects from the mishna's figure and from Rav Dimi and Ravin; Rav Yosef then objects from the two sela.",
+   "fix": "Exchange the two names: Rav Yosef proposes, Abaye objects (steps 2 to 5), Rav Yosef objects from the two sela (step 6).",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "סבר רב יוסף למימר פרוטה כל דהו א\"ל אביי"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "problem": "These lines state no halachic ruling; the figure is a teaching cited in argument, and Ravin reports another figure (one sixth).",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "כמה היא פרוטה אחד משמנה באיסר האיטלקי"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This became the accepted practice in later generations",
+   "problem": "Neither the Gemara nor Rashi here says anything about later accepted practice.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "ולא קשיא הא דאיקור איסורי"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[8].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "Rav Chisda agrees with Shmuel",
+   "problem": "Rav Chisda does not hold as Shmuel does.",
+   "fix": "Rav Chisda does not agree with Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "רב חסדא לא סבר ליה דשמואל"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en",
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English exchanged between lines)",
+   "quote": "it is not worth a peruta in its place, it is not certain betrothal",
+   "problem": "The English of Rashi lines 26 and 57 is exchanged: line 26 says 'more than two thousand, it calls them; this teaching', line 57 is about an item not worth a peruta in its place.",
+   "fix": "Swap the two English lines back.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "יותר מאלפים קרי להו"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en",
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English exchanged between lines)",
+   "quote": "and you will find six in each part: that is six perutot",
+   "problem": "The English of Rashi lines 43 and 51 is exchanged.",
+   "fix": "Swap the two English lines back.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43
+    ],
+    "quote": "הם קטנות זו מזו"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "she is forbidden to the first",
+   "problem": "Rashi says she is permitted to the first and needs no bill of divorce from the second.",
+   "fix": "she is permitted to the first",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56
+    ],
+    "quote": "מותרת לראשון ואינה צריכה"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-012a-l36].en"
+   ],
+   "severity": "S3",
+   "rule": "P10 same-screen disagreement; gloss against Rashi",
+   "quote": "with a blue marble stone",
+   "problem": "Rashi 59 explains the stone as black marble (שייש שחור), and the write-up and Rashi English say black.",
+   "fix": "a black marble stone (like kohl)",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-012a-l36",
+    "quote": "בְּאַבְנָא דְכוּחְלָא"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F11",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-012a-l39].en"
+   ],
+   "severity": "S3",
+   "rule": "gloss that does not agree with Rashi",
+   "quote": "If another comes and betroths her",
+   "problem": "Rashi 59-60 says another man had already betrothed her with a peruta afterwards; the gloss makes it hypothetical.",
+   "fix": "Another man has since betrothed her; you cannot forbid her to him.",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-012a-l39",
+    "quote": "לָאו כָּל כְּמִינָּךְ דְּאָסְרַתְּ לַהּ אַבָּתְרָא"
+   },
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 190,
+  "rashiLinesChecked": 61,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Who 'his mother' on line 39 is: the page does not say.",
+  "Verse text beyond Exodus 21:8 and the Hebrew letters against a printed page."
+ ]
+}

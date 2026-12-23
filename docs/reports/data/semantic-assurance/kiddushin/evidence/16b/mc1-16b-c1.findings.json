@@ -1,0 +1,491 @@
+{
+ "reviewId": "mc1-16b-c1",
+ "daf": "16b",
+ "pageReading": "Lines 1-5: end of Rav Safra's words from 16a (\"below\"), with a baraita: two hairs at nine are a mole; from nine and a day to twelve and a day still a mole, Rabbi Yosei son of Rabbi Yehuda says a sign; at thirteen and a day all agree it is a sign. Lines 5-14: Rav Sheshet objects to Reish Lakish from Rabbi Shimon: four are given a severance gift, three for a man, three for a woman; father's death is absent; 'taught and left out', 'no set time' and Rav Safra's answer are each turned aside. Lines 14-20: the Gemara answers that the master's death is not taught there; the four are years, Jubilee, Jubilee of piercing and signs, supported by the end of the baraita. Lines 20-28: Rav Amram objects from the baraita of 'these', which lists the master's death; Reish Lakish is refuted. Lines 28-31: his kal vachomer is refutable, since signs change the body. Lines 31-37: two baraitot on the maidservant's gift; the suggestion of signs against father's death is rejected; both are by signs, with or without a father. Lines 38-41: 'her own' excludes brothers, from 'them to your sons'. Lines 41-45: the slave's gift being his own is obvious; Rav Yosef: a yod, a city; Abaye in the name of Rav Sheshet: it is Tutai, 'to him' and not to his creditor. Lines 45-50: the full baraita: first view denies one who flees and one who deducts money; Rabbi Meir gives to the one who deducts; Rabbi Shimon counts four. Lines 50-54: source from 'send him' and 'and when you send him', limited by 'from you'; Rabbi Meir holds deduction is 'from you'. Line 54: one who flees must complete his time, from 'six years he shall work'. Line 55: catchword; the question is left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three hairs on a boy of nine",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "שהביא שתי שערות"
+   },
+   "problem": "The baraita speaks of two hairs, not three.",
+   "fix": "two hairs on a boy of nine"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "A boy of nine who grew three hairs",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "שהביא שתי שערות"
+   },
+   "problem": "The baraita speaks of two hairs, not three.",
+   "fix": "A boy of nine who grew two hairs"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15
+    ],
+    "quote": "שנים ויובל ויובל של רציעה"
+   },
+   "problem": "Nothing on these lines or in Rashi speaks of doubt or of a rule of stringency; the lines only list the four.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "let the Mishnah also teach",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "מתיב רב ששת ר' שמעון אומר"
+   },
+   "problem": "The source that should have taught the father's death is Rabbi Shimon's baraita, which Rav Sheshet cites, not the Mishnah.",
+   "fix": "If it is so, let him also teach the death of the father."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[12].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number, Rashi misreported",
+   "quote": "counted the three Jubilee years as one",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "ותרתי יובלי כחד חשיב להו"
+   },
+   "problem": "Rashi says two Jubilee years are counted as one, not three.",
+   "fix": "counted the two Jubilee years as one"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "ה\"נ מסתברא דקתני"
+   },
+   "problem": "The lines only analyse which four Rabbi Shimon counts. No halachic ruling is stated, and Rabbi Shimon's list is one side of an undecided dispute.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita, cited by Rav Amram",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "תיובתא דריש לקיש תיובתא"
+   },
+   "problem": "The declaration that Reish Lakish is refuted is the Gemara's conclusion, not words of the baraita. The topic's own whats field says that the Gemara concludes this.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "It accepts this: in both she leaves by signs",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "אב לא אידי ואידי דנפקא לה בסימנין"
+   },
+   "problem": "The Gemara says 'no' and rejects the suggestion that one baraita speaks of the father's death.",
+   "fix": "It rejects this: in both she leaves by signs"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Shimon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48
+    ],
+    "quote": "ר\"מ אומר בורח"
+   },
+   "problem": "The view that one who flees gets nothing and one who leaves by deducting money gets a gift is Rabbi Meir's.",
+   "fix": "Rabbi Meir"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Meir",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49
+    ],
+    "quote": "ר\"ש אומר ארבעה מעניקים להם"
+   },
+   "problem": "The statement of four, three for a man and three for a woman, is Rabbi Shimon's.",
+   "fix": "Rabbi Shimon"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Shimon, in the baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     53
+    ],
+    "quote": "רמ\"א בורח אין מעניקין לו"
+   },
+   "problem": "The second baraita gives this distinction to Rabbi Meir.",
+   "fix": "Rabbi Meir, in the baraita"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Shimon agrees about one who flees",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48
+    ],
+    "quote": "ר\"מ אומר בורח"
+   },
+   "problem": "Rabbi Meir and Rabbi Shimon are swapped. Rabbi Meir separates the two cases, and the later sentence 'Rabbi Shimon says that one who leaves by deducting money is sent from you' is also Rabbi Meir's view.",
+   "fix": "Rabbi Meir agrees about one who flees ... Rabbi Meir says that one who leaves by deducting money is sent from you"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Meir says that four are given one",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49
+    ],
+    "quote": "ר\"ש אומר ארבעה מעניקים להם"
+   },
+   "problem": "The count of four is Rabbi Shimon's.",
+   "fix": "Rabbi Shimon says that four are given one"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "according to the first view and Rabbi Shimon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48
+    ],
+    "quote": "ר\"מ אומר בורח"
+   },
+   "problem": "The one who disputes the first view about deducting money is Rabbi Meir. The page summary has it right.",
+   "fix": "according to the first view and Rabbi Meir"
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "The first view and Rabbi Shimon use the same test",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     53
+    ],
+    "quote": "רמ\"א בורח אין מעניקין לו"
+   },
+   "problem": "The 'from you' test applied to deducting money is Rabbi Meir's. The same field also says 'Rashi explains Rabbi Shimon's side'.",
+   "fix": "The first view and Rabbi Meir use the same test ... Rashi explains Rabbi Meir's side"
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "but Rabbi Shimon denies it only to one who flees",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48
+    ],
+    "quote": "ר\"מ אומר בורח"
+   },
+   "problem": "This is Rabbi Meir's view.",
+   "fix": "but Rabbi Meir denies it only to one who flees"
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "do the first view and Rabbi Shimon disagree",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48
+    ],
+    "quote": "ר\"מ אומר בורח"
+   },
+   "problem": "The dispute is between the first view and Rabbi Meir.",
+   "fix": "do the first view and Rabbi Meir disagree"
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "and Rabbi Shimon does",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48
+    ],
+    "quote": "ר\"מ אומר בורח"
+   },
+   "problem": "It is Rabbi Meir who gives a severance gift to one who leaves by deducting money.",
+   "fix": "and Rabbi Meir does"
+  },
+  {
+   "id": "F19",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "his daughter. \"A yod, a city\" - a yod, which is small,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "כשהגיע לי\"ב ולא נשרו פלוגתא"
+   },
+   "problem": "This is the English of Rashi line 47. The line here says that the dispute is when he reached twelve and the hairs had not fallen out.",
+   "fix": "when he reached twelve and they had not fallen out, there is a dispute; but"
+  },
+  {
+   "id": "F20",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "when he reached twelve and they had not fallen out, there is a dispute; but",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47
+    ],
+    "quote": "יו\"ד שהיא קטנה"
+   },
+   "problem": "This is the English of Rashi line 8. The line here explains Rav Yosef's yod and city.",
+   "fix": "his daughter. \"A yod, a city\" - a yod, which is small,"
+  },
+  {
+   "id": "F21",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "\"And that one is where she leaves by the father's death\" - since",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "ויובל של רציעה"
+   },
+   "problem": "This is the English of Rashi line 44. The line here explains the Jubilee year of piercing.",
+   "fix": "within the six [years]. \"And the Jubilee year of piercing\" - and the Jubilee year"
+  },
+  {
+   "id": "F22",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "within the six [years]. \"And the Jubilee year of piercing\" - and the Jubilee year",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "והא דנפקא במיתת האב"
+   },
+   "problem": "This is the English of Rashi line 31. The line here explains leaving by the father's death.",
+   "fix": "\"And that one is where she leaves by the father's death\" - since"
+  },
+  {
+   "id": "F23",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed meaning",
+   "quote": "that he rejects the deducted payment and sends him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "שיהא מקבל גרעון ומשלחו"
+   },
+   "problem": "Rashi says that the master accepts the deducted payment and sends him.",
+   "fix": "that he accepts the deducted payment and sends him"
+  },
+  {
+   "id": "F24",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-016b-l08].en"
+   ],
+   "severity": "S3",
+   "rule": "wording of a connective",
+   "quote": "as</b> there is the <i>halakha</i> of <b>signs</b>",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-016b-l08",
+    "quote": "וְהָא סִימָנִין"
+   },
+   "problem": "The Hebrew is an objection ('but there are signs'); 'as' reads like a reason for the suggestion. The parallel segment l24 has 'but'.",
+   "fix": "but there is the halakha of signs",
+   "doubt": true
+  },
+  {
+   "id": "F25",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-016b-l20].en"
+   ],
+   "severity": "S3",
+   "rule": "bold words not in the Hebrew",
+   "quote": "And if you would say, here too, he taught</b>",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-016b-l20",
+    "quote": "וְכִי תֵּימָא תְּנָא וְשַׁיַּיר"
+   },
+   "problem": "The bold 'here too' has no Hebrew behind it in this segment (unlike l08).",
+   "fix": "And if you would say he taught"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 786,
+  "rashiLinesChecked": 61,
+  "segmentsChecked": 22
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "Rashi's cross references to Niddah and to daf 15a, which are not in the packet"
+ ]
+}

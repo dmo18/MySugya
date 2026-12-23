@@ -1,0 +1,200 @@
+{
+ "reviewId": "mc1-18b-d2",
+ "daf": "18b",
+ "pageReading": "Lines 1-3 (baraita continued from 18a): R. Akiva, once he spread his garment over her he may not sell her; R. Eliezer, bevigdo vah, once he betrayed her he may not sell her. 3-6: they differ on reading: R. Eliezer follows the written form, R. Akiva the read form, R. Shimon both. 6-8: Rabba bar Avuh asks whether yiud makes nisuin or erusin (inheritance, impurity, vows). 8-13: proof from the garment teaching: he may not sell but may designate, so erusin. 13-16: Rav Nachman bar Yitzchak: it speaks of ordinary kiddushin, once the father handed her to a husband. 16-19: baraita: not sold to relatives; in R. Eliezer's name he may; all agree a widow to a High Priest, divorcee or chalutza to an ordinary priest. 19-23: what widow? Her own betrothal is nothing; if her father's, no sale into slavery after marriage. 23-25: R. Amram in R. Yitzchak's name: betrothal of yiud, per R. Yosei b. R. Yehuda. 26-27: if yiud is nisuin her father has no authority. 27-33: if erusin it is also hard; say her erusin differ from her father's, then likewise nisuin. 33-34: erusin may differ, but nisuin from nisuin, left open; 35 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[5].speaker",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged)",
+   "quote": "Rav Nachman bar Yitzchak bar Avuh",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "בעי רבה בר אבוה"
+   },
+   "problem": "The question whether yiud makes marriage or betrothal is asked by Rabba bar Avuh, and the answer that the baraita deals with ordinary betrothal is Rav Nachman bar Yitzchak's (lines 13-14). The topic gives the question to 'Rav Nachman bar Yitzchak bar Avuh' and the answer to 'Rabba'.",
+   "fix": "Question and resolution: 'Rabba bar Avuh'. Answer (whats, coreMove, resolution, memoryAnchor, step 6 speaker, misconception, quiz): 'Rav Nachman bar Yitzchak'."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (pure for impure)",
+   "quote": "becoming pure for her when she dies",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "ליורשה וליטמא לה"
+   },
+   "problem": "The Hebrew says that the master would become impure for her (as a kohen burying a wife), not pure.",
+   "fix": "becoming impure for her when she dies"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line on an unresolved question",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "בר יצחק הכא בקידושין דעלמא קאי"
+   },
+   "problem": "The page states no halacha here: Rav Nachman bar Yitzchak only deflects a proof and the question stays open. finalRuling must be empty.",
+   "fix": "(empty)"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S2",
+   "rule": "wrong number; same-screen contradiction",
+   "quote": "between the three scenes",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "דברי ר\"ע ר\"א אומר בבגדו בה"
+   },
+   "problem": "Only two sages explain one word two ways: the picture describes two scenes (garment spread, father's sale) but calls them three, and the misconception speaks of Rabbi Akiva and Rabbi Eliezer explaining 'three different words'.",
+   "fix": "'between the two scenes'; 'two different words'",
+   "doubt": true
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yitzchak, reported by Rav Amram",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "ושוין שמוכרה אלמנה לכהן גדול"
+   },
+   "problem": "'They agree that he may sell her' is part of the baraita cited with ta shema, not a statement of Rabbi Yitzchak through Rav Amram, who only speaks at line 23.",
+   "fix": "Baraita, cited by the Gemara"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited as Gemara)",
+   "quote": "The Gemara states that this betrothal is not made by her father, so he may sell her again.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "ואין קידושין אלו ע\"י האב"
+   },
+   "problem": "The Gemara on lines 23-25 says only that it is a betrothal of yiud according to Rabbi Yosei son of Rabbi Yehuda. That the father did not make this betrothal, and so may sell her again, is Rashi's explanation.",
+   "fix": "Rashi explains that this betrothal is not made by her father, so he may sell her again."
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en",
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line (two lines exchanged)",
+   "quote": "[said] in astonishment: is there anything to the act of a minor girl?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54
+    ],
+    "quote": "בתמיה וכי יש במעשה קטנה כלום"
+   },
+   "problem": "The helper English of entries 30 and 54 is exchanged: entry 30 (the words of the curse, Deuteronomy 29, 'there is authority') shows the text of entry 54, and entry 54 shows the text of entry 30.",
+   "fix": "rashi[30]: the words of the curse\" (Deuteronomy 29). \"There is authority. rashi[54]: \"Would he call her a widow?\" - [said] in astonishment: is there anything to the act of a minor girl? \"And Rav Amram said\" -"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (exempt for obligated)",
+   "quote": "became exempt toward her",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48
+    ],
+    "quote": "למי שנתחייב בה"
+   },
+   "problem": "Rashi says 'to one who became obligated toward her', the opposite of exempt.",
+   "fix": "to one who became obligated toward her"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (permitted for forbidden)",
+   "quote": "with those permitted by a [plain] prohibition",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52
+    ],
+    "quote": "תופסין בחייבי לאוין"
+   },
+   "problem": "Chayvei lavin are those liable for (forbidden by) a plain prohibition, not permitted by it.",
+   "fix": "with those forbidden by a [plain] prohibition"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 64,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "Rashi's cross-references (Sanhedrin, Bekhorot, Mekhilta, Kiddushin 68a) against those sources; only their wording on this page was checked."
+ ]
+}

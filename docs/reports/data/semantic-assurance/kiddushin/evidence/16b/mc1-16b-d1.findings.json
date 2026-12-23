@@ -1,0 +1,311 @@
+{
+ "reviewId": "mc1-16b-d1",
+ "daf": "16b",
+ "pageReading": "Line 1 ends Rav Safra's statement from 16a: signs have a limit below. Lines 1-5: baraita: nine, mole; nine and a day to twelve and a day, mole, Rabbi Yosei son of Rabbi Yehuda says a sign; thirteen and a day, all agree a sign. Lines 5-14: Rav Sheshet objects from Rabbi Shimon's four (three for a man, three for a woman): the father's death is missing; 'left out', 'no set time' and 'as Rav Safra' are each turned aside; the answer is that the master's death is not taught either. Lines 14-20: the four are years, Jubilee, Jubilee of piercing, signs; supported from the end of the baraita. Lines 20-28: Rav Amram objects from 'these are given', which lists the master's death; Reish Lakish is refuted. Lines 28-31: his kal vachomer is refutable, since signs change the body and the father's death does not. Lines 31-37: two baraitot on the maidservant's gift; both by signs, with or without a father. Lines 38-41: hers, to exclude brothers. Lines 41-45: the slave's gift is obvious; Rav Yosef: a yod, a city; Abaye in the name of Rav Sheshet: Tutai, 'to him' and not his creditor. Lines 45-50: the full baraita: first view denies one who flees and one who deducts; Rabbi Meir denies only one who flees; Rabbi Shimon's four. Lines 50-54: derivation from 'send him', 'and when you send him' and 'from you'. Line 54: one who flees must complete his six years, left open. Line 55 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "sendings for giving a severance gift. \"Whose sending is not from you\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "כשהגיע לי\"ב ולא נשרו פלוגתא אבל"
+   },
+   "problem": "The English belongs to Rashi 56. This line says that when he reached twelve and the hairs had not fallen out, there is a dispute.",
+   "fix": "when he reached twelve and they had not fallen out, there is a dispute; but"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "when he reached twelve and they had not fallen out, there is a dispute; but",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56
+    ],
+    "quote": "שילוחין להענק: שאין שילוחו מעמך"
+   },
+   "problem": "The English belongs to Rashi 8. This line ends the comment on 'send him' and opens the lemma 'whose sending is not from you'.",
+   "fix": "sendings for giving a severance gift. \"Whose sending is not from you\" -"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "his teaching long for nothing. \"And not to his creditor\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "למ\"ד יוצא בגרעון כסף מעניקים לו"
+   },
+   "problem": "The English belongs to Rashi 49. This line gives the view that one who leaves by deducting money is given a severance gift.",
+   "fix": "says that one who leaves by deducting money is given a severance gift."
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "says that one who leaves by deducting money is given a severance gift.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49
+    ],
+    "quote": "משנתו חנם: ולא לבעל חובו"
+   },
+   "problem": "The English belongs to Rashi 18. This line ends the comment on the yod and opens the lemma 'and not to his creditor'.",
+   "fix": "his teaching long for nothing. \"And not to his creditor\" -"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "that he rejects the deducted payment and sends him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "שיהא מקבל גרעון ומשלחו"
+   },
+   "problem": "Rashi says the master accepts the deducted payment; the English says he rejects it.",
+   "fix": "that he accepts the deducted payment and sends him."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "ה\"נ מסתברא דקתני"
+   },
+   "problem": "The lines only analyse which four Rabbi Shimon counts. No halachic ruling is stated on this page, and the topic is purely analytical, so the field must be empty.",
+   "fix": "(empty)"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Safra",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "מתיב רב עמרם"
+   },
+   "problem": "The objection from the second baraita is raised by Rav Amram, not Rav Safra. The page summary names Rav Amram correctly, so the screen also contradicts itself.",
+   "fix": "Rav Amram"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "as Rav Amram said",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "ה\"נ כדרב ספרא"
+   },
+   "problem": "The idea that signs have a limit below is Rav Safra's, not Rav Amram's.",
+   "fix": "as Rav Safra said"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "תיובתא דריש לקיש תיובתא"
+   },
+   "problem": "Neither the Gemara nor Rashi here mentions the Rambam or a later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.resolution",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three baraitot",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     33
+    ],
+    "quote": "ותניא אידך"
+   },
+   "problem": "Two baraitot are set against each other (one, and 'another') and reconciled, not three. The summary says two, and the quiz answer says 'both'.",
+   "fix": "two baraitot"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[8].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Another baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "אביי אמר הכי אמר רב ששת"
+   },
+   "problem": "The statement 'Whose view is this? It is Tutai's' is said by Abaye in the name of Rav Sheshet, not by a baraita.",
+   "fix": "Abaye, in the name of Rav Sheshet"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "Rabbi Meir disagrees about one who flees",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "ר\"מ אומר בורח אין מעניקין לו"
+   },
+   "problem": "Rabbi Meir agrees that one who flees is given no severance gift. He disagrees only about one who leaves by deducting money. Other fields of the topic say this correctly.",
+   "fix": "Rabbi Meir agrees about one who flees"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states Rabbi Meir's side",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57,
+     58
+    ],
+    "quote": "שיהא מקבל גרעון ומשלחו"
+   },
+   "problem": "That the master accepts the deducted payment and sends him is Rashi's explanation. The Gemara says only that his sending is from you.",
+   "fix": "Rashi explains Rabbi Meir's side"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-016b-l20].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 bold words the Hebrew does not have",
+   "quote": "here too, he taught",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-016b-l20",
+    "quote": "וְכִי תֵּימָא תְּנָא וְשַׁיַּיר"
+   },
+   "problem": "'Here too' is bold as translation, but this segment has no such words (unlike the parallel on line 9). The sense is unchanged.",
+   "fix": "And if you would say he taught (without bold 'here too')"
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-016b-l24].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 bold words the Hebrew does not have",
+   "quote": "there is the death of the master,</b> which <b>does not have a set time, and</b> yet <b>he taught</b> it",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-016b-l24",
+    "quote": "הָאִיכָּא מִיתַת אָדוֹן"
+   },
+   "problem": "The Hebrew here says only 'there is the death of the master'. The words 'does not have a set time, and he taught' are bold as translation but stand only in the parallel on lines 13 and 14. The sense is right.",
+   "fix": "Unbold 'does not have a set time, and yet he taught it'"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 756,
+  "rashiLinesChecked": 61,
+  "segmentsChecked": 22
+ },
+ "notChecked": [
+  "The Hebrew letters against a scan of the printed page: no scan is in the packet."
+ ]
+}

@@ -1,0 +1,290 @@
+{
+ "reviewId": "mc1-18b-c2",
+ "daf": "18b",
+ "pageReading": "Lines 1-3: the end of the baraita: Rabbi Akiva, once he spread his garment over her he may no longer sell her; Rabbi Eliezer, once he betrayed her. Lines 3-6: Gemara: Rabbi Eliezer follows the written form, Rabbi Akiva the read form, Rabbi Shimon both. Lines 6-8: Rabba bar Avuh asks whether yiud makes marriage or betrothal (inheritance, impurity, vows). Lines 8-13: proof for betrothal from the garment teaching. Lines 13-16: Rav Nachman bar Yitzchak: it is ordinary betrothal. Lines 16-19: baraita: not to relatives; in the name of Rabbi Eliezer, to relatives; all agree a widow to a High Priest, divorcee or chalutza to an ordinary priest. Lines 19-23: what widow: not self-betrothed, and if her father betrothed her he cannot sell her. Lines 23-27: Rav Amram in the name of Rabbi Yitzchak: yiud betrothal, per Rabbi Yosei son of Rabbi Yehuda; if yiud were marriage the father would have no authority. Lines 27-33: the same is hard if betrothal, so distinguish her betrothal from her father's, and likewise marriage. Lines 33-34: rejection: betrothal can be distinguished, but marriage from marriage; cut off. Line 35 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Akiva",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "ר\"א סבר יש אם למסורת"
+   },
+   "problem": "The step states Rabbi Eliezer's view (written form), given by the Gemara, but is labelled with Rabbi Akiva as speaker.",
+   "fix": "Gemara, explaining Rabbi Eliezer"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8",
+   "quote": "in the name of Rabbi Yitzchak",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "משום רבי אליעזר אמרו"
+   },
+   "problem": "The opinion that he may sell her to relatives is said in the name of Rabbi Eliezer, not Rabbi Yitzchak.",
+   "fix": "in the name of Rabbi Eliezer"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8",
+   "quote": "Rabbi Eliezer, reported by Rav Amram",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "ואמר רב עמרם א\"ר יצחק"
+   },
+   "problem": "Rav Amram reports Rabbi Yitzchak, not Rabbi Eliezer.",
+   "fix": "Rabbi Yitzchak, reported by Rav Amram"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "became exempt in her food, her clothing and her conjugal rights",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "למי שנתחייב בשארה"
+   },
+   "problem": "The Hebrew says the man became obligated, the opposite of exempt.",
+   "fix": "became obligated in her food, her clothing and her conjugal rights"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that this betrothal is not made by her father, so he may sell her again.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58,
+     59
+    ],
+    "quote": "ואין קידושין אלו ע\"י האב"
+   },
+   "problem": "This explanation is Rashi's. The Gemara on lines 23-26 says only that the case is yiud according to Rabbi Yosei son of Rabbi Yehuda.",
+   "fix": "Rashi explains that this betrothal is not made by her father, so he may sell her again."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added rule beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "בשלמא אירוסין מאירוסין שאני"
+   },
+   "problem": "Nothing on the page or in Rashi states a rule about doubts; the discussion is cut off unresolved.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "אלא נישואין מנישואין"
+   },
+   "problem": "The page states no halachic ruling and the topic's own resolution says it is not settled here.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "according to Rabbi Shimon there is authority for the read form",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "כדדייקי' בבכורות דרמינן"
+   },
+   "problem": "This line says 'as we infer in Bekhorot, where a contradiction is raised...'; the English shown is that of line 35.",
+   "fix": "as we infer in Bekhorot, where a contradiction is raised from this dispute against another matter; for we say"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "as we infer in Bekhorot",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "בסכת בסוכות לר\"ש יש אם למקרא"
+   },
+   "problem": "This line is about 'in sukkot' and Rabbi Shimon; the English shown is that of line 3.",
+   "fix": "\"in sukkot\" [written without a vav], \"in sukkot\" [written with a vav], that according to Rabbi Shimon there is authority for the read form -"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "that he betrothed her for marriage",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "בבגדו קרינן כמו ותתפשהו"
+   },
+   "problem": "This line explains the read form ('for the read form: we read bevigdo, as in and she seized him'); the English shown is that of line 49.",
+   "fix": "for the read form\" - we read it \"bevigdo\", as in \"and she seized him"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "for the read form\" - we read it \"bevigdo\", as in \"and she seized him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49
+    ],
+    "quote": "האב לבתו לקרובים שהיא אסורה עליהם"
+   },
+   "problem": "This line is about betrothal for marriage and selling to relatives; the English shown is that of line 31.",
+   "fix": "that he betrothed her for marriage. \"He may not sell her\" - the father [may not sell] his daughter to relatives, to whom she is forbidden"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "you declare [them] valid, the written form is not expounded",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39
+    ],
+    "quote": "תפסול לא תדרש מסורת"
+   },
+   "problem": "תפסול means you declare invalid, the opposite of valid.",
+   "fix": "you declare [them] invalid, the written form is not expounded. But here it is possible"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "between the three scenes",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "בבגדו בה כיון"
+   },
+   "problem": "Only two scenes are described (the garment and the sale).",
+   "fix": "between the two scenes"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-018b-l03].en"
+   ],
+   "severity": "S3",
+   "rule": "added gloss against Rashi; P6",
+   "quote": "as though it were vocalized as <i>bevagdo</i>",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-018b-l03",
+    "quote": "יֵשׁ אֵם לַמָּסוֹרֶת"
+   },
+   "problem": "Rashi (lines 27-28) says the written form would be read with a chataf kamatz, bevogdo, as the write-up also says.",
+   "fix": "vocalized as bevogdo",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 487,
+  "rashiLinesChecked": 64,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "Cross-references to Sanhedrin, Bekhorot, the Mekhilta and Kiddushin 68a that Rashi cites were not looked up."
+ ]
+}

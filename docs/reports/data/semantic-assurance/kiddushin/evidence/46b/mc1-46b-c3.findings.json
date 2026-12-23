@@ -1,0 +1,252 @@
+{
+ "reviewId": "mc1-46b-c3",
+ "daf": "46b",
+ "pageReading": "Lines 1: end of the three inferences begun before this amud: money in general is returned (Rashi: failed betrothal money is a deposit, not a gift). Lines 1-9: one who betroths his sister; Rav: returned, as a deposit; Shmuel: a gift; both assume a person knows betrothal does not take effect with his sister; not said openly because she would not accept (Rav) or would be embarrassed (Shmuel). Lines 10-13: Ravina objects from one who separates challah as flour: not challah and stolen property in the priest's hand; let it be a gift. Lines 13-17: different there, a ruin may come: the priest with less than five fourths kneads all together and eats tevel. Lines 17-20: he knows the rule, not the reason; he thinks it is the priest's trouble and he has waived it. Lines 20-25: let it be terumah not eaten until challah is separated elsewhere, as in the Mishnah of perforated for unperforated; with two vessels he listens, with one he does not. Lines 25-31: alternative: the priest listens, the householder may eat tevel; he thinks the priest accepted the trouble. Lines 31-34: let him separate again, as in the Mishnah of unperforated for perforated; same answer of two vessels and one. Lines 34-37: challenge from the Mishnah of the bitter cucumber and spoiled melon; there it is proper terumah by Torah law. Lines 37-42: from Rabbi Ilai, who learns from \"bear no sin\" that bad for good is terumah. Line 42: \"Rava said\" opens a statement left open; line 43 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].argumentFlow[2].label",
+    "sugyot[3].argumentFlow[2].text",
+    "sugyot[3].argumentFlow[3].speaker",
+    "sugyot[3].argumentFlow[4].speaker",
+    "sugyot[3].quizSeeds[1].question",
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "This follows Rava, who asks how we know that when one separates from the bad for the good",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "מדרבי אלעאי דא\"ר אלעאי מנין לתורם מן הרעה על היפה"
+   },
+   "problem": "The derivation from \"you shall bear no sin\" is said by Rabbi Ilai, not Rava. The error runs through the whole topic (whats, core move, resolution, aha moment, takeaway, steps 3 to 5, quiz, bottom line). It also contradicts the page summary, the source notes and the shown English.",
+   "fix": "Replace Rava with Rabbi Ilai in every one of these fields."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[5].label",
+    "sugyot[3].argumentFlow[5].speaker",
+    "sugyot[3].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "The amud ends as a statement of Rabbi Ilai begins ... The amud ends with the words \"Rabbi Ilai said\" ... Rabbi Ilai begins",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     42
+    ],
+    "quote": "אמר רבא"
+   },
+   "problem": "The last words of the amud are \"Rava said\". The topic credits the opening statement to Rabbi Ilai, who is the author of the derivation before it.",
+   "fix": "The amud ends as a statement of Rava begins; step 6 label \"Rava begins\", speaker \"Rava\", text: The amud ends with the words \"Rava said\"."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[6].text",
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "with three vessels he listens ... the perforated and the unperforated are three vessels ... The first is a case of three vessels",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "בתרי מני צאית"
+   },
+   "problem": "The Gemara says two vessels, and Rashi says that the perforated and the unperforated are two vessels. The topic says three each time.",
+   "fix": "two vessels, in all three fields"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "this is separating from what is obligated for what is liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53,
+     53
+    ],
+    "quote": "מן החיוב על הפטור"
+   },
+   "problem": "Rashi says that it is separating from the obligated for the exempt. \"Liable\" reverses the second term and removes the point of the case.",
+   "fix": "separating from what is obligated for what is exempt"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     27
+    ],
+    "quote": "ואיבעית אימא לעולם כהן מיצת ציית"
+   },
+   "problem": "Nothing in the Gemara or Rashi on this amud mentions the Rambam or a later ruling. The Gemara only offers a second possible answer.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion: In this answer the priest does listen",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     27
+    ],
+    "quote": "ואיבעית אימא לעולם כהן מיצת ציית"
+   },
+   "problem": "The lines state no halacha. This is one of two alternative explanations (\"if you wish, say\"), and it is presented as a decided ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "Gemara, citing a baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     33
+    ],
+    "quote": "מי לא תנן משאינו נקוב על הנקוב תרומה"
+   },
+   "problem": "The Gemara introduces the source with \"tnan\", the formula for a Mishnah. The topic's own whats and the shown English also call it a Mishnah.",
+   "fix": "Gemara, citing a Mishnah"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "to return it because of this ruin? Let them say:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12,
+     12
+    ],
+    "quote": "התם. להכי אצרכוה רבנן לאהדורי"
+   },
+   "problem": "The English does not translate this line. It is the English of entry 47; the two lines are exchanged.",
+   "fix": "there\" - this is why the Sages required it to be returned,"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "there\" - this is why the Sages required it to be returned,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47,
+     47
+    ],
+    "quote": "להחזירו מחמת חורבה זו יאמרו"
+   },
+   "problem": "The English does not translate this line. It is the English of entry 12. It turns Rashi's question (why require a return, let them say it is challah) into a statement that they required it.",
+   "fix": "to return it because of this ruin? Let them say:"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, dropped negative",
+   "quote": "for the priest is obligated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54,
+     55
+    ],
+    "quote": "שאין הכהן חייב להחזירה"
+   },
+   "problem": "Rashi says that the priest is not obligated to return it. The English says the opposite, and step 6 of the topic also has the priest not returning it.",
+   "fix": "\"It is terumah\" - for the priest is not obligated"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "tevel is permitted even to a priest",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56,
+     56
+    ],
+    "quote": "וטבל אסור אף לכהן"
+   },
+   "problem": "Rashi says that tevel is forbidden even to a priest, which is why it may not be eaten. The English says the opposite.",
+   "fix": "and tevel is forbidden even to a priest"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 468,
+  "rashiLinesChecked": 71,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page.",
+  "The Mishnah references given in the shown English (Challah 2:5, Demai 5:10, Terumot 3:1) and the verses were checked from memory only, since no outside source may be opened.",
+  "The Old French word behind bezikles in Rashi 68."
+ ]
+}

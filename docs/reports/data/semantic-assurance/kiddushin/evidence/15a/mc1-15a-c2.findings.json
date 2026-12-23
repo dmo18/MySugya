@@ -1,0 +1,288 @@
+{
+ "reviewId": "mc1-15a-c2",
+ "daf": "15a",
+ "pageReading": "Lines 1-9: continuing from 14b, the other sage (Rabbi Elazar) uses the ear-word for a gezerah shavah (Rabbi Eliezer's baraita: right ear, lines 2-4); the first tanna asks why 'his ear'; Elazar: not her ear (5-6); the first tanna learns that from 'the slave' (6-7); Elazar uses it for saying it while still a slave (7-8); the first tanna gets that from 'slave/the slave' (8-9); Elazar does not expound that. Lines 9-20: why the first tanna gives no severance gift to a self-seller ('to him'); Elazar: not heirs (rejected, hired worker's pay goes to heirs), rather not the creditor, because we hold like Rabbi Natan (baraita 16-19); first tanna: we do not hold like him. Lines 20-33: maidservant: first tanna excludes self-seller by 'to him'; Elazar: against his will; first tanna learns that from double hire (baraita: day and night; Gemara objects from 'good for him with you'; Rabbi Yitzchak: master gives him a Canaanite maidservant); Elazar: from there only with consent. Lines 33-44: who does not derive sachir-sachir? Proposed: Rabbi Eliezer ben Yaakov's baraita (court-sold two or three years before Jubilee); Rav Nachman bar Yitzchak answers: verse needed lest we penalize the court-sold. Lines 44-58: where is the pierced slave's Jubilee release stated (baraita on Lev 25:10); Gemara asks what implies it, Rava bar Sheila: 'man'; need for both cases and both verses; forever means until Jubilee. Line 58: rather it is Rabbi, baraita begins next amud; line 59 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[3].text",
+    "sugyot[3].quizSeeds[0].answer",
+    "sugyot[3].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three or three years",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "ושלש שנים לפני היובל"
+   },
+   "problem": "The baraita says two or three years before the Jubilee (lines 38-39: שתים ושלש שנים), not three or three.",
+   "fix": "two or three years"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S1/S2 wrong number",
+   "quote": "a difference between the three slaves",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "דלא עבד איסורא אבל מכרוהו ב\"ד"
+   },
+   "problem": "Rav Nachman bar Yitzchak contrasts two cases only, one who sells himself and one sold by the court; the pierced slave plays no part in the distinction.",
+   "fix": "a difference between the two slaves"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added statement beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "לעולם יליף שכיר שכיר ואיצטריך"
+   },
+   "problem": "The page says nothing about later generations or accepted practice; Rav Nachman only answers the proof.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction of argument",
+   "quote": "and the word \"forever\" accepts it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     57
+    ],
+    "quote": "קמשמע לן לעולם"
+   },
+   "problem": "The word \"forever\" rejects the argument for release after six years: it teaches that the pierced slave stays until the Jubilee.",
+   "fix": "and the word \"forever\" rejects it"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava bar Sheila",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49
+    ],
+    "quote": "אמר רבא בר שילא אמר קרא"
+   },
+   "problem": "The question מאי משמע is the anonymous Gemara's; Rava bar Sheila speaks only in the reply that follows.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "What in the Mishnah implies this?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "שהיובל מוציאו מאי"
+   },
+   "problem": "No Mishnah is involved; the question is how the verse cited in the baraita implies a pierced slave.",
+   "fix": "What implies this? (How does the verse show it?)"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "בעלמא נמי לא סבירא לן"
+   },
+   "problem": "The topic states no halakhic ruling; it explains two sages' readings and leaves the dispute undecided.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     57,
+     58
+    ],
+    "quote": "לעולם לעולמו של יובל"
+   },
+   "problem": "The topic is an analytical derivation and states no ruling as halacha; the finalRuling invents one from the takeaway.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English contradicts the Hebrew line",
+   "quote": "\"And you shall return, each man to his holding\" - it is written in the passage of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "שאם לא אמר אהבתי את אדוני"
+   },
+   "problem": "The line says that if he did not say \"I love my master, I will not\"; the English belongs to another line.",
+   "fix": "that if he did not say \"I love my master, I will not"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English contradicts the Hebrew line",
+   "quote": "that if he did not say \"I love my master, I will not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "ושבתם איש אל אחוזתו"
+   },
+   "problem": "The line reads \"And you shall return, each man to his holding - in the passage of\"; the English belongs to line 8.",
+   "fix": "\"And you shall return, each man to his holding\" - it is written in the passage of"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English contradicts the Hebrew line",
+   "quote": "by sending him away; but one sold by the court, whom",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "כשהוא עבד העבד נפקא ליה"
+   },
+   "problem": "The line reads \"when he is a slave; 'the slave': he derives from the [extra] heh\"; the English belongs to line 45.",
+   "fix": "when he is a slave; \"the slave\": he derives from the extra [letter] heh"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English contradicts the Hebrew line",
+   "quote": "when he is a slave; \"the slave\": he derives from the extra [letter] heh",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "בשילוחו אבל מכרוהו ב\"ד שפגע בו"
+   },
+   "problem": "The line reads \"by sending him away; but one sold by the court, whom [the Jubilee] reached\"; the English belongs to line 11.",
+   "fix": "by sending him away; but one sold by the court, whom"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "the master is not exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "אין האדון מחוייב"
+   },
+   "problem": "אין האדון מחוייב means the master is not obligated; \"not exempt\" says the opposite.",
+   "fix": "the master is not obligated"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-015a-l04].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 added gloss",
+   "quote": "derive that this piercing can be performed only on the right ear?",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-015a-l04",
+    "quote": "אִם כֵּן לֵימָא קְרָא"
+   },
+   "problem": "The Hebrew asks no question about how the first tanna learns the right ear; ואידך introduces his challenge to using the word only for the gezerah shavah, since the verse could then have said just \"ear\".",
+   "fix": "And the other Sage? If so, let the verse say \"ear\"; why \"his ear\"?",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 844,
+  "rashiLinesChecked": 56,
+  "segmentsChecked": 24
+ },
+ "notChecked": [
+  "Outside editions and the Talmudic cross-reference (Menachot 10a) were not verified; only the packet was used."
+ ]
+}

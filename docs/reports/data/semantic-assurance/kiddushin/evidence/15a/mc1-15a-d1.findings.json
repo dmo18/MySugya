@@ -1,0 +1,326 @@
+{
+ "reviewId": "mc1-15a-d1",
+ "daf": "15a",
+ "pageReading": "Lines 1-9: \"And the other\" (the sage opposed to the first tanna, continuing 14b) uses the ear verse for a gezerah shavah; baraita of Rabbi Eliezer: right ear from \"ear\"/\"ear\" (2-4). The first tanna: then write \"ear\", why \"his ear\" (4-5). The other: his ear and not her ear (5-6). First tanna: that is from \"if the slave says\" (6-7). The other: needed for saying it while a slave (7-8). First tanna: from slave/the slave; the other does not derive from that (8-9). Two disputants throughout. Lines 9-20: severance gift, \"to him\": first tanna excludes one who sells himself; the other tries heirs, rejected since he is called a hired worker, then creditor, needed because we hold like Rabbi Natan (16-19); first tanna does not hold like Rabbi Natan (19-20). Lines 20-33: Canaanite maidservant, \"to him\": first tanna excludes one who sells himself; the other, against his will; first tanna has that from \"double the hire\", baraita of day and night, Rabbi Yitzchak (30-31); the other: from there only with consent (32-33). No decision. Lines 33-44: who does not derive hired worker/hired worker? Rabbi Eliezer ben Yaakov's baraita (35-39), proof (39-41), answered by Rav Nachman bar Yitzchak (41-44): we might penalize one sold by the court. Lines 44-58: Gemara asks where the pierced slave is stated; baraita on \"you shall return\" (46-48); Rava bar Sheila from \"man\" (49-50); need for both cases (50-53) and both verses (53-58); \"forever\" rejects release after six and means the forever of the Jubilee. Line 58: rather, it is Rabbi, as taught in a baraita that is not on this amud. Line 59: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three sages",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     7
+    ],
+    "quote": "ואידך נפקא לה מואם יאמר"
+   },
+   "problem": "The back and forth of \"and the other\" is between two disputants only, the first tanna and the other sage. Rabbi Eliezer of the baraita is only quoted as the source of the gezerah shavah. The same topic goes on to speak of \"both\" and \"one ... and the other\".",
+   "fix": "two sages (in whats: \"two sages' readings\")"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "a link between three passages that share a word",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "נאמר כאן אזן ונאמר להלן אזן"
+   },
+   "problem": "The gezerah shavah joins two passages, \"here\" and \"there\". The glossary also says two.",
+   "fix": "a link between two passages that share a word"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that it was needed to exclude the severance gift from Rabbi Natan's law.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "איצטריך למעוטי הענקה מהאי דינא"
+   },
+   "problem": "The Gemara says only \"to him comes to exclude\". The words about needing to exclude the severance gift from this law are Rashi's.",
+   "fix": "Rashi explains that it was needed to exclude the severance gift from Rabbi Natan's law."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "ואידך לו בעל כרחו"
+   },
+   "problem": "Nothing on this amud, in the Gemara or Rashi, mentions the Rambam or a later ruling. It is also unclear which view is meant, as two are given.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "הוה אמינא ה\"מ מדעתיה אבל בע\"כ אימא לא קמ\"ל"
+   },
+   "problem": "The topic explains the sources of two sages and states no halacha; its own resolution says the Gemara does not decide between them.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.learnerQuestion",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].argumentFlow[2].speaker",
+    "sugyot[3].argumentFlow[3].speaker",
+    "sugyot[3].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Nachman bar Yitzchak ben Yaakov",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "אמר ר\"א בן יעקב"
+   },
+   "problem": "The baraita is by Rabbi Eliezer ben Yaakov. No \"Rav Nachman bar Yitzchak ben Yaakov\" exists on the page; Rav Nachman bar Yitzchak is the amora who answers on line 41. The page summary names them correctly.",
+   "fix": "Rabbi Eliezer ben Yaakov"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].argumentFlow[5].speaker",
+    "sugyot[3].misconceptions[0].misconception",
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Eliezer",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "אמר רב נחמן בר יצחק לעולם יליף שכיר שכיר ואיצטריך"
+   },
+   "problem": "The answer that he does derive the gezerah shavah and the verse is still needed is said by Rav Nachman bar Yitzchak, not by Rabbi Eliezer.",
+   "fix": "Rav Nachman bar Yitzchak"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava bar Sheila",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "אמר מר אי בנרצע הרי כבר אמור מאי היא"
+   },
+   "problem": "The question \"the master said ... what is it?\" is the anonymous Gemara's. Rava bar Sheila speaks only on line 49, in answer to \"what implies this?\".",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "the word \"forever\" accepts it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     56,
+     58
+    ],
+    "quote": "אף סופו נמי שש קמשמע לן לעולם לעולמו של יובל"
+   },
+   "problem": "\"It teaches us forever\" rejects the argument that he should go out after six years; it does not accept it. The sentence also contradicts the statement before it that this is not the conclusion.",
+   "fix": "and the word \"forever\" rejects it."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "\"and he shall return to his family\" [Leviticus 25:41], as we established above.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "נרצע: עבד העבד. עבד עד שיאמר"
+   },
+   "problem": "This English is not of this line; it translates Rashi 39. The Hebrew ends \"[he is not] pierced\" and opens the comment on \"slave\", \"the slave\".",
+   "fix": "pierced. \"'Slave', 'the slave'\" - \"slave\": [not] until he says it"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "pierced. \"'Slave', 'the slave'\" - \"slave\": [not] until he says it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39
+    ],
+    "quote": "ושב אל משפחתו כדאוקימנא לעיל"
+   },
+   "problem": "This English is not of this line; it translates Rashi 10. The Hebrew says where one sold by the court is already stated.",
+   "fix": "\"and he shall return to his family\" [Leviticus 25:41], as we established above."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "the master is not exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "אין האדון מחוייב"
+   },
+   "problem": "The Hebrew says the master is not obligated to pay the gift to the creditor. \"Not exempt\" says the opposite.",
+   "fix": "\"And not to his creditor\" - the master is not obligated"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "six after his piercing, say that he should go out at six, so that",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "דלא מטא זימניה. לא מלאו שש שניו"
+   },
+   "problem": "This English is not of this line; it translates Rashi 53. The Hebrew explains \"whose time has not come\": his six years were not completed.",
+   "fix": "\"Whose time has not come\" - his six years were not completed"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "\"Whose time has not come\" - his six years were not completed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53
+    ],
+    "quote": "שש אחר רציעתו אימא ניפוק בשש דלא"
+   },
+   "problem": "This English is not of this line; it translates Rashi 40. The Hebrew continues: where he served six after his piercing, say he goes out at six.",
+   "fix": "six after his piercing, say that he should go out at six, so that"
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-015a-l01].en"
+   ],
+   "severity": "S3",
+   "rule": "Verse reference against Rashi",
+   "quote": "of he who is to be purified” (Leviticus 14:14)",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-015a-l01",
+    "quote": "וְנֶאֱמַר לְהַלָּן: ״אֹזֶן״"
+   },
+   "problem": "Rashi 1 and 2 say that \"there\" is the passage of the poor leper, which is free to be expounded because it repeats the rich leper's passage. Leviticus 14:14 is in the rich leper's passage; the poor leper's ear is in 14:25. The words of the two verses are the same, so the lesson does not change.",
+   "fix": "(Leviticus 14:25)",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 720,
+  "rashiLinesChecked": 56,
+  "segmentsChecked": 24
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page.",
+  "Whether lines 27-30 (\"and can it enter your mind\") are the baraita's own words or the Gemara's: the page does not mark it, so the label \"Gemara\" on that step was not filed.",
+  "The content of the baraita of Rabbi and of Rashi's references to Menachot 10a and Kiddushin 17b, which are not on this amud."
+ ]
+}

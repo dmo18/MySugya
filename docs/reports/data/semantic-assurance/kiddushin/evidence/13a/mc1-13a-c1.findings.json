@@ -1,0 +1,318 @@
+{
+ "reviewId": "mc1-13a-c1",
+ "daf": "13a",
+ "pageReading": "Lines 1-4: end of Rava's proof (begun on 12b): 'wanted' is yes, 'did not want' is silence, so silence after the money is given is nothing. 5-10: in Pum Nahara, in the name of Rav Huna son of Rav Yehoshua: a deposit she keeps for fear of liability; betrothal money she would throw away. 10-12: Rav Achai: do all women know the law? 12-15: Rav Acha bar Rav asks Ravina; Ravina: we did not hear it, you who did should be concerned. 15-20: snatched belt; Rav Nachman: she can say 'I took my own'. 20-22: Rava objects from the teaching on robbed property and a snatched sela; answer: there the match was arranged. 23-33: source, the baraita of a sela owed to her; 'did not want' is silence and she is not betrothed. 34-37: the two teachings conflict, so one is an arranged match and one is not. 37-41: after Rabbi Asi's death Rabbi Yaakov reports Rabbi Asi in the name of Rabbi Mani: land, like a woman, is not acquired for under a peruta; objection from a baraita; answer: exchange, with a baraita on a vessel. 41-44: Rav Yehuda in the name of Shmuel on those who do not know divorce and betrothal; Rabbi Asi in the name of Rabbi Yochanan: harder than the flood generation, Hosea 4:2. 44-47: how shown: Rav Yosef's translation, Hosea 4:3, fish die here and did not in the flood. 47-48: perhaps only for all the sins; no, Jeremiah 23:10. 48: perhaps swearing is separate; open at the end. 49: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].text",
+    "sugyot[0].argumentFlow[6].speaker",
+    "sugyot[0].argumentFlow[6].label",
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Acha bar Rav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "שלחה רב אחא בר רב לקמיה דרבינא"
+   },
+   "problem": "The direction is reversed. Rav Acha bar Rav sent the question to Ravina; the write-up says Ravina sent it to Rav Acha bar Rav. It also contradicts the page summary and the shown English.",
+   "fix": "Speaker: Rav Acha bar Rav. Text: 'Rav Acha bar Rav sent to Ravina: in a case like this, what is the law?' Label: 'A question sent to Ravina'. Same in display.whats."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].speaker",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Acha bar Rav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "לקמיה דרבינא כה\"ג מאי שלח ליה אנן לא שמיע לן"
+   },
+   "problem": "The reply 'we did not hear this; you who heard it, be concerned' is Ravina's, sent back to Rav Acha bar Rav. The write-up credits it to Rav Acha bar Rav.",
+   "fix": "Ravina in every one of these places."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "What the three phrases mean",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "רצתה דאמרה אין לא רצתה דאישתיקה"
+   },
+   "problem": "Only two phrases are explained: 'she wanted' and 'she did not want'.",
+   "fix": "What the two phrases mean"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "are three different cases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     8
+    ],
+    "quote": "התם בתורת פקדון יהבינהו ניהלה סברה אי שדינא להו ומיתברי מחייבנא בהו הכא בתורת קדושין"
+   },
+   "problem": "'There' and 'here' are two cases, the deposit and the betrothal, as the field itself goes on to list.",
+   "fix": "are two different cases"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page, P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     15
+    ],
+    "quote": "אנן לא שמיע לן הא דרב הונא בריה דרב יהושע אתון דשמיע לכו חושו לה"
+   },
+   "problem": "No line says that the halacha follows Rava's proof. The topic ends with Ravina telling those who heard Rav Huna son of Rav Yehoshua's statement to be concerned about it.",
+   "fix": "Leave empty, or give only the attributed statements without 'The halacha follows'."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker"
+   ],
+   "severity": "S3",
+   "rule": "P10 same-screen agreement",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     22
+    ],
+    "quote": "איתיביה רבא לר\"נ"
+   },
+   "problem": "The objection is put to Rav Nachman and the reply follows with no new speaker, so it reads as his answer; the shown English says 'Rav Nahman answered'. The step labels it 'Gemara'. The Hebrew does not name him at the reply, so this is a loose label only.",
+   "fix": "Rav Nachman (answering Rava), or 'Answer to Rava, unnamed'",
+   "doubt": true
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "objected from a Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "אמרו ליה והתניא"
+   },
+   "problem": "The source is introduced by והתניא, a baraita, not a Mishnah. The same field calls it 'the baraita' in the next sentence.",
+   "fix": "objected from a baraita"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "ואימא אלה לחוד והנך לחודיהון"
+   },
+   "problem": "Nothing on the page speaks of later practice; the amud ends on an open question.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "rulings on permitted relations",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "דיינים המורים הוראה בעריות"
+   },
+   "problem": "Rashi says עריות, forbidden relations. The text reverses it and contradicts the topic's own learningBlocker.",
+   "fix": "rulings on forbidden relations"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Shmuel, reported by Rav Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "ואילו בדור המבול לא נגזרה גזירה על דגים שבים"
+   },
+   "problem": "The comparison of the fish belongs to the Gemara's explanation of how the verse shows Rabbi Yochanan's statement. Shmuel's statement ended at 'should have no dealings with them' (line 43).",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "and it would not need",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "כי אמרה לא נמי הוו קידושין. בתמיה: דשתקה מישתקה"
+   },
+   "problem": "The English belongs to Rashi line 23 (נימא מקודשת סתם). This line says: would it be a betrothal even when she said no, in astonishment; and 'that she was silent'.",
+   "fix": "\"Would it also be a betrothal when she said no\" - [this is said] in astonishment. \"That she was silent\" - and the \"she did not want\""
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "[this is said] in astonishment",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "נימא מקודשת סתם. ולא איצטריך"
+   },
+   "problem": "The English belongs to Rashi line 1. This line says: let it say 'betrothed' without qualification, and it would not need.",
+   "fix": "\"Let it say 'she is betrothed' without qualification\" - and it would not need"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "become exempt to guard it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "דהא לא נתחייבה בשמירתה"
+   },
+   "problem": "נתחייבה means became obligated. The English reverses the reason: she could throw it away because she was never obligated to guard it.",
+   "fix": "become obligated to guard it; and since she did not throw them away,"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "[the catchword at the foot of the page]",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "וכי הדר אמרה אין לא קיהיב לה מידי"
+   },
+   "problem": "This is a full Rashi line, not the catchword: when she then says yes, he is not giving her anything. The English belongs to line 54.",
+   "fix": "and when she then says yes, he is not giving her anything."
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, P1",
+   "quote": "and when she then says yes, he is not giving her anything.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54
+    ],
+    "quote": "מי"
+   },
+   "problem": "The line is only the catchword מי. The English belongs to Rashi line 32.",
+   "fix": "\"Is\" [the catchword at the foot of the page]."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 662,
+  "rashiLinesChecked": 54,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Whether the unpointed print's 'Rav Asi' (line 37) or the pointed text's 'Rabbi Asi' is the better reading: cannot be decided from the page."
+ ]
+}

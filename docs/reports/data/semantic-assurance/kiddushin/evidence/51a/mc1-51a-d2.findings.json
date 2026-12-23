@@ -1,0 +1,279 @@
+{
+ "reviewId": "mc1-51a-d2",
+ "daf": "51a",
+ "pageReading": "Lines 1-3: continuing Abaye's objection to Rabbah, one who sets aside too much tithe has fit produce but ruined tithes; why, if what cannot be done one after the other cannot be done at once. 3-5: he said to him, tithe can take effect by halves. 5-8: but animal tithe cannot be halved or done in sequence, yet Rava said two emerging as tenth are tenth and eleventh mixed. 8-9: animal tithe takes effect in error (mishnah: three sanctified). 9-12: thanks offering with eighty loaves, Chizkiyah forty sanctified, R. Yochanan not. 12-15: R. Yehoshua ben Levi: all agree when specified; dispute only when unspecified (backup or large offering). 15-16: why does Rava follow Rabbah and not betrothal not open to relations; he spoke to Rami bar Chama's view. 17-20: Abaye: such betrothal is valid; Rava: not, from the verse bar Ahina explained. 20-22: Mishnah implies one of two relatives is betrothed, refuting Rava. 22-26: Rava: look at the end, five women with two sisters and figs; sisters not betrothed implies others are; what case, if 'all of you' then like you and a donkey. 27: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yehoshua",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "ור' יוחנן אמר לא קדשי לה"
+   },
+   "problem": "The two sages are exchanged through the topic: Chizkiyah's opponent is Rabbi Yochanan (line 11), and the one who explains the dispute is Rabbi Yehoshua ben Levi (line 12). There is no Rabbi Yochanan ben Levi.",
+   "fix": "Name the disputant Rabbi Yochanan and the explainer Rabbi Yehoshua ben Levi."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "all agree in these three cases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "קדשי לא יקדשו ארבעים אלא אם כן"
+   },
+   "problem": "Only two cases are stated as agreed; the third (no specification) is the disputed one.",
+   "fix": "all agree in these two cases"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that by the first view he had only forty in mind",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "לאחריות קא מיכוון ומר סבר לקרבן גדול"
+   },
+   "problem": "The Gemara says only backup versus large offering. 'Only forty in mind' and 'all of them in mind' are Rashi's words (entries 51).",
+   "fix": "Rashi explains that by the first view he had only forty in mind, and by the second all of them."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "לא נחלקו אלא בסתם מר סבר לאחריות"
+   },
+   "problem": "The page states no halachic ruling; the dispute about the unspecified case is left undecided.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added rule beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "שאני מעשר בהמה דאיתיה בטעות"
+   },
+   "problem": "Nothing on the page states or derives a rule about treating doubts stringently.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added rule beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "קידושין שאין מסורין לביאה לא הוו"
+   },
+   "problem": "The page draws no rule about doubts from Rava's verse.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S3",
+   "rule": "S2/S3 speaker not named on the page",
+   "quote": "Rabbah (continued from 50b)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "שאני מעשר בהמה דאיתיה בטעות"
+   },
+   "problem": "This answer has no speaker formula (unlike line 3, אמר ליה), and the objection it answers is labelled as the Gemara's, citing Rava. The page does not say Rabbah gave it.",
+   "fix": "Gemara",
+   "doubt": true
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "\"Which cannot be by halves\" - when he has counted nine,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "אלא כפי חשבון"
+   },
+   "problem": "The English belongs to entry 20; this line says 'except in proportion, so the rest turns out to be untithed produce'.",
+   "fix": "except in proportion, so the rest turns out to be untithed produce"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "except in proportion, so the rest turns out to be untithed produce",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "דליכא לחצאין. כשמנה תשעה"
+   },
+   "problem": "The English belongs to entry 6; this line quotes 'which cannot be by halves - when he has counted nine'.",
+   "fix": "one. \"Which cannot be by halves\" - when he has counted nine,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "the other cannot be done even at one time",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "פלגא פלגא דחיטתא קדשה"
+   },
+   "problem": "The English belongs to entry 58; this line is about half of a grain of wheat being sanctified.",
+   "fix": "half, half of a grain of wheat, it is sanctified - therefore,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "half, half of a grain of wheat, it is sanctified",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "אפי' בבת אחת אינו"
+   },
+   "problem": "The English belongs to entry 14; this line is about one after the other, one of a woman and her daughter, and the donkey.",
+   "fix": "the other cannot be done even at one time. \"But one of a woman and her daughter\" - and he did not specify - \"is betrothed\". \"But the unrelated women\" - who are with them - \"are betrothed\". \"It is: acquire, you and a donkey\" - one who gives gifts"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "to obligated the nine",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "לפטור את התשעה"
+   },
+   "problem": "The Hebrew says to exempt the nine, not to obligate them.",
+   "fix": "to exempt the nine"
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-051a-l15].en"
+   ],
+   "severity": "S3",
+   "rule": "added gloss contradicting Rashi",
+   "quote": "as elsewhere (9b) he establishes",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-051a-l15",
+    "quote": "קִידּוּשִׁין שֶׁאֵין מְסוּרִין לְבִיאָה"
+   },
+   "problem": "Rashi (entry 53) says Rava states this principle below (לקמן), not earlier on 9b.",
+   "fix": "as he establishes below",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 130,
+  "rashiLinesChecked": 60,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "External references (Nazir 31a, Menachot 76a and 78b, Eruvin 24a, Bekhorot 60a, the 9b citation) were not looked up."
+ ]
+}

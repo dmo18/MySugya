@@ -1,0 +1,342 @@
+{
+ "reviewId": "mc1-48b-c1",
+ "daf": "48b",
+ "pageReading": "L1-2 finish the explanation begun earlier: one holds a wage is owed only at the end, one from beginning to end. L2-7 second explanation: all agree on beginning to end and that a loan does not betroth; the dispute is whether a craftsman acquires in the improvement of the vessel. L7-12 third: all agree he does not acquire; he added a jewel, and the dispute is whether his mind is on the perutah or the loan. L12-20 baraita: first tanna, past work no, future work yes; Rabbi Natan, neither; Rabbi Yehuda HaNasi, neither, but with an added jewel yes. L20-23 first tanna and Rabbi Natan differ on wages; Rabbi Natan (mind on loan) and Rabbi Yehuda HaNasi (mind on perutah) on loan and perutah. L24-29 Mishnah: wine/honey, silver/gold, rich/poor in both directions, not betrothed; Rabbi Shimon: misled to her advantage, betrothed. L29-33 three baraitot on 'this cup': both, cup only, contents only; water, wine, tzihara (Rashi: water cup only, wine contents only, brine both). L33-38 challenge to Rabbi Shimon from wine and vinegar. L39-44 Abaye via Rav Shimi bar Ashi: man's agent lent gold; strict or showing a place. L44-47 wording objections. L47-52 Rava with Rabbi Chiyya bar Avin: woman's agent for receipt; found means wrapped in cloth. L52-53 Abaye: Rabbi Shimon, Rabban Shimon ben Gamliel and Rabbi Elazar all hold showing a place; the Mishnah for the second is cut off. L54 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].speaker",
+    "sugyot[0].argumentFlow[8].speaker",
+    "sugyot[0].argumentFlow[9].label",
+    "sugyot[0].argumentFlow[9].text",
+    "sugyot[0].argumentFlow[10].label",
+    "sugyot[0].argumentFlow[10].text",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].quizSeeds[0].question",
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Natan HaNasi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     17
+    ],
+    "quote": "ר' נתן אומר בשכר שאעשה עמך אינה מקודשת וכל שכן בשכר שעשיתי עמך רבי יהודה הנשיא אומר"
+   },
+   "problem": "The two Sages are exchanged through the whole topic. Rabbi Natan says she is not betrothed for future work and all the more so for past work; Rabbi Yehuda HaNasi says she is betrothed if a jewel was added. The Gemara contrasts the first tanna with Rabbi Natan (the wage), and Rabbi Natan with Rabbi Yehuda HaNasi (a loan and a perutah).",
+   "fix": "Put Rabbi Natan wherever the topic says Rabbi Yehuda, and Rabbi Yehuda HaNasi wherever it says Rabbi Natan HaNasi."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "ר' נתן אומר בשכר שאעשה עמך אינה מקודשת"
+   },
+   "problem": "The speaker of the view that future work also does not betroth her is Rabbi Natan, not Rabbi Yehuda.",
+   "fix": "Rabbi Natan"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker and layer",
+   "quote": "Baraita, first tanna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     10
+    ],
+    "quote": "ואי בעית אימא דכ\"ע אין אומן"
+   },
+   "problem": "The third explanation ('if you wish, say') is the Gemara's own. The baraita and its first tanna begin only on line 13.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "אינה מקודשת ר\"ש אומר אם הטעה לשבח מקודשת"
+   },
+   "problem": "The Mishnah says nothing about doubts or a rule of stringency; it rules on a mismatch between the man's words and the facts. The sentence has no Hebrew behind it.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Shimon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     28
+    ],
+    "quote": "בדינר זה של כסף ונמצא של זהב של זהב ונמצא של כסף"
+   },
+   "problem": "The silver and gold case is part of the anonymous Mishnah's list. Rabbi Shimon speaks only from line 28.",
+   "fix": "Mishnah"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "four baraitot",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     32
+    ],
+    "quote": "תני חדא בו ובמה שבתוכו ותניא אידך בו ולא במה שבתוכו ותניא אידך במה שבתוכו ולא בו"
+   },
+   "problem": "The Gemara brings three baraitot with three answers (both, cup only, contents only), not four. The topic also contradicts itself, since other fields say three.",
+   "fix": "three baraitot; three different answers; taken in three ways"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "give four different answers",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     32
+    ],
+    "quote": "בו ובמה שבתוכו ותניא אידך בו ולא במה שבתוכו ותניא אידך במה שבתוכו ולא בו"
+   },
+   "problem": "Three baraitot give three answers, not four.",
+   "fix": "give three different answers"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "ולא קשיא הא במיא הא בחמרא הא בציהרא"
+   },
+   "problem": "The Gemara only reconciles three baraitot; no line states that the halacha follows anything. The bottom line is invented.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer: Mishnah called a baraita",
+   "quote": "this is a baraita in Bava Batra",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "ומוכר ומשנה בבבא בתרא היא"
+   },
+   "problem": "Rashi says that it is a Mishnah in Bava Batra, not a baraita.",
+   "fix": "this is a Mishnah in Bava Batra"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7: English does not translate this line",
+   "quote": "to him, \"a silver dinar\", is showing him a place",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "מוחלו אצלה ואין כאן מלוה כשמחזירן לה"
+   },
+   "problem": "This English belongs to Rashi line 51. Line 2 says he forgives it to her and there is no loan.",
+   "fix": "forgives it to her, so there is no loan here when he returns them to her. \"And if you wish, say that all agree"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "P7: English does not translate this line",
+   "quote": "forgives it to her, so there is no loan here",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "ליה דינר כסף מראה מקום הוא לו"
+   },
+   "problem": "This English belongs to Rashi line 2. Line 51 is about saying 'a silver dinar' to the agent as showing him a place.",
+   "fix": "to him, \"a silver dinar\", is showing him a place,"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "P7: English does not translate this line",
+   "quote": "that with a loan and a perutah, his mind is on the loan",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "ויתננו לה דקא סבר אינה לשכירות"
+   },
+   "problem": "This English belongs to Rashi line 26. Line 18 explains the first tanna: he gives it to her, and a wage is owed only at the end.",
+   "fix": "and gives it to her, for he holds that a wage is owed only"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "P7: English does not translate this line",
+   "quote": "and gives it to her, for he holds that a wage is owed only",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "מלוה ופרוטה דעתיה אמלוה"
+   },
+   "problem": "This English belongs to Rashi line 18. Line 26 says that with a loan and a perutah his mind is on the loan; the shown English gives Rabbi Natan the opposite view of wages.",
+   "fix": "that with a loan and a perutah, his mind is on the loan. \"What is"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "P7: English does not translate this line",
+   "quote": "And Rabbi Shimon holds that he is certainly pleased",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "ולא במה שבתוכו אינה זוכה בו ואינו"
+   },
+   "problem": "This English belongs to Rashi line 49. Line 31 is about the contents of the cup, which she does not acquire.",
+   "fix": "\"and not with what is in it\" - she does not acquire that, and it does not"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "P7: English does not translate this line",
+   "quote": "she does not acquire that, and it does not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49
+    ],
+    "quote": "ורבי שמעון סבר מינח ניחא ליה"
+   },
+   "problem": "This English belongs to Rashi line 31. Line 49 gives Rabbi Shimon's view that the man is certainly pleased.",
+   "fix": "And Rabbi Shimon holds that he is certainly pleased,"
+  },
+  {
+   "id": "F16",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-048b-l07].en"
+   ],
+   "severity": "S3",
+   "rule": "added gloss that does not match the Hebrew",
+   "quote": "the question is whether her intention is to become betrothed",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-048b-l07",
+    "quote": "דַּעְתֵּיהּ\nאַפְּרוּטָה, וּמָר סָבַר: דַּעְתֵּיהּ אַמִּלְוָה"
+   },
+   "problem": "The Hebrew is masculine, 'his mind', and the bold translation in the same segment says so; the added gloss speaks of her intention.",
+   "fix": "the question is whether his intention is to betroth her",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 615,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Tosefta and Bava Batra reference numbers in the shown Sefaria English: those texts are not in the packet.",
+  "Hebrew letters against a printed Vilna page.",
+  "writeupFieldsChecked counts every value line of the write-up, ids and source link parts included."
+ ]
+}
