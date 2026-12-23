@@ -1,12 +1,12 @@
 {
  "schemaVersion": "1.1",
- "standardVersion": "1.1",
+ "standardVersion": "1.2",
  "module": "yoma",
  "daf": "4b",
- "candidateFingerprint": "8b70e696a3a2953f1a83875a60693fbdef06b6ad607511ef136659d853ceb8e0",
+ "candidateFingerprint": "6393f29d2907a43e9f1fb9488f9c1eca4cc104e6c1696e8510d518ef0a606bdd",
  "layerFingerprints": {
-  "writeup": "b0db1f7d94f49ce921e650b7a62853a45a6a84aaef8f40b0489b4c09c1bbb028",
-  "rashiEn": "cd1b57a0e6150638738dc655afcbb56f9a921fc72f84ccbdbf79dc33fc27ca76",
+  "writeup": "44292680ef6d51614764b4478829340ef6cf9cbedde5ba5d99f67d0d63ff30da",
+  "rashiEn": "fcedf03317283d54354e81f21cc0aa8d3aa33ca4219a20b6472e1fe0c54a044d",
   "rashiLink": "efa71861dcf55690d4637a1e652514e0e316cb72a5a4e61e0dd3f227474ce70a",
   "segmentEn": "377c53b0df0c3a71349118a841f338207cd30c5bdcad9dcab7e575cfef708daf",
   "layout": "a64c12fc214af3767f420861f3b4299651ce1bce641cca70282af8d3155d2554",
@@ -128,13 +128,15 @@
    }
   },
   {
-   "reviewId": "mc1-4b-L3",
-   "contextId": "isolated-agent-folder-mc1-4b-L3",
-   "role": "ledger",
-   "candidateFingerprint": "8b70e696a3a2953f1a83875a60693fbdef06b6ad607511ef136659d853ceb8e0",
+   "reviewId": "mc1-4b-c7",
+   "contextId": "a30739980accf7182",
+   "role": "confirmation",
+   "candidateFingerprint": "6393f29d2907a43e9f1fb9488f9c1eca4cc104e6c1696e8510d518ef0a606bdd",
+   "reviewerModel": "opus",
+   "agentId": "a30739980accf7182",
    "seeds": {
-    "planted": 0,
-    "caught": 0
+    "planted": 10,
+    "caught": 10
    },
    "confirmed": {
     "S1": 0,
@@ -142,18 +144,64 @@
     "S3": 1
    },
    "evidence": {
-    "ledger": "b497c062e655b5e543de4429ad27a3671fd80a96b1f91c1174a1a1882a002fa9"
+    "findings": "5faa3a70aa4019a288ab928d77175f12b62aebb78e4f48a0c18095e269f5c211",
+    "handback": "f520fcb3e828220ddb8df21cd8c5f384887d7f4a30fc427b101679eafb7d7518",
+    "key": "e660a0bedcadb1fbf2444e016ac49b53e27d1b1ad3a9a5c392e041e34d9f2110"
+   }
+  },
+  {
+   "reviewId": "mc1-4b-c8",
+   "contextId": "a3c38cdcd045a5885",
+   "role": "confirmation",
+   "candidateFingerprint": "6393f29d2907a43e9f1fb9488f9c1eca4cc104e6c1696e8510d518ef0a606bdd",
+   "reviewerModel": "sonnet",
+   "agentId": "a3c38cdcd045a5885",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 3
+   },
+   "evidence": {
+    "findings": "68f0ed9ce5b08f55dfaa3fe40e4be4b8bf39df18428e21b2d899ab94a62863fa",
+    "handback": "303d278d459ea6cd17fc7c7789281eef698823bb8695cd115bebd9f491924ef5",
+    "key": "857ca5cf6a1d521e39efe71e57a9173588a3d646c12f504ee7a4d07c692ffa92"
+   }
+  },
+  {
+   "reviewId": "mc1-4b-l1",
+   "contextId": "ad8c4ac5febeaa469",
+   "role": "ledger",
+   "candidateFingerprint": "6393f29d2907a43e9f1fb9488f9c1eca4cc104e6c1696e8510d518ef0a606bdd",
+   "reviewerModel": "opus",
+   "agentId": "ad8c4ac5febeaa469",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "0d93b6a603c79fbac38cdf8ef91bbb7b57b8e5be9b5ff8e1474b113568270863",
+    "handback": "0306c777026813dd51431438628796a5f2b5ca46f57d2242e2808563ece35006"
    },
    "ledgerEntries": 255,
-   "ledgerClaims": 909,
+   "ledgerClaims": 860,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "c57c642a4a353102d0d5b95111d7453a8a7f167138a50c629b503ac3e1703c03",
+ "adjudicationSha256": "75e11632636e0d7c47fd70cfdd79baf0da4451b31015bfe8f66fa836a2995f31",
+ "independentRulingsSha256": "a1d854407b1da5a91a8661d3840d82b0217bb77d0246a328847f29ea1fc3ae79",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 5
+  "S3": 4
  },
  "leadFindingsBeforeRepair": [
   {
@@ -186,18 +234,19 @@
    "foundBy": "ledger auditor mc1-4b-L2"
   }
  ],
+ "ownerLayerFlags": [],
  "limitations": [
-  "All reviewers are instances of one model family; an error that family reads the same way every time would pass every review.",
+  "The Hebrew letters were not compared with a photographed Vilna page by these reviewers; a separate scan check of the printed pages covers them.",
+  "The shown Sefaria English (owner layer) was read by the reviewers and is flagged, not certified. Each S1 or S2 flag was looked up in outside sources; see docs/reports/sefaria-english-outside-check-51a-60b-2026-12-22.md.",
   "Planted errors are mechanical (names, numbers, direction, layer, bottom line, added sentence, exchanged or reversed Rashi lines). Real errors can be subtler, so recall on real errors is lower than recall on planted ones.",
-  "Not checked: the Hebrew letters against a printed Vilna page, the shown Sefaria English (owner layer), and whether ids that point to other amudim resolve to the right topic.",
-  "S3 (minor) findings are logged here and were not repaired; they do not fail a page under the standard."
+  "Ids that point to topics on other amudim (relatedSugyot, requiresUnderstanding) were not checked against those topics.",
+  "S3 (minor) findings that are left on the page are logged here; they do not fail a page under the standard."
  ],
  "notes": [
-  "Three versions of the page went to reviewers, within the stop rule of four: the page as found (mc1-4b-c1, mc1-4b-c2); a second version with the page-end wording repaired (mc1-4b-c3, mc1-4b-c4, both clean); and the final page, which also rewords the eight fields about R. Chanina (mc1-4b-c5, mc1-4b-c6). Only the last two count as clean reviews of the final page.",
-  "Ledger: auditor mc1-4b-L2 wrote the ledger of the second version; auditor mc1-4b-L3 wrote the nine entries of the fields changed in the final version and refilled that topic's stale-content sweep. The ledger entries whose field text did not change were carried over by program from the earlier ledger; the entries of changed fields were written afresh by the named auditor against the final page, and the program check was run on the final page."
- ],
- "withdrawn": {
-  "date": "2026-12-22",
-  "reason": "Withdrawn after the Rashi negation check (docs/rashi-negation-check.md): Rashi lines 4 and 5 read \"And the verse comes only - to say ... to Moses alone, but rather\", where Rashi says the verse does not come to say that (S2). Two readings and an independent ruling are in docs/reports/data/rashi-negation-sweep-2026-12-22/. The line is corrected in the next pull request and the page is measured again; the new record replaces this one."
- }
+  "Measured again on 2026-12-23. The record of 2026-12 was withdrawn after the Rashi negation check found that lines 4 and 5 said the opposite of what Rashi says (S2), which all six earlier reviewers had passed. The line was corrected first, and the comment on lines 25 to 28 was made more exact; every comment with a negative was read whole by two models.",
+  "Before the new reviews the lead read the whole page against the Hebrew and made one pass of small repairs: the first step names R. Akiva as continued from 4a (P15); three fields no longer place the text on the previous amud (P16); a sentence that could be read as \"the verse said it only to give honor\" now follows Rashi's order; a source link moved to the segment that holds the words; one takeaway type.",
+  "Three versions of the page (mc1-4b-c1 to c6) were reviewed under standard 1.1, which kept no packets, hand-backs or agent ids. Their rows and evidence stay as committed and count toward the version limit: this is the fourth version. They are not counted as clean reviews of this page.",
+  "mc1-4b-L3, the 1.1 claim ledger, is not listed: 1.2 needs its own copy and hand-back, which 1.1 did not keep. The same was done for 8a and 8b with the owner's approval (2026-12-17). A new ledger was written for this version.",
+  "mc1-4b-c8 F14 and F15 are glosses in Sefaria's English (segments l34 and l01), ruled S3 by the lead and by mc1-4b-i1."
+ ]
 }

@@ -1,0 +1,14 @@
+Adjudicator mc1-19a-x1, Yoma 19a, candidate fingerprint 5d5a286ea11fe5858e64e97f7832e3d3a480977839e64ac958d2c0bf23a672c9.
+
+What I read: certification-adjudicator-brief.md (whole); certification-standard.md, the severity section (S1, S2, S3 tests, the bar, confirmed), the precedents P1 to P19 (in particular P7, P10, P14), and the sections on Rashi grammar sweep, every reviewer S3 ruled independently, and Sefaria English findings; open-findings.json (one finding: mc1-19a-c5/F4); packet.json, the clean page: the Rashi entries n=1, 2, 29 to 39, 52 to 54 (the entries linked to Gemara lines 30, 32 and 36a), the Gemara segments l01, l30, l32 and l36a (Hebrew and shown English), and the write-up summary and sugyot[1] (the sugya on lines 28 to 38: display, learning, argumentFlow, misconceptions, quiz seeds).
+Note on paths: the finding's path rashi[52] is the entry whose n is 52 (list index 51). Its Hebrew quote, "וטבל וגמר חפינה", is in that entry.
+
+Ruling:
+- mc1-19a-c5/F4: CONFIRMED, severity S1 (raised from the reviewer's S2), ownerLayer false, precedents P7 and P10.
+  Reason: Rashi n=52 reads "וטבל וגמר חפינה", and its English "And immerses and completes the scooping" gives the wrong meaning. The clean page settles the sense: Gemara l30 "ואזיל לצפון וגמר חפינה" and l32 "וטבל וגמר חפינה" describe the High Priest going to the north chamber to learn the taking of handfuls, which l01 states as "ללמדו חפינה". Rashi n=2 glosses "ללמוד חפינה" as "to learn the scooping" and n=38 repeats "ללמוד חפינה". The shown English on l30 and l32 says "learns" and "learn the method of taking handfuls", and the write-up argumentFlow steps say "learn the taking of handfuls". Read as "completes", the English has him finish the scooping before going to the Temple, which the Hebrew does not say. A mistranslation that changes the meaning is S1 under the severity test, so the reviewer's S2 is raised. The finding is on the Rashi English, not on Sefaria's English.
+
+Ruling counts: CONFIRMED 1, REJECTED 0, SPILLOVER 0. No ledger defects were given, so no ledgerRulings were made.
+
+Written: /tmp/rev/x19/mc1-19a-x1.json (rulings), /tmp/rev/x19/mc1-19a-x1.handback.txt (this text).
+
+What I did not check: the other Rashi entries and Gemara segments of 19a outside the lines above, the rest of the write-up (sugyot other than sugyot[1], and the glossary), and the planted-error seed key (not visible to me). I did not check the Rashi Hebrew against the printed Vilna text, which is outside this brief. I had no web access and did not verify the wording against any other edition.

@@ -1,0 +1,252 @@
+{
+ "reviewId": "mc1-19a-c8",
+ "daf": "19a",
+ "pageReading": "Lines 1-4: a tanna explains 'to teach him handfuls'; Rav Pappa: the High Priest had two chambers, Parhedrin and Beit Avtinas, one north and one south. 4-19: north, from the mishna of six chambers: southern three Salt, Parva (immersion house on roof), Rinsers; northern three Wood (R. Eliezer ben Yaakov forgot its use; Abba Shaul: the High Priest's chamber was behind the two, one level roof), Exile (well and wheel), Hewn Stone (Sanhedrin judging priests, black or white). 19-25: south, from the mishna of seven gates: southern Kindling, Offering, Water; eastern Nicanor with two chambers; northern Spark, Offering, Hearth. 25-27: baraita: five immersions and ten sanctifications, all on the Parva roof except one on the Water Gate beside his chamber (Rashi: the first; so he has a chamber in the south). 28-35: not known which chamber was where; it stands to reason Parhedrin was in the south, since otherwise he must walk back north after the evening immersion. 36-38: rejected: we burden him more, so a Sadducee withdraws, or so he not grow haughty; otherwise both would be adjacent or one would do. 38-40: does the Mishnah refute Rav Huna son of Rav Yehoshua, that priests are agents of the Merciful One? His reasoning is cut off; 41 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "ולא ידענא אי לשכת פרהדרין בצפון"
+   },
+   "problem": "Nothing on the page speaks of treating doubts stringently. The sources only locate the two chambers, and the Gemara's one doubt is a factual one about which chamber stood where.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.memoryAnchor"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Rashi given as Gemara)",
+   "quote": "(Abba Shaul, as The Gemara states)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "לשכת כ\"ג היתה אחורי שתיהן"
+   },
+   "problem": "The Gemara's words say only 'behind the two of them'. That the two are the Exile and Hewn Stone chambers is Rashi's explanation (Rashi 8-9), as every other field of the topic says.",
+   "fix": "(Abba Shaul, as Rashi explains)"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "A tanna, then Rav Pappa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "ותניא חמש טבילות ועשרה קדושין"
+   },
+   "problem": "These lines are a baraita the Gemara cites with ותניא. Rav Pappa does not speak here, and the step's own text calls it a baraita.",
+   "fix": "Gemara, citing a baraita"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "שתי לשכות היו לו לכ\"ג"
+   },
+   "problem": "The High Priest had two chambers, not three; the Gemara says נעבדינהו לתרוייהו (both), and the same fields name only two.",
+   "fix": "two separate chambers / two chambers side by side, or one / The High Priest's two chambers"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "What three reasons does the Gemara give",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "דאי צדוקי הוא ליפרוש אי נמי שלא תזוח דעתו עליו"
+   },
+   "problem": "The Gemara gives two reasons: so that a Sadducee withdraws, or so that he not become haughty. The quiz answer itself lists two.",
+   "fix": "What two reasons does the Gemara give"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "מטרחינן ליה טפי"
+   },
+   "problem": "The topic is analytical and states no ruling. The Gemara only rejects a reason for locating the chamber; 'the halacha follows' is added.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "לימא תהוי תיובתא דרב הונא"
+   },
+   "problem": "Nothing on the page speaks of later practice, and the question is still open at the foot of the amud.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "a vow that permits a person benefit from a priest",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57
+    ],
+    "quote": "דאם הוא מודר הנאה ממנו מותר לו שיקריב עליו קרבנותיו"
+   },
+   "problem": "Rashi speaks of a vow that forbids benefit (מודר הנאה). The point is that even so the priest may offer the sacrifices.",
+   "fix": "a vow that forbids a person benefit from a priest"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 English does not translate its Hebrew line",
+   "quote": "since it was built within the sanctified Courtyard",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "לה דרך המסיבה: לשכת הגולה"
+   },
+   "problem": "The line says 'to it by way of the winding stair. The chamber of the exile'. The English shown belongs to Rashi 18; the two are exchanged.",
+   "fix": "to it by way of the winding stair. 'The chamber of the exile' -"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 English does not translate its Hebrew line",
+   "quote": "to it by way of the winding stair. 'The chamber of the exile' -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "שהיתה בנויה בתוך עזרה מקודשת"
+   },
+   "problem": "The line says the Parva chamber was built within the sanctified Courtyard, which is why its roof counts as sacred. The English shown belongs to Rashi 6.",
+   "fix": "since it was built within the sanctified Courtyard"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term / P7",
+   "quote": "even if impure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "אין אדם נכנס לעזרה אפילו טהור עד שיטבול"
+   },
+   "problem": "Rashi says אפילו טהור: even a pure person may not enter the Courtyard until he immerses.",
+   "fix": "the Courtyard, even if pure, until he immerses; but"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negative / P7",
+   "quote": "'For if you do say so'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55
+    ],
+    "quote": "דאי לא תימא הכי"
+   },
+   "problem": "The Hebrew has לא: 'for if you do not say so'. Dropping it reverses the condition from which the side-by-side chambers follow.",
+   "fix": "'For if you do not say so'"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 247,
+  "rashiLinesChecked": 58,
+  "segmentsChecked": 13
+ },
+ "notChecked": [
+  "Whether ולא ידענא (line 28, first person singular) continues Rav Pappa's words or is the anonymous Gemara: the page does not settle it.",
+  "Contents of the cross-referenced sources (Shekalim, Nedarim, Middot, other Yoma pages) and of the related sugyot ids: not in the packet."
+ ]
+}

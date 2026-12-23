@@ -1,0 +1,288 @@
+{
+ "reviewId": "mc1-19a-c5",
+ "daf": "19a",
+ "pageReading": "Lines 1-4: a tanna explains he was taken to Beit Avtinas to learn chafinah; Rav Pappa: two chambers, Parhedrin and Avtinas, one north and one south. Lines 4-19: north, from the mishna of six chambers: southern Salt, Parva (immersion house on roof), Rinsers; northern Wood, Exile, Hewn Stone; Abba Shaul: the High Priest's chamber was behind two of them; uses of the Exile and Hewn Stone chambers. Lines 19-25: south, from the mishna of seven gates, the Water Gate being third in the south; then the eastern and northern gates. Lines 25-27: baraita, five immersions and ten sanctifications, all on the Parva roof except one above the Water Gate, beside his chamber. Lines 28-30: unknown which chamber was where; it stands to reason Parhedrin was south. Lines 30-32: his routine if so; lines 32-36: if Parhedrin were north he must walk back north after the evening immersion, and would we burden him so? Lines 36-38: why not, we burden him more, so a Sadducee will withdraw, or so he not become haughty; otherwise put both together or let one suffice. Lines 38-40: is the Mishnah a refutation of Rav Huna son of Rav Yehoshua, who said the priests are agents of the Merciful One, for if you say they are our agents - cut off. Line 41: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "and anyone who relieves himself requires immersion to enter",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "שהיתה בנויה בתוך עזרה מקודשת"
+   },
+   "problem": "The Hebrew says the Parva chamber was built inside the sanctified Courtyard. The English is about needing immersion after relieving oneself; it belongs to Rashi line 36.",
+   "fix": "since it was built within the sanctified Courtyard"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "since it was built within the sanctified Courtyard",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "וכל המיסך רגליו טעון טבילה ליכנס"
+   },
+   "problem": "The Hebrew says anyone who relieves himself requires immersion to enter. The English is about where a chamber was built; it belongs to Rashi line 18.",
+   "fix": "and anyone who relieves himself requires immersion to enter"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "even if impure, until he immerses",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "לעזרה אפילו טהור עד שיטבול"
+   },
+   "problem": "The Hebrew says 'even if pure' (tahor); the English says the reverse.",
+   "fix": "the Courtyard, even if pure, until he immerses; but"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 same screen contradiction / mistranslation, P7",
+   "quote": "'And immerses and completes the scooping' - there,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52
+    ],
+    "quote": "וטבל וגמר חפינה"
+   },
+   "problem": "Here gamar is the Aramaic 'learns', not 'completes': Rashi lines 2 and 38 say he goes to the Avtinas chamber 'to learn' (ללמוד חפינה), and the write-up and shown English on the same words say he learns it. The English suggests he finishes performing the scooping before going to the Temple.",
+   "fix": "of Water. 'And immerses and learns the scooping' - there,",
+   "doubt": true
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Pappa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "אחת בדרום דתנן שבעה שערים היו"
+   },
+   "problem": "The mishna of the seven gates is cited by the Gemara as proof for the southern chamber, not spoken by Rav Pappa; the step's own text says 'the Gemara cites a mishna', and the parallel northern proof is labelled Gemara.",
+   "fix": "Gemara, citing a mishna"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The fact that he has three separate chambers",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "נעבדינהו לתרוייהו בהדי הדדי"
+   },
+   "problem": "The High Priest has two chambers ('both of them'), not three.",
+   "fix": "The fact that he has two separate chambers"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Otherwise: three chambers side by side, or one.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "נעבדינהו לתרוייהו בהדי הדדי"
+   },
+   "problem": "The Gemara speaks of putting both chambers side by side, not three.",
+   "fix": "Otherwise: two chambers side by side, or one."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The High Priest's three chambers",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "שתי לשכות היו לו"
+   },
+   "problem": "Rav Pappa says he had two chambers, and the item itself then names only two.",
+   "fix": "The High Priest's two chambers"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "What three reasons does the Gemara give",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "דאי צדוקי הוא ליפרוש אי נמי שלא תזוח דעתו עליו"
+   },
+   "problem": "The Gemara gives two reasons (a Sadducee will withdraw; or so that he not become haughty), and the answer lists two.",
+   "fix": "What two reasons does the Gemara give"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: The Gemara rejects an argument from the High Priest's convenience",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "אלמה לא מטרחינן ליה טפי"
+   },
+   "problem": "No halachic ruling is stated on these lines; the topic is an analytical discussion of where a chamber stood, and only a reason is rejected.",
+   "fix": "Leave the field empty."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: The Gemara raises the Mishnah's 'you are our agent' as a possible refutation",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "לימא תהוי תיובתא דרב הונא"
+   },
+   "problem": "The lines hold only an opening question, cut off at the foot of the amud. There is no conclusion and no halacha, as the field itself says the question stays open.",
+   "fix": "Leave the field empty."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "הני כהני שלוחי דרחמנא נינהו"
+   },
+   "problem": "Nothing in the Gemara or Rashi here deals with doubts or stringency; the topic is whose agents the priests are.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "a vow that permits a person benefit from a priest",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57
+    ],
+    "quote": "דאם הוא מודר הנאה ממנו מותר לו שיקריב עליו קרבנותיו"
+   },
+   "problem": "Rashi speaks of a vow that forbids benefit; 'permits' reverses it and empties the case of its point.",
+   "fix": "a vow that forbids a person benefit from a priest"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1/S2 wrong layer",
+   "quote": "Whom does the Gemara suggest the baraita refutes",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56
+    ],
+    "quote": "מתני' דקתני אתה שלוחנו תיובתא דרב הונא"
+   },
+   "problem": "The suggested refutation comes from the Mishnah ('they said to him: my master, High Priest'), not from a baraita.",
+   "fix": "Whom does the Gemara suggest the Mishnah refutes, and what did he say?"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 271,
+  "rashiLinesChecked": 58,
+  "segmentsChecked": 13
+ },
+ "notChecked": [
+  "The cross-references to other dapim (Shekalim 9b, Yoma 14a, 28a, 30b, 32a, Nedarim 35b) beyond their match with the printed Hebrew",
+  "Ids of related topics on other amudim",
+  "Hebrew letters against a printed Vilna page"
+ ]
+}
