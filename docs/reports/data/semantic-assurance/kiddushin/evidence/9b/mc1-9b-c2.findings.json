@@ -1,0 +1,216 @@
+{
+ "reviewId": "mc1-9b-c2",
+ "daf": "9b",
+ "pageReading": "L1-5: the end of Reish Lakish's question on a betrothal document not written for her sake (compare to leaving, or to becoming by money), then resolved: havaya is compared to yetzia. L6-15: stated: written for her sake without her consent; Rava and Ravina: betrothed; Rav Pappa and Rav Sherevya: not; Rav Pappa gives both reasons from the same comparison. L15-18: objection from 'only with consent of both', answered as documents of agreed sums, per Rav Giddel. L19-22: betrothal by relations: Rabbi Abbahu from Rabbi Yochanan, be'ulat ba'al; Rabbi Zeira (or Reish Lakish) asks why not Rabbi's verse; answer: one might require money first. L22-29: Rabbi Abba bar Memel's objection from the betrothed young woman; the Rabbis before Abaye: unusual way; Abaye rejects (husband all agree); baraita of ten men; Rav Nachman bar Yitzchak: betrothal by document. L30-35: Rabbi Yochanan needs 'uve'alah' to exclude a maidservant (kal vachomer from yevamah, then hekesh from 'another'). L35-39: Rabbi learns two; for Rava 'and' not 'or' gives all. L39-42: Rabbi uses be'ulat ba'al for husband vs another in unusual way; objection from the baraita, left open. L43 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[5].speaker",
+    "sugyot[2].argumentFlow[6].speaker",
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye, in the name of Rabbi Yochanan",
+   "problem": "Rabbi Abbahu and Abaye are exchanged throughout the topic: the Hebrew has Rabbi Abbahu citing Rabbi Yochanan and being asked by Rabbi Zeira (lines 19-20), and the Rabbis speaking before Abaye, who rejects their answer (lines 24-25).",
+   "fix": "Lines 19-20: Rabbi Abbahu in the name of Rabbi Yochanan; Rabbi Zeira to Rabbi Abbahu. Lines 24-25: the Rabbis before Abaye; Abaye rejects.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "אמר ר' אבהו"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Zeira to Rabbi Abbahu; some say Reish Lakish to Rabbi Yochanan",
+   "problem": "Step 4 is the answer to the question, but it is labelled with the questioner speaking to the one asked. Rabbi Zeira (or Reish Lakish) asks; the reply 'if from there I would have said' defends Rabbi Yochanan's source and is not the questioner's statement.",
+   "fix": "Rabbi Abbahu; according to the other version, Rabbi Yochanan (the reply to the question).",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "אי מהתם הוה אמינא"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (added general rule)",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "problem": "Nothing on the page or in Rashi states any rule about treating doubts stringently; the verse only teaches that relations make him her husband.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "מלמד שנעשה לה בעל על ידי בעילה"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (added general rule)",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "problem": "The page says nothing about a rule for doubts; the lines are an objection from a baraita that is left standing at the foot of the amud.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "באו עליה י' אנשים ועדיין היא בתולה"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion: The two sides here share the comparison of becoming betrothed to leaving",
+   "problem": "The dispute is not decided on the page, yet a halachic ruling is filled in (and it is only an analytical observation).",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "ורבינא אמרי מקודשת רב פפא ורב שרביא אמרי אינה מקודשת"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].argumentFlow[6].text",
+    "sugyot[3].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three things",
+   "problem": "The Gemara says Rabbi learns two things (תרתי) from 'and has relations with her', not three.",
+   "fix": "Say 'two things' in each place.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "שמע מינה תרתי"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en",
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English wrong",
+   "quote": "And we can read about her \"when a man takes\" and \"and has relations with her\", and still",
+   "problem": "The English of Rashi lines 6 and 42 is exchanged: line 6 says 'for her sake and without her father's consent: just as leaving', and line 42 says 'and we read about her when a man takes and has relations with her, and still'.",
+   "fix": "Swap the two English lines back.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "לשמה ושלא מדעת אביה"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en",
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English wrong",
+   "quote": "are by stoning, but only about another man, who is not her husband,",
+   "problem": "The English of Rashi lines 48 and 57 is exchanged: the stoning / another man text belongs to line 48, and line 57 reads 'she is betrothed, for if it is not until he betroths and has relations...'.",
+   "fix": "Swap the two English lines back.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48
+    ],
+    "quote": "בסקילה אלא באחר שאינו בעלה"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed polarity",
+   "quote": "terms it says that the witnesses are not forbidden",
+   "problem": "אין רשאין means the witnesses are not permitted; the English says the opposite.",
+   "fix": "terms it says that the witnesses are not permitted",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "שהעדים אין רשאין"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[1].correction"
+   ],
+   "severity": "S3",
+   "rule": "S3 wrong layer in part (Rashi's 'with money' credited to the Gemara)",
+   "quote": "The Gemara states that without Rabbi Yochanan's verse one would still have said that with money",
+   "problem": "The point that even after the document answer one would still require money and then relations is Rashi's (entries 55-56); the Gemara at lines 21-22 does not mention money or make it after Rav Nachman's answer.",
+   "fix": "Rashi explains that without Rabbi Yochanan's verse one would still have said ...",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 530,
+  "rashiLinesChecked": 62,
+  "segmentsChecked": 23
+ },
+ "notChecked": [
+  "The Tosefta Sanhedrin citation and Bava Batra 167b citation in the shown English cannot be verified from the packet.",
+  "Rashi verse chapter numbers were not checked against a full Tanach text."
+ ]
+}

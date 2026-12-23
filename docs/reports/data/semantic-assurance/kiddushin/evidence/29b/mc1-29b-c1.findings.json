@@ -1,0 +1,273 @@
+{
+ "reviewId": "mc1-29b-c1",
+ "daf": "29b",
+ "pageReading": "Lines 1-2: continuing \"all agree\" from 29a: with only five selas the father precedes his son, since his own mitzvah is preferable. 3-4: the dispute is with five liened and five free. 4-7: Rabbi Yehuda: a Torah loan is like one in a document, so he redeems the son with the free five and the kohen seizes the liened five for the father. 7-9: Rabbis: it is not like one in a document, so his own mitzvah is preferable. 9-13: baraita, redeem the son then go up for the festival; Rabbi Yehuda reverses, since the festival is a passing mitzvah. 13-16: the Rabbis' reason is the order of the verse. 16-21: baraita, five sons from five women are all redeemed; obvious, but one might have compared to inheritance. 21-24: source for teaching a son, and for teaching himself if his father did not. 24-27: a woman is not obligated to teach, since only one commanded to learn must teach. 27-31: nor to teach herself, since others are not commanded to teach her: your sons, not your daughters. 31-33: baraita, father precedes son in learning; Rabbi Yehuda: a diligent, sharp son whose learning lasts comes first. 33-35: Rav Acha bar Yaakov sends Rav Yaakov to Abaye, finds him not sharp and goes himself. 35-39: the demon harming even pairs by day; Abaye has no one lodge him; seven heads, one falling per bow; his complaint the next day. 39-42: baraita, Torah then marriage unless he cannot be without a wife; Rav Yehuda in the name of Shmuel: halakha, marry first. 42-43: Rabbi Yochanan: a millstone on his neck; no dispute, for us and for them (Rashi: Babylonia, Eretz Yisrael). 43-46: Rav Chisda praises Rav Hamnuna to Rav Huna, who sees no sudra and turns away until he marries. 46-48: Rav Huna: twenty and unmarried, all his days in thoughts of sin. 48-50: Rava and the school of Rabbi Yishmael: God waits until twenty. 50-52: Rav Chisda married at sixteen; the sentence on fourteen is cut off, with a catchword on 52.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "The Rabbis",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     7
+    ],
+    "quote": "ר' יהודה סבר מלוה"
+   },
+   "problem": "Redeeming the son with the free five while the kohen seizes the liened five is the result of Rabbi Yehuda's view, not the Rabbis'. The Rabbis are first named at the end of line 7 and hold the opposite.",
+   "fix": "Gemara, explaining Rabbi Yehuda"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "ת\"ל כל בכור בניך תפדה"
+   },
+   "problem": "Nothing on the page speaks of later practice; the Gemara only gives reasons and derivations.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "is exempt to teach himself",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "מיחייב איהו למיגמר נפשיה"
+   },
+   "problem": "The Hebrew says he is obligated to teach himself. The bottom line says the reverse and contradicts the rest of the topic.",
+   "fix": "The Gemara states that a son whose father did not teach him is obligated to teach himself."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "even when three entered together",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "דכי הוו עיילי בתרין"
+   },
+   "problem": "The Hebrew says two (בתרין), not three. Step 28 and a misconception in the same topic say \"in twos\".",
+   "fix": "even when two entered together"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "Rabbi Yehuda, in the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "ת\"ר הוא ללמוד ובנו ללמוד"
+   },
+   "problem": "This statement stands in a baraita opened by תנו רבנן, not in a Mishnah.",
+   "fix": "Rabbi Yehuda, in the baraita"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].learning.coreTension",
+    "sugyot[4].learning.takeaway.text",
+    "sugyot[4].argumentFlow[2].speaker",
+    "sugyot[4].argumentFlow[3].speaker",
+    "sugyot[4].misconceptions[0].misconception",
+    "sugyot[4].quizSeeds[0].question",
+    "sugyot[4].quizSeeds[1].question",
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, two sages exchanged",
+   "quote": "Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "אמר רב יהודה אמר שמואל הלכה נושא אשה ואח\"כ ילמוד תורה ר' יוחנן אמר ריחיים בצוארו"
+   },
+   "problem": "The names are exchanged through the topic. Shmuel, quoted by Rav Yehuda, gives the halakha to marry first; Rabbi Yochanan objects with the millstone. The topic also contradicts the glossary and the note on step 34.",
+   "fix": "Put Shmuel wherever the topic has Rabbi Yochanan and Rabbi Yochanan wherever it has Shmuel: \"Rav Yehuda says in the name of Shmuel ... marries and afterwards learns Torah\"; \"Rabbi Yochanan asks: with a millstone around his neck ...\"."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3, S2 beyond the page",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48
+    ],
+    "quote": "אלא אימא כל ימיו בהרהור עבירה"
+   },
+   "problem": "The Gemara only rewords Rav Huna's saying. No halacha is stated on these lines, and the topic is narrative and explanatory.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "her son, for it is written \"and you shall teach your sons\". Read",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "דלית ליה נכסי אלא ה' סלעים"
+   },
+   "problem": "The Hebrew is the comment on having no property except five selas and the heading \"like one written in a document\". The English belongs to Rashi line 10.",
+   "fix": "\"Wherever\" - he has no property except five selas. \"Is like one written in a document\" -"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "he has no property except five selas",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "בנה דכתיב ולמדתם את בניכם קרי"
+   },
+   "problem": "The Hebrew says \"her son, for it is written: and you shall teach your sons. Read\". The English belongs to Rashi line 1.",
+   "fix": "her son, for it is written \"and you shall teach your sons\". Read"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed meaning",
+   "quote": "\"That she is not exempt\" - to teach",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "דלא מיחייבה. ללמד את"
+   },
+   "problem": "דלא מיחייבה means that she is not obligated. \"Not exempt\" says the opposite.",
+   "fix": "(Deuteronomy 5). \"That she is not obligated\" - to teach"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "married men, who used to cover their heads.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "ממנו ואין לו סיפוק נכסים שילמדו"
+   },
+   "problem": "The Hebrew says that the son will succeed more than the father, who lacks means for both to learn. The English belongs to Rashi line 35.",
+   "fix": "more than he himself will, and he does not have enough means for them"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "more than he himself will, and he does not have enough means for them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "הנשואין שהיו רגילין לכסות ראשן"
+   },
+   "problem": "The Hebrew speaks of married men who used to cover their heads. The English belongs to Rashi line 14.",
+   "fix": "married men, who used to cover their heads."
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-029b-l43].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "When he comes to you, send him to me.",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-029b-l43",
+    "quote": "הֲבִיאֵהוּ לְיָדִי"
+   },
+   "problem": "The Hebrew verb is \"bring him to me\", not \"send\". The point of the story is unchanged, and the write-up has \"bring\".",
+   "fix": "When he comes to you, bring him to me."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 757,
+  "rashiLinesChecked": 36,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Printed Hebrew against a scan of the Vilna page: no scan in the packet.",
+  "Contents of the related topics on 29a and 30a beyond the context lines."
+ ]
+}

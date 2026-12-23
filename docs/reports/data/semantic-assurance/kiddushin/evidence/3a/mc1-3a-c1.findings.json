@@ -1,0 +1,250 @@
+{
+ "reviewId": "mc1-3a-c1",
+ "daf": "3a",
+ "pageReading": "Lines 1-4: continuing the answer from 2b, the Gemara says that 'way' suits the etrog, whose way is like a vegetable's: it grows by all waters and is tithed by its picking. Lines 4-8: objection from the mishnah on the koy, which says 'ways'; let it say 'matters'. Lines 8-10: a second objection from the mishnah on bills of divorce and the freeing of slaves. Lines 10-12: rather, 'ways' where there is a distinction (Rashi: chiluk), 'matters' where there is none. Lines 12-13: support from Rabbi Eliezer in the latter clause, 'an etrog is like a tree for every matter'; learn from this. Lines 13-15: what do the numbers in the first and latter clauses exclude? Line 15: the first excludes chuppah. Lines 15-16: and for Rav Huna, who says chuppah acquires by a kal vachomer? Lines 17-19: it excludes exchange, since one might have learned from the field of Ephron (taking, taking) that a woman is acquired by exchange as a field is. Line 20: say it is indeed so. Lines 20-22: exchange works with less than a perutah, and a woman with less than a perutah ... cut off; line 22 is the catchword. The number in the latter clause is not answered here.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "way it is like this one, and in this way it is not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "דידהו דרבנן הוא אסמכינהו אקראי"
+   },
+   "problem": "The Hebrew says that the tithe of trees is rabbinic and was supported on verses. The English shown belongs to Rashi line 26.",
+   "fix": "of these is rabbinic, they supported them on verses."
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "of these is rabbinic, they supported them on verses.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "זו הוא דומה לכאן ובדרך זו אינו"
+   },
+   "problem": "The Hebrew explains a distinction: in this way it is like this one and in this way it is not. The English shown belongs to Rashi line 12.",
+   "fix": "way it is like this one, and in this way it is not"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "by means of a cloth. \"Just as a field is acquired by exchange\" - as it is written (Ruth 4), \"and he drew off",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "שוה לא לחיה ולא לבהמה. אסור"
+   },
+   "problem": "The Hebrew is about the koy being like neither a wild nor a domestic animal and being forbidden. The English shown belongs to Rashi line 37.",
+   "fix": "like a wild animal nor like a domestic animal\" - it is forbidden"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "like a wild animal nor like a domestic animal\" - it is forbidden",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "סודר: מה שדה מקניא בחליפין"
+   },
+   "problem": "The Hebrew is about acquisition by a cloth and the field acquired by exchange (Ruth 4). The English shown belongs to Rashi line 20.",
+   "fix": "by means of a cloth. \"Just as a field is acquired by exchange\" - as it is written (Ruth 4), \"and he drew off"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "its fat is permitted",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "חלבו אסור"
+   },
+   "problem": "Rashi says the koy's fat is forbidden, as with a domestic animal. The English says the opposite.",
+   "fix": "its fat is forbidden"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three more mishnahs that say \"ways\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     8
+    ],
+    "quote": "והא דתנן כוי"
+   },
+   "problem": "The Gemara brings two more mishnahs here, the koy (line 4) and bills of divorce (line 8). The same sentence itself lists only two.",
+   "fix": "two more mishnahs that say \"ways\""
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of Rashi",
+   "quote": "because of the doubt we are lenient with it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "ניזיל ביה לחומרא"
+   },
+   "problem": "Rashi says that because of the doubt we go stringently with the koy, not leniently.",
+   "fix": "because of the doubt we are stringent with it"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "כל היכא דאיכא פלוגתא תני דרכים"
+   },
+   "problem": "The page gives an explanation of the mishnah's wording, not a halachic ruling, and nowhere says that the halacha follows it. The topic is analytical, so the field should be empty.",
+   "fix": "(leave empty)"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page, single case made a general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15
+    ],
+    "quote": "מניינא דרישא למעוטי חופה"
+   },
+   "problem": "These lines are about what the mishnah's number excludes. Nothing in them speaks of doubts or gives a general rule of stringency.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page, later practice added",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "למעוטי חליפין"
+   },
+   "problem": "Neither the Gemara nor Rashi on this page mentions the Rambam or a later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that the first is \"three ways\" and the second is \"and she acquires herself in two ways\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "מניינא דרישא. ג' דרכים: מניינא דסיפא. וקונה את עצמה בשתי דרכים"
+   },
+   "problem": "The Gemara only asks what each number excludes. Rashi is the one who identifies the two numbers, as this topic's display.whats and learningBlocker say.",
+   "fix": "Rashi explains that the first is \"three ways\" and the second is \"and she acquires herself in two ways\"."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[1].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "from the Mishnah Rashi brings",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "דכתיב (רות ד) וישלוף נעלו"
+   },
+   "problem": "Rashi brings a verse (\"as it is written\", Ruth 4), not a Mishnah.",
+   "fix": "from the verse Rashi brings"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 243,
+  "rashiLinesChecked": 40,
+  "segmentsChecked": 8
+ },
+ "notChecked": [
+  "Rashi's references to other tractates (Rosh Hashanah 14a and 12b, Bava Metzia 47a, Gittin chapter 1, Kiddushin 5a) and the shown English's references (Bikkurim 2:8, Gittin 9a) could not be opened from the packet.",
+  "The Hebrew letters were not compared with a printed Vilna page."
+ ]
+}

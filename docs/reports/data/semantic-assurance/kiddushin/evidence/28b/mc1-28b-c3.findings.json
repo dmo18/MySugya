@@ -1,0 +1,283 @@
+{
+ "reviewId": "mc1-28b-c3",
+ "daf": "28b",
+ "pageReading": "Lines 1 to 3: the end of Rav Yehuda's words from the previous amud (once this one has acquired, the other is obligated in an exchange), and support from the Mishnah's example of an ox for a cow. Lines 3 to 6: for the first thought, that a coin effects an exchange, the Gemara explains 'how so' as adding that produce does too, with the example of meat. Lines 7 to 9: this suits Rav Sheshet (produce effects an exchange), but what of Rav Nachman (it does not)? Lines 9 to 11: for him the Mishnah speaks of money that is like an exchange, the value of an ox for a cow. Lines 11 to 15: the reason is that the tanna holds like Rabbi Yochanan, that by Torah law money acquires; pulling is a decree (your wheat was burned in the loft), made for the common case and not for the uncommon. Lines 15 to 20: Reish Lakish, for whom pulling is explicit in the Torah, can explain the Mishnah only like Rav Sheshet, so he must hold like him. Lines 21 to 22: Mishnah: the Temple acquires with money, an ordinary person by possession; a declaration to the Temple is like handing over to an ordinary person. Lines 23 to 26: baraita, first 'how so': the treasurer who gave money acquires an animal even at the end of the world, an ordinary person only when he pulls. Lines 26 to 28: second 'how so': this ox is a burnt offering, this house is consecrated, acquired even at the end of the world; an ordinary person has not acquired. The sentence is cut off, and line 29 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].argumentFlow[0].label",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[6].text",
+    "sugyot[1].argumentFlow[7].label",
+    "sugyot[1].argumentFlow[7].text",
+    "sugyot[1].argumentFlow[8].label",
+    "sugyot[1].argumentFlow[8].text",
+    "sugyot[1].prerequisiteKnowledge[0]",
+    "sugyot[1].misconceptions[1].correction",
+    "sugyot[1].quizSeeds[1].question",
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, two sages exchanged",
+   "quote": "suits Rav Nachman, who says that produce effects an exchange, and asks what can be said for Rav Sheshet, who says that it does not",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "הניחא לרב ששת דאמר פירות עבדי חליפין אלא לר\"נ דאמר פירות לא עבדי חליפין"
+   },
+   "problem": "Rav Sheshet and Rav Nachman are exchanged through the whole topic. In the Hebrew Rav Sheshet says produce effects an exchange and Rav Nachman says it does not; Reish Lakish is forced to hold like Rav Sheshet (line 20). Rashi 46 and 47 give 'specifically a shoe' to Rav Nachman. The topic also contradicts the page summary, its own source notes and the English shown.",
+   "fix": "Exchange the two names in every listed field: Rav Sheshet says produce effects an exchange, Rav Nachman says it does not and requires specifically a shoe, and Reish Lakish must hold like Rav Sheshet."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yehuda (continued from 28a)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "ה\"ק פירות נמי עבדי חליפין כיצד החליף בשר שור בפרה"
+   },
+   "problem": "The meat example belongs to the Gemara's explanation of the first thought, that a coin effects an exchange. It is not part of Rav Yehuda's words, which reject that reading, and it is one sentence with step-04, which is labelled Gemara.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page, added general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "כיצד החליף שור בפרה או חמור בשור ש\"מ"
+   },
+   "problem": "Nothing on these lines speaks of doubt or of stringency. The lines only infer from the example that the rule is about exchanging items.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited, Rashi given as Gemara",
+   "quote": "The Gemara states that in the laws of exchange anything that is not a vessel is called produce",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "כל מידי דלא הוי כלי פירי קרי ליה לענין חליפין"
+   },
+   "problem": "This definition, and the reason that produce is common, are Rashi's and not the Gemara's. The glossary and the misconception correction rightly credit Rashi.",
+   "fix": "Rashi explains that in the laws of exchange anything that is not a vessel is called produce"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "מילתא דשכיח גזרו בה רבנן מילתא דלא שכיח לא גזרו בה רבנן"
+   },
+   "problem": "The page states no halachic ruling here. The common and uncommon distinction is part of an explanation of the Mishnah for one side of an undecided dispute, and Reish Lakish cannot accept it. The topic is analytical, so the bottom line must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "Rashi says that the animal is for a individual offering.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59
+    ],
+    "quote": "בבהמה. קרבן צבור"
+   },
+   "problem": "Rashi says a communal offering (korban tzibbur), not an individual one. Step-18 of the same topic says communal.",
+   "fix": "Rashi says that the animal is for a communal offering."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "takes each of the Mishnah's three rules, asks \"how so\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     26
+    ],
+    "quote": "כיצד אמירתו לגבוה כמסירתו להדיוט"
+   },
+   "problem": "The baraita asks 'how so' twice, once about the Temple acquiring with money (line 23) and once about the declaration (line 26). There is no third 'how so'. The summary says both rules.",
+   "fix": "takes each of the Mishnah's two rules, asks \"how so\""
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "What three examples does the baraita give",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "האומר שור זה עולה בית זה הקדש"
+   },
+   "problem": "The baraita gives two examples, an ox and a house, and the quiz answer itself lists only two.",
+   "fix": "What two examples does the baraita give of a declaration to the Most High?"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "and they have the course of the discussion follow what was first thought, since according to how",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "מעות הללו קונים בלא משיכת פרה"
+   },
+   "problem": "The helper English does not translate this line. It belongs to Rashi 52; the two were exchanged.",
+   "fix": "This money acquires without the cow being pulled,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "This money acquires without the cow being pulled,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52
+    ],
+    "quote": "ומוליכין שיטת הסוגיא בתר מאי דסליק אדעתא מעיקרא"
+   },
+   "problem": "The helper English does not translate this line. It belongs to Rashi 33; the two were exchanged.",
+   "fix": "and they have the course of the discussion follow what was first thought, since according to how"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "a shoe, yes; something else, no. And Rav Sheshet's reason is from",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "אשתכר להכי אוקמינהו ברשותיה להיות הפסד השריפה עליו והשכר"
+   },
+   "problem": "The helper English does not translate this line. It belongs to Rashi 55; the two were exchanged.",
+   "fix": "gain. Therefore they left it in his ownership, so that the loss of the fire would be on him, and the gain,"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "Therefore they left it in his ownership, so that the loss of the fire would be on him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55
+    ],
+    "quote": "נעל נעל אין מידי אחרינא לא וטעמא דרב ששת מלקיים כל דבר"
+   },
+   "problem": "The helper English does not translate this line. It belongs to Rashi 40; the two were exchanged.",
+   "fix": "\"shoe\" [Ruth 4:7]: a shoe, yes; something else, no. And Rav Sheshet's reason is from \"to confirm any matter\" [Ruth 4:7]: with any"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "the form is exempt to be canceled",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57
+    ],
+    "quote": "וצורתא עבידא דבטלה שהמלכות פוסלתה"
+   },
+   "problem": "Rashi says the form on a coin is liable to be canceled, because the government disqualifies it. 'Exempt' reverses this and removes the reason that a coin does not effect an exchange.",
+   "fix": "and the form is liable to be canceled, for the government disqualifies it and it is nothing."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 475,
+  "rashiLinesChecked": 60,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "The Tosefta reference (1:6) in the shown English of segment l23, and the Bava Metzia 47a reference in Rashi 20 and 54: not verifiable from the packet.",
+  "The Hebrew letters against a printed Vilna page.",
+  "What related topics on 28a and 29a say beyond the context lines."
+ ]
+}

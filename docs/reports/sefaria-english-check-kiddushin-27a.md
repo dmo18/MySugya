@@ -1,0 +1,30 @@
+# Sefaria English corrections, Kiddushin 27a
+
+## kiddushin-027a-l16
+
+- Why: The words added by the translator restate Rav Huna's teaching, נקנה שטר בכל מקום שהוא: the document is acquired, wherever it is, when the buyer takes possession of the land. 'A document can effect acquisition' turns the thing acquired into the means of acquiring. That also breaks the argument, which compares the document with other movables that are acquired with land and need not be piled on it. No commentator opened reads this line the current way. Some (Ramban, and views in the Rashba as reported by Iyun Hadaf) hold that the document, once acquired, also gives title to the field, but they too explain 'wherever it is' as the document being acquired. The proposed wording matches Steinsaltz's Hebrew almost word for word and changes nothing else.
+- Sefaria: The Gemara asks: <b>But it was taught concerning this</b> <i>halakha</i> that a document can effect acquisition wherever it is located: <b>This is what we learned</b> in the mishna: <b>Property that does not serve as a guarantee can be acquired</b> along <b>with property that serves as a guarantee by</b> means of giving <b>money, by</b> means of giving <b>a document, or by</b> means of taking <b>possession</b> of them. This indicates that there is no difference between a document and other types of movable property. Consequently, one can <b>learn from</b> here that <b>we do not require</b> that the property be <b>piled on</b> the land. The Gemara affirms: One can <b>learn from</b> here that this is the case.
+- Corrected: The Gemara asks: <b>But it was taught concerning this</b> <i>halakha</i> that a document can be acquired wherever it is located: <b>This is what we learned</b> in the mishna: <b>Property that does not serve as a guarantee can be acquired</b> along <b>with property that serves as a guarantee by</b> means of giving <b>money, by</b> means of giving <b>a document, or by</b> means of taking <b>possession</b> of them. This indicates that there is no difference between a document and other types of movable property. Consequently, one can <b>learn from</b> here that <b>we do not require</b> that the property be <b>piled on</b> the land. The Gemara affirms: One can <b>learn from</b> here that this is the case.
+- Blind outside checker A (opus): CONFIRMED. The words added by the translator restate Rav Huna's teaching, נקנה שטר בכל מקום שהוא: the document is acquired, wherever it is, when the buyer takes possession of the land. 'A document can effect acquisition' turns the thing acquired into the means of acquiring. That also breaks the argument, which compares the document with other movables that are acquired with land and need not be piled on it. No commentator opened reads this line the current way. Some (Ramban, and views in the Rashba as reported by Iyun Hadaf) hold that the document, once acquired, also gives title to the field, but they too explain 'wherever it is' as the document being acquired. The proposed wording matches Steinsaltz's Hebrew almost word for word and changes nothing else. Its sources:
+  - Rashi on Kiddushin 27a (3:4 and 5:1): https://www.sefaria.org/api/v3/texts/Rashi_on_Kiddushin.27a?version=hebrew
+  - Steinsaltz Hebrew on Kiddushin 27a:5: https://www.sefaria.org/api/v3/texts/Steinsaltz_on_Kiddushin.27a?version=hebrew
+  - Ritva on Kiddushin 27a:6: https://www.sefaria.org/api/v3/texts/Ritva_on_Kiddushin.27a?version=hebrew
+  - Tosafot HaRosh on Kiddushin 27a:6 to 8: https://www.sefaria.org/api/v3/texts/Tosafot_HaRosh_on_Kiddushin.27a?version=hebrew
+  - Meiri on Kiddushin 27a:4: https://www.sefaria.org/api/v3/texts/Meiri_on_Kiddushin.27a?version=hebrew
+  - Ramban on Kiddushin 27a:2: https://www.sefaria.org/api/v3/texts/Chiddushei_Ramban_on_Kiddushin.27a?version=hebrew
+  - Rashbam on Bava Batra 77b (1:3), parallel passage: https://www.sefaria.org/api/v3/texts/Rashbam_on_Bava_Batra.77b?version=hebrew
+  - Soncino English, Kiddushin 27a: https://www.halakhah.com/pdf/nashim/Kiddushin.pdf
+  - Goldschmidt German, Kiddushin 27a:3 to 5: https://www.sefaria.org/api/v3/texts/Kiddushin.27a?version=german
+  - Kollel Iyun Hadaf, point by point outline, Kidushin 27: https://www.dafyomi.co.il/kidushin/points/kd-ps-027.htm
+  - Kollel Iyun Hadaf, Insights, Kidushin 27: https://www.dafyomi.co.il/kidushin/insites/kd-dt-027.htm
+  - William Davidson English, Kiddushin 27a:3 to 4: https://www.sefaria.org/api/v3/texts/Kiddushin.27a?version=english
+- Blind outside checker B (sonnet): CONFIRMED. The halakha under discussion (27a, Rav Huna) is 'once he took possession of the land, the document is acquired wherever it is' (nikneh shtar). The document is the thing acquired, along with the land; it is not the instrument effecting an acquisition. The question from the mishna also treats the document as one of the property without a lien that is acquired with land. The current wording reverses this, and no source opened holds it. The proposed wording is right. Its sources:
+  - Gemara Kiddushin 27a, with Sefaria English of 27a:3: https://www.sefaria.org/api/v3/texts/Kiddushin.27a.3?version=english
+  - Rashi on Kiddushin 27a: https://www.sefaria.org/api/v3/texts/Rashi_on_Kiddushin.27a?version=source
+  - Tosafot HaRosh on Kiddushin 27a: https://www.sefaria.org/api/v3/texts/Tosafot_HaRosh_on_Kiddushin.27a?version=source
+  - Meiri on Kiddushin 27a: https://www.sefaria.org/api/v3/texts/Meiri_on_Kiddushin.27a?version=source
+  - Steinsaltz Hebrew on Kiddushin 27a:4-5: https://www.sefaria.org/api/v3/texts/Steinsaltz_on_Kiddushin.27a.5
+  - Soncino English, Kiddushin 27a: https://halakhah.com/pdf/nashim/Kiddushin.pdf
+  - Kollel Iyun Hadaf, points Kiddushin 27: https://www.dafyomi.co.il/kidushin/points/kd-ps-027.htm
+  - Kollel Iyun Hadaf, insights Kiddushin 27: https://www.dafyomi.co.il/kidushin/insites/kd-dt-027.htm
+- Approval: Standing approval of the owner (decision card 2026-12-09, docs/sefaria-english-corrections.md) for a correction that two blind outside checkers on two models confirm: both (opus, sonnet) confirmed it on 2026-12-22.

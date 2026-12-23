@@ -1,0 +1,254 @@
+{
+ "reviewId": "mc1-6b-c1",
+ "daf": "6b",
+ "pageReading": "Lines 1-2: end of the ruling begun on 6a (he has said nothing), and the same for a master who tells his female slave 'you are permitted to any man'. 3-5: the Gemara asks what 'you are your own' means when said to a wife, work or entirely. 5-10: Ravina to Rav Ashi: a baraita gives these words as the main wording of a bill of emancipation; if they are entire for a slave whose body is owned, all the more so for a wife. 10-12: Ravina asks Rav Ashi about 'I have no business with you' said to a slave. 13-19: Rav Nachman, or Rav Chanin of Mechoza, answers Rav Ashi from a teaching: one sold to a gentile goes free and needs a bill; Rabban Shimon ben Gamliel: not if an ono was written; the Gemara asks what an ono is; Rav Sheshet gives its wording, which contains these words. 19-21: Abaye: a loan does not betroth, its benefit does, but it is forbidden as a way around interest. 21-24: the Gemara rejects four for five (real interest; also just a loan) and settles on extended time. 25-29: Rava: a maneh on condition of return fails for sale, betrothal and redemption of a son, works for terumah but is forbidden. 29-35: the Gemara objects from either view of such a gift and from Rava's etrog ruling. 35-39: Rav Ashi: it works in all except a woman, who is not acquired by exchange; Rav Huna Mar reports the same in Rava's name. 39-40: a new statement of Rava starts and is left open; the last word is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].argumentFlow[3].speaker",
+    "sugyot[0].argumentFlow[4].speaker",
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "א\"ל רבינא לרב אשי"
+   },
+   "problem": "The proof from the baraita and the all-the-more-so argument are said by Ravina to Rav Ashi. The topic reverses the two throughout (and so contradicts the page summary, which names Ravina).",
+   "fix": "Ravina (to Rav Ashi) in every place."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states: she is not divorced if he wrote this wording in the bill of divorce",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "להתגרשה אם כתב לשון זה בגט"
+   },
+   "problem": "The Gemara's words here are only 'he has said nothing'. The explanation about divorce wording in the bill is Rashi's.",
+   "fix": "Rashi explains: she is not divorced if he wrote this wording in the bill of divorce, since it is not wording of divorce."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "so that he is forbidden to a free woman",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "לשחרור גופו ומותר בבת חורין"
+   },
+   "problem": "Rashi says that he is permitted to a free woman.",
+   "fix": "so that he is permitted to a free woman"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Sheshet",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "ה\"ד אונו אמר רב ששת"
+   },
+   "problem": "The question 'what is the case of an ono' is the Gemara's. Rav Sheshet speaks only after it, giving the answer.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "אבל כתב עליו אונו זהו שחרורו"
+   },
+   "problem": "Nothing on the page mentions the Rambam or a later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     18
+    ],
+    "quote": "אבל כתב עליו אונו זהו שחרורו"
+   },
+   "problem": "No line says that the halacha follows this. The topic's own resolution says the Gemara adds no conclusion in its own words, so the bottom line presents a derived ruling as decided.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "S1 wrong number, or S2 self-contradiction",
+   "quote": "treats one kind of giving in three ways",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "בתרומה יצא ידי נתינה"
+   },
+   "problem": "The list has two outcomes: it does not work (sale, woman, firstborn son) and it works (terumah). The sentence itself lists only two, so 'three ways' is wrong.",
+   "fix": "treats one kind of giving in two ways",
+   "doubt": true
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "You are forbidden",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "הרי את מותרת"
+   },
+   "problem": "The Hebrew says 'you are permitted'; the English says the opposite.",
+   "fix": "\"You are permitted\""
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "and he [the owner] sells it to priests, and the money is his; and below",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "בשעת קידושין ומלוה להוצאה ניתנה"
+   },
+   "problem": "This is the English of Rashi line 50 (terumah). Line 24 says 'at the time of the betrothal; and a loan is given to be spent'. The two are exchanged.",
+   "fix": "at the time of the betrothal; and a loan is given to be spent,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "at the time of the betrothal; and a loan is given to be spent",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50
+    ],
+    "quote": "ומוכרה לכהנים והדמים שלו ולקמן"
+   },
+   "problem": "This is the English of Rashi line 24 (betrothal with a loan). Line 50 says that he sells the terumah to priests and the money is his.",
+   "fix": "and he [the owner] sells it to priests, and the money is his; and below"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "with the benefit of this forgiving",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "מקודשת והערמת רבית הוא דהויא"
+   },
+   "problem": "This is the English of Rashi line 42. Line 38 says 'she is betrothed; and a way around interest is what it is'. The two are exchanged.",
+   "fix": "she is betrothed; and a way around interest is what it is,"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "she is betrothed; and a way around interest is what it is",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "בהנאת מחילה זו דהשתא הוא דקא"
+   },
+   "problem": "This is the English of Rashi line 38. Line 42 says 'with the benefit of this forgiving, for it is now that he'.",
+   "fix": "with the benefit of this forgiving\", for it is now that he"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 525,
+  "rashiLinesChecked": 59,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "Outside references cited by Rashi (Gittin 44a, Kiddushin 26a and 38a, Bekhorot 26b) beyond what the packet shows"
+ ]
+}

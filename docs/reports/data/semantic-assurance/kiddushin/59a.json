@@ -1,0 +1,126 @@
+{
+ "schemaVersion": "1.1",
+ "standardVersion": "1.2",
+ "module": "kiddushin",
+ "daf": "59a",
+ "candidateFingerprint": "10a2fe13561702c7f5ef0231c7cd1a0bda94457ec80cdc509e6b085589cead2b",
+ "layerFingerprints": {
+  "writeup": "5dd554383fffbbed68deeac24344a7382debe1f0b879913be19f2c6647deeba8",
+  "rashiEn": "846fc595f229794795e01f4478fe39577bcab9938e9c939efd36743f3675d758",
+  "rashiLink": "793a23e3cef8b0b8da4a493a9b40d0901780fda07790f620b4c3dc14896eb154",
+  "segmentEn": "214535abd933696d57bd8ade74a14defe7d6030d9130873b24844ca03fe1aef4",
+  "layout": "f49fb1d5cab8e2092464904737f7587f23764f5365147ddb807b056aa8bfcec2",
+  "rashiHe": "237a2d0dad9c7d39631a72fbf79470d98083189d3a076b33bfaf009a8c334960"
+ },
+ "reviews": [
+  {
+   "reviewId": "mc1-59a-d1",
+   "contextId": "abc467016a4c2bcc8",
+   "role": "discovery",
+   "candidateFingerprint": "9eabc2c4c96870e7ec2bec3984540009d0ad5d587368463d7879ce8fb62a7b52",
+   "reviewerModel": "opus",
+   "agentId": "abc467016a4c2bcc8",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 1,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "e103a0da534aaaffd4ae7fc728249dc7576dca39510c43014ecff59437438f97",
+    "handback": "aef43acdb567e3aa3e9d1c7d7cd806ee252e13099282eab9adb1f3cb2d046506",
+    "key": "9402faaedfc0c2ac450dca292ed6ebd9046b99ecd02d0f5a34edc556ab08bb82"
+   }
+  },
+  {
+   "reviewId": "mc1-59a-c1",
+   "contextId": "a66c84d1c748ab33d",
+   "role": "confirmation",
+   "candidateFingerprint": "10a2fe13561702c7f5ef0231c7cd1a0bda94457ec80cdc509e6b085589cead2b",
+   "reviewerModel": "opus",
+   "agentId": "a66c84d1c748ab33d",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 2
+   },
+   "evidence": {
+    "findings": "eaf9ce3e0ef589bdb54205976b39a48060b66d62226f1a0f409a3c69267262ed",
+    "handback": "704fd6dec3a7529793d8392868816cc6228729c56b1754a481d8b718d2600d74",
+    "key": "9a00a3488d0ee19d9a412426928909d9fd57b4563a3f2101cd415377e89a7a0f"
+   }
+  },
+  {
+   "reviewId": "mc1-59a-c2",
+   "contextId": "a03f42fcef24fb339",
+   "role": "confirmation",
+   "candidateFingerprint": "10a2fe13561702c7f5ef0231c7cd1a0bda94457ec80cdc509e6b085589cead2b",
+   "reviewerModel": "sonnet",
+   "agentId": "a03f42fcef24fb339",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "d6cdba6a4534cd7d916d83e8e717b3d2b4a2122330f5c12da62dfe64f0179cac",
+    "handback": "06a744e5b81059704eaf408d58ddcc606f79b3831c13c85529a0e3f141bb6724",
+    "key": "4e6d048c2d976864e8dcaa776b287977d0cb88f38f1b9ae32c33b1dd02b8d7da"
+   }
+  },
+  {
+   "reviewId": "mc1-59a-l1",
+   "contextId": "a30566024e4dd9d32",
+   "role": "ledger",
+   "candidateFingerprint": "10a2fe13561702c7f5ef0231c7cd1a0bda94457ec80cdc509e6b085589cead2b",
+   "reviewerModel": "opus",
+   "agentId": "a30566024e4dd9d32",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "6ee370677d8ef40809c17562e5ce69413a38619cb7b7084ac977f3fdbad19cf7",
+    "handback": "a61c2b49ddb9f63add46a8eb73d19253f14e2f9787c40b906db2b8971fc676dc"
+   },
+   "ledgerEntries": 398,
+   "ledgerClaims": 590,
+   "ledgerCheck": "PASS"
+  }
+ ],
+ "adjudicationSha256": "b5bb07b3f5766170541c126a6f2e732204a11f2e1ede86c86359b40e2e2f2ec2",
+ "independentRulingsSha256": "c95360918981072ff6207206244a46d3f8871de5064f8f42df0573add07e95e9",
+ "openFindings": {
+  "S1": 0,
+  "S2": 0,
+  "S3": 3
+ },
+ "ownerLayerFlags": [
+  "mc1-59a-d1 F14: segments[kiddushin-059a-l28].en: The gloss calls him Rabbi Yitzchak Nappacha (twice), while Gemara lines 24-25 and the English of the previous segment call him Rav Yitzchak Nappacha.",
+  "mc1-59a-c1 F14: segments[kiddushin-059a-l28].en: The added speaker name reads \"Rabbi\" Yitzchak Nappacha twice in this segment, while the page (lines 24-25, לרב יצחק נפחא) and the English of the segment before call him Rav. It is plainly the same person.",
+  "mc1-59a-c2 F13: segments[kiddushin-059a-l28].en: The page names him Rav Yitzḥak Nappaḥa (line 24-25), not Rabbi."
+ ],
+ "limitations": [
+  "New page: written from the Hebrew, then read in full a second time by another reader before the first measured version.",
+  "The Hebrew letters were compared with one scan of the Vilna page by program and by eye at the flagged spots, not letter by letter by a person.",
+  "Planted errors are mechanical, so recall on real errors is lower than recall on planted ones.",
+  "S3 (minor) findings left on the page are logged; they do not fail a page under the standard."
+ ],
+ "notes": []
+}

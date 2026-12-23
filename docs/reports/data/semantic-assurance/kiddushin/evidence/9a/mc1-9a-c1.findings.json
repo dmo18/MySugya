@@ -1,0 +1,354 @@
+{
+ "reviewId": "mc1-9a-c1",
+ "daf": "9a",
+ "pageReading": "Lines 1-5: continuing from 8b (a man selling beads), a woman asks for one string; he asks if she will be betrothed by it; she says 'give, give'; Rav Chama: nothing. 5-9: the same with a cup of wine in a shop, Rav Chama: nothing. 9-14: the same with two dates thrown from a palm, Rav Zevid: nothing. 14-17: asked about the single word (Rashi: not doubled); Ravina: betrothed; Rav Sama bar Rakta, swearing by the king's crown: not betrothed; halakha: not betrothed. 17-19: halakha: silk needs no appraisal, follows Rabbi Elazar, follows Rava in the name of Rav Nachman. 19-22: baraita on betrothal by document written for the father. 22-25: Rabbi Zeira bar Memel objects: in a sale the seller writes, here the husband. 25-26: Rava: each from its verse. 27-28: challenge from 'they shall buy fields'; read yaknu; then reread 'ki yikach' too (Rashi: in astonishment). 29: Rava: they are halakhot supported by verses. 29-30: alternatively, 'and I took the deed of purchase'. 30-35: Rava in the name of Rav Nachman, two parts: 'your daughter', through either, with the father's consent, not of age; 'you', through either, with her consent, of age. 35-37: Rabbi Shimon ben Lakish asks about a betrothal document written not for her sake; are becomings compared to leavings, 'just as', cut off; line 37 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Chama",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15
+    ],
+    "quote": "אמר רבינא מקודשת"
+   },
+   "problem": "The one who says she is betrothed by a single, undoubled answer is Ravina, not Rav Chama. The step's own source note and the rest of the topic name Ravina.",
+   "fix": "Ravina"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[6].speaker",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].misconceptions[1].correction",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rabbi Zeira",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     29
+    ],
+    "quote": "אמר רבא"
+   },
+   "problem": "Rava gives the answer from the verses (line 25) and, after the challenge, the answer that they are halakhot (line 29). The topic credits both to Rabbi Zeira, who is the objector.",
+   "fix": "Rava, in every listed field"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].display.whats",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rava bar Memel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "מתקיף לה ר' זירא בר ממל"
+   },
+   "problem": "The objector is Rabbi Zeira bar Memel. No 'Rava bar Memel' is on the page.",
+   "fix": "Rabbi Zeira bar Memel"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "There it is from the matter of the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "התם מעניינא דקרא והכא מעניינא דקרא"
+   },
+   "problem": "Rava says both sides come from the matter of the verse; the sale rule rests on the verse 'and he sells', not on a Mishnah.",
+   "fix": "There it is from the matter of the verse"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker and layer",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "קרי ביה יקנו"
+   },
+   "problem": "'Read it as yaknu' is the Gemara's reply inside the discussion of Rava's answer. The baraita ended on line 22.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "ה\"נ קרי ביה כי יקח"
+   },
+   "problem": "Nothing on the page mentions the Rambam or later practice. The rereading is also only a challenge, not a view that anyone holds here.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "in three parts",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "שלא בגרה כתב לה"
+   },
+   "problem": "Rav Nachman's ruling has two parts: written for the father, and written for the woman. The field itself then describes only two and says 'in both parts'.",
+   "fix": "in two parts"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three matching cases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     33
+    ],
+    "quote": "כתב לה על הנייר"
+   },
+   "problem": "There are two matching cases, 'he wrote for him' and 'he wrote for her'.",
+   "fix": "two matching cases"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three halves",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "שלא בגרה כתב לה"
+   },
+   "problem": "The ruling has two halves; three halves is impossible and contradicts the two contrasts listed.",
+   "fix": "The two halves"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "in either of three words for betrothed",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     34
+    ],
+    "quote": "מאורסת לי"
+   },
+   "problem": "Each part has two words for betrothed, mekudeshet and me'oreset. The third formula, 'as a wife', is listed separately in the same sentence.",
+   "fix": "in either of two words for betrothed"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line on an unresolved topic",
+   "quote": "The halacha follows this conclusion: What is the law of a betrothal document that was written not for her sake?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "שטר אירוסין שכתבו שלא לשמה מהו"
+   },
+   "problem": "The amud only asks the question and is cut off before any answer. It states no halakha, and learning.resolution says there is no answer yet.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English is not of this Hebrew line",
+   "quote": "in the form of a question. \"Give\", \"give to drink\" and \"throw\" - that she did not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "ועושין אותו כמין ענק"
+   },
+   "problem": "The English translates Rashi 5 (his words are a question; she did not double). This line says they are made into a necklace, carried on the neck to sell, and that some read petachyata.",
+   "fix": "and made into a kind of necklace, and they carry them on their necks to sell. And some read \"petachyata\","
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English is not of this Hebrew line",
+   "quote": "and made into a kind of necklace, and they carry them on their necks to sell. And some read \"petachyata\",",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "בלשון שאילה: הב אשקי"
+   },
+   "problem": "The English translates Rashi 2 (the necklace). This line says 'in the form of a question' and opens the comment on 'Give, give to drink and throw'.",
+   "fix": "in the form of a question. \"Give\", \"give to drink\" and \"throw\" - that she did not"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English is not of this Hebrew line",
+   "quote": "\"my field is sold to you\" and gives it into the buyer's hand. But",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "ונתן לה דינר הרי"
+   },
+   "problem": "The English is about a seller's deed (Rashi 25). This line ends Rabbi Elazar's case: he gave her a dinar, she is betrothed, and he must complete the amount.",
+   "fix": "and he gave her a dinar, she is betrothed, and he must complete [the amount]."
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English is not of this Hebrew line",
+   "quote": "and he gave her a dinar, she is betrothed, and he must complete [the amount].",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "שדי מכורה לך ונותן"
+   },
+   "problem": "The English is about a dinar given for betrothal (Rashi 9). This line says the seller writes 'my field is sold to you' and gives it into the buyer's hand.",
+   "fix": "\"my field is sold to you\" and gives it into the buyer's hand. But"
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, added word that is wrong",
+   "quote": "a [invalid] document?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "שטרא: מאי טעמא"
+   },
+   "problem": "Rashi asks how we know that a document in this form is a document, that is, a valid one. The bracket '[invalid]' reverses the question.",
+   "fix": "a [valid] document? \"What is the reason you read it as yaknu?"
+  },
+  {
+   "id": "F17",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-009a-l09].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "who was picking dates from a date tree",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-009a-l09",
+    "quote": "קָא שָׁדֵי תַּמְרֵי"
+   },
+   "problem": "The Hebrew says he was throwing dates down from the palm, the same verb as in 'throw me two'. 'Picking' hides that link.",
+   "fix": "who was throwing dates down from a date palm"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 525,
+  "rashiLinesChecked": 31,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "The printed letters against a scan of the Vilna page",
+  "The Old French words in Rashi 1 and 3 (botenies, porils) and the word ushtanit in Rashi 4: only the transliteration was compared",
+  "What Rabbi Elazar and Rav Nachman say in full on 8a: judged only from Rashi here and the 8b context lines"
+ ]
+}

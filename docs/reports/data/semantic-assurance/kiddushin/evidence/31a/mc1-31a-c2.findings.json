@@ -1,0 +1,242 @@
+{
+ "reviewId": "mc1-31a-c2",
+ "daf": "31a",
+ "pageReading": "Lines 1-5: end of Rabbi's baraita from 30b: the mother wins the son over with words, so honor of father is put first; the son fears his father who teaches Torah, so fear of mother is first. 5-9: a tanna before Rav Nachman: when a person distresses parents God says He did well not to dwell among them. 9-12: R. Yitzchak, sinning in secret, Isaiah verse. 12-14: R. Yehoshua ben Levi, no four cubits upright. 14-16: Rav Huna son of R. Yehoshua, not bareheaded. 16-24: widow's son asks R. Eliezer who gets water first (father), R. Yehoshua says the same; divorced: playful reply. 24-31: Ulla Rabba at the Nasi's door, the nations acknowledged the first sayings after Honor your father. 31-33: Rava: beginning of Your word is truth. 33-38: Rav Ulla asked how far honor goes, Dama ben Netina. 38-45: Rav Yehuda in Shmuel's name, R. Eliezer, ephod stones, 600,000 or 800,000 (Rav Kahana), red heifer. 45-46: R. Chanina, commanded is greater. 46-49: Rav Yosef reverses which ruling he would celebrate. 49-51: Rav Dimi, the mother tore his garment. 51-52: Avimi son of R. Abbahu, pheasants and mill, cut off; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].argumentFlow[5].speaker",
+    "sugyot[2].argumentFlow[6].speaker",
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava the Great taught at the entrance",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "דרש עולא רבה"
+   },
+   "problem": "The two sages are exchanged through the whole topic. Ulla the Great taught the first exposition (line 24), and Rava gave the second, from 'the beginning of Your word' (line 31: רבא אמר מהכא). The summary and the source note on step 18 say the opposite of these fields.",
+   "fix": "Ulla the Great for the 'sayings of Your mouth' exposition (steps 14 to 17); Rava for 'the beginning of Your word is truth' (steps 18 to 20)."
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "Your word is truth\", except because they were complaining",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "שאין אמי חייבת"
+   },
+   "problem": "The English of line 7 belongs to another line. The Hebrew says: Eliezer. 'She was divorced', that my mother is not obligated.",
+   "fix": "Eliezer: \"She was divorced\" - so that my mother is not obligated"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "Eliezer had answered him: \"She was divorced\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "לפי שהיו מרננים"
+   },
+   "problem": "The English of line 26 belongs to another line. The Hebrew says: Your word is truth, but because they were complaining.",
+   "fix": "Your word is truth\", except because they were complaining"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "because he shows him a grudging eye over his meal",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "סעודה לתלמידים"
+   },
+   "problem": "The English of line 38 belongs to line 44. The Hebrew says: a festive day for the Sages, a feast for the students.",
+   "fix": "day for the Sages\" - a feast for the students:"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "day for the Sages\" - a feast for the students",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "שמראה לו צרות עין"
+   },
+   "problem": "The English of line 44 belongs to line 38. The Hebrew says: because he shows him a grudging eye over his meal.",
+   "fix": "because he shows him a grudging eye over his meal: \"And there is one who"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "a blind person is obligated from the mitzvot",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "סומא פטור מן המצות"
+   },
+   "problem": "The Hebrew says exempt (patur), not obligated.",
+   "fix": "who said that a blind person is exempt from the mitzvot, in Bava Kamma,"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[10].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "a blind person is liable from the mitzvot",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47
+    ],
+    "quote": "סומא פטור מן המצות"
+   },
+   "problem": "Rabbi Yehuda says a blind person is exempt. The step says liable, which reverses the argument.",
+   "fix": "a blind person is exempt from the mitzvot"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the honor of the three is equal for the son",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "שניהם שוה עליך"
+   },
+   "problem": "Rashi says the honor of both of them (two, father and mother) is equal, not of three.",
+   "fix": "the honor of both is equal for the son"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that one who sins in secret says that God is not here",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "והעובר בסתר אומר אין המקום כאן"
+   },
+   "problem": "This explanation is Rashi's. The Gemara on the page says only that one who sins in secret is as if he pushes the feet of the Divine Presence, and quotes the verse.",
+   "fix": "Rashi explains that one who sins in secret says that God is not here, and hides as if to say that no one knows."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "אדרבה מאן דאמר לי"
+   },
+   "problem": "Nothing on the page or in Rashi says anything about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48
+    ],
+    "quote": "גדול מצווה ועושה יותר ממי שאינו מצווה ועושה"
+   },
+   "problem": "The page states Rabbi Chanina's teaching about who is greater; it states no halakhic ruling, and the discussion is aggadic and analytical.",
+   "fix": "Leave finalRuling empty."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 374,
+  "rashiLinesChecked": 46,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Verse numbering in the shown English (Exodus 20:11 for honoring parents, and 'the same verse' for 'I am' and 'You shall have no') follows an edition numbering that I could not confirm from the packet.",
+  "Target sugya ids on 30b and 31b in relatedSugyot could not be checked from the packet.",
+  "Layout and printed-page letters were not checked."
+ ]
+}

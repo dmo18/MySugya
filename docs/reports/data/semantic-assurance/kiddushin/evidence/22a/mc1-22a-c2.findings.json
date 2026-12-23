@@ -1,0 +1,238 @@
+{
+ "reviewId": "mc1-22a-c2",
+ "daf": "22a",
+ "pageReading": "Lines 1-2: end of the baraita begun on 21b (better Israel eat meat of dying slaughtered animals than carcasses). Lines 2-6: baraita reads the captive woman verse: even if not pretty; her, not her and another; he has likuchin in her; not two women for him and his father or son; not to press her in war. Lines 6-12: baraita: the slave must say and repeat; only at the start of six (not leaving) or only at the end (not while a slave) he is not pierced. Lines 12-21: Gemara quotes the first case and asks why not learn it from 'I love my wife and children', and asks of the second whether at the end of six he is not a slave; Rava: the start and end of the last peruta. Lines 21-31: baraita: family, love, health on both sides. Lines 31-33: Rav Bivi bar Abaye: both ill, teiku. Lines 34-39: baraita: with you in food and drink, buying a master. Lines 39-45: baraita with R. Shimon: master feeds children and wife. Lines 45-50: Gemara: both needed. Lines 50-51: new baraita opens, catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en",
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7); the two lines' English is exchanged",
+   "quote": "say' - until he says it and repeats it. 'The slave' -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22,
+     22
+    ],
+    "quote": "שש לאו עבד הוא"
+   },
+   "problem": "The English of Rashi lines 22 and 52 is exchanged: line 22 says 'six, not a slave? and this is its explanation', line 52 says 'say, until he says it and repeats it, the slave'.",
+   "fix": "rashi[22]: six, not a slave?\" And this is its explanation: ; rashi[52]: say' - until he says it and repeats it. 'The slave' -"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en",
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7); the two lines' English is exchanged",
+   "quote": "at the end of six and did not say it at the beginning of six, he is not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25,
+     25
+    ],
+    "quote": "את אשתי ואת בני ועדיין בתחילת"
+   },
+   "problem": "The English of Rashi lines 25 and 56 is exchanged: line 25 reads 'my wife and my children, and still at the beginning of', line 56 reads 'at the end of six and did not say at the beginning of six, he is not'.",
+   "fix": "Swap the two English lines back."
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en",
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7); the two lines' English is exchanged",
+   "quote": "the end, the last peruta, according to the calculation of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29,
+     29
+    ],
+    "quote": "סוף שש וכל היום הוא עבד"
+   },
+   "problem": "The English of Rashi lines 29 and 34 is exchanged: line 29 reads 'the end of six, and the whole day he is a slave', line 34 reads 'the end, the last peruta, according to the calculation of'.",
+   "fix": "Swap the two English lines back."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "מלמד שלא ילחצנה במלחמה"
+   },
+   "problem": "Nothing on the page says anything about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "מלמד שלא ילחצנה במלחמה"
+   },
+   "problem": "The baraita only gives readings of the verses; no line states that the halacha follows them as a conclusion.",
+   "fix": "Leave finalRuling empty, or name the baraita's rule without saying the halacha follows it."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "neither half of the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "ת\"ר אם אמר יאמר"
+   },
+   "problem": "The text under discussion is a baraita (תנו רבנן), not a Mishnah.",
+   "fix": "The Gemara shows that neither half of the baraita fits ..."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "מאי איריא מלא אצא חפשי"
+   },
+   "problem": "The challenge 'why learn it from I will not go out free' is the Gemara's own question, not Rashi's.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "only one of the three has it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "שניהם חולין מאי"
+   },
+   "problem": "There are two parties (slave and master) and Rav Bivi's dilemma has two sides; the text says 'one of the three', 'read in three ways' and 'three sides'.",
+   "fix": "only one of the two has it; read in two ways; the two sides of the question."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction",
+   "quote": "the scene the baraita permits",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     35
+    ],
+    "quote": "שלא תהא אתה אוכל פת נקיה"
+   },
+   "problem": "The baraita forbids this scene (שלא תהא), it does not permit it.",
+   "fix": "the scene the baraita forbids"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50,
+     51
+    ],
+    "quote": "ת\"ר אילו"
+   },
+   "problem": "The page says nothing about the Rambam or later rulings.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F11",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-022a-l34].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording of the shown English",
+   "quote": "bedding made from soft sheets",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-022a-l34",
+    "quote": "עַל גַּבֵּי מוֹכִין"
+   },
+   "problem": "מוכין is soft stuffing or wadding, not sheets.",
+   "fix": "bedding made from soft padding",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 220,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "The id and content of the 22b topic named in relatedSugyot, which the packet does not show beyond the first lines of 22b."
+ ]
+}

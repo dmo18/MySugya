@@ -1,0 +1,250 @@
+{
+ "reviewId": "mc1-25a-c1",
+ "daf": "25a",
+ "pageReading": "Lines 1-2: end of the ruling begun at the foot of 24b: an extra finger that the master cut off frees the slave; Rav Huna: when it is counted on the back of the hand (Rashi: in the row of the others). Lines 2-11: the elders of Nezonya stay away from Rav Chisda's lecture; Rav Hamnuna is sent to have them withdraw; they say Rav Chisda did not resolve their question; they ask Rav Hamnuna whether castration in the testicles is an exposed blemish; he has no answer and they call him Karnuna. Lines 11-20: Rav Chisda answers from the mishna of twenty-four tips of limbs that are not impure because of live flesh, and the baraita on it: a slave goes free for all of them, Rabbi adds castration, ben Azzai adds the tongue; castration must mean the testicles because the male organ is already listed. Rashi: so the question is a dispute of the Rabbis and Rabbi. Lines 20-27: does Rabbi exclude the tongue? Contradiction from sprinkling on the mouth; attempt to explain it as lips; rejected by two baraitot; conclusion: Rabbi says castration and all the more so the tongue, ben Azzai says tongue but not castration; his also refers to the first tanna; the order is because a mishna does not move from its place. Lines 27-36: Ulla: all agree the tongue is exposed for impurity and hidden for immersion; the dispute is only on sprinkling; both sides read Numbers 19:19, Rabbi joining and he shall purify him to the words before, the Rabbis to the words after; why each does not take the other comparison. Lines 36-40: challenge from Ravin, Rav Adda, Rabbi Yitzchak: Rabbi required another immersion for a bone between a maidservant's teeth; answer of the Gemara: water need not enter but the place must be fit for it, like Rabbi Zeira's rule on mixing. Line 41: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added claim about later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "רב הונא והוא שנספרת על גב היד"
+   },
+   "problem": "The page gives only Rav Huna's condition. Nothing in the Gemara or Rashi speaks of later practice.",
+   "fix": "Delete the sentence; keep: Rav Huna says that the slave goes free for an extra finger when it is counted on the back of the hand."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "אלא לאו סירוס דביצים"
+   },
+   "problem": "No line of the topic rules the halacha. The Gemara only identifies what Rabbi Yehuda HaNasi's castration means, and Rashi (33 and 34) says the question is a dispute between the Rabbis and Rabbi Yehuda HaNasi. This presents an undecided dispute as decided.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "he agrees with Rabbi Yehuda HaNasi about castration",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "בן עזאי אמר לשון אבל סירוס לא"
+   },
+   "problem": "The Gemara says ben Azzai includes the tongue but not castration, so he disagrees with Rabbi Yehuda HaNasi about castration. It also contradicts the topic's own resolution and misconception.",
+   "fix": "The Gemara says that he is adding to the first opinion, and that he disagrees with Rabbi Yehuda HaNasi about castration."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The order of the Mishnah is misleading",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "ותני עלה בכולם עבד יוצא בהם לחירות"
+   },
+   "problem": "The statements of Rabbi Yehuda HaNasi and ben Azzai whose order is discussed stand in the baraita taught on the mishna, not in the Mishnah.",
+   "fix": "The order of the baraita is misleading."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[8].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "to the twenty-five tips of limbs",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53
+    ],
+    "quote": "קאי אעשרים וארבעה המנויין אצל נגעים"
+   },
+   "problem": "Rashi says twenty-four, as does the mishna on line 13.",
+   "fix": "to the twenty-four tips of limbs"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[1].speaker",
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "in the name of Rabbi Yitzchak, in the name of Rav Adda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "והאמר רבין אמר רב אדא אמר רבי יצחק"
+   },
+   "problem": "The chain is reversed. Ravin reports from Rav Adda, who reports from Rabbi Yitzchak; Rabbi Yitzchak is the source of the report.",
+   "fix": "Ravin, in the name of Rav Adda, in the name of Rabbi Yitzchak (in both fields)"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Zeira",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "נהי דביאת מים לא בעינן מקום הראוי לבוא בו מים בעינן כדרבי זירא"
+   },
+   "problem": "The Gemara gives this answer and compares it to Rabbi Zeira's rule. Rabbi Zeira's own words, about mixing, begin only after דאמר רבי זירא.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "with regard to a slave. Tooth and eye did not need",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "יושב קרנות אתה ולא בעל תורה"
+   },
+   "problem": "The English does not translate this line; it belongs to Rashi 24. The line explains Karnuna: you sit at the corners and are not a master of Torah.",
+   "fix": "you are one who sits at the corners [keranot], and not a master of Torah."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "you are one who sits at the corners [keranot], and not a master of Torah.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "לענין עבד ושן ועין לא איצטריך"
+   },
+   "problem": "The English does not translate this line; it belongs to Rashi 7. The line says he adds with regard to a slave, and that tooth and eye did not need to be listed.",
+   "fix": "with regard to a slave. Tooth and eye did not need"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "the first tanna says that a slave goes out to freedom because of them; ben Azzai adds",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "ליה לרבי למנות בתוספתא דבהדיא"
+   },
+   "problem": "The English belongs to Rashi 54. This line says that Rabbi did not need to count tooth and eye in the Tosefta because they are explicit.",
+   "fix": "to be counted by Rabbi [Yehuda HaNasi] in the Tosefta, because they are"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "to be counted by Rabbi [Yehuda HaNasi] in the Tosefta, because they are",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54
+    ],
+    "quote": "מוסיף בן עזאי לענין עבד אף הלשון"
+   },
+   "problem": "The English belongs to Rashi 25. This line says ben Azzai adds the tongue for a slave to the first tanna's list, and then gives Rashi's reading of the text.",
+   "fix": "the first tanna says that a slave goes out to freedom because of them; ben Azzai adds, with regard to a slave, \"also the tongue\". We do not read \"rather\" [here], and this is our reading: \"The tanna heard the words of Rabbi [Yehuda HaNasi]"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[66].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "if he did not mix it, it is invalid",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     66
+    ],
+    "quote": "אם לא בלל כשר"
+   },
+   "problem": "The Hebrew says valid. The question in Rashi depends on it: if an unmixed offering is valid, why does it matter that sixty-one tenths do not mix?",
+   "fix": "if he did not mix it, it is valid"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 675,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 21
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page.",
+  "The related topics on 24b and 25b, beyond the context lines in the packet.",
+  "Sefaria references and Rashi's citations of other tractates, which are not in the packet."
+ ]
+}

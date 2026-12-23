@@ -1,0 +1,250 @@
+{
+ "reviewId": "mc1-63a-d2",
+ "daf": "63a",
+ "pageReading": "L1-4: (continuing Abaye from 62b) Rabbi: the verse 'do not hand over a slave' speaks of one who buys him to free him; Rav Nachman bar Yitzchak: he wrote 'when I buy you, you are acquired to yourself from now'. L5-13: Rabbi Meir, baraita: betrothal after conversion, freedom, death of husband or sister, chalitzah: tanna kamma not betrothed, R. Meir betrothed, R. Yochanan HaSandlar not, R. Yehuda HaNasi betrothed (said not only for enmity). L13-14: count R. Yehuda HaNasi? He is Rabbi. L14-20: count R. Akiva (konam, she may do extra)? Rav Huna son of Rav Yehoshua: she consecrated her hands, which exist. L20-24: Mishnah: on condition that I speak for you to the authorities and work for you as a laborer. L24-37: Reish Lakish: he also gave a perutah; two baraitot (past/future ride; sit with me, appraised) refute; answer: tannaim differ on when wages accrue; why read so: Rava, 'on condition' rather than 'in payment' implies he gave her. L37-39: Mishnah: on condition Father wants; father dies; son dies. L39-40: Gemara: until father says yes? Middle clause refutes; 'Rather' ... cut off; L41 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Huna son of Rav Yehoshua, cited by the Gemara",
+   "problem": "The step's words, 'she is not betrothed', are Rabbi Yochanan HaSandlar's view in the baraita, not Rav Huna son of Rav Yehoshua's.",
+   "fix": "Rabbi Yochanan HaSandlar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "רבי יוחנן הסנדלר אומר"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[10].speaker",
+    "sugyot[0].display.whats",
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8",
+   "quote": "Rav Yehoshua son of Rav Huna",
+   "problem": "The Gemara names Rav Huna son of Rav Yehoshua; the write-up reverses the name into a different person.",
+   "fix": "Rav Huna son of Rav Yehoshua",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "רב הונא בריה דרב יהושע"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[8].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "the vow does not take effect because she is exempt to him",
+   "problem": "Rashi says the vow does not take effect because she is obligated (bound) to him, the opposite of exempt.",
+   "fix": "the vow does not take effect because she is obligated to him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "שאין נדרה חל שהרי משועבדת"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion: Rabbi Akiva's case is answered",
+   "problem": "The topic is analytical (whose view to count) and states no ruling; the Hebrew never says the halacha follows anything here.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "האיתמר עלה אמר רב הונא"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "problem": "The Mishnah gives a plain conditional betrothal; nothing on the page speaks of doubt or a rule of stringency.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "ואם לאו אינה מקודשת"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three baraitot",
+   "problem": "The Gemara brings two baraitot (the rides, and 'sit with me'), and contrasts two tannaim; 'three baraitot', 'three sources' and 'three wordings' are wrong.",
+   "fix": "two baraitot; the two tannaim; two wordings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "בשכר קאמר ועוד תניא"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "But the Mishnah says \"in payment\".",
+   "problem": "It is the baraita that says 'in payment'; the Mishnah says 'on condition', which is Rava's very point.",
+   "fix": "But the baraita says \"in payment\".",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "והא בשכר קאמר"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "is obligated to do for him. And in Ketubot (folio 64b)",
+   "problem": "This line reads 'free him, for if he had freed him and came to enslave him the verse would not call him a slave'; the English belongs to Rashi line 10.",
+   "fix": "free him\" - for if he had [already] freed him and [now] came to enslave him, the verse would not call him \"a slave\":",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "דאי בשיחררו ובא להשתעבד בו"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "for if he had [already] freed him and [now] came to enslave him",
+   "problem": "This line reads 'is obligated to do for him. And in Ketubot (64b)'; the English belongs to Rashi line 3.",
+   "fix": "is obligated to do for him. And in Ketubot (folio 64b)",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "חייבת לעשות לו ובכתובות"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "Father wants\" - the father of the groom",
+   "problem": "This line explains 'for you like a laborer: with one day's work'; the English belongs to Rashi line 31.",
+   "fix": "for you like a laborer\" - with one day's work:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "עמך כפועל. בפעולת יום אחד"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "for you like a laborer\" - with one day's work:",
+   "problem": "This line reads 'Father: the father of the groom. The father wanted'; the English belongs to Rashi line 18.",
+   "fix": "Father\" - the father of the groom: \"The father wanted\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "אבא. אביו של חתן"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "she already became exempt to him",
+   "problem": "נתחייבה means she became obligated to him, the opposite of exempt.",
+   "fix": "she already became obligated to him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "כבר נתחייבה לו"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 200,
+  "rashiLinesChecked": 35,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Nedarim 85a citation and Ketubot 64b cross-references beyond what the page shows",
+  "Deuteronomy verse number checked from memory only (23:16)"
+ ]
+}

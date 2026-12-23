@@ -1,0 +1,225 @@
+{
+ "reviewId": "mc1-57a-d1",
+ "daf": "57a",
+ "pageReading": "Lines 1-8: the view that does not expound 'et' is like Shimon (or Nechemya) HaAmsoni, who withdrew at 'et Hashem your God you shall fear'; reward for both; Rabbi Akiva includes Torah scholars. 9-10: source for the heifer, school of Rabbi Yannai, 'atonement' as with offerings. 10-15: source for the birds, school of Rabbi Yishmael, enabler like atoner inside and outside (Rashi: metzora's guilt offering, all offerings, birds, heifer). 15-21: Rabbi Yochanan forbids the birds from slaughter, Reish Lakish from taking, learned from the heifer. 21-28: the heifer's own boundary, heard and forgotten by Rabbi Yannai, the colleagues say the descent to nachal eitan; objection to the birds, rejected because the birds have no other boundary. 28-34: Rabbi Yochanan's first objection from the verses, answered by the contrast with offerings. 34-39: second, from the tereifa, answered by a defect in the innards. 39-47: third, from Rabbi Yaakov and Rabbi Shimon on unfit slaughter; all agree it is not forbidden while alive. 47-51: answer, a dispute of tannaim, the school of Rabbi Yishmael forbids while alive (Rashi). 51-54: the verses again; the Gemara asks to reverse; Rabbi Yochanan in the name of Rabbi Shimon ben Yochai: no living creatures are forbidden (Rashi: forever). 54: Rav Shmuel bar Rav Yitzchak's objection is cut off; 55 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "The school of Rabbi Yishmael gives the source for the heifer, and the teaching of the school of Rabbi Yannai gives the source for the birds",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     11
+    ],
+    "quote": "אמרי דבי רבי ינאי כפרה כתיב בה כקדשים"
+   },
+   "problem": "The two schools are exchanged through the whole topic. The school of Rabbi Yannai gives the heifer's source (lines 9-10); the school of Rabbi Yishmael teaches the enabler and atoner comparison for the birds (line 11). The topic's own relatedSugyot reason, topic 4 and the shown English have it right, so the screen also contradicts itself.",
+   "fix": "Exchange the two names in every listed field: Rabbi Yannai's school for the heifer, Rabbi Yishmael's school for the birds."
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en",
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7: English of another line",
+   "quote": "who learns the enabler from the atoner, holds ... thing and make it equal to the fear of God",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     3
+    ],
+    "quote": "להשוותו למורא המקום"
+   },
+   "problem": "The English of Rashi 3 and Rashi 57 is exchanged. Line 3 is about equating something with the fear of God and the atonement verse; line 57 (דיליף מכשיר ממכפר סבירא ליה) is about the tanna who learns the enabler from the atoner.",
+   "fix": "Rashi 3: thing and make it equal to the fear of God. \"Atonement is written about it\" - \"Atone for Your people Israel\". Rashi 57: who learns the enabler from the atoner, holds"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en",
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7: English of another line",
+   "quote": "the one sent away. \"We have not found living ... \"An atoner outside\" - the heifer whose neck is broken. \"Just as",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11,
+     11
+    ],
+    "quote": "מכפר בחוץ עגלה ערופה"
+   },
+   "problem": "The English of Rashi 11 and Rashi 60 is exchanged. Line 11 identifies the atoner outside as the heifer; line 60 (את המשולחת: לא מצינו בעלי) finishes the reversal and opens 'we have not found'.",
+   "fix": "Rashi 11: \"An atoner outside\" - the heifer whose neck is broken. \"Just as. Rashi 60: the one sent away. \"We have not found living"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7: opposite of the Hebrew",
+   "quote": "that it becomes permitted while alive, like the atoner",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58,
+     58
+    ],
+    "quote": "דמיתסרא מחיים כמכפר"
+   },
+   "problem": "דמיתסרא means that it becomes forbidden. The English says the opposite.",
+   "fix": "that it becomes forbidden while alive, like the atoner. \"And I could reverse"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[8].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "Rashi explains that this tanna holds that the bird is permitted while alive, like the atoner",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57,
+     58
+    ],
+    "quote": "סבירא ליה דמיתסרא מחיים כמכפר"
+   },
+   "problem": "Rashi says this tanna holds that the bird is forbidden while alive. That is why the teaching supports Reish Lakish; 'permitted' reverses the point of the answer.",
+   "fix": "Rashi explains that this tanna holds that the bird is forbidden while alive, like the atoner."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yochanan, in the name of Rabbi Shimon ben Yochai",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     53,
+     53
+    ],
+    "quote": "ואיפוך אנא אמר רבי יוחנן"
+   },
+   "problem": "'And I could reverse it' is the Gemara's question. Rabbi Yochanan's words begin only after אמר רבי יוחנן, and they answer it. The topic's own whats and coreTension give the question to the Gemara.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: Have we really not found living creatures that are forbidden?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     54,
+     54
+    ],
+    "quote": "מתקיף לה רב שמואל בר רב יצחק ולא הרי"
+   },
+   "problem": "No ruling is stated here. The topic ends in an objection cut off at the end of the amud, and its own resolution says the matter is still open, so the bottom line must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "דכולי עלמא מיהא מחיים לא מיתסרא"
+   },
+   "problem": "Nothing in these lines or in Rashi speaks of doubt or of treating doubt stringently. The sentence invents a general rule and credits it to this passage.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "reaches the Mishnah \"et Hashem your God you shall fear\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "שבתורה כיון שהגיע לאת ה' אלהיך תירא"
+   },
+   "problem": "The words are a verse of the Torah, one of the occurrences of 'et' in the Torah, not a Mishnah.",
+   "fix": "reaches the verse \"et Hashem your God you shall fear\""
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[0].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong number",
+   "quote": "A three by three chart following Rashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "נאמר מכשיר ומכפר מבפנים ונאמר מכשיר ומכפר מבחוץ"
+   },
+   "problem": "The teaching has two places (inside, outside) and two kinds (enabler, atoner), and the item itself lists four entries. The chart is two by two.",
+   "fix": "A two by two chart following Rashi"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 569,
+  "rashiLinesChecked": 62,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "The sources cited in the shown English outside the page (Nega'im 14:5, Tosefta Nega'im 8:8) were not looked up.",
+  "The Hebrew letters were not compared with a scan of the printed page."
+ ]
+}

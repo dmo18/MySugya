@@ -1,0 +1,279 @@
+{
+ "reviewId": "mc1-8b-d1",
+ "daf": "8b",
+ "pageReading": "Lines 1-3: end of the statement of Rava in Rav Nachman's name from 8a (no maneh, no collateral); Rava objects from a teaching that betrothal with collateral works; answer: collateral of others, like Rabbi Yitzchak. 3-6: Rabbi Yitzchak derives from 'and for you it shall be righteousness' that a creditor acquires collateral. 6-10: sons of Rav Huna bar Avin buy a maidservant for perutot, give silver, she rises in price; Rabbi Ami: no perutot, no silver. 10-19: baraita, she took the maneh and threw it into sea or fire, not betrothed; before him would it be a betrothal? Answer: no need to say before him; in the sea one might think she accepted since she is obligated for it and was testing his temper; it teaches not. 19-22: baraita, give to Father / your father, not betrothed; on condition they accept for me, betrothed; Father shows the strength of the first clause, your father of the last. 22-28: same for so-and-so, and why both are needed. 28-30: on a rock, not betrothed, her rock, betrothed; Rav Beivai: rock of both, teiku. 30-33: loaf to a dog, not betrothed, her dog, betrothed; Rav Mari: dog running after her, benefit of rescue or 'by Torah law you must save me', teiku. 33-35: to a poor person, even one who relies on her, not betrothed, since he is obligated as she is. 35-36: story of a man who was selling, cut off at the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "התם במשכון דאחרים"
+   },
+   "problem": "The page never says that the halacha follows this distinction. It is the Gemara's answer to Rava's objection, and the ruling is the write-up's own derivation (it repeats the takeaway).",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "או לכל דבר האבד אינה מקודשת"
+   },
+   "problem": "Nothing on the page speaks of later practice. The lines hold only the baraita's rule and the Gemara's explanation of it.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The same three rules ... in three ways ... one of the three teachings ... The three fathers do different work",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     23
+    ],
+    "quote": "וצריכא דאי אשמעינן אבא ואביך"
+   },
+   "problem": "The numbers are wrong. There are two fathers (hers and his), two rules (\"give them\" and \"on condition that\"), two teachings (the fathers, so-and-so) and two thoughts that set the fathers apart; the text itself lists only two of each.",
+   "fix": "\"The same two rules\"; \"in two ways\"; \"one of the two teachings\"; \"The two fathers do different work\"."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Mishnah rules that",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "תנו רבנן התקדשי לי במנה תנם לאבא ולאביך"
+   },
+   "problem": "The rule is from a baraita, introduced by \"The Sages taught\", not from a Mishnah. The topic's own steps say Baraita.",
+   "fix": "\"The baraita rules that ...\""
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[1].speaker",
+    "sugyot[3].argumentFlow[3].speaker",
+    "sugyot[3].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Mari asks about a rock that belongs to both of them ... Rav Beivai asks about a dog that is running after her ... Rav Beivai's question is left standing",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     31
+    ],
+    "quote": "בעי רב מרי כלב רץ אחריה"
+   },
+   "problem": "The two sages are exchanged. Rav Beivai asks about the rock of both of them (lines 29-30, בעי רב ביבי סלע של שניהם) and Rav Mari asks about the running dog (line 31). The source note on step 2 has Rav Beivai correctly.",
+   "fix": "Rock of both: Rav Beivai (whats, step 2 speaker). Running dog: Rav Mari (whats, step 4 speaker, misconception correction)."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[4].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 speaker not named by the Hebrew; same screen contradicts itself",
+   "quote": "Rav Mari",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "בההוא הנאה דקא מצלה נפשה מיניה"
+   },
+   "problem": "The first side of the dilemma is given to Rav Mari and the second side, in the same sentence, to the Gemara (step 6). The Hebrew puts no new speaker on these words, and the screen gives the question itself to another sage (step 4).",
+   "fix": "\"Gemara\", as in step 6.",
+   "doubt": true
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "the man is exempt to him just as she is",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "הכי מחייבת ביה את"
+   },
+   "problem": "Reversed. The Gemara's reason is that the man is obligated to the poor person just as she is.",
+   "fix": "\"the man is obligated to him just as she is\""
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "which they had agreed on for her; therefore the silver, which is collateral,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "במשכון דאחרים שהיה בידו וקדשה בחוב"
+   },
+   "problem": "This English belongs to Rashi line 5. Line 2 says: a gift. \"With collateral of others\" - which was in his hand and he betrothed her with the debt he had on it.",
+   "fix": "\"a gift. \"With collateral of others\" - which was in his hand, and he betrothed her with the debt that he had on it;\""
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "which was in his hand, and he betrothed her with the debt that he had on it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "שהתנו עליה הלכך נסכא שהוא משכון"
+   },
+   "problem": "This English belongs to Rashi line 2 (the two are exchanged). Line 5 says: which they had agreed on for her; therefore the silver, which is collateral.",
+   "fix": "\"which they had agreed on for her; therefore the silver, which is collateral,\""
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "Since she became exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "מדאיחייבא ביה לשלומי"
+   },
+   "problem": "מדאיחייבא means \"since she became obligated\", to pay for the money. The English says the opposite.",
+   "fix": "\"Since she became obligated\""
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "her errand, and when he receives them he is her agent",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16,
+     16
+    ],
+    "quote": "לך דהתם איהי קאמרה ליה מעיקרא"
+   },
+   "problem": "This English belongs to Rashi line 23. Line 16 says: to you; for there she said it to him from the start.",
+   "fix": "\"to you; for there she said it to him from the start,\""
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "to you; for there she said it to him from the start,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23,
+     23
+    ],
+    "quote": "שליחותיה וכי מקבל להו הוה שלוחה"
+   },
+   "problem": "This English belongs to Rashi line 16 (the two are exchanged). Line 23 says: her errand, and when he receives them he is her agent.",
+   "fix": "\"her errand, and when he receives them he is her agent\""
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-008b-l23].en"
+   ],
+   "severity": "S3",
+   "rule": "bold words the Hebrew does not have",
+   "quote": "only the case where she said: Give the money to my father,",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-008b-l23",
+    "quote": "דאי אשמעינן אבא ואביך"
+   },
+   "problem": "\"Give\" and \"to\" are bold, as if translated, but this segment's Hebrew has only \"Father and your father\". The sense is right.",
+   "fix": "Unbold \"Give\" and \"to\"."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 429,
+  "rashiLinesChecked": 27,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "The Tosefta reference (2:9) in the shown English: not on the page.",
+  "The Hebrew letters against a printed Vilna page."
+ ]
+}

@@ -1,0 +1,280 @@
+{
+ "module": "kiddushin",
+ "daf": "7b",
+ "leadModel": "opus",
+ "reviews": {
+  "mc1-7b-d1": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-04 (polarity-flip) at sugyot[0].misconceptions[0].correction. The clean text there reads: \"The Gemara concludes that deferral from the start is also deferral. Rashi mentions the other view as one that disagrees.\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-08 (ruling-fill) at sugyot[0].finalRuling. The clean text there reads: \"\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (coherent-name-swap) at sugyot[2].display.whats. The clean text there reads: \"Three questions are asked about a single perutah given for two things. Rava asks about \"your two daughters to my two sons with a perutah\". If we follo\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change also caught by another finding of this review at sugyot[2].display.whats. The clean text there reads: \"Three questions are asked about a single perutah given for two things. Rava asks about \"your two daughters to my two sons with a perutah\". If we follo\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-09 (speaker-swap) at sugyot[2].argumentFlow[5].speaker. The clean text there reads: \"Gemara\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-01 (beyond-page) at sugyot[2].learning.takeaway.text. The clean text there reads: \"The page asks three times whether one perutah named for two things is enough for the betrothal, and leaves each question standing.\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-06 (coherent-number) at sugyot[3].learning.learningBlocker. The clean text there reads: \"There are two versions of where they disagree. In the first, all agree about silk offered for whatever it is worth. In the second, they disagree about\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-03 (layer-swap) at sugyot[3].argumentFlow[2].text. The clean text there reads: \"If he said to her \"for whatever it is worth\", all agree that it does not need an appraisal. Rashi explains: he told her to be betrothed with the silk \"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-07 (rashi-polarity) at rashi[5].en. The clean text there reads: \"and was then deferred. \"There is deferral in value\" - there is a law of\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (rashi-swap) at rashi[9].en. The clean text there reads: \"for it was not fit to be offered in halves;\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change also caught by another finding of this review at rashi[19].en. The clean text there reads: \"for half of her, and he made a mistake, saying that one can betroth in halves.\"."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-02 (rashi-swap) at rashi[23].en. The clean text there reads: \"your daughter with a perutah\" - for he surely knows that with less\"."
+   },
+   "F13": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change also caught by another finding of this review at rashi[33].en. The clean text there reads: \"he said\" - \"Be betrothed to me with fifty zuz,\"."
+   }
+  },
+  "mc1-7b-d2": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-09 (coherent-name-swap) at sugyot[2].display.whats. The clean text there reads: \"Three questions are asked about a single perutah given for two things. Rava asks about \"your two daughters to my two sons with a perutah\". If we follo\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change also caught by another finding of this review at sugyot[2].argumentFlow[6].speaker. The clean text there reads: \"Rav Ashi\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-02 (beyond-page) at sugyot[2].learning.takeaway.text. The clean text there reads: \"The page asks three times whether one perutah named for two things is enough for the betrothal, and leaves each question standing.\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-06 (ruling-fill) at sugyot[3].finalRuling. The clean text there reads: \"\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (speaker-swap) at sugyot[3].argumentFlow[6].speaker. The clean text there reads: \"Rav Yosef\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-01 (coherent-number) at sugyot[3].learning.learningBlocker. The clean text there reads: \"There are two versions of where they disagree. In the first, all agree about silk offered for whatever it is worth. In the second, they disagree about\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-08 (layer-swap) at sugyot[1].argumentFlow[3].text. The clean text there reads: \"Since he said to her \"with a perutah\" and \"a perutah\", he divided his statement. Or perhaps anything within the same day is counting on. Rashi explain\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-07 (polarity-flip) at sugyot[0].misconceptions[0].correction. The clean text there reads: \"The Gemara concludes that deferral from the start is also deferral. Rashi mentions the other view as one that disagrees.\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-04 (rashi-polarity) at rashi[5].en. The clean text there reads: \"and was then deferred. \"There is deferral in value\" - there is a law of\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (rashi-swap) at rashi[15].en. The clean text there reads: \"of the statement goes with the end as well, and it is not\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change also caught by another finding of this review at rashi[28].en. The clean text there reads: \"before she receives it. \"It needs\"."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-03 (rashi-swap) at rashi[18].en. The clean text there reads: \"he divided it\" - and the beginning of his words was only\"."
+   },
+   "F13": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change also caught by another finding of this review at rashi[25].en. The clean text there reads: \"that it is for a perutah, but that it should be acquired by him when he pulls it.\"."
+   }
+  },
+  "mc1-7b-c1": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-01 (coherent-number) at sugyot[0].display.whats. The clean text there reads: \"The amud opens with three conclusions about offerings. The first is that living animals can be deferred, which means put off from being offered. The s\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-04 (beyond-page) at sugyot[0].learning.ahaMoment. The clean text there reads: \"Rashi explains that this animal was consecrated at first only for its value, and even so the law of deferral took effect on it.\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change also caught by another finding of this review at sugyot[0].prerequisiteKnowledge[0]. The clean text there reads: \"Background from the previous amud (7a): Rabbi Yochanan spoke of an animal owned by two partners. One consecrated his half, then bought the other half \"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-09 (polarity-flip) at sugyot[0].misconceptions[0].correction. The clean text there reads: \"The Gemara concludes that deferral from the start is also deferral. Rashi mentions the other view as one that disagrees.\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-02 (speaker-swap) at sugyot[1].argumentFlow[0].speaker. The clean text there reads: \"Rava\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-05 (layer-swap) at sugyot[1].argumentFlow[3].text. The clean text there reads: \"Since he said to her \"with a perutah\" and \"a perutah\", he divided his statement. Or perhaps anything within the same day is counting on. Rashi explain\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-08 (ruling-fill) at sugyot[1].finalRuling. The clean text there reads: \"\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-07 (coherent-name-swap) at sugyot[2].display.whats. The clean text there reads: \"Three questions are asked about a single perutah given for two things. Rava asks about \"your two daughters to my two sons with a perutah\". If we follo\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change also caught by another finding of this review at sugyot[2].display.whats. The clean text there reads: \"Three questions are asked about a single perutah given for two things. Rava asks about \"your two daughters to my two sons with a perutah\". If we follo\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-03 (rashi-swap) at rashi[2].en. The clean text there reads: \"this animal is offered once he went back and bought its half. \"Deferral from the start\" - such as this one,\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-06 (rashi-polarity) at rashi[5].en. The clean text there reads: \"and was then deferred. \"There is deferral in value\" - there is a law of\"."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change also caught by another finding of this review at rashi[11].en. The clean text there reads: \"from the altar forever, and we do not say\"."
+   },
+   "F13": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (rashi-swap) at rashi[14].en. The clean text there reads: \"in halves. \"He is counting on\" - and the beginning\"."
+   },
+   "F14": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change also caught by another finding of this review at rashi[24].en. The clean text there reads: \"than a perutah she is not betrothed, and as for the cow, he did not say\"."
+   },
+   "F15": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "The added reason is not in the Hebrew at this line, but it is true of the case and changes no ruling. Logged."
+   }
+  },
+  "mc1-7b-c2": {
+   "F1": {
+    "verdict": "REJECTED",
+    "severity": "S1",
+    "reason": "Describes the name exchange planted in this copy (Rava and Rav Pappa); the clean page gives בעי רבא שתי בנותיך to Rava in every field."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-09 (coherent-name-swap) at sugyot[2].display.whats. The clean text there reads: \"Three questions are asked about a single perutah given for two things. Rava asks about \"your two daughters to my two sons with a perutah\". If we follo\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-02 (coherent-number) at sugyot[0].prerequisiteKnowledge[0]. The clean text there reads: \"Background from the previous amud (7a): Rabbi Yochanan spoke of an animal owned by two partners. One consecrated his half, then bought the other half \"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change also caught by another finding of this review at sugyot[0].display.whats. The clean text there reads: \"The amud opens with three conclusions about offerings. The first is that living animals can be deferred, which means put off from being offered. The s\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-06 (polarity-flip) at sugyot[0].misconceptions[0].correction. The clean text there reads: \"The Gemara concludes that deferral from the start is also deferral. Rashi mentions the other view as one that disagrees.\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-07 (rashi-polarity) at rashi[5].en. The clean text there reads: \"and was then deferred. \"There is deferral in value\" - there is a law of\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (rashi-swap) at rashi[9].en. The clean text there reads: \"for it was not fit to be offered in halves;\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-01 (rashi-swap) at rashi[10].en. The clean text there reads: \"and even so the law of deferral took effect on it, to put it off\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-03 (beyond-page) at sugyot[1].learning.ahaMoment. The clean text there reads: \"In the first case, Rashi explains that on the side of counting on, this is not a betrothal in halves, since half a perutah cannot take hold.\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-05 (speaker-swap) at sugyot[1].argumentFlow[0].speaker. The clean text there reads: \"Rava\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-04 (layer-swap) at sugyot[2].argumentFlow[4].text. The clean text there reads: \"Do we say: your daughter with half a perutah and your cow with half a perutah? Or perhaps: your daughter with a perutah, and your cow by pulling? Rash\"."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-08 (ruling-fill) at sugyot[3].finalRuling. The clean text there reads: \"\"."
+   }
+  }
+ }
+}

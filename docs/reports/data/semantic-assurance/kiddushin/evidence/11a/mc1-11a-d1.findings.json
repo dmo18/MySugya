@@ -1,0 +1,281 @@
+{
+ "reviewId": "mc1-11a-d1",
+ "daf": "11a",
+ "pageReading": "Line 1 finishes the reply begun on the previous amud: until she enters the chuppah, because of Ulla. Lines 1-8: what of Ben Bag Bag? He holds there is no simfon with slaves: exposed defects the buyer sees (2-3); hidden ones do not matter, he wants him for work (3-5); a thief or kuvyustus stays his (5-6); an armed robber or one marked for the government is publicly known (6-8). Lines 8-9: according to both Masters she does not eat, so what is between them? Accepted, handed over, went; Rashi: accepted defects leave only Ulla's concern, on the way leaves only simfon. Lines 10-12: Beit Shammai's dinar; Rabbi Zeira: a woman is particular about herself. Lines 12-16: Abaye objects from Rabbi Yannai's daughters. Lines 16-18: Rabbi Zeira answers that he meant betrothal at night or by an agent, not where she put out her hand. Lines 18-22: Rav Yosef explains Beit Shammai by Rav Yehudah in the name of Rav Asi: Torah money is Tyrian, that of the Sages is provincial. Lines 22-24: the statement itself, and is it a rule? Line 25 is the catchword; the question stays open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].misconceptions[1].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three Sages",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "בין למר ובין למר"
+   },
+   "problem": "The Gemara compares two Sages, this Master and that Master (Ben Bag Bag and Rabbi Yehudah ben Beteira). There is no third. It also contradicts \"both\" in the same fields; what is three is the cases, not the Sages.",
+   "fix": "two Sages (title: \"Defects in a slave, and three cases between two Sages\")"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added claim about later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "כי קאמינא דקדשה בליליא אי נמי דשויה שליח"
+   },
+   "problem": "The unit ends with Rabbi Zeira's answer. Nothing in the Gemara or Rashi here speaks of accepted or later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Mishnah, quoted by the Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "אמר רבי זירא שכן אשה מקפדת על"
+   },
+   "problem": "The reason that a woman is particular about herself is said by Rabbi Zeira, not by the Mishnah.",
+   "fix": "Rabbi Zeira"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Rashi given as Gemara)",
+   "quote": "The Gemara states that the agent was to accept her kiddushin and did not consult her about how much",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "לקבל קדושיה ולא נמלך בה בכמה"
+   },
+   "problem": "These details, and the application to Rabbi Yannai's daughters, are Rashi's. The Gemara says only \"or where she appointed an agent\".",
+   "fix": "Rashi explains that the agent was to accept her kiddushin and did not consult her about how much, ..."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line; S2 beyond the page",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "אמר רבי זירא שכן אשה מקפדת על עצמה"
+   },
+   "problem": "The topic is an analysis of Beit Shammai's reason. No line states a halachic ruling or says that the halacha follows it.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title",
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yehudah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "רב יוסף אמר טעמייהו דבית שמאי כדרב יהודה"
+   },
+   "problem": "The one who explains Beit Shammai here is Rav Yosef. Rav Yehudah is the one who transmitted Rav Asi's statement; the two names are exchanged through the topic, against the summary and the related-topic note of the topic before.",
+   "fix": "Rav Yosef"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yosef",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "גופא אמר רב יהודה אמר רב אסי"
+   },
+   "problem": "The statement about Tyrian and provincial money was said by Rav Yehudah in the name of Rav Asi, not by Rav Yosef.",
+   "fix": "Rav Yehudah"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Rashi given as Gemara)",
+   "quote": "The Gemara states the question: does kesef written in the Torah mean specifically silver money",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "שכסף שכתוב בתורה דוקא כסף כתיב או שוייו"
+   },
+   "problem": "The Gemara says only \"And is it a rule?\". The wording about specifically silver, its worth, and Tyrian money rather than perutot is Rashi's.",
+   "fix": "Rashi explains the question: does kesef written in the Torah mean ..."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "is provincial money\" - further on it explains this: provincial money",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "נמצא גנב כו אינו בטל בכך"
+   },
+   "problem": "The English does not belong to this line; it translates Rashi 24. This line ends \"and accepted\" and explains \"he was found to be a thief\".",
+   "fix": "and accepted. \"He was found to be a thief\", etc. - it is not void because of this, for we hold: one who sells a slave to his fellow"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "He was found to be a thief",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "כסף מדינה לקמן מפרש לה"
+   },
+   "problem": "The English belongs to Rashi 2. This line is about provincial money.",
+   "fix": "is provincial money\" - further on it explains this: provincial money"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed meaning",
+   "quote": "that he became exempt to death to the king",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "שנתחייב מיתה למלך"
+   },
+   "problem": "נתחייב means became liable, the opposite of exempt.",
+   "fix": "that he became liable to death to the king."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "shekels, it is a Tyrian shekel, and if it is unspecified, it is",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "זהובים דשוייה שליח לקבל קדושיה"
+   },
+   "problem": "The English belongs to Rashi 22. This line says the dinars are gold and explains the agent.",
+   "fix": "gold ones. \"Where she appointed an agent\" - to accept her kiddushin,"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "gold ones. \"Where she appointed an agent\" - to accept her kiddushin,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "שקלים הוי שקל צורי ואם סתם הוי"
+   },
+   "problem": "The English belongs to Rashi 17. This line is about shekels and unspecified money.",
+   "fix": "shekels, it is a Tyrian shekel, and if it is unspecified, it is"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 355,
+  "rashiLinesChecked": 36,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "Rashi on 10b about Ulla's concern (pouring a cup, brother and sister), cited in sugyot[0].prerequisiteKnowledge[0]: it is not in the packet.",
+  "The page reference to Bava Batra 92b in Rashi 3-4 was read only as printed."
+ ]
+}

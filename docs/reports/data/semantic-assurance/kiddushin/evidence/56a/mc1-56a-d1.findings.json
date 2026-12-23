@@ -1,0 +1,269 @@
+{
+ "reviewId": "mc1-56a-d1",
+ "daf": "56a",
+ "pageReading": "L1-2: the baraita begun at the foot of 55b: bought unwittingly, the money returns; intentionally, the animal is brought up and eaten in the place (Rashi: Jerusalem). L2-6: Rabbi Yehuda: this is said of one who bought from the start for a peace offering; one who meant to take the money out into ordinary money, unwitting or intentional, the money returns (Rashi: unwitting because of a mistaken purchase, intentional because the seller is penalized; 'with intent' describes only the intentional buyer). L6-7: the Gemara objects from the Mishnah, where Rabbi Yehuda says that an intentional man has betrothed. L7-9: Rabbi Elazar: a woman knows the money is not made ordinary through her, and she eats it in Jerusalem. L9-14: Rabbi Yirmeya objects from a non-kosher animal, slaves and land, where a person knows the same, yet the Mishnah says he must eat the equivalent. L14-15: the woman here is a chaverah, who knows. L15-16: the Gemara asks why he eats the equivalent and the money does not return as there (Rashi: a kosher animal bought intentionally). L16: Shmuel said, cut off. L17: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7: English of another Rashi line",
+   "quote": "and eat there\" [Deuteronomy 27:7], and about [second] tithe it is written, \"And you shall eat",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "המוכר להחזיר הדמים דמקח טעות הוא"
+   },
+   "problem": "Rashi 2 says the seller must return the money because it is a mistaken purchase. The English shown is that of Rashi 10; the two are exchanged.",
+   "fix": "the seller to return the money, because it is a mistaken purchase. For had he known that it was [second] tithe money,"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7: English of another Rashi line",
+   "quote": "the seller to return the money, because it is a mistaken purchase. For had he known that it was [second] tithe money,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "ואכלת שם ובמעשר כתיב ואכלת"
+   },
+   "problem": "Rashi 10 is the verse derivation 'and eat there'. The English shown is that of Rashi 2; the two are exchanged.",
+   "fix": "and eat there\" [Deuteronomy 27:7], and about [second] tithe it is written, \"And you shall eat"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7: English of another Rashi line",
+   "quote": "into ordinary money. But this seller knows that the money becomes ordinary by transfer to the animal and is ordinary",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "והאי מתכוין דקתני אמזיד קאי"
+   },
+   "problem": "Rashi 14 says that the word 'with intent' refers to the intentional buyer. The English shown is that of Rashi 26, about the seller.",
+   "fix": "And this \"with intent\" that is taught refers to \"intentional\"."
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7: English of another Rashi line",
+   "quote": "And this \"with intent\" that is taught refers to \"intentional\".",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "אבל מוכר זה יודע שהמעות מתחללות על הבהמה"
+   },
+   "problem": "Rashi 26 says that this seller knows that the money becomes ordinary by transfer to the animal. The English shown is that of Rashi 14.",
+   "fix": "into ordinary money. But this seller knows that the money becomes ordinary by transfer to the animal and is ordinary"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7: English of another Rashi line",
+   "quote": "in his hand, and he transgressed \"you shall not place a stumbling block before the blind\" (Leviticus 19) [19:14], because he knows that the buyer",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "לחולין הוא בין שוגג בין מזיד יחזרו"
+   },
+   "problem": "Rashi 17 says 'into ordinary money, whether unwitting or intentional, [the money] returns'. The English shown is that of Rashi 27, about the stumbling block.",
+   "fix": "out into ordinary money, whether unwitting or intentional, the money"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7: English of another Rashi line",
+   "quote": "out into ordinary money, whether unwitting or intentional, the money",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "בידו ועבר על לפני עור לא תתן מכשול"
+   },
+   "problem": "Rashi 27 says that the seller transgressed 'before the blind'. The English shown is that of Rashi 17.",
+   "fix": "in his hand, and he transgressed \"you shall not place a stumbling block before the blind\" (Leviticus 19) [19:14], because he knows that the buyer"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Rashi given as Gemara)",
+   "quote": "The Gemara states that he did not know it was second tithe money",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "שלא ידע שהן מעות מעשר שני"
+   },
+   "problem": "This explanation, the mistaken purchase and the compelling of the seller are Rashi's. The baraita says only that the money returns.",
+   "fix": "Rashi explains that he did not know it was second tithe money, so the purchase was a mistake and the seller is compelled to return the money."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: general rule added",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "באשה חבירה עסקינן דידעה"
+   },
+   "problem": "The page says nothing about doubt or a rule of stringency. The answer rests on what the woman knows.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: later practice added",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "אלא הכא באשה חבירה עסקינן"
+   },
+   "problem": "The page only identifies the woman in the case. It says nothing about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Rashi given as Gemara)",
+   "quote": "The Gemara states that \"there\" means what was said about one who intentionally buys a kosher animal.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "כדאמרן גבי לוקח בהמה טהורה מזיד"
+   },
+   "problem": "The Gemara says only 'as there'. Rashi identifies the case, as this topic's learningBlocker, step 2 and quiz say.",
+   "fix": "Rashi explains that \"there\" means what was said about one who intentionally buys a kosher animal."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.hint",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "יאכל כנגדן ואמאי יחזרו דמיו למקומם כי התם"
+   },
+   "problem": "The Gemara compares two outcomes, eating the equivalent and returning the money, not three. The visual item also calls the two words 'Shmuel said' three words. visualizableElements[0] on the same topic says 'Two outcomes'.",
+   "fix": "Which two outcomes ... ; The Gemara sets the two outcomes side by side ... ; The two words \"Shmuel said\" ..."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "ואמאי יחזרו דמיו למקומם כי התם אמר שמואל"
+   },
+   "problem": "The question 'But why?' is asked by the Gemara. Shmuel is introduced only after it, and his statement is not on this amud.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3: bottom line on an open question",
+   "quote": "The halacha follows this conclusion: Why must he eat the equivalent",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "ואמאי יחזרו דמיו למקומם"
+   },
+   "problem": "The text is a question, left open at the end of the amud (learning.resolution says so). There is no ruling or conclusion here.",
+   "fix": "Leave finalRuling empty."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 338,
+  "rashiLinesChecked": 35,
+  "segmentsChecked": 7
+ },
+ "notChecked": [
+  "Whether the baraita, the Mishnah in Ma'aser Sheni 1:7 and Menachot 82a read as cited, beyond what this page shows",
+  "The Hebrew letters against a printed Vilna page"
+ ]
+}

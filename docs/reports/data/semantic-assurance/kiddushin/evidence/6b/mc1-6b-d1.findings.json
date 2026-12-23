@@ -1,0 +1,293 @@
+{
+ "reviewId": "mc1-6b-d1",
+ "daf": "6b",
+ "pageReading": "Lines 1-2: the end of a ruling begun on 6a (\"he has said nothing\"), then a master who tells his female slave \"you are permitted to any man\" has said nothing (Rashi: divorce wording, not emancipation wording). Lines 3-5: the Gemara asks about \"you are your own\" said to a wife: for work or entirely. Lines 5-10: Ravina to Rav Ashi proves from a baraita on the bill of emancipation: entirely for a slave whose body is owned, so all the more for a wife. Lines 10-12: Ravina asks Rav Ashi about \"I have no business with you\" said to a slave. Lines 13-19: Rav Nachman, or Rav Chanin of Mechoza, to Rav Ashi: one who sells his slave to a gentile, he goes free and needs a bill from the first master; Rabban Shimon ben Gamliel: only if no ono was written; Rav Sheshet: the ono says \"when you escape from him I have no business with you\". Lines 19-21: Abaye: with a loan not betrothed, with the benefit of a loan betrothed but forbidden as a way around interest. Lines 21-24: the Gemara rejects four for five on two grounds (real interest; it is the same as a loan) and answers that he extended her time. Lines 25-29: Rava: a maneh on condition of return fails for a sale, a woman and a firstborn son, works for terumah but is forbidden. Lines 29-35: the Gemara asks what Rava holds, and cites his etrog ruling that such a gift is a gift. Lines 35-39: Rav Ashi: in all he acquires except a woman, who is not acquired by exchange; Rav Huna Mar son of Rav Nechemya reports the same in Rava's name. Lines 39-40: a new statement of Rava starts and is cut off; line 40 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].argumentFlow[3].speaker",
+    "sugyot[0].argumentFlow[4].speaker",
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "א\"ל רבינא לרב אשי ת\"ש"
+   },
+   "problem": "The Hebrew says Ravina said this to Rav Ashi. The topic gives the baraita and the a fortiori argument to Rav Ashi, speaking to Ravina. It also contradicts the page summary and this topic's finalRuling, which name Ravina.",
+   "fix": "Name Ravina as the one arguing in every listed field; speaker: \"Ravina, to Rav Ashi\"; whats: \"Ravina brings a baraita to Rav Ashi\"."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "אשה דלא קני ליה גופה לא כ\"ש"
+   },
+   "problem": "The page gives only Ravina's argument, phrased as a question. No line says that the halacha follows it, and the topic's resolution says no reply is given.",
+   "fix": "Leave finalRuling empty, or at most state it as Ravina's argument without \"The halacha follows this conclusion\"."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "her being forbidden even to marry",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "לגמרי. אפילו להנשא"
+   },
+   "problem": "Rashi explains \"entirely\" as releasing her even to marry. The answer says the opposite and contradicts coreTension and step 3.",
+   "fix": "\"the second as her being permitted even to marry\""
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states \"entirely\" as freeing even his body",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "לשחרור גופו ומותר בבת חורין"
+   },
+   "problem": "The freeing of his body and the permission to a free woman are Rashi's explanation. The Gemara says only \"entirely\".",
+   "fix": "\"Rashi explains \"entirely\" as freeing even his body, so that he is permitted to a free woman.\""
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "ואסור לעשות כן מפני הערמת רבית"
+   },
+   "problem": "Nothing on the page speaks of later practice, and Abaye says it is forbidden to do this.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "rejects it on three grounds",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "הא רבית מעלייתא הוא ועוד היינו מלוה"
+   },
+   "problem": "The Gemara gives two objections: it is real interest, and also it is the same as a loan. The sentence itself lists only two.",
+   "fix": "\"rejects it on two grounds\""
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "What three objections does the Gemara raise",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "הא רבית מעלייתא הוא ועוד היינו מלוה"
+   },
+   "problem": "There are two objections, and the answer lists two.",
+   "fix": "\"What two objections does the Gemara raise ...\""
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "הא רבית מעלייתא הוא"
+   },
+   "problem": "\"That is real interest\" is the Gemara's rejection of its own suggestion about what Abaye meant (\"if we say\"). Abaye does not speak here.",
+   "fix": "\"Gemara\""
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed verb",
+   "quote": "for it forbids her to everyone",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "שמתירה לכל שהיתה אסורה לו"
+   },
+   "problem": "The Hebrew says that the wording permits her to everyone to whom she was forbidden.",
+   "fix": "\"for it permits her to everyone to whom she was forbidden because of him [the husband].\""
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed word",
+   "quote": "for this zuz too she is already exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "שאף הזוז הזה כבר מחוייבת"
+   },
+   "problem": "The Hebrew says that she already owes this zuz too. That is why it is the same as a loan.",
+   "fix": "\"for this zuz too she is already obligated\""
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "\"Rather, Rav Ashi said\" - certainly in all of them Rava said that he acquires, except for a woman,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48
+    ],
+    "quote": "נקנה בכסף אינו נקנה בכך דלאו"
+   },
+   "problem": "This is the English of Rashi line 57. The Hebrew here says that land is acquired with money and is not acquired in this way.",
+   "fix": "\"is acquired with money; it is not acquired in this way, for he did not\""
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "is acquired with money; it is not acquired in this way, for he did not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57
+    ],
+    "quote": "ודאי בכולהו אמר רבא דקונה לבר מאשה"
+   },
+   "problem": "This is the English of Rashi line 48. The Hebrew here says that in all of them Rava said he does acquire, except for a woman.",
+   "fix": "\"\"Rather, Rav Ashi said\" - certainly in all of them Rava said that he acquires, except for a woman,\""
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[56].en"
+   ],
+   "severity": "S3",
+   "rule": "P7, correct clarifying words without brackets",
+   "quote": "in his hands",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56
+    ],
+    "quote": "דהוה ליה גזל למפרע"
+   },
+   "problem": "\"In his hands\" is a correct clarification that is not in the line and has no brackets.",
+   "fix": "\"for it is stolen property [in his hands] retroactively\"",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-006b-l24].en"
+   ],
+   "severity": "S3",
+   "rule": "added gloss in tension with Rashi",
+   "quote": "it is included in the prohibition of interest to pay the creditor for an extension of the time of a loan",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-006b-l24",
+    "quote": "דְּאַרְוַוח לַהּ זִימְנָא"
+   },
+   "problem": "The unbolded gloss explains the ban by the rule against paying a lender for extra time. Rashi on this segment (lines 36-40) says it is not similar at all to payment for waiting and is only a way around interest, since he set no sum and took nothing from her.",
+   "fix": "Explain instead, with Rashi, that it is not real interest because he set no sum and took nothing, but only a way around it.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 513,
+  "rashiLinesChecked": 59,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "The Hebrew text and line breaks against a printed page or another edition: only the packet was available.",
+  "Rashi's cross references (Gittin 44a and 38a, Kiddushin 26a, Bekhorot 26b) against those pages."
+ ]
+}

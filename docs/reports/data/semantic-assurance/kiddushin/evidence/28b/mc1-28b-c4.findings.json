@@ -1,0 +1,220 @@
+{
+ "reviewId": "mc1-28b-c4",
+ "daf": "28b",
+ "pageReading": "Lines 1-3 finish Rav Yehuda's reading of the Mishnah from 28a (once this one acquires, the other is obligated); the Gemara supports it from the ox for a cow example. Lines 3-7: on the first thought (a coin effects exchange), how so means produce too effects exchange, e.g. meat of an ox. Lines 7-9: fine for Rav Sheshet, but what of Rav Nachman? Lines 9-15: money that is like an exchange, following Rabbi Yochanan (money acquires by Torah law; pulling is a decree, not applied to the uncommon). Lines 15-20: for Reish Lakish, fine if he holds like Rav Sheshet; if like Rav Nachman there is no way, so he holds like Rav Sheshet. Lines 21-22: Mishnah on Temple versus commoner. Lines 23-29: baraita explains money and declaration; the last sentence is cut off, with the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[6].text",
+    "sugyot[1].argumentFlow[7].text",
+    "sugyot[1].argumentFlow[8].text",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].misconceptions[1].misconception",
+    "sugyot[1].misconceptions[1].correction",
+    "sugyot[1].visualizableElements[2].item",
+    "sugyot[1].quizSeeds[1].question",
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "suits Reish Lakish, who says that produce effects an exchange",
+   "hebrew": {
+    "src": "g",
+    "lines": 7,
+    "quote": "הניחא לרב ששת דאמר פירות עבדי חליפין"
+   },
+   "problem": "Rav Sheshet and Reish Lakish are exchanged throughout the topic. Line 7 says Rav Sheshet holds that produce effects an exchange, and lines 15-16 say Reish Lakish holds that pulling is explicit in the Torah; the conclusion is that Reish Lakish must hold like Rav Sheshet.",
+   "fix": "Swap the two names in every listed field: produce effects an exchange is Rav Sheshet; pulling is explicit in the Torah is Reish Lakish; Reish Lakish must hold like Rav Sheshet. Title: Rav Nachman, Rabbi Yochanan and Reish Lakish."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "the other one becomes exempt in an exchange",
+   "hebrew": {
+    "src": "g",
+    "lines": 1,
+    "quote": "זה נתחייב בחליפין"
+   },
+   "problem": "The Hebrew says obligated (נתחייב), not exempt.",
+   "fix": "the other one becomes obligated in an exchange"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "the whole baraita then says one thing",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22,
+     22
+    ],
+    "quote": "כולה מתני' חדא מילתא"
+   },
+   "problem": "Rashi speaks of the whole Mishnah, not a baraita.",
+   "fix": "the whole Mishnah then says one thing"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "גזרו בה רבנן"
+   },
+   "problem": "The page states no halachic ruling here; this is an analytical explanation of the Mishnah, so the bottom line must be empty.",
+   "fix": "(empty)"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": 21,
+    "quote": "רשות הגבוה בכסף"
+   },
+   "problem": "Lines 21-22 are the Mishnah; the baraita begins at line 23 with ת\"ר.",
+   "fix": "Mishnah"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added content",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": 22,
+    "quote": "אמירתו לגבוה כמסירתו להדיוט"
+   },
+   "problem": "Nothing on the page says anything about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "What three examples does the baraita give",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     28
+    ],
+    "quote": "כיצד אמירתו לגבוה כמסירתו להדיוט"
+   },
+   "problem": "The baraita asks how so about two rules (money at line 23, declaration at line 26), not three, and gives two examples of a declaration (an ox and a house), as the quiz answer itself lists.",
+   "fix": "takes two of the Mishnah's rules; What two examples does the baraita give"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en",
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "But this is nothing, for Rav Nachman's reason is explicit",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28,
+     28
+    ],
+    "quote": "במנה ומשכו ונתחייב לו זה המנה"
+   },
+   "problem": "The English of Rashi 28 and Rashi 54 is exchanged; each shows the translation of the other line.",
+   "fix": "28: for a maneh, and he pulled it, and this one became obligated to him for the maneh. 54: But this is nothing, for Rav Nachman's reason is explicit in HaZahav (page 47a): that the verse says"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en",
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "The seller said to him: Do you have a cow to give",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49,
+     49
+    ],
+    "quote": "כדאוקמה ר\"נ היכי מתרץ לה למתניתין"
+   },
+   "problem": "The English of Rashi 29 and Rashi 49 is exchanged; each shows the translation of the other line.",
+   "fix": "29: The seller said to him: Do you have a cow to give. 49: as Rav Nachman established it: how does he explain our Mishnah, both according to what we first thought"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[59].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "a individual offering",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59,
+     59
+    ],
+    "quote": "בבהמה. קרבן צבור"
+   },
+   "problem": "Rashi says a communal offering, the opposite of individual.",
+   "fix": "a communal offering."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 60,
+  "segmentsChecked": 13
+ },
+ "notChecked": [
+  "The Tosefta 1:6 citation in the shown English of segment l23 cannot be checked from the packet."
+ ]
+}

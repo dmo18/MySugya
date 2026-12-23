@@ -1,0 +1,246 @@
+{
+ "reviewId": "mc1-2b-d2",
+ "daf": "2b",
+ "pageReading": "L1: end of the answer begun on 2a: alternatively, from 'fields they shall acquire with money', it taught 'the woman is acquired'. L2-4: the Gemara asks why the other Mishnah does not say 'the man acquires'; first the Torah's language, later the Sages' (he forbids her to all like hekdesh). L4-7: why not 'the man acquires' here: the latter clause 'she acquires herself' is about her, so the first is too. L7-9: why not 'the man acquires and gives over': at the husband's death Heaven, not he, gives her over. L9-11: alternative: 'acquires' would suggest even against her will. L11-14: why shalosh: derekh is feminine (Ex 18:20). L14-19: seven (masculine) ways of checking a zav: derekh is also masculine (Deut 28:7). L19-28: verses and teachings contradict? Torah feminine, war masculine; woman feminine, man (who is examined) masculine. L28-30: why 'ways' not 'things': because of intercourse, called a way (Prov 30). L30-32: money and document? because of intercourse, they are for its sake. L32-36: alternatively it is R. Shimon (baraita: the way of a man to pursue a woman; parable of the lost item). L36-38: zav 'ways' not 'things': teaches the way of excess food and drink. L38-39: etrog three ways: because of the latter clause 'one way'; then why not 'thing' there, left open. L40: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "he makes her permitted to everyone",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "דאסר לה"
+   },
+   "problem": "The Gemara says he makes her forbidden (אסר) to everyone like consecrated property, not permitted.",
+   "fix": "That he makes her forbidden to everyone, like consecrated property."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "אשה נמי באונס מיטמאה"
+   },
+   "problem": "Nothing on the page speaks of doubt or of a rule of stringency; the passage only explains why 'way' is feminine or masculine.",
+   "fix": "Delete the second sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Shimon, in a baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "ואב\"א הא מני"
+   },
+   "problem": "This step ('If you wish, say: whose view is this? It is Rabbi Shimon's') is the Gemara's own alternative answer; Rabbi Shimon's words in the baraita begin only after דתניא.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "or the baraita follows Rabbi Shimon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "הא מני ר\"ש היא"
+   },
+   "problem": "What the Gemara assigns to Rabbi Shimon is the Mishnah's wording 'ways'; the baraita is only the source in which Rabbi Shimon speaks.",
+   "fix": "or the Mishnah follows Rabbi Shimon, who speaks of the \"way\" of a man to go looking for a woman."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.title",
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three other",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "והא דתנן בז' דרכים"
+   },
+   "problem": "The title says \"three other teachings\" and whats says \"three other places\", but there are only two other teachings, the zav (line 36) and the etrog (line 38).",
+   "fix": "\"two other teachings\" in the title and \"two other places\" in whats"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "The Gemara states the three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38
+    ],
+    "quote": "אתרוג שוה לאילן בג' דרכים"
+   },
+   "problem": "The Gemara does not list the three ways; orlah, fourth-year fruit and the Sabbatical year come from Rashi (and the topic's own learningBlocker says the Gemara does not say them).",
+   "fix": "Rashi states the three: ..."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "סיפא נמי ניתני דבר"
+   },
+   "problem": "The topic is a discussion about wording, cut off unresolved; no halachic ruling is stated on these lines.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "a woman becomes pure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "והאשה באונס נמי מטמאה"
+   },
+   "problem": "מטמאה means she becomes impure, not pure.",
+   "fix": "And a woman becomes impure even through something beyond her control, as it says"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "in the third, first tithe and the tithe of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "בפ' בנות כותים"
+   },
+   "problem": "The English belongs to another line (rashi 30); this line cites chapter Bnot Kutim, Niddah 36b.",
+   "fix": "in the chapter Bnot Kutim (Niddah 36b): When it"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "in the chapter Bnot Kutim (Niddah 36b): When it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "שלישית מעשר ראשון ומעשר"
+   },
+   "problem": "The English belongs to another line (rashi 9).",
+   "fix": "in the third, first tithe and the tithe of"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "as with a tree, and not by its picking, as with a vegetable.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "לילך אחרי הרוב"
+   },
+   "problem": "The English belongs to another line (rashi 22); this line says to follow the majority.",
+   "fix": "followed the majority. \"Whose view is this?\" - that taught"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "followed the majority. \"Whose view is this?\" - that taught",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "כאילן ולא אחר לקיטה"
+   },
+   "problem": "The English belongs to another line (rashi 16).",
+   "fix": "as with a tree, and not by its picking, as with a vegetable. \"And like a vegetable"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 604,
+  "rashiLinesChecked": 34,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Verse citations in the shown English were checked from memory of the verses, not against an outside text.",
+  "The shown English calls the zav teaching 'a mishna' although line 14 says דתניא; a Mishnah in Nazir is cited, which the page itself does not show."
+ ]
+}

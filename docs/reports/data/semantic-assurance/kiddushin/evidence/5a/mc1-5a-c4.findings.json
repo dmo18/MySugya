@@ -1,0 +1,245 @@
+{
+ "reviewId": "mc1-5a-c4",
+ "daf": "5a",
+ "pageReading": "Lines 1-5: the baraita continued asks how a document betroths, argues from money, and refutes it (money redeems hekdesh and maaser sheni). Lines 5-7: verse, becoming is compared to leaving. Lines 7-14: Gemara asks why not money for divorce; Abaye: people would say what brings in releases; same for a document? the words differ; same for money? the coin is one. Lines 14-20: Rava: 'and he writes for her', by writing not money; why not exclude betrothal by writing: the comparison; it is reasonable a verse about divorce excludes divorce. Lines 20-25: for R. Yosei HaGelili, 'scroll of severance'. Lines 24-30: Rabbis use it for a thing that severs, baraita on conditions; R. Yosei learns that from karet/keritut, the Rabbis do not. Lines 31-37: learn one way from the other two; document, intercourse, money each refuted; maidservant answered. Lines 37-43: Rav Huna, chuppah from money; objection from Ulla on terumah; restated, cut off at chuppah.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].speaker",
+    "sugyot[0].argumentFlow[10].speaker",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava blocks money in divorce with a reason",
+   "problem": "Abaye and Rava are exchanged throughout: 'people will say money brings in and takes out' is Abaye's answer (lines 8-9), and the answer from 'and he writes for her' is Rava's (line 14). Step 11's own source note says 'Rava'.",
+   "fix": "Abaye gives the reason of what people would say; Rava derives it from 'and he writes for her'.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "אמר אביי יאמרו כסף"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The page states no halachic ruling; the line is a derivation the write-up turns into a bottom line.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "מסתברא קאי בגירושין ממעט גירושין"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "The Gemara raises this reading and accepts it",
+   "problem": "The Gemara rejects the reading that she is not betrothed by writing, from 'and she leaves and becomes'.",
+   "fix": "The Gemara raises this reading and rejects it.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "הא כתיב ויצאה והיתה"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "In the Mishnah, which condition in a get is severance",
+   "problem": "The conditions are stated in a baraita (כדתניא), not a Mishnah.",
+   "fix": "In the baraita, which condition in a get is severance ...",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "כדתניא הרי זה גיטיך"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title",
+    "sugyot[2].display.whats",
+    "sugyot[2].display.hint",
+    "sugyot[2].learning.learnerQuestion",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].argumentFlow[0].label",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "learned from the other three",
+   "problem": "The Gemara asks to learn one way from the other two (מתרתי), not three; there are only three ways in all.",
+   "fix": "Learn one from the other two, throughout.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "תיתי חדא מתרתי"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view",
+   "problem": "Nothing on the page or in Rashi mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "באישות מיהא לא אשכחן"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Huna",
+   "problem": "The objection 'does money not let her eat? But Ulla said' is the Gemara's challenge to Rav Huna, not Rav Huna speaking.",
+   "fix": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "וכסף אינו מאכיל והאמר עולא"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en",
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "\"This money is separate\" - when he gives it, he states what he is giving it for. \"One",
+   "problem": "The English of Rashi lines 1 and 4 is exchanged: line 1 is about a document that does not redeem, line 4 about 'this money is separate'.",
+   "fix": "Exchange the two English lines.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "שטר שאין פודין בו הקדשות"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en",
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "and intercourse, their benefit is great\" - but a document",
+   "problem": "The English of Rashi lines 17 and 30 is exchanged.",
+   "fix": "Exchange the two English lines.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "דהוה מצי למיכתב ספר כרת"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en",
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "of betrothal has in it no benefit for her at all, for",
+   "problem": "The English of Rashi lines 26 and 31 is exchanged.",
+   "fix": "Exchange the two English lines.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "וקונין כאן אף אני אביא את השלישי"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-005a-l41].en"
+   ],
+   "severity": "S3",
+   "rule": "P10 same-screen agreement",
+   "quote": "give to her brothers and sisters to drink",
+   "problem": "The pointed text לְאָחִיהָ is singular, 'her brother'; the shown English says 'brothers' while the write-up says 'brother'.",
+   "fix": "give to her brother and sisters to drink",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-005a-l41",
+    "quote": "לְאָחִיהָ וְלַאֲחוֹתָיהּ"
+   },
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 200,
+  "rashiLinesChecked": 44,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Tosefta reference number and Talmud cross-references given in the shown English",
+  "Whether the glossary transliterations follow house style"
+ ]
+}

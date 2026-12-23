@@ -1,0 +1,271 @@
+{
+ "reviewId": "mc1-27b-c1",
+ "daf": "27b",
+ "pageReading": "Lines 1-3: end of the baraita begun on 27a: the ten fields rule holds only when he gave the money for all; otherwise he acquires only against his money. Lines 3-5: this supports Shmuel, who says that one who sold ten fields in ten countries, once the buyer takes possession of one he acquires all. Lines 5-9: Rav Acha son of Rav Ika: know it is so, from ten animals on one bridle with \"acquire\"; reply (unnamed): there the bond is in his hand, here not. Lines 9-13: second version: Rav Acha: know that he does not acquire, from \"acquire this one\"; reply: there separate bodies, here the block of the earth is one. Lines 13-14: Mishnah quoted, and they bind the property. Lines 14-19: Ulla: source for extending an oath is \"amen, amen\" and the mishna about it, including betrothed, married, waiting for the yavam and brought in. Lines 19-23: what is the betrothed case? Not warned and drinking while betrothed, for a mishna says she does not drink, \"under your husband\". Lines 23-29: not warned and secluded while betrothed and drinking when married, for the water examines only when the husband is clear of sin. Lines 29-30: rather, by extension. Lines 30-32: found for sotah, a prohibition; for money? School of Rabbi Yishmael: kal vachomer, and if a sotah; cut off, catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].argumentFlow[1].label",
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].argumentFlow[2].speaker",
+    "sugyot[0].argumentFlow[3].speaker",
+    "sugyot[0].argumentFlow[4].speaker",
+    "sugyot[0].argumentFlow[5].speaker",
+    "sugyot[0].argumentFlow[5].text",
+    "sugyot[0].misconceptions[1].misconception",
+    "sugyot[0].quizSeeds[1].question",
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "The Gemara says that this supports Rav Acha ... Shmuel son of Rav Ika brings a comparison",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     6
+    ],
+    "quote": "מסייע ליה לשמואל דאמר שמואל"
+   },
+   "problem": "The two sages are exchanged through the whole topic. The ten fields ruling is Shmuel's, and the Gemara supports Shmuel (lines 3 to 5); the animals comparison is by Rav Acha son of Rav Ika (lines 5 to 6, 9 to 10: אמר רב אחא בריה דרב איקא). The summary, the source notes and the shown English have it right, so the screen also contradicts itself.",
+   "fix": "Exchange the names back in every listed field: Shmuel for the ruling on ten fields, Rav Acha son of Rav Ika for the ten animals comparison (step 5: Unnamed reply to Rav Acha)."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three versions use different words ... each time answers that the three cases are not alike",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "איכא דאמרי אמר רב אחא"
+   },
+   "problem": "There are only two versions (the first, and איכא דאמרי), and the comparison is between two cases, animals and fields. The same field goes on to describe only a first and a second version.",
+   "fix": "\"The two versions use different words\" and \"the two cases are not alike\"."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction of an argument",
+   "quote": "accepts each one with a verse",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     29
+    ],
+    "quote": "אין המים בודקים את אשתו"
+   },
+   "problem": "The Gemara rejects both explanations: the first from \"under your husband\", the second from \"and the man shall be clear of sin\". It accepts neither, which is why only extension is left.",
+   "fix": "\"rejects each one with a verse\""
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     32
+    ],
+    "quote": "אלא ע\"י גלגול"
+   },
+   "problem": "No line on the page states a halacha. The topic is a derivation, and its own resolution says the money part is cut off at the foot of the amud, so the bottom line must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "ק\"ו ומה סוטה שלא"
+   },
+   "problem": "Nothing on the page speaks of practice in later generations; the amud ends in the middle of the kal vachomer.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[8].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Rashi given as Gemara)",
+   "quote": "The Gemara states that \"clear\" means he did not have relations with her after she secluded herself",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "שלא בא עליה אחר שנסתרה"
+   },
+   "problem": "This explanation of \"clear\" is Rashi's. The Gemara only says that the water examines when the man is clear of sin and does not when he is not.",
+   "fix": "\"Rashi explains that 'clear' means he did not have relations with her after she secluded herself...\""
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara, quoting a mishna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "אמר עולא מנין לגלגול שבועה מן התורה שנאמר ואמרה האשה"
+   },
+   "problem": "This step is Ulla's own answer from the verse, in the same statement as his question (שנאמר). It is not the Gemara's, and it quotes a verse, not a mishna; the mishna starts only at ותנן on line 16. The next step (\"quoted by Ulla\"), the summary and the takeaway all credit Ulla.",
+   "fix": "\"Ulla\" (for example \"Ulla, quoting the Torah\")"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "in her father's house, and Ulla does not accept that answer.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23,
+     23
+    ],
+    "quote": "נטמאת כדכתיב"
+   },
+   "problem": "The English belongs to Rashi line 52. This line says \"defiled, as it is written (Numbers 5): and he shall make [her] swear\".",
+   "fix": "\"defiled, as it is written (Numbers 5): \"and he shall make her\""
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "defiled, as it is written (Numbers 5)",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52,
+     52
+    ],
+    "quote": "בבית אביה ועולא לא סבירא ליה"
+   },
+   "problem": "The English belongs to Rashi line 23. This line says that it was in her father's house and that Ulla does not hold of that answer.",
+   "fix": "\"in her father's house, and Ulla does not accept that answer.\""
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "And in Yevamot there is one who explains it as a case where the betrothed husband had relations with her",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25,
+     25
+    ],
+    "quote": "יבמה שומרת יבם ממתנת ומצפה"
+   },
+   "problem": "The English belongs to Rashi line 51. This line finishes \"about a yevamah\" and explains shomeret yavam as waiting and looking forward.",
+   "fix": "\"a yevamah [a widow who falls to yibum]. \"Shomeret yavam\" [one waiting for the yavam, her late husband's brother] - she waits and looks forward\""
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "she waits and looks forward",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51,
+     51
+    ],
+    "quote": "שכיבת בועל הוא וביבמות איכא דמוקי לה"
+   },
+   "problem": "The English belongs to Rashi line 25. This line speaks of the other man's relations and of the explanation in Yevamot that the betrothed husband had relations with her.",
+   "fix": "\"the relations of the other man. And in Yevamot there is one who explains it as a case where the betrothed husband had relations with her\""
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, opposite of the Hebrew",
+   "quote": "to become permitted to him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "שהיא גרמה לעצמה ליאסר עליו"
+   },
+   "problem": "ליאסר means to become forbidden. She loses the ketubah because she caused herself to be forbidden to him.",
+   "fix": "\"to become forbidden to him\""
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 319,
+  "rashiLinesChecked": 53,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Related topic ids on 27a and 28a (not in the packet).",
+  "The Hebrew letters against a printed Vilna page.",
+  "The mishna references Sota 18a and 23b and the Yevamot 58a reference against their own texts (checked from memory only)."
+ ]
+}

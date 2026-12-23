@@ -1,0 +1,267 @@
+{
+ "reviewId": "mc1-59a-c2",
+ "daf": "59a",
+ "pageReading": "Lines 1-10: continuing from 58b, why 'his agent' there; each wording teaches something new (here: even a fellow is a deceiver; there: even with an agent, another place means not betrothed). 10-22: Ravin betroths for himself (they would not give her; someone else might come); Rabba bar bar Chana's money, Rav buys (valley of strongmen; same). 22-36: Rav Giddel, Rabbi Abba, poor man and loaf; gift declined; land of the Sages. 36-43: no other man within thirty days: Rav and Shmuel say betrothed though money used up; not loan, not deposit. 43-53: retraction: R. Yochanan yes, Reish Lakish no; R. Yochanan objects from terumah and get, answered; Reish Lakish objects from vessels; 53 catchword; open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "אבל שלוחו דטרח אימא מראה מקום הוא לו"
+   },
+   "problem": "Nothing on the amud or in Rashi states any rule about treating doubts stringently.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three separate teachings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "הכא רבותא קמ\"ל והתם רבותא קמ\"ל"
+   },
+   "problem": "The Gemara compares two teachings, here and there, not three; the same wrong count appears as 'Each of these three teachings', 'the three are judged differently' and 'points in three directions'.",
+   "fix": "'Here' and 'there' are two separate teachings; each of the two chose its word; the two are judged differently; points in two directions."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "איבעי ליה לאודועי"
+   },
+   "problem": "Later halachic practice (the Rambam) is nowhere on the amud.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[9].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states: it was ownerless, for the students.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "ארעא דרבנן. הפקר לתלמידים"
+   },
+   "problem": "'Ownerless, for the students' is Rashi's explanation; the Gemara says only that it was called the land of the Sages.",
+   "fix": "Rashi explains: it was ownerless, for the students."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "ומיתקריא ארעא דרבנן"
+   },
+   "problem": "The topic is a story; its lines state no ruling that the halacha follows this conclusion.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "The reply given for him rejects that it is void.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50,
+     51
+    ],
+    "quote": "התם נמי כל כמה דלא מטא גיטא לידה דיבור ודיבור הוא"
+   },
+   "problem": "The reply accepts that the cancellation works (a statement cancels a statement) and explains why; it does not reject that the get is void.",
+   "fix": "The reply given for him accepts that it is void. As long as the bill has not reached her hand, it is a statement and a statement."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[7].speaker"
+   ],
+   "severity": "S2",
+   "rule": "P8 speaker named as the Hebrew names them",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     51
+    ],
+    "quote": "איתיביה ר\"ל לר' יוחנן"
+   },
+   "problem": "The vessels objection is raised by Reish Lakish to Rabbi Yochanan, but the step credits it to the unnamed Gemara.",
+   "fix": "Reish Lakish"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong Rashi English",
+   "quote": "separated he cancelled",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "מקודשת מאי שנא התם דנקט לשון שליחות"
+   },
+   "problem": "The English belongs to a different Rashi line (about terumah); this line says she is betrothed (end of 'is not betrothed') and asks why there it used the language of agency.",
+   "fix": "betrothed. What is different there, that it used the language of agency, that he sent him for this purpose, and here it used"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong Rashi English",
+   "quote": "betrothed. What is different there",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "תרם ביטל. האומר לשלוחו צא ותרום"
+   },
+   "problem": "The English belongs to a different Rashi line; this line is about terumah.",
+   "fix": "separated, he cancelled.\" One who says to his agent, \"Go out and separate terumah\","
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong Rashi English",
+   "quote": "or not in his presence.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "כשדורשין בהלכות הרגל היו מקבלין"
+   },
+   "problem": "The English belongs to another line; this one is about greeting the teacher when the festival laws are expounded.",
+   "fix": "when they lectured on the laws of the festival, they would greet"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong Rashi English",
+   "quote": "when they lectured on the laws of the festival, they would greet",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48
+    ],
+    "quote": "או שלא בפניו: דכי מעשה דמו"
+   },
+   "problem": "The English belongs to another line; this one says 'or not in his presence' and opens 'that it is like an action'.",
+   "fix": "or not in his presence. \"That it is like an action\" -"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "and they are impure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62
+    ],
+    "quote": "וטהורים ואם חישב"
+   },
+   "problem": "Rashi says the unfinished vessels are pure (tahor), the opposite of the English.",
+   "fix": "and they are pure; and if he decided about it not to smooth"
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-059a-l28].en"
+   ],
+   "severity": "S3",
+   "rule": "name and title of a speaker",
+   "quote": "Rabbi Yitzḥak Nappaḥa replied",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-059a-l28",
+    "quote": "אֲמַר לֵיהּ: נִקְרָא"
+   },
+   "problem": "The page names him Rav Yitzḥak Nappaḥa (line 24-25), not Rabbi.",
+   "fix": "Rav Yitzḥak Nappaḥa replied"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 662,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Rambam's actual ruling (not on the page)",
+  "Verse citation Proverbs 15:27 checked from memory only"
+ ]
+}

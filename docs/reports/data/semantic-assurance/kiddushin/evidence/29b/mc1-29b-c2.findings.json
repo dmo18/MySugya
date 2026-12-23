@@ -1,0 +1,286 @@
+{
+ "reviewId": "mc1-29b-c2",
+ "daf": "29b",
+ "pageReading": "L1-9: with only five sela the father precedes his son (continuing Rabbi Yirmeya from 29a), own mitzva preferable; dispute is with five liened and five free: Rabbi Yehuda treats a Torah debt as a written document, redeems son with the free five and the kohen seizes the liened five; Rabbis do not, so his own redemption comes first. L9-16: baraita on redeeming son versus festival, Rabbi Yehuda festival first because it passes; Rabbis from verse order. L16-21: five sons of five wives, all redeemed, not learned from inheritance. L21-31: source to teach son Torah, to teach oneself; a woman is not obligated to teach, to learn, and others need not teach her (your sons). L31-39: baraita father or son to learn, Rabbi Yehuda the diligent son; Rav Acha bar Yaakov, Abaye's demon, seven heads. L39-43: learn or marry first; Shmuel, Rabbi Yochanan, for us and for them. L43-52: Rav Chisda praises Rav Hamnuna to Rav Huna, the cloth, Rav Huna on twenty (thoughts of sin); Rava and school of Rabbi Yishmael; Rav Chisda married at sixteen, cut off at fourteen.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].display.whats",
+    "sugyot[5].display.hint",
+    "sugyot[5].learning.coreTension",
+    "sugyot[5].learning.coreMove",
+    "sugyot[5].learning.resolution",
+    "sugyot[5].learning.takeaway.text",
+    "sugyot[5].learning.ahaMoment",
+    "sugyot[5].learning.learningBlocker",
+    "sugyot[5].argumentFlow[0].speaker",
+    "sugyot[5].argumentFlow[0].text",
+    "sugyot[5].argumentFlow[1].speaker",
+    "sugyot[5].argumentFlow[1].text",
+    "sugyot[5].argumentFlow[3].speaker",
+    "sugyot[5].argumentFlow[3].label",
+    "sugyot[5].argumentFlow[4].speaker",
+    "sugyot[5].argumentFlow[4].label",
+    "sugyot[5].argumentFlow[4].text",
+    "sugyot[5].misconceptions[0].misconception",
+    "sugyot[5].misconceptions[1].misconception",
+    "sugyot[5].misconceptions[1].correction",
+    "sugyot[5].visualizableElements[0].item",
+    "sugyot[5].quizSeeds[0].question",
+    "sugyot[5].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8",
+   "quote": "Rav Chisda praised Rav Hamnuna to Rabbi Yishmael",
+   "problem": "Throughout the topic the sage who hears the praise, questions Rav Hamnuna, turns his face away and holds the view about twenty is called Rabbi Yishmael. The page says it is Rav Huna.",
+   "fix": "Replace Rabbi Yishmael with Rav Huna in all these fields.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "רב חסדא לרב הונא"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].display.whats",
+    "sugyot[5].learning.resolution",
+    "sugyot[5].argumentFlow[7].speaker",
+    "sugyot[5].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8",
+   "quote": "the school of Rav Huna",
+   "problem": "The teaching that God waits until twenty is from the school of Rabbi Yishmael, not the school of Rav Huna.",
+   "fix": "the school of Rabbi Yishmael",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49
+    ],
+    "quote": "תנא דבי ר' ישמעאל"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Huna",
+   "problem": "The reworded statement (rather, say: thoughts of sin) is the anonymous Gemara's correction, not a statement Rav Huna is named as making here.",
+   "fix": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48
+    ],
+    "quote": "אלא אימא כל ימיו"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of the argument",
+   "quote": "The Gemara accepts that reading",
+   "problem": "The Gemara rejects the literal reading (can it enter your mind?) and rewords the statement; the text says it accepts it.",
+   "fix": "The Gemara rejects that reading and explains his words: all his days are in thoughts of sin.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48
+    ],
+    "quote": "בעבירה סלקא דעתך אלא אימא"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "Nothing on the page mentions the Rambam or any later ruling; the page only gives the verse.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "ולמדתם אותם את בניכם ולא בנותיכם"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.memoryAnchor"
+   ],
+   "severity": "S3",
+   "rule": "wording",
+   "quote": "the three go together",
+   "problem": "The anchor quotes two phrases (and you shall teach, and you shall learn) and then says three go together, which is unclear.",
+   "fix": "the two go together.",
+   "doubt": true
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Rabbi Yehuda, in the Mishnah",
+   "problem": "Rabbi Yehuda's opinion here is part of a baraita (introduced by the Sages taught), not a Mishnah.",
+   "fix": "Rabbi Yehuda, in the baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "ת\"ר הוא ללמוד"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The page records two opinions in a baraita and states no halakhic ruling; the story does not say the halakha follows Rabbi Yehuda.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "ר' יהודה אומר אם בנו זריז"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 reversed meaning",
+   "quote": "he was exempt before he encumbered his lands",
+   "problem": "Rashi says he was obligated in his own redemption before he encumbered his lands; the English says exempt.",
+   "fix": "and for his own redemption he was obligated before he encumbered his lands, and he [the kohen] can seize from",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "היה מחוייב קודם ששיעבד"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "and you shall learn them, and keep them to do them",
+   "problem": "The English is that of another line (the verse quotation on line 8); this line says the buyers, for his own redemption, is not like one written.",
+   "fix": "[from] the buyers, for his own redemption. \"Is not like one written",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "לקוחות על פדיון עצמו"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "[from] the buyers, for his own redemption. \"Is not like one written",
+   "problem": "This line quotes the verse and you shall learn them and keep them; the English belongs to line 5.",
+   "fix": "\"and you shall learn them, and keep them to do them\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "ולמדתם אותם ושמרתם לעשותם"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "\"As a serpent of seven heads\" - that it had seven",
+   "problem": "The English belongs to line 22; this line says both of them, his son should learn and he should labor.",
+   "fix": "both to learn, his son should learn, and he should labor for",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "שניהם ילמוד בנו והוא יטריח"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "both to learn, his son should learn, and he should labor for",
+   "problem": "The English belongs to line 15; this line explains as a serpent of seven heads, that it had seven.",
+   "fix": "\"As a serpent of seven heads\" - that it had seven",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "כתנינא דשבע רישיה"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 230,
+  "rashiLinesChecked": 36,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Rambam or later halakha (not on the page)",
+  "Sefaria English wording against editions beyond the page Hebrew"
+ ]
+}

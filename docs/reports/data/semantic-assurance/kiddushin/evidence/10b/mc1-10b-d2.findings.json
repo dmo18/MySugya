@@ -1,0 +1,263 @@
+{
+ "reviewId": "mc1-10b-d2",
+ "daf": "10b",
+ "pageReading": "L1-5: end of the baraita Rava quoted on 10a (bedding impurity; if married to a kohen she eats terumah; one of the arayot is put to death through her and she is exempt; a disqualified man disqualifies her from the priesthood). L5-7: it teaches relations and 'married'; answer: if these marriages (by relations) are to a kohen she eats. L7-18: Yochanan ben Bag Bag asks R. Yehuda ben Beteira about an arusa eating terumah; kal vachomer from a Canaanite maidservant; but the Sages said not until chuppah. L18-23: which case is compared; chuppah on both rejected, chuppah on relations only rejected, neither. L23-27: fits if relations effect marriage, not if betrothal. L27-38: Rav Nachman bar Yitzchak: chuppah with relations only, kal vachomer still works; restated; not until chuppah because of Ulla. L38-39: ben Bag Bag: nothing left over in a maidservant's acquisition, something left over here. L39-51: Ravina: by Torah law obvious; the message was rabbinic, about simfon; kal vachomer restated with simfon; sentence 'an arusa does not eat terumah' runs on to the next amud (L52 catchword).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "If a man permitted to her has relations with her",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "ואם בא עליה אחד מכל עריות שבתורה"
+   },
+   "problem": "The Hebrew speaks of one of the forbidden relations (arayot), not a permitted man.",
+   "fix": "If one of those forbidden to her in the Torah has relations with her"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three different things",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "קתני ביאה וקתני נישאת"
+   },
+   "problem": "The teaching names two things, relations and marriage. The topic says three (three things, three acts, three expressions, three stages).",
+   "fix": "two different things / two acts / two expressions / two stages"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     7
+    ],
+    "quote": "הכי קאמר אי הני נשואין דכהן נינהו אוכלת"
+   },
+   "problem": "The lines give only a rereading of the teaching to defeat a difficulty. They state no halachic ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker"
+   ],
+   "severity": "S2",
+   "rule": "P15 speaker of a continued statement",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "לטמא משכב תחתון כעליון"
+   },
+   "problem": "These words continue the teaching Rava quoted on 10a, and steps 2 and 3 say so, but step 1 credits them to the Gemara.",
+   "fix": "Rava, citing a teaching (continued from 10a)"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "from the Mishnah \"the acquisition of his money, he shall eat of it\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "דכתיב (ויקרא כב) קנין כספו"
+   },
+   "problem": "The words 'the acquisition of his money' are a verse (Leviticus 22), which Rashi cites as such, not a Mishnah.",
+   "fix": "from the verse (Leviticus 22) \"the acquisition of his money, he shall eat of it\""
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title",
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[3].label",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].prerequisiteKnowledge[0]",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P8 names",
+   "quote": "Ulla: relations with a chuppah, money without one",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "אמר רב נחמן בר יצחק לעולם אימא לך"
+   },
+   "problem": "The two names are exchanged through the topic. Rav Nachman bar Yitzchak gives the answer on lines 27-35, and Ulla's reason (line 38) explains why an arusa does not eat terumah.",
+   "fix": "Rav Nachman bar Yitzchak gives the answer and restates the reply; the added reason is Ulla's."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50,
+     51
+    ],
+    "quote": "מה אעשה שהרי אמרו חכמים ארוסה"
+   },
+   "problem": "Nothing on the page or in Rashi states a general rule about treating doubts stringently, or says that this is its source.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "anything that cancels a thing is called its",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "האי מתקדשת בביאה"
+   },
+   "problem": "The English belongs to a different Rashi line (on simfon); this line says the marriage is the betrothal through relations.",
+   "fix": "a marriage\" - this \"is betrothed through relations\""
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "a marriage\" - this \"is betrothed through relations\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "כל דבר המבטל דבר"
+   },
+   "problem": "The line defines simfon; the English belongs to another line.",
+   "fix": "anything that cancels a thing is called its"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "it effects betrothal she eats by Torah law, and with money",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "בריש פירקין"
+   },
+   "problem": "The line cites 5a and the worry that they pour her a cup; the English belongs to another line.",
+   "fix": "at the beginning of our chapter (5a): lest they pour her"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "at the beginning of our chapter (5a): lest they pour her",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "אירוסין עושה אכלה מדאורייתא"
+   },
+   "problem": "The line says that even if relations effect betrothal she eats by Torah law; the English belongs to another line.",
+   "fix": "it effects betrothal she eats by Torah law, and with money"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction",
+   "quote": "he disagrees that we are not concerned about simfon",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57
+    ],
+    "quote": "דבנישאת מודה דלא חיישינן לסימפון"
+   },
+   "problem": "Rashi says he agrees (modeh), not disagrees, that with a married woman there is no concern of simfon.",
+   "fix": "for with a married woman he agrees that we are not concerned about simfon,"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 190,
+  "rashiLinesChecked": 62,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Rashi's citations of Niddah 32b, Sifrei and Bava Metzia 20a were not looked up outside the packet."
+ ]
+}

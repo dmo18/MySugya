@@ -1,0 +1,301 @@
+{
+ "reviewId": "mc1-9b-c1",
+ "daf": "9b",
+ "pageReading": "Lines 1-5: end of Reish Lakish's question from 9a: is a betrothal document like a get (for her sake) or like betrothal money (not for her sake)? He resolves it: becoming is compared to leaving, \"and she leaves, and she becomes\".\nLines 6-18: written for her sake without her consent. Rava and Ravina: betrothed. Rav Pappa and Rav Sherevya: not betrothed. Rav Pappa explains both sides from the same comparison (without her consent; the consent of the one who conveys). Objection from \"only with the consent of both\", answered: documents of agreed sums, as Rav Giddel said in the name of Rav. The dispute is not decided.\nLines 19-29: source for betrothal through relations. Rabbi Abbahu for Rabbi Yochanan: \"be'ulat ba'al\". Rabbi Zeira to Rabbi Abbahu (or Reish Lakish to Rabbi Yochanan): why not Rabbi's \"u-ve'alah\"? Gemara: from there I would require betrothal and then relations. Rabbi Abba bar Memel: then there is no case of a betrothed young woman by stoning. Sages before Abaye suggest unusual relations; Abaye rejects it, since all agree about the husband; baraita of ten men. Rav Nachman bar Yitzchak: betrothed by document.\nLines 30-39: Rabbi Yochanan uses \"u-ve'alah\" to exclude a Hebrew maidservant. The kal vachomer from a yevamah is refuted (she is already bound), but the comparison to \"another\" makes the exclusion needed. Rabbi learns two things from \"u-ve'alah\" rather than \"u-va'al\". For Rava with Bar Ahina's lesson: \"and\" rather than \"or\", so all are learned.\nLines 39-43: Rabbi uses \"be'ulat ba'al\" for the husband, and not another man, making her a be'ulah in an unusual way. Questioned from Rabbi's words in the baraita; left open at the foot of the amud. Line 43 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rava and Rav Giddel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "רבא ורבינא אמרי מקודשת"
+   },
+   "problem": "The two who say she is betrothed are Rava and Ravina, not Rava and Rav Giddel. The page summary and the English beside it also say Ravina.",
+   "fix": "Rava and Ravina"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Ravina, in the name of Rav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     17
+    ],
+    "quote": "דאמר רב גידל אמר רב"
+   },
+   "problem": "The statement about things acquired through speech is by Rav Giddel in the name of Rav, not Ravina.",
+   "fix": "Rav Giddel, in the name of Rav"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "the statement of Ravina in the name of Rav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     17
+    ],
+    "quote": "וכדרב גידל אמר רב"
+   },
+   "problem": "The Gemara cites Rav Giddel in the name of Rav. The step contradicts its own source note, \"As in Rav Giddel's statement\".",
+   "fix": "the statement of Rav Giddel in the name of Rav"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "אי מהתם הוה אמינא עד דמקדש והדר בעיל"
+   },
+   "problem": "This answer is given by the unnamed Gemara (the reply to Rabbi Zeira or Reish Lakish). Abaye first appears on lines 24 to 25, about another point.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "a problem for the Mishnah about stoning",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     23
+    ],
+    "quote": "דאמר רחמנא בסקילה"
+   },
+   "problem": "The stoning of the betrothed young woman is what the Torah says, and Rashi quotes the verse in Deuteronomy 22. No Mishnah about stoning is cited here.",
+   "fix": "a problem for the verse about stoning"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three verses side by side",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     21
+    ],
+    "quote": "ובעלה מלמד שנקנית בביאה"
+   },
+   "problem": "Only two verses are set against each other, \"be'ulat ba'al\" and \"and has relations with her\", and the item itself lists two.",
+   "fix": "The two verses side by side"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "the Gemara accepts that argument because a yevamah is already bound",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "מה ליבמה שכן זקוקה ועומדת"
+   },
+   "problem": "That a yevamah is already bound is the refutation of the kal vachomer. The Gemara rejects the argument; step 4 and the quiz say so too.",
+   "fix": "the Gemara rejects that argument because a yevamah is already bound"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "שמע מינה כולהו"
+   },
+   "problem": "Nothing on the page speaks of later practice. The lines only derive laws from the wording of a verse.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "מאי ובעלה שמע מינה כולהו"
+   },
+   "problem": "The topic is an analysis of how the verse is read. No line states a halachic ruling or says that the halacha follows anything.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "he betroths and has relations. But now that we derive from \"be'ulat ba'al\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6,
+     6
+    ],
+    "quote": "לשמה ושלא מדעת אביה מה יציאה"
+   },
+   "problem": "The English belongs to Rashi line 56. This line says that for a minor or na'arah the case is for her sake and without her father's consent, and then opens the next comment.",
+   "fix": "[if it was written] for her sake and without her father's consent. \"Just as leaving"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "for her sake and without her father's consent. \"Just as leaving",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56,
+     56
+    ],
+    "quote": "דמקדש ובעיל אבל השתא דנפקא לן מבעולת בעל"
+   },
+   "problem": "The English belongs to Rashi line 6. This line is about deriving betrothal through relations alone from \"be'ulat ba'al\", and with money alone from \"when a man takes\".",
+   "fix": "he betroths and has relations. But now that we derive from \"be'ulat ba'al\" that with relations alone she is betrothed, you must say that \"when a man takes\", which is learned from \"taking\" and \"taking\", teaches that with money alone"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 reversed meaning",
+   "quote": "the witnesses are not forbidden",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "שהעדים אין רשאין לכתוב עליהם שטר אלא מדעתם"
+   },
+   "problem": "אין רשאין means that they are not permitted to write without the consent of the sides. The English reverses it.",
+   "fix": "terms it says that the witnesses are not permitted"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "did the Rabbis disagree with Rabbi: in the case where relations were had with her by",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41,
+     41
+    ],
+    "quote": "משכבי אשה שתי משכבות"
+   },
+   "problem": "The English belongs to Rashi line 46. This line quotes Leviticus 20, \"the lyings of a woman\", and learns two ways of lying.",
+   "fix": "(Leviticus 20), \"the lyings of a woman\": two ways of lying."
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "(Leviticus 20), \"the lyings of a woman\": two ways of lying.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46,
+     46
+    ],
+    "quote": "פליגי רבנן עליה דרבי גבי באו עליה"
+   },
+   "problem": "The English belongs to Rashi line 41. This line says that the Rabbis disagree with Rabbi in the case of the ten men.",
+   "fix": "did the Rabbis disagree with Rabbi: in the case where relations were had with her by"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 612,
+  "rashiLinesChecked": 62,
+  "segmentsChecked": 22
+ },
+ "notChecked": [
+  "Verse, Mishnah and Tosefta references were checked from knowledge only, not looked up; no outside text was opened.",
+  "The Hebrew letters were not compared with a printed Vilna page."
+ ]
+}

@@ -1,0 +1,229 @@
+{
+ "reviewId": "mc1-59b-c2",
+ "daf": "59b",
+ "pageReading": "Lines 1-5: end of Reish Lakish's objection (begun on 59a): action undoes action and thought, thought undoes neither; why not at least a thought? 5-9: thought about impurity is like an action (Rav Pappa, ki yitten/ki yuttan). 9-13: Rav Zevid attaches the dispute to the case of a woman and her agent. 13-17: retraction: R. Yochanan she can, Reish Lakish she cannot. 17-20: terumah objection, Rava: householder separated. 21-30: vessels objection and answer. 30-32: get objection, Reish Lakish refuted. 32-37: halakha like R. Yochanan even in the first case; difficulty from Rav Nachman, answered. 37-41: Rav and Shmuel; Rav Chisda asks, Rav Yosef answers (Rav Yehuda, last clause). 41-45: from now and after thirty days: doubt vs condition. 45-50: tannaim on from today and after death; why both needed. 50-53: Abaye's case, cut off at the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added statement not on the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "מחשבה דטומאה דכי מעשה דמי"
+   },
+   "problem": "Nothing on the page or in Rashi speaks of any practice in later generations.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English says the opposite of the Hebrew (pure / impure)",
+   "quote": "it makes [the produce] fit to become pure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9,
+     9
+    ],
+    "quote": "הוי הכשר ומיקרי"
+   },
+   "problem": "הכשר makes produce susceptible to impurity, not fit to become pure.",
+   "fix": "it makes [the produce] fit to become impure"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited; screen contradicts itself",
+   "quote": "the one about our baraita",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "גבי מתני' לא בא אחר"
+   },
+   "problem": "Rashi says the first case is the one about our Mishnah (מתני'), not a baraita; the topic's other fields say Mishnah.",
+   "fix": "the one about our Mishnah"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Sheshet",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "קשיא הילכתא אהילכתא אמרת"
+   },
+   "problem": "The difficulty between the two rulings is raised by the anonymous Gemara, not by Rav Sheshet.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].argumentFlow[2].speaker",
+    "sugyot[3].argumentFlow[2].text",
+    "sugyot[3].argumentFlow[3].text",
+    "sugyot[3].misconceptions[1].misconception",
+    "sugyot[3].visualizableElements[2].item",
+    "sugyot[3].quizSeeds[0].question",
+    "sugyot[3].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; two sages exchanged",
+   "quote": "Rav Yehuda sat and found it difficult",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     39
+    ],
+    "quote": "יתיב רב חסדא"
+   },
+   "problem": "Rav Chisda and Rav Yehuda are exchanged: Rav Chisda asks the question and teaches it about the first clause; Rav Yehuda teaches it about the last clause (רב יהודה אסיפא).",
+   "fix": "Rav Chisda sat and found it difficult; Rav Yehuda teaches it about the last clause (swap the two names in every listed field)."
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en",
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "the betrothal is pending, lest he go back on it;",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36,
+     36
+    ],
+    "quote": "אם לא אחזור בי"
+   },
+   "problem": "The English of Rashi lines 36 and 46 is exchanged: line 36 reads 'thirty, is it a condition: if I do not go back on it' and line 46 reads 'the betrothal is pending, lest he go back on it'.",
+   "fix": "Swap the two translations."
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en",
+    "rashi[64].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "and a person is not apt to say something for nothing:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39,
+     39
+    ],
+    "quote": "איני אומר מעכשיו אלא"
+   },
+   "problem": "The English of Rashi lines 39 and 64 is exchanged.",
+   "fix": "Swap the two translations."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 argument reversed",
+   "quote": "Rav disagrees with Shmuel that it is a condition",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "אימא מודה ליה לשמואל דתנאה"
+   },
+   "problem": "The Gemara says one might have thought Rav agrees with (concedes to) Shmuel.",
+   "fix": "Rav agrees with Shmuel that it is a condition"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line where the topic states no ruling",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "ונימא רב הלכה כרבנן"
+   },
+   "problem": "These lines state no ruling; they only explain why Rav and Shmuel both had to speak.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].learning.learnerQuestion",
+    "sugyot[5].quizSeeds[0].question",
+    "sugyot[5].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page; wrong number",
+   "quote": "three men",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     51,
+     53
+    ],
+    "quote": "ובא אחר ואמר לה"
+   },
+   "problem": "Only two men speak on this amud (the last word ובא only begins the next step); the same topic's other fields describe two, and the quiz answer gives only two.",
+   "fix": "two men",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 250,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 22
+ },
+ "notChecked": [
+  "The citation of Mishnah Terumot 3:4 in the English of segment l17 cannot be checked from the page."
+ ]
+}

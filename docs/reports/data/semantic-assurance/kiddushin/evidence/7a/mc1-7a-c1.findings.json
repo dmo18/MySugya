@@ -1,0 +1,257 @@
+{
+ "reviewId": "mc1-7a-c1",
+ "daf": "7a",
+ "pageReading": "Lines 1-4 finish Rava's sentence from 6b: give a maneh to so-and-so and I will be betrothed to you: betrothed, like a guarantor, who obligates himself with no benefit. 4-9: here is a maneh, be betrothed to so-and-so: betrothed, like a Canaanite slave, who acquires himself at no loss. 9-13: give a maneh to so-and-so and I will be betrothed to him: betrothed, from both. 13-21: objection to guarantor (the acquirer loses money), slave answers; objection to slave (the one who transfers also gains), guarantor answers. 21-31: Rava asks about a woman who gives the maneh to the man herself; Mar Zutra in the name of Rav Pappa: betrothed; Rav Ashi: that is land acquired along with movables, and the Mishnah teaches the reverse; Mar Zutra: not \"along with\", but an important man, and his accepting her gift is her benefit. 31-37: also in the name of Rava, so too for money; the Gemara explains why both are needed (a woman is content with anything, per Reish Lakish; money can be waived). 37-42: Rava: half of me works, half of you does not; Abaye objects a man and not half a man; Rava: a woman is not fit for two, a man is. 42-46: Mar Zutra son of Rav Mari to Ravina: let it spread, as with the leg of a burnt offering, and all the more with a part on which life depends; answer: there an animal, here another mind. 46-49: it resembles only Rabbi Yochanan's animal of two partners: holy, not offered, makes a temurah like itself; learn from this three things, with the list left for the next amud.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "that the guarantor becomes exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "שהערב משתעבד"
+   },
+   "problem": "משתעבד means becomes obligated. The English says the reverse, and it breaks the whole derivation.",
+   "fix": "that the guarantor becomes obligated"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en",
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line, P7",
+   "quote": "said the Merciful One\" - \"When a man takes\": \"A woman",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "הוקש לקרקעות דכתיב"
+   },
+   "problem": "The English of Rashi 21 and Rashi 51 has been exchanged. Line 21 says that a person is compared to land (Leviticus 25); line 51 is \"said the Merciful One - When a man takes: A woman\".",
+   "fix": "rashi 21: \"is compared to land, as it is written (Leviticus 25),\"; rashi 51: \"said the Merciful One\" - \"When a man takes\": \"A woman"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en",
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line, P7",
+   "quote": "a husband and his wife, and even if he is nothing to her except",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "איפכא תנן. שצריך לקנות הקרקע"
+   },
+   "problem": "The English of Rashi 27 and Rashi 47 has been exchanged. Line 27 says that one must acquire the land; line 47 is about husband and wife.",
+   "fix": "rashi 27: learned the opposite\" - that one needs to acquire the land; rashi 47: a husband and his wife, and even if he is nothing to her except"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "מקודשת מדין שניהם"
+   },
+   "problem": "Nothing in the Gemara or Rashi here mentions the Rambam or a later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "מקודשת מדין שניהם"
+   },
+   "problem": "The page does not say that the halacha follows this, and the field holds an analytical derivation rather than a ruling stated in the lines.",
+   "fix": "Leave empty, or give only Rava's stated rulings that she is betrothed in the three cases."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "דבההיא הנאה דקא מקבל מתנה מינה"
+   },
+   "problem": "No later practice is mentioned on the page.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "who rejects it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "דקא מקבל מתנה מינה"
+   },
+   "problem": "The important man accepts the gift; her benefit, and so the betrothal, depends on his accepting it.",
+   "fix": "A woman giving a maneh to an important man, who accepts it"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Stated in the name of Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "וצריכא דאי אשמועינן"
+   },
+   "problem": "Only \"and so for money matters\" is reported in the name of Rava. The analysis of why both are needed speaks about him (\"if he had taught us\") and is the Gemara's, as the matching second half (step 4) is labelled.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states the two bodies as a husband and his wife, even if he is no more than company for her.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "בעל ואשתו ואפילו אינו לה אלא"
+   },
+   "problem": "This explanation is Rashi's. The Gemara gives only the saying of Reish Lakish.",
+   "fix": "Rashi explains the two bodies as a husband and his wife, even if he is no more than company for her."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].argumentFlow[2].speaker",
+    "sugyot[3].misconceptions[0].correction",
+    "sugyot[3].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38
+    ],
+    "quote": "אמר ליה אביי לרבא מאי שנא חצייך"
+   },
+   "problem": "The objection to Rava is raised by Abaye, not Rabbi Yochanan. The summary of the same page has it right.",
+   "fix": "Abaye in each of these places"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].argumentFlow[8].speaker",
+    "sugyot[3].argumentFlow[8].text",
+    "sugyot[3].argumentFlow[9].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46
+    ],
+    "quote": "להא דאמר רבי יוחנן"
+   },
+   "problem": "The statement about the animal of two partners is Rabbi Yochanan's, not Abaye's. The step's own source note and the summary say Rabbi Yochanan.",
+   "fix": "Rabbi Yochanan in each of these places"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en",
+    "rashi[5].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 wording",
+   "quote": "it is: \"From the law",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "לאו של משלח"
+   },
+   "problem": "הוא closes the clause \"the money is not the sender's\". The dangling \"it is:\" at the head of line 5 reads as a new statement.",
+   "fix": "rashi 5: [that is:] \"From the law of a Canaanite slave\" - for we learned"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 532,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "The Tosefta Temura 1:5 and Mishnah 26a citations in the shown English: the cited texts are not in the packet."
+ ]
+}

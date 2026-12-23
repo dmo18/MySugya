@@ -1,0 +1,218 @@
+{
+ "reviewId": "mc1-55b-d1",
+ "daf": "55b",
+ "pageReading": "1-4: Rabbi Yochanan wonders at Rabbi Oshaya (55a): do we tell a person to sin in order to gain? Rather he waits for a blemish, brings two animals and stipulates. 4-12: 'males are burnt offerings': perhaps a thanks offering (he brings one, with bread); a guilt offering (second year, and one in its first year was found); a leper's or nazir's guilt offering (not common); a korban pesach (guarded in its time, a peace offering outside it); a firstborn or tithe (eaten blemished, as is this one). 12-17: 'females are peace offerings': perhaps a thanks offering (he brings it, with bread); a sin offering (first year, and one in its second year was found); one whose year has passed (not common). 17-21: if found in its first year, Chananya ben Chachinai in a baraita: a goat in its first year is for a sin offering. The Gemara objects, and Abaye explains: like a sin offering, he shuts it in a cell and it dies by itself. 21-22: a baraita: one may not buy an animal with second tithe money (Rashi: outside Jerusalem). 23: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].visualizableElements[0].item",
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three animals",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "ומייתי שתי בהמות"
+   },
+   "problem": "Rabbi Yochanan says he brings two animals. Every field of the topic says three ('brings three animals', 'one of the three', 'whichever of the three offerings', 'bring three'), against the Hebrew, Rashi (one for a burnt offering and one for a peace offering), the summary, and the topic's own 'Two animals' labels.",
+   "fix": "'two animals', 'one of the two', 'whichever of the two offerings', 'bring two'"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: single case turned into a general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "לא שכיחי"
+   },
+   "problem": "Nothing in the topic states such a rule. The Gemara even sets some doubts aside because they are not common.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: The Gemara does not answer every possibility in one way.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "הכי נמי במומן מתאכלי"
+   },
+   "problem": "The topic is analytical and its lines state no halachic ruling; the bottom line repeats the takeaway as if it were halacha.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "דמייתי נמי לחם"
+   },
+   "problem": "The answer that he brings bread too is the anonymous Gemara's. Abaye speaks only on line 20.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[8].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Chananya ben Chachinai, in a baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "לא שכיח"
+   },
+   "problem": "'Not common' is the Gemara's answer. The baraita of Chananya ben Chachinai is cited only afterwards, on line 18.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that this means outside Jerusalem.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43
+    ],
+    "quote": "חוץ לירושלים"
+   },
+   "problem": "The limit to outside Jerusalem, the verse and the concern about the road are Rashi's, not the Gemara's. The topic's own learning blocker and misconception say so, so the screen contradicts itself.",
+   "fix": "Rashi explains that this means outside Jerusalem."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "The baraita permits buying an animal with second tithe money.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "אין לוקחים בהמה במעות מעשר שני"
+   },
+   "problem": "The baraita forbids buying an animal with second tithe money.",
+   "fix": "The baraita says that one may not buy an animal with second tithe money."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "it is permitted to desacralize it while it is unblemished",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "אסור לחללה תמימה"
+   },
+   "problem": "Rashi says it is forbidden to desacralize an unblemished altar animal.",
+   "fix": "it is forbidden to desacralize it while it is unblemished"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en",
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation, P7 (English of two lines exchanged)",
+   "quote": "fit to be offered, such as the five sin offerings that go to their death",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "ממתין לה עד שתומם מום קבוע"
+   },
+   "problem": "The English of entries 10 and 41 is exchanged: entry 10 is about waiting for a permanent blemish, and entry 41 is about the five sin offerings that go to their death and the cell.",
+   "fix": "rashi[10]: \"he waits for it until it becomes blemished\", with a permanent blemish, | rashi[41]: fit to be offered, such as the five sin offerings that go to their death (Temurah, folio 16a). \"Into a cell\" -"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en",
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation, P7 (English of two lines exchanged)",
+   "quote": "that they are a firstborn or a tithe?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "ודילמא אשם הוא"
+   },
+   "problem": "The English of entries 17 and 29 is exchanged: entry 17 is 'and he stipulates' and the guilt offering question, and entry 29 is about the firstborn and tithe eaten with a blemish.",
+   "fix": "rashi[17]: and he stipulates. \"And perhaps it is a guilt offering\" - and one cannot | rashi[29]: that they are a firstborn or a tithe? \"To eat them with their blemish\" -"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 141,
+  "rashiLinesChecked": 45,
+  "segmentsChecked": 10
+ },
+ "notChecked": [
+  "The Tosefta reference in the shown English of segment l21 (not shown on the page)",
+  "Hebrew letters against a printed Vilna page"
+ ]
+}

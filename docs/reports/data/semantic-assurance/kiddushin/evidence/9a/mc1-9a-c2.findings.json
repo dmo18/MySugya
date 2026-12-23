@@ -1,0 +1,257 @@
+{
+ "reviewId": "mc1-9a-c2",
+ "daf": "9a",
+ "pageReading": "L1-4 (opening continued from 8b): a woman asks a man selling beads for one string; he asks if she will be betrothed; she says 'give, give'; Rav Chama: nothing. L5-9: the same with a cup of wine, 'ashkuyei ashkeyan'; Rav Chama: nothing. L9-14: a man throwing down dates, she asks for two, 'shedi mishda'; Rav Zevid: nothing. L14-17: undoubled answer: Ravina says betrothed, Rav Sama bar Rakta (by the king's crown) says not; halakha not. L17-19: silk needs no appraisal; halakha like R. Elazar and like Rava citing Rav Nachman. L19-22: baraita on betrothal by document to the father. L22-25: R. Zeira bar Memel: in a sale the seller writes, here the husband. L25-30: Rava: each from its verse; challenge from yiknu/yaknu and 'I gave my daughter'; Rava: halakhot supported by verses; or 'I took the deed of purchase'. L30-35: Rava citing Rav Nachman: written to the father, with his consent, if not of age; written to her, with her consent, if of age. L35-37: Reish Lakish asks about a betrothal document not written for her sake; comparison to leaving, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[4].label",
+    "sugyot[0].argumentFlow[4].text",
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "שדי לי תרתי"
+   },
+   "problem": "The woman asks for two dates, not three.",
+   "fix": "two dates / \"Throw me two.\""
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "אמר רב זביד כל שדי מישדא"
+   },
+   "problem": "Rav Chama rules only on the first two doubled answers (beads and wine); Rav Zevid rules on the third. The text says Rav Chama rules on three.",
+   "fix": "Rav Chama says it of the first two answers / of the other two doubled answers."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].argumentFlow[5].speaker",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Nachman, in the name of Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "ואמר רבא אמר רב נחמן"
+   },
+   "problem": "Rava reports Rav Nachman's ruling; the topic reverses the two, making Rav Nachman report Rava (also 'Rava rules', 'Rava sets out', 'Rava's ruling, reported by Rav Nachman').",
+   "fix": "Rava, in the name of Rav Nachman; Rav Nachman's ruling, reported by Rava."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that this is said in astonishment",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "בתמיה קרי ביה"
+   },
+   "problem": "The remark that this is said in astonishment is Rashi's, not the Gemara's.",
+   "fix": "Rashi explains that this is said in astonishment."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "אלא אמר רבא הלכתא נינהו"
+   },
+   "problem": "Nothing on the page or in Rashi says anything about practice in later generations.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "הויות ליציאות מקשינן"
+   },
+   "problem": "The proposed comparison is part of Rabbi Shimon ben Lakish's question in the Gemara, not Rashi's words.",
+   "fix": "Rabbi Shimon ben Lakish (or Gemara)"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Rabbi Shimon ben Lakish",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "שנכתב לשם אשה אחרת"
+   },
+   "problem": "The step is Rashi's explanation, but it is credited to Rabbi Shimon ben Lakish.",
+   "fix": "Rashi"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "בעי ר' שמעון בן לקיש"
+   },
+   "problem": "The topic is an open question cut off at the foot of the amud; no halakha is stated.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en",
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "here, \"when he takes\" is written.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "וחורזין הרבה מהן בחוט אחד"
+   },
+   "problem": "The English of Rashi lines 1 and 26 is exchanged: line 1 is about the beads, line 26 says 'here \"when he takes\" is written. Whether through herself'.",
+   "fix": "Swap the two English lines."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en",
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "her consent, is provided that she has come of age.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "בתך מקודשת לי. והיא ברשות"
+   },
+   "problem": "The English of Rashi lines 12 and 29 is exchanged.",
+   "fix": "Swap the two English lines."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 added and wrong",
+   "quote": "a [invalid] document",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "גוונא הוי"
+   },
+   "problem": "Rashi asks from where we know that such a thing is a document (a valid one); the bracketed 'invalid' reverses it.",
+   "fix": "a [valid] document? (or simply: a document?)"
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-009a-l09].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "who was picking dates from a date tree",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-009a-l09",
+    "quote": "דַּהֲוָה קָא שָׁדֵי תַּמְרֵי"
+   },
+   "problem": "The Hebrew says he was throwing down dates from the palm, not picking them.",
+   "fix": "who was throwing down dates from a date palm"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 31,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Scripture references checked from memory only; no other edition consulted."
+ ]
+}

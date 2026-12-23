@@ -1,0 +1,245 @@
+{
+ "reviewId": "mc1-59b-d1",
+ "daf": "59b",
+ "pageReading": "Lines 1-5: end of an objection begun on 59a (Reish Lakish): an action removes from an action and from a thought, a thought from neither; granted not from an action, but it should remove from a thought. 5-9: answer: thought about impurity is like an action, as Rav Pappa: written ki yitten, read ki yuttan; both with the owner's approval. 9-13: Rav Zevid teaches the dispute on the Mishnah of a woman who authorized an agent and betrothed herself. 13-17: she only retracted: Rabbi Yochanan, she can (a statement cancels a statement); Reish Lakish, she cannot. 17-20: Rabbi Yochanan objects from terumah; Rava: the householder separated first, an action. 21-30: Reish Lakish objects from vessels; answer as above with Rav Pappa. 30-32: Rabbi Yochanan objects from the canceled bill of divorce; Reish Lakish is refuted. 32-34: halakha like Rabbi Yochanan even in the first case, though giving money is like an action. 34-37: difficulty from the halakha like Rav Nachman, who says he may divorce again with the same bill (Rav Sheshet: he may not); answer: he canceled the agency, not the bill. 37-39: betrothed to the second: Rav forever, Shmuel until thirty days. 39-41: Rav Chisda's difficulty; Rav Yosef: you teach it on the first clause, Rav Yehuda on the last. 41-45: from now and after thirty days: Rav, doubtful forever; Shmuel, until thirty days; Rav doubts condition or retraction, Shmuel is sure it is a condition. No ruling. 45-46: parallel tannaitic dispute, Sages and Rabbi, on from today and after death. 46-50: why both statements were needed. 50-53: Abaye, according to Rav: one man says from now and after thirty, another from now and after twenty; the sentence is cut off, line 53 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].argumentFlow[5].speaker",
+    "sugyot[2].argumentFlow[6].label",
+    "sugyot[2].argumentFlow[6].text",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].visualizableElements[1].item",
+    "sugyot[2].quizSeeds[1].question",
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker and wrong ruling attribution",
+   "quote": "Rav Sheshet says that he may, Rav Nachman says that he may not, and we hold that the halakha follows Rav Sheshet",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "רב נחמן אמר חוזר ומגרש בו רב ששת אמר אינו חוזר ומגרש בו"
+   },
+   "problem": "The two sages are exchanged through the whole topic. Rav Nachman says he may divorce with it again, Rav Sheshet says he may not, and the halakha follows Rav Nachman (lines 35 and 37). The topic's own source notes and the English shown also say so.",
+   "fix": "Exchange the names everywhere: Rav Nachman permits, Rav Sheshet does not, and we hold that the halakha follows Rav Nachman."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "the stage at which they can become pure",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "כל הכלים יורדים לידי טומאתן במחשבה"
+   },
+   "problem": "The gloss reverses the term. The vessels come to the stage at which they can become impure (their tumah), not pure.",
+   "fix": "the stage at which they can become impure"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[8].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three are similar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "כי יותן דומיא דיתן מה יתן"
+   },
+   "problem": "Only two forms are compared, the written 'if he puts' and the read 'if it is put'. There is no third.",
+   "fix": "The two are similar"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "והילכתא כוותיה דר\"י"
+   },
+   "problem": "The Rambam is nowhere on this page. The only ruling on the amud is the Gemara's own, on line 32 in the next topic. 'This view' also has no clear referent here.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion: For Rav it is a doubt",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "לרב מספקא ליה אי תנאה הואי אי חזרה הואי לשמואל פשיטא ליה דתנאה הואי"
+   },
+   "problem": "The Gemara only explains the two sides and gives no ruling between Rav and Shmuel. The topic's own resolution says the dispute is not decided here, so a bottom line that says 'the halacha follows' is false to the page.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states Rav's reasoning: he is in doubt between a retraction and a condition.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     67
+    ],
+    "quote": "ולטעמיה דרב. דמספקא ליה בחזרה ותנאה"
+   },
+   "problem": "On these lines Abaye says only 'according to the reasoning of Rav'. The explanation that Rav is in doubt between a retraction and a condition is Rashi's comment here, as the topic's other fields say.",
+   "fix": "Rashi explains Rav's reasoning: he is in doubt between a retraction and a condition."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong speaker, same screen contradicts itself",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "דרב פפא רמי כתיב כי יתן וקרינן כי יותן"
+   },
+   "problem": "The one who raises the contradiction between the written and the read form is Rav Pappa. The step's own text says so, and the next step and the parallel step in topic 2 name him as speaker.",
+   "fix": "Rav Pappa"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en",
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not match its line (two lines exchanged)",
+   "quote": "And even after thirty [days] she stands in doubt about",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "יוצאין מידי מחשבתן הראשונה: דכי"
+   },
+   "problem": "The English of entries 5 and 29 is exchanged. Entry 5 is about vessels not leaving their first thought and opens the lemma 'because it is like'; entry 29 (ואפילו לאחר שלשים עומדת בספק) is about the woman remaining in doubt.",
+   "fix": "Entry 5: leave their first thought: \"Because it is like. Entry 29: And even after thirty [days] she stands in doubt about"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en",
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not match its line (two lines exchanged)",
+   "quote": "day; or it is a retraction, and he went back on \"from today\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "ראשון חיילי קידושי שני לא חיילי"
+   },
+   "problem": "The English of entries 42 and 51 is exchanged. Entry 42 says the first's betrothal takes effect and the second's does not; entry 51 (יום אי חזרה הוי וחזר בו ממהיום) is about the husband retracting 'from today' in the bill of divorce.",
+   "fix": "Entry 42: the first takes effect [and] the betrothal of the second does not take effect,. Entry 51: day; or it is a retraction, and he went back on \"from today\""
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term in Rashi English",
+   "quote": "it makes [the produce] fit to become pure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "ממילא וניחא ליה הוי הכשר ומיקרי"
+   },
+   "problem": "The hechsher of Leviticus 11:38 makes produce fit to become impure, not pure. Topic 1, step 5 reports this same Rashi correctly as 'fit to become impure'.",
+   "fix": "it makes [the produce] fit to become impure"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[0].display.whats",
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S3",
+   "rule": "P15/P16 continued speaker without the mark",
+   "quote": "The amud opens with Reish Lakish's difficulty about vessels",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "מחשבה אין מוציאה לא מיד מעשה"
+   },
+   "problem": "On lines 1 to 5 the speaker is not named; he is named on 59a. These fields name him without 'continued from 59a', unlike the step speakers. The same objection is given in Reish Lakish's name on line 21 of this amud, so a learner is not misled.",
+   "fix": "Mark it once, for example: 'The amud opens in the middle of an objection by Reish Lakish (continued from 59a)'.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 858,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 21
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "Whether the Mishnah that Rashi places in the last chapter reads as quoted (outside the packet)"
+ ]
+}

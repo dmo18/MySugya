@@ -1,0 +1,244 @@
+{
+ "reviewId": "mc1-22b-c1",
+ "daf": "22b",
+ "pageReading": "Lines 1-3: the baraita opened at the foot of 22a: had the verse said 'his ear in the door' I would say the door is pierced opposite the ear, not the ear; the Gemara objects from 'his master shall pierce his ear'. 3-7: restated: I would say the ear is pierced away from the door, then placed on it and the door pierced; 'in his ear and in the door' teaches that he pierces on until he reaches the door. 7-9: 'doorpost' teaches that the door is upright, not detached. 9-14: Rabban Yochanan ben Zakkai on why the ear. 14-19: Rabbi Shimon bar Rabbi on why the door and doorpost. 19-22 Mishnah: a Canaanite slave is acquired by money, document, chazaka; Rabbi Meir: acquires himself by money through others and document through himself; Sages: money through himself and document through others, the money being others'. 22-26: source is the comparison to an ancestral field; Jubilee return excluded by 'forever'. 26-27: a tanna adds exchange; our tanna lists only what does not work for movables. 27-29: Shmuel: pulling, by force yes, by calling no. 29-32: why the outside tanna omits pulling: it does not work for land. 32-36: challenge from a baraita on animals where calling is pulling; Rabbi Asi or Rabbi Acha requires its full height. 37-38: an animal goes by its owner's will, a slave by his own; Rav Ashi: a minor slave is like an animal. 38-41: baraita on chazaka, acts of service and lifting; Rabbi Shimon on lifting; what does he mean. 41-43: Rav Ashi: slave lifts master, acquired; master lifts slave, not acquired; Rabbi Shimon disagrees. 43-45: then a maidservant by relations? There one benefits and one suffers, here both benefit. 45-47: atypical manner; Rav Achai bar Adda: who says both do not benefit, and the verse compares them. 47-49: Rabbi Yehuda Hindua'ah, convert without heirs, Mar Zutra tells his slave to remove his shoes; some say the slave was an adult. 50: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "אזן ששמעה קולי על"
+   },
+   "problem": "Nothing in either exposition, in the Gemara or in Rashi, speaks of doubts or of treating them stringently.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "The Gemara accepts it from a verse",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "והכתיב ורצע אדוניו את אזנו במרצע אלא"
+   },
+   "problem": "The Gemara uses the verse to reject the suggestion that the ear is not pierced, and restates it with 'rather'.",
+   "fix": "The Gemara rejects it from a verse"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the Mishnah records three opinions, Rabbi Meir and the Sages",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "וחכמים אומרים בכסף ע\"י עצמו"
+   },
+   "problem": "The Mishnah has two opinions on how the slave acquires himself, Rabbi Meir and the Sages, not three.",
+   "fix": "the Mishnah records two opinions, Rabbi Meir and the Sages"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].argumentFlow[5].text",
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "אמר שמואל עבד"
+   },
+   "problem": "The statement that a slave is acquired by pulling, by force but not by calling, is Shmuel's. Rashi also calls the question from the baraita a difficulty for Shmuel.",
+   "fix": "Shmuel in each of these places"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[10].speaker",
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "אמר רב אשי עבד קטן כבהמה דמי"
+   },
+   "problem": "The statement that a minor slave is like an animal is Rav Ashi's, not Shmuel's.",
+   "fix": "Rav Ashi in each of these places"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Achai bar Adda of Acha",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38
+    ],
+    "quote": "תנו רבנן כיצד בחזקה"
+   },
+   "problem": "The list of acts of chazaka is a baraita, opened by 'the Sages taught'. Rav Achai bar Adda speaks only on lines 45 to 47.",
+   "fix": "Baraita"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[8].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong source layer",
+   "quote": "the Mishnah compared the typical manner with the atypical manner",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "הקישה הכתוב כדרכה לשלא כדרכה"
+   },
+   "problem": "The Hebrew says that the verse made the comparison. No Mishnah is involved.",
+   "fix": "the verse compared the typical manner with the atypical manner"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "אמר ליה לעבדיה שלוף לי מסנאי"
+   },
+   "problem": "The topic is a narrative and no line states a halachic ruling. The field presents Rashi's explanation of the story as the halacha.",
+   "fix": "Leave the field empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en",
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "from them, even on condition that his master has no rights",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "הייתי אומר ידקור כנגד אזנו בדלת"
+   },
+   "problem": "The English of lines 1 and 14 is exchanged. Line 1 explains the wording 'his ear in the door'; line 14 says the slave may not receive the money from others even if his master has no rights in it.",
+   "fix": "Exchange the English of rashi 1 and rashi 14."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en",
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "is a difficulty for Shmuel: if it is so that he is acquired",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "כלומר רחוק מן הדלת"
+   },
+   "problem": "The English of lines 2 and 40 is exchanged. Line 2 explains piercing the ear far from the door; line 40 is the difficulty for Shmuel about pulling.",
+   "fix": "Exchange the English of rashi 2 and rashi 40."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en",
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "also to other movable goods, since movable goods",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "משנמכר לעבד אלא שכל עבדים"
+   },
+   "problem": "The English of lines 26 and 31 is exchanged. Line 26 is about one who has been sold as a slave; line 31 is about exchange applying to other movable goods.",
+   "fix": "Exchange the English of rashi 26 and rashi 31."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 726,
+  "rashiLinesChecked": 67,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "The Hebrew text itself against other editions, and the printed line breaks against a scan of the page.",
+  "Content of 23a beyond the context lines, and of the related topics on other pages."
+ ]
+}

@@ -1,0 +1,273 @@
+{
+ "reviewId": "mc1-64a-d1",
+ "daf": "64a",
+ "pageReading": "L1-2: end of the baraita from 63b: he is believed for vows, charamim, consecrations and valuations, not for lashes and punishments. Rashi: not believed to have their hairs presumed a sign of maturity.\nL2-7 Mishnah: 'I betrothed my daughter' or 'I betrothed her and divorced her as a minor', and she is a minor now: believed; grown now: not believed; 'she was captive and I redeemed her': not believed at either age. Rashi: he accepted her get; believed to disqualify her from the priesthood.\nL7-23 Gemara: first clause in his power, last clause not. Objections: marry her to a chalal (answer: Rabbi Dostai ben Yehuda, daughters of Israel are a mikveh for chalalim); to a mamzer (answer: Rabbi Akiva, no betrothal with chayavei lavin); a widow to a High Priest, following Rabbi Simai's version of Rabbi Akiva (answer: Rabbi Yeshevav's version, every forbidden union yields a mamzer). This works if Rabbi Yeshevav speaks for himself; if he only excludes Rabbi Simai, the father can still marry her to chayavei aseh. Left open.\nL23-28 Rav Ashi: can he divorce her, and can he betroth her to an unwilling man? Rather the Torah believed him, like Rav Huna in the name of Rav, from 'I gave my daughter to this man'. Believed about marriage, not about a captive.\nL28-29 Mishnah: a dying man who says 'I have children' is believed, 'I have brothers' is not.\nL29-39 Gemara: so believed to permit, not to forbid; is this not like Rabbi Natan? Baraita (L30-33): Rabbi says believed to permit only; Rabbi Natan says even to forbid. Rava (L33-34): there he retracts at death, so he tells the truth. Abaye (L34-36): then all the more so in the Mishnah. Rather Abaye (L36-38): in the Mishnah nothing is established about brothers or children. 'The baraita...' is cut off; L39 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].display.hint",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "ולערכים אבל לא למכות ולעונשין"
+   },
+   "problem": "The baraita divides the matters into two groups: four matters for which he is believed, and two (lashes, punishments) for which he is not. The text says three lists, and the hint says three matters are not believed.",
+   "fix": "\"two lists\" throughout; hint: \"Which matters are on the believed list, and which two are not?\""
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: a single case turned into a general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "והרי היא גדולה אינו נאמן"
+   },
+   "problem": "Neither the Mishnah nor Rashi states such a rule or says this Mishnah is its source. In fact, when she is grown she is permitted to a priest.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that he said it only once she was grown, and that she is permitted to a priest.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "אינו נאמן ומותרת לכהן"
+   },
+   "problem": "This is Rashi's explanation of the Mishnah, not a statement of the Gemara.",
+   "fix": "\"Rashi explains that he said it only once she was grown, and that she is permitted to a priest.\""
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "those exempt for a positive commandment",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "להשיאה לחייבי עשה"
+   },
+   "problem": "חייבי עשה are those liable for a positive commandment, not exempt.",
+   "fix": "\"those liable for a positive commandment\""
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].display.whats",
+    "sugyot[5].learning.coreMove",
+    "sugyot[5].learning.resolution",
+    "sugyot[5].learning.ahaMoment",
+    "sugyot[5].learning.learningBlocker",
+    "sugyot[5].learning.memoryAnchor",
+    "sugyot[5].learning.takeaway.text",
+    "sugyot[5].argumentFlow[6].speaker",
+    "sugyot[5].argumentFlow[7].speaker",
+    "sugyot[5].argumentFlow[8].speaker",
+    "sugyot[5].argumentFlow[8].text",
+    "sugyot[5].misconceptions[0].misconception",
+    "sugyot[5].misconceptions[0].correction",
+    "sugyot[5].visualizableElements[1].item",
+    "sugyot[5].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     36
+    ],
+    "quote": "אמר ליה אביי"
+   },
+   "problem": "The one who objects to Rava and explains the Mishnah as a case where nothing is established is Abaye (lines 34 and 36), not Rabbi Yehuda. No Rabbi Yehuda speaks in this topic. It also contradicts the page summary.",
+   "fix": "\"Abaye\" in each place."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].display.whats",
+    "sugyot[5].argumentFlow[3].speaker",
+    "sugyot[5].visualizableElements[2].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Abaye HaNasi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "ואין נאמן לאסור דברי רבי"
+   },
+   "problem": "The first opinion in the baraita is that of Rabbi (Rabbi Yehuda HaNasi). \"Abaye HaNasi\" is not a person, and Abaye is the later amora.",
+   "fix": "\"Rabbi Yehuda HaNasi\""
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "ר' נתן אומר אף נאמן לאסור"
+   },
+   "problem": "The view that he is believed even to forbid is Rabbi Natan's, in the baraita. Rava speaks only afterwards.",
+   "fix": "\"Rabbi Natan, in the baraita\""
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: Rava explains how the baraita differs from the Mishnah, and Abaye objects.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "ברייתא דמוחזק"
+   },
+   "problem": "The page states no halachic decision here, and the discussion is cut off at the end of the amud (the topic's own resolution and open_question takeaway say so). The bottom line must be empty.",
+   "fix": "Empty string."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7: English belongs to another line",
+   "quote": "terumah. \"But it is in his power to marry her to a mamzer\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "זונה ובגמרא מפרש טעמא"
+   },
+   "problem": "The Hebrew says \"zonah, and in the Gemara it explains the reason\". The English is that of Rashi line 33, and with line 8 it makes Rashi say \"the doubt that she is a terumah\".",
+   "fix": "zonah [a woman who had certain forbidden relations], and in the Gemara it explains the reason."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7: English belongs to another line",
+   "quote": "zonah [a woman who had certain forbidden relations], and in the Gemara it explains the reason.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "והרי בידו להשיאה לממזר"
+   },
+   "problem": "The Hebrew says \"terumah. But it is in his power to marry her to a mamzer\". The English is that of Rashi line 9.",
+   "fix": "terumah. \"But it is in his power to marry her to a mamzer\" -"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en",
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 reversed term",
+   "quote": "those exempt for",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "מן הכל שהן חייבי לאוין"
+   },
+   "problem": "חייבי לאוין are those liable for a prohibition; the English says exempt, the opposite, on both lines.",
+   "fix": "\"those liable for\""
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "glossary[1].translit"
+   ],
+   "severity": "S3",
+   "rule": "P6 variant form",
+   "quote": "arachin",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "ולהקדשות ולערכים"
+   },
+   "problem": "The entry's Hebrew is עֲרָכִים (arachim) as on the page; the transliteration gives the variant form arachin. Same sense.",
+   "fix": "arachim",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 626,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page.",
+  "Rashi line 1, the words וקדשים וכן: the syntax is ambiguous (part of the charamim comment or a new item), so I did not judge the glossary's omission of it.",
+  "Rashi's cross references to other folios (68a, 74b, 77a) were checked only against the Hebrew reference, not the folios themselves."
+ ]
+}

@@ -1,0 +1,324 @@
+{
+ "reviewId": "mc1-25b-c2",
+ "daf": "25b",
+ "pageReading": "Lines 1-6: 'ke-tannaei' on castration; the words bruised, crushed, torn, cut: R. Yehuda all in the testicles, Gemara objects (not the gid?) and rewords to 'also in the testicles'; R. Eliezer b. Yaakov all in the gid; R. Yosei bruised and crushed also in testicles, torn and cut in gid only. Lines 6-8: Mishnah, large animal by mesirah, small by hagbahah (R. Meir, R. Eliezer); Sages: small by meshikhah. Lines 9-15: Rav taught in Kimchonya large by meshikhah; Shmuel found Rav's students and asked (Mishnah and Rav say mesirah; did he retract?); answer: he follows the tanna of the baraita: Sages both by meshikhah, R. Shimon both by hagbahah. Lines 15-20: R. Yosef: elephant? Abaye: chalifin or renting its place; R. Zeira: four vessels under its feet; inference about buyer's vessels in seller's domain rejected: the case is a simta. Line 21: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].visualizableElements[2].item",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Shimon found Rav's students",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "אשכחינהו שמואל לתלמידי דרב"
+   },
+   "problem": "The one who found Rav's students, questioned them and was surprised is Shmuel, not Rabbi Shimon. Rashi also says Shmuel is speaking up to this point.",
+   "fix": "Shmuel (in every listed place)."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].argumentFlow[7].speaker",
+    "sugyot[1].argumentFlow[7].label",
+    "sugyot[1].quizSeeds[1].question",
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Shmuel says that both are acquired by lifting",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "רבי שמעון אומר זו וזו בהגבהה"
+   },
+   "problem": "In the baraita it is Rabbi Shimon who says both are acquired by lifting, not Shmuel.",
+   "fix": "Rabbi Shimon (in every listed place)."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that Rav used to say this regularly, and that the question is said in surprise",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18,
+     20
+    ],
+    "quote": "היה רגיל לומר"
+   },
+   "problem": "Both statements (Rav used to say it; the question is in surprise) are Rashi's, not the Gemara's.",
+   "fix": "Rashi explains that Rav used to say this regularly, and that the question is said in surprise."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Zeira",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     20
+    ],
+    "quote": "הכא במאי עסקינן בסימטא"
+   },
+   "problem": "The answer 'here we are dealing with a simta' is the Gemara's anonymous answer to its own inference; the page does not put it in Rabbi Zeira's mouth.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "What three ways does Abaye give",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "אביי בחליפין אי נמי בשוכר את מקומו"
+   },
+   "problem": "Abaye gives two ways (exchange, renting its place); the third is Rabbi Zeira's. The answer itself lists two.",
+   "fix": "What two ways does Abaye give for acquiring an elephant according to Rabbi Shimon?"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "קנה לוקח הכא במאי עסקינן בסימטא"
+   },
+   "problem": "The page states no ruling; the field asserts a halachic decision the lines do not make.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "נתוק וכרות בגיד אין בביצים לא"
+   },
+   "problem": "Neither the page nor its Rashi says anything about the Rambam's ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     3
+    ],
+    "quote": "כולן אף בביצים דברי רבי יהודה"
+   },
+   "problem": "The page says nothing about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation / P7",
+   "quote": "to say so. \"Did he take that back\", etc. - in surprise. Up to",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "סירוס דביצים אי הוי מום גלוי"
+   },
+   "problem": "The English belongs to another line (entry 19); this line says 'Like tannaim - whether castration of the testicles is an exposed blemish. In the testicles and not in the penis - in surprise'.",
+   "fix": "\"Like tannaim\" - whether castration of the testicles is an exposed blemish. \"In the testicles and not in the penis\" - in surprise:"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation / P7",
+   "quote": "whether castration of the testicles is an exposed blemish",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19,
+     19
+    ],
+    "quote": "הדר ביה כו"
+   },
+   "problem": "The English belongs to entry 1; this line says 'to say. Did he take that back, etc. - in surprise. Up to'.",
+   "fix": "to say. \"Did he take that back\", etc. - in surprise. Up to"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation / P7",
+   "quote": "before him. \"By lifting\" - and not by pulling.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "גיד ודאי גלוי הוא"
+   },
+   "problem": "The English belongs to entry 16; this line says the penis is certainly exposed, and begins 'Also in the testicles'.",
+   "fix": "the penis is certainly exposed. \"Also in the testicles\" - and do not say that it is a hidden blemish, for certainly"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation / P7",
+   "quote": "the penis is certainly exposed.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16,
+     16
+    ],
+    "quote": "בהגבהה ולא במשיכה"
+   },
+   "problem": "The English belongs to entry 2; this line says 'before him. By lifting - and not by pulling'.",
+   "fix": "before him. \"By lifting\" - and not by pulling."
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (liable / exempt)",
+   "quote": "that he is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9,
+     9
+    ],
+    "quote": "נותק אחר כורת שחייב"
+   },
+   "problem": "שחייב means that he is liable, the opposite of 'exempt'.",
+   "fix": "that he is liable"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-025b-l02].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "“broken or cut” on the penis",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-025b-l02",
+    "quote": "״נָתוּק וְכָרוּת״"
+   },
+   "problem": "נתוק is 'torn', not 'broken'; the same screen's previous segment renders it 'torn'.",
+   "fix": "“torn or cut” on the penis"
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-025b-l09].en"
+   ],
+   "severity": "S3",
+   "rule": "added speaker",
+   "doubt": true,
+   "quote": "Rav’s students replied: In fact, Rav retracted",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-025b-l09",
+    "quote": "הוּא דְּאָמַר כִּי הַאי תַּנָּא"
+   },
+   "problem": "The Hebrew names no one giving this answer; the English puts it in the mouth of Rav's students (the write-up credits the Gemara).",
+   "fix": "The Gemara answers: ..."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 29,
+  "segmentsChecked": 7
+ },
+ "notChecked": [
+  "Rashi's citations of Menachot 56b, Kiddushin 22b and Bava Batra 85a were not checked against those pages.",
+  "The related sugya ids on 25a and 26a were checked only against the context lines in the packet.",
+  "The Vilna page layout against a print scan."
+ ]
+}

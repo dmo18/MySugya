@@ -1,0 +1,217 @@
+{
+ "reviewId": "mc1-3a-c2",
+ "daf": "3a",
+ "pageReading": "Lines 1-4: continuing 2b (why the latter clause of the etrog mishnah says 'way'): there it teaches that the etrog's way is like a vegetable's, growing by all water and tithed by time of picking. Lines 4-8: the koy mishnah says 'ways' (like wild animal, domestic, both, neither); let it say 'matters'. Lines 8-10: further, the mishnah 'this is one of the ways bills of divorce equal manumission'; let it say 'matters'. Lines 10-13: rather, where there is a dispute/distinction it says 'ways', where none 'matters'; precise too from the latter clause, R. Eliezer: etrog is like a tree for every matter; learn from this. Lines 13-15: what do the numbers of the first and latter clauses exclude? Lines 15-17: first excludes chuppah; for Rav Huna (chuppah acquires by kal vachomer) it excludes exchange. Lines 17-19: one might have thought, from kicha-kicha from Ephron's field, that a woman is acquired by exchange; it teaches otherwise. Lines 20-22: say it is so; exchange works with less than a perutah and a woman with less than a perutah (cut off; line 22 catchword).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Gemara then brings three more mishnahs that say",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "ותו הא דתנן זו אחת"
+   },
+   "problem": "Only two further mishnahs are brought (the koy and bills of divorce), and the sentence itself names only those two.",
+   "fix": "The Gemara then brings two more mishnahs that say \"ways\""
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited to the Gemara)",
+   "quote": "The Gemara states that \"all kinds of water\" means that people water it with drawn water.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "שמשקין אותו במים שאובין"
+   },
+   "problem": "The Gemara says only 'all water'; the explanation about drawn water is Rashi's.",
+   "fix": "Rashi explains that \"all kinds of water\" means that people water it with drawn water."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "because of the doubt we are lenient with it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "ניזיל ביה לחומרא"
+   },
+   "problem": "Rashi says the doubt leads us to be stringent with the koy, not lenient.",
+   "fix": "because of the doubt we are stringent with it"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later ruling added)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "אתרוג שוה לאילן לכל דבר"
+   },
+   "problem": "Nothing on the page or in its Rashi says anything about the Rambam's ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "כל היכא דאיכא פלוגתא"
+   },
+   "problem": "The topic is an analysis of the mishnah's wording; the lines state no halachic ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "חליפין איתנהו בפחות משוה פרוטה"
+   },
+   "problem": "Nothing on these lines states or derives any rule about doubts.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[1].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "from the Mishnah Rashi brings",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "דכתיב רות ד וישלוף"
+   },
+   "problem": "Rashi brings a verse (Ruth 4) about the shoe, not a Mishnah.",
+   "fix": "A shoe drawn off to acquire a field by exchange, from the verse in Ruth that Rashi brings"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en",
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "chuppah, which does not acquire. And that of the zav",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11,
+     11
+    ],
+    "quote": "מתעשרין לשעבר ואע\"ג דמעשר"
+   },
+   "problem": "The English of Rashi lines 11 and 28 is exchanged; neither translates its own line.",
+   "fix": "rashi[11]: 'are tithed according to the past [year]. And even though the tithe'; rashi[28]: 'chuppah, which does not acquire. And that of the zav ...'"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en",
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "for a person when he is not present. \"The wording is also precise\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14,
+     14
+    ],
+    "quote": "מתעשר לשנה הבאה"
+   },
+   "problem": "The English of Rashi lines 14 and 32 is exchanged; neither translates its own line.",
+   "fix": "rashi[14]: 'they are tithed according to the coming year. \"Koy\" - it is a doubt'; rashi[32]: 'for a person when he is not present. \"The wording is also precise\" - that where it has no distinction'"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "its fat is permitted",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18,
+     18
+    ],
+    "quote": "חלבו אסור"
+   },
+   "problem": "Rashi says the koy's fat is forbidden.",
+   "fix": "its fat is forbidden"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 258,
+  "rashiLinesChecked": 40,
+  "segmentsChecked": 8
+ },
+ "notChecked": [
+  "Outside citations (Rosh Hashanah, Bava Metzia, Gittin, Bikkurim references) were not looked up beyond what the packet shows."
+ ]
+}

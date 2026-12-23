@@ -1,0 +1,440 @@
+{
+ "reviewId": "mc1-9a-d2",
+ "daf": "9a",
+ "pageReading": "L1-4 (story begun on 8b): woman asks a bead seller for a string; he asks if she will be betrothed; 'Give, give'; Rav Chama: nothing. L5-9: wine in a shop; 'Give me to drink' doubled; Rav Chama: nothing. L9-14: dates; she asks two; 'Throw, throw'; Rav Zevid: nothing. L14-17: single word: Ravina betrothed, Rav Sama bar Rakta not; halakha not. L17-19: silk needs no appraisal; halakha as R. Elazar and as Rava in Rav Nachman's name. L19-22: baraita on betrothal by document. L22-24: R. Zeira bar Memel: husband writes, unlike sale. L25-26: Rava: each from its verse. L27-28: challenge from Jeremiah and rereading. L29-30: Rava: halakhot supported by verses; or 'I took the deed'. L30-35: Rava in Rav Nachman's name: father's consent if not of age, hers if of age. L35-37: Reish Lakish asks about a document not written for her sake; cut off (L37 catchword).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].authored.argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Throw me three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "שדי לי תרתי"
+   },
+   "problem": "The woman asks for two (תרתי), not three; the step's own source note says \"Throw me two\".",
+   "fix": "\"Throw me two.\""
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].authored.display.whats",
+    "sugyot[0].authored.visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three dates",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "שדי לי תרתי"
+   },
+   "problem": "The request is for two dates.",
+   "fix": "two dates"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].authored.display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rav Chama says of the first three answers",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "כל אשקויי אשקיין לאו כלום"
+   },
+   "problem": "Rav Chama rules on the first two answers only (beads and wine); the third is ruled on by Rav Zevid.",
+   "fix": "Rav Chama says of the first two answers, and Rav Zevid of the third"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].authored.quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the other three doubled answers",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "אמר רב זביד כל שדי מישדא"
+   },
+   "problem": "Besides \"Throw, throw\" there are only two doubled answers.",
+   "fix": "Rav Chama says it about the other two doubled answers."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].authored.display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "A Mishnah explains betrothal with a document",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "ת\"ר בשטר כיצד"
+   },
+   "problem": "The source is a baraita (ת\"ר), not a Mishnah.",
+   "fix": "A baraita explains betrothal with a document"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].authored.learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "הלכתא נינהו ואסמכינהו רבנן"
+   },
+   "problem": "Nothing on the page speaks of practice in later generations.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].authored.argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "אלא אמר רבא הלכתא"
+   },
+   "problem": "The statement that these are halakhot is Rava's.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].authored.argumentFlow[0].speaker",
+    "sugyot[2].authored.argumentFlow[1].speaker",
+    "sugyot[2].authored.argumentFlow[2].speaker",
+    "sugyot[2].authored.argumentFlow[3].speaker",
+    "sugyot[2].authored.argumentFlow[4].speaker",
+    "sugyot[2].authored.argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (attribution chain reversed)",
+   "quote": "Rav Nachman, in the name of Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "ואמר רבא אמר רב נחמן"
+   },
+   "problem": "The chain is reversed: Rava reports Rav Nachman.",
+   "fix": "Rava, in the name of Rav Nachman"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].authored.display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Nachman reports a ruling of Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "ואמר רבא אמר רב נחמן"
+   },
+   "problem": "Rava reports Rav Nachman's ruling, not the other way round.",
+   "fix": "Rava reports a ruling of Rav Nachman"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].authored.finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava's ruling, reported by Rav Nachman",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "ואמר רבא אמר רב נחמן"
+   },
+   "problem": "The attribution is reversed.",
+   "fix": "Rav Nachman's ruling, reported by Rava"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].authored.learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava rules that a betrothal document",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "ואמר רבא אמר רב נחמן"
+   },
+   "problem": "The ruling is Rav Nachman's, which Rava reports.",
+   "fix": "Rav Nachman rules (as Rava reports) that a betrothal document"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].authored.learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "מקודשת מדעתו והוא"
+   },
+   "problem": "The lines discuss consent and age; there is no doubt and no rule about treating doubts stringently.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].authored.finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line filled on an open question",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "בעי ר' שמעון בן לקיש"
+   },
+   "problem": "The amud only raises a question and is cut off; there is no ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate this printed line",
+   "quote": "that her receiving it is with the father's consent",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "חד שוכא. מלא חוט"
+   },
+   "problem": "This is the English of another line (Rashi 27).",
+   "fix": "our Rabbis, ushtanit. \"One string\" - a full thread of the necklace. \"You will be betrothed to me\" -"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate this printed line",
+   "quote": "our Rabbis, ushtanit.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "שקבלתה היא מדעתו"
+   },
+   "problem": "This is the English of Rashi 4.",
+   "fix": "that her receiving it is with the father's consent. \"With her consent\" -"
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate this printed line",
+   "quote": "\"Like Rava in the name of Rav Nachman\" - who said above",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "בלשון שאילה: הב אשקי"
+   },
+   "problem": "This is the English of Rashi 10.",
+   "fix": "in the form of a question. \"Give\", \"give to drink\" and \"throw\" - that she did not"
+  },
+  {
+   "id": "F17",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate this printed line",
+   "quote": "in the form of a question.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "כרבא אמר רב נחמן"
+   },
+   "problem": "This is the English of Rashi 5.",
+   "fix": "\"Like Rava in the name of Rav Nachman\" - who said above"
+  },
+  {
+   "id": "F18",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate this printed line",
+   "quote": "a [valid] document? \"What is the reason you read it as yaknu?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "מנה אין כאן משכון"
+   },
+   "problem": "This is the English of Rashi 15.",
+   "fix": "(there): There is no maneh here, there is no pledge here."
+  },
+  {
+   "id": "F19",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate this printed line",
+   "quote": "(there): There is no maneh here, there is no pledge here.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "מאי טעמא קרית"
+   },
+   "problem": "This is the English of Rashi 11.",
+   "fix": "a [valid] document? \"What is the reason you read it as yaknu?"
+  },
+  {
+   "id": "F20",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-009a-l27].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 misleading translation",
+   "quote": "read into</b> the verse: When he is given",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-009a-l27",
+    "quote": "קְרִי בֵּיהּ ״כִּי יַקַּח״"
+   },
+   "problem": "The reread verb is causative (he gives her over, as Rashi says of the father: מקיחה לבעל), not \"he is given\".",
+   "fix": "read into the verse: When he gives her over",
+   "doubt": true
+  },
+  {
+   "id": "F21",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-009a-l27].en"
+   ],
+   "severity": "S3",
+   "rule": "P6 transliteration",
+   "quote": "Shall sell <b>[<i>yikkanu</i>]",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-009a-l27",
+    "quote": "קְרִי בֵּיהּ ״יַקְנוּ״"
+   },
+   "problem": "The pointed word is yaknu (they shall give possession); \"yikkanu\" is a different grammatical form.",
+   "fix": "[yaknu]",
+   "doubt": true
+  },
+  {
+   "id": "F22",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-009a-l09].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "a certain man who was picking dates from a date tree",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-009a-l09",
+    "quote": "קָא שָׁדֵי תַּמְרֵי מִדִּקְלָא"
+   },
+   "problem": "He was throwing dates down from the palm, which is what the woman's request answers.",
+   "fix": "who was throwing down dates from a palm",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 200,
+  "rashiLinesChecked": 31,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Verse references were checked from memory only; no external text opened.",
+  "Vilna page layout and line breaks against a scan."
+ ]
+}

@@ -1,0 +1,229 @@
+{
+ "reviewId": "mc1-60a-c2",
+ "daf": "60a",
+ "pageReading": "Lines 1-8: end of Abaye's case (begun 59b, per Rav): the last man says from now and after ten days; get needed from first and last, not middle; either condition (first) or retraction (last); Gemara: obvious; answer: you might think it means both and need a get from all. Lines 8-14: Ulla and Rabbi Asi report Rabbi Yochanan that even a hundred take hold; Rav Mesharshiya to Rabbi Asi: row of bricks. Lines 14-27: Rav Chanina objects from a get from today and after death (get and not get; chalitza not yibum); fine for Rav and Shmuel, not Rabbi Yochanan; Rava: death completes; Abaye: not comparable; decree because of from today if I die; Gemara: decree the reverse; answers about leading to yibum; rabbinic concern. Lines 28-32: Mishnah, conditions with two hundred zuz (give, within thirty days, have, show; money on table). Lines 32-40: Rav Huna (and he shall give, condition) vs Rav Yehuda (when he gives); difference: another man's betrothal; same dispute for a get. Line 41 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     20
+    ],
+    "quote": "מתיב רב חנינא מהיום"
+   },
+   "problem": "Rava and Rav Chanina are exchanged through the topic: Rav Chanina raises the objection (מתיב רב חנינא), and Rava gives the answer that death completes what the get left over (אמר רבא, line 20).",
+   "fix": "Rav Chanina objects (steps 1-4); Rava answers that death completes the get (step 5); Abaye rejects Rava's answer."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "Abaye accepts the comparison",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "אמר ליה אביי מי דמי"
+   },
+   "problem": "Abaye rejects the comparison (מי דמי), he does not accept it.",
+   "fix": "Abaye rejects the comparison: a get takes her out of the brother's domain, while death brings her into it."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Ulla, in the name of Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "אמר ליה רב משרשיא בריה דרב אמי"
+   },
+   "problem": "The row-of-bricks explanation is said by Rav Mesharshiya son of Rav Ami to Rabbi Asi, not by Ulla.",
+   "fix": "Rav Mesharshiya son of Rav Ami"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.title",
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.learnerQuestion",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].argumentFlow[0].text",
+    "sugyot[3].argumentFlow[2].text",
+    "sugyot[3].argumentFlow[3].text",
+    "sugyot[3].misconceptions[0].misconception",
+    "sugyot[3].quizSeeds[1].question",
+    "sugyot[3].finalRuling",
+    "sugyot[3].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three hundred",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "שאתן לך מאתים זוז"
+   },
+   "problem": "The Mishnah speaks of two hundred zuz (מאתים זוז) in every case, not three hundred.",
+   "fix": "two hundred zuz"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that no one came after the last man, and his betrothal was completed after ten days.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "שלא בא אחר אחריו"
+   },
+   "problem": "This explanation is Rashi's; the Gemara on these lines does not say it.",
+   "fix": "Rashi explains that no one came after the last man, so his betrothal was completed after ten days."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line filled in",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "אי תנאה הואי דקמא קידושי"
+   },
+   "problem": "The lines only analyse the case (following Rav's view, per the previous amud); they state no halachic ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "לכי יהיב הוו קידושי השתא מיהא לא"
+   },
+   "problem": "Nothing on these lines discusses doubt or a rule of stringency; the sentence is added.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed meaning",
+   "quote": "she is permitted to him with karet",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43
+    ],
+    "quote": "לה גרושת אחיו והרי היא לו בכרת"
+   },
+   "problem": "Rashi says she is to him a forbidden relation punishable by karet, not permitted.",
+   "fix": "to him his brother's divorced wife, and she is [forbidden] to him on pain of karet,"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en",
+    "rashi[59].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "from his own. Gemara. \"Rav Huna said: And he shall give\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "דלאו תרוייהו משתמעי מינה אלא"
+   },
+   "problem": "The English of entries 15 and 59 is exchanged: entry 15 carries the Gemara comment about Rav Huna, and entry 59 carries 'that the two are not both meant by it. Rather,'.",
+   "fix": "Swap the two English lines back."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en",
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "need for a presumption, for she is certainly a yevamah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "צד קידושין לכולהו"
+   },
+   "problem": "The English of entries 28 and 57 is exchanged: entry 28 reads 'a side of betrothal for all of them', entry 57 'need for a presumption...'.",
+   "fix": "Swap the two English lines back."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 190,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Whether the teaching at line 14 is a baraita or a Mishnah (shown English says baraita) and the Gittin 74a reference in the English cannot be verified from the packet."
+ ]
+}

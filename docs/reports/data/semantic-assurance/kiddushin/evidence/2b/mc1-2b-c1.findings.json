@@ -1,0 +1,285 @@
+{
+ "reviewId": "mc1-2b-c1",
+ "daf": "2b",
+ "pageReading": "Lines 1: end of the answer from 2a: or, 'fields they shall acquire with money', so it taught 'the woman is acquired'. 2-4: let it teach 'the man acquires' there; first the Torah's language, then the Sages', which forbids her to all like hekdesh. 4-7: let it teach 'the man acquires' here; because the end is worded about her, so is the beginning. 7-9: let it teach 'acquires and gives over'; the husband's death is from Heaven. 9-11: second explanation: 'acquires' would have implied even against her will. 11-14: why feminine 'three'? derekh is feminine (Exodus 18:20). 14-20: but the zav has masculine 'seven'; derekh is also masculine (Deuteronomy 28:7); so verses and teachings conflict. 20-25: Torah is feminine, war is a man's way. 25-28: here a woman, there a man, whose way it is to be examined, since a woman is impure even through what is beyond her control. 28-32: why 'ways' and not 'things'? intercourse is called a way; money and document are because of intercourse; two because of one? they too are for its sake. 32-36: or it is Rabbi Shimon, in a baraita: a man's way is to pursue a woman, with his parable of the lost item. 36-38: seven ways of the zav: the way of excess food and drink to bring on ziva. 38-39: etrog like a tree in three ways: because of the end, 'like a vegetable in one way'; let the end say 'thing' too. 40: catchword 'there'; the reply is not on this amud.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (added later practice)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "תנא האשה נקנית דמדעתה אין שלא מדעתה לא"
+   },
+   "problem": "Nothing on the page speaks of later generations or of accepted practice; the Gemara only explains the Mishnah's wording.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Gemara gives three explanations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "ואב\"א אי תנא קונה"
+   },
+   "problem": "The Gemara gives two explanations: the beginning matches the end (lines 5-9), and 'if you wish, say' consent (lines 9-11). The field itself goes on to list only two.",
+   "fix": "The Gemara gives two explanations."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three questions get different answers.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     5
+    ],
+    "quote": "האיש קונה"
+   },
+   "problem": "The question about 'the man acquires' is asked twice, once about 'there' (line 2) and once about 'here' (lines 4-5), as the previous sentence of the field says.",
+   "fix": "The two questions get different answers."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number, Rashi misreported",
+   "quote": "gives her over to herself in three ways",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "ומקנה אותה לעצמה בשתי"
+   },
+   "problem": "Rashi says he gives her over to herself in two ways, not three.",
+   "fix": "gives her over to herself in two ways"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "a woman becomes pure even through something beyond her control",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "דהא אשה נמי באונס מיטמאה"
+   },
+   "problem": "The Gemara says she becomes impure even through something beyond her control. 'Pure' reverses the reason.",
+   "fix": "a woman becomes impure even through something beyond her control"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The baraita's word \"ways\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "תני שלש משום דרכים ניתני דברים"
+   },
+   "problem": "The word 'ways' being explained is the Mishnah's ('the woman is acquired in three ways'). The baraita is only the source of Rabbi Shimon's words.",
+   "fix": "The Mishnah's word \"ways\""
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[9].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "משל לאדם שאבדה לו אבידה"
+   },
+   "problem": "The parable of the lost item is the continuation of Rabbi Shimon's statement in the baraita; no new speaker comes in. The topic's own summary and ahaMoment also give it to Rabbi Shimon.",
+   "fix": "Rabbi Shimon, in a baraita"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: The Mishnah's word \"ways\" is explained either from the verse",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "ואב\"א הא מני ר\"ש היא"
+   },
+   "problem": "The topic only analyses the Mishnah's wording and gives two alternative explanations. No ruling is stated, so the field must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "סיפא נמי ניתני דבר"
+   },
+   "problem": "The lines only ask why the end of the teaching does not say 'thing'. Nothing on the page is about doubts or stringency.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "And a woman becomes pure even through something beyond her control",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "והאשה באונס נמי מטמאה"
+   },
+   "problem": "Rashi says that a woman becomes impure even through something beyond her control.",
+   "fix": "And a woman becomes impure even through something beyond her control, as it says"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "the Sabbatical year, with its fruit one goes by the forming of the fruit,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "אמור ופרכינן מ\"ט תני שלש"
+   },
+   "problem": "The English belongs to Rashi line 21. This line ends the comment on a woman's impurity and opens the one on 'what is the reason it teaches three'.",
+   "fix": "stated. And we object: \"What is the reason it teaches 'three'?\" -"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "stated. And we object: \"What is the reason it teaches 'three'?\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "שביעית הולכין בפירותיו אחר החנטה"
+   },
+   "problem": "The English belongs to Rashi line 11. This line says that for the Sabbatical year one goes by the forming of the fruit.",
+   "fix": "the Sabbatical year, with its fruit one goes by the forming of the fruit,"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "the poor. And if the fruit formed in the second and was picked",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "לקמן המעשרות משתנות כסדר"
+   },
+   "problem": "The English belongs to Rashi line 31. This line says 'below. The tithes change according to the order of'.",
+   "fix": "below. The tithes change according to the order of"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "below. The tithes change according to the order of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "עני ואם חנט בשניה ונלקט"
+   },
+   "problem": "The English belongs to Rashi line 27. This line says 'the poor. And if the fruit formed in the second and was picked'.",
+   "fix": "the poor. And if the fruit formed in the second and was picked"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 576,
+  "rashiLinesChecked": 34,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Verse, Mishnah and Talmud references were checked from memory only, since no outside text was allowed.",
+  "Printed line breaks and letters could not be compared with a scan of the page."
+ ]
+}

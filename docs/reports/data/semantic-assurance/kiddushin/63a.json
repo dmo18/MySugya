@@ -1,0 +1,105 @@
+{
+ "schemaVersion": "1.1",
+ "standardVersion": "1.2",
+ "module": "kiddushin",
+ "daf": "63a",
+ "candidateFingerprint": "d7b049110d20640dff012952004ceaa55b3b1942b79bccafb296a23e469ffa56",
+ "layerFingerprints": {
+  "writeup": "c7da146bee7d4e97ce27050d29a7a63ebd5550c8142c01fda8cf0c4363277d89",
+  "rashiEn": "4885aeeb9d7e37be42fb6507429fe81aaa2a39563c6f848f0731ebdf66775baf",
+  "rashiLink": "b353e6c8ef2d8d735a1ab5b774ffed122f2312fbc42e12b160370a49543fd0a7",
+  "segmentEn": "c49636e2d7da9906ce28938976459f62421d80b7a70170bf075735da655bb1ff",
+  "layout": "30660d7732e815f86d592e84bb4f84cdd018f178a6daa2effbdc0640302329d8",
+  "rashiHe": "ff8b9bbd6ca9e09cc1eaf76951a20a2be4ef5c83131680ad0076a52616a6b4f6"
+ },
+ "reviews": [
+  {
+   "reviewId": "mc1-63a-d1",
+   "contextId": "aba65d127edb6aa35",
+   "role": "confirmation",
+   "candidateFingerprint": "d7b049110d20640dff012952004ceaa55b3b1942b79bccafb296a23e469ffa56",
+   "reviewerModel": "opus",
+   "agentId": "aba65d127edb6aa35",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "4954dddad05a4eda1e19ac2fe5d35c68efc5cb57d3b0823c6b8ce7c9b7e9d247",
+    "handback": "a9b8398ad402596bce66f15dafec8f158d506f922997c2199168a4a498471c09",
+    "key": "e5528213ecffb3e046fb888eb4e85f1158ff98cefdae4c4dd33b92b2f9b3e7a1"
+   }
+  },
+  {
+   "reviewId": "mc1-63a-d2",
+   "contextId": "a80b07b1d32f3ff4a",
+   "role": "confirmation",
+   "candidateFingerprint": "d7b049110d20640dff012952004ceaa55b3b1942b79bccafb296a23e469ffa56",
+   "reviewerModel": "sonnet",
+   "agentId": "a80b07b1d32f3ff4a",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "85c3deccbf131f68b4c7d59fca87eff053aa50a9199c17cc44618f9f8374fb8e",
+    "handback": "47ee197daa1fb8850065927dfcda3db2179a8523495cee5f377c192ce9189e03",
+    "key": "df8fcf4d98a68b7e4984fd358f6abbc9ec9c834d4ea9393944b1c39d22d0e127"
+   }
+  },
+  {
+   "reviewId": "mc1-63a-l1",
+   "contextId": "a23027ae8fcb94fd5",
+   "role": "ledger",
+   "candidateFingerprint": "d7b049110d20640dff012952004ceaa55b3b1942b79bccafb296a23e469ffa56",
+   "reviewerModel": "opus",
+   "agentId": "a23027ae8fcb94fd5",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "fc4363a3b3bb44149c748d1152ab5d7bd47697480635977bde47be48dafdecc2",
+    "handback": "1088ff6bafdaafd9f266d46c0c85ea568443965d5997e8855bb46647bdea9c28"
+   },
+   "ledgerEntries": 332,
+   "ledgerClaims": 485,
+   "ledgerCheck": "PASS"
+  }
+ ],
+ "adjudicationSha256": "4aafb55cf7082317ce67af5cf0ce6c007f4213f7b2dd992f76394c208bc8a148",
+ "independentRulingsSha256": "94aae588c5c4eb88b1e9fefd5b0b9c2c75589116272c967c0c145f3089791c8e",
+ "openFindings": {
+  "S1": 0,
+  "S2": 0,
+  "S3": 1
+ },
+ "ownerLayerFlags": [
+  "mc1-63a-d1 F11: segments[kiddushin-063a-l20].en: The Hebrew has \"and acted\" (ועשה). The shown English has \"or acted\" in bold, while the write-up has \"and worked\". The English may be reading two separate conditions, which is a possible sense, so this is minor."
+ ],
+ "limitations": [
+  "New page: written from the Hebrew, then read in full a second time by another reader before the first measured version.",
+  "The Hebrew letters were compared with one scan of the Vilna page by program and by eye at the flagged spots, not letter by letter by a person.",
+  "Planted errors are mechanical, so recall on real errors is lower than recall on planted ones.",
+  "S3 (minor) findings left on the page are logged; they do not fail a page under the standard."
+ ],
+ "notes": [
+  "Sefaria English at Kiddushin 63a:3: a correction was proposed and not made, because the blind outside checkers did not both accept it.",
+  "Sefaria English at Kiddushin 63a:5: a correction was proposed and not made, because the blind outside checkers did not both accept it."
+ ]
+}

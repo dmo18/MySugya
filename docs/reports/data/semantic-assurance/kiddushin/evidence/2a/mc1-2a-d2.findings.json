@@ -1,0 +1,296 @@
+{
+ "reviewId": "mc1-2a-d2",
+ "daf": "2a",
+ "pageReading": "Lines 1-9a: anonymous Mishnah. A woman is acquired in three ways (money, document, intercourse) and acquires herself in two (get, husband's death) (2-3, 7). Beit Shammai: money is a dinar or its worth; Beit Hillel: a perutah or its worth; a perutah is one eighth of an Italian issar (4-6). A yevamah is acquired by intercourse and acquires herself by chalitzah or the yavam's death (7-9). Lines 9-15: Gemara asks why here 'is acquired' and there 'the man betroths'; because it wanted to teach money (9-12); money is learned from 'taking'-'taking' with Ephron's field (12-14), and that taking is called acquisition, as 'the field Abraham acquired' (14-15). Line 16: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].argumentFlow[0].label",
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "acquires herself in three ways",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "וקונה את עצמה בשתי דרכים"
+   },
+   "problem": "The Mishnah says she acquires herself in two ways, not three (also 'Three ways and three ways' and 'three ways and three ways').",
+   "fix": "A woman is acquired in three ways and acquires herself in two ways."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Beit Shammai; Beit Hillel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "וקונה את עצמה בשתי דרכים"
+   },
+   "problem": "The opening clause is the anonymous Mishnah; Beit Shammai and Beit Hillel speak only about the amount of money.",
+   "fix": "Mishnah"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Beit Shammai; Beit Hillel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     7
+    ],
+    "quote": "וקונה את עצמה בגט ובמיתת הבעל"
+   },
+   "problem": "The get and death clause is the anonymous Mishnah, not Beit Shammai and Beit Hillel.",
+   "fix": "Mishnah"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "וקונה את עצמה בשתי דרכים"
+   },
+   "problem": "Nothing on the page says anything about doubts or stringency.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "though not to liable her from chalitzah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21,
+     21
+    ],
+    "quote": "ולא לפוטרה מן החליצה"
+   },
+   "problem": "Rashi says the rabbinic ma'amar does not exempt her from chalitzah; 'liable' reverses it and is ungrammatical.",
+   "fix": "though not to exempt her from chalitzah"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three amounts in the dispute of Beit Shammai and Beit Hillel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "בדינר ובשוה דינר"
+   },
+   "problem": "The dispute has two amounts, a dinar and a perutah.",
+   "fix": "the two amounts in the dispute of Beit Shammai and Beit Hillel"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "in the Mishnah about a woman and in the verse about the field of Ephron",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     13
+    ],
+    "quote": "כתיב הכא כי יקח"
+   },
+   "problem": "'Takes' stands in the verse 'when a man takes a woman' (Deuteronomy), not in the Mishnah, which says 'is acquired'.",
+   "fix": "in the verse about a man who takes a woman and in the verse about the field of Ephron"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "גמר קיחה קיחה משדה"
+   },
+   "problem": "This analytical derivation states no halachic ruling; the bottom line was added by the write-up.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "in the Gemara (below, 5b): he gives her money or something worth",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "האשה נקנית. לבעלה"
+   },
+   "problem": "The English is not this line's; it translates Rashi line 5 (the two are exchanged).",
+   "fix": "\"The woman is acquired\" - to her husband. \"In three ways\" - as it goes on to explain. And this"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "\"The woman is acquired\" - to her husband.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "נותן לה כסף"
+   },
+   "problem": "The English is not this line's; it translates Rashi line 1 (the two are exchanged).",
+   "fix": "in the Gemara (below, 5b): he gives her money or something worth"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "\"the woman is betrothed\". \"Because it wanted",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6,
+     6
+    ],
+    "quote": "כסף ואומר לה"
+   },
+   "problem": "The English is not this line's; it translates Rashi line 25 (the two are exchanged).",
+   "fix": "money and says to her, \"You are betrothed to me\";"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "money and says to her, \"You are betrothed to me\";",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25,
+     25
+    ],
+    "quote": "האשה מתקדשת: משום דקבעי"
+   },
+   "problem": "The English is not this line's; it translates Rashi line 6 (the two are exchanged).",
+   "fix": "\"the woman is betrothed\". \"Because it wanted"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "to become pure for her [when she dies]",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20,
+     20
+    ],
+    "quote": "ומיטמא לה"
+   },
+   "problem": "מיטמא means to become impure (ritually) for her, not pure.",
+   "fix": "to become impure for her [when she dies]"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-002a-l09].en"
+   ],
+   "severity": "S2",
+   "rule": "segmentEn wrong reference",
+   "quote": "in the beginning of the next chapter (42a)",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-002a-l09",
+    "quote": "דתני ״האיש מקדש״"
+   },
+   "problem": "The next chapter, which opens 'A man betroths', begins on 41a; Rashi on this amud (line 23) cites 41a (דף מא.).",
+   "fix": "in the beginning of the next chapter (41a)",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 90,
+  "rashiLinesChecked": 34,
+  "segmentsChecked": 6
+ },
+ "notChecked": [
+  "Whether the Sefaria source itself reads 42a or 41a (no web); judged from Rashi's citation on this page."
+ ]
+}

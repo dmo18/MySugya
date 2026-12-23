@@ -1,0 +1,281 @@
+{
+ "reviewId": "mc1-7b-d1",
+ "daf": "7b",
+ "pageReading": "Lines 1-2: end of a sentence begun before this amud. Three conclusions: living animals can be deferred; deferral from the start is deferral; there is deferral in value. Rashi 1-14: put off forever; dissenting views are cited for the first two (Yoma 64a, Sukkah 33b); the animal was at first consecrated only for the value of half.\nLines 2-16: Rava asks a chain. (a) half of you with half a perutah, twice: divided, or counting on (2-5)? (b) If counting on, a perutah for each half: divided, or is all within the day counting on (5-9)? (c) If so, a perutah today and a perutah tomorrow: divided, or does the betrothal begin now and end tomorrow (9-14)? (d) Your two halves with a perutah: said at one time, or is there no betrothal in halves at all (14-16)? Teiku.\nLines 16-19: Rava: your two daughters to my two sons with a perutah: follow giver and receiver, and there is money, or follow them, and there is not? Teiku. Rashi: the sons are grown and made him their agent.\nLines 19-23: Rav Pappa: your daughter and your cow with a perutah: half each, or the perutah for the daughter and the cow by pulling? Teiku.\nLines 23-26: Rav Ashi: your daughter and your land: half each, or the land by taking possession? Teiku.\nLines 26-32: a man betrothed with silk. Rabbah: no appraisal needed. Rav Yosef: needed. For whatever it is worth: all agree none is needed. Said fifty and not worth fifty: not worth it. The dispute is where he said fifty and it is worth fifty: Rabbah, it is worth it; Rav Yosef, she is not expert and does not rely on it.\nLines 32-34: some say they disagree in the 'whatever' case too. Rav Yosef: what is worth money is like money; just as money is fixed... cut off. Line 34 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "Rashi mentions the other view as one that agrees",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "דפליג ואמר אין דיחוי אלא בנראה"
+   },
+   "problem": "Rashi says the holder of the other view disagrees (דפליג) with the conclusion that deferral from the start is deferral. The text says it agrees, and it contradicts the topic's own overview.",
+   "fix": "Rashi mentions the other view as one that disagrees."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3, S2 beyond the page",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "דחוי מעיקרא הוי דחוי"
+   },
+   "problem": "The lines draw three conclusions (שמע מינה) but nowhere say that the halacha follows them. Rashi even cites dissenting views on the first two. The ruling claim is added.",
+   "fix": "The Gemara concludes that a living animal can be deferred, that deferral from the start counts as deferral, and that there is deferral in value."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Pappa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "בעי רבא שתי בנותיך לשני בני"
+   },
+   "problem": "The question about two daughters and two sons is Rava's (בעי רבא). The topic gives it to Rav Pappa throughout, against the shown English, the link note 'Rava asks' and the order in the page summary.",
+   "fix": "Name Rava as the one who asks about the two daughters and two sons, in every listed field."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "בעי רב פפא בתך ופרתך בפרוטה"
+   },
+   "problem": "The question about a daughter and a cow is Rav Pappa's (בעי רב פפא). The topic gives it to Rava throughout.",
+   "fix": "Name Rav Pappa as the one who asks about the daughter and the cow, in every listed field."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "תיקו בעי רב אשי"
+   },
+   "problem": "The teiku at the head of line 23 closes Rav Pappa's question about the daughter and the cow and is the Gemara's. Rav Ashi begins to speak only after it.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "וקרקעך בחזקה תיקו"
+   },
+   "problem": "The page says only teiku. It states no rule about how doubts are treated and does not present itself as the source of one.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "There are three versions of where they disagree",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "איכא דאמרי בכל דהו נמי פליגי"
+   },
+   "problem": "The page gives two versions: the first account and one איכא דאמרי. The summary also says two.",
+   "fix": "There are two versions of where they disagree."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states: he told her to be betrothed with the silk as it is, and it is not worth less than a perutah.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "התקדשי לי בהן כמו שהן דלא צריכי שומא דבציר מפרוטה לא שוו"
+   },
+   "problem": "This explanation is Rashi's. The Gemara on lines 28-29 says only that all agree no appraisal is needed.",
+   "fix": "Rashi explains: he told her to be betrothed with the silk as it is, and it is not worth less than a perutah."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "who agrees and says",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "דפליג ואמר"
+   },
+   "problem": "דפליג means 'who disagrees'. The English says the opposite.",
+   "fix": "who disagrees and says that there is deferral only in what was fit"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "he divided it\" - and the beginning of his words was only",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "לדמיה שתמכר ויקדשו דמי חציה"
+   },
+   "problem": "The English does not translate this line. It is the English of Rashi 19.",
+   "fix": "for its value, that it be sold and the value of half of it be holy,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "for its value, that it be sold and the value of half of it be holy,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "ולא היה תחילת דבורו אלא"
+   },
+   "problem": "The English does not translate this line. It is the English of Rashi 9 and brings the consecrated animal into the betrothal question.",
+   "fix": "he divided it\" - and the beginning of his words was only"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "an appraisal, since it is not worth less than a perutah. \"If",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "ועשאוהו שליח לקדש"
+   },
+   "problem": "The English does not translate this line. It is the English of Rashi 33.",
+   "fix": "and made him their agent to betroth. \"Or perhaps"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "and made him their agent to betroth. \"Or perhaps",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "שומא דבציר מפרוטה לא שוו"
+   },
+   "problem": "The English does not translate this line. It is the English of Rashi 23.",
+   "fix": "an appraisal, since it is not worth less than a perutah. \"If"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 198,
+  "rashiLinesChecked": 37,
+  "segmentsChecked": 13
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page.",
+  "The two outside passages Rashi cites (Yoma 64a, Sukkah 33b): only the page references were compared with the Hebrew."
+ ]
+}

@@ -1,0 +1,229 @@
+{
+ "reviewId": "mc1-27b-c2",
+ "daf": "27b",
+ "pageReading": "Lines 1-3: the baraita continuing from 27a limits acquisition by possession to a buyer who paid for all, else only what his money covers; this supports Shmuel. Lines 3-5: Shmuel, ten fields in ten countries, possession of one acquires all. Lines 5-9: Rav Acha son of Rav Ika, proof from ten animals on one bridle; rejected, the bond is in his hand there. Lines 9-13: second version, Rav Acha brings the animals to show he does not acquire (acquire this one); rejected, separate bodies against one block of earth. Lines 13-19: Mishnah lemma; Ulla asks the Torah source for extending an oath, from amen amen; the mishna on what each amen covers. Lines 19-23: betrothed case, warned and drinking while betrothed, rejected by the mishna and under your husband. Lines 23-29: warned and secluded while betrothed, drinking when married, rejected because the husband is not clear of sin. Lines 29-30: rather by extension. Lines 30-32: source for money, school of Rabbi Yishmael begins a kal vachomer, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Unnamed reply to Rav Acha",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "תדע דלא קני אילו מסר לו"
+   },
+   "problem": "This step is the second version of Rav Acha son of Rav Ika's own statement (know that he does not acquire), not a reply to him.",
+   "fix": "Rav Acha son of Rav Ika (second version)"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "the reason is that the Mishnah says \"under your husband\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "תחת אישך אמר רחמנא"
+   },
+   "problem": "The words under your husband are cited as the Torah's (the Merciful One says), not the Mishnah's.",
+   "fix": "the reason is that the Torah says \"under your husband\""
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Gemara tries three ways to explain the betrothed woman in the mishna and rejects each one with a verse",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "אלא ע\"י גלגול"
+   },
+   "problem": "The Gemara raises two cases (drinking while betrothed, drinking once married) and rejects both, then concludes by extension. There are not three rejected ways.",
+   "fix": "The Gemara tries two ways to explain the betrothed woman in the mishna and rejects both."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added content beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "אלא ע\"י גלגול"
+   },
+   "problem": "Nothing on the page says anything about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "אלא ע\"י גלגול"
+   },
+   "problem": "The page states no halachic ruling; this is a derivation, and the money question is cut off.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[8].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "since that seclusion made her permitted to him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "שנאסרה עליו בסתירה זו"
+   },
+   "problem": "Rashi says she became forbidden to him by the seclusion, the opposite.",
+   "fix": "since that seclusion made her forbidden to him"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "to become permitted to him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "ליאסר עליו"
+   },
+   "problem": "The Hebrew says to become forbidden to him.",
+   "fix": "to become forbidden to him. \"And he has her drink when she is"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of a different line",
+   "quote": "for she became forbidden to him by this seclusion. This is how we read:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "וחיבור הקרקע חד הוא"
+   },
+   "problem": "The English belongs to line 40; this line says the mass and joining of the ground is one.",
+   "fix": "meaning: the mass and joining of the ground is one,"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of a different line",
+   "quote": "meaning: the mass and joining of the ground is one,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "שנאסרה עליו בסתירה זו"
+   },
+   "problem": "The English belongs to line 15; this line says she became forbidden to him by this seclusion.",
+   "fix": "for she became forbidden to him by this seclusion. This is how we read:"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of a different line",
+   "quote": "(Deuteronomy 25): \"the wife of the dead man shall not be",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "מסיים ואזיל אמן שלא סטיתי ארוסה"
+   },
+   "problem": "The English belongs to line 28; this line says the mishna goes on to conclude: amen that I did not stray while betrothed.",
+   "fix": "goes on to conclude: \"Amen that I did not stray while betrothed"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of a different line",
+   "quote": "goes on to conclude: \"Amen that I did not stray while betrothed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "לא תהיה אשת המת"
+   },
+   "problem": "The English belongs to line 18; this line cites Deuteronomy 25, the wife of the dead man shall not be.",
+   "fix": "(Deuteronomy 25): \"the wife of the dead man shall not be"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 53,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "Old French gloss on tronc checked only for sense",
+  "Mishna page references in the Sefaria English (Sota 18a, 23b) not verifiable from the packet"
+ ]
+}

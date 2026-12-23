@@ -1,0 +1,216 @@
+{
+ "reviewId": "mc1-7a-c2",
+ "daf": "7a",
+ "pageReading": "Lines 1-21: completion of Rava's statement from 6b. 'Give a maneh to so-and-so and I will be betrothed to you' is valid from guarantor (1-4); 'Here is a maneh, be betrothed to so-and-so' from Canaanite slave (4-9); 'Give a maneh to so-and-so and I will be betrothed to him' from both (9-13); two objections, each answered by the other source (13-21). Lines 21-31: Rava asks about the woman giving the maneh; Mar Zutra in Rav Pappa's name: betrothed; Rav Ashi objects from the Mishnah on acquiring along with; answer: important man. Lines 31-37: also stated in Rava's name for money matters; why both are needed (Reish Lakish; waiver). Lines 37-49: Rava on half of me / half of you; Abaye objects, Rava answers; Mar Zutra son of Rav Mari asks Ravina why it does not spread (baraita on the leg); another mind; compared to Rabbi Yochanan's animal of two partners; 'learn three things', left open, catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].argumentFlow[2].speaker",
+    "sugyot[3].argumentFlow[4].speaker",
+    "sugyot[3].misconceptions[0].correction",
+    "sugyot[3].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Ravina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38
+    ],
+    "quote": "אמר ליה אביי לרבא"
+   },
+   "problem": "Abaye and Ravina are exchanged through the topic. Abaye puts the objection to Rava (line 38); Mar Zutra son of Rav Mari puts the spreading question to Ravina (line 42: לרבינא).",
+   "fix": "Abaye asks Rava why the two differ (Rava answers Abaye); Mar Zutra son of Rav Mari asks Ravina why the betrothal does not spread."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Mar Zutra son of Rav Mari, citing a baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "אמר רבא התקדשי לי לחציי מקודשת"
+   },
+   "problem": "The ruling on 'half of me' is Rava's own statement, not Mar Zutra son of Rav Mari citing a baraita.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "that he rejects a gift from her",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "דקא מקבל מתנה מינה"
+   },
+   "problem": "The benefit is that he accepts her gift, not that he rejects it.",
+   "fix": "For that benefit, that he accepts a gift from her, she decides and transfers herself to him."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].label",
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "sit as three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "למיתב טן דו"
+   },
+   "problem": "The saying is 'two bodies' (tan du; Rashi: בגופים שנים), not three.",
+   "fix": "Better to sit as two bodies than to sit as a widow; Rashi explains the two as a husband and his wife."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "אבל קידושין אימא לא צריכא"
+   },
+   "problem": "The page ends the discussion with 'it is necessary'; nothing on it speaks of later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "לו מקודשת מדין שניהם"
+   },
+   "problem": "The page states no halachic decision in these words; this is a derived 'bottom line' and it claims what the halacha follows.",
+   "fix": "Rava: in all three cases she is betrothed (from a guarantor, from a Canaanite slave, and from both)."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "as The Gemara states, others redeem with their money",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "כנעני לאו אף ע\"ג דלא קא חסר ולא מידי"
+   },
+   "problem": "The Gemara here says only that the slave acquires himself though he loses nothing; redemption by others with their money is Rashi's explanation (from the Mishnah on 22b).",
+   "fix": "a Canaanite slave whom, as Rashi explains, others redeem with their money"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation reversing the meaning",
+   "quote": "the guarantor becomes exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "שהערב משתעבד"
+   },
+   "problem": "משתעבד means becomes obligated, the opposite of exempt.",
+   "fix": "that the guarantor becomes obligated"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en",
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; English exchanged between lines",
+   "quote": "and you shall take them as an inheritance, to inherit as a possession",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "והתנחלתם אותם לרשת אחוזה"
+   },
+   "problem": "The English of Rashi lines 10 and 22 is exchanged: line 10 (בהאי ממונא מידי: ואקדש אני לו) shows the verse, and line 22 (the verse) shows 'anything of this money'.",
+   "fix": "Swap the two English lines back."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en",
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; English exchanged between lines",
+   "quote": "their dispute is in Tractate",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "שמעתא דרבא דילפינא קידושין"
+   },
+   "problem": "The English of Rashi lines 36 and 58 is exchanged: line 36 (teachings of Rava) shows line 58's text and the reverse.",
+   "fix": "Swap the two English lines back."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 230,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "The Tosefta Temura reference in the shown English of line 42",
+  "The mishna page reference 26a"
+ ]
+}

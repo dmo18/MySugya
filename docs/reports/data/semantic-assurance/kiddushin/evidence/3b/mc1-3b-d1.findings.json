@@ -1,0 +1,270 @@
+{
+ "reviewId": "mc1-3b-d1",
+ "daf": "3b",
+ "pageReading": "1: end of the sentence from 3a: a woman does not give herself over (Rashi: chalifin is demeaning to her, so it is void in betrothal). 1-5: the number in the latter clause excludes chalitzah, which might have been learned by kal vachomer from a yevamah. 5-6: why not accept it? 'A scroll of severance': a scroll severs her and nothing else.\n7-9: source for betrothal with money, and, from a cited Mishnah, that the money is the father's (Rashi: two questions). 9-12: Rav Yehuda in the name of Rav: 'without money', none for this master but there is for another, the father. 12-15: perhaps it is hers? No, her father receives her betrothal ('I gave my daughter').\n15-19: perhaps only a minor; a na'arah should betroth herself. Answer: 'in her youth, in her father's house'. 19-23: the Gemara challenges from Rav Huna in the name of Rav, who learned a daughter's work from 'maidservant'. 23-25: the verse is about vows, and so too here. 25-29: not from vows (money from a prohibition), not from a fine, not from shame and loss of value, where the father has a part. 29-30: 'Rather, it is reasonable that when it excludes', cut off; line 30 is the catchword. Rashi gives the source as the first verse after all.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "to receive it, in the case of a minor, who has no power [to receive], for she is not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "בקידושין ואפילו בכלי שיש בו שוה פרוטה אי יהיב לה בלשון חליפין"
+   },
+   "problem": "This Rashi line is about betrothal by exchange with a vessel worth a perutah. The English speaks of a minor with no power to receive, which is the text of Rashi line 27.",
+   "fix": "in betrothal, and even with a vessel that is worth a perutah, if he gives it to her in the wording of chalifin,"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "in betrothal, and even with a vessel that is worth a perutah, if he gives it to her in the wording of chalifin,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "לקבלם בקטנה שאין לה יד דלאו בת"
+   },
+   "problem": "This line says 'to receive them, for a minor, who has no power, because she is not of [understanding]'. The English is about a vessel worth a perutah and chalifin, which is Rashi line 2.",
+   "fix": "to receive it, in the case of a minor, who has no power [to receive], for she is not"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "is bought and what she sells is sold. \"She should betroth",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "לשם קידושין בעודה נערה: מנלן."
+   },
+   "problem": "This line says 'for the sake of betrothal while she is still a na'arah. From where do we know'. The English is about buying, selling and betrothing herself, which is Rashi line 34.",
+   "fix": "for the sake of betrothal, while she is still a young woman. \"From where do we know\" -"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "for the sake of betrothal, while she is still a young woman. \"From where do we know\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "מקח וממכרה ממכר איהי תקדיש"
+   },
+   "problem": "This line says 'is bought and what she sells is sold. She should betroth'. The English is about the father handing her over while a young woman and 'from where do we know', which is Rashi line 10.",
+   "fix": "is bought and what she sells is sold. \"She should betroth"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "name [about his wife] is written about a young woman, as it is written (Deuteronomy",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "כסף לאדון זה כו' אלא הכי דוק"
+   },
+   "problem": "This line says 'money for this master, etc.; rather, infer like this'. The English is about the verse of one who spreads a bad name, which is Rashi line 29.",
+   "fix": "money for this master, etc.; rather, infer from it"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "money for this master, etc.; rather, infer from it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "רע בנערה כתיב דכתיב (דברים"
+   },
+   "problem": "This line says 'name is written about a na'arah, as it is written (Deuteronomy'. The English is about money for this master, which is Rashi line 21.",
+   "fix": "name [about his wife] is written about a young woman, as it is written (Deuteronomy"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: From \"a scroll of severance\" the Gemara learns that a scroll severs this woman and nothing else does",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "אמר קרא ספר כריתות ספר כורתה ואין דבר אחר כורתה"
+   },
+   "problem": "The Gemara only derives the point from a verse. No words on these lines declare that the halacha follows it, so a ruling is credited to the page that it does not state.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     15
+    ],
+    "quote": "אביה מקבל קידושיה דכתיב את בתי נתתי לאיש הזה ואיהי שקלה כספא"
+   },
+   "problem": "Nothing on these lines, in the Gemara or Rashi, speaks of doubt or of treating a doubt stringently. The verse is brought only to show that the father receives her betrothal.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "There are three questions here.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "הנך תרתי דמקניא בכסף"
+   },
+   "problem": "Rashi says 'these two things' and the field itself then lists only two: that she is acquired with money, and that the father has the right to it.",
+   "fix": "There are two questions here."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara, citing a Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "אמר רב יהודה אמר רב דאמר קרא ויצאה חנם"
+   },
+   "problem": "The derivation from 'without money' is said by Rav Yehuda in the name of Rav. It is not a Mishnah.",
+   "fix": "Rav Yehuda, in the name of Rav"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     24
+    ],
+    "quote": "תיפוק ליה מבנעוריה בית אביה אלא בהפרת נדרים הוא דכתיב"
+   },
+   "problem": "The exchange is about which verse teaches that a daughter's work is her father's. Neither the Gemara nor Rashi mentions doubt or stringency.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Huna, in the name of Rav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "תיפוק ליה מבנעוריה בית אביה"
+   },
+   "problem": "This is the Gemara's challenge to Rav Huna's teaching, asking why he did not use 'in her youth'. Rav Huna does not say it.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[7].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that the fine is the fifty silver pieces paid to her father in a case of rape or seduction, and that a fine is entirely a novelty",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "שאונס ופתוי לאביה חמשים כסף ממונא מקנסא לא ילפינן שהקנס כולו חדוש"
+   },
+   "problem": "The Gemara says only that money is not learned from a fine. The fifty silver pieces and the reason that a fine is a novelty are Rashi's.",
+   "fix": "Rashi explains that the fine is the fifty silver pieces paid to her father in a case of rape or seduction, and that a fine is entirely a novelty, and we do not learn from a novelty."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 449,
+  "rashiLinesChecked": 56,
+  "segmentsChecked": 13
+ },
+ "notChecked": [
+  "Hebrew letters against a scan of the printed page",
+  "Verse and tractate references were checked from memory only, since no outside source may be opened",
+  "Rashi's cross-references to other pages (14a, 2a, Ketubot 40b) against those pages"
+ ]
+}

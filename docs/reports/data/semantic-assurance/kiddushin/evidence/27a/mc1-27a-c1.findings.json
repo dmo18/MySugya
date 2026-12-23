@@ -1,0 +1,367 @@
+{
+ "reviewId": "mc1-27a-c1",
+ "daf": "27a",
+ "pageReading": "Lines 1-5: Rabban Gamliel's words, begun on the previous amud, continue: a tenth is given to Yehoshua with its place rented to him, another tenth to Akiva ben Yosef for the poor with its place rented to him. The Gemara infers that piling is required and rejects it: he wished not to trouble them. Lines 5-9: Rava bar Yitzchak in the name of Rav, two documents: write him the document (retracts on the document, not the field), on condition that you write (retracts on both). Lines 9-14: Rav Chiyya bar Avin in the name of Rav Huna, three documents; the third is written in advance for the seller and is acquired wherever it is once the buyer takes possession of the land. Lines 14-19: the Gemara infers piling is not required; rejects, a document is the bridle of the land; objects that this teaching was linked to the Mishnah on property without a guarantee; concludes piling is not required. Lines 19-23: is agav needed; it is not taught; neither is acquire; both are needed. Halacha: piling no, agav and acquire yes. Lines 23-26: field by sale and goods by gift, proved from Yehoshua. Lines 26-31: field to one and goods to another, attempted proof from Akiva, turned aside in two ways, left open. Lines 31-33: Rava: only when he paid for all, otherwise in keeping with his money. Lines 33-42: a baraita in support compares money, document and possession: redemption, divorce, Hebrew slave, ten fields in ten countries. Line 43: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "in the name of Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "ורב חייא בר אבין אמר רב הונא שלשה שטרות הן"
+   },
+   "problem": "The teaching of three documents is Rav Huna's, reported by Rav Chiyya bar Avin. Rava is not named here.",
+   "fix": "Rav Chiyya bar Avin, in the name of Rav Huna"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rava's teaching that there are three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "רב הונא שלשה שטרות הן"
+   },
+   "problem": "The third document is taught by Rav Huna, not Rava. The page summary itself credits Rav Huna, so the screen also contradicts itself.",
+   "fix": "Rav Huna's teaching that there are three. In Rav Huna's third kind, ..."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rava says that a document is acquired with the land wherever it is",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "רב הונא שלשה שטרות הן"
+   },
+   "problem": "The third document is taught by Rav Huna, not Rava. The page summary itself credits Rav Huna, so the screen also contradicts itself.",
+   "fix": "Rav Huna says that a document is acquired with the land wherever it is"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "which Rava adds",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "רב הונא שלשה שטרות הן"
+   },
+   "problem": "The third document is taught by Rav Huna, not Rava. The page summary itself credits Rav Huna, so the screen also contradicts itself.",
+   "fix": "which Rav Huna adds"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "In Rava's third case",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "רב הונא שלשה שטרות הן"
+   },
+   "problem": "The third document is taught by Rav Huna, not Rava. The page summary itself credits Rav Huna, so the screen also contradicts itself.",
+   "fix": "In Rav Huna's third case"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].speaker",
+    "sugyot[0].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Huna bar Yitzchak, in the name of Rav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "דאמר רבא בר יצחק אמר רב שני שטרות הן"
+   },
+   "problem": "The two documents are taught by Rava bar Yitzchak in the name of Rav. No Rav Huna bar Yitzchak is on the page.",
+   "fix": "Rava bar Yitzchak, in the name of Rav"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava bar Yitzchak, in the name of Rav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "שמע מינה לא בעינן צבורים בה"
+   },
+   "problem": "The inference that piling is not required is drawn by the Gemara, from Rav Huna's third document. Rava bar Yitzchak's two documents say nothing about piling.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "ש\"מ לא בעינן צבורים בה ש\"מ"
+   },
+   "problem": "The page concludes only that piling is not required. It says nothing about the practice of later generations.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Gemara compares the three missing words",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "ולא קתני אגב ולטעמיך קני מי קתני"
+   },
+   "problem": "Only two missing words are compared, agav and acquire.",
+   "fix": "The Gemara compares the two missing words."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "The Gemara rejects the proof from Yehoshua for a sale together with a gift",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "נתון ליהושע ומקומו מושכר לו ש\"מ"
+   },
+   "problem": "The Gemara accepts this proof: it ends with learn from it and no rejection follows. The topic's own resolution, takeaway and aha moment say it is accepted.",
+   "fix": "The Gemara accepts the proof from Yehoshua for a sale together with a gift."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "A Mishnah in support of Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "תניא כוותיה דרבא"
+   },
+   "problem": "The formula tanya introduces a baraita, as the step's own speaker and text say, not a Mishnah.",
+   "fix": "A baraita in support of Rava"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "תניא כוותיה דרבא יפה כח הכסף מכח השטר"
+   },
+   "problem": "These lines contain no statement of halacha. The baraita compares powers of acquisition, and calling the comparison the halacha is the write-up's own ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed meaning",
+   "quote": "for it is permitted for chaverim",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "שאסור לשהות לחברים דבר שאינו"
+   },
+   "problem": "The Hebrew says it is forbidden for chaverim to keep something untithed.",
+   "fix": "for it is forbidden for chaverim [those who are careful about tithes] to keep something that is not"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, wrong line's English",
+   "quote": "Acquire the field for yourself, and by way of it let",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "מוקדם הוא כיון דקנו מיניה מהשתא"
+   },
+   "problem": "This is the English of Rashi line 53. Line 34 says the document is not predated because they made a formal acquisition from him, effective from now.",
+   "fix": "document, since they made a formal acquisition from him, effective from now."
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, wrong line's English",
+   "quote": "document, since they made a formal acquisition from him, effective from now.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53
+    ],
+    "quote": "קני השדה לעצמך ואגבה יקנו"
+   },
+   "problem": "This is the English of Rashi line 34. Line 53 gives the words said to the one receiving the field.",
+   "fix": "\"Acquire the field for yourself, and by way of it let"
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, wrong line's English",
+   "quote": "he needed to say to another person",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "אלמא שאר נכסים כשטר"
+   },
+   "problem": "This is the English of Rashi line 46. Line 42 says that other property is like a document.",
+   "fix": "is\", etc. - so we see that other property is like a document."
+  },
+  {
+   "id": "F17",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, wrong line's English",
+   "quote": "so we see that other property is like a document",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "דאמר קני הוצרך לומר לאחר זכה"
+   },
+   "problem": "This is the English of Rashi line 42. Line 46 explains until he says acquire: he needed to say to another person, take possession.",
+   "fix": "he says 'acquire'\" - he needed to say to another person, \"Take possession"
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].text"
+   ],
+   "severity": "S3",
+   "rule": "P7 actor, P10",
+   "quote": "when he takes possession of the land, he does it with the intention of acquiring everything",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57
+    ],
+    "quote": "דכי אחזקיה בקרקע אדעתא למיקני כוליה אחזקיה"
+   },
+   "problem": "Rashi's verb is causative: the seller has the buyer take possession, with the intention that he acquire all of it, as the helper English of Rashi 57 says. The step makes the buyer the one who acts and intends. The practical point is the same.",
+   "fix": "so when the seller has him take possession of the land, he does it with the intention that the buyer acquire everything.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 621,
+  "rashiLinesChecked": 64,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Citations to works outside the packet (Arakhin 11b, Sifrei, Maaser Sheni 5:9, Bava Metzia 13a, Bava Batra 167b, Tosefta Ketubot 2:3, Bekhorot 51a, Kiddushin 14b) were not looked up, because no outside source may be opened.",
+  "Related topics on 26b and 27b were judged only from the context lines."
+ ]
+}

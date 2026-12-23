@@ -1,0 +1,323 @@
+{
+ "reviewId": "mc1-27a-c2",
+ "daf": "27a",
+ "pageReading": "Lines 1-4: Rabban Gamliel's words (continued from 26b): a tenth given to Yehoshua with its place rented, another to Akiva ben Yosef for the poor with its place rented; the Gemara infers that goods must be piled on the land, and answers (4-5) that he did so to spare them trouble. Lines 5-9: Rava bar Yitzchak in the name of Rav, two documents (write the document: may retract the document only; on condition: both). Lines 9-15: Rav Chiyya bar Avin in the name of Rav Huna, three documents; the third is acquired wherever it is once the land is taken; the Gemara infers piling is not required, then sets a document apart as the bridle of the land (15-16). Lines 16-19: but it was taught that this is the Mishnah's rule of property without guarantee acquired with property with guarantee; so piling is not required. Lines 19-23: is 'agav' required; proof from its absence rejected since 'acquire' is absent too; halakha: piling not required, 'agav' and 'acquire' required. Lines 23-26: field by sale and goods by gift, proved from the Yehoshua case. Lines 26-31: field to one and goods to another; proof from Akiva turned aside (rented for tithe, or he was the hand of the poor); left open. Lines 31-33: Rava, only if he paid for all, else acquires according to his money. Lines 33-42: baraita supporting Rava on the powers of money, document and possession. Line 43: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Chiyya bar Avin, in the name of Rav Huna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "שאני התם כי היכי"
+   },
+   "problem": "The answer 'it is different there' is the anonymous Gemara. Rav Chiyya bar Avin is first named later, on line 9.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].speaker",
+    "sugyot[0].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P8 wrong name",
+   "quote": "Rav Huna bar Yitzchak, in the name of Rav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "דאמר רבא בר יצחק"
+   },
+   "problem": "The page names Rava bar Yitzchak, not Rav Huna bar Yitzchak.",
+   "fix": "Rava bar Yitzchak, in the name of Rav"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].speaker",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Chiyya bar Avin, in the name of Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "רב חייא בר אבין אמר"
+   },
+   "problem": "The three documents are taught by Rav Chiyya bar Avin in the name of Rav Huna (line 10). The speaker label, 'Rava's teaching that there are three', 'Rava's third kind', 'Rava says that a document is acquired', 'which Rava adds' and 'Rava's third case' all credit Rava.",
+   "fix": "Rav Huna in each place"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].relatedSugyot[2].reason"
+   ],
+   "severity": "S2",
+   "rule": "S2 undecided presented as decided",
+   "quote": "to answer two more questions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "מאי מושכר מושכר למעשר"
+   },
+   "problem": "Rabban Gamliel's words answer only the question of sale and gift. The proof for a field to one and goods to another is turned aside and that question stays open, as the third topic itself says.",
+   "fix": "It uses Rabban Gamliel's words to answer one more question and to try to answer another."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "והלכתא צבורים לא בעינן"
+   },
+   "problem": "The page states the halakha and says nothing about practice in later generations.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Gemara asks three more questions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     27
+    ],
+    "quote": "איבעיא להו שדה"
+   },
+   "problem": "The topic has two questions (lines 23 and 26), the second proof is turned aside in two ways (lines 29-31), and the second question concerns two recipients. The text says three questions, three ways and three different people.",
+   "fix": "two more questions; in two ways; for two different recipients"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "שדה לאחד ומטלטלין לאחר מהו"
+   },
+   "problem": "No halakha is stated in these lines and the second question is left open, yet a bottom line is filled in and called the halacha.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong actor in Rashi's reasoning",
+   "quote": "so when he takes possession of the land, he does it with the intention of acquiring everything",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57,
+     57
+    ],
+    "quote": "אדעתא למיקני כוליה אחזקיה"
+   },
+   "problem": "Rashi's verb אחזקיה is causative: the seller gives the buyer possession intending him to acquire it all, as the Rashi English on line 57 says. The write-up moves the act and the intention to the buyer, and the two parts of the screen disagree.",
+   "fix": "so when the seller has him take possession of the land, he does so intending that the buyer acquire everything",
+   "doubt": true
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[4].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states: a bill of divorce.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62,
+     63
+    ],
+    "quote": "מוציא בבת ישראל. גט"
+   },
+   "problem": "The Gemara on this page says only that a document releases a Jewish woman. 'A bill of divorce' is Rashi's explanation.",
+   "fix": "Rashi explains: a woman's bill of divorce."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "יפה כח חזקה"
+   },
+   "problem": "Ten fields in ten countries is part of the baraita, not a statement of Rava.",
+   "fix": "Baraita"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation / P7",
+   "quote": "he says 'acquire'\" - he needed to say to another person",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "מעשה ברבי יהושע ברבי חנניא"
+   },
+   "problem": "The English belongs to Rashi line 46. This line is the story of Rabbi Yehoshua going to assist Rabbi Yochanan ben Gudgeda.",
+   "fix": "An incident with Rabbi Yehoshua son of Rabbi Chananya, who went to assist Rabbi Yochanan ben Gudgeda"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation / P7",
+   "quote": "An incident with Rabbi Yehoshua son of Rabbi Chananya",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46,
+     46
+    ],
+    "quote": "הוצרך לומר לאחר זכה"
+   },
+   "problem": "The English belongs to Rashi line 2. This line explains 'he says acquire'.",
+   "fix": "'Until he says acquire' - he needed to say to another person, 'Take possession'"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "for it is permitted for chaverim",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14,
+     14
+    ],
+    "quote": "שאסור לשהות לחברים"
+   },
+   "problem": "The Hebrew says it is forbidden, the English says permitted.",
+   "fix": "for it is forbidden for chaverim to keep something that is not"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation / P7",
+   "quote": "sheep that are in my hand, so that I will not be able to retract.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42,
+     42
+    ],
+    "quote": "אלמא שאר נכסים כשטר"
+   },
+   "problem": "The English belongs to Rashi line 48.",
+   "fix": "is, etc. - so we see that other property is like a document."
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation / P7",
+   "quote": "so we see that other property is like a document.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48,
+     48
+    ],
+    "quote": "צאן שבידי שלא אוכל לחזור בי"
+   },
+   "problem": "The English belongs to Rashi line 42.",
+   "fix": "sheep that are in my hand, so that I will not be able to retract."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 545,
+  "rashiLinesChecked": 64,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "The Tosefta Ketubot 2:3 and Bava Batra 167b references in the shown English cannot be verified from the packet.",
+  "The Arakhin, Maaser Sheni, Bekhorot and Sifrei citations in Rashi were checked only as translations of the Hebrew, not against their sources."
+ ]
+}

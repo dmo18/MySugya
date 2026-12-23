@@ -1,0 +1,288 @@
+{
+ "reviewId": "mc1-4b-d1",
+ "daf": "4b",
+ "pageReading": "Lines 1: end of Mar bar Rav Ashi's statement from the previous amud (kamashma lan, veyatz'ah chinam). 1-5: the Gemara asks on Mar bar Rav Ashi, who said 'is it not a kal vachomer': we say a verse takes the trouble to write what a kal vachomer teaches; answer: only where there is no other explanation. 5-8: a baraita learns betrothal by money from 'ki yikach', taking is only with money, as in the field of Ephron. 9-14: still the baraita: kal vachomer from a Hebrew maidservant, counterexample from yevamah, set aside because she is not acquired by document, talmud lomar. 14-19: the Gemara asks why a verse is needed; Rav Ashi: the refutation is from the source case, a maidservant goes out with money. 19-25: both verses needed: ki yikach alone, I would say the money is hers; veyatz'ah chinam alone, I would say a betrothal in which she gives is valid; hence ki yikach and not ki tikach. 26-32: baraita: uve'alah teaches intercourse; kal vachomer from yevamah; counterexample from maidservant, set aside because her acquisition is not for marriage; talmud lomar. 32-35: the Gemara asks why a verse; Rav Ashi: a yevamah is already bound. 36: catchword umenayin; the page ends before the next derivation.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     5
+    ],
+    "quote": "היכא דליכא לשנויי אבל היכא דאיכא לשנויי משנינן"
+   },
+   "problem": "Neither the Gemara nor Rashi on these lines mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     5
+    ],
+    "quote": "היכא דליכא לשנויי אבל היכא דאיכא לשנויי משנינן"
+   },
+   "problem": "The topic is purely analytical, about when a verse may be called extra. The lines state no halachic ruling, so the bottom line must be empty.",
+   "fix": "Empty string."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     7
+    ],
+    "quote": "דתניא כי יקח איש אשה ובעלה"
+   },
+   "problem": "The step gives the words of the baraita introduced by דתניא, not the Gemara's. The topic's own whats, glossary[3] and the summary credit the baraita.",
+   "fix": "Baraita"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "תאמר בזו שנקנית בשטר ת\"ל כי יקח איש"
+   },
+   "problem": "The words ת\"ל כי יקח איש conclude the baraita's own argument (והלא דין הוא ... ת\"ל); the Gemara begins only at הא למה לי קרא. The topic's whats says the baraita returns to the verse, and the parallel step sugyot[3].argumentFlow[4] is labelled Baraita.",
+   "fix": "Baraita"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "There are three different attacks on the argument.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     16
+    ],
+    "quote": "יבמה תוכיח שנקנית"
+   },
+   "problem": "The page has two attacks on this argument: יבמה תוכיח, and Rav Ashi's refutation from the maidservant. The field itself then lists only two.",
+   "fix": "There are two different attacks on the argument."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states: she gave him money and said to him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32,
+     35
+    ],
+    "quote": "דאמרה ליה התקדש לי"
+   },
+   "problem": "The words \"Be betrothed to me\" and the reasoning about his money or hers are Rashi's, not the Gemara's. The Gemara says only that she gave him and betrothed him.",
+   "fix": "Rashi explains: she gave him money and said to him, ..."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that this is why intercourse is not relevant to a maidservant.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "הלכך לא שייכא בה ביאה"
+   },
+   "problem": "That conclusion is Rashi's comment; it is not in the Gemara's lines 30-32.",
+   "fix": "Rashi explains that this is why intercourse is not relevant to a maidservant."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "an objection to raise. And this is why he says",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "נקנית בכסף כדכתיב מכסף"
+   },
+   "problem": "The English translates Rashi line 19, not this line.",
+   "fix": "through this. \"Is acquired by money\" - as is written, \"from the money of"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "through this. \"Is acquired by money\" - as is written",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "להשיב ולהכי קאמר מעיקרא דדינא"
+   },
+   "problem": "The English translates Rashi line 10, not this line.",
+   "fix": "an objection to raise. And this is why he says \"from the start of the argument"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "years if she wishes, as is written (Exodus 21),",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "מעיקרא דדינא ממקום שאתה בא"
+   },
+   "problem": "The English translates Rashi line 24, not this line.",
+   "fix": "\"From the start of the argument\" - from the place from which you come"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "\"From the start of the argument\" - from the place from which you come",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "שנים אם תרצה כדכתיב"
+   },
+   "problem": "The English translates Rashi line 17, not this line.",
+   "fix": "years if she wishes, as is written (Exodus 21),"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "only to complete; but an acquisition from the start, no.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "ואיצטריך למיכתב ויצאה חנם למילף"
+   },
+   "problem": "The English translates Rashi line 41, not this line.",
+   "fix": "\"And it was necessary to write 'she shall go out for nothing'\" - to learn"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "\"And it was necessary to write 'she shall go out for nothing'\" - to learn",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "אלא לגמור אבל קנין דמעיקרא לא"
+   },
+   "problem": "The English translates Rashi line 29, not this line.",
+   "fix": "only to complete; but an acquisition from the start, no."
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-004b-l09].en"
+   ],
+   "severity": "S3",
+   "rule": "S3, speaker label in an added gloss",
+   "quote": "The Gemara asks: <b>But</b> is there any need for this derivation?",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-004b-l09",
+    "quote": "וַהֲלֹא דִּין הוּא"
+   },
+   "problem": "The Hebrew names no new speaker, and the question belongs to the baraita, which closes it with ת\"ל. Our write-up labels it Baraita. The same kind of gloss (\"The Gemara rejects\", \"The Gemara counters\") stands on l11 and l29.",
+   "fix": "The baraita asks: But is there any need for this derivation?",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 466,
+  "rashiLinesChecked": 42,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page (not in the packet).",
+  "Whether later codes rule on the points discussed (not on the page)."
+ ]
+}

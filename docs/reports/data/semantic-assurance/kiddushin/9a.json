@@ -1,0 +1,165 @@
+{
+ "schemaVersion": "1.1",
+ "standardVersion": "1.2",
+ "module": "kiddushin",
+ "daf": "9a",
+ "candidateFingerprint": "7f03bff63e97164a411ac735b8dd6ab707681a3905d93d6cbd6900345c650375",
+ "layerFingerprints": {
+  "writeup": "e0a24d6a09eeff6554a231712aac73fa0eb0dbeea69713f4e8fe55056d41ce3e",
+  "rashiEn": "10d57b15df16a910e6a19f4e6c602411696ee80a4f91da43364dd6b1c20f7600",
+  "rashiLink": "6ecfd5a6d2cf76b7e165c406a88f0a39964842fae80d2466af2e3219afb68176",
+  "segmentEn": "bbb54b78513cef7a79b8281dc85c7d0cd46a93c4305ec3857e9f865062f117e1",
+  "layout": "3963770efac01187ea45a6f1c62e8c00e0a91afbcc29b2c86e01cb7471a122a8",
+  "rashiHe": "864674a66370a5322111be2c0751e1b1bc7b4d8886528dfe055477d7a0c0550b"
+ },
+ "reviews": [
+  {
+   "reviewId": "mc1-9a-d1",
+   "contextId": "a555aee863c5c9112",
+   "role": "discovery",
+   "candidateFingerprint": "17035b4e33d8d0c8cb1237d4bd6c0d215e58e10ad00b8bb2b0d01cee146d07f2",
+   "reviewerModel": "opus",
+   "agentId": "a555aee863c5c9112",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0,
+    "ownerFlagged": 2,
+    "ownerFlaggedIds": [
+     "F19",
+     "F20"
+    ]
+   },
+   "evidence": {
+    "findings": "a5ce81ce9e41ff64422412f8e3b3ad849bf7425947ffa0882c1f8f7426c63159",
+    "handback": "3db2545ffb614fa1abae2ba91f227e7296037c04ee9a51ded5123204b51edc73",
+    "key": "c3274b026aa70c6c403a6fabee75c77d46fc3220faf97e32d4eb967e303cd115"
+   }
+  },
+  {
+   "reviewId": "mc1-9a-d2",
+   "contextId": "a5e5fa230eb5fb7fc",
+   "role": "discovery",
+   "candidateFingerprint": "17035b4e33d8d0c8cb1237d4bd6c0d215e58e10ad00b8bb2b0d01cee146d07f2",
+   "reviewerModel": "sonnet",
+   "agentId": "a5e5fa230eb5fb7fc",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1,
+    "ownerFlagged": 2,
+    "ownerFlaggedIds": [
+     "F20",
+     "F21"
+    ]
+   },
+   "evidence": {
+    "findings": "bbb2e1392dedf1b1ccb74eb630ee3015713cf3df70067dc97ed7c88f4e70c436",
+    "handback": "79b6353f97167ab13926c9c0f47bb0f65d681a83c48a02c92672417379d6da18",
+    "key": "c160bcce7a11a8b81b9868242bb47a14c869e25a275caf69a045f225c72c6cc9"
+   }
+  },
+  {
+   "reviewId": "mc1-9a-c1",
+   "contextId": "a4cde19bbb323192a",
+   "role": "confirmation",
+   "candidateFingerprint": "7f03bff63e97164a411ac735b8dd6ab707681a3905d93d6cbd6900345c650375",
+   "reviewerModel": "opus",
+   "agentId": "a4cde19bbb323192a",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "388c9139f78ccb2ce60b841d5bda5022bc413376edaf73137f51708f5f15e5d9",
+    "handback": "51f99833074d329f635b7cbbe7d4d7bc4935d94fda1a8597cde01c4dc4f94fe4",
+    "key": "45d28fa390906620360ed1fcdc2a430676eeb12b9588c9b0664719c56d29f5df"
+   }
+  },
+  {
+   "reviewId": "mc1-9a-c2",
+   "contextId": "af9e3403ad926798e",
+   "role": "confirmation",
+   "candidateFingerprint": "7f03bff63e97164a411ac735b8dd6ab707681a3905d93d6cbd6900345c650375",
+   "reviewerModel": "sonnet",
+   "agentId": "af9e3403ad926798e",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "6aa67f81b69b31061d1c7f4b786b78c70800399335c2d1edf78342785a340b01",
+    "handback": "f865ae08b3618a8ac2c115a617182d6f1ef0611208ce97965ee9930c159669ce",
+    "key": "c821c74596392828a2cd402d0f7862d696c02a90947646f9d256bb52c8783557"
+   }
+  },
+  {
+   "reviewId": "mc1-9a-l1",
+   "contextId": "a7ba11519c9b4dbb7",
+   "role": "ledger",
+   "candidateFingerprint": "7f03bff63e97164a411ac735b8dd6ab707681a3905d93d6cbd6900345c650375",
+   "reviewerModel": "sonnet",
+   "agentId": "a7ba11519c9b4dbb7",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "aaaf028055819c218df8c7bb2e39833a164e1f447beafe79a3ee4a634f2b5787",
+    "handback": "779888594ae09bd8df43db75fb681ada8e966186fcc3b1c0b52c3a762b88d0cb"
+   },
+   "ledgerEntries": 280,
+   "ledgerClaims": 396,
+   "ledgerCheck": "PASS"
+  }
+ ],
+ "adjudicationSha256": "9c4ee684e93bec345435c67e01274d244fbbf7c4d263634c3fa4a2d500b95c05",
+ "independentRulingsSha256": "b5973195e4fa96255b79071049479401a4db7d4a1b4f4c564960e1bd8725fcf9",
+ "openFindings": {
+  "S1": 0,
+  "S2": 0,
+  "S3": 2
+ },
+ "ownerFlaggedFindings": [
+  "mc1-9a-d1 F19",
+  "mc1-9a-d1 F20",
+  "mc1-9a-d2 F20",
+  "mc1-9a-d2 F21"
+ ],
+ "ownerLayerFlags": [
+  "mc1-9a-d1 F19: segments[kiddushin-009a-l27].en: The pointed Hebrew is yaknu (causative, they shall give possession). 'Yikkanu' is not the printed form and would suggest a passive; the gloss 'shall sell' keeps the sense right. (corrected in a later version of the page)",
+  "mc1-9a-d1 F20: segments[kiddushin-009a-l27].en: Rashi (entries 16-19) says this line is said in astonishment, as a challenge to Rava. The shown English reads as if it were a straightforward instruction to reread the verse, and 'When he is given' misses Rashi's sense that the father gives her over. (corrected in a later version of the page)",
+  "mc1-9a-d2 F20: segments[kiddushin-009a-l27].en: The reread verb is causative (he gives her over, as Rashi says of the father: מקיחה לבעל), not \"he is given\". (corrected in a later version of the page)",
+  "mc1-9a-d2 F21: segments[kiddushin-009a-l27].en: The pointed word is yaknu (they shall give possession); \"yikkanu\" is a different grammatical form. (corrected in a later version of the page)"
+ ],
+ "limitations": [
+  "New page: written from the Hebrew, then read in full a second time by another reader before the first measured version.",
+  "The Hebrew letters were compared with one scan of the Vilna page by program and by eye at the flagged spots, not letter by letter by a person.",
+  "Planted errors are mechanical, so recall on real errors is lower than recall on planted ones.",
+  "S3 (minor) findings left on the page are logged; they do not fail a page under the standard."
+ ],
+ "notes": []
+}

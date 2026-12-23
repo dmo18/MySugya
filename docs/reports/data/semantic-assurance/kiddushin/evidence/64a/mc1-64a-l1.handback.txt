@@ -1,0 +1,5 @@
+Ledger audit mc1-64a-l1 (Kiddushin 64a): all 382 entries filled in 6 topics (324 semantic, 58 metadata notes), plus the staleContentSweep for each topic; the template has no auditor or review id field, so the id is only in the file name and here.
+Claims quoted: 554 (Gemara lines, Rashi entries, pointed segments, and 63b lines 46-48 for the background item and the two "continued from 63b" speakers of s01, with a continuity declaration for 63b lines 46-49).
+Defects: S1 0, S2 0, S3 0. No field states anything that only 64b shows. I set dafEndState to MID_SENTENCE for every topic, because the amud's last line breaks off at "ברייתא דמוחזק".
+Remark, not recorded as a defect: s01 fields and the page summary call line 1 "the baraita", a label known only from תניא on 63b; I accepted it because the step speakers carry the P15 "continued from 63b" mark. The lead may want to rule on it under P16.
+Checker result: ledger check PASS. Claims, quotes and notes were written by hand; a script (fill.py) only placed them in the template and worded the claim of many source-link notes with the note's own text (the quotes there are hand-chosen too). Audit id: mc1-64a-l1.

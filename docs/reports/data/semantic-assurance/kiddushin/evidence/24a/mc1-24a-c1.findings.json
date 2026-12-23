@@ -1,0 +1,316 @@
+{
+ "reviewId": "mc1-24a-c1",
+ "daf": "24a",
+ "pageReading": "Lines 1-3: a baraita (introduced at the end of 23b). First opinion: a woman may not redeem second tithe without a fifth. Rabbi Shimon ben Elazar in the name of Rabbi Meir: she may. Lines 3-5: the Gemara asks for the case; his money and his tithe is rejected, since she acts as his agent. Lines 5-6: her money and his tithe is rejected, since the Torah says \"a man\" and not a woman. Lines 6-9: so another person gave her a maneh on condition that she redeem the tithe with it, but we have heard the two sides say the opposite. Line 9: Abaye reverses the opinions. Lines 9-14: Rava does not; the tithe came from her father's house. Rabbi Meir: consecrated property, the husband does not acquire it. The Rabbis: ordinary property, he acquires it, so she acts as his agent. No decision between Abaye and Rava. Lines 14-15: a baraita: he goes free through a tooth, an eye and the tips of the limbs that do not come back. Lines 15-18: the Gemara asks for the source of the limbs and derives it from two shared features, in the open and not coming back. Lines 18-20: the Gemara objects that these are two verses that come as one, which do not teach. Lines 20-21: both are needed, for had only \"tooth\" been written I would have said even; cut off. Line 22: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page, added general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "הילכך שליחותא דבעל קעבדא"
+   },
+   "problem": "Nothing on the page speaks of doubt or of treating doubt stringently. The unit ends with the Rabbis' reason that she acts as her husband's agent.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page, later practice",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "רבא אמר לעולם לא תיפוך"
+   },
+   "problem": "The page does not mention the Rambam or any later ruling, and it leaves Abaye and Rava, and the two views of tithe, undecided.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited to the Gemara)",
+   "quote": "The Gemara states the condition: she should be like another person, to redeem without a fifth.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "שתהיה כאיש אחר לפדות בלא חומש"
+   },
+   "problem": "This explanation is Rashi's. The Gemara itself says only \"on condition that you redeem the tithe with it\".",
+   "fix": "Rashi explains the condition: she should be like another person, to redeem without a fifth."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "ואימא ניהוו שן ועין כשני כתובים"
+   },
+   "problem": "The objection opened by \"but say\" is the Gemara's challenge to its own derivation. The baraita ended on line 15.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "צריכא דאי כתב רחמנא שן הוה אמינא"
+   },
+   "problem": "The explanation of why both are needed is the Gemara's answer in Aramaic, not part of the baraita.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].visualizableElements[1].item",
+    "sugyot[1].quizSeeds[1].answer",
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three verses that come as one",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "כשני כתובים הבאים כאחד וכל שני כתובים"
+   },
+   "problem": "The Hebrew says two verses that come as one, a tooth and an eye. The topic says three throughout (also \"any three such verses\", \"The three words\" and \"three examples\"), against its own step label and the glossary.",
+   "fix": "two verses that come as one (and \"any two such verses\", \"The two words\", \"two examples\")"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].visualizableElements[0].item",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "מומין שבגלוי ואינן חוזרין"
+   },
+   "problem": "The Gemara names two shared features: in the open, and not coming back. These fields say three shared features, and then list only two.",
+   "fix": "two features / two shared features"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     22
+    ],
+    "quote": "צריכא דאי כתב רחמנא שן הוה אמינא אפילו שן"
+   },
+   "problem": "No halachic ruling is stated on these lines. The text is a derivation, and the topic's own resolution says that the explanation is cut off at the foot of the amud, so this field must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of a different line",
+   "quote": "produce for the husband. Therefore he does not acquire it. And when",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "דלאו דידה הוא ואין מוסיפין חומש"
+   },
+   "problem": "The English belongs to Rashi line 27. This line explains \"without a fifth\": the tithe is not hers, and only owners add a fifth.",
+   "fix": "without a fifth\" - Because it is not hers, and no one adds a fifth when redeeming tithes"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of a different line",
+   "quote": "Because it is not hers, and no one adds a fifth when redeeming tithes",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "פירות לבעל הילכך לא זכי ביה"
+   },
+   "problem": "The English belongs to Rashi line 3. This line says that the produce goes to the husband, and that he therefore does not acquire the tithe.",
+   "fix": "produce for the husband. Therefore he does not acquire it. And when"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of a different line",
+   "quote": "\"Do not teach\" - [we know this] since it did not write only one, and let us learn all of them from it.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "אחר לפדות בלא חומש רבנן סברי"
+   },
+   "problem": "The English belongs to Rashi line 36. This line finishes \"like another person, to redeem without a fifth\" and opens the view of the Rabbis.",
+   "fix": "person, to redeem without a fifth. The Rabbis hold that"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of a different line",
+   "quote": "person, to redeem without a fifth. The Rabbis hold that",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "אין מלמדין מדלא כתיב אחד ונגמור כולהו מיניה"
+   },
+   "problem": "The English belongs to Rashi line 11. This line explains why two verses that come as one do not teach.",
+   "fix": "we have found\" [a comparison to a known case]. \"Do not teach\" - [we know this] since it did not write only one, and let us learn all of them from it."
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of a different line",
+   "quote": "for the money is one person's and the tithe is another's",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "זוזי הוו נמי דבעל ושליחותיה עבדא"
+   },
+   "problem": "The English belongs to Rashi line 29 and says the opposite of this line, which says that the money too is the husband's and she acts as his agent.",
+   "fix": "the money, too, is the husband's, and she is acting as his agent,"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of a different line",
+   "quote": "the money, too, is the husband's, and she is acting as his agent",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "דזוזי דחד ומעשר דחד"
+   },
+   "problem": "The English belongs to Rashi line 14 and says the opposite of this line, which says that the money is one person's and the tithe is another's.",
+   "fix": "for the money is one person's and the tithe is another's. \"And the Rabbis"
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-024a-l12].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 loose gloss",
+   "quote": "It is not owned by the Temple treasury.",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-024a-l12",
+    "quote": "ממון הדיוט הוא"
+   },
+   "problem": "The added gloss implies that the other view makes the Temple treasury the owner. Rashi (lines 23 to 24) and the English of the segment before it describe that view as property of the Most High. The gloss is not false for the Rabbis, only inexact.",
+   "fix": "It is not property of the Most High.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 329,
+  "rashiLinesChecked": 38,
+  "segmentsChecked": 8
+ },
+ "notChecked": [
+  "Letters of the Hebrew against a printed page, and whether the linked topic ids on 23b and 24b exist: not in the packet.",
+  "The place Rashi cites in chapter 2 for the view of Rabbi Meir: not in the packet."
+ ]
+}

@@ -1,0 +1,272 @@
+{
+ "reviewId": "mc1-31b-c2",
+ "daf": "31b",
+ "pageReading": "Lines 1-2: end of the previous amud's teaching (brings him to the World to Come); Rabbi Abbahu names Avimi. 2-8: Avimi's five ordained sons, the gate, the water, the psalm. 8-13: Rav Yaakov bar Avuh asks Abaye. 13-18: Rabbi Tarfon and his mother. 18-23: Rav Yosef, Rabbi Yochanan, orphanhood, Abaye's foster mother. 23-36: Rav Asi, Rabbi Yochanan, Rabbi Elazar, the coffin. 36-42: baraita on honor in life and death, Gemara's twelve months. 42-46: baraita on Sage and turgeman, Rava, Mar bar Rav Ashi. 46-48: baraita on fear and honor. 48-49: a dilemma raised, cut off; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yaakov bar Avuh, to Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "רב יוסף כי הוה שמע"
+   },
+   "problem": "The step is the report about Rav Yosef and his mother's footsteps. Rav Yaakov bar Avuh and Abaye do not speak here.",
+   "fix": "Gemara (reporting Rav Yosef)"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling (permitted/forbidden)",
+   "quote": "He said to him: it is permitted.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     29
+    ],
+    "quote": "א\"ל אסור"
+   },
+   "problem": "Rabbi Yochanan answers that leaving the Land is forbidden. The step text reverses the ruling and contradicts its own label.",
+   "fix": "He said to him: it is forbidden."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[6].speaker",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].display.whats",
+    "sugyot[3].display.hint",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].learning.memoryAnchor",
+    "sugyot[3].argumentFlow[7].label",
+    "sugyot[3].argumentFlow[7].text",
+    "sugyot[3].misconceptions[0].correction",
+    "sugyot[3].quizSeeds[1].question",
+    "sugyot[3].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8 names",
+   "quote": "Rav Ashi explains that the father and teacher in the baraita are both the Sage's",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "אלא אמר רבא שם אביו של חכם"
+   },
+   "problem": "Rava and Rav Ashi are exchanged throughout the topic. The answer is Rava's, the lecturer is Mar bar Rav Ashi (line 45), and his speaker says 'So said Rav Ashi' (line 46).",
+   "fix": "Rava gives the answer; Mar bar Rav Ashi says 'Father, my teacher' and his speaker says 'So said Rav Ashi'."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "איזהו מורא ואיזהו כיבוד"
+   },
+   "problem": "The page says nothing about a general rule on doubts; the baraita only defines fear and honor.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states it as a case where the father and another Sage disagree",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     65,
+     65
+    ],
+    "quote": "ולא מכריעו. אם היה אביו וחכם אחר חלוקין"
+   },
+   "problem": "The case of the father and another Sage disagreeing is Rashi's explanation. The Gemara has only the two words of the baraita.",
+   "fix": "Rashi explains it as a case where the father and another Sage disagree."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     18
+    ],
+    "quote": "הגעת לחצי כיבוד כלום זרקה ארנקי בפניך"
+   },
+   "problem": "The lines state no halachic ruling; this is a narrative topic where the study hall puts a question to Rabbi Tarfon.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S2",
+   "rule": "S1 wrong number (lowered, narrow effect)",
+   "quote": "the three stories about the gate and the water",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     8
+    ],
+    "quote": "הוה אתא רבי אבהו קרי אבבא"
+   },
+   "problem": "The page tells two incidents about Avimi, the gate (lines 3-5) and the water (lines 5-8), not three.",
+   "fix": "the two accounts, of the gate and of the water, show how he treated his father.",
+   "doubt": true
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en",
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English wrong",
+   "quote": "to Rabbi Elazar: \"Perhaps, God forbid, he is angry\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22,
+     22
+    ],
+    "quote": "קינה לאסף מיבעי ליה ודרש כך"
+   },
+   "problem": "The English of Rashi 22 and Rashi 38 is exchanged. Line 22 is about 'a lament of Asaph'; line 38 is Rav Asi saying to Rabbi Elazar that perhaps he is angry.",
+   "fix": "Rashi 22: etc. It should have said 'a lament of Asaph'! And he expounded it this way. Rashi 38: to Rabbi Elazar: 'Perhaps, God forbid, he is angry' with me."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en",
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English wrong",
+   "quote": "my teacher\", \"So said my rabbi and teacher\". \"But",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28,
+     28
+    ],
+    "quote": "ויצת אש בציון"
+   },
+   "problem": "The English of Rashi 28 and Rashi 57 is exchanged. Line 28 is the verse end from Lamentations 4 and 'Such as I'; line 57 is 'my teacher, so said my rabbi and teacher. But'.",
+   "fix": "Swap the two English lines back."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[63].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (obligated/exempt)",
+   "quote": "not exempt\" - to honor his father?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     63,
+     63
+    ],
+    "quote": "לאו בר חיובא. לכבד את אביו"
+   },
+   "problem": "The words mean 'not obligated' (to honor his father). 'Not exempt' says the opposite.",
+   "fix": "not obligated\" - to honor his father?"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[3].speaker",
+    "sugyot[3].misconceptions[1].correction",
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S3",
+   "rule": "S2 wrong layer, held at S3",
+   "quote": "The teaching, as quoted in the Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "והני מילי תוך שנים עשר חדש"
+   },
+   "problem": "The twelve-month limit opens with the Gemara's Aramaic 'and these words apply', so it is the Gemara's qualification of the baraita. 'The teaching' leaves a learner thinking it is part of the baraita.",
+   "fix": "Speaker: Gemara.",
+   "doubt": true
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "Rashi explains: if you accept service from him.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "אם תקבל ממנו עבודה"
+   },
+   "problem": "The sentence is a fragment: it does not say what Rashi explains would happen.",
+   "fix": "Rashi explains: he would be upset if you accept service from him."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 200,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Scripture context beyond my own knowledge for the verses Rashi cites (no outside files used)"
+ ]
+}

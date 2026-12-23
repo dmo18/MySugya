@@ -1,0 +1,288 @@
+{
+ "reviewId": "mc1-31b-c4",
+ "daf": "31b",
+ "pageReading": "Lines 1-8: end of Avimi's teaching from 31a (brings him to the World to Come); Rabbi Abbahu says Avimi his son fulfilled honor; five ordained sons, yet Avimi ran to open for him; water and dozing, he stood bent over him; helped, and expounded Mizmor le-Asaf. Lines 8-13: Rav Yaakov bar Avuh asks Abaye about parents serving him; accept from mother, not from father. Lines 13-18: Rabbi Tarfon and his mother's bed; told he has not reached half. Lines 18-23: Rav Yosef and his mother's footsteps; Rabbi Yochanan: fortunate who did not see them; Yochanan and Abaye orphaned; Abaye's 'mother' was his foster mother. Lines 23-36: Rav Asi and his old mother; leaves for Eretz Yisrael; asks Rabbi Yochanan about leaving, then about meeting her; blessing; asks Rabbi Elazar whether Yochanan was angry; hears coffin is coming. Lines 36-42: baraita on honor in life and death; within twelve months. Lines 42-46: baraita on Sage and turgeman; Rava: the Sage's father and teacher; Mar bar Rav Ashi. Lines 46-49: baraita defining fear and honor; a dilemma raised, cut off (catchword).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title",
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.learnerQuestion",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].argumentFlow[5].text",
+    "sugyot[2].argumentFlow[6].speaker",
+    "sugyot[2].argumentFlow[7].speaker",
+    "sugyot[2].argumentFlow[7].text",
+    "sugyot[2].argumentFlow[8].speaker",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].visualizableElements[0].item",
+    "sugyot[2].visualizableElements[1].item",
+    "sugyot[2].visualizableElements[2].item",
+    "sugyot[2].quizSeeds[1].question",
+    "sugyot[2].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged)",
+   "quote": "Rabbi Elazar had an elderly mother",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "אסי הוה ליה ההיא אמא זקינה"
+   },
+   "problem": "Throughout this topic Rav Asi and Rabbi Elazar are exchanged: it is Rav Asi who had the elderly mother, left, asked Rabbi Yochanan and said he would not have left, and Rabbi Elazar who answered him that an angry man would not have blessed him.",
+   "fix": "Exchange the two names through the whole topic: Rav Asi is the son, Rabbi Elazar is the one he consults."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "כגון אבימי ברי קיים מצות כיבוד"
+   },
+   "problem": "The topic is narrative and states no ruling; the bottom line is filled with the takeaway and calls it halacha.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48
+    ],
+    "quote": "איבעיא להו"
+   },
+   "problem": "Nothing on the page says anything about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.resolution"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Mishnah defines both.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46
+    ],
+    "quote": "ת\"ר איזהו מורא ואיזהו כיבוד"
+   },
+   "problem": "The definitions come from a baraita (ת\"ר), not a Mishnah.",
+   "fix": "The baraita defines both."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "another Sage who agrees with his father",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     65
+    ],
+    "quote": "אם היה אביו וחכם אחר חלוקין בדבר הלכה"
+   },
+   "problem": "Rashi's case is a Sage who disagrees with the father; the son must not side with that Sage against him.",
+   "fix": "he should not side with another Sage who disagrees with his father about a halacha."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "A second baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44
+    ],
+    "quote": "אלא אמר רבא שם אביו של חכם"
+   },
+   "problem": "The answer that the Sage's father and teacher are meant is Rava's, not the baraita's.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording: a number that miscounts the accounts",
+   "quote": "the three stories about the gate and the water",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "חד אמר ליה אשקיין מיא"
+   },
+   "problem": "The page tells two things about Avimi here, running to the gate and the water; there are not three stories.",
+   "fix": "the two accounts, at the gate and with the water, show how he treated his father.",
+   "doubt": true
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate its line",
+   "quote": "to honor his father? \"When he would expound at the lecture\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "לא נשתייר משונאי ישראל שריד"
+   },
+   "problem": "The English belongs to a different Rashi line and does not translate this one.",
+   "fix": "this, no survivor would have been left of the haters of Israel [a euphemism for Israel itself]."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[63].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate its line",
+   "quote": "no survivor would have been left of the haters of Israel",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     63
+    ],
+    "quote": "לאו בר חיובא"
+   },
+   "problem": "The English belongs to a different Rashi line and does not translate this one.",
+   "fix": "\"not obligated\" - to honor his father? \"When he would expound at the lecture\" - and he whispers a matter of halacha to the turgeman in the name of Rav Ashi his father, he would say to the turgeman, \"So said Father, my teacher\"."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate its line",
+   "quote": "a disgrace. \"May I be an atonement for his resting place\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "שאני אהוב לאבי ויקיר לאמי"
+   },
+   "problem": "The English belongs to a different Rashi line and does not translate this one.",
+   "fix": "that I am loved by my father and dear to my mother, and they do"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate its line",
+   "quote": "that I am loved by my father and dear to my mother",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48
+    ],
+    "quote": "הריני כפרת משכבו"
+   },
+   "problem": "The English belongs to a different Rashi line and does not translate this one.",
+   "fix": "a disgrace. \"May I be an atonement for his resting place\" - upon me may there come"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate its line",
+   "quote": "\"And his speaker\" - when he announces it to the public",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "יתלה הכבוד באביו"
+   },
+   "problem": "The English belongs to a different Rashi line and does not translate this one.",
+   "fix": "he should rather credit the honor to his father. \"Send me off"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[64].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate its line",
+   "quote": "he should rather credit the honor to his father.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     64
+    ],
+    "quote": "כשהוא משמיע לרבים בשם אומרו"
+   },
+   "problem": "The English belongs to a different Rashi line and does not translate this one.",
+   "fix": "\"And his speaker\" - when he announces it to the public in the name of the one who said it, he says \"So said Rav Ashi\", and does not say \"So said the father and master of the Sage\". \"He does not stand in his place\" - in the place set aside"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 170,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Jerusalem Talmud reference quoted by Rashi: not on the page"
+ ]
+}

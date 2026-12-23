@@ -1,0 +1,104 @@
+{
+ "schemaVersion": "1.1",
+ "standardVersion": "1.2",
+ "module": "kiddushin",
+ "daf": "64b",
+ "candidateFingerprint": "e9447693280775b9c576fdecbff7dbc63f41384abb82c5d0dc8f83997c9b31c3",
+ "layerFingerprints": {
+  "writeup": "520dded3a94be83f0895bbced7d9653d28ef94112618730e2bd524a920cd738e",
+  "rashiEn": "883092ba284bb2e4d86ee627c1640679d59afa0641d60bc7eca2393a5db5b521",
+  "rashiLink": "401ff5c9960b8685368663a6fc94f12da16311b084418e0133b8839d6045634e",
+  "segmentEn": "9671c08474b697c1c433d977134419a109d0b7c960475957cdc67139f77c4be4",
+  "layout": "b1186e366c4af6399c82ce3db2144c7f8dfbe6c34e03448d86d30b87a1d33f00",
+  "rashiHe": "7b0b5452490308549106492a711eeaba14a89f455947f48b70e97438a6f455da"
+ },
+ "reviews": [
+  {
+   "reviewId": "mc1-64b-d1",
+   "contextId": "a55f2dc6b64793594",
+   "role": "confirmation",
+   "candidateFingerprint": "e9447693280775b9c576fdecbff7dbc63f41384abb82c5d0dc8f83997c9b31c3",
+   "reviewerModel": "opus",
+   "agentId": "a55f2dc6b64793594",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 2
+   },
+   "evidence": {
+    "findings": "403a2557249fa1b0821295ffb761d1d2e81c72a46449fbb86843c1add7a0998c",
+    "handback": "52e5d88e0d6ad35bf66f290fe32438f3677331e808b232fd5b0e95d609bb0201",
+    "key": "c14fa391d5100182b634f99b31b2bf9ecdd0f0b45597507ac966402a06b3f5ec"
+   }
+  },
+  {
+   "reviewId": "mc1-64b-d2",
+   "contextId": "af68a9e0d99440ec5",
+   "role": "confirmation",
+   "candidateFingerprint": "e9447693280775b9c576fdecbff7dbc63f41384abb82c5d0dc8f83997c9b31c3",
+   "reviewerModel": "sonnet",
+   "agentId": "af68a9e0d99440ec5",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "47ecb2039943d24b929de8d234930e9180ba363db617a36f100a97d11bdce9ae",
+    "handback": "a8b90b8a16c2dd5f6cd80e0c6c35fdb3299d4f8d28c4e8ce7c9c6c82aeb4c133",
+    "key": "c7c2c1a23d210e6b072ca7561c4062338c3e209aae620c1254d9ef325b067203"
+   }
+  },
+  {
+   "reviewId": "mc1-64b-l1",
+   "contextId": "ab027b158577b6f73",
+   "role": "ledger",
+   "candidateFingerprint": "e9447693280775b9c576fdecbff7dbc63f41384abb82c5d0dc8f83997c9b31c3",
+   "reviewerModel": "opus",
+   "agentId": "ab027b158577b6f73",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "f00ffcc8aa3f37f7650d9f1183eb918077b70e408eb4a22d6f0b6fdb0b801be8",
+    "handback": "5ca3f0ca02d7dc3915743beaa22cd03673b3b6fb2e10df242778c9699610dac0"
+   },
+   "ledgerEntries": 335,
+   "ledgerClaims": 523,
+   "ledgerCheck": "PASS"
+  }
+ ],
+ "adjudicationSha256": "d933dd9ddfe0aca666148b7c5ca4cfcdafc8fd3ea4811724b6ce7137316345ec",
+ "independentRulingsSha256": "1e45aa000276bde03fa1b4df3f009e0658ba8b2fbd3e799701954e586263aed1",
+ "openFindings": {
+  "S1": 0,
+  "S2": 0,
+  "S3": 2
+ },
+ "ownerLayerFlags": [
+  "mc1-64b-d1 F15: segments[kiddushin-064b-l38].en: The gloss takes the fixed time to be a set end date. Rashi 68 to 70 explains it as an occasion whose length is a fixed number of days, such as Pesach, as opposed to a harvest season."
+ ],
+ "limitations": [
+  "New page: written from the Hebrew, then read in full a second time by another reader before the first measured version.",
+  "The Hebrew letters were compared with one scan of the Vilna page by program and by eye at the flagged spots, not letter by letter by a person.",
+  "Planted errors are mechanical, so recall on real errors is lower than recall on planted ones.",
+  "S3 (minor) findings left on the page are logged; they do not fail a page under the standard."
+ ],
+ "notes": [
+  "Sefaria English at Kiddushin 64b:14: a correction was proposed and not made, because the blind outside checkers did not both accept it."
+ ]
+}

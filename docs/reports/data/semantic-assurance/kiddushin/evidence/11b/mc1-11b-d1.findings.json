@@ -1,0 +1,330 @@
+{
+ "reviewId": "mc1-11b-d1",
+ "daf": "11b",
+ "pageReading": "Lines 1-6: against the claim (11a) that all Torah money is Tyrian, the Gemara raises the oath of the judges (claim two silver, admission a peruta) and answers from the comparison to vessels: two, and of importance. Lines 6-8: second tithe; answered by 'money, the money' as inclusion. Lines 8-11: consecrated property, with Shmuel's rule that a maneh's worth redeemed on a peruta's worth is redeemed; answered by money-money from tithe. Lines 11-15: betrothal, Beit Hillel's peruta; is Rav Asi like Beit Shammai? Lines 15-18: restated, Rav Yehuda in the name of Rav Asi: every FIXED sum in the Torah is Tyrian, that of the Sages is provincial. Lines 18-22: what is new, a Mishnah lists the payments in Tyrian maneh. Lines 22-26: the rabbinic half was needed, as in the baraita of one who strikes another: a sela is half a zuz, called isteira. Lines 27-29: Rabbi Shimon ben Lakish explains Beit Shammai by Chizkiyah: she deducts from her redemption. Lines 29-32: this fits a dinar, not a peruta (his argument, per Rashi). Lines 32-34: the Gemara objects, perhaps deduction applies only where a dinar was given. Line 35 is the catchword; the matter is left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[5].speaker",
+    "sugyot[0].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "ואמר שמואל הקדש"
+   },
+   "problem": "The statement about consecrated property worth a maneh is Shmuel's, not Rav Yehuda's.",
+   "fix": "Shmuel, in all three places (speaker: Gemara, citing Shmuel)."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[9].speaker",
+    "sugyot[0].prerequisiteKnowledge[0]",
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "אמר רב יהודה אמר רב אסי"
+   },
+   "problem": "The one who reports in Rav Asi's name is Rav Yehuda, not Shmuel, both here and on the last lines of 11a.",
+   "fix": "Rav Yehuda in the name of Rav Asi, in all three places."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "כל כסף קצוב האמור בתורה"
+   },
+   "problem": "Nothing on the page speaks of doubts or of treating them stringently. The statement is about which coinage a fixed sum means.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "דעבידי אינשי דקרו לפלגא דזוזא איסתירא"
+   },
+   "problem": "The page says only how people speak. It says nothing about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The baraita rules that the payments for a son, a slave",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "תנינא חמש סלעים של בן"
+   },
+   "problem": "The list of payments is a Mishnah that was already learned (the reply is that the second half is what 'we did not learn', דלא תנן). Only the striking case is a baraita. The topic's other fields call the list a Mishnah.",
+   "fix": "The Mishnah rules that the payments for a son, a slave..."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rashi brings three explanations of the act",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56,
+     57
+    ],
+    "quote": "באזנו לשון רבינו הלוי ורבינו הזקן למדנו שהכהו אצל האוזן"
+   },
+   "problem": "Rashi brings two explanations, and the sentence itself lists only two.",
+   "fix": "Rashi brings two explanations of the act"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Chizkiyah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "אי אמרת בשלמא דיהב לה דינר"
+   },
+   "problem": "Chizkiyah's statement ends with 'she deducts from her redemption and leaves'. The argument from a dinar is built on it to explain Beit Shammai; Rashi (entry 68) treats it as Rabbi Shimon ben Lakish's words, which the Gemara interrupts.",
+   "fix": "Rabbi Shimon ben Lakish"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S3",
+   "rule": "S3 speaker label, P5/P8",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     68
+    ],
+    "quote": "ולקמיה מסיק מילתיה ואמר"
+   },
+   "problem": "By Rashi the whole argument 'It is well if you say... can she deduct from a peruta?' belongs to Rabbi Shimon ben Lakish, and the Gemara speaks only from 'but perhaps'. The step and 'The Gemara argues from the deduction to the amount' give both sides to the Gemara, against the topic's own learningBlocker. The Gemara line itself names no speaker, so the lower level is chosen.",
+   "fix": "Speaker: Rabbi Shimon ben Lakish; coreMove: 'The argument goes from the deduction to the amount ... The Gemara objects that ...'",
+   "doubt": true
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "ודלמא ה\"ק רחמנא"
+   },
+   "problem": "The amud ends in an objection with nothing decided, and the topic's own resolution says the discussion continues. No ruling is stated; the field presents an open question as halacha.",
+   "fix": "Leave the field empty."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling, P7",
+   "quote": "he is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "בפרוטה חייב מ\"מ"
+   },
+   "problem": "The Hebrew says he is liable (to swear), not exempt.",
+   "fix": "a peruta, he is liable. In any case, since it teaches \"two"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line, P7",
+   "quote": "them for a sela. \"And he shall give the money and it shall be his\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "קרא דוקא כסף כתיב נהי דמעה"
+   },
+   "problem": "This is the English of entry 43. The Hebrew here says: the verse means silver exactly, granted that a ma'ah.",
+   "fix": "the verse means silver exactly, granted that a ma'ah"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line, P7",
+   "quote": "the verse means silver exactly, granted that a ma'ah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43
+    ],
+    "quote": "בהן סלע: ונתן הכסף וקם לו"
+   },
+   "problem": "This is the English of entry 15. The Hebrew here ends the comment on exchanging for a sela and quotes 'and he shall give the money and it shall be his'.",
+   "fix": "them for a sela. \"And he shall give the money and it shall be his\" -"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line, P7",
+   "quote": "a Tyrian maneh. \"And that of their words was needed, which we did not learn\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "איירי ביה רב אסי כלל: קצוב"
+   },
+   "problem": "This is the English of entry 54. The Hebrew here says Rav Asi was not dealing with it at all, and explains 'fixed'.",
+   "fix": "Rav Asi was not dealing with it at all. \"Fixed\" - where it is said how much it is, such as the fifty of the fine,"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line, P7",
+   "quote": "Rav Asi was not dealing with it at all. \"Fixed\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54
+    ],
+    "quote": "מנה צורי: ושל דבריהם איצטריכא ליה"
+   },
+   "problem": "This is the English of entry 51. The Hebrew here says: a Tyrian maneh; 'and that of their words was needed, which we did not learn' - how much it is, and he teaches us.",
+   "fix": "a Tyrian maneh. \"And that of their words was needed, which we did not learn\" - how much it is; and he teaches us"
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-011b-l18].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 gloss against Rashi",
+   "quote": "<b>in the sacred shekel,</b> which is <b>one hundred dinars in Tyrian</b> coinage",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-011b-l18",
+    "quote": "כּוּלָּם בְּשֶׁקֶל הַקּוֹדֶשׁ,\nבְּמָנֶה צוֹרִי"
+   },
+   "problem": "The added words 'which is' make one sacred shekel equal a hundred dinars. Rashi (entries 53-54) says twenty-five holy shekels make a Tyrian maneh, so a shekel is four dinars.",
+   "fix": "in the sacred shekel, reckoned by the Tyrian maneh (twenty-five shekels to a maneh of one hundred dinars)",
+   "doubt": true
+  },
+  {
+   "id": "F16",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-011b-l29].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 loose gloss",
+   "quote": "the option of redemption does not apply",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-011b-l29",
+    "quote": "לָא תְּיגָרַע כְּלָל"
+   },
+   "problem": "The Hebrew says only that she does not deduct at all. It does not say that she cannot be redeemed.",
+   "fix": "the option of deduction does not apply",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 445,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "Mishnah and baraita citations in the shown English (Shevuot 38b, Ma'aser Sheni 2:8, Bekhorot 49b) and Rashi's cross references, which are not in the packet",
+  "The Hebrew letters against a printed Vilna page",
+  "Verse references were checked from memory only, with no Bible text in the packet"
+ ]
+}

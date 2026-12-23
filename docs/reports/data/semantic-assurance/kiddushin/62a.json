@@ -1,0 +1,103 @@
+{
+ "schemaVersion": "1.1",
+ "standardVersion": "1.2",
+ "module": "kiddushin",
+ "daf": "62a",
+ "candidateFingerprint": "cdb81f7a44779ec12314198804a0afc2a5f84381165a4b314f97ec7f70b9ba74",
+ "layerFingerprints": {
+  "writeup": "5b648a7a997563f7671529618ae9ae4fcdbe5d06b0776b66113fc2a58e728775",
+  "rashiEn": "46049611c627fea18926394eb812fcbf06862126ff92fced255b7d245e65355c",
+  "rashiLink": "7d8e57c46c87a87af0b179459bff67014c83b13029f6da47126e21f00463f3e4",
+  "segmentEn": "e9f719a4973b3830149b1340ead63d978e523c274abbde932a46df43aa398832",
+  "layout": "6385903882325092b4e3add9559937d2449a4f027a780f1e11006a7f9c5e4dd7",
+  "rashiHe": "8db0699bde04aa59386343bf4a09896457a7204030db9c93b1289baf385a5c85"
+ },
+ "reviews": [
+  {
+   "reviewId": "mc1-62a-d1",
+   "contextId": "a4998f0efd7c61f28",
+   "role": "confirmation",
+   "candidateFingerprint": "cdb81f7a44779ec12314198804a0afc2a5f84381165a4b314f97ec7f70b9ba74",
+   "reviewerModel": "opus",
+   "agentId": "a4998f0efd7c61f28",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "f3b55490793f7a29af3bea1104cb97849b9c9804e0ac87f75af76d32d0fe6bed",
+    "handback": "3b6216b6df33d723991100904d5ef9a9394995fed837ad2a17a02be9c1b2510f",
+    "key": "32f71db0d1164c8ce5ce3502984a271a1c751a24a749143bfb05842426b97016"
+   }
+  },
+  {
+   "reviewId": "mc1-62a-d2",
+   "contextId": "a1e4e2e68f2ff4e22",
+   "role": "confirmation",
+   "candidateFingerprint": "cdb81f7a44779ec12314198804a0afc2a5f84381165a4b314f97ec7f70b9ba74",
+   "reviewerModel": "sonnet",
+   "agentId": "a1e4e2e68f2ff4e22",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "847162fd10a3190b93561f0aacf4c1f8bc61e5cd036aba47031b07b507beadfd",
+    "handback": "a48d612b5659e9b5d8f727198dd8a5e717476362d77520b66a1d660b167c3e59",
+    "key": "f5c27d546700c01a72419ff523908b5063f2f06463123d163fdcba92d9820762"
+   }
+  },
+  {
+   "reviewId": "mc1-62a-l1",
+   "contextId": "aa2bdb6f5f42435b9",
+   "role": "ledger",
+   "candidateFingerprint": "cdb81f7a44779ec12314198804a0afc2a5f84381165a4b314f97ec7f70b9ba74",
+   "reviewerModel": "opus",
+   "agentId": "aa2bdb6f5f42435b9",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "f4a378ebecf444d016fcedf3eac00a4b9d54b6f06a57fc4abf0e6e815d905a39",
+    "handback": "1d4d86cc47640f79befdaa943ace3a931243aef5e191cef20d37523e920b4954"
+   },
+   "ledgerEntries": 344,
+   "ledgerClaims": 491,
+   "ledgerCheck": "PASS"
+  }
+ ],
+ "adjudicationSha256": "400aeb6e0b1e9b1ed51b5c2d6afba11788468aa03c2df359c841eefba6e7a0a6",
+ "independentRulingsSha256": "65de2b8751795818f907896d55ddf3e1d711e4be2ab8cbd22d0db3f0309c2d8b",
+ "openFindings": {
+  "S1": 0,
+  "S2": 0,
+  "S3": 2
+ },
+ "ownerLayerFlags": [
+  "mc1-62a-d1 F18: segments[kiddushin-062a-l12].en: All the quoted words are in Numbers 19:12. Verse 11 (one who touches a corpse is impure seven days) is not quoted. The range is loose, not false.",
+  "mc1-62a-d2 F11: segments[kiddushin-062a-l12].en: The quoted words are all from Numbers 19:12; 19:11 is not part of the quotation."
+ ],
+ "limitations": [
+  "New page: written from the Hebrew, then read in full a second time by another reader before the first measured version.",
+  "The Hebrew letters were compared with one scan of the Vilna page by program and by eye at the flagged spots, not letter by letter by a person.",
+  "Planted errors are mechanical, so recall on real errors is lower than recall on planted ones.",
+  "S3 (minor) findings left on the page are logged; they do not fail a page under the standard."
+ ],
+ "notes": []
+}

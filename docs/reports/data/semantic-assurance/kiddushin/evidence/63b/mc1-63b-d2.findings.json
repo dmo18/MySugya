@@ -1,0 +1,244 @@
+{
+ "reviewId": "mc1-63b-d2",
+ "daf": "63b",
+ "pageReading": "L1-11: Gemara continues from 63a: 'al menat she-yirtzeh abba' as 'that father be silent'; the last clause (L1-3) is difficult since he was already silent, so 'that father not object' (L3-4); then first clause has one reason and middle/last another (L4-5). R. Yannai: yes (L5). Reish Lakish: hence for R. Yannai we force two reasons and one tanna rather than two tannaim and one reason (L5-8). Rav Yosef bar Ami: one reason, no objection for thirty days (L8-11). L11-15 Mishnah: father does not know to whom he betrothed his daughter; one claimant believed; two both give get, or one gives get and one marries. L16-31 Gemara: Rav: believed for get, not to marry (L16-18, with Gemara's reasons). Rav Asi: also to marry, but concedes for a woman who says it (L18-21). Challenge to Rav from the Mishnah, answered that another claimant makes him fear (L22-24). Baraita like Rav Asi, with later claimant and the woman's case (L24-31). L31-49: question of stoning on his word; Rav no, Rav Asi yes (L31-35); Rav Asi concedes for a woman's own word (L36-37), calls his teachings roof-breakers, raises an a fortiori and rejects it (L37-42); Rav Chisda: stone in neither, following his view on a father stating ages (L42-46); baraita like Rav Chisda begins (L46-48), cut off; catchword L49.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].argumentFlow[4].speaker",
+    "sugyot[0].argumentFlow[5].text",
+    "sugyot[0].argumentFlow[6].speaker",
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].quizSeeds[1].question",
+    "sugyot[0].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yosef bar Ami accepts this: yes",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "ינאי אין אמר ריש"
+   },
+   "problem": "Rabbi Yannai and Rav Yosef bar Ami are exchanged: it is Rabbi Yannai who says \"yes\" (two explanations), Reish Lakish draws the inference from Rabbi Yannai, and Rav Yosef bar Ami says it is one explanation with thirty days. This also contradicts the page summary and the shown English.",
+   "fix": "Swap the two names back: Rabbi Yannai says yes; Reish Lakish infers from Rabbi Yannai; Rav Yosef bar Ami explains one reason, no objection for thirty days."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "שניהם נותנים גט"
+   },
+   "problem": "The Mishnah states only what is done in this case; nothing on the page makes it the source of a general rule about doubts.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The baraita says that if they wish",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15
+    ],
+    "quote": "ואם רצו אחד נותן גט ואחד כונס"
+   },
+   "problem": "The words about one giving a get and the other marrying are in the Mishnah, not in a baraita.",
+   "fix": "\"The Mishnah says that if they wish, one gives a get and the other marries her.\""
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "where one of three men may marry her",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "וזה אמר אני קידשתיה שניהם"
+   },
+   "problem": "The Mishnah has two claimants, not three; likewise the get/marriage claim has two parts and there are two cases (father, woman), not three.",
+   "fix": "\"one of two men\", \"one of the two\", \"two parts\", \"two cases\"."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line on an undecided dispute",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "תניא כוותיה דרב אסי"
+   },
+   "problem": "The page states no ruling for Rav; it is a dispute with Rav Asi, and the baraita quoted agrees with Rav Asi.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[1].text"
+   ],
+   "severity": "S3",
+   "rule": "P5 explanation put in the mouth of a named speaker",
+   "quote": "He is believed to give a get, because a person does not sin when it is not for himself.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "ואין נאמן לכנוס אימא יצרו תוקפו"
+   },
+   "problem": "The reasons read as the Gemara explaining Rav's statement (a question and \"say that...\"), not as words of Rav.",
+   "fix": "Speaker: \"Gemara, explaining Rav\".",
+   "doubt": true
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "ואמר רב אסי הני שמעתתא דידי"
+   },
+   "problem": "The a fortiori challenge is Rav Asi continuing about his own teachings; no baraita is cited there.",
+   "fix": "Speaker: \"Rav Asi\"."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "it believed him to make her permitted",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "לאב לאיסורא לקטלא לא הימניה"
+   },
+   "problem": "Rav says the father is believed to make her forbidden (לאיסורא), not permitted.",
+   "fix": "\"Rav says it believed him to make her forbidden but not to put her to death.\""
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en",
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation: helper English exchanged between lines",
+   "quote": "him, and will contradict anyone who comes to say further,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "שמיחה: והא שתיק ליה"
+   },
+   "problem": "The English of Rashi lines 2 and 50 is exchanged; neither translates its own Hebrew line.",
+   "fix": "Swap the two English texts back."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en",
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation: helper English exchanged between lines",
+   "quote": "and his opponent, who lied, is afraid to marry her",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "שניהם נותנים גט"
+   },
+   "problem": "The English of Rashi lines 29 and 43 is exchanged; neither translates its own Hebrew line.",
+   "fix": "Swap the two English texts back."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[67].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "she has made herself a permitted item",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     67
+    ],
+    "quote": "דשויתא לנפשה חתיכה דאיסורא"
+   },
+   "problem": "חתיכה דאיסורא means a forbidden item, not a permitted one.",
+   "fix": "\"she has made herself a forbidden item\"."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 170,
+  "rashiLinesChecked": 73,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Deuteronomy verse number in Rashi 57 checked from memory only",
+  "Scan of the printed page not available; only packet lines used"
+ ]
+}

@@ -1,0 +1,318 @@
+{
+ "reviewId": "mc1-25a-c4",
+ "daf": "25a",
+ "pageReading": "Lines 1-2: end of the rule of the extra finger (begun on 24b by Rav Chiya bar Ashi in Rav's name); the slave goes free, Rav Huna: when counted on the back of the hand. Lines 2-12: elders of Nezonya miss Rav Chisda's lecture, he sends Rav Hamnuna to ban them; they ask about a slave castrated in the testicles, he cannot answer (Karnuna). Lines 12-21: Rav Chisda: it is a baraita on the mishna of twenty-four limb tips (R. Yehuda: also a man's nipples); slave goes free for all; Rabbi adds castration, ben Azzai the tongue; castration must mean testicles. Lines 21-27: does Rabbi not include the tongue? sprinkling on the mouth, lips, two baraitot about the tongue; so Rabbi: castration and all the more the tongue, ben Azzai: tongue not castration, 'also' refers to the first tanna; order kept because a mishna does not move. Lines 27-36: Ulla: tongue exposed for impurity, hidden for immersion, dispute only for sprinkling; reading of Numbers 19:19; why each does not compare otherwise. Lines 36-40: maidservant with a bone between her teeth; water need not enter but the place must be fit (Rabbi Zeira). Line 41: catchword ketannaei.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[6].speaker",
+    "sugyot[1].argumentFlow[6].text",
+    "sugyot[1].argumentFlow[7].speaker",
+    "sugyot[1].argumentFlow[8].speaker",
+    "sugyot[1].argumentFlow[13].speaker",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].visualizableElements[1].item",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8",
+   "quote": "Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "לפירקיה דרב חסדא"
+   },
+   "problem": "The lecture, the order to Rav Hamnuna, the answer about the baraita and the analysis of it belong to Rav Chisda, not Rabbi Yehuda.",
+   "fix": "Rav Chisda"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].argumentFlow[11].speaker",
+    "sugyot[1].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8",
+   "quote": "Rav Chisda HaNasi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "ותני עלה בכולם עבד יוצא בהם לחירות רבי אומר"
+   },
+   "problem": "The one who adds castration in the baraita is Rabbi (Yehuda HaNasi); there is no Rav Chisda HaNasi.",
+   "fix": "Rabbi Yehuda HaNasi"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[9].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Chisda, in the mishna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "רבי יהודה אומר אף שבאיש"
+   },
+   "problem": "The mishna's opinion about a man's nipples is Rabbi Yehuda's.",
+   "fix": "Rabbi Yehuda, in the mishna"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong number",
+   "quote": "seven fingers",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "יתרת וחתכה"
+   },
+   "problem": "One extra finger on a hand makes six fingers, not seven.",
+   "fix": "a hand with six fingers"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "he agrees with Rabbi Yehuda HaNasi about castration",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "בן עזאי אמר לשון אבל סירוס"
+   },
+   "problem": "The Gemara concludes that ben Azzai does not include castration, so he disagrees with Rabbi about it.",
+   "fix": "he disagrees with Rabbi Yehuda HaNasi about castration"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[8].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states: to the twenty-four tips of limbs",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53
+    ],
+    "quote": "קאי אעשרים וארבעה המנויין אצל נגעים"
+   },
+   "problem": "The Gemara says only אקמייתא; the reference to the twenty-four tips is Rashi's explanation.",
+   "fix": "Rashi explains: to the twenty-four tips of limbs"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "אלא רבי אומר סירוס ולא מיבעיא לשון"
+   },
+   "problem": "The page states no halachic decision; this is only an explanation of Rabbi's opinion in a dispute with ben Azzai.",
+   "fix": "(empty)"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added statement",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "לא נחלקו אלא לענין הזאה"
+   },
+   "problem": "Nothing on the page speaks of doubt or a rule of stringency.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Ravin, in the name of Rav Adda, in the name of Rabbi Yitzchak",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "נהי דביאת מים לא בעינן"
+   },
+   "problem": "Ravin's report is only the incident; the answer to the difficulty is the Gemara's.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term / P7",
+   "quote": "the pure person",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "טמא: רבי אומר היזה"
+   },
+   "problem": "Rashi says the mouth is that of the impure person (של טמא).",
+   "fix": "the impure person"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "to be counted by Rabbi [Yehuda HaNasi] in the Tosefta, because they are",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "הסירוס יליף לה: אין מטמאין"
+   },
+   "problem": "This English belongs to Rashi line 25; line 10 says that he derives it, then quotes 'do not become impure'.",
+   "fix": "castration\", that he derives it. \"Do not become impure"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "that he derives it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "ליה לרבי למנות בתוספתא דבהדיא"
+   },
+   "problem": "This English belongs to Rashi line 10; line 25 says Rabbi did not need to count it in the Tosefta because it is explicit.",
+   "fix": "to be counted by Rabbi [Yehuda HaNasi] in the Tosefta, because they are"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "since at times they are hidden by his closing them tight.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "אומר אף הסירוס. מוסיף על אלו"
+   },
+   "problem": "This English belongs to Rashi line 41.",
+   "fix": "says: also castration\" - he adds to these"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "says: also castration\" - he adds to these",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "הואיל ופעמים הם טמונות"
+   },
+   "problem": "This English belongs to Rashi line 23.",
+   "fix": "since at times they are hidden by his closing them tight."
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "glossary[5].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "Touching it makes a person impure.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "אצל השרץ"
+   },
+   "problem": "Only a dead sheretz (of the listed kinds) gives impurity; the gloss does not say it is dead.",
+   "fix": "A creeping creature. Touching a dead one of the listed kinds makes a person impure.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 711,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 22
+ },
+ "notChecked": [
+  "Printed Vilna page scan and Tosafot",
+  "Outside verification of the Sefaria verse numbers beyond memory of the verses"
+ ]
+}

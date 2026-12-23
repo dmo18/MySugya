@@ -1,0 +1,318 @@
+{
+ "reviewId": "mc1-5b-c2",
+ "daf": "5b",
+ "pageReading": "Lines 1-14: end of the kal vachomer for chuppah (continued from 5a); money (redeems hekdesh and maaser sheni), intercourse (yevamah), common side of the two, objection great benefit, document (releases), common side of all three, objection against her will; reply for Rav Huna that money in marriage is not against her will. 15-24: Rava's two refutations (three not four; chuppah completes only after kiddushin); Abaye answers both, saying Rav Huna too argues from completing after money. 24-39: baraita on betrothal with money; Rav Pappa's contradiction; first clause exact / second incidental rejected; reread (as if she gave), or he gave and she spoke is doubtful, rabbinically. 39-48: Shmuel's wordings for betrothal and divorce; Rav Pappa asks Abaye about unclear handles from the nazir case; answer: he said 'to me'; question what it teaches, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].display.title",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Huna, to Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "א\"ל אביי הא דקאמרת"
+   },
+   "problem": "The two answers to Rava are Abaye's (Abaye said to him), not Rav Huna's; the topic credits them to Rav Huna throughout.",
+   "fix": "Speaker: Abaye, to Rava; say Abaye answers both refutations."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged)",
+   "quote": "Abaye too is saying this",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "רב הונא נמי ה\"ק"
+   },
+   "problem": "Abaye says that Rav Huna too is saying this; the write-up exchanges the two, calling the money/chuppah argument Abaye's.",
+   "fix": "Rav Huna too is saying this; it is Rav Huna's argument, and the question is whether Rava's points refute Rav Huna."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].text",
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "What is special about what these three share?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "מה לצד השוה שבהן שכן הנאתן"
+   },
+   "problem": "At this stage the shared side is of money and intercourse only, two modes; the document is brought only afterwards.",
+   "fix": "What is special about what these two (money and intercourse) share? In display.whats: what the two share."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "כסף מיהא באישות לא אשכחן"
+   },
+   "problem": "The lines state no ruling (the topic's own resolution says so); this is a derivation inside an argument that is still being challenged.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that we need \"when a man takes\".",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "נעשה כמי שנתנה היא ואמרה היא"
+   },
+   "problem": "The Gemara here does not cite 'when a man takes'; that reason is Rashi's.",
+   "fix": "Rashi explains that we need \"when a man takes\"."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "You are hereby forbidden to any man",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42
+    ],
+    "quote": "הרי את מותרת לכל אדם"
+   },
+   "problem": "The Hebrew says permitted to any man, the opposite of forbidden.",
+   "fix": "You are hereby permitted to any man"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47
+    ],
+    "quote": "הכא במאי עסקינן דאמר לי"
+   },
+   "problem": "The answer to Rav Pappa's question about Shmuel is given by Abaye (the one asked) / the Gemara, not by Shmuel.",
+   "fix": "Abaye (or Gemara)"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47
+    ],
+    "quote": "מאי קמ\"ל הני"
+   },
+   "problem": "Nothing on the page says anything about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "\"There is no room for concern here\" - there is not here even",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "ביבמה ושטר בגירושין"
+   },
+   "problem": "The English does not translate this printed line; it belongs to another line (lines exchanged).",
+   "fix": "with a yevamah, and a document in divorce, and money with a Hebrew maidservant. \"Money in marriage, at least, we have not"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "with a yevamah, and a document in divorce",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "אין כאן בית מיחוש"
+   },
+   "problem": "The English does not translate this printed line; it belongs to another line (lines exchanged).",
+   "fix": "\"There is no room for concern here\" - there is not here even"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "after kiddushin, how do you come to derive",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "ואפ\"ה קונה כאן"
+   },
+   "problem": "The English does not translate this printed line; it belongs to another line (lines exchanged).",
+   "fix": "found elsewhere against her will\" - and even so it acquires here, even against her will, as when a father accepts"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "and even so it acquires here",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "לאחר קידושין היאך"
+   },
+   "problem": "The English does not translate this printed line; it belongs to another line (lines exchanged).",
+   "fix": "after kiddushin, how do you come to derive"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "the matter, even though it does not clearly show a grip of full",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "חופה שלא ע\"י קידושין"
+   },
+   "problem": "The English does not translate this printed line; it belongs to another line (lines exchanged).",
+   "fix": "chuppah that is not by way of kiddushin from chuppah that is by way of"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "chuppah that is not by way of kiddushin from chuppah that is by way of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "הדבר אע\"פ שאינו מוכיח"
+   },
+   "problem": "The English does not translate this printed line; it belongs to another line (lines exchanged).",
+   "fix": "the matter, even though it does not clearly show a grip of full"
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-005b-l15].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "One</b> opinion is <b>that we learned",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-005b-l15",
+    "quote": "חֲדָא, דְּ״שָׁלֹשׁ״"
+   },
+   "problem": "חדא means one refutation, not one opinion.",
+   "fix": "One refutation is that we learned"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 190,
+  "rashiLinesChecked": 43,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Verse wording and chapter references beyond what the page and Rashi show",
+  "Screen layout"
+ ]
+}
