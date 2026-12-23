@@ -30,8 +30,8 @@ check(all(rn.NEGATIVE.search(w) for w in ("ולא", "דאין לו", "שאינו
 check(not any(rn.NEGATIVE.search(w) for w in ("הלאה", "מלאכה", "אלף", "אינש")), "words that only contain the letters do not")
 
 dgs = sorted(neg)
-two = {"module": "m", "daf": "2a", "checks": [{"agentId": "a", "model": "opus", "comments": dgs},
-                                              {"agentId": "b", "model": "sonnet", "comments": dgs}]}
+two = {"module": "m", "daf": "2a", "checks": [{"agentId": "a", "model": "opus", "date": "2026-12-22", "comments": dgs},
+                                              {"agentId": "b", "model": "sonnet", "date": "2026-12-22", "comments": dgs}]}
 content, rec = {"2a": {"rashiLines": RASHI}}, {"2a": {}}
 check(rn.problems("m", content, rec, {"2a": two}) == [], "read by two models passes")
 check(len(rn.problems("m", content, rec, {"2a": None})) == 2, "never read fails")
@@ -47,6 +47,31 @@ check(rn.problems("m", {"2a": {"rashiLines": other}}, rec, {"2a": two}) == [], "
 check(rn.problems("m", content, {"2a": {"withdrawn": {"date": "x"}}}, {}) == [], "a withdrawn page is not asked for")
 check(rn.problems("m", content, {}, {}) == [], "a page without a record is not asked for")
 check(rn.problems("m", content, rec, {"2a": dict(two, daf="3a")}) != [], "a file of another page is refused")
+
+# A reading from PLANTED_FROM on needs its planted-error score.
+dated = lambda **k: {**two, "checks": [dict(c, date="2026-12-24", **k) for c in two["checks"]]}
+for pl, ok in (({}, False), ({"caught": 3, "of": 5}, False), ({"caught": 3, "of": 3}, False), ({"caught": 6, "of": 5}, False), ({"caught": 4, "of": 5}, True)):
+    check((rn.problems("m", content, rec, {"2a": dated(planted=pl)}) == []) is ok, f"score {pl} {'counts' if ok else 'does not count'}")
+check(not rn.counts({"agentId": "a", "model": "opus", "date": ""}) and rn.counts({"agentId": "a", "model": "opus", "date": "2026-12-23"}),
+      "only a dated older reading counts without a score")
+told = dated(planted={"caught": 5, "of": 5})
+told["checks"][0] = dict(told["checks"][0], comments=dgs[1:], reported=dgs[:1])
+later = {**told, "checks": [*told["checks"], dict(two["checks"][0], agentId="c")]}
+check(len(rn.problems("m", content, rec, {"2a": told})) == 1, "a reported comment is open")
+check(len(rn.problems("m", content, rec, {"2a": later})) == 1, "a later reader who finds nothing does not close it")
+for v, sev, open_ in (("REJECTED", None, 0), ("CONFIRMED", "S3", 0), ("CONFIRMED", "S2", 1)):
+    ruled = {**later, "rulings": [{"digest": dgs[0], "agentId": "j", "model": "sonnet", "verdict": v, "severity": sev, "reason": "r"}]}
+    check(len(rn.problems("m", content, rec, {"2a": ruled})) == open_, f"a ruling {v} {sev} {'keeps it open' if open_ else 'closes it'}")
+rows = [(f"{i}a", f"d{i}", 1, 2, "לא", f"it is not number {i}") for i in range(8)] + [("9a", "q", 1, 2, "לא", "is it not only so?")]
+planted = rn.plant(rows, rn.random.Random(1))
+check(len(planted) == rn.MIN_PLANTS and all(i < 8 and v == f"it is number {i}" for i, v in planted.items()), "a planted error drops one not", planted)
+key = {"module": "m", "sheet": [{"daf": "2a", "lines": "1-3", "planted": "x"}, {"daf": "2a", "lines": "3-5"},
+                                 {"daf": "2b", "lines": "1-3", "planted": "x"}, {"daf": "2b", "lines": "7-9"}]}
+hit = lambda d, l, s="S1": {"daf": d, "lines": l, "severity": s}
+check(rn.score(key, [hit("2a", "3")]) == ({("2a", 1, 3)}, {("2b", 1, 3)}, set()), "a finding on a shared line answers for the planted error")
+check(rn.score(key, [hit("2a", "3-5")]) == ({("2a", 1, 3)}, {("2b", 1, 3)}, {("2a", 3, 5)}), "a report of the comment beside it keeps that one open")
+check(rn.score(key, [hit("2a", "1", "S3"), hit("2b", "8-9", "S2")])[1:] == ({("2a", 1, 3), ("2b", 1, 3)}, {("2b", 7, 9)}),
+      "a minor finding catches nothing, and a report elsewhere keeps its comment open")
 
 late = {("2a", dgs[0])}
 one = {**two, "checks": [dict(c, comments=dgs[1:]) for c in two["checks"]]}

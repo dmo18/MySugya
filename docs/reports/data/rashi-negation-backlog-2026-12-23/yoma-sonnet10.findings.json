@@ -1,0 +1,60 @@
+{
+ "read": 7,
+ "findings": [
+  {
+   "module": "yoma",
+   "daf": "88a",
+   "lines": "4-18",
+   "severity": "S1",
+   "hebrew": "אין מותר / לטבול אלא ימתין",
+   "english": "he is permitted / to immerse, but rather waits",
+   "problem": "Negation lost: forbidden became permitted.",
+   "fix": "he is not permitted to immerse, but rather waits",
+   "doubt": false
+  },
+  {
+   "module": "yoma",
+   "daf": "88a",
+   "lines": "33-44",
+   "severity": "S1",
+   "hebrew": "ולאו היינו הך רבנן דלעיל",
+   "english": "and this is the same as the Rabbis mentioned above",
+   "problem": "Negation lost: says they are the same Rabbis.",
+   "fix": "and these are not the same Rabbis as those mentioned above",
+   "doubt": false
+  },
+  {
+   "module": "yoma",
+   "daf": "88a",
+   "lines": "44-45",
+   "severity": "S1",
+   "hebrew": "לא ירחוץ",
+   "english": "'he shall wash'",
+   "problem": "Quoted heading loses its negation.",
+   "fix": "'he shall not wash'",
+   "doubt": false
+  },
+  {
+   "module": "yoma",
+   "daf": "88a",
+   "lines": "46-49",
+   "severity": "S1",
+   "hebrew": "דלרבנן טבילה בזמנה לאו מצוה",
+   "english": "since the Rabbis hold immersion at its proper time is a mitzvah",
+   "problem": "Negation lost: opposite position attributed to the Rabbis.",
+   "fix": "since the Rabbis hold immersion at its proper time is not a mitzvah",
+   "doubt": false
+  },
+  {
+   "module": "yoma",
+   "daf": "88a",
+   "lines": "65-66",
+   "severity": "S2",
+   "hebrew": "ולא נתענה בזאת",
+   "english": "and he did fast in this",
+   "problem": "Negation lost: he did not suffer/fast in this.",
+   "fix": "and he did not have to fast (suffer) in this",
+   "doubt": false
+  }
+ ]
+}

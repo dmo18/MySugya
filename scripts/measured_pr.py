@@ -30,7 +30,7 @@ Work folder layout (one per amud, WORK/<daf>/), every name fixed:
                               ledgerRulings: {"<topic>|<path>": ruling}})
   packet-<name>.json        the clean packet of each reviewed version
   negation-check.json       who read the page's Rashi comments with a negative
-                            whole (scripts/rashi_negation_check.py record --out);
+                            whole (scripts/rashi_negation_check.py record --work);
                             only needed for comments main does not hold as read
   files/<repo path>         any other file the write-up PR carries, copied as
                             is (for example verification/<module>/structure_exceptions.json

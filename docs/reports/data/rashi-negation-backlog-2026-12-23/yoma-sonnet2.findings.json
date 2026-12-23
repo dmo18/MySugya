@@ -1,0 +1,60 @@
+{
+ "read": 90,
+ "findings": [
+  {
+   "module": "yoma",
+   "daf": "17a",
+   "lines": "27-30",
+   "severity": "S1",
+   "hebrew": "מינה מדות לאו ר' יהודה היא",
+   "english": "this that Middot is Rabbi Yehuda's view",
+   "problem": "The negative (lav) is lost: the English says Middot is Rabbi Yehuda's view.",
+   "fix": "[learn] from this that Middot is not Rabbi Yehuda's view",
+   "doubt": false
+  },
+  {
+   "module": "yoma",
+   "daf": "18b",
+   "lines": "1-2",
+   "severity": "S1",
+   "hebrew": "לא יאכל",
+   "english": "'He shall eat",
+   "problem": "The quoted words lose their negative.",
+   "fix": "'He shall not eat",
+   "doubt": false
+  },
+  {
+   "module": "yoma",
+   "daf": "19a",
+   "lines": "10-11",
+   "severity": "S1",
+   "hebrew": "לא ידעתי למה נקרא שמם כך",
+   "english": "I do know why they were called by these names",
+   "problem": "The negative is lost; Rashi says he does not know.",
+   "fix": "I do not know why they were called by these names",
+   "doubt": false
+  },
+  {
+   "module": "yoma",
+   "daf": "19b",
+   "lines": "7-9",
+   "severity": "S1",
+   "hebrew": "הן לא יאמינו לי",
+   "english": "behold, they will believe me",
+   "problem": "The verse's negative is lost.",
+   "fix": "behold, they will not believe me",
+   "doubt": false
+  },
+  {
+   "module": "yoma",
+   "daf": "23a",
+   "lines": "6-8",
+   "severity": "S1",
+   "hebrew": "שאינן יושבין עם שאר בני אדם",
+   "english": "who do sit among other people",
+   "problem": "The negative is lost, and it contradicts 'but lie or sit alone'.",
+   "fix": "who do not sit among other people",
+   "doubt": false
+  }
+ ]
+}

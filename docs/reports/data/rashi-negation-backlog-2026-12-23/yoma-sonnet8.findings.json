@@ -1,0 +1,104 @@
+{
+ "read": 90,
+ "findings": [
+  {
+   "module": "yoma",
+   "daf": "41b",
+   "lines": "54-58",
+   "severity": "S1",
+   "hebrew": "אין לשון קשור עליהם",
+   "english": "have the thread tied on them.",
+   "problem": "The negative אין is lost.",
+   "fix": "there is no strip [of scarlet] tied on them.",
+   "doubt": false
+  },
+  {
+   "module": "yoma",
+   "daf": "71b",
+   "lines": "44-47",
+   "severity": "S1",
+   "hebrew": "לא יבא אל המקדש",
+   "english": "may enter the Sanctuary.",
+   "problem": "Negative lost: the verse bars entry.",
+   "fix": "may not enter the Sanctuary.",
+   "doubt": false
+  },
+  {
+   "module": "yoma",
+   "daf": "72b",
+   "lines": "65-71",
+   "severity": "S1",
+   "hebrew": "אין דומות זו לזו",
+   "english": "that are alike",
+   "problem": "Negative lost: the two designs differ.",
+   "fix": "that are not alike",
+   "doubt": false
+  },
+  {
+   "module": "yoma",
+   "daf": "73b",
+   "lines": "4-5",
+   "severity": "S1",
+   "hebrew": "הם שלא ביחנו",
+   "english": "'They did examine'",
+   "problem": "Negative lost.",
+   "fix": "'They did not examine'",
+   "doubt": false
+  },
+  {
+   "module": "yoma",
+   "daf": "77b",
+   "lines": "44-49",
+   "severity": "S1",
+   "hebrew": "דאינו נראה כמלבוש אלא כנושא על כתיפו",
+   "english": "since it does look like a garment but rather like carrying it on his shoulder",
+   "problem": "Negative lost.",
+   "fix": "since it does not look like a garment but rather like carrying it on his shoulder",
+   "doubt": false
+  },
+  {
+   "module": "yoma",
+   "daf": "75a",
+   "lines": "9-11",
+   "severity": "S2",
+   "hebrew": "לא פרצי בהו",
+   "english": "'They were promiscuous with them'",
+   "problem": "The quoted heading drops the negative and contradicts its own gloss.",
+   "fix": "'They were not promiscuous with them'",
+   "doubt": false
+  },
+  {
+   "module": "yoma",
+   "daf": "53b",
+   "lines": "32-36",
+   "severity": "S2",
+   "hebrew": "לא היה שם אלא כן אחד",
+   "english": "there was not there but one stand",
+   "problem": "'Not ... but' keeps the negative with the restriction and can be read as more than one stand.",
+   "fix": "there was only one stand there",
+   "doubt": true
+  },
+  {
+   "module": "yoma",
+   "daf": "70b",
+   "lines": "27-28",
+   "severity": "S2",
+   "hebrew": "אינו מכפר וכו'",
+   "english": "atones only [for something that has awareness]",
+   "problem": "The quoted words are negative; English turns them into an affirmative with an added 'only'.",
+   "fix": "'does not atone' etc.",
+   "doubt": true
+  },
+  {
+   "module": "yoma",
+   "daf": "78b",
+   "lines": "22-24",
+   "severity": "S2",
+   "hebrew": "לא אפשר מאתמול",
+   "english": "'not' 'possible from yesterday'",
+   "problem": "Apparently a rhetorical question (could it not be done yesterday?) read as a flat statement that it was not possible.",
+   "fix": "'Was it not possible from yesterday?'",
+   "doubt": true
+  }
+ ]
+}
