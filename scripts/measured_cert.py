@@ -353,6 +353,14 @@ POLARITY = [
     ("accepts", "rejects"), ("lenient", "stringent"), ("permits", "forbids"), ("liable", "exempt"),
     ("agrees", "disagrees"), ("indispensable", "dispensable"), ("individual", "communal"),
 ]
+# Seed scheme 2 (2026-12-22): Yoma 51b printed "there was not there / only one
+# curtain" for "there was only one curtain", and both final reviewers passed
+# it. Until then a planted Rashi error was a line exchanged with a distant one
+# or one of the POLARITY words, never a "not" lost or added. A key made
+# before then carries no seedScheme and still recomputes under scheme 1.
+SEED_SCHEME = 2
+RASHI_NOT = re.compile(r"\b(is|was|are|were|will|does|did|can|may|should|would|must|has|have|do) not (?!only\b)")
+RASHI_ONLY = re.compile(r"\b(is|was|are|were) only\b")
 LAYER_WORDS = [("baraita", "Mishnah"), ("Mishnah", "baraita"), ("Rashi explains", "The Gemara states"), ("the verse", "the Mishnah")]
 BEYOND_PAGE = [
     " This became the accepted practice in later generations.",
@@ -404,7 +412,7 @@ def _prose_fields(authored: Dict[str, Any]) -> List[Tuple[str, str]]:
     return [(p, v) for p, v in out if not PROSE_SKIP.search(p)]
 
 
-def _candidates(packet: Dict[str, Any], rng: random.Random) -> List[Dict[str, Any]]:
+def _candidates(packet: Dict[str, Any], rng: random.Random, scheme: int = SEED_SCHEME) -> List[Dict[str, Any]]:
     """Every applicable planted-error instance, as edit lists over the packet."""
     cands: List[Dict[str, Any]] = []
     for t in packet["writeup"]["sugyot"]:
@@ -499,6 +507,17 @@ def _candidates(packet: Dict[str, Any], rng: random.Random) -> List[Dict[str, An
             for x, y in ((a, b), (b, a)):
                 if re.search(rf"\b{x}\b", r["en"]) and not re.search(rf"\b{y}\b", r["en"]):
                     cands.append({"kind": "rashi-polarity", "severity": "S1", "layer": "rashiEn", "edits": [(f"rashi[{r['n']}].en", r["en"], re.sub(rf"\b{x}\b", y, r["en"], count=1))]})
+    if scheme >= 2:
+        # A question can carry its "not" either way ("is it not ...?"), so a
+        # line in or beside one is left alone.
+        asks = {r["n"] for r in rashi if "?" in (r.get("en") or "")}
+        for r in long_r:
+            if asks & {r["n"] - 1, r["n"], r["n"] + 1}:
+                continue
+            for rx, to in ((RASHI_NOT, r"\1 "), (RASHI_ONLY, r"\1 not only")):
+                if rx.search(r["en"]):
+                    cands.append({"kind": "rashi-negation", "severity": "S1", "layer": "rashiEn",
+                                  "edits": [(f"rashi[{r['n']}].en", r["en"], rx.sub(to, r["en"], count=1))]})
     return cands
 
 
@@ -511,9 +530,10 @@ def _apply(packet: Dict[str, Any], path: str, value: Any) -> None:
     _set(packet["writeup"]["sugyot"][int(m.group(1))]["authored"], m.group(2), value)
 
 
-def seed_packet(packet: Dict[str, Any], rng_seed: int, writeup_count: int = 7, rashi_count: int = 3) -> Tuple[Dict[str, Any], Dict[str, Any]]:
+def seed_packet(packet: Dict[str, Any], rng_seed: int, writeup_count: int = 7, rashi_count: int = 3,
+                scheme: int = SEED_SCHEME) -> Tuple[Dict[str, Any], Dict[str, Any]]:
     rng = random.Random(rng_seed)
-    cands = _candidates(packet, rng)
+    cands = _candidates(packet, rng, scheme)
     rng.shuffle(cands)
     seeded = copy.deepcopy(packet)
     used_paths: set = set()
@@ -557,6 +577,8 @@ def seed_packet(packet: Dict[str, Any], rng_seed: int, writeup_count: int = 7, r
         "module": packet["module"], "daf": packet["daf"], "rngSeed": rng_seed,
         "cleanPacketDigest": digest(packet), "seededPacketDigest": digest(seeded), "seeds": key_seeds,
     }
+    if scheme >= 2:
+        key["seedScheme"] = scheme
     return seeded, key
 
 
@@ -1570,9 +1592,9 @@ def recompute_key_problems(module: str, daf: str, key: Dict[str, Any]) -> List[s
     if packet.get("daf") != daf or packet.get("module") != module:
         return [f"stored packet {dg[:16]} belongs to another page"]
     try:
-        _, again = seed_packet(packet, int(key.get("rngSeed")))
+        _, again = seed_packet(packet, int(key.get("rngSeed")), scheme=int(key.get("seedScheme", 1)))
     except (TypeError, ValueError):
-        return ["seed key has no usable rngSeed"]
+        return ["seed key has no usable rngSeed or seedScheme"]
     if digest(again) != digest(key):
         return ["seed key is not what seed_packet makes from its packet and rng seed"]
     return []
@@ -2343,6 +2365,10 @@ def history_problems(module: str, base: str) -> List[str]:
                         probs.append(f"{bf}: lead ruling {rid}/{fid} changed after it was committed")
             if old.get("leadModel") and new.get("leadModel") != old.get("leadModel"):
                 probs.append(f"{bf}: leadModel changed")
+        elif "/negation-checks/" in bf:
+            # scripts/rashi_negation_check.py: readings are added, never taken back.
+            if [c for c in old.get("checks") or [] if c not in (new.get("checks") or [])]:
+                probs.append(f"{bf}: a committed negation check changed or was removed")
         elif name == "independent-rulings.json":
             have = {json.dumps(a, sort_keys=True) for a in new.get("adjudications") or []}
             for a in old.get("adjudications") or []:

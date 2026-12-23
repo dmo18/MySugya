@@ -63,7 +63,13 @@ Rules of independence:
      amud shows, file it (S2 under P16); if it only places the text, file it
      as S3. A first step whose speaker is named on the previous amud is
      labelled with that speaker, marked "continued from" (P15).
-4. Check every Rashi helper English line against its Hebrew line, and check
+4. First read each Rashi comment whole, from its opening word to the colon
+   that closes it, Hebrew against English, joining the printed lines. A
+   sentence can match its Hebrew in each printed line and say the opposite
+   when the lines are read together: "there was not there / only one curtain"
+   for לא היתה שם אלא פרוכת אחת, which means there was only one (Yoma 51b).
+   Look hardest where the Hebrew has לא, אין or אלא.
+   Then check every Rashi helper English line against its Hebrew line, and check
    that each Rashi line is shown under a Gemara segment whose words it
    explains. Rashi is printed without vowels, so a word can often be read
    more than one way. When a line quotes or explains a verse, look the verse

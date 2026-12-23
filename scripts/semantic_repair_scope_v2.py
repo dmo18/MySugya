@@ -687,7 +687,7 @@ def measured_page_errors(files: list[str], pages: list[Dict[str, Any]]) -> list[
     root = "docs/reports/data/semantic-assurance/"
     for path in files:
         if path.startswith(root):
-            m = re.fullmatch(re.escape(f"{root}{module}/") + r"(?:evidence/([^/]+)/[^/]+|(?:ledgers/)?([^/]+)\.json)", path)
+            m = re.fullmatch(re.escape(f"{root}{module}/") + r"(?:evidence/([^/]+)/[^/]+|(?:(?:ledgers|negation-checks)/)?([^/]+)\.json)", path)
             if not m or (m.group(1) or m.group(2)) not in dafs:
                 errors.append(f"{path}: assurance file of a page this batch does not name")
     _, details = mc.corpus_status(module)

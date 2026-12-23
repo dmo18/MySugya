@@ -1,6 +1,6 @@
 {
  "type": "docs-tooling",
- "module": "kiddushin",
+ "module": "yoma",
  "targets": [],
  "workerRole": "bounded-implementation-worker",
  "paused": false,
@@ -9,9 +9,7 @@
  "independentReviewRequired": false,
  "reviewPolicy": "none",
  "escalationRole": "project-lead",
- "authorizations": [
-  "ownerApprovedKnownFindings"
- ],
+ "authorizations": [],
  "maxBatch": null,
  "allowedFiles": [
   "docs/*",
@@ -70,5 +68,5 @@
  "repetitionDrain": null,
  "auditRecordIds": [],
  "migrationKinds": [],
- "purpose": "Kiddushin: 19 Rashi links the owner approved, for pages not yet in the reader; the stop rule counts packets of one page text once"
+ "purpose": "Rashi negation check after the owner's spot-check; owner spot-check results; 51b, 4b and 42b records withdrawn; measured batch places all new pages before certifying any"
 }

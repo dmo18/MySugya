@@ -1,0 +1,285 @@
+[
+ {
+  "part": "1a",
+  "agentId": "af787b534685a439d",
+  "model": "opus",
+  "commentsRead": 261,
+  "findings": [
+   {
+    "module": "yoma",
+    "daf": "4b",
+    "lines": "4-5",
+    "severity": "S1",
+    "hebrew": "ולא בא הכתוב. לומר ויקרא / אל משה לבדו אלא לחלק לו כבוד",
+    "english": "'And the verse comes only' - to say 'and He called / to Moses' alone, but rather to accord him honor.",
+    "problem": "The Hebrew says the verse does NOT come to say that He called Moses alone, but only to accord him honor. The English drops the negative: read as one sentence it says the verse comes only to say that He called to Moses alone, the point Rashi denies, and the following 'but rather' has nothing to contrast with.",
+    "fix": "'And the verse does not come' - to say 'and He called / to Moses' alone; rather, [it comes only] to accord him honor.",
+    "doubt": false
+   },
+   {
+    "module": "yoma",
+    "daf": "15b",
+    "lines": "15-18",
+    "severity": "S2",
+    "hebrew": "לפי שלא / היתה אמה היסוד של כל המזרח / ושל כל דרום בחלקו של בנימין",
+    "english": "because ... not / was the cubit of the base along the whole east / and along the whole south in Binyamin's portion,",
+    "problem": "The negative stands detached before an ellipsis, so it is unclear what is denied. The Hebrew says the base cubit along the east and south was not in Binyamin's portion; a reader can take the second and third lines as saying it was.",
+    "fix": "because / the cubit of the base along the whole east / and along the whole south was not in Binyamin's portion,",
+    "doubt": true
+   }
+  ]
+ },
+ {
+  "part": "1b",
+  "agentId": "ae7fb0a84c892c85c",
+  "model": "sonnet",
+  "commentsRead": 261,
+  "findings": []
+ },
+ {
+  "part": "2a",
+  "agentId": "ab09101e2524fae47",
+  "model": "opus",
+  "commentsRead": 293,
+  "findings": [
+   {
+    "module": "yoma",
+    "daf": "19a",
+    "lines": "55",
+    "severity": "S2",
+    "hebrew": "דאי לא תימא הכי.  דלא בעינן לאטרוחיה",
+    "english": "'For if you do not say so' - that we would not need to burden him",
+    "problem": "Read continuously, 'so' seems to mean 'that we would not need to burden him', giving 'if you do not say that we need not burden him', which turns the direction round. Rashi means: if you do not accept that we burden him deliberately, but hold that we do not want to burden him. The Hebrew is equally compressed, so this may be judged only stiff style.",
+    "fix": "'For if you do not say so' - but rather hold that we do not need to burden him",
+    "doubt": true
+   }
+  ]
+ },
+ {
+  "part": "2b",
+  "agentId": "a07431bb3ed90d5d9",
+  "model": "sonnet",
+  "commentsRead": 293,
+  "findings": []
+ },
+ {
+  "part": "3a",
+  "agentId": "a57bd5c28384bae41",
+  "model": "opus",
+  "commentsRead": 272,
+  "findings": [
+   {
+    "module": "yoma",
+    "daf": "41b",
+    "lines": "32-34",
+    "severity": "S2",
+    "hebrew": "מצורע הוא דעשיר שהביא קרבן / עני לא יצא אבל שאר חייבי קרבן / עולה ויורד לא",
+    "english": "teaching that specifically for a leper does a rich person who brought the offering / of a poor person not fulfill his obligation, but the rest of those liable for a sliding-scale / offering - not.",
+    "problem": "The closing 'not' can be read as 'the rest also do not fulfill their obligation'. Rashi means the disqualification does not apply to them: a rich person who brought a poor person's offering did fulfill the obligation. The Hebrew is elliptical too, and 'specifically' and 'but' point to the right sense, so this is ambiguity, not a clear reversal.",
+    "fix": "... not fulfill his obligation, but for the rest of those liable for a sliding-scale / offering, this is not so [they do fulfill it].",
+    "doubt": true
+   }
+  ]
+ },
+ {
+  "part": "3b",
+  "agentId": "a23fa295d9f18a01e",
+  "model": "sonnet",
+  "commentsRead": 272,
+  "findings": []
+ },
+ {
+  "part": "4a",
+  "agentId": "a66c261315c717263",
+  "model": "opus",
+  "commentsRead": 272,
+  "findings": []
+ },
+ {
+  "part": "4b",
+  "agentId": "a0e80f6b3d2d24b75",
+  "model": "sonnet",
+  "commentsRead": 272,
+  "findings": []
+ },
+ {
+  "part": "5a",
+  "agentId": "a7ccb7209bbe66406",
+  "model": "opus",
+  "commentsRead": 280,
+  "findings": []
+ },
+ {
+  "part": "5b",
+  "agentId": "aa48a581d2bd518ea",
+  "model": "sonnet",
+  "commentsRead": 280,
+  "findings": []
+ },
+ {
+  "part": "6a",
+  "agentId": "a6416d08912e5d94e",
+  "model": "opus",
+  "commentsRead": 322,
+  "findings": []
+ },
+ {
+  "part": "6b",
+  "agentId": "a8160f43aad7bb3bc",
+  "model": "sonnet",
+  "commentsRead": 322,
+  "findings": [
+   {
+    "module": "yoma",
+    "daf": "87a",
+    "lines": "17-18",
+    "severity": "S2",
+    "hebrew": "אל יתמכו בו. / שלא יפול אלא מניחין אותו ויפול בבור",
+    "english": "'let them not support him' - / so that he should not fall; rather, they leave him and he falls into the pit",
+    "problem": "The gloss means: they do not hold him up to keep him from falling; they let him fall. Read continuously, the English says that they should not support him SO THAT he does not fall, which makes not supporting him the way to prevent the fall. The following 'rather' clause partly corrects this, so the reader meets a contradiction about the yes or no.",
+    "fix": "'let them not support him' - to keep him from falling; rather, they leave him, and he falls into the pit",
+    "doubt": true
+   }
+  ]
+ },
+ {
+  "part": "7a",
+  "agentId": "a06643fc8ede8f437",
+  "model": "opus",
+  "commentsRead": 314,
+  "findings": [
+   {
+    "module": "kiddushin",
+    "daf": "24a",
+    "lines": "36-36",
+    "severity": "S2",
+    "hebrew": "אין מלמדין. מדלא כתיב אחד ונגמור כולהו מיניה:",
+    "english": "\"Do not teach\" - [we know this] since it did not write only one, and let us learn all of them from it.",
+    "problem": "The Hebrew negation covers both halves: the verse did not write one and leave us to learn all from it. In the English the 'not' covers only the first half, so 'and let us learn all of them from it' reads as an instruction to learn from it, the opposite of 'do not teach'.",
+    "fix": "\"Do not teach\" - [we know this] since the verse did not write just one and leave us to learn all of them from it.",
+    "doubt": true
+   }
+  ]
+ },
+ {
+  "part": "7b",
+  "agentId": "a699e15aa0eec61a6",
+  "model": "sonnet",
+  "commentsRead": 314,
+  "findings": [
+   {
+    "module": "kiddushin",
+    "daf": "4a",
+    "lines": "19-22",
+    "severity": "S2",
+    "hebrew": "אין לי. שיעכב על בת כהן מלאכול בתרומה אלא זרעה מישראל",
+    "english": "I have only\" - [nothing] that would hold a kohen's daughter back from eating / terumah but her offspring from an Israelite.",
+    "problem": "Lines 19-20 end 'I have' and line 21 gives 'only', then adds '[nothing] ... but', so read continuously it says 'I have only [nothing] ... but her offspring': the restriction is doubled and the yes or no is muddled.",
+    "fix": "\"'She has no offspring': I have only\" - [I only know that] her offspring from an Israelite holds a kohen's daughter back from eating terumah. (Lines 21-22: \"only\" - [I know] only that her offspring from an Israelite holds a kohen's daughter back from eating terumah.)",
+    "doubt": true
+   }
+  ]
+ },
+ {
+  "part": "8a",
+  "agentId": "a90154fab6c2b3e64",
+  "model": "opus",
+  "commentsRead": 311,
+  "findings": [
+   {
+    "module": "kiddushin",
+    "daf": "42b",
+    "lines": "54-56",
+    "severity": "S1",
+    "hebrew": "אין / לי. שנתחייב באונסין בשליחות יד / אלא בזמן ששלח בה יד הוא עצמו",
+    "english": "\"I have / only\" - that he becomes liable for accidents by putting forth a hand / except when he himself put forth a hand to it.",
+    "problem": "Hebrew 'ein li ... ela' means: I have a source for liability only when he himself put forth a hand. The 'ein' became 'only' and was then followed by 'except', so the comment reads as liable in general EXCEPT when he himself did it, the opposite ruling.",
+    "fix": "\"I have / only\" - [a source] that he becomes liable for accidents by putting forth a hand / when he himself put forth a hand to it.",
+    "doubt": false
+   },
+   {
+    "module": "kiddushin",
+    "daf": "26a",
+    "lines": "49-50",
+    "severity": "S2",
+    "hebrew": "וכולה חדא היא ולאו או או קתני / אלא כך וכך כתב לו",
+    "english": "and it is all one case, and it is not teaching either one or the other. / Rather, he wrote both this and that for him",
+    "problem": "Hebrew says the teaching is not an 'either ... or' (alternatives) but both together. 'Not teaching either one or the other' can be read as 'teaches neither'. The next sentence mostly corrects this.",
+    "fix": "and it is all one case, and it is not teaching 'either this or that' [as alternatives]. / Rather, he wrote both this and that for him",
+    "doubt": true
+   },
+   {
+    "module": "kiddushin",
+    "daf": "26b",
+    "lines": "18-19",
+    "severity": "S2",
+    "hebrew": "דאינה בת זריעה / (היא) ולקחה בזול",
+    "english": "for it is not fit for sowing / (it is), and he bought it cheaply",
+    "problem": "The bracketed Hebrew word is only the pronoun of the negative clause. '(it is)' standing after 'it is not fit for sowing' can be read as a contradiction: that it is fit.",
+    "fix": "for it is not fit for sowing, / and he bought it cheaply",
+    "doubt": true
+   }
+  ]
+ },
+ {
+  "part": "8b",
+  "agentId": "a22d7ac36e4e9a0c7",
+  "model": "sonnet",
+  "commentsRead": 311,
+  "findings": [
+   {
+    "module": "kiddushin",
+    "daf": "42b",
+    "lines": "54-56",
+    "severity": "S2",
+    "hebrew": "אין / לי. שנתחייב באונסין בשליחות יד / אלא בזמן ששלח בה יד הוא עצמו",
+    "english": "\"I have / only\" - that he becomes liable for accidents by putting forth a hand / except when he himself put forth a hand to it.",
+    "problem": "The Hebrew ein li ... ela is a single restriction (liability is known only when he himself put forth a hand). The English keeps both 'only' and 'except when', so the second half reads as liable except when he himself did it, which turns the condition round.",
+    "fix": "Line 55-56: \"only\" - that he becomes liable for accidents by putting forth a hand / when he himself put forth a hand to it. (Drop 'except'.)",
+    "doubt": false
+   }
+  ]
+ },
+ {
+  "part": "9a",
+  "agentId": "ace61aef333b112e6",
+  "model": "opus",
+  "commentsRead": 241,
+  "findings": [
+   {
+    "module": "kiddushin",
+    "daf": "62b",
+    "lines": "5-6",
+    "severity": "S2",
+    "hebrew": "הלכך אין מחוסר / מעשה גדול מזה",
+    "english": "Therefore there is no lack / of an act greater than this",
+    "problem": "Rashi says nothing is more lacking an act than this case. In English, 'there is no lack of an act' reads as 'an act is not lacking', or as 'there are plenty of greater acts', so the negative attaches to the lack itself and the reader can take the opposite point.",
+    "fix": "Therefore nothing is more / lacking an act than this",
+    "doubt": true
+   }
+  ]
+ },
+ {
+  "part": "9b",
+  "agentId": "ae4ca6aefb705f64c",
+  "model": "sonnet",
+  "commentsRead": 241,
+  "findings": []
+ },
+ {
+  "part": "xa",
+  "pages": "the five corrected pages, whole comments, corrected text",
+  "agentId": "a680ecd5e539d0be1",
+  "model": "opus",
+  "commentsRead": 58,
+  "findings": []
+ },
+ {
+  "part": "xb",
+  "pages": "the five corrected pages, whole comments, corrected text",
+  "agentId": "aceae8e7d5b5f3ce3",
+  "model": "sonnet",
+  "commentsRead": 58,
+  "findings": []
+ }
+]
