@@ -1,0 +1,308 @@
+{
+ "reviewId": "mc1-51b-c5",
+ "daf": "51b",
+ "pageReading": "Lines 1-2: suggestion to derive the matter from 'asher lo', from his own (Rashi 1-5: R. Elazar's dilemma whether the priests are atoned for only incidentally). 2-6: baraita, not from the community and not from his fellow priests although they are atoned for through it. 6-8: the phrase is repeated to make it indispensable. 8-12: the Gemara turns it back: if they had no share, how does it atone for them? Aaron's treasury was made ownerless toward them, and the same holds for substitution. 13-18: Mishnah, two curtains with a cubit between, R. Yosei one curtain with a verse. 18-23: Gemara, R. Yosei speaks well; the Rabbis answer that the verse is about the Tabernacle, while in the Second Temple the cubit teraksin of the First was missing, its sanctity was in doubt, and two curtains were made. 23-26: baraita, three paths: R. Yehuda altar and menorah, R. Meir table and altar, some say table and wall. 26-28: Rav Chisda: some say is R. Yosei, entrance in the north. 28-29: R. Yehuda, entrance in the south. 29-31: like whom is R. Meir? 31-34: like R. Yosei, tables north to south block him. 34-35: or the tables were east to west and because of the Divine Presence it is not proper conduct, cut off. 36: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page, general rule added",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "נמי שאני בי גזא דאהרן דאפקריה רחמנא"
+   },
+   "problem": "Nothing in lines 1 to 12 states or derives a rule that doubts are treated stringently. The unit ends with the answer about Aaron's treasury.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The baraita says three things that pull apart",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     6
+    ],
+    "quote": "אבל יביא משל אחיו הכהנים שהרי אחיו הכהנים מתכפרים בו"
+   },
+   "problem": "The tension is between two things, and the sentence itself lists only two: not from the fellow priests' property, yet they are atoned for through it.",
+   "fix": "The baraita says two things that pull apart"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "so the bull is not invalid even if he did bring it that way",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     8
+    ],
+    "quote": "ואם הביא כשר ת\"ל שוב אשר לו שנה הכתוב עליו לעכב"
+   },
+   "problem": "The baraita rejects the thought that it is valid after the fact: the repetition makes the requirement indispensable, so the bull is not valid. The text says the reverse and contradicts the topic glossary.",
+   "fix": "so the bull is not valid even if he did bring it that way"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "Three possible owners of the bull in the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "דתניא אשר לו משלו הוא מביא ולא משל ציבור"
+   },
+   "problem": "The three possible owners are in a baraita (introduced by דתניא), not in the Mishnah, which starts only on line 13 and does not discuss this.",
+   "fix": "Three possible owners of the bull in the baraita"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion: As the Gemara explains the Rabbis",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "ואיסתפקא להו לרבנן בקדושתיה אי כלפנים אי כלחוץ"
+   },
+   "problem": "The lines state no halacha. The Gemara only explains the Rabbis' side of an undecided dispute with R. Yosei, and the topic's own resolution says it does not decide between them.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "A Mishnah gives three paths",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "תנו רבנן בין המזבח למנורה היה מהלך"
+   },
+   "problem": "The three paths are in a baraita introduced by תנו רבנן, not in a Mishnah. Other fields of the topic correctly say baraita.",
+   "fix": "A baraita gives three paths"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Gemara names only three, north and south",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     29
+    ],
+    "quote": "פיתחא בצפון קאי ורבי יהודה אמר לך פיתחא בדרום קאי"
+   },
+   "problem": "Only two positions of the entrance are named, north and south. The number contradicts the sentence's own list and its point.",
+   "fix": "The Gemara names only two, north and south"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "there were three curtains there",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "דשתי פרוכת היו שם והחיצונה פרופה"
+   },
+   "problem": "Rashi says there were two curtains, not three.",
+   "fix": "there were two curtains there"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "five tables of three cubits each",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "והשולחן אמתים ארכו הרי עשר אמות"
+   },
+   "problem": "Rashi gives each table a length of two cubits, which is how five tables make ten cubits.",
+   "fix": "five tables of two cubits each"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 English of another line",
+   "quote": "tables Shlomo made, as it is stated (II Chronicles 4):",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "אבל במקדש שני שהיה גבוה (מאה)"
+   },
+   "problem": "The English belongs to Rashi line 41. This line speaks of the height of the Second Temple.",
+   "fix": "but in the Second Temple, which was a hundred"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 English of another line",
+   "quote": "you say so, we would find a table in the south,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "אפשר דכתיב הכל בכתב מיד ה' עלי"
+   },
+   "problem": "The English belongs to Rashi line 45. This line ends 'not possible' and quotes I Chronicles 28.",
+   "fix": "not possible, since it is written, 'all of this in writing, from the hand of the Lord, upon me"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 English of another line",
+   "quote": "to edge of one another, and the table's length was two cubits",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "ולמזבח. דרך הצפון: רבי יוסי"
+   },
+   "problem": "The English belongs to Rashi line 51. This line explains R. Meir's path by way of the north and opens the comment on R. Yosei.",
+   "fix": "and the altar' - via the north. 'Rabbi Yosei"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 English of another line",
+   "quote": "but in the Second Temple, which was a hundred",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "שולחנות עשה שלמה שנאמר"
+   },
+   "problem": "The English belongs to Rashi line 13. This line says Shlomo made the tables and cites II Chronicles 4.",
+   "fix": "tables Shlomo made, as it is stated (II Chronicles 4):"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 English of another line",
+   "quote": "not possible, since it is written, 'all of this in writing",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "אתה אומר כן מצינו שולחן בדרום"
+   },
+   "problem": "The English belongs to Rashi line 17. This line says that we would then find a table in the south.",
+   "fix": "you say so, we would find a table in the south,"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 English of another line",
+   "quote": "and the altar' - via the north. 'Rabbi Yosei",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "של זו לראשה של זו והשולחן אמתים ארכו"
+   },
+   "problem": "The English belongs to Rashi line 26. This line gives the tables' end to end order, their length of two cubits and the total of ten.",
+   "fix": "to edge of one another, and the table's length was two cubits, which makes ten cubits [for the five], and therefore"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 206,
+  "rashiLinesChecked": 60,
+  "segmentsChecked": 10
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page: no scan in the packet.",
+  "Tractate cross references cited by Rashi (Menachot 98b, Yoma 33b): not in the packet."
+ ]
+}

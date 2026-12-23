@@ -1,0 +1,305 @@
+{
+ "reviewId": "mc1-51b-c6",
+ "daf": "51b",
+ "pageReading": "Lines 1-12: the Gemara asks to derive an answer (Rashi: to R. Elazar's dilemma on the Yom Kippur bull) from asher lo, he brings from his own. Baraita: not from the community, nor from his fellow priests though they are atoned through it; asher lo repeated to make it indispensable. Gemara: by your reasoning, if the priests acquired no share how does it atone for them; rather Aaron's treasury was made ownerless for them, and so here too for substitution.\nLines 13-18 Mishnah: he walks in the Sanctuary to between the two curtains, a cubit between them; R. Yosei: only one curtain (verse).\nLines 18-23 Gemara: R. Yosei argues well; Rabbis: that was the Tabernacle; the Second Temple lacked the First Temple's cubit teraksin, its sanctity was doubtful, so two curtains.\nLines 23-28 baraita: menorah/altar (R. Yehuda), table/altar (R. Meir), table/wall (some say = R. Yosei, per Rav Chisda, entrance in north); R. Yehuda: entrance in south.\nLines 29-36: whom does R. Meir follow? R. Yosei, but tables north to south block him; or tables east to west and out of regard for the Shekhina it is not proper to enter (cut off; catchword lemeal).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "the Mishnah therefore says 'which is his'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "ת\"ל אשר לו"
+   },
+   "problem": "The words are a baraita's derivation from the verse (talmud lomar); no Mishnah says this.",
+   "fix": "the verse therefore says 'which is his'"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "so the bull is not invalid even if he did bring it that way",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "כשר ת\"ל שוב אשר לו"
+   },
+   "problem": "The baraita repeats the phrase so that a bull brought from the priests' property is invalid even after the fact.",
+   "fix": "so the bull is invalid even if he did bring it that way"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "שאני בי גזא דאהרן"
+   },
+   "problem": "No line of the topic states a ruling; it only turns back a proof. The field presents a halachic conclusion the page does not give.",
+   "fix": "leave finalRuling empty"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "ואיסתפקא להו לרבנן בקדושתיה"
+   },
+   "problem": "Nothing on the page or its Rashi says anything about the Rambam's ruling.",
+   "fix": "delete the sentence"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "ומשום שכינה לאו אורח ארעא"
+   },
+   "problem": "Nothing on the page says the Rambam rules this way, and it follows a sentence that is cut off.",
+   "fix": "delete the sentence"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "לעולם כרבי יוסי סבירא ליה"
+   },
+   "problem": "The page states no ruling on the path; this is an explanation of a dispute presented as halacha.",
+   "fix": "leave finalRuling empty"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Gemara names only three, north and south",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "פיתחא בצפון קאי ורבי יהודה"
+   },
+   "problem": "There are only two positions for the entrance, north and south; 'only three' is false.",
+   "fix": "The Gemara names only two, north and south"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "there were three curtains there",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "דשתי פרוכת היו שם"
+   },
+   "problem": "Rashi says there were two curtains.",
+   "fix": "there were two curtains there"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "five tables of three cubits each",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "והשולחן אמתים ארכו"
+   },
+   "problem": "Rashi gives each table a length of two cubits; five of three cubits would be fifteen, not ten.",
+   "fix": "five tables of two cubits each"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "but in the Second Temple, which was a hundred",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "ואחת פנימית"
+   },
+   "problem": "This English does not translate this printed line; it belongs to another Rashi line.",
+   "fix": "and one inner. 'and between them' - a cubit of airspace."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "and one inner. 'and between them' - a cubit of airspace.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "אבל במקדש שני"
+   },
+   "problem": "This English does not translate this printed line; it belongs to another Rashi line.",
+   "fix": "but in the Second Temple, which was a hundred"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "were to draw it away from the wall, part of the southern table would end up sitting in the south,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39
+    ],
+    "quote": "ניעול בין מנורה לכותל"
+   },
+   "problem": "This English does not translate this printed line; it belongs to another Rashi line.",
+   "fix": "against Rabbi Yehuda: let him enter between the menorah and the wall."
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "against Rabbi Yehuda: let him enter between the menorah and the wall.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53
+    ],
+    "quote": "מושכו להלן מן הכותל"
+   },
+   "problem": "This English does not translate this printed line; it belongs to another Rashi line.",
+   "fix": "were to draw it away from the wall, part of the southern table would end up sitting in the south,"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "to edge of one another, and the table's length was two cubits, which makes ten cubits [for the five], and therefore",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "שולחנות צפון ודרום מונחין"
+   },
+   "problem": "This English does not translate this printed line; it belongs to another Rashi line.",
+   "fix": "'the tables were placed north-to-south' - ten"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "'the tables were placed north-to-south' - ten",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "של זו לראשה של זו"
+   },
+   "problem": "This English does not translate this printed line; it belongs to another Rashi line.",
+   "fix": "to edge of one another, and the table's length was two cubits, which makes ten cubits [for the five], and therefore"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 60,
+  "segmentsChecked": 10
+ },
+ "notChecked": [
+  "Rambam rulings and other sources outside the page; 51a beyond the context lines given"
+ ]
+}
