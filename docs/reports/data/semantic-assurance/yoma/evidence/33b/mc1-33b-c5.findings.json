@@ -1,0 +1,229 @@
+{
+ "reviewId": "mc1-33b-c5",
+ "daf": "33b",
+ "pageReading": "1-7: The statement opened on 33a (Rava, in line with Reish Lakish) ends: on entering the Sanctuary he meets the altar first. Baraita: table north, menorah south, each 2.5 cubits from the wall, altar centered and drawn slightly outward. Why not in line? 'The menorah opposite the table': they must see each other. 7-9: Rava concludes from Reish Lakish that passing over the arm tefillin for the head one is forbidden; go from arm to head. 9-20: five lamps before the blood of the daily offering, blood before two lamps. Abaye casts the unneeded 'in the morning, in the morning' of the two logs, one to the five lamps (three against two) and one to the blood (two against two, what atones takes precedence). 20-26: Rav Pappa to Abaye: cast one to clearing the inner altar and one to the blood, before the five lamps. Reply: what would separate the two tendings? 26-30: fine for Reish Lakish (to stir the courtyard), but not for R. Yochanan (divide into two mornings). 30-34: Ravina to Rav Ashi: the logs' phrase is needed for itself, to precede the second arrangement. Answer: 'on it' and not on its fellow implies its fellow is there. 35-38: why five first: having begun he does the majority; why not six: 'lamps' are at least two. 39-40: two lamps before incense by verse order. 41-43: incense before limbs, baraita, twice against once. 43-44: limbs before meal-offering, a baraita asks from where nothing precedes the morning daily offering; cut off. 45: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].argumentFlow[0].label",
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].argumentFlow[4].label",
+    "sugyot[0].argumentFlow[4].text",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].misconceptions[1].misconception",
+    "sugyot[0].misconceptions[1].correction",
+    "sugyot[0].visualizableElements[1].item",
+    "sugyot[0].quizSeeds[0].question",
+    "sugyot[0].finalRuling",
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Reish Lakish",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "אמר רבא ש\"מ מדריש לקיש"
+   },
+   "problem": "Rava and Reish Lakish are exchanged through the whole topic. It is Rava who concludes about tefillin from Reish Lakish; Reish Lakish is the source of \"one does not pass over the mitzvot\" (Rashi 13-14), and the continued statement about the altar is given on 33a as Rava's (\"ורבא אמר כריש לקיש\"). The page summary has it right, so the screen also contradicts itself.",
+   "fix": "Exchange the two names everywhere in the topic: Rava (continued from 33a) says he meets the altar first; Rava concludes from Reish Lakish that passing over the arm tefillin for the head one is forbidden; Rashi: Reish Lakish says one does not pass over the mitzvot. Background: Rava says it is as Reish Lakish said."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (added claim)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "מניין שלא יהא דבר קודם לתמיד של שחר"
+   },
+   "problem": "Nothing on the page speaks of later generations or accepted practice; the amud stops inside the baraita's question.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (added claim)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "והכא תרי מכפר עדיף"
+   },
+   "problem": "The lines give only Abaye's reason, that what atones takes precedence. They say nothing about practice in later generations.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 single case turned into a general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "והכא תרי מכפר עדיף"
+   },
+   "problem": "The page has no rule about doubts or stringency; Abaye's reason is that what atones takes precedence.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     30
+    ],
+    "quote": "אלא לרבי יוחנן דאמר בבקר בבקר חלקהו לשני בקרים מאי איכא למימר"
+   },
+   "problem": "No line states that the halacha follows Abaye's derivation, and the topic's own resolution says it is open in part at the end of the amud. The field presents an analytical derivation as a ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[14].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "a Mishnah begins",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "ואברים למנחה דתניא מניין"
+   },
+   "problem": "The quotation opens with דתניא, so it is a baraita, as the step's own text says.",
+   "fix": "The limbs before the meal-offering: a baraita begins"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[3].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "the Mishnah says",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "אמר קרא בהיטיבו את הנרות יקטירנה"
+   },
+   "problem": "The Hebrew says \"the verse said\"; the words are from Exodus 30:7, not a Mishnah.",
+   "fix": "Because the verse says 'when he tends the lamps he shall burn it', and 'lamps' are not fewer than two."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "he encounters the arm first. How does he conduct himself,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "כמדת השולחן דהא כתיב"
+   },
+   "problem": "The English belongs to Rashi line 17. This line says the menorah's distance is the same measure as the table, since it is written (Exodus 26).",
+   "fix": "the same measure as the table, since it is written (Exodus 26),"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "the same measure as the table, since it is written (Exodus 26),",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "בזרוע פגע תחילה"
+   },
+   "problem": "The English belongs to Rashi line 9. This line gives the reason passing over the arm is forbidden: he encounters the arm first.",
+   "fix": "he encounters the arm first. How does he conduct himself,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, says the opposite of the Hebrew",
+   "quote": "for the sake of the head tefillin is permitted, since",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "בשביל תפילין של ראש אסור דהא"
+   },
+   "problem": "Rashi says אסור, forbidden; the English says permitted.",
+   "fix": "for the sake of the head tefillin is forbidden, since"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 413,
+  "rashiLinesChecked": 60,
+  "segmentsChecked": 13
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page.",
+  "The Gemara catchword on line 45 has no segment in the packet, so the Rashi catchword (entry 60) could only be judged as linked to the last segment.",
+  "relatedSugyot targets on 33a and 34a: those topics are not in the packet."
+ ]
+}

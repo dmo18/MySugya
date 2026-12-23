@@ -1,0 +1,284 @@
+{
+ "reviewId": "mc1-51a-c6",
+ "daf": "51a",
+ "pageReading": "L1-3: firstborn and tithe take effect on a permanent blemish and do not go out to be shorn or worked, so the category 'offering' is not taught. L3-4: substitute is one category, offering includes firstborn and tithe. L4-8: for Rav Sheshet, why not the korban pesach; he holds it is not slaughtered for an individual. L8-9: why not the second Pesach; does it override impurity? L9-14: Rav Huna b. R. Yehoshua asks Rava why pesach is individual and chagigah communal; both come in a gathering; there is the second Pesach which does not. L14-16: then it should override Shabbat and impurity; yes, per the one who says so. L16-21: baraita, first tanna: Shabbat not impurity; R. Yehuda: impurity too; reasons for both (verse for R. Yehuda), undecided. L22 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "'what is the difference' - that the Tanna should state his matter",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "קדושתו מרחם"
+   },
+   "problem": "The English is that of another line (entry 8); this line is the firstborn comment.",
+   "fix": "A firstborn animal - its sanctity is from the womb, whether unblemished or blemished, and it has no redemption at all, as it is written"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "A firstborn animal - its sanctity is from the womb",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "דלינקוט תנא"
+   },
+   "problem": "The English is that of entry 1; this line is 'what is the difference, that the tanna should state his matter'.",
+   "fix": "'what is the difference' - that the Tanna should state his matter"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "regarding the category name 'offering', since there are the firstborn and the tithe.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "לא יבקר בין טוב לרע"
+   },
+   "problem": "The English is that of entry 15; this line cites Leviticus 27 on the animal tithe.",
+   "fix": "(Leviticus 27): 'he shall not inspect between good and bad' - so it takes effect even on a blemished animal, and redemption there is none"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "(Leviticus 27): 'he shall not inspect between good and bad'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "דהא איכא בכור ומעשר"
+   },
+   "problem": "The English is that of entry 3; this line says 'of the category offering, since there are the firstborn and the tithe'.",
+   "fix": "regarding the category name 'offering', since there are the firstborn and the tithe."
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "we do slaughter the korban pesach for an individual",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "אין שוחטין פסח על היחיד"
+   },
+   "problem": "The Hebrew says one does not slaughter it for an individual.",
+   "fix": "'he holds: we do not slaughter the korban pesach for an individual' -"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "may not slaughter the korban pesach for an communal",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "שוחטין הפסח על היחיד"
+   },
+   "problem": "Rav Sheshet's view is that it is not slaughtered for an individual, not for a communal.",
+   "fix": "for an individual"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of argument",
+   "quote": "the reply rejects this",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15
+    ],
+    "quote": "אמר ליה אין כמאן"
+   },
+   "problem": "The reply is 'yes' (אין): it accepts that the second Pesach overrides, following that view.",
+   "fix": "the reply accepts this"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 addition beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "אומר אף דוחה את הטומאה"
+   },
+   "problem": "No Rambam or ruling appears on the page; it is also unclear which view is meant.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 addition beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "דתניא פסח שני דוחה את השבת"
+   },
+   "problem": "The page records no later practice and leaves the dispute open.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "אומר אף דוחה את הטומאה"
+   },
+   "problem": "The page states no ruling; the baraita's dispute is left undecided, as the resolution field itself says.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "the Mishnah says",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "אמר קרא ככל חקת הפסח"
+   },
+   "problem": "R. Yehuda cites a Torah verse (Numbers 9:12), not a Mishnah.",
+   "fix": "the verse says",
+   "doubt": true
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "which come in a gathering (the first three)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "פסח שני דלא אתי"
+   },
+   "problem": "Only two, the korban pesach and the chagigah, come in a gathering; 'the first three' includes the second Pesach and contradicts the rest of the sentence.",
+   "fix": "(the first two)"
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-051a-l14].en"
+   ],
+   "severity": "S2",
+   "rule": "segmentEn added gloss contradicts the Hebrew",
+   "quote": "that the second <i>Pesaḥ</i> is a communal offering",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-051a-l14",
+    "quote": "אם כן יהא דוחה"
+   },
+   "problem": "The objection follows the answer that the second Pesach does not come in a gathering, which is why the korban pesach is called individual; nothing says the second Pesach is communal.",
+   "fix": "If so, that the second Pesach is the individual offering meant",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-051a-l04].en"
+   ],
+   "severity": "S2",
+   "rule": "segmentEn added gloss beyond the page",
+   "quote": "as according to all opinions, it",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-051a-l04",
+    "quote": "דקרבן יחיד הוא"
+   },
+   "problem": "The Hebrew has no 'according to all opinions', and the answer that follows (and Rashi, citing R. Yehuda) shows it is disputed.",
+   "fix": "as it is the offering of an individual",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 80,
+  "rashiLinesChecked": 26,
+  "segmentsChecked": 7
+ },
+ "notChecked": [
+  "Printed Hebrew against a page scan",
+  "Pesachim 91a and the Rambam (not on the page)"
+ ]
+}

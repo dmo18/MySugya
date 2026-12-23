@@ -1,0 +1,254 @@
+{
+ "reviewId": "mc1-33b-c6",
+ "daf": "33b",
+ "pageReading": "Lines 1-7: end of Rava's words from 33a, entering the Sanctuary he meets the altar first; baraita places table north and menorah south, each 2.5 cubits from the wall, altar centred and drawn outward; why not in line: the menorah must be opposite the table. Lines 7-9: Rava infers from Reish Lakish that one may not pass over the arm tefillin for the head one. Lines 9-20: five lamps before the daily blood, blood before two lamps; Abaye casts the logs' doubled morning. Lines 20-30: Rav Pappa's alternative; what would separate the tendings; fine for Reish Lakish, not for R. Yochanan. Lines 30-35: Ravina and Rav Ashi on whether the phrase is superfluous. Lines 35-39: why five first and not six. Lines 39-45: two lamps before incense, incense before limbs, limbs before meal offering (baraita cut off; catchword).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three and a half cubits",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "שתי אמות ומחצה"
+   },
+   "problem": "The baraita says the table and the menorah are two and a half cubits from the wall, not three and a half.",
+   "fix": "two and a half cubits"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "measure of a passage for three priests side by side",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "שני כהנים"
+   },
+   "problem": "Rashi speaks of a path for two priests, not three.",
+   "fix": "the measure of a path for two priests walking side by side"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "passing over the arm for the head tefillin is permitted",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "עבורי דרעא אטוטפתא אסור"
+   },
+   "problem": "Rava says it is forbidden; the text says permitted.",
+   "fix": "passing over the arm for the head tefillin is forbidden"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed meaning",
+   "quote": "for the sake of the head tefillin is permitted",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "תפילין של ראש אסור"
+   },
+   "problem": "The Hebrew says forbidden.",
+   "fix": "for the sake of the head tefillin is forbidden, since"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed meaning",
+   "quote": "since they are needed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "דלא צריך"
+   },
+   "problem": "The Hebrew says it is not needed.",
+   "fix": "of the two logs - which is not needed, since we already said that what enables"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate its line",
+   "quote": "the stir of the walking of footsteps and the sound of the start of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "כמדת השולחן דהא כתיב"
+   },
+   "problem": "The English belongs to Rashi entry 41; this line says it is like the table's measure, since it is written in Exodus 26.",
+   "fix": "the same measure as the table, since it is written (Exodus 26),"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate its line",
+   "quote": "the same measure as the table, since it is written",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "הרגש מהלך פסיעות וקול תחילת"
+   },
+   "problem": "The English belongs to Rashi entry 9; this line speaks of the stir of footsteps and the sound of the start of the services.",
+   "fix": "the stir of the walking of footsteps and the sound of the start of"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number / claim the Hebrew contradicts",
+   "quote": "we require that the three see each other",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "ואת המנורה נכח"
+   },
+   "problem": "The verse and the Gemara require only the menorah and the table to see each other; the altar is moved so as not to come between them.",
+   "fix": "we require that the menorah and the table see each other"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "answered from the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "כיון דכתיב ואת המנורה נכח"
+   },
+   "problem": "The question is answered from a verse (Exodus 26:35), not from a Mishnah.",
+   "fix": "answered from the verse"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "אביי ההוא בבקר בבקר"
+   },
+   "problem": "Nothing on the page mentions the Rambam or any later ruling.",
+   "fix": "delete the sentence"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "אביי ההוא בבקר בבקר"
+   },
+   "problem": "The lines give Abaye's derivation and state no halachic ruling.",
+   "fix": "leave finalRuling empty"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[1].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that he can wait between them with no service in between",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "יפסיק ביניהם להמתין"
+   },
+   "problem": "The Gemara says only that it works well for Reish Lakish; the waiting with no service in between is Rashi's explanation.",
+   "fix": "Rashi explains that he can wait between them with no service in between"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 80,
+  "rashiLinesChecked": 60,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Hebrew letters against a printed scan",
+  "Exodus verse numbers checked from memory only"
+ ]
+}

@@ -87464,7 +87464,7 @@ const DAF_CONTENT = {
   "33b": {
     canonicalRef: "Yoma 33b",
     daf: "33b",
-    summary: "Rava's statement (continued from 33a) ends: when he enters the Sanctuary he meets the altar first. A baraita supports this: the table is in the north and the menorah in the south, each two and a half cubits from the wall, and the altar is centered between and drawn slightly outward. It is not set in line with them because 'the menorah opposite the table' requires that they see each other. Rava concludes from Reish Lakish (Rashi: one does not pass over the mitzvot) that passing over the arm phylactery for the head one is forbidden. The amud then takes up an order of services: five lamps before the blood of the daily offering, and the blood before two lamps. Abaye derives both from the doubled 'in the morning' written of the two logs of wood, casting one to each. Rav Pappa proposes casting them otherwise, so that the blood comes before the five lamps; the reply asks what would then separate the two tendings, a difficulty for R. Yochanan, though not for Reish Lakish. Ravina asks Rav Ashi whether the phrase is really superfluous, and Rav Ashi answers. The Gemara asks why five lamps come first, and why not six. Two lamps come before the incense by the order of the verse, and the incense before the limbs by a baraita that puts what has 'in the morning' twice before what has it once. For the limbs before the meal-offering a baraita is quoted that asks from where we know that nothing precedes the daily morning offering; the amud ends there, and the baraita continues on the next amud.",
+    summary: "Rava's statement (continued from 33a) ends: when he enters the Sanctuary he meets the altar first. A baraita supports this: the table is in the north and the menorah in the south, each two and a half cubits from the wall, and the altar is centered between and drawn slightly outward. It is not set in line with them because 'the menorah opposite the table' requires that they see each other. Rava concludes from Reish Lakish (Rashi: one does not pass over the mitzvot) that passing over the arm tefillin for the head one is forbidden. The amud then takes up an order of services: five lamps before the blood of the daily offering, and the blood before two lamps. Abaye derives both from the doubled 'in the morning' written of the two logs of wood, casting one to each. Rav Pappa proposes casting them otherwise, so that the blood comes before the five lamps; the reply asks what would then separate the two tendings, a difficulty for R. Yochanan, though not for Reish Lakish. Ravina asks Rav Ashi whether the phrase is really superfluous, and Rav Ashi answers. The Gemara asks why five lamps come first, and why not six. Two lamps come before the incense by the order of the verse, and the incense before the limbs by a baraita that puts what has 'in the morning' twice before what has it once. For the limbs before the meal-offering a baraita is quoted that asks from where we know that nothing precedes the daily morning offering; the amud ends there, and the baraita continues on the next amud.",
     sugyot: [
       {
         id: "yoma-033b-s01",
@@ -87478,20 +87478,20 @@ const DAF_CONTENT = {
           endVilnaLine: 9
         },
         display: {
-          whats: "When he enters the Sanctuary he meets the altar first (Rashi: before he reaches the menorah). A baraita gives the places: table in the north, menorah in the south, each two and a half cubits from the wall, and the altar centered between and drawn slightly outward (Rashi: toward the east, toward the entrance). Why not stand it in line with them? Because it is written 'and the menorah opposite the table', and we require that they see each other. Rava: conclude from Reish Lakish (Rashi: one does not pass over the mitzvot) that passing over the arm phylactery for the head one is forbidden. How does he do it? From the arm to the head.",
-          hint: "Which does he meet first when he enters the Sanctuary, and which does he meet first when he puts on phylacteries?",
-          title: "The altar is met first, and the arm phylactery before the head"
+          whats: "When he enters the Sanctuary he meets the altar first (Rashi: before he reaches the menorah). A baraita gives the places: table in the north, menorah in the south, each two and a half cubits from the wall, and the altar centered between and drawn slightly outward (Rashi: toward the east, toward the entrance). Why not stand it in line with them? Because it is written 'and the menorah opposite the table', and we require that they see each other. Rava: conclude from Reish Lakish (Rashi: one does not pass over the mitzvot) that passing over the arm tefillin for the head one is forbidden. How does he do it? From the arm to the head.",
+          hint: "Which does he meet first when he enters the Sanctuary, and which does he meet first when he puts on tefillin?",
+          title: "The altar is met first, and the arm tefillin before the head"
         },
         learning: {
-          learnerQuestion: "Why is the altar what he meets first in the Sanctuary, and what does Rava conclude from Reish Lakish about the order of phylacteries?",
+          learnerQuestion: "Why is the altar what he meets first in the Sanctuary, and what does Rava conclude from Reish Lakish about the order of tefillin?",
           coreTension: "The altar stands in the middle, between the table and the menorah, so one would expect it to stand in line with them. Yet the baraita says it is drawn slightly outward, and the Gemara asks why.",
-          coreMove: "The Gemara answers from 'and the menorah opposite the table': we require that the two see each other. So the altar is drawn outward (Rashi: toward the entrance) and is met first. Rava then concludes from Reish Lakish that one may not pass over the arm phylactery for the head one. Rashi: Reish Lakish says one does not pass over the mitzvot, and the arm is met first.",
-          resolution: "The question about the altar's place is answered from the verse, and Rava states how phylacteries are put on: from the arm to the head.",
+          coreMove: "The Gemara answers from 'and the menorah opposite the table': we require that the two see each other. So the altar is drawn outward (Rashi: toward the entrance) and is met first. Rava then concludes from Reish Lakish that one may not pass over the arm tefillin for the head one. Rashi: Reish Lakish says one does not pass over the mitzvot, and the arm is met first.",
+          resolution: "The question about the altar's place is answered from the verse, and Rava states how tefillin are put on: from the arm to the head.",
           takeaway: {
             type: "derivation_principle",
-            text: "Rava draws a ruling about phylacteries from Reish Lakish: the arm phylactery may not be passed over for the head one."
+            text: "Rava draws a ruling about tefillin from Reish Lakish: the arm tefillin may not be passed over for the head one."
           },
-          ahaMoment: "The altar and the arm phylactery are described in the same way: Rava (continued from 33a) says he meets the altar first, and Rashi says he meets the arm first.",
+          ahaMoment: "The altar and the arm tefillin are described in the same way: Rava (continued from 33a) says he meets the altar first, and Rashi says he meets the arm first.",
           learningBlocker: "Learners may think that the altar, being in the middle, stands in one line with the table and the menorah. The baraita says it is drawn slightly outward, and that is why it is met first.",
           memoryAnchor: "Enter and meet the altar first; put on the arm first, then the head."
         },
@@ -87585,7 +87585,7 @@ const DAF_CONTENT = {
             id: "yoma-033b-l07",
             type: "ruling",
             label: "Rava: do not pass over the arm for the head",
-            text: "Rava said: conclude from Reish Lakish that passing over the arm for the head phylactery is forbidden. How does he do it? From the arm to the head phylactery. Rashi: Reish Lakish says one does not pass over the mitzvot, and he meets the arm first; he puts on the arm one first and afterward the head one.",
+            text: "Rava said: conclude from Reish Lakish that passing over the arm for the head tefillin is forbidden. How does he do it? From the arm to the head tefillin. Rashi: Reish Lakish says one does not pass over the mitzvot, and he meets the arm first; he puts on the arm one first and afterward the head one.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -87617,7 +87617,7 @@ const DAF_CONTENT = {
           },
           {
             misconception: "Rava's conclusion on these lines is about the order of tending the lamps.",
-            correction: "Rava's conclusion is about phylacteries: one may not pass over the arm for the head."
+            correction: "Rava's conclusion is about tefillin: one may not pass over the arm for the head."
           }
         ],
         relatedSugyot: [
@@ -87637,15 +87637,15 @@ const DAF_CONTENT = {
             label: "Where the table, menorah and altar stand"
           },
           {
-            item: "Rava's order for phylacteries: first the arm, then the head",
+            item: "Rava's order for tefillin: first the arm, then the head",
             type: "sequence",
             label: "From the arm to the head"
           }
         ],
         quizSeeds: [
           {
-            question: "What does Rava conclude from Reish Lakish about phylacteries?",
-            answer: "That passing over the arm phylactery for the head one is forbidden; he goes from the arm to the head.",
+            question: "What does Rava conclude from Reish Lakish about tefillin?",
+            answer: "That passing over the arm tefillin for the head one is forbidden; he goes from the arm to the head.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -87676,7 +87676,7 @@ const DAF_CONTENT = {
             ]
           }
         ],
-        finalRuling: "Rava: passing over the arm phylactery for the head phylactery is forbidden; he goes from the arm to the head.",
+        finalRuling: "Rava: passing over the arm tefillin for the head tefillin is forbidden; he goes from the arm to the head.",
         difficulty: "intermediate",
         alternateAngles: [],
         topicTags: [
@@ -88255,7 +88255,7 @@ const DAF_CONTENT = {
       {
         he: "טוֹטֶפְתָּא",
         translit: "totafta",
-        en: "The head phylactery (so Rashi); set against 'the arm', the arm phylactery."
+        en: "The head tefillin (so Rashi); set against 'the arm', the arm tefillin."
       },
       {
         he: "הֲטָבַת נֵרוֹת",
@@ -139861,7 +139861,7 @@ const DAF_CONTENT = {
   "51a": {
     canonicalRef: "Yoma 51a",
     daf: "51a",
-    summary: "The amud opens with the Gemara showing that the word 'offering' in the teaching under discussion is not meant as a category: a firstborn and an animal tithe also take effect on a permanently blemished animal and do not go out to non-sacred status to be shorn and worked. 'Substitute' is a single category, but among offerings there are the firstborn and the tithe. The Gemara then asks why Rav Sheshet, who set the teaching as Aaron's ram, did not set it as the Paschal offering, and answers that he holds one may not slaughter the Paschal offering for an individual. The second Pesach is suggested and turned away: does it override ritual impurity? Rav Huna son of Rav Yehoshua then asks Rava why the tanna calls the Paschal offering an individual offering and the chagigah a communal offering, when both come in a gathering. The answer is that there is the second Pesach, which does not come in a gathering. If so, it should override Shabbat and impurity! Yes, like the one who says it does. A baraita brings the dispute: the first tanna says the second Pesach overrides Shabbat but not impurity, and R. Yehuda says it overrides impurity too. The Gemara gives a reason for each side and does not decide between them.",
+    summary: "The amud opens with the Gemara showing that the word 'offering' in the teaching under discussion is not meant as a category: a firstborn and an animal tithe also take effect on a permanently blemished animal and do not go out to non-sacred status to be shorn and worked. 'Substitute' is a single category, but among offerings there are the firstborn and the tithe. The Gemara then asks why Rav Sheshet, who set the teaching as Aaron's ram, did not set it as the korban pesach, and answers that he holds one may not slaughter the korban pesach for an individual. The second Pesach is suggested and turned away: does it override ritual impurity? Rav Huna son of Rav Yehoshua then asks Rava why the tanna calls the korban pesach an individual offering and the chagigah a communal offering, when both come in a gathering. The answer is that there is the second Pesach, which does not come in a gathering. If so, it should override Shabbat and impurity! Yes, like the one who says it does. A baraita brings the dispute: the first tanna says the second Pesach overrides Shabbat but not impurity, and R. Yehuda says it overrides impurity too. The Gemara gives a reason for each side and does not decide between them.",
     sugyot: [
       {
         id: "yoma-051a-s01",
@@ -139875,22 +139875,22 @@ const DAF_CONTENT = {
           endVilnaLine: 9
         },
         display: {
-          title: "Which offering is meant: not the whole category, and why Rav Sheshet did not choose the Paschal offering",
-          whats: "A firstborn and an animal tithe take effect on a permanently blemished animal and do not go out to non-sacred status to be shorn and worked. So the teaching does not use 'offering' as a category; Rashi: the tanna spoke of one particular offering. Why is 'substitute' different? Substitute is one category, while among offerings there are the firstborn and the tithe. The Gemara then asks about Rav Sheshet, who set the teaching as Aaron's ram: let him set it as the Paschal offering, which overrides Shabbat and impurity and makes a substitute, since it is an individual offering. He holds that one may not slaughter the Paschal offering for an individual. Then let him set it as the second Pesach! Does that override impurity?",
-          hint: "If the offering meant must override Shabbat and impurity and also make a substitute, why did Rav Sheshet not say it is the Paschal offering?"
+          title: "Which offering is meant: not the whole category, and why Rav Sheshet did not choose the korban pesach",
+          whats: "A firstborn and an animal tithe take effect on a permanently blemished animal and do not go out to non-sacred status to be shorn and worked. So the teaching does not use 'offering' as a category; Rashi: the tanna spoke of one particular offering. Why is 'substitute' different? Substitute is one category, while among offerings there are the firstborn and the tithe. The Gemara then asks about Rav Sheshet, who set the teaching as Aaron's ram: let him set it as the korban pesach, which overrides Shabbat and impurity and makes a substitute, since it is an individual offering. He holds that one may not slaughter the korban pesach for an individual. Then let him set it as the second Pesach! Does that override impurity?",
+          hint: "If the offering meant must override Shabbat and impurity and also make a substitute, why did Rav Sheshet not say it is the korban pesach?"
         },
         learning: {
-          learnerQuestion: "Does 'offering' in this teaching mean offerings as a category or one particular offering, and why does Rav Sheshet not say it is the Paschal offering or the second Pesach?",
-          coreTension: "'Substitute' is taken as a category, so one would expect 'offering' to be a category too. And once one particular offering is meant, the Paschal offering seems to fit: it overrides Shabbat and impurity and makes a substitute.",
-          coreMove: "The Gemara points to the firstborn and the tithe: they too take effect on a permanently blemished animal and do not go out to be shorn and worked. Rashi: so the tanna could not say of the category 'offering' that this is not so for it. Then it defends Rav Sheshet's choice of Aaron's ram: he holds that the Paschal offering is not slaughtered for an individual (Rashi: since it does not come without partnership, it does not make a substitute), and the second Pesach is met with the question whether it overrides impurity.",
-          resolution: "The Gemara concludes that 'offering' is not taught as a category, and it answers both suggestions raised against Rav Sheshet: the Paschal offering, because he holds one may not slaughter it for an individual, and the second Pesach, with 'does it override impurity?'",
+          learnerQuestion: "Does 'offering' in this teaching mean offerings as a category or one particular offering, and why does Rav Sheshet not say it is the korban pesach or the second Pesach?",
+          coreTension: "'Substitute' is taken as a category, so one would expect 'offering' to be a category too. And once one particular offering is meant, the korban pesach seems to fit: it overrides Shabbat and impurity and makes a substitute.",
+          coreMove: "The Gemara points to the firstborn and the tithe: they too take effect on a permanently blemished animal and do not go out to be shorn and worked. Rashi: so the tanna could not say of the category 'offering' that this is not so for it. Then it defends Rav Sheshet's choice of Aaron's ram: he holds that the korban pesach is not slaughtered for an individual (Rashi: since it does not come without partnership, it does not make a substitute), and the second Pesach is met with the question whether it overrides impurity.",
+          resolution: "The Gemara concludes that 'offering' is not taught as a category, and it answers both suggestions raised against Rav Sheshet: the korban pesach, because he holds one may not slaughter it for an individual, and the second Pesach, with 'does it override impurity?'",
           takeaway: {
             type: "conceptual",
             text: "In this teaching 'substitute' is one category, but 'offering' is not, because the firstborn and the tithe share what is said of the substitute: they take effect on a permanently blemished animal and do not go out to be shorn and worked."
           },
-          ahaMoment: "The Paschal offering is proposed as an individual offering, and the answer turns on exactly that point: Rav Sheshet holds it is not slaughtered for an individual. Rashi adds the result: it always involves partnership, so it does not make a substitute.",
+          ahaMoment: "The korban pesach is proposed as an individual offering, and the answer turns on exactly that point: Rav Sheshet holds it is not slaughtered for an individual. Rashi adds the result: it always involves partnership, so it does not make a substitute.",
           learningBlocker: "Learners may take 'does it override impurity?' as a request for information. It is the Gemara's reply to the suggestion of the second Pesach. Rashi: there is an opinion further on in this discussion that it does not override it.",
-          memoryAnchor: "Substitute: one category. Offering: there is a firstborn and there is a tithe. Rav Sheshet: not the Paschal offering (not slaughtered for an individual), not the second Pesach (does it override impurity?)."
+          memoryAnchor: "Substitute: one category. Offering: there is a firstborn and there is a tithe. Rav Sheshet: not the korban pesach (not slaughtered for an individual), not the second Pesach (does it override impurity?)."
         },
         lines: [
           { id: "yoma-051a-l01", kind: "gemara", he: "בְּכוֹר וּמַעֲשֵׂר, דְּחָלִין עַל בַּעַל מוּם קָבוּעַ, וְאֵין\nיוֹצְאִין לְחוּלִּין לִיגָּזֵז וְלֵיעָבֵד. אֶלָּא שֵׁם זֶבַח\nלָא קָתָנֵי.",
@@ -139964,8 +139964,8 @@ const DAF_CONTENT = {
           {
             id: "yoma-051a-l04",
             type: "challenge",
-            label: "Against Rav Sheshet: let him choose the Paschal offering",
-            text: "And for Rav Sheshet: rather than setting it as Aaron's ram, let him set it as the Paschal offering, which overrides Shabbat and impurity and makes a substitute, since it is an individual offering.",
+            label: "Against Rav Sheshet: let him choose the korban pesach",
+            text: "And for Rav Sheshet: rather than setting it as Aaron's ram, let him set it as the korban pesach, which overrides Shabbat and impurity and makes a substitute, since it is an individual offering.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -139993,7 +139993,7 @@ const DAF_CONTENT = {
             id: "yoma-051a-l07",
             type: "answer",
             label: "Rav Sheshet holds it is not slaughtered for an individual",
-            text: "He holds: one may not slaughter the Paschal offering for an individual. Rashi: like R. Yehuda, who says so in Pesachim; and since it does not come without partnership, it does not make a substitute.",
+            text: "He holds: one may not slaughter the korban pesach for an individual. Rashi: like R. Yehuda, who says so in Pesachim; and since it does not come without partnership, it does not make a substitute.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -140046,8 +140046,8 @@ const DAF_CONTENT = {
             correction: "The Gemara says the category 'offering' is not what is taught, because the firstborn and the tithe also take effect on a permanently blemished animal and do not go out to be shorn and worked. Substitute is one category."
           },
           {
-            misconception: "Rav Sheshet passes over the Paschal offering because it does not override Shabbat and impurity.",
-            correction: "The Gemara says that it does override them. The reason given is that Rav Sheshet holds one may not slaughter the Paschal offering for an individual (Rashi: so it does not make a substitute)."
+            misconception: "Rav Sheshet passes over the korban pesach because it does not override Shabbat and impurity.",
+            correction: "The Gemara says that it does override them. The reason given is that Rav Sheshet holds one may not slaughter the korban pesach for an individual (Rashi: so it does not make a substitute)."
           }
         ],
         relatedSugyot: [
@@ -140062,7 +140062,7 @@ const DAF_CONTENT = {
             type: "contrast"
           },
           {
-            item: "Two offerings suggested to Rav Sheshet in place of Aaron's ram, each with the reply: the Paschal offering (he holds it is not slaughtered for an individual) and the second Pesach (does it override impurity?)",
+            item: "Two offerings suggested to Rav Sheshet in place of Aaron's ram, each with the reply: the korban pesach (he holds it is not slaughtered for an individual) and the second Pesach (does it override impurity?)",
             type: "comparison"
           }
         ],
@@ -140089,8 +140089,8 @@ const DAF_CONTENT = {
             ]
           },
           {
-            question: "Why does Rav Sheshet not set the teaching as the Paschal offering, which overrides Shabbat and impurity?",
-            answer: "He holds that one may not slaughter the Paschal offering for an individual. Rashi: since it does not come without partnership, it does not make a substitute.",
+            question: "Why does Rav Sheshet not set the teaching as the korban pesach, which overrides Shabbat and impurity?",
+            answer: "He holds that one may not slaughter the korban pesach for an individual. Rashi: since it does not come without partnership, it does not make a substitute.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -140114,7 +140114,7 @@ const DAF_CONTENT = {
           "animal-tithe",
           "rav-sheshet",
           "aarons-ram",
-          "paschal-offering",
+          "korban-pesach",
           "second-pesach"
         ],
         review: "reviewed"
@@ -140131,22 +140131,22 @@ const DAF_CONTENT = {
           endVilnaLine: 21
         },
         display: {
-          title: "Why the Paschal offering is called an individual offering, and whether the second Pesach overrides impurity",
-          whats: "Rav Huna son of Rav Yehoshua asks Rava: why does the tanna call the Paschal offering an individual offering and the chagigah a communal offering? If it is because the chagigah comes in a gathering (Rashi: on the festivals), the Paschal offering also comes in a gathering. The answer: there is the second Pesach, which does not. If so, it should override Shabbat and impurity! Yes, like the one who says it does. A baraita: the second Pesach overrides Shabbat but not impurity; R. Yehuda says it overrides impurity too. The Gemara then gives a reason for the first tanna and one for R. Yehuda.",
-          hint: "If the Paschal offering also comes in a gathering, why does the tanna call it an individual offering and the chagigah a communal one?"
+          title: "Why the korban pesach is called an individual offering, and whether the second Pesach overrides impurity",
+          whats: "Rav Huna son of Rav Yehoshua asks Rava: why does the tanna call the korban pesach an individual offering and the chagigah a communal offering? If it is because the chagigah comes in a gathering (Rashi: on the festivals), the korban pesach also comes in a gathering. The answer: there is the second Pesach, which does not. If so, it should override Shabbat and impurity! Yes, like the one who says it does. A baraita: the second Pesach overrides Shabbat but not impurity; R. Yehuda says it overrides impurity too. The Gemara then gives a reason for the first tanna and one for R. Yehuda.",
+          hint: "If the korban pesach also comes in a gathering, why does the tanna call it an individual offering and the chagigah a communal one?"
         },
         learning: {
-          learnerQuestion: "Why does the tanna call the Paschal offering an individual offering when it comes in a gathering like the chagigah, and does the second Pesach override impurity?",
-          coreTension: "The Paschal offering and the chagigah both come in a gathering, yet the tanna calls one individual and the other communal. The answer from the second Pesach raises a new problem: if so, it should override Shabbat and impurity.",
-          coreMove: "The Paschal offering is set apart by the second Pesach, which does not come in a gathering. When it is objected that the second Pesach should then override Shabbat and impurity, the reply accepts this: yes, like the one who says it does. The baraita shows that this is R. Yehuda, since the first tanna says it overrides Shabbat only.",
+          learnerQuestion: "Why does the tanna call the korban pesach an individual offering when it comes in a gathering like the chagigah, and does the second Pesach override impurity?",
+          coreTension: "The korban pesach and the chagigah both come in a gathering, yet the tanna calls one individual and the other communal. The answer from the second Pesach raises a new problem: if so, it should override Shabbat and impurity.",
+          coreMove: "The korban pesach is set apart by the second Pesach, which does not come in a gathering. When it is objected that the second Pesach should then override Shabbat and impurity, the reply accepts this: yes, like the one who says it does. The baraita shows that this is R. Yehuda, since the first tanna says it overrides Shabbat only.",
           resolution: "The question about the tanna is answered by following the view that the second Pesach overrides impurity. The dispute in the baraita between the first tanna and R. Yehuda is left open: the Gemara gives a reason for each and does not decide.",
           takeaway: {
             type: "conceptual",
-            text: "The answer calls the Paschal offering individual because there is a second Pesach that does not come in a gathering, and it follows the view that the second Pesach overrides impurity, which the first tanna of the baraita disputes and R. Yehuda holds."
+            text: "The answer calls the korban pesach individual because there is a second Pesach that does not come in a gathering, and it follows the view that the second Pesach overrides impurity, which the first tanna of the baraita disputes and R. Yehuda holds."
           },
           ahaMoment: "Each side of the baraita has its own way of seeing the second Pesach. First tanna: he was put off because of impurity, so shall it be done in impurity? R. Yehuda: the Torah gave him another chance to do it in purity; if he did not merit that, he does it in impurity.",
           learningBlocker: "Learners may think the first tanna and R. Yehuda disagree about Shabbat as well. The first tanna says the second Pesach overrides Shabbat, and R. Yehuda says it overrides impurity 'too'; they differ about impurity.",
-          memoryAnchor: "The second Pesach does not come in a gathering. First tanna: Shabbat yes, impurity no. R. Yehuda: impurity too, 'according to all the statute of the Paschal offering'."
+          memoryAnchor: "The second Pesach does not come in a gathering. First tanna: Shabbat yes, impurity no. R. Yehuda: impurity too, 'according to all the statute of the korban pesach'."
         },
         lines: [
           { id: "yoma-051a-l09", kind: "gemara", he: "אֲמַר לֵיהּ רַב הוּנָא בְּרֵיהּ\nדְּרַב יְהוֹשֻׁעַ לְרָבָא: וְתַנָּא, מַאי שְׁנָא פֶּסַח דְּקָרֵי לֵיהּ\nקׇרְבַּן יָחִיד, וּמַאי שְׁנָא חֲגִיגָה דְּקָרֵי לַהּ קׇרְבַּן\nצִיבּוּר? אִי מִשּׁוּם דְּאָתֵי בְּכִנּוּפְיָא — פֶּסַח נָמֵי\nאָתֵי בְּכִנּוּפְיָא? אִיכָּא פֶּסַח שֵׁנִי דְּלָא אָתֵי\nבְּכִנּוּפְיָא.",
@@ -140164,7 +140164,7 @@ const DAF_CONTENT = {
             id: "yoma-051a-l09",
             type: "question",
             label: "Rav Huna son of Rav Yehoshua asks Rava about the tanna's names",
-            text: "Rav Huna son of Rav Yehoshua said to Rava: and the tanna, why is the Paschal offering different, that he calls it an individual offering, and why is the chagigah different, that he calls it a communal offering? Rashi: this is the tanna of the teaching about substitution (temurah), brought above regarding R. Meir and R. Yaakov.",
+            text: "Rav Huna son of Rav Yehoshua said to Rava: and the tanna, why is the korban pesach different, that he calls it an individual offering, and why is the chagigah different, that he calls it a communal offering? Rashi: this is the tanna of the teaching about substitution (temurah), brought above regarding R. Meir and R. Yaakov.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -140192,7 +140192,7 @@ const DAF_CONTENT = {
             id: "yoma-051a-l12",
             type: "challenge",
             label: "The gathering does not separate them",
-            text: "If it is because the chagigah comes in a gathering, the Paschal offering also comes in a gathering. Rashi: a gathering, on the festivals.",
+            text: "If it is because the chagigah comes in a gathering, the korban pesach also comes in a gathering. Rashi: a gathering, on the festivals.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -140310,7 +140310,7 @@ const DAF_CONTENT = {
             id: "yoma-051a-l20",
             type: "explanation",
             label: "R. Yehuda's reason",
-            text: "And R. Yehuda would say to you: the verse says, 'according to all the statute of the Paschal offering they shall do it', even in impurity. The Torah gave him another chance to do it in purity; if he did not merit that, he does it in impurity.",
+            text: "And R. Yehuda would say to you: the verse says, 'according to all the statute of the korban pesach they shall do it', even in impurity. The Torah gave him another chance to do it in purity; if he did not merit that, he does it in impurity.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -140332,12 +140332,12 @@ const DAF_CONTENT = {
         ],
         misconceptions: [
           {
-            misconception: "The tanna calls the chagigah communal because it comes in a gathering and the Paschal offering does not.",
-            correction: "The Paschal offering also comes in a gathering. The difference given is that there is a second Pesach, which does not come in a gathering."
+            misconception: "The tanna calls the chagigah communal because it comes in a gathering and the korban pesach does not.",
+            correction: "The korban pesach also comes in a gathering. The difference given is that there is a second Pesach, which does not come in a gathering."
           },
           {
             misconception: "Everyone agrees that the second Pesach is not brought in impurity, since impurity is what put the person off.",
-            correction: "That is the first tanna's reason. R. Yehuda says it overrides impurity too, from 'according to all the statute of the Paschal offering they shall do it'."
+            correction: "That is the first tanna's reason. R. Yehuda says it overrides impurity too, from 'according to all the statute of the korban pesach they shall do it'."
           }
         ],
         relatedSugyot: [
@@ -140348,7 +140348,7 @@ const DAF_CONTENT = {
         ],
         visualizableElements: [
           {
-            item: "The Paschal offering, the chagigah and the second Pesach: which come in a gathering (the first two) and which does not (the second Pesach)",
+            item: "The korban pesach, the chagigah and the second Pesach: which come in a gathering (the first two) and which does not (the second Pesach)",
             type: "comparison"
           },
           {
@@ -140358,7 +140358,7 @@ const DAF_CONTENT = {
         ],
         quizSeeds: [
           {
-            question: "Why is the Paschal offering called an individual offering, if it comes in a gathering like the chagigah?",
+            question: "Why is the korban pesach called an individual offering, if it comes in a gathering like the chagigah?",
             answer: "Because there is the second Pesach, which does not come in a gathering.",
             sourceRefs: [
               {
@@ -140401,7 +140401,7 @@ const DAF_CONTENT = {
           },
           {
             question: "How does R. Yehuda answer the point that impurity is what put the person off?",
-            answer: "The verse says 'according to all the statute of the Paschal offering they shall do it', even in impurity. The Torah gave him another chance to do it in purity; if he did not merit that, he does it in impurity.",
+            answer: "The verse says 'according to all the statute of the korban pesach they shall do it', even in impurity. The Torah gave him another chance to do it in purity; if he did not merit that, he does it in impurity.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -140420,7 +140420,7 @@ const DAF_CONTENT = {
         difficulty: "intermediate",
         alternateAngles: [],
         topicTags: [
-          "paschal-offering",
+          "korban-pesach",
           "second-pesach",
           "chagigah",
           "individual-offering",
@@ -140458,11 +140458,11 @@ const DAF_CONTENT = {
       {
         he: "חֲגִיגָה",
         translit: "chagigah",
-        en: "The festival offering that the tanna calls a communal offering, while he calls the Paschal offering an individual offering."
+        en: "The festival offering that the tanna calls a communal offering, while he calls the korban pesach an individual offering."
       },
       {
-        he: "כְּנוּפְיָא",
-        translit: "kenufya",
+        he: "כִּנּוּפְיָא",
+        translit: "kinufya",
         en: "A gathering. Rashi: on the festivals."
       }
     ],

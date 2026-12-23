@@ -1,0 +1,248 @@
+{
+ "reviewId": "mc1-51a-c5",
+ "daf": "51a",
+ "pageReading": "Lines 1-3 finish the proof begun on the previous amud: firstborn and tithe also take effect on a permanently blemished animal and do not become non-sacred for shearing and work, so 'offering' is not taught as a category. Lines 3-4: why is substitute different? It is one category, while offerings include firstborn and tithe. Lines 4-8: against Rav Sheshet (Aaron's ram), let it be the korban pesach, which overrides Shabbat and impurity and makes a substitute as an individual offering; he holds it is not slaughtered for an individual. Lines 8-9: let it be the second Pesach; does that override impurity? Lines 9-14: Rav Huna son of Rav Yehoshua asks Rava why the tanna calls pesach individual and chagigah communal, since both come in a gathering; there is a second Pesach, which does not. Lines 14-16: if so it should override Shabbat and impurity; yes, like the one who says it does. Lines 16-18: baraita, first tanna Shabbat but not impurity, R. Yehuda impurity too. Lines 18-21: the reason of each, with R. Yehuda resting on a verse; no decision. Line 22 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7",
+   "quote": "partnership, it does not generate a substitute. 'does it override'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "אך בכור שור לא תפדה ובמעשר בהמה נמי כתיב"
+   },
+   "problem": "The English belongs to Rashi line 20. This line brings the verse that a firstborn ox is not redeemed and turns to the animal tithe.",
+   "fix": "concerning it (Numbers 18): 'but the firstborn of an ox you shall not redeem' - and regarding animal tithe it is also written"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7",
+   "quote": "concerning it (Numbers 18): 'but the firstborn of an ox you shall not redeem' - and regarding animal tithe it is also written",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "שותפות אין עושה תמורה: מי דחי"
+   },
+   "problem": "The English belongs to Rashi line 2. This line says that, since it does not come without partnership, it makes no substitute, and opens the next comment.",
+   "fix": "partnership, it does not generate a substitute. 'does it override'"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term / P7",
+   "quote": "we do not slaughter the korban pesach for an communal",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "אין שוחטין פסח על היחיד"
+   },
+   "problem": "The Hebrew says for an individual, not communal.",
+   "fix": "'he holds: we do not slaughter the korban pesach for an individual' -"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "why should the tanna state his matter in three ways?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "דלינקוט תנא מילתיה בתרי גווני"
+   },
+   "problem": "Rashi says two ways, not three.",
+   "fix": "why should the tanna state his matter in two ways?"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "קסבר אין שוחטין הפסח על היחיד"
+   },
+   "problem": "The page only says that Rav Sheshet holds this. Nothing on the page speaks of later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learnerQuestion"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "Why does the tanna call the korban pesach an communal offering",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "פסח דקרי ליה קרבן יחיד"
+   },
+   "problem": "The tanna calls the korban pesach an individual offering; the chagigah is the one called communal.",
+   "fix": "Why does the tanna call the korban pesach an individual offering"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "ואינו דוחה את הטומאה ר' יהודה אומר אף דוחה את הטומאה"
+   },
+   "problem": "The dispute is left undecided on the page, and nothing is said of later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "the Mishnah says, 'according to all the statute of the korban pesach they shall do it'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "אמר קרא ככל חקת הפסח יעשו אותו"
+   },
+   "problem": "R. Yehuda quotes a verse (Numbers 9:12), not a Mishnah.",
+   "fix": "the verse says, 'according to all the statute of the korban pesach they shall do it'"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "מ\"ט דתנא קמא אמר לך מפני טומאה דחיתו"
+   },
+   "problem": "The page gives a reason for each side and decides nothing; the topic's own resolution says the dispute is left open. No halacha is stated here.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].glossary[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "A individual offering; what the tanna calls the chagigah.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "חגיגה דקרי לה קרבן ציבור"
+   },
+   "problem": "Korban tzibbur is a communal offering, and that is what the tanna calls the chagigah.",
+   "fix": "A communal offering; what the tanna calls the chagigah."
+  },
+  {
+   "id": "F11",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-051a-l14].en"
+   ],
+   "severity": "S2",
+   "rule": "S2, gloss contradicts the Hebrew / P10",
+   "quote": "that the second <i>Pesaḥ</i> is a communal offering,",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-051a-l14",
+    "quote": "אִם כֵּן יְהֵא דּוֹחֶה אֶת"
+   },
+   "problem": "The added gloss contradicts the answer it responds to (lines 13 and 14): the second Pesach does not come in a gathering, which is why the korban pesach is called an individual offering. 'If so' refers to that answer, not to the second Pesach being communal.",
+   "fix": "If so, that the tanna's individual offering is said with the second Pesach in mind, it should override Shabbat and ritual impurity.",
+   "doubt": true
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-051a-l09].en"
+   ],
+   "severity": "S3",
+   "rule": "S3, imprecise gloss",
+   "quote": "which is eaten with the Paschal offering,",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-051a-l09",
+    "quote": "וּמַאי שְׁנָא חֲגִיגָה דְּקָרֵי לַהּ"
+   },
+   "problem": "The Hebrew does not say which chagigah is meant. Rashi 25 explains the gathering as 'on the festivals' (ברגלים), which fits the chagigah of the festivals generally and not only the one eaten with the korban pesach.",
+   "fix": "Drop the gloss.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 85,
+  "rashiLinesChecked": 26,
+  "segmentsChecked": 7
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page: no scan in the packet",
+  "The dispute of Rabbi Meir and Rabbi Yaakov and the passage in Pesachim that Rashi cites: not in the packet"
+ ]
+}
