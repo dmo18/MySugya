@@ -852,6 +852,7 @@ body::before {
 .recap-link + .recap-unchecked { margin-left: 10px; }
 .recap-quiz { margin-top: 26px; padding-top: 20px; border-top: 1px solid var(--rule); max-width: 75ch; }
 .recap-quiz h3 { display: flex; justify-content: space-between; align-items: baseline; margin: 0 0 6px; font-size: 1.05rem; }
+.recap-quiz .stories-list { list-style: none; padding: 0; }
 .recap-quiz h3 span { font-size: 0.85rem; font-weight: 500; color: var(--ink-mute); }
 .recap-quiz > .all-rashi-btn { margin-top: 8px; }
 .recap-go { display: flex; justify-content: center; gap: 10px; width: 100%; margin-top: 26px; padding: 15px; border-radius: 12px; background: var(--ink); color: var(--bg); font-weight: 650; }
@@ -2372,6 +2373,7 @@ body::before {
   background: transparent; color: inherit;
   box-shadow: inset 0 0 0 1.5px currentColor;
 }
+.lcta-span { display: block; font-size: 0.8rem; font-weight: 500; opacity: 0.8; }
 .lcta-outline:hover { transform: translateY(-2px); }
 .lcta-ghost {
   color: var(--accent);
@@ -3249,4 +3251,24 @@ body::before {
   .rd-table tr { border-bottom: 1px solid var(--rule-strong); padding-bottom: 8px; }
   .rd-table td, .rd-table td.rd-wide { border: 0; padding: 4px 0; min-width: 0; }
   .rd-table td::before { content: attr(data-label); display: block; font-family: var(--ff-mono); font-size: 12px; color: var(--ink-mute); }
+}
+
+/* ----- FINGER-SIZED CONTROLS ON A PHONE -----
+   At least 40px of touch height. Small text controls keep their look and grow
+   an invisible touch area instead. Test: tests/browser/tap-size.spec.js. */
+@media (max-width: 720px) {
+  .chrome .brand { min-width: 40px; min-height: 44px; }
+  .chrome-nav-arrow, .icon-btn { width: 36px; height: 44px; }
+  .chrome-daf { padding: 10px 6px; }
+  .sugya-bar { padding: 5px 12px; }
+  .sb-btn { height: 40px; }
+  .daf-meta-pill, .view-switch-btn, .all-rashi-btn, .sg-tab, .step-label, .quiz-reveal { min-height: 40px; }
+  .step-label { align-items: center; }
+  .quiz-reveal { padding: 4px 16px; }
+  .landing-nav-link, .cmd-trigger, .chrome-jump { min-width: 40px; min-height: 40px; justify-content: center; }
+  .daf-summary-toggle, .share-btn, .src-ref-link, .vp-wording button { position: relative; }
+  .vp-wording { position: relative; z-index: 1; }
+  .daf-summary-toggle::after, .share-btn::after, .src-ref-link::after, .vp-wording button::after {
+    content: ''; position: absolute; inset: -11px -4px;
+  }
 }

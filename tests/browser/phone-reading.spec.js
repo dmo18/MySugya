@@ -77,3 +77,14 @@ test('Rashi: a readable button of tap size, one switch for all, and still there 
   await badges.first().click();
   await expect(page.locator('.rashi-inline')).toHaveCount(1);
 });
+
+test('the footer names the title page and the list of chapters for what they are', async ({ page }) => {
+  await page.goto(DAF('2a'));
+  const [before, after] = [page.locator('.footnav-btn').first(), page.locator('.footnav-btn.next')];
+  await expect(after).toContainText('Yoma 2b');
+  await expect(before).toContainText('List of chapters');
+  await before.click();
+  await expect(page.locator('.vilna-chapters')).toBeVisible();
+  await expect(before).toContainText('Title page');
+  await expect(after).toContainText('Yoma 2a');
+});
