@@ -300,6 +300,22 @@ def main() -> int:
         for r in ("c1", "c2"):
             check(reopened(r).startswith(f"refused: {r} F1"), f"an error confirmed on the text as it stands does ({r})", reopened(r))
 
+    # A page measured under 1.1 and opened again lists its old versions from
+    # the committed record (Yoma 4b, 2026-12-23).
+    old = {"reviews": [{"reviewId": r, "contextId": f"ctx-{r}", "role": "confirmation", "candidateFingerprint": "f1",
+                        "confirmed": {"S1": 9}} for r in ("mc1-4b-c1", "mc1-4b-z1")]}
+
+    def frozen(rid: str) -> str:
+        try:
+            return str(measured_pr.frozen_rows("yoma", "4b", {"reviews": [rid]}, old))
+        except SystemExit as exc:
+            return f"refused: {exc}"
+
+    check(frozen("mc1-4b-c1") == str([{"reviewId": "mc1-4b-c1", "contextId": "ctx-mc1-4b-c1", "role": "confirmation", "candidateFingerprint": "f1"}]),
+          "a 1.1 review keeps its committed row, and its counts are computed again", frozen("mc1-4b-c1"))
+    check(frozen("mc1-4b-z1").startswith("refused"), "a review that was not frozen with the 1.1 records cannot be listed that way")
+    check(frozen("mc1-4b-c2").startswith("refused"), "nor one the committed record does not hold")
+
     # New pages name each other's topics, so all are placed before any is
     # certified, and a refused page leaves nothing behind in the others.
     steps: list = []

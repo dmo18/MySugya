@@ -79,6 +79,15 @@ The last version is the final page; its reviews are recorded as
 confirmation reviews, all earlier ones as discovery reviews. A version's
 candidateFingerprint is read from its ledger when it has one.
 
+A page measured under standard 1.1 and opened again (Yoma 4b, 2026-12-23)
+names its old versions first, without a packet, because 1.1 kept none:
+
+  {"frozen": true, "reviews": ["mc1-4b-c1", "mc1-4b-c2"]}
+
+Their rows are copied from the committed record and their evidence stays as
+committed. They count as versions and never as clean final reviews. The
+work folder's adjudication.json then also holds the committed rulings.
+
 A page whose printed line labels or display breaks change (owner approval per
 page, docs/operator-recipes.md) adds to plan.json:
 
@@ -163,7 +172,7 @@ def unchanged_topics(module: str, daf: str, doc: dict, cand: dict, work: Path, p
         return {t["index"]: t["authored"] for t in packet["writeup"]["sugyot"]}
 
     final = text_of(plan["versions"][-1])
-    for rid, was in ((rid, text_of(v)) for v in plan["versions"] for rid in v["reviews"]):
+    for rid, was in ((rid, text_of(v)) for v in plan["versions"] if not v.get("frozen") for rid in v["reviews"]):
         for f in json.loads((work / f"{rid}.findings.json").read_text(encoding="utf-8")).get("findings") or []:
             x = (rulings.get(rid) or {}).get(f.get("id")) or {}
             if x.get("verdict") != "CONFIRMED" or x.get("severity", f.get("severity")) not in ("S1", "S2"):
@@ -498,6 +507,18 @@ def file_review(rid: str, agent: dict, role: str, fp: str, work: Path, ev: Path)
     return row
 
 
+def frozen_rows(module: str, daf: str, version: dict, committed: dict) -> list:
+    """The committed rows of a version reviewed under standard 1.1."""
+    import measured_cert as mc
+    rows = {r["reviewId"]: r for r in committed.get("reviews") or []}
+    out = []
+    for rid in version["reviews"]:
+        if rid not in rows or not mc.legacy_review(module, daf, rid):
+            raise SystemExit(f"{rid}: a frozen version may name only reviews whose evidence was frozen with the 1.1 records")
+        out.append({k: rows[rid][k] for k in ("reviewId", "contextId", "role", "candidateFingerprint")})
+    return out
+
+
 def file_escalation(esc: dict, work: Path, ev: Path) -> None:
     """Copy the escalation adjudicator's file and hand-back into the evidence.
 
@@ -523,7 +544,14 @@ def record(work: Path, plan: dict, module: str, base: str, finish: bool = True) 
     write_json(ev / "adjudication.json", adj)
     reviews = []
     versions = plan["versions"]
+    if versions[-1].get("frozen"):
+        raise SystemExit("the final page needs its own reviews; a frozen version can only be an earlier one")
+    old = adir / f"{daf}.json"
+    committed = json.loads(old.read_text(encoding="utf-8")) if old.exists() else {}
     for vi, v in enumerate(versions):
+        if v.get("frozen"):
+            reviews += frozen_rows(module, daf, v, committed)
+            continue
         sh("python3", "scripts/measured_cert.py", "store-packet", "--module", module, "--daf", daf, "--packet", str(work / v["packet"]))
         fp = v.get("candidateFingerprint")
         for lid in v.get("ledgers") or []:

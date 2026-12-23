@@ -3,7 +3,7 @@
 A React-based web application for studying the Talmud with rich enrichment, literal translations, and Vilna edition reference markers.
 
 **Current Version:** see `VERSION`  
-**Status:** Beta. The app shell is production-ready and all 173 daf of Yoma are live, with six pages of Kiddushin (42a to 44b). Yoma's learning notes are being re-verified from the Hebrew source, daf by daf; see `docs/STATUS.md` for how far that has reached.
+**Status:** Beta. The app shell is production-ready and all 173 daf of Yoma are live, with 66 pages of Kiddushin so far (2a to 11b, 22a to 31b, 42a to 44b and 55a to 64b). Yoma's learning notes are being re-verified from the Hebrew source, daf by daf; see `docs/STATUS.md` for how far that has reached.
 
 ---
 
