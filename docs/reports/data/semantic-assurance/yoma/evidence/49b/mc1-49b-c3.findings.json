@@ -1,0 +1,241 @@
+{
+ "reviewId": "mc1-49b-c3",
+ "daf": "49b",
+ "pageReading": "Lines 1-6: how he acts: holds the ladle by fingertips (some say teeth), raises it with his thumb to between his elbows, returns it into his handfuls, heaps for slow smoke (some say scatters for quick smoke). Lines 6-9: 'this is the difficult service'; the Gemara objects from melika and kemitza and revises to one of the difficult services. Line 10: accepted inference that he scoops and scoops again. Lines 11-13: if he slaughtered and died, may another enter with the blood: 'with a bull' and even its blood, or not its blood. Lines 13-16: R. Chanina and R. Ami, not its blood; Reish Lakish and R. Yitzchak, even its blood. Lines 16-18: R. Ami objects to R. Yitzchak Nappacha from withdrawing from the korban pesach until slaughter; answer from mihyot miseh. Lines 18-20: Mar Zutra objects from redemption not with a slaughtered animal; answer: seh seh derived from pesach. Lines 20-22: then only male, unblemished, a year old? tifdeh tifdeh includes more. Then all? If so, what does seh do. Line 23: catchword. The dispute stays open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: later practice added",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "שמע מינה חופן וחוזר וחופן שמע מינה"
+   },
+   "problem": "Neither the Gemara nor Rashi on this amud mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of the argument",
+   "quote": "The Gemara rejects the inference that he scoops and scoops again",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "שמע מינה חופן וחוזר וחופן שמע מינה"
+   },
+   "problem": "The closing 'learn from this' accepts the inference. The text says it is rejected, against the Hebrew and against the other fields of the topic.",
+   "fix": "The Gemara accepts the inference that he scoops and scoops again, closing with 'learn from this'."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[2].label",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].misconceptions[1].correction",
+    "sugyot[1].visualizableElements[0].item",
+    "sugyot[1].quizSeeds[0].answer",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yitzchak",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "רבי אמי אמר בפר ולא בדמו של פר רבי יצחק אמר בפר ואפילו בדמו של פר איתיביה רבי אמי לרבי יצחק"
+   },
+   "problem": "Rabbi Ami and Rabbi Yitzchak are exchanged through the topic. Rabbi Ami says not with the blood, Rabbi Yitzchak (Nappacha) says even with the blood, and it is Rabbi Ami who objects to Rabbi Yitzchak. The fields also contradict the summary and this topic's memoryAnchor.",
+   "fix": "Exchange the two names in every listed field: Rabbi Chanina and Rabbi Ami, not its blood; Reish Lakish and Rabbi Yitzchak, even its blood; Rabbi Ami objected to Rabbi Yitzchak Nappacha; the answer is to Rabbi Ami."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Answer to Rabbi Ami (speaker not named)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "ת\"ל תפדה תפדה ריבה"
+   },
+   "problem": "This step answers the Gemara's own question 'if so, only a male, unblemished and a year old', which arose from Mar Zutra's objection about redemption. Rabbi Ami has no part in it.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 undecided dispute given as a ruling",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "רבי אמי אמר בפר ולא בדמו של פר רבי יצחק אמר בפר ואפילו בדמו של פר"
+   },
+   "problem": "The page gives no halachic conclusion here and the topic's own resolution says the dispute is unresolved on this amud. The bottom line must be empty.",
+   "fix": "Empty string."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].glossary[0].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the words read in three ways",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "בפר ואפילו בדמו של פר או דילמא בפר ולא בדמו של פר"
+   },
+   "problem": "The Gemara gives two readings, and the entry itself lists only two.",
+   "fix": "the words read in two ways"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].glossary[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer: verse called Mishnah",
+   "quote": "The words of the Mishnah read here",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "דכתיב מהיות משה"
+   },
+   "problem": "The Gemara introduces the words with 'as it is written': they are a verse, not a Mishnah.",
+   "fix": "The words of the verse read here as 'from the life of the sheep'."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English does not translate this line",
+   "quote": "wishes to register [may do so], and he withdraws his hands from it, whoever",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "לצד גופו מעט מעט עד שמגיע ראש ידה לבין אצילי ידיו"
+   },
+   "problem": "The Hebrew describes drawing the ladle's handle toward his body; the English is that of Rashi line 8 about registering for the korban pesach.",
+   "fix": "toward his body, little by little, until the head of the handle reaches between his elbows, and the head of the ladle"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English does not translate this line",
+   "quote": "toward his body, little by little, until the head of the handle reaches between his elbows",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "שרוצה לימנות ומושך ידיו ממנו מי"
+   },
+   "problem": "The Hebrew is about registering for and withdrawing from the korban pesach; the English is that of Rashi line 4 about the ladle.",
+   "fix": "wishes to register [may do so], and he withdraws his hands from it, whoever"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English does not translate this line",
+   "quote": "once it has been slaughtered. 'One may not redeem' - a firstborn donkey: 'not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "הגחלים: נימנין. על הפסח מי"
+   },
+   "problem": "The Hebrew says 'the coals. They register, for the korban pesach, whoever'; the English is that of Rashi line 15.",
+   "fix": "the coals. 'They register' - for the korban pesach, whoever"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English does not translate this line",
+   "quote": "the coals. 'They register' - for the korban pesach, whoever",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "משישחט: אין פודין. פטר חמור: לא"
+   },
+   "problem": "The Hebrew says 'once it has been slaughtered. One may not redeem, a firstborn donkey'; the English is that of Rashi line 7.",
+   "fix": "once it has been slaughtered. 'One may not redeem' - a firstborn donkey: 'not"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 95,
+  "rashiLinesChecked": 21,
+  "segmentsChecked": 9
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "writeupFieldsChecked is an approximate count; every field was read"
+ ]
+}

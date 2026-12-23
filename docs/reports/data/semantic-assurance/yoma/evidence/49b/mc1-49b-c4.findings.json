@@ -1,0 +1,235 @@
+{
+ "reviewId": "mc1-49b-c4",
+ "daf": "49b",
+ "pageReading": "Lines 1-6: how he handles the ladle (fingertips, some say teeth; thumb raises to elbows; back into handfuls; heap for slow smoke, some say scatter for quick). Lines 6-10: called the difficult service; objection from melika and kemitza; revised to one of the difficult services; learn that he scoops twice. Lines 11-13: if he slaughtered and died may another enter with the blood. Lines 13-16: R. Chanina and R. Ami not the blood; Reish Lakish and R. Yitzchak even the blood. Lines 16-18: R. Ami objects to R. Yitzchak from registering for the pesach until slaughter; answered from mihyot miseh. Lines 18-20: Mar Zutra objects from redemption not with a slaughtered one; answered from seh seh from pesach. Lines 20-22: then male, unblemished, year old; tifdeh tifdeh widens; then all; then what does seh do. Line 23 is the catchword; dispute open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].misconceptions[1].misconception",
+    "sugyot[1].misconceptions[1].correction",
+    "sugyot[1].visualizableElements[0].item",
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Reish Lakish and Rabbi Ami say not its blood; Rabbi Chanina and Rabbi Yitzchak say even its blood",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "חנינא אומר בפר ולא בדמו של פר וריש"
+   },
+   "problem": "Rabbi Chanina and Reish Lakish are exchanged through the topic: Chanina says not with the blood, Reish Lakish says even with the blood. Also in memoryAnchor, argumentFlow[1], misconceptions[1], visualizableElements[0] and quizSeeds[0].",
+   "fix": "Rabbi Chanina and Rabbi Ami say not its blood; Reish Lakish and Rabbi Yitzchak say even its blood"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Chanina and Rabbi Ami; Reish Lakish and Rabbi Yitzchak",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "איתיביה רבי אמי לרבי יצחק"
+   },
+   "problem": "The answer 'it is different there' is the reply to Rabbi Ami's objection to Rabbi Yitzchak, not a statement of all four sages.",
+   "fix": "Rabbi Yitzchak Nappacha (the reply to Rabbi Ami)"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three 'some say' views",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "ויש אומרים מפזרה כדי"
+   },
+   "problem": "There are only two 'some say' views: holding with the teeth (line 2) and scattering (line 5).",
+   "fix": "The two 'some say' views"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "שה מאי אהני ליה"
+   },
+   "problem": "Nothing on the page says anything about later practice; the dispute is left open.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "איבעיא להו שחט ומת"
+   },
+   "problem": "The page states no rule about doubts and does not treat this one stringently.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "רבי יצחק אמר בפר ואפילו בדמו של פר"
+   },
+   "problem": "The topic is an undecided dispute, as its own resolution says, so finalRuling must be empty; no halacha is stated.",
+   "fix": "Empty finalRuling."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "because the Mishnah says 'mihyot miseh'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "שני התם דכתיב מהיות משה"
+   },
+   "problem": "'Mihyot miseh' is a Torah verse (Exodus 12:4, introduced by dichtiv), not words of a Mishnah.",
+   "fix": "because the verse says 'mihyot miseh'"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en",
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "and a ewe, even though from both its parents it has the status of a sheep.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "כיצד הוא עושה. חפינה שניה"
+   },
+   "problem": "The English of Rashi 1 and Rashi 18 is exchanged: entry 1 is about the second scooping, entry 18 (ורחל) about the ewe.",
+   "fix": "Swap the two English lines back."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en",
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "with a calf, nor with a wild animal' - since the verse states 'a sheep.'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "שרוצה לימנות ומושך ידיו ממנו מי"
+   },
+   "problem": "The English of Rashi 8 and Rashi 16 is exchanged: entry 8 is about registering and withdrawing, entry 16 about the calf and wild animal.",
+   "fix": "Swap the two English lines back."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "evidently a slaughtered animal is 'a sheep.'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "אלמא שחוטה לאו שה הוא"
+   },
+   "problem": "Rashi says a slaughtered animal is evidently NOT a sheep.",
+   "fix": "evidently a slaughtered animal is not 'a sheep.'"
+  },
+  {
+   "id": "F11",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-049b-l20].en"
+   ],
+   "severity": "S3",
+   "rule": "added gloss against the Hebrew",
+   "quote": "The repetition of: <b>“You shall redeem,” “you shall</b> not <b>redeem,”</b>",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-049b-l20",
+    "quote": "״תִּפְדֶּה״ ״תִּפְדֶּה״ רִיבָּה"
+   },
+   "problem": "The Gemara quotes 'you shall redeem' twice; the English adds an unbolded 'not' to the second. It may intend the clause 'if you shall not redeem' in Exodus 13:13.",
+   "fix": "'You shall redeem,' 'you shall redeem'",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 100,
+  "rashiLinesChecked": 21,
+  "segmentsChecked": 9
+ },
+ "notChecked": [
+  "Verse wording and Rashi letters against an outside edition were not checked."
+ ]
+}
