@@ -1,0 +1,5 @@
+1. Entries filled: 183 of 183 (102 in yoma-066a-s01, 81 in yoma-066a-s02) in /tmp/yt/66a/mc1-66a-l3/ledger.json. End states are COMPLETE for s01 and MID_SENTENCE for s02. All sweep notes are written with nothing found, and s01's `continuity` is declared as 65b lines 5-25.
+2. Claims quoted: 381. Every quote was found on its cited lines. I judged each entry against the Hebrew, and used a script (fill.py, in the same folder) only to write down what I had decided.
+3. Defects by level: S1 0, S2 0, S3 1. The S3 is `visualizableElements[2].item` of yoma-066a-s01: "a cemetery, where it grazes" puts the grazing inside the imagined cemetery. Rashi 6-9 says the image holds wherever the animal is, and that it grazes as a result (הלכך רועה). "and so it grazes" would fix it; step yoma-066a-l03 already words it correctly. I found nothing to report in the Sefaria English or the Hebrew layout, though I did not audit those layers separately.
+4. Checker result: FAIL, only because of that one S3 (printed twice). It needs a repair or a lead ruling; I wrote no `leadRuling`. No quote problems remain.
+5. mc1-66a-l3
