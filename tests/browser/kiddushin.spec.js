@@ -16,6 +16,8 @@ const PAIRS = DAFS.slice(1).map((daf, i) => [DAFS[i], daf]);
 const RUN_ENDS = [...PAIRS.filter(([a, b]) => num(b) !== num(a) + 1).map(([a]) => a), LAST];
 const RUN_STARTS = [FIRST, ...PAIRS.filter(([a, b]) => num(b) !== num(a) + 1).map(([, b]) => b)];
 const SPAN = RUN_STARTS.map((a, i) => (a === RUN_ENDS[i] ? a : `${a}-${RUN_ENDS[i]}`)).join(', ');
+// A few pages to a test, so a growing tractate never outgrows one test's time.
+const GROUPS = Array.from({ length: Math.ceil(DAFS.length / 6) }, (_, i) => DAFS.slice(i * 6, i * 6 + 6));
 const url = (daf) => `/index.html?module=kiddushin&daf=${daf}`;
 
 function collectPageErrors(page) {
@@ -27,11 +29,11 @@ function collectPageErrors(page) {
   return errors;
 }
 
-test('every page shows its topics, Rashi and the right checked status', async ({ page }) => {
+for (const group of GROUPS) test(`every page shows its topics, Rashi and the right checked status: ${group[0]} to ${group.at(-1)}`, async ({ page }) => {
   const errors = collectPageErrors(page);
-  for (const [daf, count] of Object.entries(PAGES)) {
+  for (const daf of group) {
     await page.goto(url(daf));
-    await expect(page.locator('.sugya')).toHaveCount(count);
+    await expect(page.locator('.sugya')).toHaveCount(PAGES[daf]);
     // The notice stands on every topic that the build does not list as checked.
     const unchecked = await page.evaluate(d => {
       const checked = new Set(TRACTATE_META.checkedSugyot || []);
@@ -44,13 +46,13 @@ test('every page shows its topics, Rashi and the right checked status', async ({
   expect(errors).toEqual([]);
 });
 
-test('the Vilna page places every printed line of every page without overlap', async ({ page }) => {
+for (const group of GROUPS) test(`the Vilna page places every printed line without overlap: ${group[0]} to ${group.at(-1)}`, async ({ page }) => {
   const errors = collectPageErrors(page);
-  await page.goto(url(FIRST));
+  await page.goto(url(group[0]));
   await expect(page.locator('.line').first()).toBeVisible();
   await page.getByRole('button', { name: 'Vilna page' }).click();
-  for (const daf of Object.keys(PAGES)) {
-    if (daf !== FIRST) await page.goto(url(daf));
+  for (const daf of group) {
+    if (daf !== group[0]) await page.goto(url(daf));
     await expect(page.locator('.vpage[data-shaped="1"]')).toBeVisible();
     await page.evaluate(() => document.fonts.ready);
     const overlaps = () => page.evaluate(() => {

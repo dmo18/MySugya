@@ -310,6 +310,7 @@ Playwright specs run:
 - `tests/browser/one-daf.spec.js` - The reader loads only the index and the daf files it needs, shows exactly what the complete file shows, and recovers from a failed or mismatched download.
 - `tests/browser/daf-search.spec.js` - The daf picker: grid, tractate buttons, Back and Escape, and search by daf, topic, title or Hebrew word.
 - `tests/browser/home.spec.js` - The home page for new and returning learners, light and dark.
+- `tests/browser/learning-aids.spec.js` - Argument labels stand above the exact line each step names first, and the end-of-daf recap, questions and finish button.
 - `tests/browser/raw-data-view.spec.js` - Raw data view: the footer entry, every stored value of a page shown, search, field lists, phone width.
 - `tests/browser/schema-fields.spec.js` - Every authored schema field is shown with its exact value: level, topics, In short, Before you start, Key move, Resolution, Watch out, Reasoning pattern, Other angles, source line links on argument steps and quiz answers, quiz type and choices, scene type and label. Reads expected values from the loaded data. Scope defaults to a sample of daf; `npm run test:schema-fields:all` runs all 173 daf and must be run after any change to how sugya fields are rendered.
 
@@ -480,6 +481,12 @@ Page geometry: `vilnaPageGeometry` in `app.jsx` places every printed line of the
 ## Checked status label
 
 Every sugya that is not both `CERTIFIED` in the registry and on a page whose assurance record validates as `MEASURED` shows a "Not yet checked" notice in the app (owner decisions 2026-12-10 and 2026-12-11). `scripts/build.mjs` computes the list at build time (`measured_cert.py list-checked`) and appends it to the built data file as `TRACTATE_META.checkedSugyot`. It is never committed, so no review step can leave it stale. A build without the list labels every sugya. Test: `tests/browser/check-status.spec.js`. Never add wording that calls checked content verified or error free.
+
+---
+
+## Argument labels and recap
+
+`StepLabels` in `app.jsx` puts each `argumentFlow` step's type above the first Gemara line its `sourceRefs` name (setting: "Argument labels on the Gemara", on by default). A label is read from the data and never inferred. The Hebrew term is shown only for the types in `STEP_HEBREW`, where it is the real name of that move; the taxonomy's category Hebrew is broader than that. `DafRecap` closes each daf with every sugya's `takeaway`, one question from each sugya, and a button that marks the daf finished and opens the next. Both carry the "Not yet checked" status of their sugya.
 
 ---
 

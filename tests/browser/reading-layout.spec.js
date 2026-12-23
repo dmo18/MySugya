@@ -82,7 +82,7 @@ test('the theme follows the device until the reader chooses one', async ({ page 
   await expect(page.locator('.sugya').first()).toBeVisible();
   expect(await mode()).toBe('dark');
   await page.emulateMedia({ colorScheme: 'light' });
-  await expect.poll(mode).toBe('mist');
+  await expect.poll(mode).toBe('light');
   await page.evaluate(() => localStorage.setItem('mysugya:tweaks', JSON.stringify({ theme: 'dark' })));
   await page.reload();
   await expect(page.locator('.sugya').first()).toBeVisible();

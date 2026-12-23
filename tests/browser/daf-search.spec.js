@@ -1,8 +1,10 @@
 /* global DAF_INDEX, DAF_CONTENT */
+import { readFileSync } from 'node:fs';
 import { test, expect } from '@playwright/test';
 
 // The daf picker (shared/daf_picker.jsx): one dialog for the home page and the
 // reader, with a grid of daf numbers and a search across every tractate.
+const KIDDUSHIN = JSON.parse(readFileSync('modules/kiddushin/coverage.json', 'utf8')).enrichedDaf;
 const DAF = (id) => `/index.html?module=yoma&daf=${id}`;
 const box = (page) => page.locator('.modal-search input');
 const rows = (page) => page.locator('.modal-row');
@@ -46,7 +48,10 @@ test.describe('Daf grid', () => {
   test('changes tractate and opens a page there; Back returns to the page before', async ({ page }) => {
     await openPicker(page);
     await page.getByRole('button', { name: 'Kiddushin', exact: true }).click();
-    await expect(page.locator('.picker-daf')).toHaveText(['42a', '42b', '43a', '43b', '44a', '44b']);
+    await expect(page.locator('.picker-daf')).toHaveText(KIDDUSHIN);
+    // Chapters are folded; open the one that holds the page.
+    const chapter = page.locator('details').filter({ has: page.getByRole('button', { name: 'Kiddushin 43a', includeHidden: true }) });
+    if (!await chapter.evaluate(el => el.open)) await chapter.locator('summary').click();
     await page.getByRole('button', { name: 'Kiddushin 43a' }).click();
     await expect(page).toHaveURL(/module=kiddushin&daf=43a/);
     await expect(page.locator('.sugya').first()).toBeVisible();

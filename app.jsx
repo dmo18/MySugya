@@ -1986,6 +1986,110 @@ function StudyPanel({ sugya, title }) {
 // =============================================================================
 // SUGYA
 // =============================================================================
+// ----- Argument labels on the Gemara itself -------------------------------
+// Every argument step names the lines it rests on (sourceRefs). Its label
+// stands above the first of them, in the order of the argument. A step whose
+// lines are not in this sugya gets no label here; the Argument tab still has it.
+function stepsByLine(sugya) {
+  const own = new Set((sugya.lines || []).filter(Boolean).map(l => l.id));
+  const map = new Map();
+  (Array.isArray(sugya.argumentFlow) ? sugya.argumentFlow : []).forEach((step, i) => {
+    const ref = (step.sourceRefs || []).find(r => r && r.sourceType !== "rashi" && own.has(r.lineId));
+    if (!ref) return;
+    if (!map.has(ref.lineId)) map.set(ref.lineId, []);
+    map.get(ref.lineId).push({ step, n: i + 1 });
+  });
+  return map;
+}
+
+// Color groups, so the back and forth of the Gemara can be seen at a glance.
+// By the step's own type, not its category: a category also holds types it
+// does not name (a "list" counts as a ruling there). A type missing here is
+// shown in plain gray, in English only.
+const STEP_TONES = {
+  question: "ask",
+  challenge: "object", objection: "object", counter_objection: "object", contradiction: "object", refutation: "object", rejection: "object",
+  answer: "answer", resolution: "answer", solution: "answer", response: "answer", ruling: "answer", conclusion: "answer",
+  proof: "prove", support: "prove", derivation: "prove", citation: "prove",
+};
+// The types whose Hebrew is the term a learner would use for that very move.
+const STEP_HEBREW = new Set(["question", "challenge", "objection", "answer", "proof", "dispute", "distinction", "rejection", "resolution", "ruling"]);
+
+function StepLabels({ steps }) {
+  const [openN, setOpenN] = useState(null);
+  const open = steps.find(s => s.n === openN);
+  return (
+    <div className="step-labels">
+      {steps.map(({ step, n }) => {
+        const meta = stepMetaFor(step.type);
+        return (
+          <button key={n} type="button" className="step-label" data-step-n={n} data-tone={STEP_TONES[step.type] || "tell"}
+            aria-expanded={openN === n} onClick={() => setOpenN(v => (v === n ? null : n))}>
+            {meta.en}
+            {meta.he && STEP_HEBREW.has(step.type) && <span lang="he" translate="no" dir="rtl">{meta.he}</span>}
+          </button>
+        );
+      })}
+      {open && (
+        <div className="step-note" role="note">
+          {open.step.label && <p className="step-note-title">{open.step.label}</p>}
+          {open.step.speaker && <p className="step-note-who">{open.step.speaker}</p>}
+          {open.step.text && <p>{open.step.text}</p>}
+        </div>
+      )}
+    </div>
+  );
+}
+
+// ----- End of the daf: recap, a few questions, and on to the next ----------
+function DafRecap({ daf, sugyot, next, isCompleted, onComplete, onSelect }) {
+  const points = sugyot.map((s, i) => ({
+    id: s.id, n: i + 1, checked: sugyaChecked(s.id),
+    title: (s.display && s.display.title) || "Sugya " + (i + 1),
+    text: s.learning && s.learning.takeaway && s.learning.takeaway.text,
+  })).filter(p => p.text);
+  // One question from each sugya, the first it holds.
+  const questions = sugyot.map(s => (s.quizSeeds || []).find(q => q.question && q.answer)).filter(Boolean);
+  const [at, setAt] = useState(0);
+  if (!points.length) return null;
+  const unchecked = points.filter(p => !p.checked).length;
+  return (
+    <section className="recap" aria-labelledby="recap-title">
+      <h2 id="recap-title">Recap of {TRACTATE_META.title} {daf}</h2>
+      <ol className="recap-points">
+        {points.map(p => (
+          <li key={p.id} value={p.n}>
+            <button type="button" className="recap-link" onClick={() => document.getElementById(p.id)?.scrollIntoView({ behavior: "smooth" })}>{p.title}</button>
+            {!p.checked && unchecked < points.length && <span className="recap-unchecked">Not yet checked</span>}
+            <p>{p.text}</p>
+          </li>
+        ))}
+      </ol>
+      {unchecked === points.length && <p className="recap-unchecked">Not yet checked</p>}
+      {questions.length > 0 && (
+        <div className="recap-quiz">
+          <h3>Do you remember? <span>{at + 1} of {questions.length}</span></h3>
+          <ul className="stories-list"><QuizItem key={at} q={questions[at]} currentDaf={daf}/></ul>
+          {questions.length > 1 && (
+            <button type="button" className="all-rashi-btn" onClick={() => setAt((at + 1) % questions.length)}>
+              {at + 1 < questions.length ? "Next question" : "Start again"}
+            </button>
+          )}
+        </div>
+      )}
+      <button type="button" className="recap-go" onClick={() => { if (!isCompleted) onComplete(); if (next) onSelect(next); }} disabled={isCompleted && !next}>
+        {isCompleted ? (next ? "Go on to " + next : "Finished") : "Mark " + daf + " finished" + (next ? " and go on to " + next : "")}
+        {next && <Icons.Arrow dir="right"/>}
+      </button>
+    </section>
+  );
+}
+
+function sugyaChecked(id) {
+  const list = typeof TRACTATE_META !== "undefined" && TRACTATE_META && TRACTATE_META.checkedSugyot;
+  return Array.isArray(list) && list.includes(id);
+}
+
 function Sugya({ sugya, idx, total, tweaks, linkedRashiMap, rashiLines, lastLineId, vilnaPlace }) {
   // One Rashi is open at a time, unless the reader asked for all of them:
   // then every Rashi starts open and each button closes its own.
@@ -2020,8 +2124,8 @@ function Sugya({ sugya, idx, total, tweaks, linkedRashiMap, rashiLines, lastLine
   // Checked status. The production build lists the sugyot whose source-first
   // certification is valid right now (TRACTATE_META.checkedSugyot). Anything
   // not on that list, or any build without the list, is labelled unchecked.
-  const checkedList = typeof TRACTATE_META !== "undefined" && TRACTATE_META && TRACTATE_META.checkedSugyot;
-  const isChecked = Array.isArray(checkedList) && checkedList.indexOf(sugya.id) !== -1;
+  const isChecked = sugyaChecked(sugya.id);
+  const stepMap = useMemo(() => (tweaks.stepLabels === false ? null : stepsByLine(sugya)), [sugya, tweaks.stepLabels]);
 
   return (
     <article className="sugya" id={sugya.id} data-checked={isChecked ? "true" : "false"}>
@@ -2067,6 +2171,7 @@ function Sugya({ sugya, idx, total, tweaks, linkedRashiMap, rashiLines, lastLine
 
             return (
               <div key={i}>
+                {stepMap && stepMap.has(line.id) && <StepLabels steps={stepMap.get(line.id)}/>}
                 <Line
                   line={line} idx={i}
                   showNekudot={tweaks.nekudot}
@@ -2663,7 +2768,11 @@ function App() {
                 setTweak={setTweak}
                 linkedRashiMap={linkedRashiMap}
               />
-            ) : renderedSugyot}
+            ) : <>
+              {renderedSugyot}
+              <DafRecap key={currentDaf} daf={currentDaf} sugyot={content.sugyot || []} next={DAF_INDEX[dafIdx(currentDaf) + 1]?.id}
+                isCompleted={isCompleted} onComplete={toggleCompleted} onSelect={onSelect}/>
+            </>}
             <Glossary items={content.glossary}/>
           </>
         ) : waiting ? (
@@ -2714,6 +2823,7 @@ const TWEAK_DEFAULTS = /*EDITMODE-BEGIN*/{
   "tosafot": true,
   "allRashi": false,
   "sugyaBar": true,
+  "stepLabels": true,
   "gaugeBar": false,
   "timeline": false,
   "pipDots": false,
@@ -2755,6 +2865,7 @@ function MySugyaTweaksPanel({ tweaks, setTweak }) {
       </TweakSection>
 
       <TweakSection label="Show my place">
+        <TweakToggle label="Argument labels on the Gemara" value={tweaks.stepLabels} onChange={v => setTweak("stepLabels", v)}/>
         <TweakToggle label="Sugya buttons under the header" value={tweaks.sugyaBar} onChange={v => setTweak("sugyaBar", v)}/>
         <TweakToggle label="Progress bar" value={tweaks.gaugeBar} onChange={v => setTweak("gaugeBar", v)}/>
         <TweakToggle label="Sugya titles strip" value={tweaks.timeline} onChange={v => setTweak("timeline", v)}/>
@@ -3745,9 +3856,9 @@ function LandingPage() {
 
 // The reading theme: the reader's own choice, or the device setting.
 const DARK_QUERY = window.matchMedia ? window.matchMedia("(prefers-color-scheme: dark)") : null;
-function applyTheme(theme, light = "mist") {
+function applyTheme(theme) {
   const dark = theme === "dark" || (theme !== "light" && !!(DARK_QUERY && DARK_QUERY.matches));
-  document.documentElement.setAttribute("data-mode", dark ? "dark" : light);
+  document.documentElement.setAttribute("data-mode", dark ? "dark" : "light");
   const meta = document.querySelector('meta[name="color-scheme"]');
   if (meta) meta.content = dark ? "dark" : "light";
 }
@@ -3759,11 +3870,10 @@ function applyTheme(theme, light = "mist") {
   const qp = new URLSearchParams(window.location.search);
   const moduleId = qp.get("module");
 
-  // The home page has its own colors, light and dark (styles.css, LANDING), and
-  // follows the same theme choice as the reader.
+  // Same colors and same theme choice as the reader.
   function renderLanding() {
     const theme = LS.get("mysugya:tweaks", {}).theme;
-    const paint = () => applyTheme(theme, "light");
+    const paint = () => applyTheme(theme);
     paint();
     if (DARK_QUERY && theme !== "dark" && theme !== "light") DARK_QUERY.addEventListener("change", paint);
     document.documentElement.classList.add("on-landing");
