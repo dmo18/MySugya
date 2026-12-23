@@ -1,0 +1,292 @@
+{
+ "reviewId": "mc1-68b-c1",
+ "daf": "68b",
+ "pageReading": "Lines 1-2: the Gemara, continuing from 68a, asks for the source that a maidservant's child is like her and cites Exodus 21:4. Lines 2-4: a gentile woman: betrothal does not take effect, from 'you shall not marry with them'; then how do we know her child is like her? Lines 4-7: Rabbi Yochanan in the name of Rabbi Shimon ben Yochai: 'for he will turn away your son': a son from a Jewish woman is 'your son', a son from a gentile woman is her son. Lines 7-9: Ravina infers that a daughter's son from a gentile is called 'your son'. Lines 9-11: does Ravina then hold that the child of a gentile or slave and a Jewish woman is a mamzer? No: not fit, not a mamzer, called disqualified. Lines 11-13: the verse is about the seven nations; other nations are included by 'he will turn away'. Lines 13-16: that suits Rabbi Shimon, who expounds the reason of a verse; for the Rabbis the source is 'and after that you shall come to her', so at the outset betrothal did not take effect. Lines 17-21: her child is like her from 'if he has' and 'they have borne him': where the first is not read, neither is the second. Lines 21-22: then a maidservant too? Yes, indeed. Lines 22-23: then why 'the wife and her children'? For what is taught in a baraita. Line 24: catchword 'one who says'; the baraita is left for the next amud.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Shimon, in the name of Rabbi Yochanan ben Yochai",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "א\"ר יוחנן משום ר\"ש בן יוחי"
+   },
+   "problem": "The two sages are exchanged. Rabbi Yochanan speaks in the name of Rabbi Shimon ben Yochai.",
+   "fix": "Rabbi Yochanan, in the name of Rabbi Shimon ben Yochai"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Shimon in the name of Rabbi Yochanan ben Yochai",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "א\"ר יוחנן משום ר\"ש בן יוחי"
+   },
+   "problem": "The speaker and the one he quotes are exchanged.",
+   "fix": "Rabbi Yochanan in the name of Rabbi Shimon ben Yochai"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Shimon says in the name of Rabbi Yochanan ben Yochai",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "א\"ר יוחנן משום ר\"ש בן יוחי"
+   },
+   "problem": "The speaker and the one he quotes are exchanged.",
+   "fix": "Rabbi Yochanan says in the name of Rabbi Shimon ben Yochai"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "אמר רבינא ש\"מ בן בתך"
+   },
+   "problem": "The inference on this step is stated by Ravina by name, not by the Gemara; the rest of the topic also credits Ravina.",
+   "fix": "Ravina"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 same screen contradicts itself, wrong number",
+   "quote": "The Gemara separates three points",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "נהי דכשר לא הוי ממזר לא הוי"
+   },
+   "problem": "The Gemara separates two points, not fit and not a mamzer, and the sentence itself lists only two.",
+   "fix": "The Gemara separates two points"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "דאמר קרא האשה וילדיה תהיה לאדוניה"
+   },
+   "problem": "These lines only give a verse as a source; no halachic ruling is stated. The Gemara later (lines 22-23) even assigns this verse another use.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "מכלל דמעיקרא לא תפסי בה קידושין"
+   },
+   "problem": "Nothing on these lines or in Rashi speaks of doubt or of such a rule. The verse teaches only that betrothal does not take effect at the outset.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learnerQuestion"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "If the Mishnah was written about the seven nations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "ההוא בשבעה גוים כתיב"
+   },
+   "problem": "What is written about the seven nations is the verse in Deuteronomy 7, not a Mishnah.",
+   "fix": "If the verse was written about the seven nations"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "It disagrees.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "שפחה נמי אין הכי נמי"
+   },
+   "problem": "The Gemara agrees: yes, it is indeed so. That agreement is why it asks what the other verse is needed for.",
+   "fix": "It agrees."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "\"If so, a maidservant too\" - That her child is like her, derive it from this verse, for we do not read",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "מישראלית קרוי בנך כו'. לאו מקרא"
+   },
+   "problem": "This English translates Rashi line 58, not this line.",
+   "fix": "from a Jewish woman is called your son, etc.\" - It is not from the verse"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "from a Jewish woman is called your son, etc.\" - It is not from the verse",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "א\"ה שפחה נמי. דולדה כמוה תיפוק לן מהאי קרא"
+   },
+   "problem": "This English translates Rashi line 15, not this line.",
+   "fix": "\"If so, a maidservant too\" - That her child is like her, derive it from this verse, for we do not read"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "his father\" derived: just as his father's wife is one with whom he has no betrothal, but he has betrothal with",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "דלא שדינן ליה בתר עובד כוכבים"
+   },
+   "problem": "This English translates Rashi line 35, not this line.",
+   "fix": "that we do not assign him [the child] to the gentile,"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "that we do not assign him [the child] to the gentile,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "אביו יליף מה אשת אב דאין לו עליה קידושין"
+   },
+   "problem": "This English translates Rashi line 24, not this line.",
+   "fix": "his father\" derived: just as his father's wife is one with whom he has no betrothal, but he has betrothal with"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "which forbidden the beautiful captive to you",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55
+    ],
+    "quote": "שהתיר לך יפת תואר"
+   },
+   "problem": "The Hebrew says that Scripture permitted the beautiful captive, the opposite of the English.",
+   "fix": "which permitted the beautiful captive to you"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 434,
+  "rashiLinesChecked": 60,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "Rashi's references to other tractates (Yevamot 45b, Bava Metzia 115a, Sanhedrin 21a, Chullin 13b) were checked only for the page number printed, not against those pages.",
+  "Verse citations were checked from memory, since only the packet may be opened.",
+  "The Hebrew letters were not checked against a printed Vilna page.",
+  "Links to 68a topics (kiddushin-068a-s05) were checked only against the 68a lines in the packet."
+ ]
+}

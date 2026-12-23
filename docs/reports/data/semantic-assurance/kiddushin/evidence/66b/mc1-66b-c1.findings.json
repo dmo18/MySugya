@@ -1,0 +1,268 @@
+{
+ "reviewId": "mc1-66b-c1",
+ "daf": "66b",
+ "pageReading": "Lines 1-3: a proof opens (speaker named at the foot of 66a, Rava) from Rabbi Shimon's report of the reservoir of Diskim in Yavne, presumed full and found short. 3-5: Rabbi Tarfon declares pure what was done on it, Rabbi Akiva impure. 5-9: Rabbi Tarfon relies on the mikveh's presumption, Rabbi Akiva on the person's presumption of impurity. 9-14: Rabbi Tarfon compares to a son of a divorcee or chalutza (past service valid), Rabbi Akiva to a blemished priest (service invalid). 14-19: Rabbi Tarfon: see which it resembles. 19-23: Rabbi Akiva: mikveh and blemish are disqualified by one, son of a divorcee by two; also the flaw is in itself, versus from others. 24-25: Rabbi Tarfon concedes. 25-30: the proof: the blemished priest is silent, so the son of a divorcee is silent too, and two are still needed. 30-34: Abaye: he denies it, and the witness is believed because he can say strip and show; that is 'in his own body'. 34-42: sources that the son of a divorcee's service is valid: Shmuel (his seed after him), Shmuel's father (his substance), Rabbi Yannai (in those days). 42-45: source that a blemished priest's service is invalid: Shmuel (covenant of peace, when whole); objection, shalom is written; Rav Nachman: the vav is cut. 45-50: Mishnah, four rules of lineage. 50-52: Gemara: Rabbi Shimon asks Rabbi Yochanan whether the first rule is general; his objection opens with 'harei' and is cut off, with the catchword 'ger'.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].argumentFlow[8].label",
+    "sugyot[0].argumentFlow[8].text",
+    "sugyot[0].argumentFlow[12].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the son of a divorced woman needs three ... the flaw in the first three is in the thing itself ... and still three are needed ... is disqualified by three ... Son of a divorced woman or chalutza: three, from others ... One or three ... who is disqualified by three ... he is disqualified by three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "בן גרושה ובן חלוצה שפסולו בשנים"
+   },
+   "problem": "The Hebrew says the son of a divorced woman or of a chalutza is disqualified by two, not three (again on line 30). Also, the cases whose flaw is in the thing itself are two (mikveh and blemished priest), not three.",
+   "fix": "Replace 'three' with 'two' in every listed field ('One or two', 'disqualified by two', 'the flaw in the first two', 'still two are needed')."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The same source is read in three ways",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "ואביי אמר לעולם דקא מכחיש ליה"
+   },
+   "problem": "The page gives two readings of the source: the priest is silent (the proof) or he denies it (Abaye). There is no third, and the takeaway itself lists only two.",
+   "fix": "The same source is read in two ways."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[9].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Tarfon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     24
+    ],
+    "quote": "התחיל רבי עקיבא לדון"
+   },
+   "problem": "The second argument (lines 21-23, davar acher) continues Rabbi Akiva's analysis that opened on line 19. Rabbi Tarfon only replies on line 24, addressing Akiva.",
+   "fix": "Rabbi Akiva"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion: The service of the son of a divorced woman or of a chalutza is learned to be valid from one of three verses.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     36
+    ],
+    "quote": "דעבודתו כשירה מנלן אמר רב יהודה אמר שמואל דאמר קרא"
+   },
+   "problem": "The topic only asks for and gives verse sources. No line states that the halacha follows any conclusion; this is a ruling the write-up adds.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     45
+    ],
+    "quote": "וי\"ו דשלום קטיעה היא"
+   },
+   "problem": "Rav Nachman says only that the vav of shalom is cut. Nothing here or in Rashi derives a general rule about doubt.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "Why is his service invalid?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "ובן גרושה ובן חלוצה דעבודתו כשירה מנלן"
+   },
+   "problem": "The question on these lines is why the service of the son of a divorced woman or of a chalutza is valid. The label reverses it and contradicts the step's own text.",
+   "fix": "Why is his service valid?"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "the Mishnah does not mean he may serve in the first place",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "ולכתחילה לא קאמר דהא מחולל קרייה רחמנא"
+   },
+   "problem": "Rashi is explaining the verse 'and it shall be for him and for his seed after him' as read by Shmuel. No Mishnah is being explained here.",
+   "fix": "and that the verse does not mean he may serve in the first place"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].argumentFlow[6].speaker",
+    "sugyot[2].argumentFlow[6].text",
+    "sugyot[2].argumentFlow[7].speaker",
+    "sugyot[2].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yochanan asking Rabbi Shimon whether the first rule is general ... Rabbi Yochanan asks whether it is really a general rule ... Rabbi Yochanan's question to Rabbi Shimon ... Rabbi Yochanan ... He said to Rabbi Shimon ... Rabbi Yochanan putting a question to Rabbi Shimon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50,
+     51
+    ],
+    "quote": "אמר ליה רבי שמעון לרבי יוחנן"
+   },
+   "problem": "Rabbi Shimon asks Rabbi Yochanan. The two names are exchanged through the topic, which also contradicts the page summary.",
+   "fix": "Exchange the names: Rabbi Shimon is the speaker of both steps and asks Rabbi Yochanan."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "and likewise the son of a mamzer from an Israelite woman is a mamzer; and likewise",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6,
+     6
+    ],
+    "quote": "דחסר ובשעה שטבלו בה אדם וכלים"
+   },
+   "problem": "The English belongs to Rashi line 48. This line says that the mikveh became short only now, and when people and vessels immersed in it (it was full).",
+   "fix": "became short, and at the time that people and vessels were immersed in it"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "became short, and at the time that people and vessels were immersed in it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48,
+     48
+    ],
+    "quote": "וכן בן ממזר מישראלית ממזר וכן"
+   },
+   "problem": "The English belongs to Rashi line 6. This line speaks of the son of a mamzer from an Israelite woman.",
+   "fix": "and likewise the son of a mamzer from an Israelite woman is a mamzer; and likewise"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, opposite of the Hebrew",
+   "quote": "already performed - \"is valid\" - and even if he was unaware",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11,
+     11
+    ],
+    "quote": "כבר פסולה ואפילו היה שוגג"
+   },
+   "problem": "The Hebrew says the blemished priest's past service is invalid (pesula); the English says valid.",
+   "fix": "already performed - \"is invalid\" - and even if he was unaware; further on"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, opposite of the Hebrew",
+   "quote": "is valid, from where do we know\" - if he served unawares",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "ובעל מום דעבודתו פסולה מנלן"
+   },
+   "problem": "The Hebrew asks from where we know that a blemished priest's service is invalid; the English says valid.",
+   "fix": "is invalid, from where do we know\" - if he served unawares; for if"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 494,
+  "rashiLinesChecked": 56,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "Whether the source introduced by 'ditnan' (line 1), called a baraita in the shown English, is a Mishnah or a baraita: not decidable from the packet",
+  "The wording of Rashi's citations of Bava Batra 67a and Gittin 2b against those pages"
+ ]
+}

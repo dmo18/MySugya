@@ -1,0 +1,359 @@
+{
+ "reviewId": "mc1-73b-d1",
+ "daf": "73b",
+ "pageReading": "Lines 1-14: end of Rava bar Rav Huna's ruling begun on 73a (circumcised child), then more signs of care (limbs set, oil, eye paint, beads, note, amulet): not an asufi. Lines 4-9: palm tree depends on whether an animal reaches him; zardeta near town yes, otherwise no; synagogue near town with many people no, otherwise yes. Lines 10-14: Ameimar: date-stone pit yes, swift river no, pishrei yes, sides of public domain no, public domain yes. Lines 14-25: Rava: in famine years no asufi status; Gemara rejects public domain and its sides and attaches it to Rav's ruling (Rav Yehuda from Rabbi Abba from Rabbi Yehuda bar Zavdi from Rav): parents believed while child is in the market, not once gathered; Rava gives the reason and the famine exception. Lines 25-37: Rav Chisda: three believed immediately: foundling (as said), midwife (baraita; Rabbi Eliezer; they differ where she turned her face), one who clears her friends (Mishnah of three women in one bed; Rav Chisda: checked within shiur veset). Lines 37-46: baraita: midwife believed on priest, Levite, netin, mamzer unless challenged; challenge of two, per Rabbi Yochanan, or of one where there is no presumption of fitness; not decided. Lines 47-49: seller believed while the purchase is in his hand (Rashi: end of the baraita above). Line 50: catchword, discussion open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P15)",
+   "quote": "Ameimar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "תלי בדיקלי אי מטיא ליה חיה"
+   },
+   "problem": "The palm tree case stands in the opening ruling that continues from 73a. Ameimar only begins to speak on line 10 (אמר אמימר).",
+   "fix": "Rava bar Rav Huna (continued from 73a)"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[0].label",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[4].label",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].argumentFlow[6].speaker",
+    "sugyot[1].argumentFlow[6].text",
+    "sugyot[1].argumentFlow[7].speaker",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[1].question",
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Abba",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "אמר רבא ובשני רעבון"
+   },
+   "problem": "The famine statement, the reason about the name going out, and the famine exception are all said by Rava (lines 14, 22, 23). The topic credits them to Rabbi Abba, who is only a link in the chain of the ruling of Rav.",
+   "fix": "Rava, in every place where the famine statement or the reason is credited to Rabbi Abba"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].argumentFlow[5].speaker",
+    "sugyot[1].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name in the chain, P8",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "אמר רב יהודה אמר רבי אבא"
+   },
+   "problem": "Rav Yehuda reports in the name of Rabbi Abba, not Rava. The chain is Rav, Rabbi Yehuda bar Zavdi, Rabbi Abba, Rav Yehuda.",
+   "fix": "Rabbi Abba in place of Rava in the chain"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: later ruling added",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "אמר רב חסדא שבדקה עצמה כשיעור ווסת"
+   },
+   "problem": "Nothing on the page mentions the Rambam or a ruling according to this view.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "When one of them checked and was found pure.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "בדקה אחת מהן ונמצאת טמאה היא טמאה וכולן טהורות"
+   },
+   "problem": "The other women are pure when the one who checked was found impure, not pure.",
+   "fix": "When one of them checked and was found impure."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.memoryAnchor",
+    "sugyot[3].argumentFlow[3].text",
+    "sugyot[3].argumentFlow[4].label",
+    "sugyot[3].argumentFlow[4].text",
+    "sugyot[3].argumentFlow[6].text",
+    "sugyot[3].misconceptions[0].correction",
+    "sugyot[3].visualizableElements[1].item",
+    "sugyot[3].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42
+    ],
+    "quote": "אין ערער פחות משנים אלא ערער תרי"
+   },
+   "problem": "Rabbi Yochanan says that there is no challenge with fewer than two, and the first answer is a challenge by two. The topic says three throughout.",
+   "fix": "two in place of three: \"fewer than two\", \"a challenge by two\", \"two people\", \"two challengers\""
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "אלא ערער תרי ואיבעית אימא לעולם אימא לך ערער חד"
+   },
+   "problem": "The Gemara gives two answers (two challengers, or one where there is no presumption of fitness), not three. The summary and finalRuling say two, so the screen also contradicts itself.",
+   "fix": "two answers / two ways"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3, undecided matter presented as decided halacha",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "ואיבעית אימא לעולם אימא לך ערער חד"
+   },
+   "problem": "The page states no halachic decision and reaches no conclusion between the two answers.",
+   "fix": "Delete these words."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S3",
+   "rule": "P3",
+   "quote": "The Gemara offers two answers on whether one challenger is enough.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "ואיבעית אימא לעולם אימא לך ערער חד"
+   },
+   "problem": "The bottom line should hold only a stated ruling. This sentence reports an open question, and learning.resolution says that the number of challengers is left open.",
+   "fix": "End after the rule of the baraita, or leave the field empty.",
+   "doubt": true
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer (Mishnah for baraita)",
+   "quote": "this is the end of the Mishnah quoted just before",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     67
+    ],
+    "quote": "סיפא דברייתא דלעיל"
+   },
+   "problem": "Rashi says that this is the last part of the baraita above, not of a Mishnah.",
+   "fix": "this is the end of the baraita quoted just before"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation, P7",
+   "quote": "\"Pishra\" - a place where the river slopes, through",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "ומלובן ומזורז אין זה מזנה אלא"
+   },
+   "problem": "The English belongs to line 45 (pishra). This line continues the second explanation of the limbs.",
+   "fix": "and he is pale and vigorous; this is not from a promiscuous woman, but rather"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation, P7",
+   "quote": "and he is pale and vigorous; this is not from a promiscuous woman, but rather",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "פישרא. מקום שיפוע הנהר"
+   },
+   "problem": "The English belongs to line 5 (pale and vigorous). This line explains pishra as a place where the river slopes.",
+   "fix": "\"Pishra\" - a place where the river slopes, through"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation, P7",
+   "quote": "of a report. \"Are believed immediately\" - and not after",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "דהא חסה על חייו והוכיח"
+   },
+   "problem": "The English belongs to line 51. This line says that she cared about his life, and it was shown.",
+   "fix": "of a foundling\" - for she cared about his life, and it was shown"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation, P7",
+   "quote": "of a foundling\" - for she cared about his life, and it was shown",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "נאמנים לאלתר. ולא לאחר"
+   },
+   "problem": "The English belongs to line 19. This line ends the comment on famine years and begins \"are believed immediately\".",
+   "fix": "of a report. \"Are believed immediately\" - and not after"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation, P7",
+   "quote": "Catchword: 'And let us see' - printed at the foot of the page to show how the next amud begins; it is not a comment of its own.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61
+    ],
+    "quote": "לאחר מציאה מיד ובמסכת"
+   },
+   "problem": "The English is a catchword note that belongs to line 71. This line explains veset as immediately after the finding.",
+   "fix": "of veset\" - immediately after the finding; and in tractate"
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[71].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation, P7",
+   "quote": "of veset\" - immediately after the finding; and in tractate",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     71
+    ],
+    "quote": "וניחזי"
+   },
+   "problem": "The line is only the catchword \"and let us see\". The English belongs to line 61.",
+   "fix": "Catchword: 'And let us see' - printed at the foot of the page to show how the next amud begins; it is not a comment of its own."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 559,
+  "rashiLinesChecked": 71,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Rashi's references to other tractates (Niddah, Shabbat, Eruvin, Pesachim) were not looked up, because only the packet may be opened.",
+  "The Old French word in Rashi 27 was not identified."
+ ]
+}

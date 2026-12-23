@@ -1,0 +1,288 @@
+{
+ "reviewId": "mc1-72a-c2",
+ "daf": "72a",
+ "pageReading": "L1 end of prior remark (Persians moved it up). L1-4 Abaye asks Rav Yosef how far on this side of the Euphrates; Rav Yosef: because of Biram? Pumbedita's people of lineage marry from Biram. L4-7 Rav Pappa: the dispute on lineage applies to gittin too; Rav Yosef: only lineage, for gittin all agree up to the second lake of the bridge. L7-13 Rami bar Abba on Chavel Yama; Ravina adds Tzitzora; baraita; Rav Pappa: Kutim mixed in; rejected; Chavel Yama is Perat of Bursi. L13-17 man from Shot Mishot; R. Yitzchak Nappacha; Abaye citing R. Chama b. Ukva citing R. Yosei b. R. Chanina: between the rivers is like the exile; R. Yochanan: from Ihi DeKira up; objection from Gizma; Abaye: a strip. L17-21 Rav Ika b. Avin, Chilazon Nihavnad; Abaye's doubt; Rav Chananel confirms. L21-27 disagrees with R. Abba b. Kahana on II Kings verse; Shmuel on companions; R. Yochanan: all unfit; Mushekhei vs Mushekanei. L27-31 three ribs (R. Yochanan), bear = Persians (Rav Yosef), R. Ami. L31-34 Rabbi and Levi comparisons. L34-39 Rabbi dying on places in Babylonia, fish story, Akra DeAgma; L40 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].argumentFlow[2].speaker",
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].argumentFlow[3].speaker",
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].argumentFlow[4].speaker",
+    "sugyot[0].argumentFlow[4].text",
+    "sugyot[0].visualizableElements[1].item",
+    "sugyot[0].quizSeeds[0].question",
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yosef says that the dispute about the borders applies to bills of divorce just as it applies to lineage. Rav Pappa says that the dispute is only about lineage.",
+   "problem": "Rav Pappa and Rav Yosef are exchanged through the topic. Abaye asks Rav Yosef, who answers about Biram; Rav Pappa says the dispute applies to divorce too; Rav Yosef says all agree for divorce.",
+   "fix": "Abaye asks Rav Yosef; Rav Yosef answers about Biram; Rav Pappa extends the dispute to bills of divorce; Rav Yosef limits it to lineage.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     6
+    ],
+    "quote": "אמר רב פפא כמחלוקת ליוחסין"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "problem": "The page states no rule about doubts and names no source for one.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "הרי היא כגולה ליוחסין"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye",
+   "problem": "This narrative step (the man from Shot Mishot and Rabbi Yitzchak Nappacha) is not said by Abaye; Abaye speaks only later, at line 15.",
+   "fix": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "ההוא גברא דאמר להו"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "the Gemara notes that this agrees with Rabbi Abba bar Kahana",
+   "problem": "The Gemara says the teaching disagrees with Rabbi Abba bar Kahana.",
+   "fix": "the Gemara notes that this disagrees with Rabbi Abba bar Kahana.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "ופליגא דר' אבא"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The page gives no ruling; it leaves Rav's teaching in dispute with Rabbi Abba bar Kahana.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "ופליגא דר' אבא"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[7].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited to Gemara)",
+   "quote": "The Gemara states that wherever the tribes were exiled, gentiles mixed with their daughters.",
+   "problem": "This reason and the point about the child's status are Rashi's, not the Gemara's.",
+   "fix": "Rashi explains that wherever the tribes were exiled, gentiles mixed with their daughters...",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "כל מקום שגלו השבטים"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three brothers",
+   "problem": "The page says two brothers.",
+   "fix": "two brothers",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "שני אחים יש"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en",
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "from other lands must say, \"In my presence",
+   "problem": "The English of Rashi lines 3 and 14 is exchanged; neither translates its own line.",
+   "fix": "Swap them back: 3 = 'into the Tigris, and moreover Babylonia extends...'; 14 = 'from other lands must say, \"In my presence'.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "בחדקל ועוד בבל מושכת"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en",
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "which is between the two rivers - \"marry from Biram\";",
+   "problem": "The English of Rashi lines 5 and 9 is exchanged.",
+   "fix": "Swap them back: 5 = 'does the width of Babylonia spread: \"What is'; 9 = 'which is between the two rivers - \"marry from Biram\";'.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "מתפשט רחבה של בבל"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en",
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "how they turned away: \"That the pond brought up fish",
+   "problem": "The English of Rashi lines 29 and 61 is exchanged.",
+   "fix": "Swap them back: 29 = 'become mixed with them, but the rumor went out because'; 61 = 'how they turned away: ...'.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "נתערבו בהם אבל הקול"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].argumentFlow[0].label"
+   ],
+   "severity": "S3",
+   "rule": "P16 previous amud",
+   "quote": "the Persians moved the bridge up",
+   "problem": "Only the previous amud says that what was moved is the bridge.",
+   "fix": "Mark the bridge as taken from 71b.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "והאידנא הוא דליוה פרסאי"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].relatedSugyot[1].reason"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "Chilazon and Hadyav are named again there, in a verse from Daniel.",
+   "problem": "The names are not in the verse from Daniel; Rabbi Yochanan uses them to interpret it.",
+   "fix": "named again there, in Rabbi Yochanan's reading of a verse from Daniel.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "זו חלזון הדייב ונציבין"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[6].text"
+   ],
+   "severity": "S3",
+   "rule": "P1 catchword",
+   "quote": "After the word \"today\" the passage continues on the next amud.",
+   "problem": "'Today' is the catchword, the first word of the next amud, not a word of this page's sentence.",
+   "fix": "The passage continues on the next amud.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "יש בה היום"
+   },
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 678,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Daniel and Kings verse numbers and Talmud cross-references were checked from memory only, not against a source text.",
+  "Glossary transliteration style and topic tags checked only for plain errors."
+ ]
+}

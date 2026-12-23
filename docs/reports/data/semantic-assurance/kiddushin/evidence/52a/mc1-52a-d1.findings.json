@@ -1,0 +1,333 @@
+{
+ "reviewId": "mc1-52a-d1",
+ "daf": "52a",
+ "pageReading": "Lines 1-3: continued from 51b, the last clause: the single brother does chalitza with both, of the two one does chalitza and one yibum; if they married they are not removed. 3-4: only chalitza then yibum, otherwise a yevamah to an outsider. 4-9: Tavyumei's baraita, five sons and five daughters, five gittin each; if one son dies, four gittin and one chalitza. 9-11: it cannot be a case of later mixing, since it teaches 'one of your daughters to one of my sons'; Rava is refuted. 11-12: halacha like Abaye in ya'al kagam. 12-14: Rav learns four laws from the Mishnah of five women and held three. 14-21: Sabbatical produce betroths; stolen goods do not, even her own, derived from 'theirs and of the Sabbatical year'; a woman can be agent even for one who becomes her fellow wife. 21-23: the fourth, betrothal not given to relations, was not counted because Rav doubted between Abaye and Rava. 23-28: Rabbi Zeira went up and said this before Rabbi Yochanan, who asked 'did Rav say so?'; but Rabbi Yochanan himself said neither robber nor owner can consecrate; he meant 'did Rav say like me?'. 29-31: objection from a baraita that stolen goods betroth; answer, goods stolen from her. 31-34: the last clause implies the first is about others' goods; answer, it is explaining the first. 35: catchword; the discussion is open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "והילכתא כוותיה דאביי"
+   },
+   "problem": "Neither the Gemara nor Rashi states any general rule about doubts here or calls this its source.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "טעמא דשביעית דהפקר הוא"
+   },
+   "problem": "The lines only derive laws from the fruit being of the Sabbatical year; no general rule about doubt is stated.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "הא דשאר שני שבוע לא"
+   },
+   "problem": "The Gemara only derives Rav's law from the Mishnah's wording; it does not state that the halacha follows it. The topic is analytical and the stolen goods law is still being challenged at the end of the amud.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yochanan went up and stated this teaching before Rabbi Zeira",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "כי סליק ר' זירא אמרה להא שמעתא קמיה דר' יוחנן"
+   },
+   "problem": "Rabbi Zeira and Rabbi Yochanan are exchanged. The Hebrew says Rabbi Zeira went up and stated the teaching before Rabbi Yochanan, and Rabbi Yochanan is the one who asked and who taught the rule about consecration. The later 'Rabbi Zeira himself said' in this field is wrong too.",
+   "fix": "Rabbi Zeira went up and stated this teaching before Rabbi Yochanan, who asked ... since Rabbi Yochanan himself said ..."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "When Rabbi Yochanan went up, he stated this teaching before Rabbi Zeira.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "כי סליק ר' זירא אמרה להא שמעתא קמיה דר' יוחנן"
+   },
+   "problem": "Rabbi Zeira and Rabbi Yochanan are exchanged. The Hebrew says Rabbi Zeira went up and stated the teaching before Rabbi Yochanan, as the step's own source notes say.",
+   "fix": "When Rabbi Zeira went up, he stated this teaching before Rabbi Yochanan."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yochanan before Rabbi Zeira",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "כי סליק ר' זירא אמרה להא שמעתא קמיה דר' יוחנן"
+   },
+   "problem": "Rabbi Zeira and Rabbi Yochanan are exchanged. The Hebrew says Rabbi Zeira went up and stated the teaching before Rabbi Yochanan, not the reverse.",
+   "fix": "Rabbi Zeira before Rabbi Yochanan"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].argumentFlow[2].label",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Zeira",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     26
+    ],
+    "quote": "קמיה דר' יוחנן אמר ליה מי אמר רב הכי"
+   },
+   "problem": "Rabbi Zeira and Rabbi Yochanan are exchanged. The Hebrew says Rabbi Zeira went up and stated the teaching before Rabbi Yochanan, so the one who asks 'Did Rav say so?' and the author of the rule that neither robber nor owner can consecrate is Rabbi Yochanan (והאמר ר' יוחנן).",
+   "fix": "Rabbi Yochanan in each of these fields."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited; P5",
+   "quote": "Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "הכי קא\"ל מי אמר רב כוותי"
+   },
+   "problem": "The step is the Gemara's own answer, explaining what Rabbi Yochanan meant ('this is what he said to him'). It is not a fresh statement by Rabbi Yochanan. It also clashes with step 2, which gives the same question to Rabbi Zeira.",
+   "fix": "Gemara, explaining Rabbi Yochanan",
+   "doubt": true
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that the words \"Did Rav say so?\" are first taken as surprise at Rav.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55
+    ],
+    "quote": "קא סלקא דעתך אתמוהי אתמה"
+   },
+   "problem": "It is Rashi, not the Gemara, who says that the words are first understood as surprise.",
+   "fix": "Rashi explains that the words \"Did Rav say so?\" are first taken as surprise at Rav."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed meaning",
+   "quote": "should not be forbidden",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "לא לישתרי"
+   },
+   "problem": "The Hebrew says it should not be permitted: yibum first is not allowed even after the brother's chalitza. The English says the opposite.",
+   "fix": "should not be permitted"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "in his learning of the Gemara. \"One who betroths with produce",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "בלא חליצה ומשום הקדמת חליצת"
+   },
+   "problem": "The English belongs to Rashi line 34. This line speaks of marrying without chalitza and of putting chalitza first.",
+   "fix": "without chalitza. And as for having the chalitza of"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "without chalitza. And as for having the chalitza of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "בגרסת הגמרא: המקדש בפירות"
+   },
+   "problem": "The English belongs to Rashi line 9. This line ends the comment on Rav's three laws and opens the one on Sabbatical produce.",
+   "fix": "in his learning of the Gemara. \"One who betroths with produce"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "And we ask: and Rabbi Yochanan himself, did he not say so? For the stolen item in his hand is not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "זו שקבלה וקתני (היו) נכריות מקודשות"
+   },
+   "problem": "The English belongs to Rashi line 56. This line is about the woman who accepted and opens the comment 'let him count it'.",
+   "fix": "this one who accepted, and it teaches that the unrelated women are betrothed. \"Let him count it\" - [let] Rav [count] this one too;"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "this one who accepted, and it teaches that the unrelated women are betrothed.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56
+    ],
+    "quote": "ופרכינן ואילו רבי יוחנן גופיה מי לא אמר הכי"
+   },
+   "problem": "The English belongs to Rashi line 46. This line is the question that Rabbi Yochanan himself said so.",
+   "fix": "And we ask: and Rabbi Yochanan himself, did he not say so? For the stolen item in his hand is not"
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-052a-l09].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 added gloss contradicts Rashi",
+   "quote": "who sins rebelliously",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-052a-l09",
+    "quote": "בְּיַעַ״ל קַגַ״ם"
+   },
+   "problem": "The gloss says the mumar case is one who sins rebelliously. Rashi entries 28 to 29 on this page describe him as one who eats unkosher carcasses out of appetite (לתיאבון), the opposite type.",
+   "fix": "an apostate [mumar] who eats unkosher carcasses out of appetite (following Rashi here)",
+   "doubt": true
+  },
+  {
+   "id": "F16",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-052a-l23].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 imprecise gloss",
+   "quote": "disagreed with the statement of Rav that these <i>halakhot</i> can be learned from the mishna",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-052a-l23",
+    "quote": "מִי אָמַר רַב הָכִי"
+   },
+   "problem": "Rashi entries 54 to 55 say the surprise is at the one law that betrothal with stolen goods does not work, not at learning several laws from the Mishnah.",
+   "fix": "disagreed with Rav's statement that a woman betrothed with stolen goods is not betrothed",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 453,
+  "rashiLinesChecked": 59,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "The Tosefta reference (4:5) in the shown English of l29, and Rashi's references to other tractates, cannot be checked from the packet.",
+  "The Hebrew was not compared with a printed Vilna page."
+ ]
+}

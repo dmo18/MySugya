@@ -1,0 +1,272 @@
+{
+ "reviewId": "mc1-68a-d1",
+ "daf": "68a",
+ "pageReading": "Lines 1-4: the objection begun before the page: even a niddah too; then why did Abaye say all agree that the child from a niddah or a sota is not a mamzer? Chizkiyya: 'and her niddah shall be upon him', a havaya applies even in her niddah. Lines 4-7: why compare the other relations to a wife's sister and not to a niddah? Between leniency and stringency we compare to stringency (Rashi: making the child a mamzer).\nLines 8-11: Rav Acha bar Yaakov: a fortiori from the yevama, who is under a mere prohibition, to cases of death and karet. If so, other prohibitions too! Lines 11-16: Rav Pappa: those are explicit in 'if a man has two wives, one beloved and one hated'; no one is loved or hated before God in that sense, rather beloved or hated in her marriage, and the Torah says 'has'.\nLines 16-19: Rabbi Akiva, who denies betrothal under prohibitions, places the verse in a widow to a High Priest, like Rabbi Simai. Lines 19-22: baraita of Rabbi Simai: R. Akiva makes a mamzer of all but that, for 'he shall not profane', profaned but not mamzer. Lines 22-28: Rabbi Yeshevav: come, let us cry out against Akiva ben Yosef, whose rule is that any relations not permitted in Israel give a mamzer. If only against Rabbi Simai, fine; if his own rule, even positive commands, then the verse is a non-virgin to a High Priest, a positive command not equal for all.\nLines 28-33: the Rabbis: why not place the verse in positive commands? Two Egyptians: both hated; an Egyptian and an Israelite: we need two women of one people; a non-virgin to a High Priest: is 'to a priest' written? Lines 33-35: and Rabbi Akiva? You are forced to leave the verse, it is pressed and sets itself in its own case.\nLines 35-38: Mishnah lemma; the Gemara asks the source for a Canaanite maidservant; Rav Huna: 'with the donkey', a people like a donkey. We have found that betrothal does not take effect with her; the sentence is left open. Line 39 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].argumentFlow[5].speaker",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Pappa gives a source by an argument from the lighter case to the more severe",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     8
+    ],
+    "quote": "רב אחא בר יעקב אמר אתיא"
+   },
+   "problem": "The two sages are exchanged through the whole topic. Rav Acha bar Yaakov brings the argument from the yevama (line 8); Rav Pappa answers from the verse about the two wives (line 11, אמר רב פפא). The page summary and topic 4's related link have them the right way round.",
+   "fix": "Exchange the names throughout the topic: Rav Acha bar Yaakov for the yevama argument (step 1, quiz 1), Rav Pappa for the verse (steps 3 to 6, coreMove, ahaMoment, misconception 1, quiz 2)."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1/S2 wrong layer",
+   "quote": "the Mishnah about two wives",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "כתיב בהו כי תהיין לאיש שתי נשים"
+   },
+   "problem": "The words about two wives are a verse of the Torah (כתיב, קאמר רחמנא), not a Mishnah.",
+   "fix": "the verse about two wives"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "He accepts that sense.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "וכי יש שנואה לפני המקום ואהובה לפני המקום"
+   },
+   "problem": "The page says the opposite: the speaker rejects the reading of the husband's own dislike with a rhetorical question and says אלא, hated in her marriage. The sentence also contradicts the next one.",
+   "fix": "He rejects that sense."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     7
+    ],
+    "quote": "לחומרא מקשינן"
+   },
+   "problem": "The lines give a rule of derivation in an analytical discussion. No line states a halachic ruling or says that the halacha follows this.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].display.hint",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].argumentFlow[2].text",
+    "sugyot[3].misconceptions[0].correction",
+    "sugyot[3].visualizableElements[0].item",
+    "sugyot[3].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "we need three women from one people",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     32
+    ],
+    "quote": "שתי נשים מעם אחד בעינן"
+   },
+   "problem": "The verse and the Gemara speak of two wives and two women from one people, not three. The learningBlocker's \"three peoples and not one\" is also wrong: one Egyptian and one Israelite are two peoples.",
+   "fix": "Two wives, two women from one people, two Egyptian wives, two peoples and not one. (\"Three cases are rejected for three different reasons\" and \"Three panels\" are right.)"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "speaker: Rav Huna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     36
+    ],
+    "quote": "שפחה כנענית מנלן אמר רב הונא"
+   },
+   "problem": "The question \"from where do we know\" is asked by the Gemara. Rav Huna is named only after it and gives the answer.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     38
+    ],
+    "quote": "אמר רב הונא אמר קרא שבו לכם פה עם החמור עם הדומה לחמור"
+   },
+   "problem": "Nothing in the Gemara or Rashi on this page mentions the Rambam or a later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "from those exempt for an ordinary prohibition",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "מחייבי לאוין מודה"
+   },
+   "problem": "חייבי לאוין are those liable for an ordinary prohibition, not exempt.",
+   "fix": "from those liable for an ordinary prohibition, agrees about one who had relations with a sota,"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "betrothal does not take effect with her: \"It is written openly",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18,
+     18
+    ],
+    "quote": "מאשת אב ביבמות"
+   },
+   "problem": "This English belongs to Rashi line 32. Line 18 cites the father's wife in Yevamot 45b.",
+   "fix": "from a father's wife, in Yevamot (page 45b): just as a father's"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "from a father's wife, in Yevamot (page 45b): just as a father's",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32,
+     32
+    ],
+    "quote": "קידושין תופסין בה בהדיא כתיב"
+   },
+   "problem": "This English belongs to Rashi line 18. Line 32 ends the comment on ordinary prohibitions and opens the lemma בהדיא כתיב.",
+   "fix": "betrothal does not take effect with her: \"It is written openly"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[71].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "we learn from her that with those exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     71,
+     71
+    ],
+    "quote": "נילף מיניה דחייבי"
+   },
+   "problem": "The Hebrew is חייבי (לאוין), those liable, not exempt.",
+   "fix": "we learn from her that with those liable"
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-068a-l22].en"
+   ],
+   "severity": "S3",
+   "rule": "brief step 6, bold word the Hebrew does not have",
+   "quote": "if he comes to exclude the reason of Rabbi Simai",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-068a-l22",
+    "quote": "לְאַפּוֹקֵי מִדְּרַבִּי סִימַאי"
+   },
+   "problem": "Bold \"the reason of\" has no Hebrew word behind it here (מדרבי סימאי, \"that of Rabbi Simai\"); the word טעמא stands only in the next clause. The sense is not changed for a careful reader.",
+   "fix": "if he comes to exclude the opinion of Rabbi Simai, with \"opinion\" not bold",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 495,
+  "rashiLinesChecked": 73,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page.",
+  "The other tractate pages Rashi cites (Yevamot), beyond agreement of the English with Rashi's own citation."
+ ]
+}

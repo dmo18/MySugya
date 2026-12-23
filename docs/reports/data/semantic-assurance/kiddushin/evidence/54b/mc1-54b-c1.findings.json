@@ -1,0 +1,250 @@
+{
+ "reviewId": "mc1-54b-c1",
+ "daf": "54b",
+ "pageReading": "Lines 1-9: The amud answers the difficulty from 54a: two Tannaim differ over Rabbi Yehuda (Rashi: whether Jerusalem was consecrated). Ulla for bar Padda: Rabbi Meir holds that hekdesh used intentionally loses its consecration, in error not; 'loses it in error' was said only about an offering. The Gemara objects: if it is not deconsecrated, why an offering? Ravin's version (6-9): only about eating.\nLines 9-26: Rav Nachman for Rav Adda bar Ahava: halakha like Rabbi Meir on tithe and Rabbi Yehuda on hekdesh, each because of an unattributed mishnah. The Gemara finds them: the fourth-year vineyard (13-23; Beit Hillel learn holy-holy from tithe, all to the winepress, so they hold like Rabbi Meir), and the competent agent who remembered (23-26; the storekeeper commits misuse).\nLines 26-49: Is there no unattributed mishnah like Rabbi Yehuda on tithe? (a) redeeming tithe received as a gift (26-31), answered: Rabbi Meir, given untithed (31-33). (b) fourth-year planting received as a gift (34-37), answered: given as a bud, not like Rabbi Yosei (38-40). (c) pulled tithe worth a sela that rose to two (40-45), conceded: Rabbi Yehuda, but one unattributed teaching here and two there (45-46). Objection: what does the number matter (47-48)? Rav Nachman bar Yitzchak: halakha like Rabbi Meir since it was learned in Bechirata, which Rashi says is Eduyot (48-49). Line 50 is the catchword. Nothing is left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three Tannaim",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "תרי תנאי נינהו"
+   },
+   "problem": "The Hebrew says two Tannaim, not three; the summary and the step label also say two.",
+   "fix": "two Tannaim"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     9
+    ],
+    "quote": "אלא לענין אכילה בלבד"
+   },
+   "problem": "These lines only report bar Padda's account of Rabbi Meir. No ruling is stated, and the next topic rules like Rabbi Yehuda about consecrated property, so the screen contradicts itself.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     12
+    ],
+    "quote": "הלכה כר\"מ"
+   },
+   "problem": "The page gives Rav Nachman's ruling in the name of Rav Adda bar Ahava; nothing says what later generations practised.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Nachman, in the name of Rav Adda bar Ahava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "בהקדש מאי היא דתנן"
+   },
+   "problem": "The question and the citation of the mishnah are the Gemara's search for Rav Nachman's source, as in step 2, not his own words.",
+   "fix": "Gemara, citing a mishnah"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "the Gemara disagrees that this one follows Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "לעולם ר' יהודה"
+   },
+   "problem": "The Gemara concedes that the third teaching is Rabbi Yehuda's. The summary, step 9 and the first misconception say so too.",
+   "fix": "the Gemara agrees that this one follows Rabbi Yehuda"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Nachman bar Yitzchak",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "לא לעולם ר\"מ והכא במאי"
+   },
+   "problem": "The answer is the unattributed Gemara's. Rav Nachman bar Yitzchak speaks only from line 48.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[8].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that the mishnah of the fourth-year vineyard, which follows Rabbi Meir, was taught in two places.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     68,
+     69
+    ],
+    "quote": "תנא רבי משנה זו דכרם רבעי"
+   },
+   "problem": "The Gemara says only one unattributed teaching here and two there. That the two are the vineyard mishnah taught in two places is Rashi's explanation.",
+   "fix": "Rashi explains that the mishnah of the fourth-year vineyard, which follows Rabbi Meir, was taught in two places."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "lose its consecration. \"From his own\" - that he separated from his own pile of grain.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "בר פדא. פליג אדרב וס\"ל כר' יוחנן"
+   },
+   "problem": "The English belongs to Rashi line 49, not to this line.",
+   "fix": "\"Bar Padda\" - he disagrees with Rav, and holds like Rabbi Yochanan that Rabbi Meir's reason in our mishnah is because"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "\"Bar Padda\" - he disagrees with Rav, and holds like Rabbi Yochanan",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49
+    ],
+    "quote": "משלו. שהפריש מכריו"
+   },
+   "problem": "The English belongs to Rashi line 3, not to this line.",
+   "fix": "lose its consecration. \"From his own\" - that he separated from his own pile of grain."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "commits misuse when he spends it\", for the error is with him.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "במעשר. דממון גבוה הוא"
+   },
+   "problem": "The English belongs to Rashi line 46, not to this line.",
+   "fix": "\"About tithe\" - that it is Heaven's property. \"Like Rabbi"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "\"About tithe\" - that it is Heaven's property. \"Like Rabbi",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "מעל כשיוציא. דשגגה גביה איתיה"
+   },
+   "problem": "The English belongs to Rashi line 14, not to this line.",
+   "fix": "commits misuse when he spends it\", for the error is with him."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 opposite of the Hebrew",
+   "quote": "are intentional, and are not exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47
+    ],
+    "quote": "מזידין נינהו ולא מחייבי"
+   },
+   "problem": "Rashi says the treasurer and the agent are not liable for misuse, because they acted intentionally. The English says they are not exempt, the reverse.",
+   "fix": "But these [the treasurer and the agent] are intentional, and are not liable"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 395,
+  "rashiLinesChecked": 71,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Mishnah chapter numbers cited in the shown English and the Hebrew letters against a printed Vilna: no source for them in the packet, only checked from memory."
+ ]
+}

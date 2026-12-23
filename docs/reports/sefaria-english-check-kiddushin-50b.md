@@ -1,0 +1,35 @@
+# English correction, Kiddushin 50b
+
+Correction of Sefaria's English, shown as an overlay marked "Corrected". Sefaria's text stays verbatim in the source layer.
+
+## kiddushin-050b-l21
+
+- Why: The current words say the mishna taught a law it did not need to state. The sense is the reverse: the case with no prior betrothal is the one that needs no statement, and the mishna's own case is the one that needed teaching (ka mashma lan). The proposed words say this.
+- Sefaria: <b>And Abaye</b> rejects this proof, as perhaps the <i>tanna</i> of the mishna <b>is speaking</b> utilizing the style of: <b>It is not necessary.</b> The mishna stated, for stylistic reasons, a <i>halakha</i> that it did not need to state, and it should be understood as follows: <b>It is not necessary</b> to state this <i>halakha</i> <b>in general,</b> in a case that does not involve a prior act of betrothal, <b>when he had not entered the laws,</b> i.e., begun the process, <b>of betrothal at all,</b> and it would never have entered his mind that the gifts should be considered to be for betrothal. <b>Rather, even here</b> in the case of the mishna, <b>when he has</b> already <b>entered the laws of betrothal</b> by attempting to betroth this woman with less than one <i>peruta</i>, one might <b>say</b> that the gifts <b>should be</b> considered given for the sake of <b>betrothal.</b> The <i>tanna</i> therefore <b>teaches us</b> that there is no concern for betrothal even in that case. It is thereby possible to object to this inference of Rabba.
+- Corrected: <b>And Abaye</b> rejects this proof, as perhaps the <i>tanna</i> of the mishna <b>is speaking</b> utilizing the style of: <b>It is not necessary.</b> The mishna stated the case whose <i>halakha</i> needed to be stated, and it should be understood as follows: <b>It is not necessary</b> to state this <i>halakha</i> <b>in general,</b> in a case that does not involve a prior act of betrothal, <b>when he had not entered the laws,</b> i.e., begun the process, <b>of betrothal at all,</b> and it would never have entered his mind that the gifts should be considered to be for betrothal. <b>Rather, even here</b> in the case of the mishna, <b>when he has</b> already <b>entered the laws of betrothal</b> by attempting to betroth this woman with less than one <i>peruta</i>, one might <b>say</b> that the gifts <b>should be</b> considered given for the sake of <b>betrothal.</b> The <i>tanna</i> therefore <b>teaches us</b> that there is no concern for betrothal even in that case. It is thereby possible to object to this inference of Rabba.
+- Blind outside checker A (opus): CONFIRMED. The current words say the mishna taught a law it did not need to state. The sense is the reverse: the case with no prior betrothal is the one that needs no statement, and the mishna's own case is the one that needed teaching (ka mashma lan). The proposed words say this.
+  - Steinsaltz (Hebrew) on Kiddushin 50b:6: https://www.sefaria.org/Steinsaltz_on_Kiddushin.50b.6
+  - Soncino Kiddushin 50b: https://halakhah.com/pdf/nashim/Kiddushin.pdf
+  - dafyomi.co.il outline, Kiddushin 50: https://dafyomi.co.il/kidushin/points/kd-ps-050.htm
+  - Rashi on Kiddushin 50b:6: https://www.sefaria.org/Rashi_on_Kiddushin.50b.6
+- Blind outside checker B (sonnet): CONFIRMED. In a 'lo mibaya' reading the case the mishna states is the further-reaching one that needs saying; the unstated general case is the obvious one. 'A halakha it did not need to state' says the reverse; the proposed words are right.
+  - Soncino Kiddushin 50b: https://halakhah.com/pdf/nashim/Kiddushin.pdf
+  - Steinsaltz Hebrew 50b:6: https://www.sefaria.org/Steinsaltz_on_Kiddushin.50b.6
+  - Rashi 50b: https://www.sefaria.org/Rashi_on_Kiddushin.50b.6
+- Approval: D approved correcting Sefaria English lines confirmed by two blind outside checks (decision card 2026-12-09) and on 2026-12-17 asked for five outside sources on flagged lines and handed the decision to Claude; the request of 2026-12-22 for all of Kiddushin asks for the same check. Two blind outside checkers (opus, sonnet) confirmed it.
+
+## kiddushin-050b-l27
+
+- Why: By Rashi the concern is that these gifts themselves were sent to effect betrothal, because in that place betrothal comes first. The proposed words give that and fit 'we are concerned' in the preceding line.
+- Sefaria: The Gemara questions this: In a place where <b>they betroth</b> women <b>and afterward send gifts,</b> it <b>is obvious</b> that if a man sends a woman gifts he must already have betrothed her. The Gemara clarifies: <b>No,</b> it is <b>necessary</b> to teach this <i>halakha</i> due to a place <b>where most</b> men <b>betroth</b> women <b>and afterward send gifts, and a minority</b> of men <b>send gifts and afterward betroth</b> women. <b>Lest you say we should be concerned about the minority</b> and say she is not betrothed, Rav Pappa therefore <b>teaches us</b> that the behavior of the minority is not taken into account.
+- Corrected: The Gemara questions this: In a place where <b>they betroth</b> women <b>and afterward send gifts,</b> it <b>is obvious</b> that if a man sends a woman gifts we are concerned that they are betrothal gifts. The Gemara clarifies: <b>No,</b> it is <b>necessary</b> to teach this <i>halakha</i> due to a place <b>where most</b> men <b>betroth</b> women <b>and afterward send gifts, and a minority</b> of men <b>send gifts and afterward betroth</b> women. <b>Lest you say we should be concerned about the minority</b> and say she is not betrothed, Rav Pappa therefore <b>teaches us</b> that the behavior of the minority is not taken into account.
+- Blind outside checker A (opus): CONFIRMED. Small wording point, not a ground for rejection: 'betrothal gifts' could be heard as gifts sent to a woman already betrothed. 'that he sent them for the sake of betrothal' would be clearer and matches the wording of the neighbouring lines.
+  - Rashi on Kiddushin 50b:7: https://www.sefaria.org/Rashi_on_Kiddushin.50b.7
+  - Tosafot on Kiddushin 50b:8: https://www.sefaria.org/Tosafot_on_Kiddushin.50b.8
+  - Penei Yehoshua on Kiddushin 50b:6: https://www.sefaria.org/Penei_Yehoshua_on_Kiddushin.50b.6
+  - Steinsaltz (Hebrew) on Kiddushin 50b:8: https://www.sefaria.org/Steinsaltz_on_Kiddushin.50b.8
+- Blind outside checker B (sonnet): CONFIRMED. Current words follow Tosafot's second reading (also Steinsaltz Hebrew); per the wording-item rule only the proposed words were judged.
+  - Rashi 50b s.v. chayshinan: https://www.sefaria.org/Rashi_on_Kiddushin.50b.7
+  - Tosafot 50b s.v. hakhi garsinan: https://www.sefaria.org/Tosafot_on_Kiddushin.50b.8
+  - Soncino Kiddushin 50b: https://halakhah.com/pdf/nashim/Kiddushin.pdf
+- Approval: D approved correcting Sefaria English lines confirmed by two blind outside checks (decision card 2026-12-09) and on 2026-12-17 asked for five outside sources on flagged lines and handed the decision to Claude; the request of 2026-12-22 for all of Kiddushin asks for the same check. Held reading that clashes with the Rashi on the page: both blind outside checkers (opus, sonnet) found the new wording right by Rashi.

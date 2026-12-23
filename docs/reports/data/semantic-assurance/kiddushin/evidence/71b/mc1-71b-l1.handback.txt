@@ -1,0 +1,8 @@
+Ledger audit of Kiddushin 71b, clean packet, ledger filled in place at /home/user/rev/mc1-71b-l1/ledger.json.
+1. Entries filled: 363 of 363 (305 SEMANTIC, 58 METADATA) in 5 topics. The sweep is filled for each topic, with nothing found. The end state is COMPLETE for s01 to s04 and MID_SENTENCE for s05 (line 51 is only the catchword).
+2. Claims quoted: 563, each with Hebrew I chose from the page or Rashi. The two s01 entries that rest on 71a (argumentFlow[s01-step-01].speaker and prerequisiteKnowledge[0]) are quoted from 71a lines 43 to 49, with a continuity declaration for those lines.
+3. Defects recorded: S1 none, S2 none, S3 none. So there is no defect path to list. All write-up source links were compared with the lines they name, and each line has the words of its note.
+4. Remark in the ledger, not recorded as a defect: argumentFlow[s03-step-09].text says "ordinary quarrelsome people are unfit". Rashi 15 means that quarrelsome people as a rule are unfit. The wording is loose, the sense is the same.
+5. For the owner's layer (Sefaria English, not in the sweep): segments[kiddushin-071b-l43].en explains "downward" on the Tigris as southward, and segments[kiddushin-071b-l46].en explains "upward" on the Euphrates as northward. Rashi 51, 58 and 66 say the opposite: above is toward the south and below is toward the north. segments[kiddushin-071b-l48].en follows the same map ("farther north", "farther south"). The write-up (s05 learning.learningBlocker) follows Rashi, so the two disagree on one screen.
+6. Checker result: ledger check PASS.
+Review id: mc1-71b-l1

@@ -1,0 +1,259 @@
+{
+ "reviewId": "mc1-68b-c2",
+ "daf": "68b",
+ "pageReading": "Lines 1-2: (continuing) source that the Canaanite maidservant's child is like her: Exodus 21:4. Lines 2-4: source that betrothal does not take effect with a gentile woman (Deut 7:3), and that her child is like her. Lines 4-7: R. Yochanan in the name of R. Shimon ben Yochai: 'he will turn away your son' - your son from a Jewish woman is your son, from a gentile woman is her son. Lines 7-11: Ravina: a daughter's son from a gentile is called your son; the Gemara asks whether Ravina holds the child of a gentile or slave is a mamzer; no, he is not fit but not a mamzer, only disqualified. Lines 11-16: the verse is about the seven nations; other nations from 'he will turn away', which serves R. Shimon who expounds reasons; for the Rabbis, 'and after that' (Deut 21:13) implies betrothal did not take effect before. Lines 17-21: child is like her from Deut 21:15: where 'if he has' is read, 'and they have borne him' is read, and not otherwise. Lines 21-23: then a maidservant too - yes; why then 'the wife and her children'? For a baraita. Line 24: catchword 'One who says', baraita continues on 69a.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Shimon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     9
+    ],
+    "quote": "אמר רבינא ש\"מ בן בתך"
+   },
+   "problem": "The inference about the daughter's son, and the view questioned in 'shall we say', are Ravina's, not Rabbi Shimon's (נימא קסבר רבינא).",
+   "fix": "Replace Rabbi Shimon with Ravina in all these places."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8",
+   "quote": "in the name of Ravina ben Yochai",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "משום ר\"ש בן יוחי"
+   },
+   "problem": "Rabbi Yochanan speaks in the name of Rabbi Shimon ben Yochai; there is no Ravina ben Yochai.",
+   "fix": "Rabbi Yochanan in the name of Rabbi Shimon ben Yochai."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (added later ruling)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "דאמר קרא האשה וילדיה"
+   },
+   "problem": "Nothing on the page or in Rashi mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / wrong layer",
+   "quote": "Rashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "א\"ק כי יסיר את בנך לרבות"
+   },
+   "problem": "The answer that the verse includes all who turn away is the Gemara's own, not Rashi's.",
+   "fix": "Gemara, citing a verse"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "what is taught in a Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "למה לי לכדתניא"
+   },
+   "problem": "לכדתניא introduces a baraita, not a Mishnah; step 8 of the same topic says baraita.",
+   "fix": "It is needed for what is taught in a baraita."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction (accepts/rejects)",
+   "quote": "The Gemara disagrees that the verse about a man's wives also covers a maidservant",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "שפחה נמי אין הכי נמי"
+   },
+   "problem": "The Gemara agrees that the verse covers a maidservant too.",
+   "fix": "The Gemara agrees that the verse about a man's wives also covers a maidservant, so it asks why the verse \"The wife and her children\" is needed."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "היכא דקרינן ביה כי תהיינה"
+   },
+   "problem": "The page states no halachic ruling; this is a derivation, and the finalRuling adds that the halacha follows it.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "This is the reading of the text. For he [Ravina] comes to teach us",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "כתיב נמי כי תסיר"
+   },
+   "problem": "This English does not translate the line; it belongs to Rashi entry 23. The line says 'also written \"for she will turn away your son\", from which we would hear'.",
+   "fix": "also written \"for she will turn away your son\", so that we would hear"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "also written \"for she will turn away your son\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "הולד ממזר גרסי'"
+   },
+   "problem": "This English belongs to Rashi entry 10; the line reads '\"the child is a mamzer\" is the reading; for he comes to teach us'.",
+   "fix": "\"the child is a mamzer\" - This is the reading of the text. For he [Ravina] comes to teach us"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "he would be permitted to enter the congregation. Rather, to",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "לימא קסבר רבינא"
+   },
+   "problem": "This English belongs to Rashi entry 26; the line is '\"your son\". \"Shall we say that Ravina holds'.",
+   "fix": "\"your son\". \"Shall we say that Ravina holds"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "\"Shall we say that Ravina holds",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "יהא מותר לבא בקהל"
+   },
+   "problem": "This English belongs to Rashi entry 21; the line says he would be permitted to enter the congregation.",
+   "fix": "he would be permitted to enter the congregation. Rather, to"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (exempt / liable)",
+   "quote": "from those who are exempt for a prohibition or a positive commandment",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39
+    ],
+    "quote": "מחייבי לאוין או עשה"
+   },
+   "problem": "חייבי לאוין or עשה are those liable for (in violation of) a prohibition or positive commandment, the opposite of exempt.",
+   "fix": "of unions that violate a prohibition or a positive commandment, who are not mamzerim."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 60,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "Ids of topics on 68a (requiresUnderstanding, relatedSugyot) are not in the packet",
+  "Page numbers cited by Rashi (Bava Metzia 115a, Chullin 13b, Sanhedrin 21a, Yevamot 45b, 66b) checked only against Rashi's own citations"
+ ]
+}

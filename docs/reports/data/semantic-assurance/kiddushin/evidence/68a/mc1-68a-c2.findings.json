@@ -1,0 +1,278 @@
+{
+ "reviewId": "mc1-68a-c2",
+ "daf": "68a",
+ "pageReading": "1-4: Continuing a question from the previous amud: then even a niddah should be included; but Abaye said all agree that the child of a niddah or a sota is not a mamzer. Chizkiyya: 'her niddah shall be upon him' - even then there is havaya with her. 4-7: The others could be compared to niddah or to a wife's sister; we compare toward stringency. 8-10: Rav Acha bar Yaakov: a fortiori from yevama, who is under a lav and betrothal fails, to death and karet cases. 10-11: Then other lavin too. 11-16: Rav Pappa: Deut 21:15, two wives, beloved and hated in their marriages, and the Torah says 'if a man has'. 16-19: For Rabbi Akiva, for whom betrothal fails under lavin, the verse is a widow to a High Priest, as Rabbi Simai. 19-22: Baraita of Rabbi Simai: Rabbi Akiva makes a mamzer from all but that case. 22-25: Rabbi Yeshevav cries out against Akiva ben Yosef; if he only excludes Rabbi Simai, fine (Rashi: Egyptian and Edomite). 25-28: If it is his own rule covering positive commands too, the verse is a non-virgin to a High Priest, a command not equal for all. 28-33: For the Rabbis, why not place it in positive commands? Two Egyptians are both hated; Egyptian and Israelite are not one people; for a High Priest the verse does not say 'to a priest'. 33-35: Rabbi Akiva: you are forced to leave the verse, it is pressed. 35-38: Mishnah lemma; maidservant: Rav Huna, 'with the donkey', a people like a donkey; we have found that betrothal fails with her. 39: catchword; the sentence is left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term; P7",
+   "quote": "the other permitted relations",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21,
+     21
+    ],
+    "quote": "שאר עריות"
+   },
+   "problem": "Arayot are the forbidden relations, not permitted ones. The English says the opposite.",
+   "fix": "\"It is learned\" - the other forbidden relations"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en",
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English belongs to another line; P7",
+   "quote": "52b): \"It was taught: Rabbi says, these words were said only according to the words of Rabbi Akiva, who would",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35,
+     35
+    ],
+    "quote": "של בעל חשובה לפני המקום לשנות"
+   },
+   "problem": "The English of Rashi lines 35 and 51 has been exchanged. Line 35 speaks of the husband's love or hatred changing the law; line 51 is the Yevamot 52b citation (\"of the husband important before God, so as to change\" stands there wrongly).",
+   "fix": "rashi[35]: \"of the husband important before God, so as to change\"; rashi[51]: \"52b): 'It was taught: Rabbi says, these words were said only according to the words of Rabbi Akiva, who would\""
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term; P7",
+   "quote": "whenever his relations are permitted the child is a mamzer",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61,
+     61
+    ],
+    "quote": "דכל שביאתו באיסור הולד ממזר"
+   },
+   "problem": "The Hebrew says b'issur, relations in prohibition. The English says permitted.",
+   "fix": "whenever his relations are forbidden the child is a mamzer"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "If a man has three wives, one beloved and one hated ... the verse about three wives",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "כי תהיין לאיש שתי נשים"
+   },
+   "problem": "The verse says two wives, not three.",
+   "fix": "If a man has two wives; the verse about two wives"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[0].item"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording: number does not match its own description",
+   "quote": "A three-step scale",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "ומה יבמה שהיא בלאו לא תפסי בה קידושין"
+   },
+   "problem": "The scale described has only two steps, the yevama below and death and karet above, as the argument on the page has two levels.",
+   "fix": "A two-step scale",
+   "doubt": true
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Acha bar Yaakov",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     16
+    ],
+    "quote": "אמר רב פפא"
+   },
+   "problem": "The line \"and the Torah says: if a man has\" ends Rav Pappa's statement, which began on line 11. Rav Acha bar Yaakov does not speak here.",
+   "fix": "Rav Pappa"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong source layer",
+   "quote": "\"beloved\" and \"hated\" in the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "בהדיא כתיב בהו כי תהיין לאיש"
+   },
+   "problem": "The words are from a Torah verse (\"it is written\", \"the Torah says\"), not from a Mishnah.",
+   "fix": "How does Rav Pappa explain \"beloved\" and \"hated\" in the verse?"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title",
+    "sugyot[2].display.whats",
+    "sugyot[2].display.hint",
+    "sugyot[2].learning.learnerQuestion",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].argumentFlow[0].label",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].argumentFlow[3].label",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].visualizableElements[1].item",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, two sages exchanged",
+   "quote": "Rabbi Yeshevav says that betrothal does not take effect in cases of an ordinary prohibition ... Rabbi Akiva reports that Rabbi Yeshevav said",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     23
+    ],
+    "quote": "ולר\"ע דאמר אין קידושין תופסין בחייבי לאוין"
+   },
+   "problem": "Rabbi Akiva and Rabbi Yeshevav are exchanged through the topic. Rabbi Akiva holds that betrothal fails under an ordinary prohibition; Rabbi Simai reports Rabbi Akiva's view; and it is Rabbi Yeshevav (line 22) who cries out against Akiva ben Yosef.",
+   "fix": "Exchange the two names back in every listed field: the view is Rabbi Akiva's, and the second report and the cry are Rabbi Yeshevav's."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "the Gemara rejects that the verse is pressed",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     35
+    ],
+    "quote": "בעל כורחיך שבקיה לקרא דהוי דחיק ומוקי אנפשיה"
+   },
+   "problem": "The Gemara itself says the verse is pressed; it accepts this, it does not reject it. The topic's own takeaway says so.",
+   "fix": "For Rabbi Akiva, the Gemara accepts that the verse is pressed and has to be left in a difficult reading."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 later practice, beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     38
+    ],
+    "quote": "אמר רב הונא אמר קרא שבו לכם פה עם החמור"
+   },
+   "problem": "Nothing on the page mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     38
+    ],
+    "quote": "אמר רב הונא אמר קרא שבו לכם פה עם החמור"
+   },
+   "problem": "The page states no halachic ruling here, only Rav Huna's derivation from a verse, and the discussion is cut off at the foot of the page.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-068a-l22].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 bold words the Hebrew does not have",
+   "quote": "if he comes to exclude the reason of Rabbi Simai",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-068a-l22",
+    "quote": "אִי לְאַפּוֹקֵי מִדְּרַבִּי סִימַאי קָאָתֵי"
+   },
+   "problem": "The bold English has \"the reason of\", but the Hebrew says only that he comes to exclude the view of Rabbi Simai; no reason is mentioned.",
+   "fix": "if he comes to exclude the opinion of Rabbi Simai (\"the opinion of\" not in bold)",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 583,
+  "rashiLinesChecked": 73,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "Talmud passages that Rashi cites in Yevamot were not opened; only their wording on this page was checked"
+ ]
+}

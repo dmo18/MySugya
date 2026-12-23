@@ -1,0 +1,243 @@
+{
+ "reviewId": "mc1-52b-c2",
+ "daf": "52b",
+ "pageReading": "L1-2 objection that our Mishnah is property stolen from her and Rav says not betrothed; answer: he had arranged the marriage or not. L3-8 coins snatched from another, Rava: no one is concerned for Rabbi Shimon. L8-12 sharecropper and onions; handful vs bundle. L12-27 brewer and dregs; Rava: go to the better ones only for terumah; baraita; here embarrassment, not betrothed. L28-34 Mishnah: portion of offerings not betrothed; second tithe R. Meir never, R. Yehuda only knowingly; consecrated R. Meir knowingly, R. Yehuda unknowingly. L34-41 does it fit R. Yosei HaGelili; he spoke of living animals; wording supports. L41-53 baraita of Sumakhos, R. Yehuda's objection, R. Yosei's answer, dispute, R. Yochanan's derivation; L53-54 new statement cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "With second tithe, Rabbi Yehuda says he has not betrothed her, whether he acted unknowingly or knowingly.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "לא קידש דברי רבי מאיר רבי יהודה אומר"
+   },
+   "problem": "Rabbi Meir and Rabbi Yehuda are exchanged through the whole topic. For second tithe Rabbi Meir says never, Rabbi Yehuda says only knowingly; for consecrated property Rabbi Meir says knowingly yes, Rabbi Yehuda says unknowingly yes.",
+   "fix": "Exchange the two names in all these fields."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "רבי יהודה אומר בשוגג קידש"
+   },
+   "problem": "The Mishnah states an undecided dispute; no line says the halacha follows any conclusion.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "את כישא כישא כי כישא"
+   },
+   "problem": "Nothing on the page says anything about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "It separates three cases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "הא דשדיך הא דלא שדיך"
+   },
+   "problem": "The answer distinguishes two cases, arranged and not arranged.",
+   "fix": "It separates two cases."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong speaker or layer",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "לקמיה דרבא אמר לא"
+   },
+   "problem": "This step is Rava's ruling, but the speaker is labelled Gemara.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states: to show that they are sharp and that no one can stand up to them.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59,
+     60
+    ],
+    "quote": "להודיע שהם חריפים"
+   },
+   "problem": "This explanation is Rashi's, not the Gemara's.",
+   "fix": "Rashi explains: to show that they are sharp and that no one can stand up to them."
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "be embarrassed; but as for what was already done, he is not pleased.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "מאן גזליה ולא מצי"
+   },
+   "problem": "The English belongs to Rashi line 31.",
+   "fix": "who robbed him, and he cannot recover it from him,"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "who robbed him, and he cannot recover it from him,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "אבל למפרע לא ניחא ליה"
+   },
+   "problem": "The English belongs to Rashi line 9.",
+   "fix": "be embarrassed; but as for what was already done, he is not pleased."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "These were included from \"against the Lord\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "ודאי הכי קאמר ליה"
+   },
+   "problem": "The English belongs to Rashi line 50.",
+   "fix": "surely this is what he is saying to him: If you had found more"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "surely this is what he is saying to him: If you had found more",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50
+    ],
+    "quote": "הני איתרבו להו"
+   },
+   "problem": "The English belongs to Rashi line 35.",
+   "fix": "These were included from \"against the Lord\", and \"and he lies to his fellow\""
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "to be exempt for them to an offering for an oath",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "להתחייב עליהם קרבן שבועה"
+   },
+   "problem": "להתחייב means to be liable; the English says exempt, the reverse.",
+   "fix": "to be liable for them for an offering for an oath, even though"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 200,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Tosefta Terumot 1:5 citation in the shown English of l17 (not on the page)"
+ ]
+}

@@ -1,0 +1,252 @@
+{
+ "reviewId": "mc1-65a-d1",
+ "daf": "65a",
+ "pageReading": "Lines 1-9: continues Rav Adda bar Mattana's objection to Abaye from 64b: the middle daughter of the second group should be permitted. Answer (1-2): there is only an older and a younger. Support (2-3): had there been a middle one she should have been taught. Counter (4-5): the middle one of the first group is certainly in doubt and forbidden, and is she taught? Reply (5-7): there the one younger than her was taught as forbidden and she follows from that; here she should have been taught. Rav Huna son of Rav Yehoshua to Rava (7-8): Passover is like one group and they disagree. Rava (8-9): that is a dispute about how people speak, until before Passover or until it clears away. Lines 10-16 Mishnah: four cases of conflicting claims; the claimant is forbidden to the other's relatives, the denier is not, and the mother's word does not forbid her daughter. Lines 16-22 Gemara: why the cases are needed: his claim (a man does not care), her claim (one might think he too is forbidden), mother about daughter (one might think she is believed by rabbinic law and the daughter is forbidden), the last case taught along with the third. Lines 22-29: Rav, we force; Shmuel, we ask. Not about the first clause but the latter; why force, he can say he does not want to be forbidden to her relatives; rather the statements go together: ask for a get (Shmuel), and if he gave it on his own force the ketubah (Rav); a matching report of Rav Acha bar Adda in Rav's name. Lines 29-43: Rav Yehuda: with one witness we are not concerned; if both admit, yes and no. Rav Nachman in Shmuel's name: even if both admit. Rava objects from the Mishnah (32-35); answer: he named two witnesses who went overseas (35-36). Second objection from the divorced couple at the inn (36-39); reply from the latter clause about divorce from betrothal (39-41); rather there are witnesses of seclusion and none of intercourse (41-42). Beit Shammai's view is cut off (42-43).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].argumentFlow[6].speaker",
+    "sugyot[0].argumentFlow[6].text",
+    "sugyot[0].argumentFlow[7].speaker",
+    "sugyot[0].misconceptions[1].misconception",
+    "sugyot[0].misconceptions[1].correction",
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P8",
+   "quote": "Rav Huna son of Rava objects to Rav Yehoshua",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     7
+    ],
+    "quote": "רב הונא בריה דרב יהושע לרבא"
+   },
+   "problem": "The names are exchanged throughout the topic. The objector is Rav Huna son of Rav Yehoshua, and the one who answers is Rava. The page summary itself says \"Rava then explains\", so the screen also contradicts itself.",
+   "fix": "Rav Huna son of Rav Yehoshua objects to Rava ... Rava answers (and so in every listed field)"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "הכא אם איתא דאיכא ניתנייה"
+   },
+   "problem": "No line of the topic states a halachic ruling. This is an analysis of why the Mishnah does not mention a middle daughter, and it is presented as settled halacha.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "מדרבנן הימנוה לדידה ותיתסר ברתה בדיבורה קא משמע לן"
+   },
+   "problem": "Nothing on the page speaks of later practice or acceptance.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / wrong layer",
+   "quote": "Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "וצריכא דאי אשמעינן גביה דידיה"
+   },
+   "problem": "The step explaining why the cases are needed stands after the heading Gemara and is said by the Gemara about the Mishnah, not by the Mishnah.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "her daughter should be permitted by her words",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     21
+    ],
+    "quote": "ותיתסר ברתה בדיבורה"
+   },
+   "problem": "The Hebrew says the daughter would be forbidden by the mother's words. \"Permitted\" reverses the thought that the Mishnah rejects, and contradicts the quiz answer and the source note.",
+   "fix": "her daughter should be forbidden by her words"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].display.hint",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].argumentFlow[8].text",
+    "sugyot[3].misconceptions[1].correction",
+    "sugyot[3].visualizableElements[1].item",
+    "sugyot[3].visualizableElements[2].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rava raises three objections",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "קידשתיך בפני פלוני ופלוני והלכו להם"
+   },
+   "problem": "\"Two\" has been given as \"three\" throughout the topic. Rava raises two objections from two sources (two occurrences of איתיביה, lines 32 and 36), the man names two witnesses (so-and-so and so-and-so), and the people alone together are the two of them, the man and the woman. In the picture of three panels, the first two are crossed out, not the first three. The page summary says \"two sources\".",
+   "fix": "two objections / two witnesses / two sources / the two alone together / the first two crossed out"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[5].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that by his own words it was a complete betrothal, and he is believed to forbid himself.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     68,
+     69
+    ],
+    "quote": "דהוו להו קידושין גמורין לכל דבריו ונאמן הוא לאסור את עצמו"
+   },
+   "problem": "This explanation is Rashi's. The Gemara says only that he named the witnesses and that they went overseas.",
+   "fix": "Rashi explains that by his own words it was a complete betrothal, and he is believed to forbid himself."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "that \"permitted\" refers to her",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "דאסורות עלה קאי ולא תיסק אדעתין למישרי"
+   },
+   "problem": "The Hebrew says \"forbidden\" (אסורות) refers to her. The English says the opposite.",
+   "fix": "that \"forbidden\" refers to her, and it would not enter our minds"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "we would hear that she too is permitted",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38,
+     38
+    ],
+    "quote": "ונשמע דאף היא אסורה"
+   },
+   "problem": "The Hebrew says that she too is forbidden.",
+   "fix": "and we would hear that she too is forbidden, so that we would not err"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "Mishnah. \"He is forbidden to her relatives\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29,
+     29
+    ],
+    "quote": "הוה שם אמצעית לא הוה תני כולן"
+   },
+   "problem": "The English does not translate this line. It belongs to Rashi line 48; the two lines have been exchanged.",
+   "fix": "there were a middle one there he would not have taught \"they are all"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "there were a middle one there he would not have taught \"they are all",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48,
+     48
+    ],
+    "quote": "הוא אסור בקרובותיה"
+   },
+   "problem": "The English does not translate this line. It belongs to Rashi line 29; the two lines have been exchanged.",
+   "fix": "Mishnah. \"He is forbidden to her relatives\" -"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 540,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 24
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page; no print is in the packet.",
+  "The source named in the shown English for the inn case (Eduyyot 4:7) could not be confirmed from the packet."
+ ]
+}

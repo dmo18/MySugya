@@ -1,0 +1,235 @@
+{
+ "module": "kiddushin",
+ "daf": "73b",
+ "adjudications": [
+  {
+   "adjudicatorId": "mc1-73b-i1",
+   "adjudicatorModel": "sonnet",
+   "agentId": "a1f38731e4788a407",
+   "rulings": {
+    "mc1-73b-d1": {
+     "F1": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "The clean argumentFlow[3].speaker reads 'Rava bar Rav Huna (continued from 73a)', not Ameimar. תלי בדיקלי אי מטיא ליה חיה stands before אמר אמימר (line 10), so the continued ruling is credited correctly (P15). The finding describes only a planted change."
+     },
+     "F2": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Every listed field on the clean page names Rava for the famine statement, the reason and the exception, matching אמר רבא ובשני רעבון, אמר רבא הואיל ויצא עליו שם אסופי and ואמר רבא ובשני רעבון; finalRuling also says 'Rava rules'. Rabbi Abba appears only in the chain. Only a planted change is described."
+     },
+     "F3": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean argumentFlow[4].text reads 'Rav Yehuda reported from Rabbi Abba', the step 6 speaker and the visual give Rav, Rabbi Yehuda bar Zavdi, Rabbi Abba, Rav Yehuda, exactly אמר רב יהודה אמר רבי אבא אמר רבי יהודה בר זבדי אמר רב. No Rava stands in the chain; planted change only."
+     },
+     "F4": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "The clean sugyot[2].display.whats has no sentence about the Rambam. It ends with Rav Chisda's condition שבדקה עצמה כשיעור ווסת, 'within the time called shiur veset'. The whole field matches lines 25-37, so the finding describes only an added plant."
+     },
+     "F5": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "The clean quizSeeds[1].answer says 'When one of them checked and was found impure', which is בדקה אחת מהן ונמצאת טמאה היא טמאה וכולן טהורות, with Rav Chisda's shiur veset condition. 'Found pure' is not on the clean page; planted reversal only."
+     },
+     "F6": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "All listed fields on the clean page give two: 'fewer than two', 'a challenge by two', 'needs two', 'two people raise a challenge', matching אין ערער פחות משנים אלא ערער תרי. No 'three' stands in them, so only the planted number is described."
+     },
+     "F7": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean coreMove says 'two ways', resolution, takeaway and the misconception correction say 'two answers', matching אלא ערער תרי and ואיבעית אימא לעולם אימא לך ערער חד. The summary agrees. The 'three answers' wording is a plant only."
+     },
+     "F8": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "The clean sugyot[3].finalRuling is an empty string, so there is no 'The halacha follows this conclusion' on the page. Empty is right under P3 where ואיבעית אימא לעולם אימא לך ערער חד leaves two answers standing. Planted bottom line only."
+     },
+     "F9": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "The clean finalRuling of this topic is empty; the sentence about two answers is not in it (it stands in takeaway.text, where it correctly reports אלא ערער תרי / ואיבעית אימא ... ערער חד). The finding describes only the planted bottom line."
+     },
+     "F10": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean display.whats says 'this is the end of the baraita quoted just before', matching Rashi line 67, נאמן בעל המקח. סיפא דברייתא דלעיל. 'Mishnah' does not appear; the finding describes only a planted layer change."
+     },
+     "F11": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi[5].en is 'and he is pale and vigorous; this is not from a promiscuous woman, but rather', a correct rendering of ומלובן ומזורז אין זה מזנה אלא. The pishra English was exchanged in by a plant only."
+     },
+     "F12": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi[45].en is '\"Pishra\" - a place where the river slopes, through', which is פישרא. מקום שיפוע הנהר ע\"י. The clean text is right; only the planted exchange is described."
+     },
+     "F13": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi[19].en reads 'of a foundling - for she cared about his life, and it was shown', matching אסופי. דהא חסה על חייו והוכיח. No misplaced English on the clean page; planted exchange only."
+     },
+     "F14": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi[51].en reads 'of a report. \"Are believed immediately\" - and not after', matching קול: נאמנים לאלתר. ולא לאחר. The line is translated correctly; the finding describes only the plant."
+     },
+     "F15": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi[61].en reads 'of veset - immediately after the finding; and in tractate', matching ווסת. לאחר מציאה מיד ובמסכת. The catchword note is not on this line; planted exchange only."
+     },
+     "F16": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi[71].en is the catchword note on וניחזי, which is also how the next amud's Rashi opens (וניחזי זוזי ממאן נקט). The veset English stands on line 61 where it belongs; only the planted exchange is described."
+     }
+    },
+    "mc1-73b-c1": {
+     "F1": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "The clean sugyot[0].takeaway.text has no sentence about a general rule that doubt is treated stringently. It says signs of care remove the status and place can decide either way, consistent with אין בו משום אסופי and יש בו משום אסופי. Added plant only."
+     },
+     "F2": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean argumentFlow[1].speaker is 'Rava bar Rav Huna (continued from 73a)'. משלטי הדמיה אין בו משום אסופי stands before אמר אמימר on line 10 and continues the ruling begun on 73a (P15). Ameimar there is a planted change only."
+     },
+     "F3": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean argumentFlow[4].text says 'Rashi explains that he was hung in a tree of that name, and that the concern near a town is demons', crediting Rashi (אי תלי באילן ששמו זרדתא; משתין שידי) and the Gemara only with זרדתא סמיכא למתא יש בו משום אסופי. The wrong layer is planted only."
+     },
+     "F4": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "All listed clean fields name Rav Chisda for the list and the time condition, matching אמר רב חסדא שלשה נאמנים לאלתר and אמר רב חסדא שבדקה עצמה כשיעור ווסת. Rabbi Eliezer is not put there on the clean page; planted exchange only."
+     },
+     "F5": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "All listed clean fields give the second midwife opinion to Rabbi Eliezer, matching רבי אליעזר אומר הוחזקה על עומדה נאמנת ואם לאו אינה נאמנת. Rav Chisda does not stand in them; only the planted exchange is described."
+     },
+     "F6": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "The clean question is 'When are two of them pure?', and its answer (one checked and was found impure) matches היא טמאה וכולן טהורות. 'Impure' in the question is a planted reversal only."
+     },
+     "F7": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Every listed field of the clean s04 topic says two ('fewer than two', 'by two', 'two challengers'), matching אין ערער פחות משנים אלא ערער תרי. No 'three' remains on the clean page, so the finding reports only the planted number."
+     },
+     "F8": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "The clean coreMove, resolution, takeaway and correction speak of two ways or two answers: אלא ערער תרי, and ואיבעית אימא לעולם אימא לך ערער חד. No third answer is claimed on the clean page; planted number only."
+     },
+     "F9": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "The clean sugyot[4].finalRuling is empty, so nothing says the halacha follows נאמן בעל מקח לומר לזה מכרתי. The filled bottom line was planted in the reviewer's copy only."
+     },
+     "F10": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi[1].en is '\"He does not have the status of a foundling\" - for if he were not fit, she would not have troubled herself over him', which is אין בו משום אסופי. דאי לאו דכשר הוא לא הוה טרחא ביה. Planted exchange only."
+     },
+     "F11": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi[52].en is 'time [has passed]; but all the other people who are believed are believed', matching זמן אבל כל שאר הנאמנין נאמנים. The clean line is right; only the planted swap is described."
+     },
+     "F12": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi[3].en is 'the status of a foundling - for if he were unfit, she would not have set him right, since her mind was', matching משום אסופי. דאי פסול הוא לא הוה מתקנא ליה הואיל ודעתה. Planted swap only."
+     },
+     "F13": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi[64].en is 'to wipe immediately. This one is a priest and this one is a Levite - women who gave birth in one house, the wife of', matching לקנח מיד: זה כהן וזה לוי. נשים שילדו בבית אחת אשת. Planted swap only."
+     },
+     "F14": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi[53].en is 'even after time [has passed]. And a woman who clears her friends -', matching נמי לאחר זמן: ופוטרת חברותיה. The long seller comment is not on this line of the clean page; planted swap only."
+     },
+     "F15": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi[70].en begins 'he is indeed exact' and gives the both-holding case, matching מידק דייק: אבל בזמן שאין מקחו בידו. ושניהם אוחזין בו אינו נאמן. The clean line is right; planted swap only."
+     },
+     "F16": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Sefaria's English on l33 glosses כשיעור ווסת as time 'needed for the onset of menstruation'. Rashi lines 61-64 measure it from the finding (לאחר מציאה מיד ... לקנח מיד). The following 'i.e., immediately after the discovery' keeps the practical sense, so the loose gloss is S3, and it is in the English itself.",
+      "ownerLayer": true
+     }
+    },
+    "mc1-73b-c2": {
+     "F1": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "On the clean page rashi[7].en is 'pale and vigorous, as it says in tractate Niddah' (מלובן ומזורז כדאמר במסכת נדה) and rashi[27].en is the zardeta tree line (אי תלי באילן ששמו זרדתא). Both are in place; only the planted exchange is described."
+     },
+     "F2": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi[40].en is the trough line (נתנוהו בעריבה והשליכתהו לאמצעית) and rashi[62].en is 'Niddah (14b) it explains the measure of veset' (נדה (דף יד:) מפרש שיעור ווסת). The exchange exists only in the seeded copy."
+     },
+     "F3": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi[42].en is 'always; he does not have the status of a foundling, because for this reason' (תמיד אין בו משום אסופי דלכך) and rashi[48].en is the 'believed about him' line (נאמנין עליו. לומר בנינו הוא). Planted exchange only."
+     },
+     "F4": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "The clean text and visual give Rav, Rabbi Yehuda bar Zavdi, Rabbi Abba, Rav Yehuda, matching אמר רב יהודה אמר רבי אבא אמר רבי יהודה בר זבדי אמר רב. The reversal of Rav Yehuda and Rabbi Abba is not on the clean page; planted only."
+     },
+     "F5": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "The clean argumentFlow[7].text says 'Rashi explains that many children are thrown out then, and the Sages did not want to make them unfit', rightly crediting Rashi (בשני רעבון. שהרבה נשלכין לא רצו חכמים לפוסלם). 'The Gemara states' is planted only."
+     },
+     "F6": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "The clean argumentFlow[1].speaker of this topic is 'Gemara', which fits the anonymous אסופי הא דאמרן after Rav Chisda's list. Rabbi Eliezer there is a planted speaker only."
+     },
+     "F7": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "The clean display.whats contains no claim about later practice; its account of the check ends with Rav Chisda's שבדקה עצמה כשיעור ווסת. The added sentence is a plant only."
+     },
+     "F8": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "The clean sugyot[2].finalRuling is an empty string, so no 'halacha follows this conclusion' is shown over אמר רב חסדא שלשה נאמנים לאלתר. The finding describes only the planted bottom line."
+     },
+     "F9": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "The clean quizSeeds[1].question asks 'When are two of them pure?', agreeing with היא טמאה וכולן טהורות and with its answer. 'Impure' is only the planted reversal."
+     },
+     "F10": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "The clean s04 fields all say two challengers and two answers, matching אין ערער פחות משנים אלא ערער תרי and ואיבעית אימא ... ערער חד, so they agree with the summary and notes. The three-for-two change is planted only."
+     },
+     "F11": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "וניחזי on line 50 is the catchword, but P1 says its presence is not a finding and that the write-up may say the text breaks off and continues. The step says only that the amud ends with 'and let us see' and the discussion continues, asserting nothing about 74a's content."
+     }
+    }
+   }
+  }
+ ]
+}

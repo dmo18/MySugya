@@ -1,0 +1,326 @@
+{
+ "reviewId": "mc1-69a-c1",
+ "daf": "69a",
+ "pageReading": "Lines 1-5: one who frees his (Rashi: pregnant) maidservant but says her child is a slave. R. Yosei HaGelili: the child is like her; Rabbis: his words stand; verse (Ex. 21:4) follows. Gemara asks for the derivation; Rava attaches the verse to R. Yosei HaGelili. Lines 5-7 Mishnah: R. Tarfon, mamzerim can be purified through a maidservant (child a slave, freed is free); R. Eliezer: a slave who is a mamzer. Lines 7-15: did R. Tarfon mean from the start or after the fact? Proof 1 (males, not females) is deflected, a slave has no lineage. Proof 2, R. Simlai's host: 'steal and be sold' is rejected because the Hebrew slave law needs the Jubilee; conclusion: from the start. Rav Yehuda in Shmuel's name: halacha like R. Tarfon. Lines 16-21: R. Elazar gives R. Eliezer's reason, 'lo', follow his flaw. Rabbis: it is about a Jew who married a mamzeret, against 'by their fathers' houses'. R. Eliezer: likewise here against 'the woman and her children'. Rabbis: a maidservant's child is like an animal's young. Line 22 chapter end. Lines 23-28 Mishnah: ten lineages, three marriage groups, shetuki, asufi, Abba Shaul's beduki. Lines 28-33: why 'came up from Babylonia'? In passing, as in the baraita: the Temple is higher than the Land of Israel, and the Land than all lands. The first is fine, as it is written; cut off at the catchword on line 33.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "problem": "Nothing on the page speaks of later practice. The unit ends with Rava's statement about the verse, and the topic's own resolution says no side is decided.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "אמר רבא אדרבי יוסי הגלילי"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction (reversed term)",
+   "quote": "Rabbi Simlai's words are brought to show that he forbids it from the start",
+   "problem": "Rabbi Simlai's words are brought to prove that Rabbi Tarfon permits the marriage from the start, not that he forbids it.",
+   "fix": "Rabbi Simlai's words are brought to show that he permits it from the start.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "שמע מינה רבי טרפון לכתחילה קאמר"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three verses",
+   "problem": "Rabbi Eliezer compares two verses: \"by their families, by their fathers' houses\" and \"the woman and her children\". There is no third.",
+   "fix": "Rabbi Eliezer compares the two verses that \"lo\" could override.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "הכא נמי אף ע\"ג דכתיב האשה וילדיה"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Confusing the three names.",
+   "problem": "The names that can be confused are two, Rabbi Eliezer and Rabbi Elazar, as the next sentence says.",
+   "fix": "Confusing the two names.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "אמר ר' אלעזר מאי טעמיה דרבי אליעזר"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Closing formula of the chapter",
+   "problem": "The argument that \"lo\" overrides the second verse too is Rabbi Eliezer's reply. The chapter's closing formula is only on line 22.",
+   "fix": "Rabbi Eliezer",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "ורבי אליעזר לאו אע\"ג דכתב"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer (verse called Mishnah)",
+   "quote": "overrides the Mishnah about the woman and her children",
+   "problem": "\"The woman and her children\" is a verse, introduced by \"as it is written\", not a Mishnah.",
+   "fix": "overrides the verse about the woman and her children",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "דכתיב האשה וילדיה תהיה לאדוניה"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "Neither the Gemara nor Rashi here mentions the Rambam or any ruling.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "וארץ ישראל גבוה מכל הארצות"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "problem": "No halachic ruling is stated in these lines. The unit explains wording and is cut off at the end of the amud, so the bottom line must be empty.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "מילתא אגב אורחיה קמ\"ל"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7, English belongs to another line",
+   "quote": "your sons\" - if I had known you before you married",
+   "problem": "This English translates Rashi 36, about Rabbi Simlai's host. Line 1 explains the opening case of the maidservant.",
+   "fix": "\"One who says to his maidservant\" - who is pregnant. \"You are a free woman\" - with this bill of emancipation,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "האומר לשפחתו. מעוברת: הרי את בת חורין"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7, English belongs to another line",
+   "quote": "\"One who says to his maidservant\" - who is pregnant.",
+   "problem": "This English translates Rashi 1. Line 36 says: your sons, if I had known you before you married.",
+   "fix": "your sons\" - if I had known you before you married",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "לבנך. אם הייתי מכירך קודם שנשאת"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7, English belongs to another line",
+   "quote": "permitted to you; for when the court has sold him, his master",
+   "problem": "This English translates Rashi 43. Line 18 gives the reason he may not marry her from the start, so the shown text says the reverse of Rashi.",
+   "fix": "marry her, because he is a Jew, and we apply to him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "ישא דהא ישראל הוא וקרינא ביה"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7, English belongs to another line",
+   "quote": "marry her, because he is a Jew, and we apply to him",
+   "problem": "This English translates Rashi 18. Line 43 says the maidservant will be permitted to him, since when the court sold him his master gives him one.",
+   "fix": "permitted to you; for when the court has sold him, his master",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43
+    ],
+    "quote": "מותרת לך דמכרוהו בית דין רבו"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7, reversed term",
+   "quote": "Is it forbidden to give someone advice to steal?",
+   "problem": "שרי means permitted. Rashi's possible objection is: is it permitted to advise someone to steal? The English reverses it.",
+   "fix": "Is it permitted to give someone advice to steal?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "מי שרי לאנסובי עצה למיגנב"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[0].argumentFlow[1].sourceRefs[0].vilnaLine"
+   ],
+   "severity": "S3",
+   "rule": "P2, other line inside the named segment",
+   "problem": "The note is \"his words stand\", but those words are on line 3; line 2 holds only the speaker formula. The quiz answer for the same words gives line 3.",
+   "fix": "vilnaLine 3",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "דבריו קיימים"
+   }
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[2].text"
+   ],
+   "severity": "S3",
+   "rule": "S3 secondary detail",
+   "quote": "the Mishnah taught us something new through the wording it chose, that the Land of Israel is higher than Babylonia",
+   "problem": "Rashi says we learned something new from the wording, and learned further (עוד) that the Land of Israel is higher. The step merges the two into one.",
+   "fix": "the Mishnah taught us something new through the wording it chose, and we also learn from it that the Land of Israel is higher than Babylonia",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57
+    ],
+    "quote": "חדש בלישנא דנקט ולמדנו עוד ממנו דא\"י גבוה מבבל"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F16",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-069a-l07].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 loose gloss",
+   "quote": "<b>purified the male</b> offspring of a <i>mamzer</i>",
+   "problem": "The added gloss makes the males the offspring of a mamzer. Rashi 22 to 24 explains the males as the mamzerim themselves, who go elsewhere and marry a maidservant.",
+   "fix": "purified the male mamzerim",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-069a-l07",
+    "quote": "טִיהַרְתָּ אֶת\nהַזְּכָרִים"
+   },
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 647,
+  "rashiLinesChecked": 58,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page or scan.",
+  "Topic kiddushin-068b-s04 (linked as related and required) is not in the packet; only the 68b Hebrew lines were compared.",
+  "Verse references were checked from memory, with no Bible text in the packet."
+ ]
+}

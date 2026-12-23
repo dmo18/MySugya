@@ -1,0 +1,282 @@
+{
+ "reviewId": "mc1-66a-c3",
+ "daf": "66a",
+ "pageReading": "Lines 1-12: end of Abaye's series (begun on 65b): one witness says 'your ox was used for bestiality', owner silent, believed; support from a Mishnah (one witness or owner); 'one witness' must be a silent owner; why all three cases (forbidden fat, impure food, ox) are needed. Lines 12-24: dilemma, one witness says wife committed adultery, husband silent: Abaye believes him, Rava not (davar shebe'ervah needs two). Abaye's proof from Mar Shmuel and the blind man; Abaye reads 'trusted' as not a robber, Rava as like two. Lines 24-54: Abaye's second proof, baraita of King Yannai: feast, Elazar ben Po'ira and the frontplate, Yehuda ben Gedidya on the priesthood, mother captive claim not found, Sages depart, Elazar's advice; Rav Nachman bar Yitzchak (48-50) on the Oral Torah; Sages killed until Shimon ben Shatach. Lines 54-58: what was the case; not two against two, so one witness, who fails only because two contradict him; Rava: two against two with hazamah, or as Rabbi Yitzchak, a maidservant was substituted; 'Rava said' opens at the foot, catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].argumentFlow[4].label",
+    "sugyot[3].argumentFlow[4].speaker",
+    "sugyot[3].argumentFlow[5].speaker",
+    "sugyot[3].argumentFlow[6].label",
+    "sugyot[3].argumentFlow[6].speaker",
+    "sugyot[3].argumentFlow[6].text",
+    "sugyot[3].misconceptions[0].misconception",
+    "sugyot[3].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8",
+   "quote": "Rabbi Yitzchak answers that there really were two against two",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     56,
+     57
+    ],
+    "quote": "ורבא לעולם תרי ותרי"
+   },
+   "problem": "Rava and Rabbi Yitzchak are exchanged through the whole topic: the two-against-two hazamah answer is Rava's, the maidservant statement is Rabbi Yitzchak's, and the statement opening at the foot of the page is Rava's (אמר רבא).",
+   "fix": "Rava answers two against two (hazamah); the second answer follows Rabbi Yitzchak (maidservant); the page ends as a statement of Rava opens."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "אי מהימן לך כבי תרי"
+   },
+   "problem": "Adds a later authority's ruling that is nowhere on the page, and presents an undecided dispute as decided.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that he is like any other single witness",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14,
+     16
+    ],
+    "quote": "עד אחד דידעת ביה שאינו מפסולי"
+   },
+   "problem": "The explanation that he is like any other single witness known not to be disqualified is Rashi's, not the Gemara's.",
+   "fix": "Rashi explains that he is like any other single witness whom you know not to be disqualified from testifying."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "it is a matter of permitted relations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "ואין דבר שבערוה פחות משנים"
+   },
+   "problem": "The matter is one of forbidden relations (ervah), not permitted relations.",
+   "fix": "Because it is a matter of forbidden relations, and such a matter needs no fewer than two witnesses."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Nachman bar Yitzchak",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "ויאמר אלעזר בן"
+   },
+   "problem": "This step's lines are the baraita's narrative of Elazar's advice; Rav Nachman bar Yitzchak speaks only from line 48.",
+   "fix": "Baraita"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "אמר רב נחמן בר יצחק"
+   },
+   "problem": "The topic is a narrative; the page states no halachic ruling, and Rav Nachman bar Yitzchak's comment is not presented as halacha.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en",
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi helper English",
+   "quote": "single witness, whom you know not to be one of those disqualified",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "הקבוע לו לפני שמואל"
+   },
+   "problem": "The English of Rashi lines 12 and 15 is exchanged: line 12 says 'set for him before Shmuel. He sent - Shmuel', line 15 says 'single witness whom you know not to be disqualified'.",
+   "fix": "Swap the two English lines back."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong added ruling",
+   "quote": "[it is forbidden,] as it says",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33,
+     35
+    ],
+    "quote": "בגדי כהונה ניתנו"
+   },
+   "problem": "The bracket says the reverse: Rashi says it is permitted to wear the frontplate outside the service, because the priestly garments were given to be benefited from.",
+   "fix": "And even though it is not the time of the Temple service, [it is permitted,] as it says"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "to be forbidden",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57
+    ],
+    "quote": "והיתה באה לב\"ד להתירה"
+   },
+   "problem": "להתירה means to permit her, not to forbid her.",
+   "fix": "and has come to the court to be permitted; but her son,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S2",
+   "rule": "P7 wrong actor",
+   "quote": "you did not contradict him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "ולא הכחישתו"
+   },
+   "problem": "הכחישתו reads as 'she did not contradict him' (third person feminine); 'you' would be הכחשתו.",
+   "fix": "\"and she did not contradict him.\"",
+   "doubt": true
+  },
+  {
+   "id": "F11",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[2].argumentFlow[5].sourceRefs[1].vilnaLine",
+    "sugyot[2].argumentFlow[5].sourceRefs[1].note"
+   ],
+   "severity": "S3",
+   "rule": "P2 source link line",
+   "quote": "my advice: crush them",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46
+    ],
+    "quote": "לעצתי רומסם"
+   },
+   "problem": "The words 'crush them' stand on line 46, not on line 45.",
+   "fix": "vilnaLine 46"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "in three steps: first the frontplate, then the advice to crush them",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "לעצתי רומסם"
+   },
+   "problem": "Announces three steps but lists only two.",
+   "fix": "in two steps",
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-066a-l16].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "who would review <i>mishnayot</i> before Mar Shmuel",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-066a-l16",
+    "quote": "מְסַדַּר מַתְנְיָיתָא"
+   },
+   "problem": "מתנייתא ordinarily means baraitot, not mishnayot.",
+   "fix": "who would arrange baraitot before Mar Shmuel",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 567,
+  "rashiLinesChecked": 67,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Verse numbering and outside citations (Bekhorot 41a, Bava Kamma 44a, above 54a) could not be looked up from the packet."
+ ]
+}

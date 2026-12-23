@@ -1,0 +1,228 @@
+{
+ "reviewId": "mc1-52a-d2",
+ "daf": "52a",
+ "pageReading": "Lines 1-4: end of the source begun on 51b: the single brother performs chalitza with both; of the two, one does chalitza and one yibum; if they married, not removed; specifically chalitza then yibum (yevamah lashuk). Lines 4-12: Tavyumei's baraita (five sons, five daughters: five gittin each; one son dies: four gittin and chalitza from one); not explainable as identified then mixed up; refutation of Rava; halacha as Abaye in ya'al kagam. Lines 12-23: Mishnah of five women; Rav: four laws, held three: betrothal with shevi'it produce; not with stolen goods even hers (from 'theirs and of shevi'it'); a woman can be agent even where she becomes a co-wife; fourth is kiddushin not given to relations, not counted since Rav doubts Abaye or Rava. Lines 23-28: R. Zeira states it before R. Yochanan, who asks 'did Rav say so?'; yet R. Yochanan himself said a stolen item cannot be consecrated by either; meaning 'did Rav say like me?'. Lines 28-34: objection from a baraita (betrothed with robbery, force, theft, grabbed sela: betrothed); answer: her own stolen goods; last clause implies first is others' goods; the last clause explains the first. Line 35 catchword; continues on 52b.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].argumentFlow[0].label",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].argumentFlow[2].label",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yochanan went up and stated this teaching before Rabbi Zeira",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "כי סליק ר' זירא"
+   },
+   "problem": "Rabbi Zeira and Rabbi Yochanan are exchanged through the topic. Rabbi Zeira went up and told Rabbi Yochanan; Rabbi Yochanan asked 'Did Rav say so?' and Rabbi Yochanan is the author of the consecration statement (והאמר ר' יוחנן).",
+   "fix": "Rabbi Zeira went up and stated it before Rabbi Yochanan; Rabbi Yochanan asked, and the statement about consecration is Rabbi Yochanan's."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "התם בגזל דידה"
+   },
+   "problem": "The answer 'there it is about goods stolen from her' is the anonymous Gemara's; no sage is named for it.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "the Mishnah's first clause",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     31
+    ],
+    "quote": "מיתיבי קידשה בגזל"
+   },
+   "problem": "The source whose first and last clauses are discussed is a baraita raised with מיתיבי, not the Mishnah.",
+   "fix": "the baraita's first clause"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "התם בגזל דידה"
+   },
+   "problem": "The page states no ruling on this distinction; it is an answer to an objection and the discussion continues on the next amud.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later authority added)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     19
+    ],
+    "quote": "טעמא דשביעית דהפקר הוא"
+   },
+   "problem": "Nothing on the page or in its Rashi mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later authority added)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "התם בגזל דידה"
+   },
+   "problem": "Nothing on the page or in its Rashi mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "supports three of the laws",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     19
+    ],
+    "quote": "מדקתני שלהם היתה"
+   },
+   "problem": "The Sabbatical year detail yields two laws (betrothal with that produce works; stolen goods do not). The agency law is not derived from it, and the sentence itself lists only two.",
+   "fix": "supports two of the laws"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "should not be forbidden",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     4
+    ],
+    "quote": "לא לישתרי"
+   },
+   "problem": "Rashi says it should not be permitted; the English says the opposite.",
+   "fix": "should not be permitted"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en",
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "she is the one betrothed to the dead [brother], and each one stands",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14,
+     14
+    ],
+    "quote": "שעשאוהו שליח"
+   },
+   "problem": "The helper English of Rashi 14 and 18 is exchanged.",
+   "fix": "14: where they had made him their agent. 'Each one needs five. 18: she is the one betrothed to the dead [brother], and each one stands"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en",
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "is fit, a fellow wife is not believed [regarding her], her agency,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15,
+     15
+    ],
+    "quote": "שאין ידוע איזו נתקדשה"
+   },
+   "problem": "The helper English of Rashi 15 and 43 is exchanged.",
+   "fix": "15: gittin - for it is not known which one was betrothed. 43: is fit, a fellow wife is not believed, her agency,"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 59,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "Tosefta 4:5 reference in the shown English of segment l29 cannot be verified from the packet",
+  "Outside tractate references in Rashi (folio numbers) checked only against the Rashi Hebrew on the page"
+ ]
+}

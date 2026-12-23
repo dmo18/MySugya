@@ -1,0 +1,298 @@
+{
+ "reviewId": "mc1-52b-c1",
+ "daf": "52b",
+ "pageReading": "1-3: the Gemara objects that our Mishnah is about her own stolen property and Rav says not betrothed; answer: arranged beforehand or not. 3-8: a man throws snatched coins to a woman; Rava says no one is concerned for Rabbi Shimon's view that ordinary robbery means the owner gave up. 8-12: a sharecropper with a handful of onions; Rava asks who gave it up; a bundle is different. 12-27: a brewer with dregs; the owner points to a sharper kind; Rava limits 'Go to the better ones' to terumah, cites a baraita (17-26), and says here it was embarrassment, not betrothed. 28-34: Mishnah: portion of offerings, not betrothed; second tithe, Rabbi Meir never, Rabbi Yehuda only knowingly; consecrated property, Rabbi Meir knowingly, Rabbi Yehuda unknowingly. 34-41: can the Mishnah fit Rabbi Yosei HaGelili; yes, he spoke of living animals, after slaughter the share comes from the table of the Most High; supported by 'his portion'. 41-50: baraita: Rabbi Yehuda bars Rabbi Meir's students, Sumakhos pushes in and quotes Rabbi Meir, Rabbi Yehuda objects about a woman in the courtyard, Rabbi Yosei answers with father, agent, or she pushed in. 50-53: a second baraita: Rabbi Yehuda betrothed, Rabbi Yosei not; Rabbi Yochanan derives both from one verse. 53-54: a further statement of Rabbi Yochanan is cut off; נמנו is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker",
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].argumentFlow[3].label",
+    "sugyot[0].argumentFlow[4].text",
+    "sugyot[0].argumentFlow[5].speaker",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Shimon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "לקמיה דרבא אמר לית דחש להא דר' שמעון"
+   },
+   "problem": "Rava and Rabbi Shimon are exchanged through the topic. The men came before Rava; Rava said no one is concerned for Rabbi Shimon's view that in an ordinary robbery the owner gives up, and Rava asked the sharecropper who gave the onions up to him (lines 9 to 10).",
+   "fix": "Exchange the two names everywhere: Rava is the judge who speaks, and Rabbi Shimon holds the view about ordinary robbery."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "אבל הכא משום כיסופא הוא דעבד"
+   },
+   "problem": "Neither the Gemara nor Rashi says anything here about doubt or a general rule of stringency. Rava's ruling rests on the owner's embarrassment.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "it makes one exempt for them to an offering for an oath",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "להתחייב עליהם קרבן שבועה"
+   },
+   "problem": "Rashi says the verse includes them to make one liable for an oath offering, not exempt. The topic's own learningBlocker says liable.",
+   "fix": "Rashi explains that it makes one liable for them to an offering for an oath."
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "to be exempt for them to an offering for an oath",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "להתחייב עליהם קרבן שבועה"
+   },
+   "problem": "The Hebrew means to be liable, the opposite of exempt.",
+   "fix": "to be liable for them to an offering for an oath, even though"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "כי קאמר ר' יוסי הגלילי מחיים אבל לאחר שחיטה לא"
+   },
+   "problem": "The Gemara only shows how the Mishnah can fit Rabbi Yosei HaGelili. It states no halachic decision, and the topic is analytical, so the bottom line must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.title"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "one verse read three ways",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     51
+    ],
+    "quote": "שניהם מקרא אחד דרשו"
+   },
+   "problem": "Two sages read the one verse in two ways, as the page summary also says.",
+   "fix": "Sumakhos pushes his way in, and one verse read two ways"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The second baraita gives three views",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50,
+     51
+    ],
+    "quote": "ר' יהודה אומר מקודשת ר' יוסי אומר אינה מקודשת"
+   },
+   "problem": "The baraita gives two views, and the sentence itself lists only two.",
+   "fix": "The second baraita gives two views"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "One verse with three words marked",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     52,
+     53
+    ],
+    "quote": "ר' יהודה סבר לך ולכל צרכיך ור' יוסי סבר כאש"
+   },
+   "problem": "Two words are expounded, yours and the fire, and the item lists only those two.",
+   "fix": "One verse with two words marked"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehuda; Rabbi Yosei",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "דחק סומכוס ונכנס אמר להם כך שנה לי ר' מאיר"
+   },
+   "problem": "The speaker of this step is Sumakhos, who quotes Rabbi Meir. Neither Rabbi Yehuda nor Rabbi Yosei speaks here.",
+   "fix": "Sumakhos, citing Rabbi Meir"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "In the second Mishnah Rabbi Yosei is also the one",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50,
+     51
+    ],
+    "quote": "מאי תניא ר' יהודה אומר מקודשת ר' יוסי אומר אינה מקודשת"
+   },
+   "problem": "The dispute is introduced by the baraita formula תניא. It is not a Mishnah, and the other fields call it the second baraita.",
+   "fix": "In the second baraita Rabbi Yosei is also the one who says she is not betrothed."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English for the line",
+   "quote": "a woman be in the courtyard?\" - for it teaches \"offerings of the most",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "להתקדש לו דכי קבילתיה לגזל דידה"
+   },
+   "problem": "This English belongs to Rashi entry 61. The Hebrew here says that she agreed beforehand to be betrothed to him, and accepted her own stolen property in the name of kiddushin.",
+   "fix": "before this, (and she agreed) to be betrothed to him, for when she accepted the property stolen from her in the name of"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English for the line",
+   "quote": "before this, (and she agreed) to be betrothed to him, for when she accepted the property stolen from her in the name of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61
+    ],
+    "quote": "אשה בעזרה מנין."
+   },
+   "problem": "This English belongs to Rashi entry 3. The Hebrew here is the lemma about a woman in the courtyard and the words for it teaches offerings of the most sacred order.",
+   "fix": "a woman be in the courtyard?\" - for it teaches \"offerings of the most"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English for the line",
+   "quote": "about them and then admits does not bring the guilt offering of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "בפרק המפקיד"
+   },
+   "problem": "This English belongs to Rashi entry 48. The Hebrew here is only a reference to Bava Metzia, chapter Hamafkid.",
+   "fix": "in Bava Metzia, in the chapter \"Hamafkid\" (42b)."
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English for the line",
+   "quote": "in Bava Metzia, in the chapter \"Hamafkid\" (42b).",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48
+    ],
+    "quote": "עליהם והודה אינו מביא אשם"
+   },
+   "problem": "This English belongs to Rashi entry 19. The Hebrew here says that one who swears about them and then admits does not bring the guilt offering.",
+   "fix": "about them and then admits does not bring the guilt offering of"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 629,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "The Tosefta reference in the shown English of l17 and Rashi's printed references to other tractates: those texts are not in the packet."
+ ]
+}

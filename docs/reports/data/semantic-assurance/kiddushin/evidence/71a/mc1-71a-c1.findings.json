@@ -1,0 +1,273 @@
+{
+ "reviewId": "mc1-71a-c1",
+ "daf": "71a",
+ "pageReading": "Lines 1-4 finish Rabbi Chama bar Chanina's sentence from the previous amud: God purifies Levi first, from Malachi 3:3. Lines 4-6: Rabbi Yehoshua ben Levi, money purifies mamzerim. Lines 6-8: what is 'an offering with tzedakah'? Rabbi Yitzchak: God's tzedakah is that a mixed-in family stays mixed in. Lines 8-10: Rav Yehuda in Shmuel's name ranks lands: all are isah to Eretz Yisrael, and it is isah to Babylonia. Lines 11-16: in Rabbi's days some tried to reverse this; Rabbi objects and Rabbi Chanina bar Chama cites the tradition of Rabbi Yishmael son of Rabbi Yosei in his father's name. Lines 16-20: Rabbi Pinchas says two things (bird slaughter is not from the Torah; the ranking) and is carried off; they check until danger and withdraw. Lines 20-22: Rabbi Yochanan swears it is in our power, but great people are mixed in; he holds like Rabbi Yitzchak. Lines 22-25: Abaye supports this from the Mishnah of Beit HaTzerifa and ben Tziyon; Elijah deals only with known families. Lines 25-29: a baraita on another family not revealed, passed on once or twice in seven years; Rav Nachman bar Yitzchak prefers once, from the nazir baraita. Lines 29-33: Rabba bar bar Chana in Rabbi Yochanan's name on the four-letter Name; Rav Nachman bar Yitzchak prefers once, from le'alem; an elder says the same to Rava. Lines 33-35: Rabbi Avina, written one way and read another. Lines 35-39: baraita on the twelve-letter Name, and Rabbi Tarfon's report. Lines 39-43: Rav Yehuda in Rav's name on the forty-two-letter Name. Lines 43-46: Shmuel in the name of an elder: Babylonia presumed fit, other lands presumed unfit, Eretz Yisrael by its known presumption. Lines 46-48: the two halves imply opposite things about an unspecified case; Rav Huna bar Tachlifa in Rav's name says it is not difficult. Line 49 is the catchword, and the answer is left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "people born of certain permitted unions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "כסף מטהר ממזרים"
+   },
+   "problem": "A mamzer is born of a forbidden union, not a permitted one. The page treats mamzerim as disqualified people who need purifying, and the page's own glossary says forbidden unions.",
+   "fix": "people born of certain forbidden unions"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three things",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "כשאני אומר שני דברים"
+   },
+   "problem": "Rabbi Pinchas said two things, not three; the topic itself then lists only two (bird slaughter and lineage).",
+   "fix": "two things"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "תאנא עוד אחרת היתה ולא רצו חכמים לגלותה"
+   },
+   "problem": "This step is a baraita introduced by תאנא. Abaye's words ended before it, and the topic's own overview and misconception call it a baraita.",
+   "fix": "Baraita"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Nachman bar Yitzchak bar bar Chana",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "אמר רבה בר בר חנה אמר ר' יוחנן"
+   },
+   "problem": "The one who reports Rabbi Yochanan's statement about the four-letter Name is Rabba bar bar Chana. Rav Nachman bar Yitzchak is a different sage who comments afterwards, and the name printed here belongs to nobody.",
+   "fix": "Rabba bar bar Chana"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[1].speaker",
+    "sugyot[3].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabba",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "אמר רב נחמן בר יצחק מסתברא"
+   },
+   "problem": "The one who prefers once in seven years and cites the spelling le'alem is Rav Nachman bar Yitzchak, not Rabba.",
+   "fix": "Rav Nachman bar Yitzchak"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "the Mishnah is written so that it can be read",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "דכתיב זה שמי לעולם לעלם כתיב"
+   },
+   "problem": "The words that can be read 'to hide' are a Torah verse (Exodus 3:15), introduced by דכתיב, not a Mishnah.",
+   "fix": "yet the verse is written so that it can be read as saying that the Name is to be hidden"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "חכמים מוסרין אותו לתלמידיהן פעם אחת בשבוע"
+   },
+   "problem": "No line of the topic states a halachic ruling or says the halacha follows anything. The text is the write-up's own takeaway presented as a ruling.",
+   "fix": "Leave finalRuling empty"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48
+    ],
+    "quote": "אמר רב הונא בר תחליפא משמיה דרב לא קשיא"
+   },
+   "problem": "The page says nothing of the Rambam or of later practice, and the discussion is cut off before the answer is given, so there is no stated view for anyone to rule by.",
+   "fix": "Delete the sentence"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "the priestly blessing. \"And does not insist on his due\" - bearing a grudge",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "ומכשירם כולם: עיסה. כעיסה שהיא"
+   },
+   "problem": "The English belongs to Rashi entry 66. This line says that He makes them all fit, and begins the explanation of isah as dough.",
+   "fix": "and makes them all fit. \"Isah\" - like dough, which is"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[66].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "and makes them all fit. \"Isah\" - like dough, which is",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     66
+    ],
+    "quote": "ואינו מעמיד על מדותיו. לנטור איבה שמא ישתמש בו להנקם"
+   },
+   "problem": "The English belongs to Rashi entry 10. This line finishes the priestly blessing comment, explains 'does not insist on his due' and opens 'until it becomes known to you'.",
+   "fix": "the priestly blessing. \"And does not insist on his due\" - bearing a grudge, lest he use it to take revenge. \"Until it becomes known to you\" - about the family that you come to check, in what way"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "and who did not become mixed in. Rather, let them be, and they are in doubt,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "לסכנה. לפסול משפחות אנשי זרוע"
+   },
+   "problem": "The English belongs to Rashi entry 41. This line explains the danger: disqualifying families of powerful people.",
+   "fix": "\"danger\" - [the point of] disqualifying families of powerful people,"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "[the point of] disqualifying families of powerful people",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "מי לא נטמע אלא יניחום והם ספק"
+   },
+   "problem": "The English belongs to Rashi entry 34. This line says to leave the families alone, as they are in doubt.",
+   "fix": "and who did not become mixed in. Rather, let them be, and they are in doubt,"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "after the individual service of the morning daily offering",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62
+    ],
+    "quote": "לאחר עבודת ציבור של תמיד של שחר"
+   },
+   "problem": "Rashi says עבודת ציבור, the communal service, the opposite of individual.",
+   "fix": "after the communal service of the morning daily offering"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 651,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page: no scan in the packet.",
+  "Tosefta, Eduyyot and Chullin citations in the shown English and Rashi: read from general knowledge only, the sources are not in the packet."
+ ]
+}

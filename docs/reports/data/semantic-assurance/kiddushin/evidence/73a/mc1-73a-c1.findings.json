@@ -1,0 +1,321 @@
+{
+ "reviewId": "mc1-73a-c1",
+ "daf": "73a",
+ "pageReading": "Lines 1-3: continuing Rabbi Yosei's reason from 72b, the five mentions of 'kahal' go to priests, Levites, Israelites, mamzer with shetuki, shetuki with Israelite; converts are not called a kahal. Lines 3-5: Rabbi Yehuda derives priests and Levites from one, leaving one for converts. Lines 5-10: or they are two, but both permissions of doubt come from one verse (definite mamzer, definite congregation). Lines 10-13: or those too need two, and Rabbi Yehuda learns from 'the congregation, one statute'; for Rabbi Yosei 'one statute' interrupts the matter.\nLines 13-16: the baraita's line that a convert, freed slave and chalal may marry a priest's daughter supports Rav (through Rav Yehuda): fit women were not warned against marrying the disqualified. Lines 16-24: Rabbi Zeira teaches in Mechoza that a convert may marry a mamzeret and is pelted with etrogim; Rava objects to teaching this among converts, teaches that a convert may marry a priest's daughter and is carried on silk, then teaches the mamzeret permission; told he spoiled the first, he answers that it is good for them, a choice of both. Lines 24-26: the law permits both, the first for Rav's reason, the second like Rabbi Yosei.\nLines 26-35: Mishnah's shetuki. Rava: fit by Torah law; majority fit if the men went to her; if she went to them it is fixed, half and half, but only a definite mamzer is barred. Why unfit? Decree lest he marry his paternal sister; challenged from a female shetuki, then from her daughter; not common; rather a higher standard for lineage.\nLines 35-43: Rava: a foundling is fit by Torah law; a married woman attributes to her husband; betrothed women and absent husbands against unmarried women and hunger, half and half; only a definite mamzer is barred. Why unfit? Same course, sister from father or mother, not common, higher standard. Lines 43-44: Rava bar Rav Huna opens a statement on a child found circumcised, cut off; 'ein' is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "a child of certain permitted unions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "לא יבא ממזר בקהל ה'"
+   },
+   "problem": "A mamzer is the child of a forbidden union, which is why the verse bars him. The text says 'permitted', against the glossary and the other topics.",
+   "fix": "a child of certain forbidden unions"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "ואיבעית אימא הני נמי תרי קהלי נינהו"
+   },
+   "problem": "These lines only give alternative explanations of two views and state no ruling. The topic's own resolution says the Gemara does not decide here, so the bottom line must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].argumentFlow[3].label",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[4].label",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].argumentFlow[5].label",
+    "sugyot[1].argumentFlow[5].speaker",
+    "sugyot[1].argumentFlow[6].speaker",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].visualizableElements[1].item",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yosei",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "דרש רבא במחוזא"
+   },
+   "problem": "The one who questions Rabbi Zeira's teaching, teaches in Mechoza, is carried on silk and answers the listeners is Rava (lines 18, 20), not Rabbi Yosei.",
+   "fix": "Rava, in every one of these fields."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].argumentFlow[8].text",
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name",
+   "quote": "in accordance with Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "ומותר בממזרת כרבי יוסי"
+   },
+   "problem": "The Gemara says the permission to marry a mamzeret follows Rabbi Yosei, not Rava. The step's own source note also says 'like Rabbi Yosei'.",
+   "fix": "in accordance with Rabbi Yosei"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Zeira",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "אחד גר ואחד עבד משוחרר וחלל מותרין בכהנת"
+   },
+   "problem": "This is the closing line of the baraita quoted on 72b, cited again by the Gemara. Rabbi Zeira first speaks on lines 16 and 17, about a mamzeret.",
+   "fix": "Gemara, citing the baraita"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[10].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rashi offers three explanations",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     63
+    ],
+    "quote": "אי נמי שתוקי מילתא דלא שכיחא"
+   },
+   "problem": "Rashi gives two explanations, the first and then 'another explanation', which Rashi calls the main one. The sentence itself lists only two.",
+   "fix": "Rashi offers two explanations"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].visualizableElements[1].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 internal contradiction, wrong number",
+   "quote": "with three columns below it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "ממזר ודאי הוא דלא יבא הא ממזר ספק יבא"
+   },
+   "problem": "The reading has two sides, definite and doubtful, and the item names only two columns, so 'three' is wrong.",
+   "fix": "with two columns below it"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "He then applies the Mishnah, which bars only a definite mamzer",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38
+    ],
+    "quote": "והתורה אמרה לא יבא ממזר בקהל ה'"
+   },
+   "problem": "Rava applies a verse of the Torah, not the Mishnah. The rule he explains from the Torah is contrasted with what the Sages said.",
+   "fix": "He then applies the verse, which bars only a definite mamzer."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "הא ממזר ספק יבא"
+   },
+   "problem": "The page states no such general rule. Here the Torah law on the doubt is lenient, and the Sages' rule is explained only as a higher standard for lineage.",
+   "fix": "Delete the last sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "to call half the tribe a congregation",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "יבא וחד למישרי שתוקי בישראל"
+   },
+   "problem": "The English belongs to Rashi line 21. This line ends the previous comment ('he may enter') and opens the comment on permitting a shetuki to an Israelite.",
+   "fix": "he may enter. \"And one to permit a shetuki to an Israelite\" -"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "And one to permit a shetuki to an Israelite",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "לקרות קהל חצי השבט"
+   },
+   "problem": "The English belongs to Rashi line 13. This line says 'to call half the tribe a congregation' and opens the comment 'These too are two'.",
+   "fix": "to call half the tribe a congregation. \"These too are two"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "of having had relations outside marriage, to say that he was her son",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47
+    ],
+    "quote": "הפסולין הוזהרו עליהן מלישא אותן"
+   },
+   "problem": "The English belongs to Rashi line 68, about foundlings. This line says that the disqualified men were warned against marrying the women.",
+   "fix": "disqualified men were warned about them [the women], against marrying them,"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[68].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "disqualified men were warned about them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     68
+    ],
+    "quote": "וכי כל בנים שהיו לה השליכה"
+   },
+   "problem": "The English belongs to Rashi line 47. This line finishes the comment on the mother-in-law and explains the question whether one woman abandoned all her children.",
+   "fix": "of having had relations outside marriage, to say that he was her son and she abandoned him. \"Do they go on abandoning all these\" - And did she abandon all the children that she had, so that we should presume all the foundlings to be children of one mother? And as for a doubt"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "There are women who are forbidden",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "בפרק יש מותרות"
+   },
+   "problem": "The chapter name is 'There are women who are permitted' (mutarot); the English reverses it.",
+   "fix": "in the chapter 'There are women who are permitted'"
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-073a-l08].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 bold words the Hebrew does not have",
+   "quote": "And similarly, it is into the congregation",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-073a-l08",
+    "quote": "בקהל ודאי הוא דלא יבא"
+   },
+   "problem": "'And similarly' is set in bold as translation, but the Hebrew has no such words. The sense is not changed; in the parallel segments 'Similarly' is plain.",
+   "fix": "Similarly, (not bold) it is into the congregation"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 672,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page, which the packet cannot show.",
+  "What 72b says beyond the context lines in the packet."
+ ]
+}

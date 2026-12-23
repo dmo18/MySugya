@@ -1,0 +1,270 @@
+{
+ "reviewId": "mc1-68b-d1",
+ "daf": "68b",
+ "pageReading": "Lines 1-2: the question carried over from 68a, from where is a maidservant's child like her; answer, the verse 'the wife and her children shall be her master's'. Rashi: a Canaanite maidservant designated for a Hebrew slave; the son does not go out with his father.\nLines 2-4: a gentile woman, from where is betrothal ineffective: 'you shall not marry with them' (anonymous). Then, her child like her, from where?\nLines 4-7: Rabbi Yochanan in the name of Rabbi Shimon ben Yochai: 'he will turn away your son'; your son from a Jewish woman is called your son, from a gentile woman her son.\nLines 7-9: Ravina infers that a daughter's son from a gentile is called your son. Lines 9-11: does he hold that the child of a gentile or slave and a Jewish woman is a mamzer? No: not fit, not a mamzer, called disqualified.\nLines 11-13: the verse is about seven nations; other nations from 'he will turn away', all who turn away. Lines 13-16: good for Rabbi Shimon, who expounds the reason of the verse; for the Rabbis, 'and after that you shall come to her', so at the outset (Rashi: before the permission) betrothal did not take effect.\nLines 17-21: her child like her, from 'if a man has ... and they have borne him': where the first is not read the second is not read. Lines 21-24: then a maidservant too; yes; so why 'the wife and her children'? For a baraita, of which only the first word stands on the page. Open at the end.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The child has three parents",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "האשה וילדיה"
+   },
+   "problem": "The verse and Rashi know only two parents: the maidservant and the Hebrew slave who is the father.",
+   "fix": "The child has two parents, and Rashi explains that the father, a Hebrew slave, goes out free."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "in the name of Rabbi Yochanan ben Yochai",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "א\"ר יוחנן משום ר\"ש בן יוחי"
+   },
+   "problem": "The two sages are exchanged. Rabbi Yochanan is the speaker and he reports in the name of Rabbi Shimon ben Yochai. The page summary has it right, so the screen also contradicts itself.",
+   "fix": "Rabbi Yochanan in the name of Rabbi Shimon ben Yochai"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yochanan in the name of Rabbi Shimon ben Yochai",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "נכרית מנלן אמר קרא לא תתחתן בם"
+   },
+   "problem": "The answer from \"You shall not marry with them\" is given by the Gemara with no named speaker. Rabbi Yochanan speaks only from line 4, on the next question.",
+   "fix": "Gemara, citing a verse"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     9
+    ],
+    "quote": "אמר רבינא ש\"מ בן בתך הבא מן העובד כוכבים קרוי בנך"
+   },
+   "problem": "The page states derivations from a verse and never says that the halacha follows them. The field presents a derivation as a ruling that no line states.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "means before she was forbidden",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56
+    ],
+    "quote": "אבל מעיקרא קודם היתר"
+   },
+   "problem": "Rashi says that \"at the outset\" means before the permission (kodem heter), when the captive has not yet been permitted. The write-up says the opposite.",
+   "fix": "and that \"at the outset\" means before she was permitted."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "למה לי לכדתניא האומר"
+   },
+   "problem": "The page ends with the first word of the baraita. Nothing on it speaks of later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1/S2 wrong layer",
+   "quote": "the Mishnah \"The wife and her children\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "האשה וילדיה תהיה לאדוניה למה לי"
+   },
+   "problem": "\"The wife and her children\" is a verse in the Torah (Exodus 21:4), not a Mishnah.",
+   "fix": "the verse \"The wife and her children\" seems not to be needed for that law."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "so \"for he will turn away\" is left over for him, to include the other nations. But for the Rabbis the verse is needed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "דלית ליה קידושין כלל: פסול מיקרי"
+   },
+   "problem": "The English belongs to Rashi line 47. This line ends the comment that excludes a gentile and opens the comment on \"he is called disqualified\".",
+   "fix": "a gentile, who has no betrothal at all. \"He is called disqualified\" - Like others who are born through a transgression"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "a gentile, who has no betrothal at all. \"He is called disqualified\" - Like others who are born through a transgression",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47
+    ],
+    "quote": "ואייתר ליה כי יסיר לרבות שאר אומות"
+   },
+   "problem": "The English belongs to Rashi line 38. This line says that for Rabbi Shimon the phrase is left over to include the other nations, while the Rabbis need the verse.",
+   "fix": "so \"for he will turn away\" is left over for him, to include the other nations. But for the Rabbis the verse is needed"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "as an inclusion, so from where do we know the other nations? And similar to this it says in Sanhedrin (page 21a) about \"He shall not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "וערבית להחזיר אתה משיאה שם רע בשכנותיה"
+   },
+   "problem": "The English belongs to Rashi line 51. This line speaks of returning the widow's pledge in the evening and giving her a bad name.",
+   "fix": "and in the evening to return it, you give her a bad name among her neighbors. And here too he expounds"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "and in the evening to return it, you give her a bad name among her neighbors. And here too he expounds",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "ריבויא ושאר אומות מנלן ודכוותיה אמר בסנהדרין"
+   },
+   "problem": "The English belongs to Rashi line 45. This line asks about the other nations and cites Sanhedrin 21a.",
+   "fix": "as an inclusion, so from where do we know the other nations? And similar to this it says in Sanhedrin (page 21a) about \"He shall not"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "those who are exempt for a prohibition",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39
+    ],
+    "quote": "מחייבי לאוין או עשה שאינן ממזרים"
+   },
+   "problem": "Chayvei lavin are people liable for (forbidden to each other by) a prohibition. \"Exempt\" reverses the word.",
+   "fix": "from those who are liable for a prohibition or a positive commandment, who are not mamzerim."
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-068b-l11].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 loose added gloss",
+   "quote": "The Gemara asks a question with regard to Rabbi Yoḥanan’s statement.",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-068b-l11",
+    "quote": "בְּשִׁבְעָה גּוֹיִם כְּתִיב"
+   },
+   "problem": "The gloss ties the question to Rabbi Yochanan's statement and then quotes \"Neither shall you make marriages with them\", which on lines 2-3 the Gemara cited anonymously, before Rabbi Yochanan spoke. The Hebrew names no one here; Rashi 40 applies the question to both verses.",
+   "fix": "The Gemara asks a question with regard to the earlier derivation.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 434,
+  "rashiLinesChecked": 60,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "Rashi's references to Yevamot 45b, Bava Metzia 115a, Chullin 13b and Sanhedrin 21a were checked only against the printed Hebrew reference, not against those pages.",
+  "Hebrew letters were not compared with a scan of the printed page.",
+  "What the baraita teaches, because it stands on the next amud."
+ ]
+}

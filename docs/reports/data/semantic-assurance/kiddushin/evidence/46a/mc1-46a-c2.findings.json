@@ -1,0 +1,257 @@
+{
+ "reviewId": "mc1-46a-c2",
+ "daf": "46a",
+ "pageReading": "L1-3: Ulla's words end (the student's words seem right); Rava gives Rav Huna's reason, an orphan-like act in the father's lifetime. L3-17: minor betrothed without father's consent; Rav: she or father can stop it, Rav Asi: father only; Rav Huna (some say Chiya bar Rav) objects from the seduced girl verse; Rav says it can be answered (seduction not for marriage); Gemara asks why a verse; Rav Nachman bar Yitzchak: fine; Rav Yosef: she needs kiddushin; Abaye: with father's consent. L17-24: Mishnah on dates. L24-26: Rabba: Rabbi Shimon. L26-43: which case is eating; loan objection; Rabbi Yochanan: table, meat, knife; Rav and Shmuel: first case; Rabbi Ami: latter case, last date; Rava draws three conclusions, two on the page, then the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "Catchword: 'And conclude' - printed at the foot of the page",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "היא יתומה והוא ראה ושתק"
+   },
+   "problem": "Rashi line 4 is about the orphan-like act and the father's silence, but it shows the catchword note (the English of line 64).",
+   "fix": "she were an orphan, and he saw and was silent: either he gave up the right that he has in her, or his silence"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[64].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "she were an orphan, and he saw and was silent",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     64
+    ],
+    "quote": "ושמע"
+   },
+   "problem": "Line 64 is only the catchword, but it shows the English of line 4.",
+   "fix": "Catchword: 'And conclude'."
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en",
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction",
+   "quote": "disagrees",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "קודם שיתרצה האב"
+   },
+   "problem": "The Hebrew says she retracts before the father agrees. Both English texts say before he disagrees.",
+   "fix": "before the father agrees"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed polarity",
+   "quote": "to teach us that she is forbidden",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "לאשמועינן היתרא איצטריך"
+   },
+   "problem": "היתרא means permission. The English says the verse is not needed to teach that she is forbidden.",
+   "fix": "the verse is not needed to teach us that she is permitted,"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav; Rav Asi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "לשום אישות קרא בעי"
+   },
+   "problem": "The question whether a verse is needed is the unnamed Gemara's, not Rav's or Rav Asi's.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "ורב אסי אמר"
+   },
+   "problem": "Nothing on the page or in its Rashi says how the Rambam rules.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S1/S2 wrong number",
+   "quote": "The three forms of speech sound alike",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     20
+    ],
+    "quote": "בזו ובזו ובזו"
+   },
+   "problem": "The Mishnah has two forms of speech (betrothed repeated, and with this and with this), and the field itself describes only a first and a second.",
+   "fix": "The two forms of speech sound alike.",
+   "doubt": true
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Shmuel says that there is a table, meat and a knife",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "אמר רבי יוחנן הרי שלחן"
+   },
+   "problem": "Rabbi Yochanan says this, not Shmuel.",
+   "fix": "Rabbi Yochanan says that there is a table, meat and a knife; Rav and Shmuel say it is the first case."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "אמר רבי יוחנן הרי שלחן"
+   },
+   "problem": "The table, meat and knife statement is Rabbi Yochanan's.",
+   "fix": "Rabbi Yochanan"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].argumentFlow[5].speaker",
+    "sugyot[3].misconceptions[1].misconception",
+    "sugyot[3].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav and Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "רב ושמואל אמרי תרוייהו"
+   },
+   "problem": "The first-case explanation is by Rav and Shmuel, not Rav and Rabbi Yochanan.",
+   "fix": "Rav and Shmuel"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[4].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "we have a baraita that was taught",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54
+    ],
+    "quote": "הרי לנו משנה שנויה"
+   },
+   "problem": "Rashi says it is a Mishnah that was taught, and the text under discussion is our Mishnah, not a baraita.",
+   "fix": "we have a Mishnah that was taught"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     37
+    ],
+    "quote": "לעולם ארישא ולא"
+   },
+   "problem": "The page leaves the two explanations undecided and states no ruling; the bottom line must be empty.",
+   "fix": "Leave finalRuling empty."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 64,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Shevuot 36b reference checked only against Rashi on this page",
+  "Vilna layout against a printed scan"
+ ]
+}

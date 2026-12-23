@@ -1,0 +1,243 @@
+{
+ "reviewId": "mc1-73b-c2",
+ "daf": "73b",
+ "pageReading": "Lines 1-9: end of Rava bar Rav Huna's ruling from 73a and the list of signs that a found child is not an asufi (circumcised, limbs set, oil, eye paint, beads, note, amulet), then places: palm tree (4-5), zardeta near town (6-7), synagogue (7-9). Lines 10-14: Ameimar on date-pit, swift river, pishrei, sides of public domain, public domain. Lines 14-25: Rava on famine years; Gemara rejects public domain and sides, applies it to Rav's ruling (via Rav Yehuda, Rabbi Abba, Rabbi Yehuda bar Zavdi) that parents are believed only while the child is in the market; Rava gives the reason and the famine exception. Lines 25-37: Rav Chisda's three believed immediately: foundling (as said), midwife (baraita, with Rabbi Eliezer; difference is turning her face), woman who clears her friends (Mishnah; Rav Chisda: checked within shiur veset). Lines 37-46: baraita on midwife and lineage unless challenged; Rabbi Yochanan needs two; two answers. Lines 47-49: seller believed while the purchase is in his hand, not otherwise. Line 50: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en",
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7); English exchanged between two lines",
+   "quote": "if he was hung in a tree whose name is zardeta",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "מלובן ומזורז כדאמר במסכת נדה"
+   },
+   "problem": "The English of Rashi 7 and Rashi 27 is exchanged: line 7 says 'pale and vigorous, as it says in Niddah', line 27 says 'if he was hung in a tree whose name is zardeta'.",
+   "fix": "rashi[7]: 'pale and vigorous, as it says in tractate Niddah'; rashi[27]: 'if he was hung in a tree whose name is zardeta, which is [called] \"shalrir\"'."
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en",
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7); English exchanged between two lines",
+   "quote": "Niddah (14b) it explains the measure of veset:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "נתנוהו בעריבה והשליכתהו לאמצעית"
+   },
+   "problem": "The English of Rashi 40 and Rashi 62 is exchanged: line 40 is about putting the child in a trough in the river, line 62 about Niddah 14b explaining the measure of veset.",
+   "fix": "rashi[40]: 'they put him in a trough and she cast him into the middle of'; rashi[62]: 'Niddah (14b) it explains the measure of veset:'."
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en",
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7); English exchanged between two lines",
+   "quote": "\"Are believed about him\" - to say: he is our son.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48
+    ],
+    "quote": "נאמנין עליו. לומר בנינו הוא"
+   },
+   "problem": "The English of Rashi 42 and Rashi 48 is exchanged: line 48 is 'Are believed about him - to say: he is our son', line 42 is 'always; he does not have the status of a foundling, because for this reason'.",
+   "fix": "rashi[42]: 'always; he does not have the status of a foundling, because for this reason'; rashi[48]: '\"Are believed about him\" - to say: he is our son.'"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].argumentFlow[5].speaker",
+    "sugyot[1].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / chain of transmission reversed",
+   "quote": "Rabbi Abba reported from Rav Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "אמר רב יהודה אמר רבי אבא"
+   },
+   "problem": "The Hebrew reads Rav Yehuda said Rabbi Abba said Rabbi Yehuda bar Zavdi said Rav. The write-up has Rav Yehuda and Rabbi Abba exchanged, contradicting the English shown beside the line.",
+   "fix": "Rav Yehuda reported in the name of Rabbi Abba, from Rabbi Yehuda bar Zavdi, from Rav (visual: Rav, Rabbi Yehuda bar Zavdi, Rabbi Abba, Rav Yehuda)."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited as Gemara)",
+   "quote": "The Gemara states that many children are thrown out then",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50
+    ],
+    "quote": "רצו חכמים לפוסלם"
+   },
+   "problem": "The Gemara gives no reason for the famine exception. That many are thrown out and the Sages did not want to make them unfit is Rashi's explanation.",
+   "fix": "Rashi explains that many children are thrown out then, and the Sages did not want to make them unfit because of a report that went out."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Eliezer",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "הא דאמרן"
+   },
+   "problem": "'The foundling is the one we have stated' is the anonymous Gemara identifying Rav Chisda's first case, not Rabbi Eliezer.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (claim about later practice)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "שבדקה עצמה כשיעור ווסת"
+   },
+   "problem": "Nothing in the Gemara or Rashi here says anything about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "אמר רב חסדא שלשה נאמנים לאלתר"
+   },
+   "problem": "The lines only report Rav Chisda's statement; no ruling of halakha is stated.",
+   "fix": "Rav Chisda rules that three are believed immediately: a foundling, a midwife and a woman who clears her friends."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (impure for pure)",
+   "quote": "When are two of them impure?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "היא טמאה וכולן טהורות"
+   },
+   "problem": "When one checks and is found impure, the other two are pure, not impure. The question with its answer states the opposite of the Mishnah.",
+   "fix": "When are two of them pure?"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.memoryAnchor",
+    "sugyot[3].argumentFlow[3].text",
+    "sugyot[3].argumentFlow[4].label",
+    "sugyot[3].argumentFlow[4].text",
+    "sugyot[3].argumentFlow[6].text",
+    "sugyot[3].misconceptions[0].correction",
+    "sugyot[3].quizSeeds[0].answer",
+    "sugyot[3].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "there is no challenge with fewer than three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42
+    ],
+    "quote": "אין ערער פחות משנים"
+   },
+   "problem": "Rabbi Yochanan's minimum is two, not three, and the first answer is a challenge by two. The Gemara also gives two answers, not three. This contradicts the summary and the source-link notes on the same screen.",
+   "fix": "Replace 'fewer than three' with 'fewer than two', 'three challengers/people' with 'two', and 'three answers/ways' with 'two'."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[3].text"
+   ],
+   "severity": "S3",
+   "rule": "P1 catchword presented as a step",
+   "quote": "The amud ends with the words \"and let us see.\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50
+    ],
+    "quote": "וניחזי"
+   },
+   "problem": "Line 50 is the catchword, the first word of 74a printed at the foot, but it is presented as a step of the Gemara on this amud.",
+   "fix": "Drop the step, or say only that the discussion continues on the next amud.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 190,
+  "rashiLinesChecked": 71,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Outside sources cited by Rashi (Niddah, Shabbat, Eruvin, Pesachim) were not looked up; only the Rashi wording on this page was checked."
+ ]
+}

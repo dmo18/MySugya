@@ -1,0 +1,288 @@
+{
+ "reviewId": "mc1-70b-c2",
+ "daf": "70b",
+ "pageReading": "Lines 1-4: the amud opens inside Rav Yehuda's quotation of Shmuel (no greetings to a woman); Rav Nachman: through her husband; Rav Yehuda: Shmuel says not at all; Yalta sends to release him. 4-11: Rav Nachman asks why he came, the summons; Rav Yehuda produces it; Rav Nachman asks him to state his case. 11-15: why the ban; he vexed an agent of the Sages; why not lashes; something greater. 15-18: why proclaim him a slave; he calls others slaves, baraita and Shmuel; Rav Nachman: suspect, not proclaim. 18-23: the litigant claims Hasmonean descent; Rav Yehuda: Shmuel says such a one is a slave; Rav Nachman cites Rav (reporting after the case); Rav Yehuda: Rav Mattana stands with me. 24-33: Rav Mattana arrives, reports Shmuel and the girl; proclamation; contracts torn; Rav Yehuda pursued, threatens to reveal Shmuel on two families; stones dropped, blockage in the Malka. 33-37: proclamations of Rav Yehuda, Rava, Rav Yehuda, Rav Yosef. 37-41: Shmuel on Pashchur's slaves, Abaye, Rabbi Elazar disagrees. 41-47: Rav (via Rabbi Avin bar Rav Adda) and Rabbi Chama b'Rabbi Chanina on the Divine Presence and lineage. 47-53: Rabba bar Rav Huna on Israel and converts; Rabbi Chelbo. 53-54: Rabbi Chama bar Chanina begins; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].argumentFlow[5].speaker",
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].argumentFlow[7].text",
+    "sugyot[1].argumentFlow[8].speaker",
+    "sugyot[1].argumentFlow[8].text",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[1].misconception",
+    "sugyot[1].misconceptions[1].correction",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Shmuel quotes Rav Yehuda that anyone who says this is a slave",
+   "problem": "Shmuel and Rav Yehuda are exchanged throughout the topic. Rav Yehuda is the one addressed by the litigant, who quotes Shmuel, points to Rav Mattana, asks Rav Mattana what Shmuel said, is pursued, and threatens to reveal Shmuel's words.",
+   "fix": "Exchange the two names throughout: Rav Yehuda quotes Shmuel; Rav Mattana reports Shmuel's words; Rav Yehuda is pursued.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "הכי אמר שמואל כל דאמר מדבית"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of the argument",
+   "quote": "Rav Mattana disagrees",
+   "problem": "Rav Mattana stands with the speaker (דקאי כוותי); Rav Mattana does not disagree. The label also contradicts the step text.",
+   "fix": "Rav Mattana agrees",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "הא איכא רב מתנה דקאי"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Nachman's wife",
+   "problem": "The one who takes out the summons and says 'here is the man and here is the document' is Rav Yehuda, not Rav Nachman's wife.",
+   "fix": "Rav Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "אפיק דיסקא דהזמנותא מבי חדיה ואחזי"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim beyond the page (later practice)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "Nothing on the page or in Rashi mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "לאכרוזי עליה מי אמר"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The page states no halachic ruling in these words; the field turns a narrative takeaway into a ruling.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "אכרוז עליה דעבדא הוא"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that both names come from this",
+   "problem": "The explanation of where the two names come from is Rashi's, not the Gemara's; the Gemara only states the identifications.",
+   "fix": "Rashi explains that both names come from this: ...",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53
+    ],
+    "quote": "על שם שהיו גבעונים נקראו בבבל"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.learnerQuestion",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "What do these three statements say happens",
+   "problem": "The topic has two statements (Rabbi Avin bar Rav Adda in Rav's name, and Rabbi Chama son of Rabbi Chanina), not three. It contradicts the topic's own 'Two statements'.",
+   "fix": "two statements",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44
+    ],
+    "quote": "אמר ר' חמא ברבי חנינא"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed meaning",
+   "quote": "and he is exempt to lashes",
+   "problem": "Rashi says he is liable to lashes, not exempt.",
+   "fix": "and he is liable to lashes.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "וחייב מלקות"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "With those stones that they threw into the river",
+   "problem": "Line 38 carries the English of line 45.",
+   "fix": "\"Aguda.\" - The bank of the river. \"Ambara.\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "אגודא. שפת הנהר"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "The bank of the river. \"Ambara.\" -",
+   "problem": "Line 45 carries the English of line 38.",
+   "fix": "With those stones that they threw into the river",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "באותן האבנים שהשליכום בנהר"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "Families. \"And an atma arose in the Malka River.\" -",
+   "problem": "Line 40 carries the English of line 44.",
+   "fix": "for crossing the river. \"Several were torn,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "לעבור הנהר"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "for crossing the river. \"Several were torn,",
+   "problem": "Line 44 carries the English of line 40.",
+   "fix": "Families. \"And an atma arose in the Malka River.\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "וקם אטמא בנהר מלכא"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "builds on a word the verse does not use",
+   "problem": "The word Rabbi Chama builds on, 'families', is used by the verse; the phrase it does not use is 'all Israel'. The sentence reads backwards.",
+   "fix": "builds on what the verse does not say: it says 'families' and not 'all Israel'.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47
+    ],
+    "quote": "אלא לכל משפחות"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 250,
+  "rashiLinesChecked": 71,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Verse chapter and verse numbers were checked from memory, not from a Tanach text.",
+  "Rashi's cross-references to Eruvin, Pesachim and Kiddushin 12b were not looked up."
+ ]
+}

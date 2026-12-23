@@ -1,0 +1,293 @@
+{
+ "reviewId": "mc1-50a-d1",
+ "daf": "50a",
+ "pageReading": "Lines 1-6: the citation begun at the foot of 49b: 'he shall offer it' teaches that he is forced; 'by his will' - so he is forced until he says 'I want to'. Proof that words in the heart are not words; rejected, we can testify that he wants atonement.\nLines 7-11: anonymous Gemara, proof from the end of that teaching (get, freeing slaves); rejected, it is a mitzvah to listen to the Sages.\nLines 11-15: Rav Yosef, proof from one who says 'I thought she was a kohenet' etc., betrothed because she did not mislead him; Abaye: perhaps as a stringency.\nLines 15-18: Abaye, proof from 'in all of them', though she says it was in her heart she is not betrothed; rejected, she cannot uproot his condition.\nLines 18-25: Rav Chiyya bar Avin: a case in Rav Chisda's hall, Rav Chisda in Rav Huna's hall, resolved from the agent told to bring from window or box, owner committed misuse. Perhaps he wants to escape an offering; he could have said deliberate; no one makes himself wicked; he could have said 'I remembered' (then the owner is exempt and the agent liable). No reply follows.\nLines 25-30: two sellers going up to Eretz Yisrael. Rava in two versions; Rav Ashi in two versions, differing where something beyond his control arose on the way. Rashi supplies whether the sale stands.\nLines 30-33: Mishnah, agent told to betroth in a place (not betrothed elsewhere) or told that she is in a place (betrothed). Lines 33-39: Gemara, same for a get, and why both are needed.\nLines 39-43: Mishnah, vows and blemishes, each with two cases: condition (not betrothed), married without specifying (leaves without a ketubah); blemishes of kohanim. Lines 44-46: Gemara, here betrothal was needed, in Ketubot ketubah was needed.\nLines 46-48: Mishnah, two women with a perutah or one with less, even though he sent gifts afterward; cut off, catchword 'einah'. Ruling left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yosef",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "ודלמא שאני התם משום דמצוה לשמוע דברי חכמים"
+   },
+   "problem": "The rejection about listening to the Sages is the anonymous Gemara's. Rav Yosef speaks only afterwards (line 11), bringing a new proof because this one was rejected.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].speaker",
+    "sugyot[0].display.whats",
+    "sugyot[0].misconceptions[1].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Chisda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "אלא אמר רב יוסף מהכא המקדש את האשה"
+   },
+   "problem": "The proof from the man who says 'I thought she was...' is Rav Yosef's, and Abaye answers Rav Yosef. The write-up credits Rav Chisda in all three fields.",
+   "fix": "Rav Yosef"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[9].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name",
+   "quote": "A case came up in Rav Yosef's study hall, and Rav Yosef was in Rav Huna's study hall",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "עובדא הוה בי רב חסדא ורב חסדא בי רב הונא"
+   },
+   "problem": "The case came up in Rav Chisda's study hall, and it was Rav Chisda who was in Rav Huna's study hall, not Rav Yosef. Rashi 14 also names Rav Chisda.",
+   "fix": "A case came up in Rav Chisda's study hall, and Rav Chisda was in Rav Huna's study hall"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[13].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "that the owner is then obligated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "ובעל הבית פטור דכיון שנזכר"
+   },
+   "problem": "Rashi says the owner is exempt once he remembered, since it is no longer unintentional on his part; the agent is liable. The step says the reverse, and defeats the argument.",
+   "fix": "that the owner is then exempt"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that he told the buyer that this was his intention, and that he lacked food or did not find a place to live.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47,
+     50
+    ],
+    "quote": "ופריש ליה דאדעתא דהכי עביד"
+   },
+   "problem": "The Gemara says only that he sold with this intention, went up and did not manage to live there. Telling the buyer, the lack of food and the lack of a dwelling are Rashi's explanations.",
+   "fix": "Rashi explains that he told the buyer that this was his intention, and that he lacked food or did not find a place to live."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].argumentFlow[2].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three cases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     43
+    ],
+    "quote": "כנסה סתם ונמצאו בה מומין תצא שלא בכתובה"
+   },
+   "problem": "The Mishnah has two cases for vows and the same two for blemishes: with a condition, and married without specifying. There is no third case.",
+   "fix": "two cases"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three places",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     46
+    ],
+    "quote": "התם כתובות איצטריכא ליה תנא קידושין אטו כתובות"
+   },
+   "problem": "The Gemara compares two places only, here (betrothal) and there (ketubot). The topic's own resolution also names two.",
+   "fix": "two places"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     48
+    ],
+    "quote": "אף על פי ששלח סבלונות לאחר מכאן"
+   },
+   "problem": "Nothing on the page speaks of later practice, and the Mishnah's ruling is not even on this amud, so there is nothing that could have become the practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: The Mishnah presents two cases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     48
+    ],
+    "quote": "אף על פי ששלח סבלונות לאחר מכאן"
+   },
+   "problem": "The sentence is cut off before any ruling, as the field itself admits. No conclusion or halacha is stated here, so the bottom line must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "the misuse would have been placed on him,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "כסבור שהן חולין"
+   },
+   "problem": "The English does not translate this line; it belongs to Rashi 41. The Hebrew says he thought the money was not consecrated, and then opens the comment on deloskama.",
+   "fix": "thinking that it was not consecrated. \"Deloskama\" -"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "thinking that it was not consecrated. \"Deloskama\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "בעל הבית הוה רמיא מעילה עליה"
+   },
+   "problem": "The English belongs to Rashi 19. The Hebrew says that, had the owner not remembered, the misuse would have been placed on him.",
+   "fix": "the misuse would have been placed on him,"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "for an agent was included, so that his sender commits misuse through him,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "שליחותו ותנן"
+   },
+   "problem": "The English belongs to Rashi 42. The Hebrew finishes 'carried out his mission' and cites the Mishnah in Me'ilah about the agent.",
+   "fix": "his mission, and we learned (Me'ilah 20a): \"The agent"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "his mission, and we learned (Me'ilah 20a): \"The agent",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "דאיתרבי שליח למעול שולחו על ידו"
+   },
+   "problem": "The English belongs to Rashi 23. The Hebrew says that an agent was included, so that his sender commits misuse through him.",
+   "fix": "for an agent was included, so that his sender commits misuse through him,"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "now that the owner is obligated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "השתא דאיפטר"
+   },
+   "problem": "The Hebrew says that now that the owner is exempt, the misuse falls on the agent. The English says the opposite and contradicts Rashi 38.",
+   "fix": "now that the owner is exempt, the misuse is placed"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 549,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Tractate and page references in the shown English and in Rashi (Me'ilah 20a/21a, Gittin 65a, Ketubot 72b, Kiddushin 62a, Bekhorot) were judged from memory only, since no other source may be opened.",
+  "Line 35: the printed line reads bimkom where the pointed segment reads mishum; not judged which text is right, since the sense is not affected."
+ ]
+}

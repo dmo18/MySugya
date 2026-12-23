@@ -1,0 +1,260 @@
+{
+ "reviewId": "mc1-50a-c2",
+ "daf": "50a",
+ "pageReading": "L1-6: (continuing 49b's quoted Mishnah) an offering is coerced until he says I want; proof that words in the heart are not words, deflected by atonement. L7-11: same from get and slaves, deflected by mitzvah to obey the Sages. L11-15: Rav Yosef, the mistaken-about-her case; Abaye: stringency. L15-18: Abaye, the woman's 'in my heart'; deflected: his stated condition. L18-23: Rav Chiyya bar Avin, incident in Rav Chisda's and Rav Huna's study halls, agent and me'ilah; deflected: exempting himself from an offering. L23-25: could say deliberate; no one makes himself wicked; could say I remembered (stands). L25-28: seller who went up and could not settle, Rava, two versions. L28-30: seller who did not go up, Rav Ashi, two versions, difference is ones on the way. L30-33: Mishnah, agent and place. L33-39: Gemara, get too, why both needed. L39-43: Mishnah, vows and blemishes. L44-46: Gemara, also in Ketubot, why both. L46-48: new Mishnah, perutah and gifts, cut off; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[6].speaker",
+    "sugyot[0].argumentFlow[7].speaker",
+    "sugyot[0].argumentFlow[9].text",
+    "sugyot[0].misconceptions[1].misconception",
+    "sugyot[0].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Chisda answers that perhaps it is a stringency. Rav Chisda brings the case of a woman",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     15
+    ],
+    "quote": "ליה אביי דלמא שאני התם דלחומרא אלא אמר אביי מהכא"
+   },
+   "problem": "Abaye and Rav Chisda are exchanged: Abaye answers Rav Yosef and brings the next proof (lines 15), and the incident was in Rav Chisda's study hall, who took it to Rav Huna's (lines 18-19), not Abaye's.",
+   "fix": "Abaye for Rav Chisda in the answer to Rav Yosef and the proof from the woman (whats, steps 7 and 8, misconception 2); Rav Chisda for Abaye in step 10."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[13].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "and that the owner is then obligated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38,
+     38
+    ],
+    "quote": "ובעל הבית פטור דכיון שנזכר לא"
+   },
+   "problem": "Rashi says the owner is exempt once he remembered; the agent is liable.",
+   "fix": "and that the owner is then exempt"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The first five proofs are each met with",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "אמר רב חייא בר אבין עובדא הוה בי רב"
+   },
+   "problem": "Only four proofs precede the sender case (offering, get, Rav Yosef, Abaye); the sender is the fifth, so 'the first five' plus the sender is wrong.",
+   "fix": "The first four proofs are each met with \"perhaps it is different there\"."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added statement beyond the page",
+   "quote": "This became the accepted practice in later generations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     30
+    ],
+    "quote": "איכא בינייהו דאיתיליד אונסא באורחא"
+   },
+   "problem": "Nothing on the page says anything about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     29
+    ],
+    "quote": "אמר רב אשי אי בעי סליק"
+   },
+   "problem": "The statement is Rav Ashi's, not an anonymous Gemara statement.",
+   "fix": "Rav Ashi"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "כנסה סתם ונמצאו עליה נדרים תצא שלא בכתובה"
+   },
+   "problem": "This clause is part of the Mishnah, not a baraita.",
+   "fix": "Mishnah"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "המקדש שתי נשים בשוה פרוטה או אשה"
+   },
+   "problem": "The Mishnah is cut off before any ruling, so no halachic bottom line can be stated.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en",
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English wrong (P7)",
+   "quote": "in the market on my mission, I remembered that it was",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     3
+    ],
+    "quote": "ואית לן לאחזוקיה בחזקת מקיים מצוה"
+   },
+   "problem": "The English of Rashi lines 3 and 36 is exchanged.",
+   "fix": "rashi[3]: 'the Sages\" - and we should presume about him that he fulfills a mitzvah, and that he decided in his heart to fulfill'; rashi[36]: 'in the market on my mission, I remembered that it was'"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (P7)",
+   "quote": "forbidden to another man without a get",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6,
+     6
+    ],
+    "quote": "מותרת לאחר בלא גט"
+   },
+   "problem": "The line says 'permitted', completing 'she is not' from line 5; 'forbidden' reverses it.",
+   "fix": "permitted to another man without a get, but it is not a"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (P7)",
+   "quote": "To liable himself from an offering",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26,
+     26
+    ],
+    "quote": "למיפטר נפשיה מקרבן"
+   },
+   "problem": "The Hebrew means to exempt himself, not to make himself liable.",
+   "fix": "\"To exempt himself from an offering"
+  },
+  {
+   "id": "F11",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-050a-l07].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "from the latter clause</b> of that same <i>baraita</i>",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-050a-l07",
+    "quote": "אלא מסיפא"
+   },
+   "problem": "The source being quoted is introduced on 49b (context line) with the Mishnah formula dtnan, so it is a mishna, not a baraita.",
+   "fix": "of that same mishna",
+   "doubt": true
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker"
+   ],
+   "severity": "S3",
+   "rule": "P15",
+   "quote": "Gemara (continued from 49b)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "יקריב אותו מלמד שכופין אותו"
+   },
+   "problem": "The words are a Mishnah quoted with dtnan at the foot of 49b; the label names only the Gemara.",
+   "fix": "Mishnah, quoted by the Gemara (continued from 49b)",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "The '(62a)' reference in the English of kiddushin-050a-l11 and other tractate page references in the shown English cannot be verified from the packet."
+ ]
+}

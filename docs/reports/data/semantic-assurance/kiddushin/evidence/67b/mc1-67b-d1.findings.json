@@ -1,0 +1,256 @@
+{
+ "reviewId": "mc1-67b-d1",
+ "daf": "67b",
+ "pageReading": "Lines 1-7: continuing 67a. The latter clause's 'any case' adds a convert who married a mamzeret (Rashi: for Rabbi Yehuda, since there is a transgression). If the Mishnah is Rabbi Yosei, the first clause's phrases are as already said, but what does the latter clause's 'any case' add? Reply: by your reasoning, for Rabbi Yehuda why 'which is this' in the latter clause? It only matches the first clause; so too 'any case' for Rabbi Yosei. Lines 7-9: Ravin in the name of Rabbi Yochanan: among the nations follow the male; once converted, follow the flawed of the two. Lines 9-17: a baraita: the son of a man of the other nations and a Canaanite woman may be bought as a slave (Leviticus 25:45); the son of a slave and a maidservant of the nations may not, 'fathered in your land' and not those living in your land. Lines 17-21: the Gemara asks which case the second half means. Not an Egyptian man with an Ammonite woman, who has no flaw; rather an Ammonite man with an Egyptian woman, a son following him and a daughter following her. Rashi: Ammonite forbidden forever, Egyptian until the third generation. Lines 21-24: source for betrothal not taking hold: Rabbi Chiyya bar Abba in the name of Rabbi Yochanan (some: Rabbi Yannai), and Rav Acha son of Rava (some: Rabbi Yosei HaGelili): 'another man', others and not relatives. Lines 24-26: Rabbi Abba objects: perhaps only the son is excluded; the son has his own verse. Lines 26-28: perhaps both are about the son, outset and after the fact; the outset is learned a fortiori from a wife's sister (karet, so all the more so death by the court). Lines 28-29: perhaps both are about a wife's sister; yes, indeed. Lines 29-32: the other relations are learned from a wife's sister by shared penalties, karet and sin offering. Lines 32-36: refuted for a brother's wife (permitted where there is a mitzvah) and a married woman (permitted in the lifetime of the one who forbids her). Lines 36-39: Rabbi Yona, or Rav Huna son of Rav Yehoshua: Leviticus 18:29 links all forbidden relations to a wife's sister. Lines 39-40: 'If so' opens a question that is cut off; line 40 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (added later practice)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "איידי דתנא רישא כל מקום"
+   },
+   "problem": "The passage ends with the wording-match answer. Nothing on the page speaks of any practice, accepted or later.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited to the Gemara)",
+   "quote": "The Gemara states that this is on Rabbi Yehuda's view, by which there is a transgression in this marriage",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "לרבי יהודה דיש עבירה דהולד הולך אחר הפגום"
+   },
+   "problem": "Gemara line 1 says only that the phrase adds a convert who married a mamzeret. That this is Rabbi Yehuda's view because there is a transgression and the child is a mamzer is Rashi's explanation.",
+   "fix": "Rashi explains that this is on Rabbi Yehuda's view, by which there is a transgression in this marriage and the child follows the flawed parent and is a mamzer."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Ravin, in the name of Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "הפגום שבשניהם: במאי אילימא"
+   },
+   "problem": "This step is the Gemara quoting the second half of the statement and asking to which case it refers (במאי). Ravin and Rabbi Yochanan do not ask it.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "an Ammonite, who is permitted forever",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "שזה אסור לעולם וזה עד דור"
+   },
+   "problem": "Rashi says the Ammonite is forbidden forever; the text says permitted.",
+   "fix": "an Ammonite, who is forbidden forever"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P8",
+   "quote": "Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "מתקיף לה רבי אבא"
+   },
+   "problem": "The objection that 'another' excludes only the son is raised by Rabbi Abba, not by Rabbi Yochanan.",
+   "fix": "Rabbi Abba"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P8",
+   "quote": "Rabbi Abba",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "דאמר רבי חייא בר אבא אמר ר' יוחנן"
+   },
+   "problem": "Rabbi Chiyya bar Abba reports the teaching from Rabbi Yochanan, and it is Rabbi Yochanan's teaching that some attribute to Rabbi Yannai. Rabbi Abba is the one who objects afterwards.",
+   "fix": "Rabbi Yochanan (in both the speaker and the text)"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three verses are",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62,
+     63
+    ],
+    "quote": "תקח והיתה לאיש אחר אימא אידי ואידי באחות אשה"
+   },
+   "problem": "Rashi names two verses, 'you shall not take' and 'becomes another man's', and the Gemara says 'this and that'. The sentence itself lists only two.",
+   "fix": "the two verses are"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "אין הכי נמי"
+   },
+   "problem": "The Gemara only grants that the verses may be read about a wife's sister. No line states a halachic ruling; this is an analytical takeaway presented as the halacha.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "that the child follows the Egyptian man and is forbidden until",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "שאמר הכתוב עליהם"
+   },
+   "problem": "The Hebrew introduces the verse in Deuteronomy 20 about the nations of the Land of Israel. The English belongs to Rashi line 47 and speaks of an Egyptian father.",
+   "fix": "about whom the verse said (Deuteronomy 20) [20:16], \"You shall not"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "about whom the verse said (Deuteronomy 20) [20:16], \"You shall not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47
+    ],
+    "quote": "הולד הולך אחר המצרי ואסור עד"
+   },
+   "problem": "The Hebrew says the child follows the Egyptian and is forbidden until (the third generation). The English belongs to Rashi line 13.",
+   "fix": "that the child follows the Egyptian man and is forbidden until"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "for this one is permitted forever",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43
+    ],
+    "quote": "שזה אסור לעולם"
+   },
+   "problem": "אסור לעולם means forbidden forever; the English says the opposite.",
+   "fix": "for this one is forbidden forever"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "betrothal does not take hold with those exempt to karet",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55
+    ],
+    "quote": "קידושין תופסין בחייבי כריתות"
+   },
+   "problem": "חייבי כריתות are those liable to karet, not exempt from it.",
+   "fix": "betrothal does not take hold with those liable to karet"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 492,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page: no scan in the packet.",
+  "Rashi's cross references to Yevamot and Torat Kohanim were checked only against the printed Hebrew reference, not against those texts.",
+  "Verses were checked from general knowledge of the Torah text, not a source in the packet.",
+  "The full text of 67a and the topic links to it, beyond the context lines given."
+ ]
+}

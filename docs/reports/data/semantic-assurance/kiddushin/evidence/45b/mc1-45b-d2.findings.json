@@ -1,0 +1,230 @@
+{
+ "reviewId": "mc1-45b-d2",
+ "daf": "45b",
+ "pageReading": "L1-6: continued from 45a, we do not say perhaps the son consented; Sages ask Ravina about agency (l2-3, answered: not so brazen) and about making his wish known (l3-4); Rabba bar Shimi: the Master (Ravina) does not hold Rav and Shmuel (l4-6). L6-13: man betroths with bundle of vegetables in market; Ravina: no concern for degrading way; Rav Acha of Difti asks which degradation; both are. L13-20: father wants his relative, mother hers; he yields; his relative betroths on roof during meal; Abaye: verse; Rava: presumption about the meal; difference is where he did not trouble. L20-27: betrothed with consent, father abroad, she married: Rav she eats until he protests, Rav Asi she does not; Rav was concerned for Rav Asi; Rav Shmuel bar Rav Yitzchak: Rav concedes husband does not inherit. L28-36: betrothed with consent, married without, father here: R. Huna no, R. Yirmeya bar Abba yes, each explained even per Rav / Rav Asi. L37-41: both without consent: R. Huna yes, R. Yirmeya no; Ulla objects to R. Huna; no answer on this amud. L42 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].argumentFlow[2].speaker",
+    "sugyot[3].argumentFlow[3].text",
+    "sugyot[3].argumentFlow[4].speaker",
+    "sugyot[3].argumentFlow[5].speaker",
+    "sugyot[3].misconceptions[0].correction",
+    "sugyot[3].misconceptions[1].misconception",
+    "sugyot[3].misconceptions[1].correction",
+    "sugyot[3].quizSeeds[0].question",
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8",
+   "quote": "Rav Shmuel bar Rav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "רב אסי אמר אינה אוכלת"
+   },
+   "problem": "The two names are exchanged throughout the topic. Rav Asi says she may not eat and Rav was concerned for Rav Asi; Rav Shmuel bar Rav Yitzchak (lines 25-26) is the one who reports that Rav concedes. 'Rav Asi Yitzchak' is not on the page.",
+   "fix": "Rav Asi for the view that she may not eat; Rav Shmuel bar Rav Yitzchak for the statement about inheritance."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Acha of Difti, to Ravina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "ההוא גברא דקדיש בכישא דירקא"
+   },
+   "problem": "The case is narrated anonymously by the Gemara; Rav Acha of Difti speaks only later, on lines 9-10.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "אידי ואידי דרך בזיון הוא"
+   },
+   "problem": "Nothing on the page speaks of later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "איכא בינייהו דלא טרח"
+   },
+   "problem": "Nothing on the page speaks of later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.takeaway.text",
+    "sugyot[4].learning.ahaMoment",
+    "sugyot[4].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "נתקדשה שלא לדעת אביה וניסת שלא"
+   },
+   "problem": "The topic has two cases (lines 28-29 and 37-38) and the silence is read two ways; the text says three ways, three cases and 'each of the three'.",
+   "fix": "two ways; 'Both give opposite answers in the two cases'; 'The two cases sound almost the same.'"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "רב הונא אמר אינה אוכלת"
+   },
+   "problem": "The page records an undecided dispute between Rav Huna and Rav Yirmeyah bar Abba and states no halacha.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that she did not inform him of the marriage.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "לדעת. לא הודיעתו"
+   },
+   "problem": "That she did not inform him is Rashi's explanation, not a statement of the Gemara.",
+   "fix": "Rashi explains that she did not inform him."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en",
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "57b) that a woman may not eat terumah until",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "בכישא. אגודה וקטנה שלא לדעת"
+   },
+   "problem": "The English of Rashi 13 and Rashi 34 is exchanged; neither translates its own Hebrew.",
+   "fix": "13: the current text of 34 (With a bundle...); 34: 57b) that a woman may not eat terumah until."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en",
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "a meal, he does not cause it to be lost",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "ועדיין לא קבל האב קידושין מקרוב"
+   },
+   "problem": "The English of Rashi 22 and Rashi 28 is exchanged.",
+   "fix": "22: and the father had not yet accepted betrothal from the relative; 28: a meal, he does not cause it to be lost: Where he did not take trouble."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en",
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "with his consent, the chuppah too is agreeable to him, until",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "חיישינן בהא שמא נתרצה האב דלא"
+   },
+   "problem": "The English of Rashi 24 and Rashi 36 is exchanged.",
+   "fix": "24: concerned in this case that perhaps the father consented, for he does not; 36: with his consent, the chuppah too is agreeable to him, until."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 643,
+  "rashiLinesChecked": 49,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Printed Vilna letters against a scan",
+  "Rashi on the previous and next amud beyond the context shown"
+ ]
+}

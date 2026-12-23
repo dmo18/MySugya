@@ -1,0 +1,288 @@
+{
+ "reviewId": "mc1-45b-d1",
+ "daf": "45b",
+ "pageReading": "Line 1 completes Ravina's sentence from the foot of 45a: we do not say perhaps the son consented. Lines 1-4: the Sages ask Ravina whether the son appointed his father (no, one is not so brazen) or made his wish known to him. Lines 4-6: Rabbah bar Shimi answers that the Master (Rashi: Ravina) explicitly rejects the view of Rav and Shmuel.\nLines 6-9: betrothal with a bundle of vegetables in the market; Ravina says even the one who is concerned about the father's consent says so only in a respectful way. Lines 9-13: Rav Acha of Difti asks Ravina which detail degrades; Ravina answers that each does.\nLines 13-16: husband and wife dispute whose relative gets the daughter; he yields, and during the meal his relative betroths her in the upper room. Lines 16-19: Abaye cites the verse in Zephaniah, Rava the presumption about a meal. Lines 19-20: they differ where he took no trouble.\nLines 20-25: betrothed with consent, father overseas, she married: Rav says she eats terumah until he protests, Rav Asi says she does not, and in practice Rav was concerned for Rav Asi. Lines 25-27: Rav Shmuel bar Rav Yitzchak: Rav concedes that the husband does not inherit.\nLines 28-36: betrothed with consent, married without, father here: Rav Huna says she does not eat (silent from anger), Rav Yirmeyah bar Abba says she eats (silent because content). Lines 37-39: both without consent: Rav Huna says she eats, Rav Yirmeyah says she does not. Lines 40-41: Ulla objects to Rav Huna by an all the more so argument. Line 42 is the catchword; no reply or decision is on this amud.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Acha says that even according to the one who says ... Ravina of Difti asks what the degradation was ... Rav Acha answers that both are a degrading way",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     13
+    ],
+    "quote": "אמר רבינא אפילו למאן דאמר"
+   },
+   "problem": "The two sages are exchanged through the whole topic. Ravina limits the concern to a respectful way and gives the answer; Rav Acha of Difti asks him (א\"ל רב אחא מדיפתי לרבינא, lines 9 to 10). It also contradicts the summary, the glossary and the shown English.",
+   "fix": "Ravina makes the distinction and answers; Rav Acha of Difti asks. Exchange the two names in every field listed."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     16
+    ],
+    "quote": "כפתיה עד דאמר לה תיהוי לקריבה"
+   },
+   "problem": "This is the Gemara's narrative of the case. Abaye speaks only from the end of line 16.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The difference between the three reasons",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     20
+    ],
+    "quote": "מאי בינייהו איכא בינייהו"
+   },
+   "problem": "There are only two reasons, Abaye's and Rava's. The same paragraph also says \"both reasons\".",
+   "fix": "The difference between the two reasons"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     20
+    ],
+    "quote": "חזקה אין אדם טורח בסעודה ומפסידה"
+   },
+   "problem": "Nothing on the page speaks of later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong source layer",
+   "quote": "what the Mishnah and the presumption come to explain",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     18
+    ],
+    "quote": "כתיב שארית ישראל לא יעשו עולה"
+   },
+   "problem": "No Mishnah is cited here. Abaye quotes a verse (Zephaniah 3:13), as the other fields of the topic say.",
+   "fix": "what the verse and the presumption come to explain"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page, single case made a general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     39
+    ],
+    "quote": "רב הונא אמר אוכלת"
+   },
+   "problem": "The page states no such general rule and does not present this dispute as its source; one side in each case permits her to eat.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     41
+    ],
+    "quote": "רב הונא אמר אינה אוכלת"
+   },
+   "problem": "The topic is an undecided dispute that ends with an objection, and no ruling is stated on its lines. The text offered as a ruling is only a description of two readings of silence.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of a different Rashi line",
+   "quote": "she enters the chuppah, [in the case of] this one, since her betrothal was",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27,
+     27
+    ],
+    "quote": "דכיון דטרח האי אבי"
+   },
+   "problem": "This English does not translate this line. It belongs to Rashi entry 35; the English of entries 27 and 35 is exchanged.",
+   "fix": "for since this man, the girl's father, took the trouble to make"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of a different Rashi line",
+   "quote": "for since this man, the girl's father, took the trouble to make",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35,
+     35
+    ],
+    "quote": "שתכנס לחופה זו הואיל"
+   },
+   "problem": "This English does not translate this line. It belongs to Rashi entry 27; the English of entries 35 and 27 is exchanged.",
+   "fix": "she enters the chuppah, [in the case of] this one, since her betrothal was"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of a different Rashi line",
+   "quote": "the money in the possession of its owner: \"And she married without",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28,
+     28
+    ],
+    "quote": "סעודה אינו מפסידה: דלא"
+   },
+   "problem": "This English does not translate this line. It belongs to Rashi entry 46; the English of entries 28 and 46 is exchanged.",
+   "fix": "a meal, he does not cause it to be lost: \"Where he did not take trouble\" -"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of a different Rashi line",
+   "quote": "a meal, he does not cause it to be lost: \"Where he did not take trouble\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46,
+     46
+    ],
+    "quote": "ממונא בחזקת מריה: ונשאת"
+   },
+   "problem": "This English does not translate this line. It belongs to Rashi entry 28; the English of entries 46 and 28 is exchanged.",
+   "fix": "the money in the possession of its owner: \"And she married without"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of a different Rashi line",
+   "quote": "where her betrothal is by Torah law\" - that she was betrothed with consent:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42,
+     42
+    ],
+    "quote": "אבל לענין ירושה דבעינן"
+   },
+   "problem": "This English does not translate this line. It belongs to Rashi entry 48; the English of entries 42 and 48 is exchanged.",
+   "fix": "but with regard to inheritance, where we need [her to be] \"his flesh\","
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of a different Rashi line",
+   "quote": "but with regard to inheritance, where we need [her to be] \"his flesh\",",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48,
+     48
+    ],
+    "quote": "דקידושיה דאורייתא. שנתקדשה לדעת:"
+   },
+   "problem": "This English does not translate this line. It belongs to Rashi entry 42; the English of entries 48 and 42 is exchanged.",
+   "fix": "where her betrothal is by Torah law\" - that she was betrothed with consent:"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 623,
+  "rashiLinesChecked": 49,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page: no scan in the packet.",
+  "Verse references (Zephaniah 3:13, Proverbs 10:26) and the Ketubot 57b reference were checked from memory only, because no outside lookup was allowed."
+ ]
+}

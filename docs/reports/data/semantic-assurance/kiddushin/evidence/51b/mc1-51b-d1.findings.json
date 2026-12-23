@@ -1,0 +1,262 @@
+{
+ "reviewId": "mc1-51b-d1",
+ "daf": "51b",
+ "pageReading": "1-3: end of the reply for Rava begun on 51a: he said 'one of you', and the sisters are not betrothed. First clause hard for Rava, last clause for Abaye; each explains by his own reasoning. 4-12 Abaye: both as one are not betrothed, one of them is; 'the one fit for relations' is not, and in the story (five women, two sisters, figs) he said 'the one of you fit for me'. 12-16 Rava: one of them is like both as one, not betrothed; in the story he said 'all of you and one of two sisters'. 16-23: one who betroths his daughter without saying which, grown ones not included, so minors are, against Rava. Answer: one grown and one minor; 'grown daughters' in general; novelty is that she made him agent, yet he does not leave his own benefit, or a mitzvah that rests on him. 23-30: two groups of daughters, all forbidden but the youngest of the younger, Rabbi Meir; case of known then mixed up, 'I do not know' is exact; excludes Rabbi Yosei who says a person does not put himself into a doubt. 30-35: one of two sisters, a get to each; known then mixed up; latter clause needed: one brother chalitzah with both, two brothers one chalitzah and one yibum, chalitzah first. 35-40: two men and two sisters, two gets each, same answer; latter clause with brothers of each; cut off at 'this one has one and that one two', catchword on 40.",
+ "findings": [
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].argumentFlow[5].text",
+    "sugyot[0].argumentFlow[7].text",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].visualizableElements[0].item",
+    "sugyot[0].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three sisters among them ... one of the three ... all of you, and one of three sisters ... three of whom are sisters",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "ובהן שתי אחיות"
+   },
+   "problem": "The story has five women, two of them sisters, in both Abaye's and Rava's versions (lines 9, 14, 15). The write-up says three sisters throughout, and also 'one of the three' for one of a woman and her daughter, who are two.",
+   "fix": "Two sisters / 'all of you, and one of two sisters' / 'one of the two' in every field.",
+   "id": "F1"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that this is a betrothal that is \"not given over to relations\".",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "דקידושין שאין מסורין לביאה הן"
+   },
+   "problem": "Rava's explanation on lines 12 to 14 gives no such reason. It is Rashi (entry 4) who says it here.",
+   "fix": "Rashi explains that this is a betrothal that is \"not given over to relations\".",
+   "id": "F2"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "שביק איניש מצוה דרמיא עליה"
+   },
+   "problem": "The unit ends with the statement about a mitzvah that rests on him. Nothing in the Gemara or Rashi here speaks of later practice.",
+   "fix": "Delete the sentence.",
+   "id": "F3"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of Rashi",
+   "quote": "the betrothal of the one minor daughter is invalid",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "ופשיטא דהוו קידושין"
+   },
+   "problem": "Rashi says that with one minor daughter it is a betrothal given over to relations and it is obvious that it IS a betrothal. The text says the opposite.",
+   "fix": "and that the betrothal of the one minor daughter is valid.",
+   "id": "F4"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[5].label",
+    "sugyot[2].argumentFlow[5].text",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[1].question",
+    "sugyot[2].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yosei says that all of them are forbidden ... excludes the view of Rabbi Meir ... Rabbi Meir says that he does not ... Rabbi Yosei",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "יוסי דאמר לא מחית איניש נפשיה לספיקא"
+   },
+   "problem": "The two sages are exchanged. The rule that all are forbidden except the youngest of the younger group is Rabbi Meir's (line 27); the view excluded, that a person does not put himself into a doubt, is Rabbi Yosei's (lines 28 to 29). It also contradicts the summary and the source notes.",
+   "fix": "Exchange the names: Rabbi Meir for the rule on line 27, Rabbi Yosei for the view that a person does not put himself into a doubt.",
+   "id": "F5"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Meir",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "לאפוקי מדר"
+   },
+   "problem": "The answer 'to exclude the view of Rabbi Yosei' is spoken by the Gemara, replying to its own question. Neither Rabbi Meir nor Rabbi Yosei is the speaker of this step.",
+   "fix": "Gemara",
+   "id": "F6"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3; undecided dispute presented as decided",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "קמ\"ל דמחית איניש נפשיה"
+   },
+   "problem": "The lines only say what the teaching tells us against Rabbi Yosei. No halacha is decided between the two views on this page.",
+   "fix": "Leave the bottom line empty.",
+   "id": "F7"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "for the money of her betrothal [the minor daughter's] is his",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "דייק הכי הא קטנה בכלל"
+   },
+   "problem": "This English translates Rashi 47 (the betrothal money is his), not this line. Entries 31 and 47 are exchanged.",
+   "fix": "infer it like this: \"but the minor daughter is included\": \"But 'grown daughters'\"",
+   "id": "F8"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "infer it like this: \"but the minor daughter is included\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47
+    ],
+    "quote": "דכסף קידושיה שלו"
+   },
+   "problem": "This English translates Rashi 31. The line itself says that the money of her betrothal is his and opens the comment 'Are we not dealing'.",
+   "fix": "for the money of her betrothal [the minor daughter's] is his: \"Are we not",
+   "id": "F9"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "is it telling us?\" - it would be fine if you say that there are",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "בוגרות דעלמא"
+   },
+   "problem": "This English translates Rashi 37. The line says 'two: Grown daughters in general - for every man who has'. Entries 34 and 37 are exchanged.",
+   "fix": "two: \"Grown daughters in general\" - for every man who has",
+   "id": "F10"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "two: \"Grown daughters in general\" - for every man who has",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "אי אמרת בשלמא בדאיכא"
+   },
+   "problem": "This English translates Rashi 34. The line says 'is it telling us? - it would be fine if you say that there are'.",
+   "fix": "is it telling us?\" - it would be fine if you say that there are",
+   "id": "F11"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says the opposite",
+   "quote": "all of them are forbidden to marry others",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55
+    ],
+    "quote": "כולן מותרות להנשא לאחרים"
+   },
+   "problem": "Rashi says that for Rabbi Yosei all of them are permitted to marry others (without a get, except the oldest of the older ones). The English says forbidden.",
+   "fix": "all of them are permitted to marry others",
+   "id": "F12"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 504,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page.",
+  "Citations to pages outside the packet (Kiddushin 52a, 64b, Yevamot 23b, Jeremiah 29) were checked from general knowledge only."
+ ]
+}

@@ -1,0 +1,298 @@
+{
+ "reviewId": "mc1-74b-c1",
+ "daf": "74b",
+ "pageReading": "1-4: continuing Rav Yehuda (named 74a line 46): the Mishnah means all forbidden to the congregation of the priesthood, i.e. a convert girl under three years and a day, not like Rabbi Shimon ben Yochai; they may marry one another. 4-6: why not a girl of three and a day, fitting Rabbi Shimon too? Then the wording refutes itself. 6-11: it would imply the younger girl, permitted to priests, is forbidden here, yet for Rabbi Shimon she is permitted to both. 11-15: objection from widow, divorcee, chalala, zona (forbidden to both). 15-16: objection from a convert (permitted to both). 16-19: Rav Natan bar Hoshaya: anyone whose daughter a priest may not marry, a convert who married a convert, like Rabbi Eliezer ben Ya'akov. 19-23: objection from chalal with an Israelite woman; answer, like Rabbi Dostai ben Yehuda. 23-27: objections from chalal with chalala, and from convert with an Israelite woman; unanswered. 27-32: Rav Nachman citing Rabba bar Avuh: the dispute is over a mamzer from a sister; first tanna yes, Rabbi Yehuda no. 32-36: what is new? A Mishnah has it: Rabbi Akiva, Shimon HaTimni (halakha like him), Rabbi Yehoshua. No answer. 36-39: Rava: Ammonite and Moabite converts. 40-43: then what does Rabbi Yehuda prohibit? Only a convert fit for the congregation; Rashi: all one tanna. 43-46: baraita: boy of nine and a day from the list disqualifies a priest's daughter, Levite's daughter, Israelite woman (anonymous). 46-47: Rabbi Yosei: depends on his offspring. 47-48: Rabban Shimon ben Gamliel, cut off at the word 'kol'.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "those permitted to the priesthood",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "כל האסורים לבא בקהל כהונה"
+   },
+   "problem": "Rav Yehuda's reading is about those FORBIDDEN to the congregation of the priesthood. The title says the opposite, and contradicts the topic's own text.",
+   "fix": "Rav Yehuda: those forbidden to the priesthood"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "והרי גר שמותר בכהנת ומותר בממזרת"
+   },
+   "problem": "The lines only raise two questions on the rule. Nothing on the page speaks of later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P8",
+   "quote": "Rabbi Eliezer",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "אלא אמר רב נתן בר הושעיא"
+   },
+   "problem": "The explanation is given by Rav Natan bar Hoshaya. Rabbi Eliezer ben Ya'akov is only the tanna whose view it follows. The two names are exchanged through the topic, which also contradicts the page summary.",
+   "fix": "Rav Natan bar Hoshaya"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name; P8",
+   "quote": "Rav Natan bar Hoshaya ben Ya'akov",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "וכר' אליעזר בן יעקב"
+   },
+   "problem": "The view that a convert couple's daughter is forbidden to a priest is that of Rabbi Eliezer ben Ya'akov. The name printed here is of no one on the page.",
+   "fix": "Rabbi Eliezer ben Ya'akov"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.resolution"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "since the baraita already gives the views on who is a mamzer",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "תנינא איזהו ממזר"
+   },
+   "problem": "The source cited with תנינא is a Mishnah, as Rashi says (במתני' בתנאי אחריני) and as the rest of the topic says. It is not a baraita.",
+   "fix": "since a Mishnah already gives the views on who is a mamzer"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: In these lines the question of who is a mamzer turns on the union the child came from",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "כל שחייבין עליו כרת בידי שמים והלכה כדבריו"
+   },
+   "problem": "The Gemara's question on Rav Nachman is left unanswered, so the field must be empty. The text also presents three disputing views together as the halacha, while the lines say the halakha follows only Shimon HaTimni.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yosei",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46
+    ],
+    "quote": "[פסלוה] ר' יוסי אומר"
+   },
+   "problem": "'They disqualified her' is the end of the baraita's first, unnamed view. Rabbi Yosei speaks only after it, and disagrees. The topic's own misconception says so too.",
+   "fix": "Gemara, citing a baraita"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rabbi Yosei's rule has three halves",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "כל שזרעו פסול פוסל וכל שאין זרעו פסול אינו פוסל"
+   },
+   "problem": "The rule has two halves, and the sentence itself lists two.",
+   "fix": "Rabbi Yosei's rule has two halves"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "has three lines: offspring disqualified, he disqualifies; offspring not disqualified, he does not disqualify",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "כל שזרעו פסול פוסל וכל שאין זרעו פסול אינו פוסל"
+   },
+   "problem": "Rabbi Yosei's rule has two clauses and only two are listed, not three. Likewise the scroll 'with three parts' describes only two parts.",
+   "fix": "A scroll with two parts ... has two lines: ..."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "They with mamzerim and mamzerim with them.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "לבא בממזרת אלא האסורות לכהנים"
+   },
+   "problem": "The English belongs to Rashi line 66. This line says: to marry a mamzeret, except those women forbidden to priests.",
+   "fix": "marriage with a mamzeret except to those who are forbidden to priests,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[66].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "marriage with a mamzeret except to those who are forbidden to priests,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     66
+    ],
+    "quote": "הם בממזרים וממזרים בהם"
+   },
+   "problem": "The English belongs to Rashi line 31. This line explains 'one another' as they with mamzerim and mamzerim with them, and then why Rabbi Yehuda's prohibition is asked about.",
+   "fix": "\"One another\" - They with mamzerim and mamzerim with them. \"If so, why does Rabbi Yehuda prohibit\" - These are certainly not called a congregation, for they are not fit to enter the congregation. \"This is what it is saying\" -"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed",
+   "quote": "have you heard saying that a priest is permitted to marry",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "דאמר כהן אסור לישא"
+   },
+   "problem": "Rashi says forbidden: Rabbi Yehuda is the one who forbids a priest to marry a male convert's daughter.",
+   "fix": "have you heard saying that a priest is forbidden to marry"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed",
+   "quote": "And he is forbidden to marry mamzerim",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "ומותר לבא בממזרים"
+   },
+   "problem": "Rashi says he is permitted to marry mamzerim, because the congregation of converts is not a congregation.",
+   "fix": "And he is permitted to marry mamzerim"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S3",
+   "rule": "S3 secondary detail left out",
+   "quote": "A widow, a divorced woman, a chalala",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "אלמנה לכ\"ג"
+   },
+   "problem": "A widow is forbidden only to a High Priest, as Rashi notes. The text lists her as forbidden to the priesthood like the others, with no note, though it follows the Gemara's wording.",
+   "fix": "A widow (Rashi: to a High Priest), a divorced woman, a chalala",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 564,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna",
+  "Talmud and Tosefta page references named in the shown English and Rashi, which are not in the packet",
+  "Whether Deuteronomy 23:2 or 23:3 is the better reference for 'He shall not enter' in the English of l32: both verses open with these words and the page does not decide"
+ ]
+}

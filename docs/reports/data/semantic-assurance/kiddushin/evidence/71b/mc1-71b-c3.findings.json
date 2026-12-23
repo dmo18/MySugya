@@ -1,0 +1,306 @@
+{
+ "reviewId": "mc1-71b-c3",
+ "daf": "71b",
+ "pageReading": "Lines 1: end of the answer begun on 71a: one statement is about marrying a woman to him, the other about removing a woman from him (Rashi: unknown needs checking before, not removed after). 2-3: Rav Yosef: Babylonian speech suffices; nowadays with deceivers we are concerned (Rashi: they teach the speech). 3-13: Ze'eiri avoids Rabbi Yochanan's daughter; carries him over water; Rabbi Yochanan: our Torah is fit, our daughters not? If from the Mishnah of ten lineages, not all priests, Levites and Israelites went up, so some of the others stayed too; the Gemara: Rabbi Elazar's statement on Ezra escaped him. 13-31: Ulla at Rav Yehuda's house sees Rav Yitzchak his son unmarried; do we know our own origins (Lam 5:11; Amos 6:4); Rabbi Yosei bar Rabbi Chanina's reading, Rabbi Abbahu's ridicule from Amos 6:7 and his own reading (exchanging wives); Rav Yehuda asks what to do, Ulla: follow silence as in the West. 31-33: Rav: Babylonia's silence is its lineage; objection from his check at Bar Shapi Chala, answered: he checked silence. 33-37: Rav Yehuda in Rav's name on two people, Rabbi Yehoshua ben Levi on two families (Rashi: from Heaven). 37-39: Rav Pappa the Elder in Rav's name: Babylonia healthy, Mishon dead, Media sick, Eilam dying. 39-46: borders: width Azak (Rav) or Yo'ani (Shmuel); above on the Tigris Bagda and Avna, or Mushekanei, included; below, Rav Shmuel: Lower Appamya, two towns, one fit and one unfit, sign is Mishon speech. 46-50: above on the Euphrates three opinions; Abaye or Rav Yosef cursed over Rav's; two answers on Shmuel's. 51: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that they teach Babylonian speech",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "שמלמדים שיחת בבל להחזיקו במיוחסים"
+   },
+   "problem": "The Gemara says only that there are deceivers and we are concerned. That they teach Babylonian speech is Rashi's explanation.",
+   "fix": "Rashi explains that they teach Babylonian speech so that a man will be presumed to be of good lineage."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "twelve lineages",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     9
+    ],
+    "quote": "עשרה יוחסין עלו מבבל"
+   },
+   "problem": "The Mishnah quoted says ten lineages, not twelve. The shown English and the topic's own source note also say ten.",
+   "fix": "ten lineages"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name",
+   "quote": "Rabbi Yosei",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "חזייה לרב יצחק בריה דרב יהודה"
+   },
+   "problem": "The unmarried son of Rav Yehuda is Rav Yitzchak, not Rabbi Yosei.",
+   "fix": "Rav Yitzchak"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yitzchak son of Rabbi Chanina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     23
+    ],
+    "quote": "ואמר רבי יוסי בר' חנינא"
+   },
+   "problem": "The first reading of the verse is by Rabbi Yosei son of Rabbi Chanina, not Rav Yitzchak.",
+   "fix": "Rabbi Yosei son of Rabbi Chanina"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: Ulla tells Rav Yehuda to look for silence",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "זיל בתר שתיקותא"
+   },
+   "problem": "The page gives Ulla's advice within a story. No line says that the halacha follows it, so a ruling is added.",
+   "fix": "Leave the field empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49,
+     50
+    ],
+    "quote": "לעולם אדרב לייט אדשמואל לא לייט"
+   },
+   "problem": "Neither the Gemara nor Rashi here mentions the Rambam or a later ruling, and the Gemara leaves two answers standing.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "people born of certain permitted unions",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "מתה. ממזרים גמורים כולם"
+   },
+   "problem": "A mamzer is born of certain forbidden unions, not permitted ones. The gloss reverses the meaning and makes no sense of Rashi's calling them wholly unfit.",
+   "fix": "people born of certain forbidden unions"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[12].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Pappa the Elder in the name of Rav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49,
+     50
+    ],
+    "quote": "לעולם אדרב לייט אדשמואל לא לייט"
+   },
+   "problem": "The second answer (\"and if you wish, say\") is the Gemara's own. Rav Pappa the Elder speaks only on line 37.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7, English of a different Rashi line",
+   "quote": "presume Babylonia to be among those of good lineage",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     3
+    ],
+    "quote": "משיאין לו אשה דמחזקינן ליה מבבל"
+   },
+   "problem": "This English translates Rashi line 10, not line 3.",
+   "fix": "\"We marry a woman to him,\" since we presume him to be from Babylonia. \"That there are deceivers\" - who teach"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7, English of a different Rashi line",
+   "quote": "since we presume him to be from Babylonia",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10,
+     10
+    ],
+    "quote": "מחזיק בבבל במיוחסים דתנן"
+   },
+   "problem": "This English translates Rashi line 3, not line 10.",
+   "fix": "presume Babylonia to be among those of good lineage, as we learned (above,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7, English of a different Rashi line",
+   "quote": "the west, and they come and run from the south",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16,
+     16
+    ],
+    "quote": "פסולן שהיו פורשים מהם נטרו איבה"
+   },
+   "problem": "This English translates Rashi line 35, not line 16.",
+   "fix": "their unfitness, since people would keep apart from them, they bore a grudge"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7, English of a different Rashi line",
+   "quote": "their unfitness, since people would keep apart from them, they bore a grudge",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35,
+     35
+    ],
+    "quote": "המערב ובאין ומושכין מן הדרום"
+   },
+   "problem": "This English translates Rashi line 16, not line 35.",
+   "fix": "the west, and they come and run from the south"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7, English of a different Rashi line",
+   "quote": "so that you do not mistake which one is unfit",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30,
+     30
+    ],
+    "quote": "ומיעוטן כשרין: עד היכן היא בבל"
+   },
+   "problem": "This English translates Rashi line 65, not line 30.",
+   "fix": "and a minority of them are fit. \"How far is Babylonia\" -"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[65].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7, English of a different Rashi line",
+   "quote": "and a minority of them are fit.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     65,
+     65
+    ],
+    "quote": "שלא תטעה אי זו פסולה"
+   },
+   "problem": "This English translates Rashi line 30, not line 65.",
+   "fix": "so that you do not mistake which one is unfit: the one that speaks in the language of Mishon, because it is near Mishon, and he said above that Mishon is dead. \"On the Euphrates\" - on the bank of the Euphrates, on the west of Babylonia, how far"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 567,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page",
+  "The Mishnah on 69a and other passages cited from outside the packet, except as quoted here"
+ ]
+}

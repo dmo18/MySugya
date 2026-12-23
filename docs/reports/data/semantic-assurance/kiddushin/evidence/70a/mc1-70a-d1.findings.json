@@ -1,0 +1,356 @@
+{
+ "reviewId": "mc1-70a-d1",
+ "daf": "70a",
+ "pageReading": "Line 1: 'she may not eat' ends the Master's explanation from 69b. Lines 1-2: source for converts and freed slaves, Rav Chisda, 'all who separated themselves'. Lines 2-5: source for mamzerim, the Tobiah verses, holding that the child of a non-Jew or slave and a Jewish woman is a mamzer. Lines 5-7: three objections (the view that the child is fit; perhaps no children; perhaps they were there, not here). Lines 7-12: rather, the verse of Tel Melach (deeds like Sodom), Tel Charsha (mother silences him), 'could not tell' (foundling). Lines 12-14: Rabbi Abbahu on Cherub, Addon, Immer, two versions. Lines 14-16: Rabba bar bar Chana, unsuited wife, as if he plowed and salted the world. Lines 17-21: Rabba bar Rav Adda in Rav's name, marrying for money; money lost, both portions, soon; Rav Nachman bar Yitzchak explains 'month'. Lines 21-23: Rabba bar Rav Adda, or Rabbi Salla, in Rav Hamnuna's name: Elijah binds, God lashes. Lines 23-26: baraita, Elijah writes and God seals; whoever disqualifies is disqualified and never speaks in praise; Shmuel: with his own flaw. Lines 26-30: the man from Neharde'a insults Rav Yehuda, is banned and announced a slave. Lines 30-33: summons before Rav Nachman; Rav Huna: no need to go, but go for the honor of the Nasi's house. Lines 33-45: Rav Yehuda corrects Rav Nachman on work before three, gundrita, karpita, etrunga, anbaga, service by Donag, greeting Yalta (Shmuel: a woman's voice is ervah); 'through a messenger'; 'This is what Shmuel said'. Line 46: catchword, sentence left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "children of certain permitted unions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "קסבר עובד כוכבים ועבד הבא על בת ישראל הולד ממזר"
+   },
+   "problem": "A mamzer is the child of a forbidden union, not a permitted one. The page (and Rashi 4, on sexual sins) treats the status as the result of an illicit union; the glossary says \"forbidden\".",
+   "fix": "children of certain forbidden unions"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "is the Mishnah about those who came up from Tel Melach",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "אלא מהכא ואלה העולים מתל מלח תל חרשא"
+   },
+   "problem": "The source quoted is a verse (Nehemiah 7:61), not a Mishnah. Other fields of the topic call it a verse.",
+   "fix": "is the verse about those who came up from Tel Melach and Tel Charsha"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "אלא מהכא ואלה העולים מתל מלח"
+   },
+   "problem": "The topic derives a historical fact from a verse. No line states a ruling, so the bottom line must be empty; \"The halacha follows\" is invented.",
+   "fix": "(empty)"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Shmuel bar bar Chana",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "אמר רבה בר בר חנה"
+   },
+   "problem": "The Hebrew names Rabba bar bar Chana, not Shmuel.",
+   "fix": "Rabba bar bar Chana"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Shmuel bar Rav Adda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "אמר רבה בר רב אדא אמר רב"
+   },
+   "problem": "The Hebrew names Rabba bar Rav Adda (lines 17 and 22), not Shmuel.",
+   "fix": "Rabba bar Rav Adda"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[10].speaker",
+    "sugyot[1].argumentFlow[10].text",
+    "sugyot[1].display.whats",
+    "sugyot[1].misconceptions[1].misconception",
+    "sugyot[1].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabba",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "ואמר שמואל במומו פוסל"
+   },
+   "problem": "The saying \"he disqualifies with his own flaw\" is Shmuel's, not Rabba's.",
+   "fix": "Shmuel (in every listed field: \"Shmuel says\", \"Shmuel said\", \"Shmuel means\", \"Shmuel speaks\")"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[8].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabba bar bar Chana",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "ותנא על כולם אליהו כותב והקב\"ה חותם"
+   },
+   "problem": "The words are introduced by \"it was taught\" and are an unnamed baraita. The topic's summary and quiz also call it a baraita.",
+   "fix": "Baraita"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "אפשר ע\"י שליח א\"ל הכי אמר שמואל אין"
+   },
+   "problem": "Nothing on the page speaks of later practice; the amud ends mid-conversation.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rav Yehuda answers in three ways",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "מי סני איספרגוס דקריוה רבנן או אנפק דאמרי אינשי אמר ליה תיתי דונג תשקינן אמר ליה הכי אמר שמואל"
+   },
+   "problem": "The sentence lists two ways, asking about word choice and quoting Shmuel, and the page shows only those two.",
+   "fix": "Rav Yehuda answers in two ways"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rav Nachman answers three of Shmuel's teachings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     45
+    ],
+    "quote": "קטנה היא"
+   },
+   "problem": "Rav Nachman answers two teachings (service by a woman: \"she is a minor\"; a woman's voice: \"through a messenger\"). The question itself lists only two, and so does the answer.",
+   "fix": "Rav Nachman answers two of Shmuel's teachings"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "in tractate Makkot (22b). \"Binds him\" means ties him:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "הרי ממזרים לגבי ישראל: חרשא."
+   },
+   "problem": "The English belongs to Rashi line 30. This line concludes the Sodom comment.",
+   "fix": "Here, then, are mamzerim with regard to Israel: \"Charsha.\""
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "Here, then, are mamzerim with regard to Israel: \"Charsha.\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "במסכת מכות (דף כב:) כופתו קושרו:"
+   },
+   "problem": "The English belongs to Rashi line 7. This line gives the Makkot reference and explains \"binds him\".",
+   "fix": "in tractate Makkot (22b). \"Binds him\" means ties him:"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "children.\" From a woman who is disqualified for him, and it was for the sake of money",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "ודריש אדון כמו אדון אימר כמו"
+   },
+   "problem": "The English belongs to Rashi line 21. This line explains how Addon and Immer are read.",
+   "fix": "and expounds \"Addon\" like \"adon\" [master], and \"Immer\" like"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "and expounds \"Addon\" like \"adon\" [master], and \"Immer\" like",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "זרים. מאשה פסולה לו ולשם ממון"
+   },
+   "problem": "The English belongs to Rashi line 13. This line explains \"strange children\".",
+   "fix": "children.\" From a woman who is disqualified for him, and it was for the sake of money"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[59].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "It is permitted to do work in front of three people.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59
+    ],
+    "quote": "אסור לעשות מלאכה בפני שלשה"
+   },
+   "problem": "The Hebrew says forbidden, and the reason that follows (a disgrace) only fits forbidden.",
+   "fix": "It is forbidden to do work in front of three people."
+  },
+  {
+   "id": "F16",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[3].argumentFlow[11].sourceRefs[0].vilnaLine"
+   ],
+   "severity": "S3",
+   "rule": "P2 (another line inside the named segment)",
+   "quote": "44",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45
+    ],
+    "quote": "א\"ל הכי אמר שמואל"
+   },
+   "problem": "The closing \"This is what Shmuel said\" stands at the end of line 45. Line 44 has the start of the earlier teaching about a woman's voice. The segment is right.",
+   "fix": "vilnaLine 45"
+  },
+  {
+   "id": "F17",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-070a-l05].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 gloss narrower than Rashi",
+   "quote": "Jehohanan <b>had offspring</b> from this wife",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-070a-l05",
+    "quote": "דַּהֲווֹ לֵיהּ בְּנֵי"
+   },
+   "problem": "The gloss limits the question to Jehohanan. Rashi 2 explains it of both Tobiah and his son (לטוביה ולבנו), as the write-up says.",
+   "fix": "that Tobiah and his son had offspring from these wives",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 702,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Verse and tractate references were checked from knowledge only, without opening the sources.",
+  "Hebrew letters were not checked against a printed Vilna page."
+ ]
+}

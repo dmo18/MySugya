@@ -1,0 +1,292 @@
+{
+ "reviewId": "mc1-71b-c2",
+ "daf": "71b",
+ "pageReading": "L1: end of Rav Huna bar Tachlifa's answer from 71a: one case is marrying him a wife, the other removing a wife from him. L2-3: Rav Yosef: whoever speaks Babylonian is given a wife; now with deceivers we are concerned. L3-13: Ze'eiri avoided Rabbi Yochanan's offer of his daughter; carrying him over water, R. Yochanan asks why, suggests the Mishnah of ten lineages and rejects it (not all went up); he missed R. Elazar's statement that Ezra made Babylonia like fine flour before going up. L13-31: Ulla to Rav Yehuda about his unmarried son Rav Yitzchak; doubt about own origins (Lam 5:11; Amos 6:4 with R. Yosei b. R. Chanina, R. Abbahu's objection with Amos 6:7 and his own reading); follow silence as in the West. L31-37: Rav: silence of Babylonia is its lineage; Bar Shapi Chala check was of silence; Rav Yehuda in Rav's name and R. Yehoshua b. Levi on quarrelling people/families. L37-39: Rav Pappa the Elder in Rav's name: Babylonia healthy, Mishon dead, Media sick, Eilam dying. L39-51: borders: width (Rav, Shmuel), above on Tigris (Mushekanei included), below on Tigris (Rav Shmuel: Lower Appamya, two Appamyas), above on Euphrates (Rav, Shmuel, R. Yochanan); Abaye or Rav Yosef cursed over Rav's; two answers about Shmuel's; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].argumentFlow[5].speaker",
+    "sugyot[1].argumentFlow[5].label",
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[1].question",
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / name (P8)",
+   "quote": "Ze'eiri kept avoiding Rabbi Elazar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "מישתמיט מיניה דר' יוחנן"
+   },
+   "problem": "Rabbi Yochanan and Rabbi Elazar are exchanged through the whole topic: Ze'eiri avoided Rabbi Yochanan, who spoke to Ze'eiri and was carried, and the statement about Ezra that escaped Rabbi Yochanan is Rabbi Elazar's (line 12).",
+   "fix": "Exchange the two names in every listed field."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction",
+   "quote": "Rav Yosef rejects it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "שסיחתו בבבל משיאין לו אשה"
+   },
+   "problem": "Rav Yosef accepts Babylonian speech: such a person is given a wife.",
+   "fix": "Rav Yosef accepts it, but the page adds that nowadays, when there are deceivers, we are concerned."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Ulla",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "מי ידענא מהיכא אנסיב"
+   },
+   "problem": "'Do I know from where I should take a wife' is Rav Yehuda's answer to Ulla.",
+   "fix": "Rav Yehuda"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "the Mishnah says that they will go into exile",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "היינו דכתיב לכן"
+   },
+   "problem": "The words about going into exile are a verse (Amos 6:7), not a Mishnah.",
+   "fix": "...is why the verse says that they will go into exile at the head of the exiles."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "זיל בתר שתיקותא"
+   },
+   "problem": "The page states no halachic ruling; this is Ulla's advice to Rav Yehuda.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "ואין מניחין אותו לידבק"
+   },
+   "problem": "A later authority's ruling is added; nothing on the page or in its Rashi says it.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "There are three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "אפמייא הויין חדא עיליתא וחדא תתייתא"
+   },
+   "problem": "There are two Appamyas, an upper and a lower one (תרתי), not three.",
+   "fix": "There are two"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].learning.resolution",
+    "sugyot[4].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three answers",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49,
+     50
+    ],
+    "quote": "אלא לייט אדרב וכ\"ש אדשמואל"
+   },
+   "problem": "The question about Shmuel's border gets two answers (אלא, and ואיבעית אימא), not three.",
+   "fix": "two answers"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en",
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English",
+   "quote": "the west, and they come and run from the south",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "תלמידי אתה ותורתי"
+   },
+   "problem": "The English of Rashi 8 and Rashi 35 is exchanged; 8 should read 'you are my student and my Torah is fit for you, but my daughter' and 35 'the west, and they come and run from the south'.",
+   "fix": "Exchange the two English lines back."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en",
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English",
+   "quote": "Above on the Tigris\" - toward the south, how far?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "שעלו כל הפסולין"
+   },
+   "problem": "The English of Rashi 12 and Rashi 51 is exchanged.",
+   "fix": "Exchange the two English lines back."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en",
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English",
+   "quote": "And the Gemara is asking [as follows]: what is between the two rivers,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "שרובן לחיים"
+   },
+   "problem": "The English of Rashi 29 and Rashi 43 is exchanged.",
+   "fix": "Exchange the two English lines back."
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-071b-l43].en"
+   ],
+   "severity": "S3",
+   "rule": "Added gloss against Rashi on the page",
+   "quote": "downward,</b> meaning southward",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-071b-l43",
+    "quote": "לְתַחְתִּית בְּדִיגְלַת"
+   },
+   "problem": "Rashi (lines 57-59) takes 'below on the Tigris' as toward the north.",
+   "fix": "downward, meaning downstream (Rashi: northward)",
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-071b-l46].en"
+   ],
+   "severity": "S3",
+   "rule": "Added gloss against Rashi on the page",
+   "quote": "upward,</b> meaning northward",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-071b-l46",
+    "quote": "לְעֵיל בִּפְרָת"
+   },
+   "problem": "Rashi (lines 65-66) takes 'above on the Euphrates' as drawn toward the south; the write-up also says so.",
+   "fix": "upward, meaning upstream (Rashi: southward)",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 220,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Biblical verse numbers were checked from memory, not looked up outside the packet."
+ ]
+}

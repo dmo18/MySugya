@@ -1,0 +1,264 @@
+{
+ "reviewId": "mc1-46a-d1",
+ "daf": "46a",
+ "pageReading": "Lines 1-3: \"the words of the student seem right\" (Rashi: Ulla ends his statement; the student is Rabbi Yirmeya). Rava gives Rav Huna's reason: an act of an orphan was done with her in the father's lifetime. Lines 3-6: a minor betrothed without her father's consent: Rav says she or her father can prevent it, Rav Asi says her father and not she. Lines 6-9: Rav Huna, or Chiya bar Rav, objects to Rav Asi from \"if he surely refuses\": she too can refuse. Lines 9-11: Rav says not to use this, Rav Asi can answer that he seduced her not for marriage. Lines 11-13: is a verse needed then? Rav Nachman bar Yitzchak: to say he pays the fine. Lines 13-17: Rav Yosef supports this from the teaching that she needs kiddushin from him; Abaye: she needs kiddushin with her father's consent. Lines 17-24, Mishnah: \"be betrothed\" said for each date needs a perutah in one; \"with this and with this\" needs a perutah in all together; eating one by one needs a perutah in one. Lines 24-26: Rabbah: this is Rabbi Shimon, an oath to each one. Lines 26-32: to which case does eating refer? Not the first, since putting down is the same; so the latter, but then the first date is a loan. Rabbi Yochanan: table, meat, knife, and we cannot eat. Lines 32-36: Rav and Shmuel: the first case, a new point that near benefit does not replace a perutah. Lines 37-39: Rabbi Ami: the latter case, and \"one\" means the last. Lines 39-43: Rava draws three conclusions: a loan does not betroth; with a loan and a perutah her mind is on the perutah; the third is cut off after its first word.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Ulla (continued from 45b)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אמר רבא מאי טעמא"
+   },
+   "problem": "The reason \"since an act of an orphan was done with her\" is Rava's own answer to his question about Rav Huna. Ulla only says that the words of the student seem right.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states: the words of Rabbi Yirmeya, who is the student of Rav Huna.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "דברי ר' ירמיה שהוא תלמידו של רב הונא"
+   },
+   "problem": "The Gemara says only \"the words of the student seem right\". Naming the student as Rabbi Yirmeya, student of Rav Huna, is Rashi.",
+   "fix": "Rashi explains: the words of Rabbi Yirmeya, who is the student of Rav Huna."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].visualizableElements[0].item",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Nachman bar Yitzchak",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "ורב אסי אמר אביה ולא היא"
+   },
+   "problem": "The one who disputes Rav (\"her father and not she\"), to whom the objection is raised and who can answer it, is Rav Asi. The topic gives Rav Nachman bar Yitzchak throughout.",
+   "fix": "Rav Asi in every one of these places"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Asi says that it teaches that the man pays the fine",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "אמר ר\"נ בר יצחק לומר שמשלם קנס כמפותה"
+   },
+   "problem": "The answer that the verse teaches that he pays the fine is said by Rav Nachman bar Yitzchak, not by Rav Asi.",
+   "fix": "Rav Nachman bar Yitzchak"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "יכול לשנויי לכו כגון שפיתה שלא לשום אישות"
+   },
+   "problem": "No ruling is stated on these lines. Rav only shows how Rav Asi could answer the objection, and the topic's own resolution says the dispute is not decided.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "are explained in three ways",
+   "hebrew": {
+    "src": "g",
+    "lines": 37,
+    "quote": "רבי אמי אמר לעולם אסיפא"
+   },
+   "problem": "Only two explanations are given: Rav and Shmuel (first case) and Rabbi Ami (latter case). The sentence itself then lists two.",
+   "fix": "are explained in two ways"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     39
+    ],
+    "quote": "עד שיהא באחרונה שוה פרוטה"
+   },
+   "problem": "Nothing in the Gemara or Rashi here speaks of later practice, and the Gemara does not decide between the explanations.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, added words that are wrong",
+   "quote": "is an admission [that he disagrees]",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "או שתיקתו הודאה"
+   },
+   "problem": "The father's silence is an admission that he agrees to what she did. This is why Rav Huna lets her eat. The bracket says the opposite.",
+   "fix": "is an admission [that he agrees]."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "to make her permitted [to others]",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "ומהיכא תיתי לן לאוסרה"
+   },
+   "problem": "לאוסרה means to forbid her. Rashi asks from where we would think to forbid her to others by that intercourse, as if it were kiddushin.",
+   "fix": "to make her forbidden [to others]"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "\"he shall surely pay a bride-price for her\" etc. \"He said to him\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "לומר שמשלם קנס כמפותה"
+   },
+   "problem": "This English belongs to Rashi line 28. The Hebrew here is Rav Nachman: to say that he pays a fine as for a seduced girl.",
+   "fix": "\"Rav Nachman said: To say that he pays a fine as for a seduced girl\" -"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "\"Rav Nachman said: To say that he pays a fine as for a seduced girl\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "מהר ימהרנה לו"
+   },
+   "problem": "This English belongs to Rashi line 21. The Hebrew here is the verse quoted by Rav Yosef and the opening of Abaye's reply.",
+   "fix": "\"he shall surely pay a bride-price for her\" etc. \"He said to him\" -"
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-046a-l30].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording; same-screen difference, P10",
+   "quote": "and we have nothing to eat.",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-046a-l30",
+    "quote": "וְאֵין\nלָנוּ [פֶּה] לֶאֱכוֹל"
+   },
+   "problem": "The pointed Hebrew shown reads \"we have no mouth to eat\": the meat is there but we cannot eat it. \"Nothing to eat\" misses this and differs from the write-up. The bracketed word is not in the unpointed printed line.",
+   "fix": "and we have no mouth to eat.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 431,
+  "rashiLinesChecked": 64,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page",
+  "Rabbi Shimon's case in Shevuot 36b beyond what Rashi says here"
+ ]
+}

@@ -1,0 +1,333 @@
+{
+ "reviewId": "mc1-72a-c1",
+ "daf": "72a",
+ "pageReading": "L1: end of a remark begun on 71b: only now have the Persians raised it (Rashi: moved and rebuilt higher). L1-4: Abaye asks Rav Yosef how far on this side of the Euphrates; Rav Yosef: is it because of Biram? Pumbedita's people of lineage marry from Biram. L4-7: Rav Pappa: the lineage dispute applies to gittin too; Rav Yosef: only lineage, for gittin all agree to the second lake of the bridge (Rashi: two lakes). L7-13: Rami bar Abba: Chavel Yama is Babylonia's glory, Shunya and Guvya its glory; Ravina adds Tzitzora; baraita of Chanan ben Pinchas agrees; Rav Pappa: Samaritans mixed in; rejected, he asked for a woman and was refused; Chavel Yama is the Euphrates of Bursi. L13-17: man from Shot Mishot; Rabbi Yitzchak Nappacha: between the rivers; Abaye in the name of R. Chama bar Ukva in the name of R. Yosei b. R. Chanina: like the exile for lineage; R. Yochanan: from Ihi DeKira up; objection from his Gizma limit; Abaye: a strip extends. L17-21: Rav Ika bar Avin, Rav Chananel, Rav: Chilazon Nihavnad is like the exile; Abaye suspects a yevama interest; Rav Chananel confirms. L21-24: this disagrees with R. Abba bar Kahana on II Kings 18:11. L24-27: Shmuel names the companions; R. Yochanan: all unfit; Mushekhei and Mushekanei are separate. L27-31: Daniel 7:5: R. Yochanan on the ribs, Rav Yosef on Persians as a bear, Rabbi Ami's moving bear. L31-34: Levi's four comparisons for Rabbi. L34-39: Rabbi's dying words on Homanya, Masgarya, Birka, Birta DeSatya (fish on Shabbat, ban by R. Achai b. R. Yoshiya, apostasy), Akra DeAgma with Adda bar Ahava. L40: catchword 'today'; the sentence continues on 72b.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: Rav Pappa and Rav Yosef differ on whether the dispute about Babylonia's borders applies to bills of divorce or only to lineage.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "ורב יוסף אמר מחלוקת ליוחסין אבל לגיטין"
+   },
+   "problem": "The page leaves Rav Pappa and Rav Yosef in dispute and states no halacha. An undecided dispute is presented as a ruling, against the topic's own resolution.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "there were three lakes below the bridge",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "שני אגמים היו למטה מהגשר"
+   },
+   "problem": "Rashi says there were two lakes below the bridge, not three.",
+   "fix": "Rashi explains that there were two lakes below the bridge, one lower than the other."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[8].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yosei, citing Rabbi Chama bar Ukva, citing Abaye son of Rabbi Chanina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15
+    ],
+    "quote": "אמר אביי אמר ר' חמא בר עוקבא אמר רבי יוסי בר' חנינא"
+   },
+   "problem": "The chain is reversed. Abaye reports it from Rabbi Chama bar Ukva, who reports it from Rabbi Yosei son of Rabbi Chanina.",
+   "fix": "Abaye, citing Rabbi Chama bar Ukva, citing Rabbi Yosei son of Rabbi Chanina"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye son of Rabbi Chanina states",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15
+    ],
+    "quote": "אמר רבי יוסי בר' חנינא"
+   },
+   "problem": "The son of Rabbi Chanina who states this is Rabbi Yosei; Abaye only transmits it.",
+   "fix": "Rabbi Yosei son of Rabbi Chanina states that the area between the rivers is like the exile with regard to lineage."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yosei passes on a teaching that the area between the rivers is like the exile for lineage.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15
+    ],
+    "quote": "אמר אביי אמר ר' חמא בר עוקבא"
+   },
+   "problem": "The one who passes the teaching on is Abaye; Rabbi Yosei son of Rabbi Chanina is its source.",
+   "fix": "Abaye passes on a teaching that the area between the rivers is like the exile for lineage."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].argumentFlow[11].speaker",
+    "sugyot[1].argumentFlow[11].text",
+    "sugyot[1].misconceptions[1].misconception",
+    "sugyot[1].quizSeeds[1].question",
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yosei",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "אמר אביי רצועה נפקא"
+   },
+   "problem": "Abaye, not Rabbi Yosei, says that a strip extends out. The wrong name runs through the topic: Rabbi Yosei answers that a strip extends out. | Rabbi Yosei fits the two statements | Rabbi Yosei answers the difficulty | Rabbi Yosei | Rabbi Yosei says that a strip extends out. | Rabbi Yosei drops one of Rabbi Yochanan's two statements. | how does Rabbi Yosei answer? | Rabbi Yosei answers that a strip extends out.",
+   "fix": "Replace \"Rabbi Yosei\" with \"Abaye\" in each of these fields."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "The Gemara says that this agrees with Rabbi Abba bar Kahana.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "ופליגא דר' אבא בר כהנא"
+   },
+   "problem": "The word is ופליגא, it disagrees. The step says the opposite, and contradicts the rest of the topic.",
+   "fix": "The Gemara says that this disagrees with Rabbi Abba bar Kahana."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "match details of the Mishnah to places and people",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "ותלת עלעין בפומה בין שיניה"
+   },
+   "problem": "What is being explained is a verse in Daniel, not a Mishnah. There is no Mishnah on this page.",
+   "fix": "match details of the verse to places and people"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Levi, answering Rabbi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "ר' אמי כי הוה חזי פרסא דרכיב אמר"
+   },
+   "problem": "The \"moving bear\" remark is Rabbi Ami's. Levi has not yet spoken, and he does not compare the Persians to a bear.",
+   "fix": "Rabbi Ami"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "כי הוה ניחא נפשיה דרבי אמר הומניא איכא בבבל"
+   },
+   "problem": "The passage is a narrative of Rabbi's dying words. Nothing on the page mentions the Rambam, a ruling or a disputed view.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "from other lands must say, \"In my presence",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "מתפשט רחבה של בבל"
+   },
+   "problem": "The English belongs to line 14. This line ends Rashi's comment on how far the width of Babylonia spreads.",
+   "fix": "does the width of Babylonia spread: \"What is"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "does the width of Babylonia spread: \"What is",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "משאר ארצות צריך שיאמר בפני"
+   },
+   "problem": "The English belongs to line 5. This line is about one who brings a bill of divorce from other lands.",
+   "fix": "from other lands must say, \"In my presence"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "the strip, on the Euphrates: \"Chilazon\" - a river:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "באלכסון ממעברתא דגדמא ומקפת"
+   },
+   "problem": "The English belongs to line 44. This line describes the slant of the strip.",
+   "fix": "on a slant from the crossing of Gadma, and it goes around"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "on a slant from the crossing of Gadma, and it goes around",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "הרצועה על פרת: חלזון. נהר"
+   },
+   "problem": "The English belongs to line 41. This line places the strip on the Euphrates and explains Chilazon as a river.",
+   "fix": "the strip, on the Euphrates: \"Chilazon\" - a river:"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "made to float, as we translate",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "על רבי יהודה שהיה מתעטף ויושב בסדינים המצוייצין"
+   },
+   "problem": "The English belongs to line 62. This line is about Rabbi Yehuda wrapped in sheets with tzitzit, and the Rabbis as ministering angels.",
+   "fix": "about Rabbi Yehuda, that he would wrap himself and sit in sheets with tzitzit and was like an angel etc.; and in Nedarim (20b) we also say: Who are the ministering angels? The Rabbis."
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "about Rabbi Yehuda, that he would wrap himself and sit in sheets with tzitzit",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62
+    ],
+    "quote": "הציף כדמתרגמינן ויצף הברזל"
+   },
+   "problem": "The English belongs to line 58. This line explains \"brought up\", \"pond\" and \"they left the faith\".",
+   "fix": "made to float, as we translate \"and he made the iron float\" (II Kings 6) [II Kings 6:6] [into Aramaic as] \"and the iron floated\": \"Pond\" - a pool made for raising fish, and in the foreign tongue \"bivar\": \"And they left the faith\" - they became apostates:"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 746,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna or manuscripts",
+  "The content of the outside sources Rashi cites (Rosh HaShana 23b, Yevamot 45a, Shabbat 25b and 137b, Nedarim 20b)",
+  "Rashi 52 prints that the second beast is Babylonia, while Rav Yosef says Persians; the helper English marks it 'so printed' and I could not test the reading from the packet",
+  "Process note: my first command listed the file names and sizes of the sibling review folders under /home/user/rev; I opened no file in any of them"
+ ]
+}

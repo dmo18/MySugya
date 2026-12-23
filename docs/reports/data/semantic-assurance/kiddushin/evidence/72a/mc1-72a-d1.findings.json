@@ -1,0 +1,271 @@
+{
+ "reviewId": "mc1-72a-d1",
+ "daf": "72a",
+ "pageReading": "Lines 1-4: end of the remark begun on 71b, only now did the Persians raise it. Abaye asks Rav Yosef how far this (Rashi: west) side of the Euphrates reaches; Rav Yosef: do you mean Biram? The well-born of Pumbedita marry from Biram. Lines 4-7: Rav Pappa: the dispute for lineage is also for gittin; Rav Yosef: only for lineage, for gittin all agree up to the second lake of the bridge.\nLines 7-13: Rami bar Abba: Chavel Yama is the glory of Babylonia, Shunya and Guvya the glory of Chavel Yama; Ravina adds Tzitzora; a baraita of Chanan ben Pinchas agrees. Rav Pappa: now Samaritans have mixed in; rejected, one asked for a woman and was refused. Rav Pappa: Chavel Yama is the Euphrates of Bursi. Lines 13-17: a man from Shot Mishot; Rabbi Yitzchak Nappacha: it is between the rivers; Abaye from Rabbi Chama bar Ukva from Rabbi Yosei b. Rabbi Chanina: that area is like the exile for lineage. Rabbi Yochanan: from Ihi DeKira up; but Rabbi Yochanan said until the crossing of Gizma; Abaye: a strip extends.\nLines 17-21: Rav Ika bar Avin, Rav Chananel, Rav: Chilazon Nihavnad is like the exile. Abaye: do not listen, a yevama fell to him there. He: it is Rav Chananel's; Rav Chananel confirms. Lines 21-27: this disagrees with Rabbi Abba bar Kahana on II Kings 18:11 (Rashi: the ten tribes). Shmuel names the companion towns; Rabbi Yochanan: all are unfit; Mushekhei and Mushekanei are separate. No decision between Rav and Rabbi Abba bar Kahana.\nLines 27-31: Daniel 7:5, three ribs are Chilazon, Hadyav, Netzivin (Rabbi Yochanan); the bear is the Persians (Rav Yosef, baraita); Rabbi Ami's moving bear. Lines 31-34: Levi's comparisons for Rabbi. Lines 34-40: dying Rabbi: Homanya all Ammonites, Masgarya all mamzerim, Birka two brothers who exchange wives, Birta DeSatya turned away today (fish caught on Shabbat, banned by Rabbi Achai, left the faith), Akra DeAgma with Adda bar Ahava; cut off at the catchword 'today'.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[5].speaker",
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].argumentFlow[9].speaker",
+    "sugyot[1].argumentFlow[9].text",
+    "sugyot[1].argumentFlow[10].label",
+    "sugyot[1].argumentFlow[10].text",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].misconceptions[1].misconception",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yochanan says that nowadays Samaritans have mixed with them.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "אמר רב פפא והאידנא איערבי בהו כותאי"
+   },
+   "problem": "Rav Pappa and Rabbi Yochanan are exchanged through the whole topic. Rav Pappa says the Samaritans have mixed in (line 11) and identifies Chavel Yama as the Euphrates of Bursi (line 12). Rabbi Yochanan says 'from Ihi DeKira and up' (line 16) and 'until the crossing of Gizma' (line 17), and it is his two statements that Abaye reconciles.",
+   "fix": "Exchange the names back in every listed field: Rav Pappa for the Samaritan report and the identification of Chavel Yama; Rabbi Yochanan for Ihi DeKira, the crossing of Gizma and the two statements that Abaye fits together."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer: Rashi's words credited to the Gemara",
+   "quote": "The Gemara states that the verse is about the ten tribes.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "בעשרת השבטים שהגלה סנחריב משתעי"
+   },
+   "problem": "Only Rashi says that the verse speaks of the ten tribes exiled by Sancheriv. The Gemara on lines 21 to 24 never mentions the ten tribes.",
+   "fix": "Rashi explains that the verse is about the ten tribes."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "אלא מושכי לחוד ומושכני לחוד"
+   },
+   "problem": "The page only concludes that Mushekhei and Mushekanei are two places. It states no rule about doubts, and nothing here is a source for one.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "a child of certain permitted unions",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49,
+     51
+    ],
+    "quote": "הולד ממזר לא הוי"
+   },
+   "problem": "A mamzer is the child of certain forbidden unions, not permitted ones. The gloss is reversed and also contradicts the gloss in the last topic of the same page.",
+   "fix": "(a child of certain forbidden unions)"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "ופליגא דר' אבא בר כהנא"
+   },
+   "problem": "The Gemara only notes that Rav's statement disagrees with Rabbi Abba bar Kahana and decides nothing. The topic's own resolution says it is left 'without deciding between them', so a bottom line that says the halacha follows it is invented.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[3].text",
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three brothers",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "שני אחים יש שמחליפים נשותיהם"
+   },
+   "problem": "The Hebrew says two brothers, not three.",
+   "fix": "two brothers"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "דרבי אמר הומניא איכא בבבל כולה עמונאי היא"
+   },
+   "problem": "The words about Homanya are spoken by Rabbi as he was dying, like the other items in the list, not by the Gemara.",
+   "fix": "Rabbi"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en",
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "gentiles became mixed with their daughters,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "בחדקל ועוד בבל מושכת למטה ממנו עד אפמיא תתאה כדאמר"
+   },
+   "problem": "The English of Rashi lines 3 and 48 is exchanged. Line 3 is about the Euphrates falling into the Tigris and Babylonia extending down to lower Apamya; line 48 (נטמעו עובדי כוכבים בבנותיהם) is about gentiles mixing with the daughters of the exiled tribes.",
+   "fix": "rashi[3]: into the Tigris, and moreover Babylonia extends below it until lower Apamya, as is said. rashi[48]: gentiles became mixed with their daughters,"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en",
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "a marsh of reeds and willow, which they call",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "מתפשט רחבה של בבל"
+   },
+   "problem": "The English of Rashi lines 5 and 20 is exchanged. Line 5 says 'does the width of Babylonia spread'; line 20 (אגם של קנים וערבה שקורין) explains the lake as a marsh of reeds and willow.",
+   "fix": "rashi[5]: does the width of Babylonia spread: \"What is. rashi[20]: lake\" - a marsh of reeds and willow, which they call"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en",
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "\"Abaye said: A strip extends out\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "של בבל כך מחלוקת לגיטין"
+   },
+   "problem": "The English of Rashi lines 12 and 40 is exchanged. Line 12 is 'of Babylonia: so is the dispute with regard to bills of divorce'; line 40 (לא אמר אביי רצועה נפקא) is 'further: Abaye said: A strip extends out'.",
+   "fix": "rashi[12]: of Babylonia: \"so is the dispute with regard to bills of divorce\" -. rashi[40]: further: \"Abaye said: A strip extends out\" -"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].relatedSugyot[0].reason"
+   ],
+   "severity": "S3",
+   "rule": "P16",
+   "quote": "The opening words complete the remark there about where the bridge on the Euphrates stood.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "והאידנא הוא דליוה פרסאי"
+   },
+   "problem": "A field outside background describes the remark on the previous amud (where the bridge stood). It mainly places the text, so minor.",
+   "fix": "The opening words complete a remark begun there.",
+   "doubt": true
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].topicTags[6]"
+   ],
+   "severity": "S3",
+   "rule": "P6",
+   "quote": "mushchanei",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "מושכני הרי היא כגולה ליוחסין"
+   },
+   "problem": "The tag spells the place differently from the rest of the page (Mushekanei), in a topic whose point is telling two near-identical names apart.",
+   "fix": "mushekanei",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 777,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Hebrew letters and line breaks against a printed Vilna page or scan.",
+  "Content of the next amud beyond the context lines.",
+  "Rashi's cross-references (Gittin 2a, Rosh HaShana 23b, Yevamot 45a, Shabbat 25b and 137b, Nedarim 20b) against those pages.",
+  "writeupFieldsChecked counts every stored value in the write-up, ids and line numbers included."
+ ]
+}

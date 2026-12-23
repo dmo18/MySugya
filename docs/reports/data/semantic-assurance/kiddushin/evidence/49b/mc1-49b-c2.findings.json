@@ -1,0 +1,279 @@
+{
+ "reviewId": "mc1-49b-c2",
+ "daf": "49b",
+ "pageReading": "Lines 1-3: what 'Torah' (R. Yochanan, from 49a) is, midrash; applies to 'I learn', whereas 'I am a tanna' needs halakha, Sifra, Sifrei, Tosefta. Lines 3-10: condition 'student' (any matter of his learning, even Kallah) and 'sage' (not like Yavneh, R. Akiva and colleagues; any matter of wisdom). Lines 10-16: 'strong' (fellows fear him), 'rich' (townspeople honor him). Lines 16-20: 'righteous'/'wicked' betrothed even if the opposite (thought of repentance / idolatry). Lines 20-29: ten kabin of wisdom, beauty, wealth, poverty, arrogance. Lines 29-38: did arrogance not descend to Babylonia (Zechariah, R. Yochanan); it did and moved to Elam; sign of arrogance is poverty: poverty of Torah, Elam. Lines 38-45: rest of list, strength to sleep. Lines 45-50: Mishnah, false conditions, not betrothed even if she says in her heart she was willing, same when she misled. Lines 50-53: man sold to go up to Eretz Yisrael, said nothing; Rava: matters in the heart are not matters; source search (mehadetnan) cut off; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name",
+   "quote": "Rabbi Elazar and his colleagues",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "כר' עקיבא וחביריו"
+   },
+   "problem": "The sage example is Rabbi Akiva and his colleagues, not Rabbi Elazar (also 'on the level of Rabbi Elazar' in the misconception).",
+   "fix": "Rabbi Akiva and his colleagues"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].text",
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name",
+   "quote": "Rabbi Akiva ben Azarya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "כרבי אלעזר בן חרסום וכרבי אלעזר בן"
+   },
+   "problem": "The wealth examples are Rabbi Elazar ben Charsom and Rabbi Elazar ben Azarya; the text says Rabbi Akiva (and the takeaway lists Rabbi Elazar and Rabbi Akiva ben Azarya).",
+   "fix": "Rabbi Elazar ben Charsom and Rabbi Elazar ben Azarya; in the takeaway, Rabbi Akiva for the sage and Rabbi Elazar ben Azarya for the rich man"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that this tractate has no depth to it.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     4
+    ],
+    "quote": "שאין עומק בה"
+   },
+   "problem": "This remark is Rashi's, not the Gemara's.",
+   "fix": "Rashi explains that this tractate has no depth to it."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S1/S2 wrong number",
+   "quote": "The three phrases \"I learn\" and \"I am a tanna\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "תנינא אבל אמר לה תנא אנא"
+   },
+   "problem": "There are two phrases, not three.",
+   "fix": "The two phrases \"I learn\" and \"I am a tanna\"",
+   "doubt": true
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "עשרה קבים שינה ירדו לעולם"
+   },
+   "problem": "Nothing on the page speaks of any accepted practice; the list is aggadic.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[10].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "עשרה קבים עזות ירדו"
+   },
+   "problem": "The end of the list is stated by the Gemara; Rabbi Yochanan is not its speaker.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of the argument",
+   "quote": "The Gemara disagrees that it came down to Babylonia",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "אין להכא נחית"
+   },
+   "problem": "The Gemara agrees that arrogance did come down to Babylonia.",
+   "fix": "The Gemara answers that it did come down to Babylonia, and was drawn away from there to Elam."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     52,
+     52
+    ],
+    "quote": "מנא ליה לרבא הא"
+   },
+   "problem": "The amud states no halachic decision; it only reports Rava and begins a search for his source, which is cut off.",
+   "fix": "Leave empty, or give only Rava's statement, named as Rava's, without saying the halacha follows it."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew",
+   "quote": "is permitted to her husband like a niddah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6,
+     6
+    ],
+    "quote": "אסורה לבעלה כנדה"
+   },
+   "problem": "אסורה means forbidden.",
+   "fix": "is forbidden to her husband like a niddah."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en",
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "a sign of arrogance. \"Poverty in Torah\" - for it [the Torah] is not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26,
+     26
+    ],
+    "quote": "לבנות לה בית"
+   },
+   "problem": "The English of Rashi 26 and 31 is exchanged.",
+   "fix": "Exchange them: 26 = to build her a house... about the carrying; 31 = a sign of arrogance. Poverty in Torah..."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en",
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "for he had prepared his heart to understand the Torah of Hashem",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34,
+     34
+    ],
+    "quote": "דכתיב אחות לנו קטנה"
+   },
+   "problem": "The English of Rashi 34 and 42 is exchanged.",
+   "fix": "Exchange the English of rashi[34] and rashi[42]."
+  },
+  {
+   "id": "F12",
+   "layer": "layout",
+   "paths": [
+    "segments[kiddushin-049b-l29].layout"
+   ],
+   "severity": "S3",
+   "rule": "shown Hebrew differs from the printed line (and Zechariah 5:9)",
+   "quote": "ותשנה",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-049b-l29",
+    "quote": "וְתִשְׁנֶה אֶת הָאֵיפָה"
+   },
+   "problem": "The shown pointed text reads ותשנה where printed line 32 and the verse read ותשאנה.",
+   "fix": "ותשאנה (owner layer)",
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "layout",
+   "paths": [
+    "segments[kiddushin-049b-l20].layout"
+   ],
+   "severity": "S3",
+   "rule": "shown Hebrew differs from the printed line",
+   "quote": "רומי",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-049b-l20",
+    "quote": "נָטְלָה רוֹמִי"
+   },
+   "problem": "Printed line 25 reads נטלו רומיים קדמונים; the shown text reads נטלה רומי.",
+   "fix": "Match the print or record the difference (owner layer)",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 190,
+  "rashiLinesChecked": 62,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Sources cited by Rashi outside the page (Sotah, Yoma, Shabbat, Sanhedrin, Chullin, 71b, 17a) were not looked up",
+  "Zechariah and Song of Songs verse references checked from knowledge only"
+ ]
+}

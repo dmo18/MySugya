@@ -1,0 +1,301 @@
+{
+ "reviewId": "mc1-72a-c3",
+ "daf": "72a",
+ "pageReading": "Line 1: end of the remark from 71b: only now did the Persians raise the bridge. Lines 1-4: Abaye asks Rav Yosef how far Babylonia reaches on this (Rashi: western) side of the Euphrates; he answers, because of Biram? The well-born of Pumbedita marry from Biram. Lines 4-7: Rav Pappa: the dispute on lineage applies to gittin too; Rav Yosef: only to lineage, for gittin all agree up to the second lake of the bridge (Rashi: two lakes). Lines 7-13: Rami bar Abba, Ravina and a baraita of Chanan ben Pinchas praise Chavel Yama, Shunya, Guvya, Tzitzora; Rav Pappa's report on Samaritans is rejected; Chavel Yama is the Euphrates of Bursi. Lines 13-17: Shot Mishot is between the rivers; Abaye in the name of R. Chama bar Ukva in the name of R. Yosei b. R. Chanina: that area is like the exile; R. Yochanan: from Ihi DeKira up; objection from his limit at Gizma; Abaye: a strip extends. Lines 17-21: Rav Ika bar Avin, Rav Chananel, Rav: Chilazon Nihavnad is like the exile; Abaye doubts the reporter because of a yevama; Rav Chananel confirms. Lines 21-27: this disagrees with R. Abba bar Kahana's reading of the verse on the exiled tribes; Shmuel lists companion towns; R. Yochanan: all unfit; Mushekhei and Mushekanei are separate. Lines 27-31: Daniel's three ribs (R. Yochanan: three places) and the bear (Rav Yosef: Persians; R. Ami). Lines 31-34: Levi's four comparisons for Rabbi. Lines 34-39: dying, Rabbi speaks of Homanya, Masgarya, Birka, Birta DeSatya (fish caught on Shabbat, ban by R. Achai b. R. Yoshiya, apostasy) and Akra DeAgma, where Adda bar Ahava is. Line 40: catchword; the sentence is left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "there were three lakes below the bridge",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "שני אגמים היו למטה מהגשר"
+   },
+   "problem": "Rashi says there were two lakes below the bridge, not three.",
+   "fix": "there were two lakes below the bridge, one lower than the other"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Mishnah for baraita)",
+   "quote": "a Mishnah in the name of Chanan ben Pinchas says the same",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "תניא נמי הכי"
+   },
+   "problem": "The formula tanya nami hachi introduces a baraita, not a Mishnah. The shown English and the topic's own step 3 say baraita.",
+   "fix": "a baraita in the name of Chanan ben Pinchas says the same"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].display.hint",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Abba",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "א\"ל אביי לא תציתו ליה"
+   },
+   "problem": "The one who says not to listen to Rav Ika bar Avin is Abaye, not Rabbi Abba. The wrong name runs through the whole topic.",
+   "fix": "Abaye"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name/speaker, P8",
+   "quote": "Abaye bar Kahana",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "ופליגא דר' אבא בר כהנא"
+   },
+   "problem": "The sage who identifies the places in the verse is Rabbi Abba bar Kahana. No Abaye bar Kahana is on the page.",
+   "fix": "Rabbi Abba bar Kahana"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (added later practice)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "אלא מושכי לחוד ומושכני לחוד"
+   },
+   "problem": "The Gemara only says that the two places are separate. Nothing on the page speaks of later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "ופליגא דר' אבא בר כהנא"
+   },
+   "problem": "The Gemara records a disagreement and does not decide it, as the topic's own resolution and open_question takeaway say. No line states that the halacha follows Rav.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yosef",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "ותלת עלעין בפומה בין שיניה אמר רבי יוחנן"
+   },
+   "problem": "The Gemara cites this verse and Rabbi Yochanan explains it. Rav Yosef speaks only on the later quotation, from line 29.",
+   "fix": "Gemara, citing a verse"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "children of certain permitted unions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "כולה דממזירא היא"
+   },
+   "problem": "A mamzer is the child of certain forbidden unions, as topic 3 step 8 on this same page says. \"Permitted\" reverses it.",
+   "fix": "children of certain forbidden unions"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 English of another line",
+   "quote": "\"Homanya\" - a city whose name is this: \"Masgarya\" - it is a city, and all of these are places: \"Birta DeSatya\" - named for their having turned away from God; and Rabbi explained",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "שהיא בין שתי הנהרות מבירם נסבי"
+   },
+   "problem": "This English translates Rashi line 60, not line 9; the two lines' English has been exchanged.",
+   "fix": "which is between the two rivers - \"marry from Biram\";"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 English of another line",
+   "quote": "which is between the two rivers - \"marry from Biram\";",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60
+    ],
+    "quote": "הומניא. עיר ששמה כך"
+   },
+   "problem": "This English translates Rashi line 9, not line 60; the two lines' English has been exchanged.",
+   "fix": "\"Homanya\" - a city whose name is this: \"Masgarya\" - it is a city, and all of these are places: \"Birta DeSatya\" - named for their having turned away from God; and Rabbi explained"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 English of another line",
+   "quote": "them for a woman and they did not give [her] to him; therefore he would",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "וציצורא. מקומות הם"
+   },
+   "problem": "This English translates Rashi line 32, not line 26; the two lines' English has been exchanged.",
+   "fix": "and Tzitzora\" - they are places: \"The glory"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 English of another line",
+   "quote": "and Tzitzora\" - they are places: \"The glory",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "מנייהו איתתא ולא יהבי ליה לכך היה"
+   },
+   "problem": "This English translates Rashi line 26, not line 32; the two lines' English has been exchanged.",
+   "fix": "them for a woman and they did not give [her] to him; therefore he would"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 English of another line",
+   "quote": "a nation next to the Persians, and they are destroyers and plunderers more than the Persians: \"To demons\" - they are dressed in black and resemble demons: \"They are like the ministering",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "השבטים שהגלה סנחריב משתעי"
+   },
+   "problem": "This English translates Rashi line 56, not line 46; the two lines' English has been exchanged.",
+   "fix": "tribes, whom Sancheriv exiled, that it speaks:"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 English of another line",
+   "quote": "tribes, whom Sancheriv exiled, that it speaks:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56
+    ],
+    "quote": "אומה הסמוכה לפרסיים ומשחיתים הם"
+   },
+   "problem": "This English translates Rashi line 46, not line 56; the two lines' English has been exchanged.",
+   "fix": "a nation next to the Persians, and they are destroyers and plunderers more than the Persians: \"To demons\" - they are dressed in black and resemble demons: \"They are like the ministering"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 678,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "Cross-references to other tractates cited by Rashi, beyond what the page shows",
+  "Content of the related topic on 71b beyond the context lines"
+ ]
+}

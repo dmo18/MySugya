@@ -1,0 +1,286 @@
+{
+ "reviewId": "mc1-68a-c3",
+ "daf": "68a",
+ "pageReading": "L1-4: continuing 'if so' from 67b, even a niddah should be excluded; but Abaye said all agree the child of a niddah or sota is no mamzer; Chizkiyya: 'her niddah shall be upon him', even then havaya applies. L4-7: why compare the other arayot to a wife's sister rather than a niddah; toward stringency. L8-11: Rav Acha bar Yaakov derives death and karet cases from yevama by kal vachomer; then other lavin too? L11-16: Rav Pappa: lavin are explicit, 'two wives, beloved and hated' means hated in her marriage. L16-21: for R. Akiva, widow to High Priest, per R. Simai's baraita. L22-28: R. Yeshevav's statement; if only against R. Simai, fine; if his own, non-virgin to High Priest, an aseh not equal for all. L28-33: why the Rabbis do not place the verse in chayavei aseh: both Egyptians hated; one Egyptian one Israelite not one people; priest not written. L33-35: R. Akiva: forced to leave the pressed verse. L35-38: Mishnah quote; Canaanite maidservant, Rav Huna 'with the donkey'; found no kiddushin; continues. L39 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title",
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three wives",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "שתי נשים האחת אהובה"
+   },
+   "problem": "The verse speaks of two wives, not three.",
+   "fix": "two wives"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].visualizableElements[0].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "with three women standing apart",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "שתי נשים מעם אחד"
+   },
+   "problem": "The picture shows three women, though only a widow and a non-virgin are cases, and the verse speaks of two wives.",
+   "fix": "with two women standing apart, one labeled widow and one non-virgin",
+   "doubt": true
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "can be taken in three ways",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "אי לאפוקי מדר' סימאי קאתי שפיר אלא אי"
+   },
+   "problem": "The Gemara gives two readings of Rabbi Yeshevav, and the sentence itself lists only two.",
+   "fix": "can be taken in two ways"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "the positive command that permits her",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62
+    ],
+    "quote": "דעשה הוא דכתיב"
+   },
+   "problem": "The positive command (take a wife in her virginity) forbids the non-virgin to a High Priest; it does not permit her.",
+   "fix": "the positive command that forbids her"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "מוקים לה בבעולה לכ\"ג ומאי שנא משום"
+   },
+   "problem": "The page states no halachic ruling; this is an analytical discussion of how to read a verse.",
+   "fix": "leave empty"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "בעל כורחיך שבקיה לקרא דהוי"
+   },
+   "problem": "Nothing on the page or in Rashi says anything about later practice.",
+   "fix": "delete the sentence"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "so the Mishnah shows a forbidden marriage that takes effect",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "בהדיא כתיב בהו כי תהיין לאיש"
+   },
+   "problem": "Rav Pappa's proof is from a verse of the Torah, not from a Mishnah.",
+   "fix": "so the verse shows a forbidden marriage that takes effect"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "רב אחא בר יעקב אמר"
+   },
+   "problem": "The all-the-more-so argument is stated by Rav Acha bar Yaakov, not anonymously by the Gemara.",
+   "fix": "Rav Acha bar Yaakov"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "a line from the baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "וכל מי שאין לה עליו"
+   },
+   "problem": "The quoted words are from the Mishnah (as argumentFlow step 1 says), not from a baraita.",
+   "fix": "a line from the Mishnah"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "betrothal, the child is a mamzer (for we learn this",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "דקינא לה ונסתרה דהויא עליו בלאו"
+   },
+   "problem": "The English belongs to another line (17). This line says: whom he warned and who secluded herself, so that she is forbidden to him by a prohibition.",
+   "fix": "whom he had warned and who secluded herself, so that she is forbidden to him by an ordinary prohibition,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "whom he had warned and who secluded herself",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "קידושין הולד ממזר"
+   },
+   "problem": "The English belongs to line 6. This line says: betrothal, the child is a mamzer (for we learn it).",
+   "fix": "betrothal, the child is a mamzer (for we learn it"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "rather than placing it with those liable for an ordinary prohibition, let us place it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "דלא יוכל בעלה"
+   },
+   "problem": "The English belongs to line 69. This line says: from 'her husband may not' etc., as it says in Yevamot.",
+   "fix": "from \"her [first] husband may not [take her back]\" etc. [Deuteronomy 24:4], as it says in Yevamot"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[69].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "from \"her [first] husband may not [take her back]\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     69
+    ],
+    "quote": "אדמוקי ליה בחייבי לאוין"
+   },
+   "problem": "The English belongs to line 7. This line says: we find that betrothal does not take effect with them; rather than placing it with those liable for a prohibition, let us place it.",
+   "fix": "we found, that betrothal does not take effect with them; rather than placing it with those liable for an ordinary prohibition, let us place it"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "permitted relations to a wife's sister",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "עריות לאחות אשה"
+   },
+   "problem": "עריות are the forbidden relations, not permitted ones; the line continues 'the other' from line 12.",
+   "fix": "forbidden relations to a wife's sister, so that there should be no betrothal,"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 190,
+  "rashiLinesChecked": 73,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Talmudic cross-references cited by Rashi (Yevamot page numbers) were not looked up"
+ ]
+}

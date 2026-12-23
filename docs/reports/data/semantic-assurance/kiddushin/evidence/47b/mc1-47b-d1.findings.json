@@ -1,0 +1,295 @@
+{
+ "reviewId": "mc1-47b-d1",
+ "daf": "47b",
+ "pageReading": "Lines 1-6: the end of the words of Rabbi Shimon ben Elazar in the name of Rabbi Meir (a loan is like a deposit), and the objection: they argue only about a loan of which a perutah's worth is not left, but all agree that betrothal with a loan works. Lines 6-16: Rava replies that the text is faulty. If she accepted responsibility for the deposit it is a loan; if not, the distinction should have been made within the deposit. He corrects it: with a loan, even if a perutah's worth is left, she is not betrothed. Lines 16-18: what do the first tanna and Rabbi Shimon ben Elazar in the name of Rabbi Meir dispute? Lines 18-23: Rabbah found scholars saying it is whether a loan is in the owner's possession for retraction, and likewise for accidents. Lines 23-28: Rabbah told them all agree on accidents, since a loan is no worse than a borrowed item; only retraction is disputed. Lines 28-34: does Rav Huna's rule on a borrowed ax depend on this dispute? No: a loan is not returned as it is, a borrowed item is, and there all agree. Lines 34-39: is Rav's rule a dispute of tannaim, Rabbi Meir and the Sages on a promissory note? Suggested: her own note. Lines 40-41: rejected; it is a note of others, and they dispute a loan with a note and an oral loan. Lines 41-46: a loan with a note depends on Rabbi and the Sages, whether letters are acquired by handing over alone. Lines 46-50: or all reject Rabbi and they dispute Rav Pappa's required wording. Lines 50-52: or all accept Rav Pappa and they dispute a statement of Shmuel, cut off at the foot of the amud.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later ruling not on the amud)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     16
+    ],
+    "quote": "אלא תריץ הכי ובמלוה אע\"פ שנשתייר הימנה שוה פרוטה אינה מקודשת"
+   },
+   "problem": "Nothing on the page mentions the Rambam or a later ruling; the topic ends with Rava's correction of the text.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states: if some of it is left, yes; if it is not left, no.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "דאם נשתייר אין לא נשתייר לא"
+   },
+   "problem": "This explanation of \"it is like a deposit\" is Rashi's comment on the phrase, not a statement of the Gemara on it. The quoted words themselves say only \"it is like a deposit\".",
+   "fix": "Rashi explains: if some of it is left, yes; if it is not left, no."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "in the name of Rav Huna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "ר' שמעון בן אלעזר אומר משום ר\"מ"
+   },
+   "problem": "Rabbi Shimon ben Elazar speaks in the name of Rabbi Meir, not Rav Huna. The names Rabbi Meir and Rav Huna are exchanged in this topic.",
+   "fix": "in the name of Rabbi Meir"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].argumentFlow[7].speaker",
+    "sugyot[1].argumentFlow[8].label",
+    "sugyot[1].misconceptions[1].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Meir",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "הא דאמר רב הונא השואל קורדום מחבירו"
+   },
+   "problem": "The rule about the borrowed ax is Rav Huna's, not Rabbi Meir's. The page summary correctly names Rav Huna, so the screen also contradicts itself.",
+   "fix": "Rav Huna (Rav Huna's rule about a borrowed ax; \"Rav Huna, quoted by the Gemara\"; \"Does Rav Huna depend on this dispute?\")"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "The Gemara raises this and accepts it.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "לימא כתנאי אמרה לשמעתיה לא עד כאן לא פליגי אלא במלוה"
+   },
+   "problem": "The Gemara suggests that the ax rule depends on the dispute and rejects it with \"No\". The correction says it accepts it.",
+   "fix": "The Gemara raises this and rejects it."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "הכא מלוה ברשות בעלים לחזרה איכא בינייהו"
+   },
+   "problem": "The topic only analyses what the two opinions disagree about. No line gives a halachic ruling, and the taking-back dispute is left undecided.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "what the three sides disagree about",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "ר\"מ אומר מקודשת וחכ\"א אינה מקודשת"
+   },
+   "problem": "The dispute has two sides, Rabbi Meir and the Sages, not three.",
+   "fix": "what the two sides disagree about"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "first three explanations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50,
+     51
+    ],
+    "quote": "ואיבעית אימא דכולי עלמא אית להו דרב פפא והכא בדשמואל קמיפלגי"
+   },
+   "problem": "Only two explanations (Rabbi's view; Rav Pappa's rule) rest on acquiring a note and what is written, and use \"one holds and one does not hold\". The third is Shmuel's statement, which is cut off.",
+   "fix": "first two explanations"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[8].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Meir; the Sages",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     48
+    ],
+    "quote": "ואיבעית אימא דכ\"ע לית להו דרבי והכא בדרב פפא קמיפלגי"
+   },
+   "problem": "\"If you wish, say\" is the Gemara offering another explanation of the dispute, quoting Rav Pappa. Rabbi Meir and the Sages do not speak here.",
+   "fix": "Gemara, quoting Rav Pappa"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "so that he should acquire it, the borrower became obligated to pay them to this one.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "במלוה נפלוג בפקדון גופיה דיש"
+   },
+   "problem": "The English belongs to Rashi line 57, about acquiring a note. This line speaks of making the distinction in the deposit itself.",
+   "fix": "about a loan, let it make a distinction in the deposit itself, that there is"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "about a loan, let it make a distinction in the deposit itself, that there is",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57
+    ],
+    "quote": "לזכות בו נתחייב הלוה לפורעם לזה"
+   },
+   "problem": "The English belongs to Rashi line 11. This line says that by receiving the note he acquires it and the borrower must pay him.",
+   "fix": "so that he should acquire it, the borrower became obligated to pay them to this one."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "hall\" - I found the students in the house of study,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "תריץ הכי אע\"פ שנשתייר אינה"
+   },
+   "problem": "The English belongs to Rashi line 23. This line gives Rava's correction.",
+   "fix": "correct it this way: even if some is left, she is not"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "correct it this way: even if some is left, she is not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "מצאתי התלמידים בבית המדרש"
+   },
+   "problem": "The English belongs to Rashi line 18. This line explains \"I found the scholars in the study hall\".",
+   "fix": "hall\" - I found the students in the house of study,"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English says the opposite of the Hebrew",
+   "quote": "the borrower is obligated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "דאי מתאנסי פטור הלוה"
+   },
+   "problem": "The Hebrew says the borrower is exempt (patur). Since the loan stands in the owner's possession, the loss is the owner's.",
+   "fix": "for if it is lost by accident, the borrower is exempt."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 537,
+  "rashiLinesChecked": 67,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page or any outside edition.",
+  "The content of Shmuel's statement and the oral-loan explanation, which stand on 48a."
+ ]
+}

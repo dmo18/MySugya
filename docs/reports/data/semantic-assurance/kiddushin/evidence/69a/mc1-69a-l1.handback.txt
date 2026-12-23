@@ -1,0 +1,9 @@
+Ledger audit of Kiddushin 69a, measured certification, standard 1.2. Ledger: /home/user/rev/mc1-69a-l1/ledger.json
+Entries filled: 351 of 351, in 5 topics, with dafEndState, the stale content sweep (nothing found) and, for the first topic, the continuity declaration for 68b lines 18 to 24.
+Claims quoted: 520, each with Hebrew copied from the line cited; the checker found every quote in place.
+Defects recorded: S1 0, S2 0, S3 1.
+S3: sugyot[0].argumentFlow[1].sourceRefs[0].note (ledger path argumentFlow[s01-step-02].sourceRefs[0].note, topic kiddushin-069a-s01). The note "his words stand" is linked to Vilna line 2, but the words דבריו קיימים stand on line 3 of the same segment (precedent P2). The quiz link for the same words correctly gives line 3.
+Checker result: FAIL, only because of that one recorded S3 (it prints it twice). It needs a repair or a lead ruling; I wrote no leadRuling.
+Seen and not recorded as defects: some links name the first of two lines that the noted words run across, for example sugyot[1].argumentFlow[3].sourceRefs[1] (line 9, continues on 10) and sugyot[1].argumentFlow[8].sourceRefs[0] (line 14, continues on 15). The glossary gloss on mamzer, "born of certain forbidden unions", is the plain sense of the term and is not spelled out on this page; the entry carries a note.
+Owner layers (Sefaria English, Hebrew layout): no problem to report.
+Review id: mc1-69a-l1

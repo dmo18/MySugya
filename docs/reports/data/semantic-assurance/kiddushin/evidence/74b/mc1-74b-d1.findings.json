@@ -1,0 +1,359 @@
+{
+ "reviewId": "mc1-74b-d1",
+ "daf": "74b",
+ "pageReading": "Lines 1-4: Rav Yehuda's explanation, begun on 74a: those forbidden to the congregation of the priesthood, a convert girl under three years and a day, not like Rabbi Shimon ben Yochai, may marry one another. 4-6: why not a girl of three and a day, to fit him too? Then it is refuted from its own side. 6-11: it would imply that the younger girl, permitted to the priesthood, is forbidden here, but for Rabbi Shimon ben Yochai she is permitted to both. 11-15: is it a rule? Widow, divorced woman, chalala and zona are forbidden to both. 15-16: and a convert is permitted to a priest's daughter and to a mamzeret. No answer. 16-19: Rav Natan bar Hoshaya: anyone whose daughter a priest may not marry, a convert who married a convert, like Rabbi Eliezer ben Yaakov. 19-23: objection from a chalal with a Jewish wife; answered by Rabbi Dostai ben Yehuda. 23-27: objections from a chalal with a chalala, and from a convert with a Jewish wife; no answer. 27-32: Rav Nachman citing Rabba bar Avuh: the dispute is about a child of a sister; first tanna mamzer, Rabbi Yehuda not. 32-36: what is new, it is a Mishnah: Rabbi Akiva (any lo yavo), Shimon HaTimni (karet, and the halakha is like him), Rabbi Yehoshua (court death). 36-39: Rava: Ammonite and Moabite converts. 40-43: the Gemara asks what then is 'Rabbi Yehuda prohibits', and answers that he prohibits only a convert fit for the congregation; Rashi: it is all one tanna. 43-47: baraita: males of nine years and a day from the list disqualify a woman; Rabbi Yosei: it depends on the offspring; Rabban Shimon ben Gamliel begins. 48: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "is permitted to a convert woman",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "דכהן אסור בגיורת"
+   },
+   "problem": "Rashi says a priest is forbidden to a convert woman; the English says permitted.",
+   "fix": "is forbidden to a convert woman, even one less than three years old, who is not of an age for intercourse and with whom there is no"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "to marry one another, and that is, a convert is permitted",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "האסורין לבא בכהונה הוי משמע האי"
+   },
+   "problem": "This is not a translation of line 19; it is the English of line 43. The two lines are exchanged.",
+   "fix": "those forbidden to marry into the priesthood, it would imply that this"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "those forbidden to marry into the priesthood, it would imply that this",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43
+    ],
+    "quote": "לבא זה בזה והיינו גר מותר"
+   },
+   "problem": "This is not a translation of line 43; it is the English of line 19. The two lines are exchanged.",
+   "fix": "to marry one another, and that is, a convert is permitted"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "is permitted to the priesthood",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "כל שבתו אסורה לכהונה"
+   },
+   "problem": "Rashi says anyone whose daughter is forbidden to the priesthood; the English says permitted.",
+   "fix": "is forbidden to the priesthood. And who is this, whom"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: Rav Yehuda's rule is questioned from both sides",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "ותו הא מותר אסור והרי גר שמותר בכהנת ומותר בממזרת"
+   },
+   "problem": "These lines state no ruling: they end in two unanswered objections, as the topic's own resolution says. No halacha is given here.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that the statement permits the convert himself: a convert may marry a mamzeret.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "והיינו גר מותר בממזרת"
+   },
+   "problem": "In this topic it is Rashi, not the Gemara, who explains that the permitted person is the convert himself, with a mamzeret. The Gemara lines say only that they are permitted to one another.",
+   "fix": "Rashi explains that the statement permits the convert himself: a convert may marry a mamzeret."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Akiva bar Avuh",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "רב נחמן אמר רבה בר אבוה"
+   },
+   "problem": "Rav Nachman cites Rabba bar Avuh. There is no Rabbi Akiva bar Avuh on the page; the summary has the right name.",
+   "fix": "Rabba bar Avuh"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabba says anyone who comes under",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "דברי ר' עקיבא"
+   },
+   "problem": "The view that anyone under \"he shall not enter\" is a mamzer is Rabbi Akiva's, not Rabba's.",
+   "fix": "Rabbi Akiva says anyone who comes under"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].label",
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].misconceptions[1].misconception",
+    "sugyot[2].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabba",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "דברי ר' עקיבא"
+   },
+   "problem": "The first view in the cited Mishnah is Rabbi Akiva's. These fields give it to Rabba.",
+   "fix": "Rabbi Akiva"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "anyone for whose union one is exempt to karet at the hand of Heaven",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "כל שחייבין עליו כרת בידי שמים"
+   },
+   "problem": "Shimon HaTimni speaks of a union for which one is liable to karet, not exempt.",
+   "fix": "anyone for whose union one is liable to karet at the hand of Heaven"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Gemara separates three kinds of convert",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "הני מילי גר דראוי לבא בקהל אבל גר עמוני ומואבי"
+   },
+   "problem": "The Gemara separates two kinds, fit to enter the congregation and not fit. The sentence itself lists two, and the step label says \"Two kinds of convert\".",
+   "fix": "The Gemara separates two kinds of convert"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "אבל גר עמוני ומואבי דאין ראויין לבא בקהל לא"
+   },
+   "problem": "Nothing on the page speaks of later practice; the lines only explain what the statement means.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "אי הכי מאי ר' יהודה אוסר ה\"ק"
+   },
+   "problem": "Rava's statement ends on line 39. The question and its answer are the unnamed Gemara's, as this topic's whats and resolution also say (\"The Gemara answers\").",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F14",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[2].argumentFlow[0].sourceRefs[1]"
+   ],
+   "severity": "S3",
+   "rule": "P2",
+   "quote": "from sister, from married woman",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "מאחותו וממזר מאשת איש"
+   },
+   "problem": "The words stand on line 29, not line 28; the link is inside the right segment.",
+   "fix": "vilnaLine 29"
+  },
+  {
+   "id": "F15",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[3].quizSeeds[0].sourceRefs[0]"
+   ],
+   "severity": "S3",
+   "rule": "P2",
+   "quote": "who? Ammonite, Moabite convert",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "ניהו גר עמוני ומואבי"
+   },
+   "problem": "The convert is named on line 39, not line 38; the link is inside the right segment.",
+   "fix": "vilnaLine 39"
+  },
+  {
+   "id": "F16",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[4].argumentFlow[0].sourceRefs[0]"
+   ],
+   "severity": "S3",
+   "rule": "P2",
+   "quote": "nine years and one day",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44
+    ],
+    "quote": "תשע שנים ויום אחד"
+   },
+   "problem": "The age stands on line 44; line 43 has only the word before it. The link is inside the right segment.",
+   "fix": "vilnaLine 44"
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].argumentFlow[1].text",
+    "sugyot[4].learning.learningBlocker",
+    "sugyot[4].quizSeeds[1].answer"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "a Jewish woman",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46
+    ],
+    "quote": "על הכהנת ועל הלויה ועל בת ישראל"
+   },
+   "problem": "Beside a priest's daughter and a Levite's daughter, this means an Israelite woman, one of neither priestly nor Levite family. \"Jewish woman\" blurs the threefold list.",
+   "fix": "an Israelite woman",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 584,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Citations to other tractates and pages (Yevamot 49a, Tosefta Yevamot 8:1, Kiddushin 77a and 78a) could not be looked up.",
+  "Segment l32 cites Deuteronomy 23:2 for \"He shall not enter\". The phrase stands in more than one neighbouring verse and verse numbering differs between editions; which verse is meant cannot be decided from this page.",
+  "Hebrew letters were not compared with a printed Vilna."
+ ]
+}

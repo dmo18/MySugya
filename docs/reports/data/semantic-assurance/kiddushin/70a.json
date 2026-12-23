@@ -1,0 +1,130 @@
+{
+ "schemaVersion": "1.1",
+ "standardVersion": "1.2",
+ "module": "kiddushin",
+ "daf": "70a",
+ "candidateFingerprint": "5f6573e6df7c0f54564e5d7a09483f6ece86a88b90934331ad2a90a22867eaee",
+ "layerFingerprints": {
+  "writeup": "9110a0476a0d4177c0b5353d3533695eb3690675099c4e4503fe01118bd321c5",
+  "rashiEn": "2b3b94d7d1ac379b4cadee993633a983826a73e3b94b5aaa26381ea4d87bb5c3",
+  "rashiLink": "589a8718366306425bd26bcda014760b15a2fad428617c8b54ea9a1dbb2da953",
+  "segmentEn": "3d7b0d2a1099739cedaa463400d1f30bd670fe7e0e8c1fc425ab5715c821afb7",
+  "layout": "a411bf20ff70b5d9a467ac787e6f908e21b70e0d320e3c80b501806064fa5dee",
+  "rashiHe": "769102357d11cdf644affbeb7a57e8354fd55004492344ed5970d1463ff5c773"
+ },
+ "reviews": [
+  {
+   "reviewId": "mc1-70a-d1",
+   "contextId": "ae2e65351991341df",
+   "role": "discovery",
+   "candidateFingerprint": "51cd9752c2c1621fa7e2f51f8196b851c010bcae8b5ac38e73d35a4510967656",
+   "reviewerModel": "opus",
+   "agentId": "ae2e65351991341df",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 2
+   },
+   "evidence": {
+    "findings": "72ce8bc83cad5cb01de7cffca0b78cc7859443ffda055dc019e343e51e55b26c",
+    "handback": "321a8d1a9a202cbffb82d8468d28e3301ad15bf6e4596e43dfa8205b712f37f6",
+    "key": "aa2ea9991e7201b1216a8f24db5a82e3ca7229df3560f787f82f9737e8897b4d"
+   }
+  },
+  {
+   "reviewId": "mc1-70a-c1",
+   "contextId": "a42f25d6250777534",
+   "role": "confirmation",
+   "candidateFingerprint": "5f6573e6df7c0f54564e5d7a09483f6ece86a88b90934331ad2a90a22867eaee",
+   "reviewerModel": "opus",
+   "agentId": "a42f25d6250777534",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "157be80750e20e97573dbc48434232014dcc82f32843b7acd4fdfc57302f32dd",
+    "handback": "6e0b0d79fcfb12e2ac6ab410f260ac4843a8e262673b6e794beb0eb988fa35df",
+    "key": "25fa80d5670db554cd88dfa3cce6229eb3d4df830a4d018e82efb253119926e3"
+   }
+  },
+  {
+   "reviewId": "mc1-70a-c2",
+   "contextId": "aeab49fe891c3864d",
+   "role": "confirmation",
+   "candidateFingerprint": "5f6573e6df7c0f54564e5d7a09483f6ece86a88b90934331ad2a90a22867eaee",
+   "reviewerModel": "sonnet",
+   "agentId": "aeab49fe891c3864d",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "3a55a7b47ec2dce651122807dcee1a54fbca24a91ed52ce9339c4d7e6d8cefde",
+    "handback": "495fe272e2cc69ee16c1980e3601128b8368d330d4ec64be466768df9d624e94",
+    "key": "f1cd201929d3b5ee117112310febe9162c9b28e3551d87bb3b615539af1226bf"
+   }
+  },
+  {
+   "reviewId": "mc1-70a-l1",
+   "contextId": "aba3a0eec6df54467",
+   "role": "ledger",
+   "candidateFingerprint": "5f6573e6df7c0f54564e5d7a09483f6ece86a88b90934331ad2a90a22867eaee",
+   "reviewerModel": "opus",
+   "agentId": "aba3a0eec6df54467",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "1f994ba58237c640e0eb60e0ce2ed823354dfa2a7cfa0dd4746451bdef95a263",
+    "handback": "1f6dcd839dcf60b9101ddc450e795a2a47b3e330c4c5f0c5a5d6e2108ff6c4b6"
+   },
+   "ledgerEntries": 382,
+   "ledgerClaims": 616,
+   "ledgerCheck": "PASS"
+  }
+ ],
+ "adjudicationSha256": "f1d754ae395584358b92f364ecb42440dd1436378b2a0e39d473aabec15c23e7",
+ "independentRulingsSha256": "fa083cc0b4dc90d239350291bdaa136a40a2d25cd45342827c054fc993c67834",
+ "openFindings": {
+  "S1": 0,
+  "S2": 0,
+  "S3": 2
+ },
+ "ownerLayerFlags": [
+  "mc1-70a-d1 F17 (S3), segments[kiddushin-070a-l05].en: The gloss limits the question to Jehohanan. Rashi 2 explains it of both Tobiah and his son (לטוביה ולבנו), as the write-up says.",
+  "mc1-70a-c1 F13 (S3), segments[kiddushin-070a-l05].en: The Hebrew names nobody. The added gloss limits the question to Jehohanan, while Rashi 2 explains it of both Tobiah and his son, with the daughters of Shecaniah and of Meshullam.",
+  "mc1-70a-c2 F13 (S3), segments[kiddushin-070a-l05].en: Rashi (line 2) explains the question of children as about both Tobiah and his son and their wives; the gloss narrows it to Jehohanan, and differs from the write-up's step shown for the same words."
+ ],
+ "limitations": [
+  "The Hebrew letters were compared with one scan of the Vilna page by program and by eye at the flagged spots, not letter by letter by a person.",
+  "The shown Sefaria English (owner layer) and the Hebrew layout were read by the reviewers but are flagged for the owner, not certified.",
+  "Planted errors are mechanical (names, numbers, direction, layer, bottom line, added sentence, exchanged or reversed Rashi lines). Real errors can be subtler, so recall on real errors is lower than recall on planted ones.",
+  "S3 (minor) findings that are left on the page are logged here; they do not fail a page under the standard."
+ ],
+ "notes": [
+  "New page: written from the Hebrew, then read in full a second time by another reader before the first measured version.",
+  "The first versions were each reviewed once; the two final reviews, on opus and sonnet, read exactly the final page. The lead ran on opus and the independent adjudicators on sonnet.",
+  "Minor (S3) findings that stay on the page are logged in the lead's and the independent adjudicator's rulings."
+ ]
+}

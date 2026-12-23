@@ -1,0 +1,301 @@
+{
+ "reviewId": "mc1-52b-d2",
+ "daf": "52b",
+ "pageReading": "Lines 1-3: the Gemara objects from our Mishnah that property stolen from her does not betroth per Rav, and answers by whether he had arranged the match. 3-8: a man snatches coins from another and throws them to a woman washing her feet; Rava says no one heeds Rabbi Shimon's view that ordinary robbery means the owner despaired. 8-12: a sharecropper betroths with a handful of onions; Rava asks who gave them up; a bundle differs. 12-27: a brewer betroths with beer dregs; Rava limits 'go to the better ones' to terumah, citing a baraita (17-26); here it was embarrassment, not betrothed. 28-34: Mishnah on portions of offerings, second tithe and consecrated property. 34-41: the Gemara reconciles it with Rabbi Yosei HaGelili (alive versus after slaughter). 41-53: baraita of Sumakhos, Rabbi Yehuda and Rabbi Yosei, a second baraita, and Rabbi Yochanan's derivation. 53-54: Rabbi Yochanan's next statement is cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].argumentFlow[3].label",
+    "sugyot[0].argumentFlow[3].speaker",
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Shimon said that no one is concerned for the view of Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "לקמיה דרבא אמר לית דחש להא דר' שמעון"
+   },
+   "problem": "Rava and Rabbi Shimon are swapped. The man came before Rava, and Rava said no one is concerned for Rabbi Shimon's view that an ordinary robbery means the owner has despaired. The same swap runs through the other listed fields, including 'Rashi explains Rava's reason'.",
+   "fix": "The man came before Rava, who said: no one is concerned for this view of Rabbi Shimon, that in an ordinary robbery the owner has given up."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].argumentFlow[4].text",
+    "sugyot[0].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "A sharecropper betrothed with a handful of onions, and he came before Rabbi Shimon.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "אתא לקמיה דרבא"
+   },
+   "problem": "The sharecropper came before Rava, and Rava asked who gave this up to him, not Rabbi Shimon.",
+   "fix": "Replace Rabbi Shimon with Rava for the sharecropper case and the question."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "In the Mishnah, an owner's words",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "דתניא כיצד אמרו תורם שלא"
+   },
+   "problem": "The teaching where 'Go to the better ones' validates terumah is a baraita (דתניא), not the Mishnah.",
+   "fix": "In a baraita, an owner's words..."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "היו הבעלים מלקטים ומוסיפים"
+   },
+   "problem": "The clause about the owners gathering and adding is still part of the baraita, not the Gemara's own words.",
+   "fix": "Baraita"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "In the three disputes",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     34
+    ],
+    "quote": "בשוגג קידש במזיד לא קידש"
+   },
+   "problem": "The Mishnah has only two disputes (second tithe and consecrated property). The portion of offerings is an undisputed rule, so Rabbi Yehuda has two rulings, not three.",
+   "fix": "two disputes / Rabbi Yehuda's two rulings"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "When he did it knowingly.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "בשוגג לא קידש במזיד קידש"
+   },
+   "problem": "For Rabbi Yehuda, betrothal with second tithe fails when done unknowingly. Knowingly it is valid.",
+   "fix": "When he did it unknowingly."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "כי קאמר ר' יוסי הגלילי מחיים"
+   },
+   "problem": "The lines state no halachic ruling. They only reconcile the Mishnah with Rabbi Yosei HaGelili's view.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     53,
+     54
+    ],
+    "quote": "אמר ר' יוחנן נמנו"
+   },
+   "problem": "Nothing on the page states or derives a rule about doubts. Rabbi Yochanan's statement is only begun.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "of lesser sanctity\". \"Kanteranim\" - they provoke.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "בעל הבית למחצית שכר"
+   },
+   "problem": "The English belongs to another Rashi line (it is swapped with line 57). This line is about the householder for half the profit.",
+   "fix": "the householder for half of the profit, and a similar one is"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "the householder for half of the profit, and a similar one is",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57
+    ],
+    "quote": "קלים קנטרנים מקניטים לקפחני"
+   },
+   "problem": "The English belongs to line 18. This line says: of lesser sanctity, kanteranim means they provoke, to strike me down.",
+   "fix": "of lesser sanctity\". \"Kanteranim\" - they provoke. \"To strike me down\" -"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "a na'arah [a girl who has just come of age].",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43
+    ],
+    "quote": "בשוגג לא קידש"
+   },
+   "problem": "The English belongs to line 67. This line is the Mishnah lemma 'unknowingly he has not betrothed', explained in the Gemara.",
+   "fix": "\"Unknowingly, he has not betrothed\" - in the Gemara it explains it."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[67].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "\"Unknowingly, he has not betrothed\" - in the Gemara it explains it.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     67
+    ],
+    "quote": "דחקה ונכנסה מהו"
+   },
+   "problem": "The English belongs to line 43. This line is about a na'arah and about her pushing her way in.",
+   "fix": "a na'arah. \"If she pushed her way in, what then?\" - did we not need to ask in the study hall what they should say if he betrothed her, whether it is kiddushin or not? \"For all"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "to be exempt for them to an offering for an oath",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "להתחייב עליהם קרבן שבועה"
+   },
+   "problem": "להתחייב means to be liable, not exempt.",
+   "fix": "to be liable for them to an offering for an oath, even though"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-052b-l08].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "The was <b>a certain sharecropper",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-052b-l08",
+    "quote": "ההוא אריסא"
+   },
+   "problem": "Typo in the shown English: 'The was' for 'There was'.",
+   "fix": "There was a certain sharecropper"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 190,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Outside sources Rashi cites (Kelim, Bava Kamma, Bava Metzia, Sotah) were not looked up."
+ ]
+}

@@ -1,0 +1,288 @@
+{
+ "reviewId": "mc1-68a-c1",
+ "daf": "68a",
+ "pageReading": "Lines 1-2: the Gemara finishes the question begun at the foot of 67b: if so, even a niddah should be included; why then did Abaye say all agree that the child of a niddah or a sota is not a mamzer? Lines 3-4: Chizkiyya: 'and her niddah shall be upon him', there is havaya even during niddah. Lines 4-7: the Gemara: the others can be compared to niddah or to a wife's sister, why the latter? Between leniency and stringency we compare to stringency. Lines 8-10: Rav Acha bar Yaakov: all the more so from a yevama, who is under an ordinary prohibition, to death and karet cases. Lines 10-11: the Gemara: then other ordinary prohibitions too. Lines 11-16: Rav Pappa: the verse about two wives, beloved and hated in her marriage, shows that betrothal takes effect there. Lines 16-19: for Rabbi Akiva the verse is a widow to a High Priest, following Rabbi Simai. Lines 19-22: baraita of Rabbi Simai, profaned and not mamzer. Lines 22-25: Rabbi Yeshevav's report; fine if he only excludes Rabbi Simai. Lines 25-28: if he speaks for himself and includes positive commands, the case is a non-virgin to a High Priest, a positive command not equal for all. Lines 28-33: the Rabbis: why not place the verse in positive commands? Two Egyptians are both hated; an Egyptian and an Israelite are not one people; for a High Priest the verse does not say 'to a priest'. Lines 33-35: Rabbi Akiva: forced to leave the verse, which is pressed and sets itself in its own case. Lines 35-38: Mishnah lemma; Canaanite maidservant, Rav Huna: im / am, a people like a donkey; the Gemara: we have found that betrothal does not take effect with her. Line 39: catchword; the next step is left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "One word in the Mishnah about a niddah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "אמר חזקיה אמר קרא ותהי נדתה עליו"
+   },
+   "problem": "Chizkiyya reads a word in a Torah verse (Leviticus 15:24), not in the Mishnah.",
+   "fix": "One word in the verse about a niddah"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Chizkiyya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "מכדי איכא לאקושה לנדה"
+   },
+   "problem": "The objection about which comparison to choose is the anonymous Gemara's, aimed at Rabbi Yona's comparison (Rashi 11-12). Chizkiyya's statement ended before it, and display.whats itself gives the question to the Gemara.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "If a man has three wives, one beloved and one hated",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "כי תהיין לאיש שתי נשים"
+   },
+   "problem": "The verse says two wives, not three.",
+   "fix": "If a man has two wives, one beloved and one hated"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the verse about three wives",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "שתי נשים האחת אהובה"
+   },
+   "problem": "The verse is about two wives, not three.",
+   "fix": "the verse about two wives"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[0].item"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording: number does not match the picture described",
+   "quote": "A three-step scale",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "ומה יבמה שהיא בלאו לא תפסי בה קידושין חייבי מיתות וחייבי כריתות"
+   },
+   "problem": "The argument and the picture have only two steps, the yevama below and the cases of death and karet above. There is no third step.",
+   "fix": "A two-step scale",
+   "doubt": true
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "looks for a permitted marriage that still takes effect",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "אין קידושין תופסין בחייבי לאוין כי תהיין במאי מוקים"
+   },
+   "problem": "The Gemara looks for a forbidden marriage that still takes effect. The widow and the non-virgin are both forbidden to a High Priest, and the verse needs a 'hated' marriage.",
+   "fix": "looks for a forbidden marriage that still takes effect"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "משום דהוי ליה עשה שאין שוה בכל"
+   },
+   "problem": "Neither the Gemara nor Rashi here mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: The Rabbis do not place the verse in a positive command",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "ורבנן אדמוקי לה בחייבי לאוין נוקמא בחייבי עשה"
+   },
+   "problem": "These lines discuss how each side reads a verse. No ruling is stated, so the bottom line must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Huna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38
+    ],
+    "quote": "אשכחן דלא תפסי בה קדושי"
+   },
+   "problem": "'We have found that...' is the Gemara's summary leading to its next question, not part of Rav Huna's statement. display.whats and quizSeeds[1] also credit the Gemara.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "from those liable for an ordinary prohibition, agrees about one who had relations with a sota,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "ואם בא עליה בנדתה יהא הולד ממזר"
+   },
+   "problem": "The English is the translation of Rashi line 5, not of this line.",
+   "fix": "and if he had relations with her in her niddah, the child should be a mamzer: \"Why did Abaye say\" - in Yevamot,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "and if he had relations with her in her niddah, the child should be a mamzer",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "מחייבי לאוין מודה בבא על הסוטה"
+   },
+   "problem": "The English is the translation of Rashi line 2, not of this line. It loses Rabbi Akiva's agreement about a sota.",
+   "fix": "from those liable for an ordinary prohibition, agrees about one who had relations with a sota,"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 reversed term",
+   "quote": "so that she is permitted to him by an ordinary prohibition",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "ונסתרה דהויא עליו בלאו"
+   },
+   "problem": "Rashi says she is forbidden to her husband by an ordinary prohibition.",
+   "fix": "so that she is forbidden to him by an ordinary prohibition"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 reversed term",
+   "quote": "whenever his relations are permitted the child is a mamzer",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61
+    ],
+    "quote": "דכל שביאתו באיסור הולד ממזר"
+   },
+   "problem": "The Hebrew says that whenever his relations are forbidden the child is a mamzer.",
+   "fix": "whenever his relations are forbidden the child is a mamzer"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-068a-l22].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 bold word not in the Hebrew",
+   "quote": "if he comes to exclude the reason of Rabbi Simai,",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-068a-l22",
+    "quote": "אִי לְאַפּוֹקֵי מִדְּרַבִּי סִימַאי"
+   },
+   "problem": "The bold words include 'the reason of', but the Hebrew says only 'that of Rabbi Simai'. The sense is little changed.",
+   "fix": "to exclude the opinion of Rabbi Simai, with 'the opinion' not in bold"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 563,
+  "rashiLinesChecked": 73,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Rashi's citations of other tractates (Yevamot pages) were not checked against those tractates, which are not in the packet.",
+  "The Hebrew letters were not checked against a printed Vilna page."
+ ]
+}

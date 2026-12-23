@@ -1,0 +1,222 @@
+{
+ "reviewId": "mc1-47b-c2",
+ "daf": "47b",
+ "pageReading": "L1 end of R. Shimon b. Elazar in R. Meir's name from 47a (it is like a deposit). L1-6 Gemara: the two sides differ only where no perutah is left, so all agree betrothal with a loan works. L6-16 Rava: the text is faulty; a deposit with responsibility is a loan, without it the distinction should be made within the deposit; correct to: with a loan, even if a perutah is left, not betrothed. L16-18 R. Shimon b. Elazar: a loan is like a deposit; what is the dispute? L18-28 Rabbah: scholars said whether a loan is in the owner's domain for retraction and for accidents; Rabbah: all agree accidents are the borrower's (no worse than a borrowed item); dispute is retraction. L28-34 Rav Huna's ax rule is not tied to this dispute, since a borrowed item returns as is. L34-41 baraita of R. Meir and Sages on a promissory note or a debt held by others; not her own note but others' note, with a note versus oral loan. L41-46 first explanation: Rabbi and Sages on acquiring letters. L46-50 second: Rav Pappa on writing the lien. L50-51 third: Shmuel, cut off; L52 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[1].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three opinions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "דמר סבר מלוה"
+   },
+   "problem": "The page sets out two opinions (one Sage holds, and one Sage holds), not three.",
+   "fix": "the two opinions"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (exempt / obligated)",
+   "quote": "she became exempt for it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "כיון שנגנב ונתחייבה בו"
+   },
+   "problem": "Rashi says she became obligated for it, which is why it counts as a loan in her hands.",
+   "fix": "she became obligated for it"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that this is because a loan is given to be spent",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "משום דלהוצאה ניתנה"
+   },
+   "problem": "The Gemara's corrected line on this amud gives no reason; this reason is Rashi's.",
+   "fix": "Rashi explains that this is because a loan is given to be spent."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "ברשות בעלים לחזרה איכא"
+   },
+   "problem": "Nothing on the page says anything about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "ברשות בעלים לחזרה איכא"
+   },
+   "problem": "The page states no halachic ruling; this is Rabbah's account of what the dispute is about.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Huna, quoted by the Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "ואמינא להו לאונסים"
+   },
+   "problem": "The statement that everyone agrees about accidents is Rabbah's reply to the scholars; Rav Huna does not speak here.",
+   "fix": "Rabbah"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[8].speaker",
+    "sugyot[2].argumentFlow[8].text",
+    "sugyot[2].argumentFlow[8].label",
+    "sugyot[2].argumentFlow[9].text",
+    "sugyot[2].argumentFlow[9].label",
+    "sugyot[2].argumentFlow[10].text",
+    "sugyot[2].argumentFlow[10].label",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two names exchanged)",
+   "quote": "through Shmuel's rule about what must be written",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "דאמר רב פפא האי מאן"
+   },
+   "problem": "Rav Pappa and Shmuel are exchanged through the topic: the rule that the seller of a note must write 'acquire it and all its lien' is Rav Pappa's, and the last explanation, cut off at the foot, is from Shmuel's statement.",
+   "fix": "Rav Pappa for the writing rule (second explanation); Shmuel for the cut-off third explanation."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en",
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of the wrong line",
+   "quote": "for if it is lost by accident, the borrower is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "איגנוב לא אחייבא ביה"
+   },
+   "problem": "The English of Rashi 9 and Rashi 38 is exchanged: line 9 says if it is stolen she is not obligated for it, but if she accepted; line 38 says for if lost by accident the borrower is exempt, 'One who borrows'.",
+   "fix": "Swap the two English lines back."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en",
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of the wrong line",
+   "quote": "and according to the first tanna, [he acquired it] even if he did not chop with it too",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "במאי קמיפלגי אי בלהוצאה ניתנה"
+   },
+   "problem": "The English of Rashi 20 and Rashi 44 is exchanged: line 20 asks what they disagree about, line 44 gives the first tanna's view about not chopping.",
+   "fix": "Swap the two English lines back."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (exempt / obligated)",
+   "quote": "the borrower became exempt to pay them to this one",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57
+    ],
+    "quote": "נתחייב הלוה לפורעם לזה"
+   },
+   "problem": "Rashi says the borrower became obligated to pay this one.",
+   "fix": "the borrower became obligated to pay them to this one."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 67,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Rav's statement that betrothal with a loan is not valid and the earlier objection are on 47a beyond the context lines shown."
+ ]
+}

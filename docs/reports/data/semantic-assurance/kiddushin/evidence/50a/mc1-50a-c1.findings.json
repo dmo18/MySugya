@@ -1,0 +1,266 @@
+{
+ "reviewId": "mc1-50a-c1",
+ "daf": "50a",
+ "pageReading": "1-2: continuing the source begun on 49b, 'he shall offer it' teaches that he is forced, yet 'by his will'. 2-6: he is forced until he says 'I want to'; proof that words in the heart are not words; rejected, he is content to have atonement. 7-11: the latter clause, a get and freeing slaves; rejected, it is a mitzvah to listen to the Sages. 11-15: Rav Yosef, 'I thought she was a kohenet', betrothed; Abaye rejects, a stringency. 15-18: Abaye from the Mishnah, 'it was in my heart', not betrothed; rejected, she cannot uproot his condition. 18-25: Rav Chiyya bar Avin, a case resolved from the agent told to bring from the window or box, the owner committed misuse; rejected, he wants to escape an offering; he could have said deliberate; no one makes himself wicked; he could have said 'I remembered', since then the agent alone commits misuse. No reply. 25-28: a seller who went up and could not settle, Rava in two versions. 28-30: a seller who did not go up, Rav Ashi in two versions, differing where something beyond his control arose on the way. 30-33: Mishnah, agent told to betroth in a place against told she is in a place. 33-39: Gemara, the same about a get, and why both are needed. 39-43: Mishnah, vows and blemishes, with a condition and without. 44-46: Gemara, the parallel in Ketubot and why each is taught. 46-48: Mishnah, two women for a perutah or one for less, even though he sent gifts afterward; cut off at the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].speaker",
+    "sugyot[0].display.whats",
+    "sugyot[0].misconceptions[1].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Chiyya bar Avin",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "אלא אמר רב יוסף מהכא"
+   },
+   "problem": "The proof from the man who says 'I thought she was from a kohen's family' is Rav Yosef's, not Rav Chiyya bar Avin's. Abaye answers Rav Yosef.",
+   "fix": "Rav Yosef"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[9].speaker",
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yosef",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "אלא אמר רב חייא בר אבין"
+   },
+   "problem": "The proof from the sender and the misuse of consecrated property is brought by Rav Chiyya bar Avin, not Rav Yosef.",
+   "fix": "Rav Chiyya bar Avin"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The first five proofs are each met with",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "אלא אמר רב חייא בר אבין"
+   },
+   "problem": "Only four proofs come before the sender proof: the offering, the get and freeing slaves, 'I thought she was', and 'it was in my heart'. The sender proof is the fifth, and the next sentence counts it separately.",
+   "fix": "The first four proofs are each met with"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[13].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Rashi",
+   "quote": "that the owner is then liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "ובעל הבית פטור"
+   },
+   "problem": "Rashi says that the owner is exempt once he remembered, and the agent is liable. The text says the opposite and contradicts its own first sentence.",
+   "fix": "that the owner is then exempt"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "הוה ליה לומר נזכרתי"
+   },
+   "problem": "No halacha is stated in these lines. The sentence is the write-up's own takeaway presented as a ruling, on an analytical topic whose resolution says no answer appears here.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer, P17",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "מתני' האומר"
+   },
+   "problem": "These words are the opening of the Mishnah; the Gemara starts only on line 33.",
+   "fix": "Mishnah"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62
+    ],
+    "quote": "שם תמצאנה ואין זו קפידא"
+   },
+   "problem": "The explanation 'there you will find her, and he is not insisting' is Rashi's. The Gemara does not say it.",
+   "fix": "Rashi explains that"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47
+    ],
+    "quote": "אף על פי ששלח סבלונות לאחר מכאן"
+   },
+   "problem": "Nothing on the page mentions the Rambam, and no view or ruling has been stated yet when the amud ends.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "is taught, \"betrothed\", is said as a stringency, that she is not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "שכופין אותו. לקיים דברי נדרו"
+   },
+   "problem": "The English belongs to Rashi line 5. This line says that he is forced to fulfill his vow, and starts the comment on listening to the Sages.",
+   "fix": "he shall offer it\". \"That he is forced\" - to fulfill the words of his vow. \"Because it is a mitzvah to listen to the words of"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "to fulfill the words of his vow",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "דתני מקודשת לחומרא קאמר שאינה"
+   },
+   "problem": "The English belongs to Rashi line 2. This line says that 'betrothed' was taught as a stringency.",
+   "fix": "is taught, \"betrothed\", is said as a stringency, that she is not"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "gone up\" - and the matter depended on him, and his sale",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "מעות של הקדש ושגג בעל הבית"
+   },
+   "problem": "The English belongs to Rashi line 53. This line is about consecrated money and the owner's mistake.",
+   "fix": "money that was consecrated, and the owner made a mistake,"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "money that was consecrated, and the owner made a mistake,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53
+    ],
+    "quote": "ובדידיה קיימא מילתא ולא"
+   },
+   "problem": "The English belongs to Rashi line 18. This line says that going up depended on him, so his sale is not void.",
+   "fix": "gone up\" - and the matter depended on him, and his sale"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "now that the owner is obligated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "השתא דאיפטר בע\"ה"
+   },
+   "problem": "The Hebrew says that the owner has become exempt, which is why the misuse falls on the agent.",
+   "fix": "now that the owner is exempt"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 622,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Cross references to other tractates (Me'ilah, Gittin, Ketubot, Bekhorot) could not be opened; they were judged from this page and general knowledge only.",
+  "Hebrew letters against a printed Vilna page."
+ ]
+}

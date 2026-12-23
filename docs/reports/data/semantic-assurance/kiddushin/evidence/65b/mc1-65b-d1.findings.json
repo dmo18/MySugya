@@ -1,0 +1,296 @@
+{
+ "reviewId": "mc1-65b-d1",
+ "daf": "65b",
+ "pageReading": "Lines 1-5: the end of a sentence from 65a (Beit Shammai: we do not / say that seclusion witnesses are intercourse witnesses); Beit Hillel say it, and concede for a woman divorced from betrothal, as he is not accustomed to her. Rashi 1-3: once seclusion is seen we presume he came to her for betrothal.\nLines 5-13: Rav Yitzchak bar Shmuel bar Marta in Rav's name: betrothal before one witness is of no concern even if both concede. Rabba bar Rav Huna: the Great Court (Rav) say so; other version, Rabba bar Rav Huna in Rav's name, and the Great Court is Rabbi.\nLines 14-22: Rav Achadvoi bar Ami objects from two men, a woman and a bundle: she needs two bills and collects her ketubah; it must be one witness for each man. Lines 22-27: rejected, a contradicted single witness is not believed; all agree she is permitted to others; the bills are for collecting from the bundle, following Rabbi Meir that movables are pledged to a ketubah.\nLines 27-34: what came of it? Rav Kahana: no concern. Rav Pappa: concern. Rav Ashi challenges Rav Kahana: if learned davar davar from money, admission should be like a hundred witnesses. Rav Kahana: there it does not cost others, here it does (Rashi: relatives become forbidden). No ruling.\nLines 34-40: Mar Zutra and Rav Adda the Elder divided property and ask Rav Ashi if witnesses are only against retraction or make the matter take effect. Rav Ashi: witnesses were created only for liars.\nLines 40-48: Abaye: one witness says you ate forbidden fat and he is silent, believed; the Tanna exempts one who denies, so silence means believed. The same for pure items made impure. Line 48: a third statement of Abaye begins and is cut off; line 49 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: For Beit Hillel, witnesses of seclusion count as witnesses of intercourse",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "ובית הלל סברי אמרינן הן הן עדי יחוד הן הן עדי ביאה"
+   },
+   "problem": "The lines only report the views of Beit Shammai and Beit Hillel. No ruling is stated, and the topic's own resolution says no ruling is given.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three positions are set out",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אמרינן הן הן עדי יחוד הן הן עדי ביאה ובית הלל סברי"
+   },
+   "problem": "There are two positions, Beit Shammai's and Beit Hillel's. Beit Hillel's concession is part of their own view, not a third position.",
+   "fix": "The two positions are set out, and no ruling between them is given in these lines."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "רב פפא אמר חוששין לקדושיו"
+   },
+   "problem": "The view that we are concerned about the betrothal is Rav Pappa's, not Rav Ashi's. The step's own source note and the page summary name Rav Pappa.",
+   "fix": "Name Rav Pappa as the one who says that we are concerned."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Pappa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "אמר ליה רב אשי לרב כהנא מאי דעתיך"
+   },
+   "problem": "The challenge to Rav Kahana from a litigant's admission is made by Rav Ashi, not Rav Pappa.",
+   "fix": "Name Rav Ashi as the one who challenges Rav Kahana."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "התם לא קא חייב לאחריני הכא קא חייב לאחריני"
+   },
+   "problem": "Nothing here states or is a source for a rule about doubts. The lines only distinguish an admission that costs others from one that does not.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that here her relatives become forbidden to him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "שקרובותיה נאסרו בו וקרוביו נאסרין בה"
+   },
+   "problem": "The Gemara says only that here he causes loss to others. That the loss is the prohibition of relatives is Rashi's explanation.",
+   "fix": "Rashi explains that here her relatives become forbidden to him and his relatives become forbidden to her."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "when the witness is believed the offering is invalid",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52,
+     53
+    ],
+    "quote": "נאמן העד וכשר הקרבן"
+   },
+   "problem": "Rashi says the offering is valid. The first step of this same topic also says valid.",
+   "fix": "when the witness is believed the offering is valid"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "ותנא תונא אמר לו עד אחד אכלת חלב והלה אומר לא אכלתי פטור"
+   },
+   "problem": "This step is the Tanna's teaching, cited in support of Abaye, not Abaye's own statement. The step's label and the parallel step 5 say so.",
+   "fix": "Gemara, citing a Tanna"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed meaning",
+   "quote": "is exempt to her for a ketubah by his own word",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "מיחייב לה כתובה על פיו"
+   },
+   "problem": "Rashi says he is obligated to her for a ketubah by his own word; that is why she can collect from the bundle.",
+   "fix": "is obligated to her for a ketubah by his own word, and so too that one,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "that others make it known to him; and this is how we expound it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39
+    ],
+    "quote": "הכא קא חייבה לאחריני שקרובותיה"
+   },
+   "problem": "The English belongs to Rashi line 55, not to this line.",
+   "fix": "\"Here he causes loss to others\" - for her relatives"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "\"Here he causes loss to others\" - for her relatives",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55
+    ],
+    "quote": "שיודיעוהו אחרים והכי דרשינן לה"
+   },
+   "problem": "The English belongs to Rashi line 39, not to this line.",
+   "fix": "that others make it known to him; and this is how we expound it"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "our division is nothing: \"For liars\" - those who deny",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "רב מרי גרס אחים הוו על פי שנים"
+   },
+   "problem": "The English belongs to Rashi line 50, not to this line.",
+   "fix": "of Rav Mari\" is the reading; they were brothers: \"By the word of two\" -"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "of Rav Mari\" is the reading; they were brothers: \"By the word of two\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50
+    ],
+    "quote": "חלוקתנו כלום לשקרי הכופרים"
+   },
+   "problem": "The English belongs to Rashi line 41, not to this line.",
+   "fix": "our division is nothing: \"For liars\" - those who deny"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S3",
+   "rule": "P16",
+   "quote": "The page opens at the end of a statement of Beit Shammai's view: we do not say",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "אמרינן הן הן עדי יחוד"
+   },
+   "problem": "Beit Shammai's name and the word \"not\" stand only on 65a, and this field does not mark them as continued from there. The step and the background item do mark it, and the sentence mainly places the text.",
+   "fix": "The page opens at the end of a statement continued from 65a, which gives Beit Shammai's view: we do not say",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 529,
+  "rashiLinesChecked": 58,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "The Keritot, Ketubot and Yevamot page references in the shown English and in Rashi, and whether the source about the two men is a baraita: the cited texts are not in the packet.",
+  "The Hebrew letters against a printed Vilna page."
+ ]
+}

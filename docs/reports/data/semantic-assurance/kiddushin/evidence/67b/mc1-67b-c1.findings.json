@@ -1,0 +1,290 @@
+{
+ "reviewId": "mc1-67b-c1",
+ "daf": "67b",
+ "pageReading": "Lines 1-7: the Gemara finishes testing whether the Mishnah follows Rabbi Yehuda or Rabbi Yosei. For Rabbi Yehuda, \"any case\" of the latter clause adds a convert who married a mamzeret. For Rabbi Yosei it adds nothing (2-4). Reply: Rabbi Yehuda has the same difficulty with \"which is this\" of the latter clause, which only matches the first clause; so too \"any case\" for Rabbi Yosei (4-7). Left undecided between the two.\nLines 7-21: Ravin's report from Rabbi Yochanan: among the nations follow the male, after conversion follow the flawed of the two (7-9). A baraita explains the first half: the son of a man of the nations and a Canaanite woman may be bought as a slave (10-13), the son of a slave and a maidservant of the nations may not (14-17). Second half: not an Egyptian man with an Ammonite woman, who has no flaw (18-20), but an Ammonite man with an Egyptian woman, son after father, daughter after mother (20-21).\nLines 21-29: the Mishnah's \"any woman who cannot be betrothed to him\"; source: Rabbi Chiyya bar Abba in the name of Rabbi Yochanan (some: Rabbi Yannai), and Rav Acha son of Rava (some: Rabbi Yosei HaGelili): \"another man\", others and not relatives (21-24). Rabbi Abba objects: only the son; answer: the son has his own verse (24-26). Perhaps both verses are for the son, outset and after the fact; answer: the outset is learned a fortiori from a wife's sister (26-28). Perhaps both are for a wife's sister; conceded (28-29).\nLines 29-40: the Gemara extends from a wife's sister to other relations sharing karet and a sin offering (29-32); refuted for a brother's wife (permitted for a mitzvah) and a married woman (permitted in the lifetime of the one who forbids her) (32-36). Rabbi Yona, or Rav Huna son of Rav Yehoshua, cites the verse linking all the relations (36-39). \"If so\" opens and is cut off; line 40 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "which of the three views",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אי אמרת רבי יוסי היא"
+   },
+   "problem": "Only two views are weighed on these lines, Rabbi Yehuda and Rabbi Yosei.",
+   "fix": "which of the two views"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three phrases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "איידי דתנא רישא כל מקום"
+   },
+   "problem": "The Mishnah phrases discussed are two, \"any case\" and \"which is this\", and the text itself then names only two.",
+   "fix": "two phrases"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The baraita's words",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "כל שאין לה עליו קידושין"
+   },
+   "problem": "The quoted words are the Mishnah's, as the step's own speaker field and source note say; no baraita is quoted here.",
+   "fix": "The Mishnah's words"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Abba",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "דאמר רבי חייא בר אבא אמר ר' יוחנן"
+   },
+   "problem": "Rabbi Chiyya bar Abba reports in the name of Rabbi Yochanan. Rabbi Abba is the one who objects on line 24.",
+   "fix": "Rabbi Yochanan (speaker: \"Rabbi Chiyya bar Abba in the name of Rabbi Yochanan\"; text: \"Some report Rabbi Yochanan's teaching\")"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].display.whats",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "מתקיף לה רבי אבא"
+   },
+   "problem": "The objection that \"another\" excludes only the son is Rabbi Abba's, against the teaching of Rabbi Yochanan.",
+   "fix": "Rabbi Abba"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[8].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction",
+   "quote": "The Gemara disagrees",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "אין הכי נמי"
+   },
+   "problem": "The Gemara concedes: \"yes, it is indeed so\". The label says the opposite of the step's text.",
+   "fix": "The Gemara agrees"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "אין הכי נמי"
+   },
+   "problem": "The lines are an analysis of verses and state no halachic ruling. The write-up turns the Gemara's concession about how to read the verses into a ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "הוקשו כל העריות כולם לאחות אשה"
+   },
+   "problem": "Nothing on the page speaks of doubt or of treating doubts stringently. The verse is cited only for betrothal not taking hold with forbidden relations.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yona, or some say Rav Huna son of Rav Yehoshua",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "ילפינן מאחות אשה"
+   },
+   "problem": "The comparison by penalties is the Gemara's own unnamed answer. Rabbi Yona (or Rav Huna son of Rav Yehoshua) speaks only from line 36, with the verse that replaces this comparison.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "and the sons came to live here with their fathers;",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "תחיה כל נשמה: שבא על הכנענית"
+   },
+   "problem": "The English belongs to Rashi line 35. This line ends the verse \"you shall not let any soul live\" and opens the next comment.",
+   "fix": "let any soul live\": \"Who had relations with the Canaanite woman\" -"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "let any soul live\": \"Who had relations with the Canaanite woman\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "ובאו הבנים לגור כאן אצל אבותם"
+   },
+   "problem": "The English belongs to Rashi line 14. This line says that the sons came to live here with their fathers.",
+   "fix": "and the sons came to live here with their fathers;"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 opposite meaning",
+   "quote": "an Ammonite woman is forbidden at once",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48
+    ],
+    "quote": "דאילו עמונית שריא לאלתר"
+   },
+   "problem": "שריא means permitted. Rashi contrasts the Egyptian, forbidden until the third generation, with an Ammonite woman, who is permitted immediately.",
+   "fix": "whereas an Ammonite woman is permitted at once"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 opposite meaning",
+   "quote": "Those exempt to death",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62
+    ],
+    "quote": "חייבי מיתות. אשת אביו בסקילה"
+   },
+   "problem": "חייבי means liable, not exempt; Rashi goes on to say that a father's wife is punished by stoning.",
+   "fix": "Those liable to death"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-067b-l24].en"
+   ],
+   "severity": "S3",
+   "rule": "S2 gloss against Rashi, lowered for doubt",
+   "quote": "betrothal is ineffective only in the case of a prohibition that warrants court-imposed capital punishment",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-067b-l24",
+    "quote": "וְאֵימָא ״לְאַחֵר״ וְלֹא לְבֵן"
+   },
+   "problem": "The added gloss widens the objection to every capital prohibition. The Hebrew says only \"not to the son\", and Rashi (entry 59) explains: her husband's son, but other relatives not.",
+   "fix": "i.e., betrothal is ineffective only with her husband's son, but not with other relatives",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 476,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Whether the printed reading on Vilna line 28 (לא תקדש) or the pointed segment's reading (לא תפסי בה קידושין) is the better text: the two differ in wording, not in sense, and no scan or other witness is in the packet.",
+  "Rashi's references to other tractates and to Torat Kohanim, whose texts are not in the packet.",
+  "Whether related topic ids on 67a exist and fit, since that amud's write-up is not in the packet."
+ ]
+}

@@ -1,0 +1,266 @@
+{
+ "reviewId": "mc1-50b-c2",
+ "daf": "50b",
+ "pageReading": "Lines 1-2: end of Mishnah (she is not betrothed, he sent because of the first kiddushin; so too a minor who betrothed). Lines 2-12: Gemara explains why perutah, less than a perutah and minor cases are each needed. Lines 12-18: Rav Huna and Rabbah: we are concerned about gifts; Rabbah objects from the Mishnah, Abaye answers from its stated reason. Lines 18-25: second version, Rabbah brings the reason as support, Abaye reads it as 'not only'. Lines 25-31: Rav Pappa: depends on the order in the place; obvious; needed for majority and minority. Lines 31-39: Rav Aha bar Rav Huna asks Rava about a ketubah in the market; Rava answers; Rav Ashi: depends on the order; needed where scribes are uncommon. Lines 40-45: Mishnah, woman and daughter or sister at once; five women and figs; sisters not betrothed. Lines 45-52: Rami bar Hama from the verse; Rava objects from karet, verse is consecutive, Mishnah follows Rabbah; Rabbah's rule restated; Abaye's objection begins; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "When a first kiddushin was not invalid",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     6
+    ],
+    "quote": "אימא יודע שאין קידושין תופסין בפחות"
+   },
+   "problem": "The case is one where the first kiddushin did not take effect (less than a perutah, or a minor); the hint says it was not invalid.",
+   "fix": "When a first kiddushin was invalid, why are the gifts sent later not taken as a new kiddushin?"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "שלח וכן קטן שקידש"
+   },
+   "problem": "'And so a minor who betrothed' is the end of the Mishnah, before the Gemara opens; it is not a baraita.",
+   "fix": "Mishnah"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "חיישינן מסבלי והדר מקדשי לא חיישינן"
+   },
+   "problem": "Nothing on the page states a general rule about doubts or that this is its source; in the gifts-first place we are not concerned at all.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "In the three versions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "איכא דאמרי אמר רבה מנא אמינא לה"
+   },
+   "problem": "The page gives only two versions of the Rabbah and Abaye exchange (the first, and the one introduced by 'some say').",
+   "fix": "In the two versions"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S3",
+   "rule": "S3 speaker label",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "אמר רבה מנא אמינא לה"
+   },
+   "problem": "The words of this step are Rabbah's in the second version, reported by the Gemara; the label names only the Gemara.",
+   "fix": "Rabbah (second version)",
+   "doubt": true
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged)",
+   "quote": "asks Rav Ashi what the law is",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "בעא מיניה רב אחא בר רב הונא מרבא"
+   },
+   "problem": "Rava and Rav Ashi are exchanged throughout: Rav Acha bar Rav Huna asks Rava, Rava answers with the question about treating her as married, and Rav Ashi (line 35) gives the rule by local custom.",
+   "fix": "Question put to Rava; Rava answers; the custom rule is Rav Ashi's."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added later practice",
+   "quote": "This became the accepted practice in later generations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49,
+     50
+    ],
+    "quote": "קרא בזה אחר זה ומתניתין כדרבה"
+   },
+   "problem": "Nothing on the page says anything about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 P7 Rashi English of another line",
+   "quote": "scribe found in the town all the time",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19,
+     19
+    ],
+    "quote": "בלא קידושין דלא נחית לתורת"
+   },
+   "problem": "This line reads 'without kiddushin: that he did not turn to the law of'; the English shown belongs to line 30.",
+   "fix": "without kiddushin. \"Where he did not turn to the law of"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 P7 Rashi English of another line",
+   "quote": "without kiddushin. \"Where he did not turn to the law of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30,
+     30
+    ],
+    "quote": "הסופר מצוי בעיר תמיד ספרא הוא"
+   },
+   "problem": "This line reads 'the scribe found in the town all the time. It is a scribe'; the English shown belongs to line 19.",
+   "fix": "scribe found in the town all the time. \"It is a scribe"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 P7 Rashi English of another line",
+   "quote": "his wife, and it says that kiddushin does not take effect",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36,
+     36
+    ],
+    "quote": "היתה בגמרא מפרש מאי אתא"
+   },
+   "problem": "This line reads '[shemittah] it was: the Gemara explains what this comes'; the English shown belongs to line 45.",
+   "fix": "was.\" In the Gemara it explains what this comes"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 P7 Rashi English of another line",
+   "quote": "in the Gemara it explains what this comes",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45,
+     45
+    ],
+    "quote": "אשתו וקאמר אין קידושין תופסין"
+   },
+   "problem": "This line reads 'his wife, and it says kiddushin does not take effect'; the English shown belongs to line 36.",
+   "fix": "his wife, and it says that kiddushin does not take effect"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "how is he exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41,
+     41
+    ],
+    "quote": "בבת אחת כתיב היכי מיחייב"
+   },
+   "problem": "מיחייב means 'is he liable', the opposite of 'exempt'.",
+   "fix": "that the verse is written about both at once, how is he liable"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 190,
+  "rashiLinesChecked": 53,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "The Tosefta citation (Demai 8:10) in the shown English of l50 stands on the next amud and could not be verified here"
+ ]
+}

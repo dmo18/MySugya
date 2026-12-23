@@ -1,0 +1,209 @@
+{
+ "reviewId": "mc1-48a-d2",
+ "daf": "48a",
+ "pageReading": "Lines 1-7: Shmuel's rule (begun on 47b) that a seller of a note can still forgive it, even an heir; one side accepts it and one does not, or all accept it and they dispute whether a woman relies on the note. Lines 7-12: for an oral loan, whether Rav Huna's rule in Rav's name (transfer in the presence of all three) applies to a loan as well as a deposit. Lines 13-19: suggestion that Tannaim dispute betrothal with a loan, from the baraita of betrothal with a document (R. Meir no, R. Elazar yes, Sages appraise the paper); it must be a note of her own debt. Lines 19-25: Rav Nachman bar Yitzchak: a document without witnesses; signing versus handing-over witnesses, Sages in doubt. Lines 26-34: or written not for her sake, Reish Lakish's question and resolution from 'and she leaves and she becomes'. Lines 35-40: or written for her sake without her knowledge, Rava and Ravina versus Rav Pappa and Rav Sherevya. Lines 41-49: baraita of making jewelry (R. Meir betrothed once made, Sages only when money reaches her); suggestion that they dispute betrothal with a loan, answered that they dispute whether wages accrue from beginning to end; cut off at 'mar savar', line 50 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Shmuel (continued from 47b)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     8
+    ],
+    "quote": "על פה במאי פליגי"
+   },
+   "problem": "The question about the oral loan is the unnamed Gemara's own. Shmuel's statement ended with the rule about a sold note.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution",
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Gemara gives three explanations here for the note",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     7
+    ],
+    "quote": "ומר לית ליה דשמואל ואיבעית אימא"
+   },
+   "problem": "This amud gives two explanations for the note (one side rejects Shmuel's rule; all accept it and dispute a woman's reliance). The oral loan has two sides, not three (the quiz says 'the three sides').",
+   "fix": "The Gemara gives two explanations here for the note; quiz: What do the two sides disagree about in the case of an oral loan?"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].argumentFlow[6].text",
+    "sugyot[1].argumentFlow[11].text",
+    "sugyot[1].argumentFlow[12].speaker",
+    "sugyot[1].argumentFlow[12].text",
+    "sugyot[1].misconceptions[1].correction",
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged)",
+   "quote": "Rav Sherevya says that she is betrothed",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     14
+    ],
+    "quote": "ור' אלעזר אומר מקודשת"
+   },
+   "problem": "Rabbi Elazar and Rav Sherevya are exchanged through the topic. The Tanna who says she is betrothed and holds that witnesses to the handing over effect divorce is Rabbi Elazar (lines 14, 22); the amora who with Rav Pappa says she is not betrothed is Rav Sherevya (lines 37-40).",
+   "fix": "Rabbi Elazar in the baraita and its explanations; Rav Pappa and Rav Sherevya in the amoraic dispute."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (added general rule)",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "ויצאה והיתה מקיש הויה"
+   },
+   "problem": "The page derives only that a betrothal document must be written for her sake. It states no general rule about doubts.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that she means as pay for his work, since the gold is hers",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     64,
+     64
+    ],
+    "quote": "בשכר פעולתך שהזהב משלה הוא"
+   },
+   "problem": "This explanation is Rashi's. The Gemara and baraita do not say it.",
+   "fix": "Rashi explains that she means as pay for his work, since the gold is hers."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "לא דכולי עלמא מקדש במלוה אינה"
+   },
+   "problem": "The amud states no halachic ruling. This is an answer that deflects a suggestion, and it is cut off at the foot of the amud.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en",
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English exchanged between two lines)",
+   "quote": "betrothed to me\", and did not have witnesses sign it,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28,
+     28
+    ],
+    "quote": "דהא תניא לעיל"
+   },
+   "problem": "The English of Rashi 28 and Rashi 34 is exchanged. Line 28 says 'contradicts Rabbi Meir, for it was taught above'; line 34 says 'betrothed to me, and he did not have witnesses sign it'.",
+   "fix": "Swap the two English lines."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en",
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English exchanged between two lines)",
+   "quote": "the paper is appraised; if it is worth a perutah,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37,
+     37
+    ],
+    "quote": "דקאמר ר' אלעזר"
+   },
+   "problem": "The English of Rashi 37 and Rashi 47 is exchanged. Line 37 is about a get, where Rabbi Elazar says even though there are no; line 47 is 'the paper is appraised, if it is worth a perutah'.",
+   "fix": "Swap the two English lines."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "it is invalid, for the witnesses sign the get",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39,
+     39
+    ],
+    "quote": "כשר שאין העדים חותמים"
+   },
+   "problem": "Rashi says the get is valid, for the witnesses do not sign it (except for the benefit of society, line 40).",
+   "fix": "it is valid, for the witnesses do not sign the get"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 491,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Vilna print accuracy of the Hebrew letters and line breaks against a page scan",
+  "Sefaria verse numbering of Numbers 31 and Deuteronomy 24 checked from memory only, not against a source"
+ ]
+}

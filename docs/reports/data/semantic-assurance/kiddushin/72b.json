@@ -1,0 +1,129 @@
+{
+ "schemaVersion": "1.1",
+ "standardVersion": "1.2",
+ "module": "kiddushin",
+ "daf": "72b",
+ "candidateFingerprint": "2616a6e181637f981c9e29bd7c92c0b7c6ab4dbb3d0b1c3a46ae7f5a44106522",
+ "layerFingerprints": {
+  "writeup": "1a65d6b10767d015f3ea83bb3a05ed9e1dfcb94428a5dc645296a4d700785535",
+  "rashiEn": "3472c115169edc3ef1df88b1f4f66a5998ef31473989bd02ea768c6a14880ce1",
+  "rashiLink": "48e4d6ad7d4e4b8f01c38858b2e66c53a5e678445352be67ee7fe28adbf3075b",
+  "segmentEn": "9e0a06e67ef2aea237a52161d9c450652434c92b9cc6f9373b910655ca4595c7",
+  "layout": "bc2b5c065e964e5cf5507fcd7bebb7a53b0e8401568c3c478e64c4e1b5bc1a6f",
+  "rashiHe": "16dd70d3bbac4961b126c4f09459e9f5f154e600f14d68e11204be5938627334"
+ },
+ "reviews": [
+  {
+   "reviewId": "mc1-72b-d1",
+   "contextId": "aada13ef72fbe621d",
+   "role": "discovery",
+   "candidateFingerprint": "00469773c7fcfa6df4a60b8978443e9aedb90787e31b701a0016a0967703d404",
+   "reviewerModel": "opus",
+   "agentId": "aada13ef72fbe621d",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 3
+   },
+   "evidence": {
+    "findings": "d62afe7ef1eedb0a002c8adaae064bf4063a9bb439c635408e4ae75189244ae5",
+    "handback": "bcf744bc9b657ba054341441e511dadcb3b90f6f02aa34541aa3157423d128a7",
+    "key": "dcd0e3ad1f631f1e13e7cb46db893355461017f2e6514cfc933d3e7afcfcfad2"
+   }
+  },
+  {
+   "reviewId": "mc1-72b-c1",
+   "contextId": "aa88ca897a99627c8",
+   "role": "confirmation",
+   "candidateFingerprint": "2616a6e181637f981c9e29bd7c92c0b7c6ab4dbb3d0b1c3a46ae7f5a44106522",
+   "reviewerModel": "opus",
+   "agentId": "aa88ca897a99627c8",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 2
+   },
+   "evidence": {
+    "findings": "913d99cf3c4ecb91a914b35d52aa85e7856ee40b0fca5db40c2d2baffa7c645c",
+    "handback": "20644f2adf2a6e5f4055f3b91ddc3342ac3e9c0b2737a46ec0e5b44047ae6a1e",
+    "key": "c01dc17cee75ff39c5f597a1075370b11a68c5a313bd865dfaf7eb4bc8bd6467"
+   }
+  },
+  {
+   "reviewId": "mc1-72b-c2",
+   "contextId": "a57c3d809be1f7373",
+   "role": "confirmation",
+   "candidateFingerprint": "2616a6e181637f981c9e29bd7c92c0b7c6ab4dbb3d0b1c3a46ae7f5a44106522",
+   "reviewerModel": "sonnet",
+   "agentId": "a57c3d809be1f7373",
+   "seeds": {
+    "planted": 10,
+    "caught": 8
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "046f167201bfa1f1069a180acec71691c694c6b59b96def760d58fd9fb0346b3",
+    "handback": "d39d0f5450e2c12ef1839351576febc62f0599b3b9c044edbb5e590990b59364",
+    "key": "220220b90cb08814fba694be57077dbbca631adcbbccf14dc5cbefc2391cc636"
+   }
+  },
+  {
+   "reviewId": "mc1-72b-l1",
+   "contextId": "a04a874b905cc6ae3",
+   "role": "ledger",
+   "candidateFingerprint": "2616a6e181637f981c9e29bd7c92c0b7c6ab4dbb3d0b1c3a46ae7f5a44106522",
+   "reviewerModel": "opus",
+   "agentId": "a04a874b905cc6ae3",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "ledger": "f340abac06d9cbb69eec81a0fe269baab6687247c3cfbb0935bfd2b982c71b2b",
+    "handback": "7acd9218b077bb0a691084e8b9c39a479073fdabded1b0f8cfd3f808c4119e7b"
+   },
+   "ledgerEntries": 386,
+   "ledgerClaims": 570,
+   "ledgerCheck": "PASS"
+  }
+ ],
+ "adjudicationSha256": "71655051c64ddcd52a82dd6cbbe273bdabed283846fe02ee68f49301bc533d47",
+ "independentRulingsSha256": "eb254f8c6b8b2642a38ba941da344f253b6d5b6f59c613f650b8ad80cc0d8c57",
+ "openFindings": {
+  "S1": 0,
+  "S2": 0,
+  "S3": 3
+ },
+ "ownerLayerFlags": [
+  "mc1-72b-d1 F13 (S3), segments[kiddushin-072b-l15].en: The Gemara quotes the verse from \"and brought me\". \"Then a spirit lifted me up\" is in Ezekiel 11:1 but not in this Hebrew, and it is shown in bold as translated text.",
+  "mc1-72b-c1 F15 (S3), segments[kiddushin-072b-l15].en: The bold words translate the opening of Ezekiel 11:1, which the Gemara does not quote. The quotation starts at \"and brought me.\" The verse itself is right, so nothing changes in meaning."
+ ],
+ "limitations": [
+  "The Hebrew letters were compared with one scan of the Vilna page by program and by eye at the flagged spots, not letter by letter by a person.",
+  "The shown Sefaria English (owner layer) and the Hebrew layout were read by the reviewers but are flagged for the owner, not certified.",
+  "Planted errors are mechanical (names, numbers, direction, layer, bottom line, added sentence, exchanged or reversed Rashi lines). Real errors can be subtler, so recall on real errors is lower than recall on planted ones.",
+  "S3 (minor) findings that are left on the page are logged here; they do not fail a page under the standard."
+ ],
+ "notes": [
+  "New page: written from the Hebrew, then read in full a second time by another reader before the first measured version.",
+  "The first versions were each reviewed once; the two final reviews, on opus and sonnet, read exactly the final page. The lead ran on opus and the independent adjudicators on sonnet.",
+  "Minor (S3) findings that stay on the page are logged in the lead's and the independent adjudicator's rulings."
+ ]
+}

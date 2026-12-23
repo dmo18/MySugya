@@ -1,0 +1,280 @@
+{
+ "reviewId": "mc1-47a-d2",
+ "daf": "47a",
+ "pageReading": "Lines 1-3: Rava (begun 46b): the limit applies to 'with this and with this'; with 'with these' she eats her own. 3-11: baraita in support (acorn, pomegranate, nut or 'with these'; 'with this' x3; eating case). 11-25: Gemara analyses the first clause, concludes 'with these' explains it, and that she eats her own. 25-32: works for the one reading the latter clause (last one); for Rav and Shmuel the baraita follows Rabbi (piggul olive-amounts). 32-36: Rav: betrothal with a loan fails; suggested tannaitic dispute, rejected from the sale clause. 36-39: Rav Nachman for Rav Huna: maneh short a dinar. 39-43: Rabbi Elazar; one vs ninety-nine missing. 43-47: objection from a baraita (deposit vs loan); Rabbi Shimon ben Elazar in name of Rabbi Meir cut off; 47 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that this is the teaching",
+   "problem": "The Gemara's words do not say which teaching is limited; that identification is Rashi's.",
+   "fix": "Rashi explains that this is the teaching that...",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "לא שנו. היכא דאוכלת"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[9].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava (continued from 46b)",
+   "problem": "The answer that the baraita is explaining itself is the Gemara's, after the baraita brought in support of Rava; Rava does not say it.",
+   "fix": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "פירושי קא מפרש"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (name)",
+   "quote": "Rav and Rava both say",
+   "problem": "The two who place it on the first clause are Rav and Shmuel, not Rav and Rava.",
+   "fix": "Rav and Shmuel both say",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "אלא לרב ושמואל"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].argumentFlow[2].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (name)",
+   "quote": "Rav and Rava",
+   "problem": "Same name error: the Gemara names Rav and Shmuel.",
+   "fix": "Rav and Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "אלא לרב ושמואל"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name",
+   "quote": "an attack on Shmuel",
+   "problem": "Rashi says the question is not asked against Rava, not Shmuel.",
+   "fix": "an attack on Rava ... it is not against Rava",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "לרבא פרכינן אלא לעיל קאי"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "problem": "Nothing on the page or in Rashi says anything about later practice.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "אמר רב המקדש במלוה"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The page states no halachic conclusion, and the topic ends in an open, cut-off objection, so finalRuling must be empty.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "מיתיבי האומר"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "and the seller rejects",
+   "problem": "Rashi says the seller agreed (ונתרצה), which is why the buyer acquires.",
+   "fix": "and the seller agrees",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     63
+    ],
+    "quote": "ונתרצה לו קנה הלוקח"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "as [the Gemara] goes on to explain",
+   "problem": "This English belongs to another line; the Hebrew says that with 'with these', the first one she receives did not come to her hand as a loan, for once...",
+   "fix": "\"With these\" - when she receives the first one, it did not come to her hand as a loan, for once",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "באלו. מקבלת הראשונה"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "when she receives the first one",
+   "problem": "The Hebrew line says 'as it goes on to explain: This works, etc. It is not'.",
+   "fix": "as [the Gemara] goes on to explain: \"This works\", etc. - It is not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "כדמפרש ואזיל"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "no communal statement was taught",
+   "problem": "פרטא is an individual statement, the opposite of a communal (general) one.",
+   "fix": "in this baraita no individual statement was taught",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "לא תנא שום פרטא"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "during the slaughter of the offering",
+   "problem": "This English belongs to line 60; line 42 speaks of the ones she ate right away.",
+   "fix": "which she ate right away, saying that if there is",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "דאכלתנהו מיד נמי קאמר"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "which she ate right away, saying that if there is",
+   "problem": "This English belongs to line 42; line 60 is about the intention during slaughter in Zevachim.",
+   "fix": "during the slaughter of the offering: ... and for Rabbi Yehudah, who follows",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60
+    ],
+    "quote": "בשחיטת הזבח בין ששחט"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S3",
+   "rule": "S3 clause naming",
+   "quote": "In its first clause he names",
+   "problem": "The Gemara calls 'or if he said: with these' the latter clause (סיפא) of the pair, while this sentence places it in the first clause, against step 9.",
+   "fix": "The baraita first names an acorn, a pomegranate and a nut, and then says 'or if he said: with these'.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 67,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Tosafot and the printed page scan (not in packet)",
+  "Verse or Zevachim source beyond what Rashi on the page says"
+ ]
+}

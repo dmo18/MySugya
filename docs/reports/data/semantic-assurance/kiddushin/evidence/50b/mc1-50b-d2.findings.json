@@ -1,0 +1,233 @@
+{
+ "reviewId": "mc1-50b-d2",
+ "daf": "50b",
+ "pageReading": "Lines 1-2: end of the Mishnah from 50a: she is not betrothed, since he sent because of the first kiddushin; so too a minor who betrothed. Lines 2-12: Gemara explains why perutah, less than a perutah and minor are all needed. Lines 12-18: Rav Huna and Rabbah: we are concerned about gifts; Rabbah raises an objection from the Mishnah, Abaye answers from its reason. Lines 18-25: second version, Rabbah cites the reason as support; Abaye reads it as 'no need to say'. Lines 25-31: Rav Pappa: depends on local custom; majority case. Lines 31-39: Rav Aha bar Rav Huna asks Rava about a ketubah known in the marketplace; Rava; Rav Ashi by custom; scarce scribe. Lines 40-45: Mishnah: woman and daughter or sister at once; five women, two of them sisters; Sages: the sisters are not betrothed. Lines 45-50: Rami bar Hama's verse, Rava's karet objection; Rava: verse is one after the other, Mishnah as Rabbah. Lines 50-52: Rabbah's statement itself; Abaye's objection begins and continues on 51a.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[6].speaker",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Pappa said that we are concerned about gifts, and Rabbah said so too.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     13
+    ],
+    "quote": "רב הונא אמר חוששין לסבלונות"
+   },
+   "problem": "Rav Huna and Rav Pappa are exchanged through this topic. Line 13 has Rav Huna saying we are concerned about gifts; line 25 has Rav Pappa giving the ruling that depends on local custom. The summary and the source note have it correctly.",
+   "fix": "Rav Huna (with Rabbah) says we are concerned about gifts; Rav Pappa says it depends on the custom of the place."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].display.hint",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].argumentFlow[1].text",
+    "sugyot[3].visualizableElements[0].item",
+    "sugyot[3].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "five women, three of them sisters",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     42
+    ],
+    "quote": "ובהן שתי אחיות"
+   },
+   "problem": "The Mishnah says two of the five women were sisters, not three. The same wrong number appears as 'three sisters', 'the three become rival wives' and 'three different cases'.",
+   "fix": "Two of them sisters; two sisters; the two become rival wives; 'one after the other' and 'at once' are two different cases."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited to the Gemara)",
+   "quote": "The Gemara states that this case too comes from the verse, together with Rabbah's reasoning.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47,
+     49
+    ],
+    "quote": "מהאי קרא נפקי וכדרבה"
+   },
+   "problem": "Only Rashi says the case of both at once is also derived from this verse; the Gemara only says the Mishnah is as Rabbah said.",
+   "fix": "Rashi explains that this case too comes from the verse, together with Rabbah's reasoning."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / layer",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     45
+    ],
+    "quote": "ואמרו חכמים אין אחיות מקודשות"
+   },
+   "problem": "'The sisters are not betrothed' is the ruling of the Sages inside the Mishnah, before the Gemara opens.",
+   "fix": "Mishnah (the Sages)"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "שלח וכן קטן שקידש"
+   },
+   "problem": "'And so too a minor who betrothed' is the end of the Mishnah, not a baraita; the Gemara opens after it.",
+   "fix": "Mishnah"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "When a first kiddushin was not invalid",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "אבל קטן שקידש הכל יודעין שאין קידושי קטן כלום"
+   },
+   "problem": "The first kiddushin in these cases was invalid; 'not invalid' says it was valid.",
+   "fix": "When a first kiddushin was not valid, why are the gifts sent later not taken as a new kiddushin?"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added general rule beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     12
+    ],
+    "quote": "דקידושי קא משדר קא משמע לן"
+   },
+   "problem": "Nothing on the page states such a rule or says this case is its source; the Mishnah in fact rules she is not betrothed.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en",
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (helper English exchanged)",
+   "quote": "\"You are both betrothed to me\". \"They are not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "וקטן שקידש לאשמועינן בכולהו"
+   },
+   "problem": "The English of entries 5 and 33 is exchanged: entry 5 reads 'and a minor who betrothed, to teach us in all of them', entry 33 reads 'You are both betrothed to me. They are not'.",
+   "fix": "rashi[5]: and a minor who betrothed, to teach us in all of them. rashi[33]: \"You are both betrothed to me\". \"They are not"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en",
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (helper English exchanged)",
+   "quote": "Catchword: 'One who increases' - printed at the foot of the page",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47,
+     47
+    ],
+    "quote": "כי היו נמי בבת אחת"
+   },
+   "problem": "The English of entries 47 and 53 is exchanged: entry 47 is the comment on 'And the Mishnah', entry 53 is the catchword.",
+   "fix": "rashi[47]: \"And the Mishnah\" - when they were at once, too, rashi[53]: the catchword note."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "how is he exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41,
+     41
+    ],
+    "quote": "היכי מיחייב"
+   },
+   "problem": "היכי מיחייב means how is he liable, not exempt.",
+   "fix": "that the verse is written about both at once, how is he liable"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 53,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "The Tosefta Demai 8:10 citation in the shown English of segment l50: the source is not on the page.",
+  "Verse numbers Leviticus 18:18 and 18:29 checked from memory only."
+ ]
+}

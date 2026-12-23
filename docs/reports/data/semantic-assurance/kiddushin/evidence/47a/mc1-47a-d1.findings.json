@@ -1,0 +1,308 @@
+{
+ "reviewId": "mc1-47a-d1",
+ "daf": "47a",
+ "pageReading": "Lines 1-3: the limit on the teaching (Rava, named at the foot of 46b): it applies to 'with this and with this and with this'; with 'with these' she is betrothed even when eating, since she eats her own. 3-11: baraita supporting Rava, three clauses: acorn, pomegranate, nut or 'with these'; 'with this and this and this'; she took and ate, until one is worth a perutah. 11-15: what is the first clause? 'Or' is rejected, 'and' is rejected as identical to the next clause, so 'with these'. 16-19: but 'with these' seems a separate case; answer: it explains the first. 20-25: the last clause speaks of eating, the first does not distinguish eating from leaving, so with 'with these' she eats her own. 25-28: this suits the view (Rashi: Rabbi Ami) that the Mishnah's eating case refers to the latter clause and 'one' means the last. 28-30: for Rav and Shmuel, who refer it to the first clause, the baraita lists general statements, not individual ones. 31-32: it follows Rabbi, for whom both forms are individual statements. 32-33: Rav: betrothal with a loan is not valid, a loan is given to be spent. 33-35: is it a dispute of tannaim? 35-36: no, for they agree about a sale. 36-39: Rav Nachman reports Huna's explanation: a maneh short one dinar, and whether she is embarrassed to ask. 39-43: Rabbi Elazar's ruling about one dinar given for a maneh is not dependent on that dispute, since when ninety-nine are missing she is not embarrassed. 43-46: objection from a baraita: a deposit needs a perutah left, a loan does not. 46-47: Rabbi Shimon ben Elazar in the name of Rabbi Meir begins on a loan; cut off; line 47 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "It accepts \"or\" and \"and\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "היינו בזו ובזו ובזו"
+   },
+   "problem": "The Gemara rejects both readings: 'or' because he said 'or', and 'and' because that is the same as 'with this and with this and with this'. The text says it accepts them.",
+   "fix": "It rejects \"or\" and \"and\""
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "כל היכא דאמר לה באלו כי קא אכלה מנפשה קא אכלה"
+   },
+   "problem": "The lines conclude only that with 'with these' she eats her own. Nothing here speaks of doubt or of a general rule of stringency.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "fit three readings of an earlier teaching",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     28
+    ],
+    "quote": "הניחא למאן דאמר אסיפא קאי"
+   },
+   "problem": "Only two readings are given: it refers to the latter clause, or (Rav and Shmuel) to the first clause.",
+   "fix": "fit two readings of an earlier teaching"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "are read here in three ways",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "עד שיהא באחרונה שוה פרוטה"
+   },
+   "problem": "Only two ways are given, and the sentence itself lists only two.",
+   "fix": "are read here in two ways"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "the explanations of the baraita's case of a woman who was eating",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "דמתרצינן היתה אוכלת דמתני' לרב"
+   },
+   "problem": "Rashi says the question goes back to the explanations of 'she was eating' of our Mishnah, not of the baraita. It also contradicts the topic's whats.",
+   "fix": "the explanations of the Mishnah's case of a woman who was eating"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "אמר רב המקדש במלוה"
+   },
+   "problem": "The statement is Rav's own ruling, not a baraita.",
+   "fix": "Rav"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Huna, reporting Rav Nachman",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "אמר רב נחמן הונא חברין מוקים לה במילי אוחרי"
+   },
+   "problem": "Rav Nachman speaks and reports the explanation of his colleague Huna. The two are reversed, against the summary and the step's own text.",
+   "fix": "Rav Nachman, reporting Rav Huna"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Huna reports that Rav Nachman explains the dispute as another case",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "אמר רב נחמן הונא חברין מוקים לה במילי אוחרי"
+   },
+   "problem": "The reporter and the author of the explanation are reversed.",
+   "fix": "Rav Nachman reports that Rav Huna explains the dispute as another case"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "In Rav Nachman's explanation it is the missing dinar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "הונא חברין מוקים לה במילי אוחרי"
+   },
+   "problem": "The explanation is Rav Huna's; Rav Nachman reports it.",
+   "fix": "In Rav Huna's explanation it is the missing dinar"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "מיתיבי האומר לאשה התקדשי לי בפקדון"
+   },
+   "problem": "No line rules that the halacha follows Rav. An objection to Rav is still open at the foot of the amud. Since the topic is cut off here, the field should be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "refers to the communal statement",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "ואפרטא דהתקדשי התקדשי"
+   },
+   "problem": "פרטא is the individual statement, the opposite of a general one. 'Communal' reverses Rashi's point.",
+   "fix": "refers to the individual statement"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "of the whole maneh only a dinar, she is not embarrassed to ask for the maneh",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "באחת דברייתא היכי מיתרצי הא"
+   },
+   "problem": "The English belongs to Rashi line 66. This line asks how 'one of them' of the baraita is explained.",
+   "fix": "\"one of them\" of the baraita, how is it explained? For"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[66].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "\"one of them\" of the baraita, how is it explained? For",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     66
+    ],
+    "quote": "מכל המנה אלא דינר לא כסיפא לה"
+   },
+   "problem": "The English belongs to Rashi line 36. This line says she is not embarrassed to ask for the maneh, and that she is betrothed through the benefit of the forgiven loan.",
+   "fix": "of the whole maneh only a dinar, she is not embarrassed to ask for the maneh: \"Even if there is not left\", etc. - she is betrothed through that benefit, that he gives up to her what is owed by her:"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "an offering made valid by an intention to eat it too late",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61
+    ],
+    "quote": "הוי פיגול וחייבין עליו כרת"
+   },
+   "problem": "Piggul is an offering made invalid by such an intention; Rashi says one is liable to karet for it.",
+   "fix": "an offering made invalid by an intention to eat it too late"
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-047a-l31].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 loose gloss",
+   "quote": "or outside the boundaries of where it must be consumed",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-047a-l31",
+    "quote": "לָא שְׁנָא ״כְּזַיִת כְּזַיִת״"
+   },
+   "problem": "The added gloss defines piggul as including an intention to eat outside the boundaries. Rashi 60 and 61 tie piggul to following the first expression, which is 'tomorrow'. It does not affect the point made here.",
+   "fix": "Define piggul by the intention to eat after the appointed time only, and name the outside intention separately.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 413,
+  "rashiLinesChecked": 67,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page",
+  "Rashi's citation of Zevachim chapter 2 and the Old French and German words, beyond what the page shows"
+ ]
+}

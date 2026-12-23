@@ -1,0 +1,204 @@
+{
+ "schemaVersion": "1.1",
+ "standardVersion": "1.2",
+ "module": "kiddushin",
+ "daf": "73a",
+ "candidateFingerprint": "8fe4d9db6329a5475462fdfc4129248333ef6b9cdfcce7faea4b31eabd33ab18",
+ "layerFingerprints": {
+  "writeup": "6efbf30adc0887f66a3dfac755d4a48cf323835d23cfe50877b7f2f09d17c4e3",
+  "rashiEn": "d2b09925040b98ae34e83aa0858cbddd4d349041f06147f3ad4086466721446f",
+  "rashiLink": "491dff9540127f5a437d4a8fa9749965d17761dea8007e77069445aa9a7b1c35",
+  "segmentEn": "b28d2d4e1908de84a0fd13c354810a48c2ab2d4075f704eb9adb3b9eb11f94a8",
+  "layout": "be57838a0493c473244590e527ab9674a6ecf79c7cc3e6c4fade336e4f08fc01",
+  "rashiHe": "22df32172c8707fa68af642eb1393f4b6e93946eff372da013ad965544216d7b"
+ },
+ "reviews": [
+  {
+   "reviewId": "mc1-73a-d1",
+   "contextId": "af1ccd16829ecef49",
+   "role": "discovery",
+   "candidateFingerprint": "52dfb4651313e45b8c70f5d4aab433c3a1c7dfdf3539fece12e29825782eb0cf",
+   "reviewerModel": "opus",
+   "agentId": "af1ccd16829ecef49",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "ebb74b2b3a1aed1cfe9cfbabaf626635bb7943ec1494ba9d940fc4f7d308bc27",
+    "handback": "8fab4c95364b82bfddd824c1d7196ef28727a23da0bb69f07edb67b6ef927124",
+    "key": "77b640205fa07c7fabac740e31a746ccec8c906d145a2c2baaa876a90bd9ab65"
+   }
+  },
+  {
+   "reviewId": "mc1-73a-c1",
+   "contextId": "ae2580e48cf525da1",
+   "role": "discovery",
+   "candidateFingerprint": "bbd664af3a67ce4120ff8709002bfe347c95ce577bbd943940b3a478a786e49e",
+   "reviewerModel": "opus",
+   "agentId": "ae2580e48cf525da1",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "64408e27d41145b0a1e4e316cb7d5d81fb5f96f792419dc49e026ffb0078fc70",
+    "handback": "fdfca3e75904811c482f295743c3ab4ea56967c57551d21d2ff0a1d49811a4b4",
+    "key": "c7b87e7eb6513f6b5c09594d8b0e706383baa7ffd2f4fcc7b0933f7b400d4d3a"
+   }
+  },
+  {
+   "reviewId": "mc1-73a-c2",
+   "contextId": "a53659c8a18f42f99",
+   "role": "discovery",
+   "candidateFingerprint": "bbd664af3a67ce4120ff8709002bfe347c95ce577bbd943940b3a478a786e49e",
+   "reviewerModel": "sonnet",
+   "agentId": "a53659c8a18f42f99",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 1,
+    "S3": 0,
+    "ownerFlagged": 1,
+    "ownerFlaggedIds": [
+     "F13"
+    ]
+   },
+   "evidence": {
+    "findings": "6a11aca098a67dde18cede1dadb67ddcb6955bc234836808b91dae56fde99e46",
+    "handback": "da0f4323a689b1fb31558487d8fa351bee5df308ba65e2f13191763085767009",
+    "key": "ec1ca20b8c5bcc5b5222042bdbbf5e993d100d69dc4830993064196cbc2db456"
+   }
+  },
+  {
+   "reviewId": "mc1-73a-l1",
+   "contextId": "aa76776e4ce233caf",
+   "role": "ledger",
+   "candidateFingerprint": "bbd664af3a67ce4120ff8709002bfe347c95ce577bbd943940b3a478a786e49e",
+   "reviewerModel": "opus",
+   "agentId": "aa76776e4ce233caf",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "4350d2c82ad4d1569f1b66ffb0cea3441da4ca47264bec1eadc40c48354caee8",
+    "handback": "cad25e9116f41d37ea1d0144df3e764aee1a548f1a0a3e44b0b5359564f1ee00"
+   },
+   "ledgerEntries": 372,
+   "ledgerClaims": 580
+  },
+  {
+   "reviewId": "mc1-73a-c3",
+   "contextId": "a0f65f8431ba8e2f3",
+   "role": "confirmation",
+   "candidateFingerprint": "8fe4d9db6329a5475462fdfc4129248333ef6b9cdfcce7faea4b31eabd33ab18",
+   "reviewerModel": "opus",
+   "agentId": "a0f65f8431ba8e2f3",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "4660056886a02924dd8770bad7e6ca90238880afe5dcab42fc68e3d7b4583e37",
+    "handback": "2707afc7c7b247a84934cf88ad376767605043cb3f6279d06fd9fb025d2324f0",
+    "key": "771aa3181b95813e81e8684bac1f1f3f0aeb29cb20ca4f6ff44d7ed7a761b73a"
+   }
+  },
+  {
+   "reviewId": "mc1-73a-c4",
+   "contextId": "ad04ce5cc22be8fdd",
+   "role": "confirmation",
+   "candidateFingerprint": "8fe4d9db6329a5475462fdfc4129248333ef6b9cdfcce7faea4b31eabd33ab18",
+   "reviewerModel": "sonnet",
+   "agentId": "ad04ce5cc22be8fdd",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "c4689fb736610aaba3bb88868f0f49a1d8a7ac0b6bc3edeec3e1da6b355a65de",
+    "handback": "7729232af538fd9fbf04a7d0e1ef19f997cf7226bc727df6168c8804a1e99d89",
+    "key": "6cdd22a2704abf8f4be17bab3928c3a3edbb38e6b96937b1e7b28d0645c20a14"
+   }
+  },
+  {
+   "reviewId": "mc1-73a-l2",
+   "contextId": "ae9af281683e26914",
+   "role": "ledger",
+   "candidateFingerprint": "8fe4d9db6329a5475462fdfc4129248333ef6b9cdfcce7faea4b31eabd33ab18",
+   "reviewerModel": "opus",
+   "agentId": "ae9af281683e26914",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "ba1a8367e340804b57e4d999bc7d1eac6ca7e1e7166e7c9040e27d04eec1ca58",
+    "handback": "cbecc3cbf625e997fa9ad721800565b864a5248ee0b68fa981a9b0af541b2918"
+   },
+   "ledgerEntries": 372,
+   "ledgerClaims": 551,
+   "ledgerCheck": "PASS"
+  }
+ ],
+ "adjudicationSha256": "dcf217c3b924881ff37d58e0a89101509d4ff852c797bd9aaec4326cf6b66519",
+ "independentRulingsSha256": "36b1ecd84c69fcddf1d1af7698840640abffdfc8d2ce11a5db3526fd1f9345c7",
+ "openFindings": {
+  "S1": 0,
+  "S2": 0,
+  "S3": 0
+ },
+ "ownerFlaggedFindings": [
+  "mc1-73a-c2 F13"
+ ],
+ "ownerLayerFlags": [
+  "mc1-73a-c1 F15 (S3), segments[kiddushin-073a-l08].en: 'And similarly' is set in bold as translation, but the Hebrew has no such words. The sense is not changed; in the parallel segments 'Similarly' is plain.",
+  "mc1-73a-c2 F13 (S2), segments[kiddushin-073a-l16].en: The Aramaic means they loaded him with silks, not that they carried him on silk."
+ ],
+ "limitations": [
+  "The Hebrew letters were compared with one scan of the Vilna page by program and by eye at the flagged spots, not letter by letter by a person.",
+  "The shown Sefaria English (owner layer) and the Hebrew layout were read by the reviewers but are flagged for the owner, not certified.",
+  "Planted errors are mechanical (names, numbers, direction, layer, bottom line, added sentence, exchanged or reversed Rashi lines). Real errors can be subtler, so recall on real errors is lower than recall on planted ones.",
+  "S3 (minor) findings that are left on the page are logged here; they do not fail a page under the standard."
+ ],
+ "notes": [
+  "New page: written from the Hebrew, then read in full a second time by another reader before the first measured version.",
+  "The first versions were each reviewed once; the two final reviews, on opus and sonnet, read exactly the final page. The lead ran on opus and the independent adjudicators on sonnet.",
+  "Minor (S3) findings that stay on the page are logged in the lead's and the independent adjudicator's rulings.",
+  "The words טענוהו בשיראי are read in two ways. Our text names both; Sefaria's English keeps its recognised reading."
+ ]
+}

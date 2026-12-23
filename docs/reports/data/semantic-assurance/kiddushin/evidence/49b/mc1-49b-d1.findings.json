@@ -1,0 +1,286 @@
+{
+ "reviewId": "mc1-49b-d1",
+ "daf": "49b",
+ "pageReading": "1-3: continuing 49a, 'Torah' means midrash of the Torah; this is when he said 'I learn', but 'I am a tanna' requires halakha, Sifra, Sifrei and Tosefta. 3-7: a student need not be like Ben Azzai and Ben Zoma, only able to answer one matter of his learning, even in Kallah (Rashi: it has no depth). 7-10: a sage need not be like R. Akiva and colleagues. 10-13: strong, not like Avner and Yoav, but feared by his fellows. 13-16: rich, not like R. Elazar ben Charsom and R. Elazar ben Azarya, but honored by his townspeople. 16-20: righteous or wicked, betrothed even if the opposite, perhaps he had a thought of repentance or idol worship. 20-29: ten measures of wisdom, beauty, wealth, poverty, arrogance (Elam). 29-34: objection from Zechariah's two women, which R. Yochanan explains as flattery and arrogance that came down to Babylonia. 34-36: it came down here (Babylonia) and was drawn there (Elam); the wording 'build her a house' supports this. 36-38: objection that poverty is the sign of arrogance and is in Babylonia; answer: poverty in Torah, R. Yochanan: the little sister is Elam, which learned but did not teach. 38-45: rest of the list, strength to sleep. 45-50 Mishnah: untrue conditions in pairs; in all she is not betrothed even if she says she was willing in her heart; likewise when she misled him. 50-53 Gemara: a man sold property intending to go up to the Land of Israel and said nothing; Rava: matters in the heart are not matters. The Gemara asks for Rava's source and begins a suggestion, cut off at the foot (catchword יקריב).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "שמא הרהר דבר עבודת כוכבים בדעתו"
+   },
+   "problem": "Nothing on the page (Gemara or Rashi) mentions the Rambam or later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that this tractate has no depth to it.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "שאין עומק בה"
+   },
+   "problem": "The Gemara only says 'even in the tractate of Kallah'. That it has no depth is Rashi's comment.",
+   "fix": "Rashi explains that this tractate has no depth to it."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "אין אומרים כשמעון בן עזאי"
+   },
+   "problem": "The page states no halachic decision here. This is the takeaway of an explanatory discussion restated as a ruling the lines do not give.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three women",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "והנה שתים נשים יוצאות"
+   },
+   "problem": "The verse, and Rashi on it (שתי נשים), speak of two women, not three. The topic's own source note and scene also say two.",
+   "fix": "two women"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "\"here\" and \"there\" are three places",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "להכא נחית ואשתרבובי הוא דאשתרבובי להתם"
+   },
+   "problem": "Here and there are two places, Babylonia and Elam, as the next sentence of the same field says.",
+   "fix": "\"here\" and \"there\" are two places"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "Does that make the betrothal invalid?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49,
+     50
+    ],
+    "quote": "אעפ\"כ אינה מקודשת"
+   },
+   "problem": "The answer given is 'No... she is not betrothed'. With 'invalid' in the question, 'No' says the betrothal is valid, the reverse of the Mishnah, and the answer contradicts itself.",
+   "fix": "Does that make the betrothal valid?"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     52
+    ],
+    "quote": "מנא ליה לרבא הא"
+   },
+   "problem": "The Gemara asks about Rava in the third person: from where does Rava know this. Rava is not the one asking.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     52
+    ],
+    "quote": "אילימא מהא דתנן"
+   },
+   "problem": "The proposed source is the Gemara's own suggestion in answer to its question about Rava, not Rava's words.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "the province\", and so too Mordechai; and their generation was not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "מאחד מן המקומות: ואפילו במסכת כלה"
+   },
+   "problem": "The English belongs to Rashi line 38. This line explains 'in any place' and the tractate of Kallah.",
+   "fix": "in one of the places. \"And even in the tractate of Kallah\" - which has no depth to it, and it is a baraita,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "in one of the places. \"And even in the tractate of Kallah\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "המדינה וכן מרדכי ולא היו דורם"
+   },
+   "problem": "The English belongs to Rashi line 4. This line finishes the Daniel verse and speaks of Mordechai and their generation.",
+   "fix": "the province\", and so too Mordechai; and their generation was not"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "is permitted to her husband like a niddah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "אסורה לבעלה כנדה"
+   },
+   "problem": "The Hebrew says forbidden, not permitted.",
+   "fix": "is forbidden to her husband like a niddah."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "Mishnah. \"A resident of a town and was found to be a resident of a city\" - living in",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "אין משמש כל צרכו ואין מחזר על"
+   },
+   "problem": "The English belongs to Rashi line 49. This line says the arrogant man does not attend his teachers enough or review.",
+   "fix": "he does not attend [his teachers] as much as he needs, and does not go back over"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "he does not attend [his teachers] as much as he needs",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49
+    ],
+    "quote": "בן עיר ונמצא בן כרך"
+   },
+   "problem": "The English belongs to Rashi line 33. This line opens the comment on the Mishnah's town and city case.",
+   "fix": "Mishnah. \"A resident of a town and was found to be a resident of a city\" - living in"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-049b-l50].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 gloss",
+   "quote": "that which we learn</b> in a <i>baraita</i>",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-049b-l50",
+    "quote": "מֵהָא דִּתְנַן"
+   },
+   "problem": "The added word 'baraita' does not fit the formula on the page: דתנן ordinarily introduces a Mishnah. The page does not show the quotation itself.",
+   "fix": "from that which we learned:",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 460,
+  "rashiLinesChecked": 62,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Printed line 25 has רומיים קדמונים where the pointed segment has רומי, and printed line 32 has ותשאנה where the pointed segment has ותשנה; which text is right was not decided from the packet.",
+  "The identity of the source quoted after דתנן, which is on the next amud.",
+  "Hebrew letters against a printed Vilna, and the content of tractates that Rashi cites."
+ ]
+}

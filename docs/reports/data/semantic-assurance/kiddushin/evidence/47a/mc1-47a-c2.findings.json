@@ -1,0 +1,218 @@
+{
+ "reviewId": "mc1-47a-c2",
+ "daf": "47a",
+ "pageReading": "Lines 1-3: continuation of Rava (from 46b): the teaching applies only to 'with this and with this'; with 'with these' she is betrothed even while eating, since she eats her own. Lines 3-10: baraita (acorn, pomegranate, nut or 'with these'; 'with this and with this'; she took and ate). Lines 11-17: Gemara asks what the first case is and rejects 'or', 'and', and (at first) 'these'. Lines 18-25: the baraita is explaining itself; the first clause does not split eating from leaving, so with 'these' she eats her own. Lines 25-28: fits the view that the eating case is on the latter clause (last one). Lines 28-32: for Rav and Shmuel, the baraita is Rabbi's (individual statements). Lines 32-35: Rav, betrothal with a loan is void; proposed tannaitic dispute. Lines 35-36: rejected from the sale clause. Lines 36-39: Rav Nachman: Rav Huna explains it as a maneh short a dinar. Lines 39-43: Rabbi Elazar's ruling checked; short 1 versus short 99. Lines 43-46: objection from a baraita (deposit versus loan); Rabbi Shimon ben Elazar in Rabbi Meir's name begins and is cut off; line 47 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Elazar, reporting Rav Huna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "רב נחמן הונא חברין"
+   },
+   "problem": "Rav Nachman, not Rabbi Elazar, reports Rav Huna's explanation; the whats field also says 'Rabbi Elazar reports that Rav Huna explains'.",
+   "fix": "Rav Nachman, reporting Rav Huna"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[5].label",
+    "sugyot[2].argumentFlow[5].text",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Nachman's ruling",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "דאמר רבי אלעזר התקדשי לי במנה"
+   },
+   "problem": "The ruling about promising a maneh and giving a dinar is Rabbi Elazar's, not Rav Nachman's.",
+   "fix": "Rabbi Elazar's ruling / what Rabbi Elazar said / Rabbi Elazar says"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "ואלא הא דאמר רבי אלעזר"
+   },
+   "problem": "This question is asked by the Gemara about an amora's ruling; no baraita is speaking.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning (P7)",
+   "quote": "it refers to the communal statement",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "ואפרטא דהתקדשי התקדשי"
+   },
+   "problem": "Perata is the individual statement, the opposite of communal.",
+   "fix": "as well, and that it refers to the individual statement, \"be betrothed, be betrothed\","
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "It is an communal statement either way.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "כזית וכזית פרטא הוי"
+   },
+   "problem": "Rabbi says it is an individual statement (perata), not a communal one.",
+   "fix": "It is an individual statement either way."
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en",
+    "rashi[65].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "She is embarrassed to ask for it\" - and her mind did not rely on it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "הדיבור הקנה לה בתורת קידושין"
+   },
+   "problem": "The English of Rashi 5 and Rashi 65 is exchanged: line 5 says the speech conveyed it to her as kiddushin, and line 65 carries the comment on her embarrassment.",
+   "fix": "rashi 5: the words were finished, he gave it to her as kiddushin, ; rashi 65: the current English of rashi 5"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning (obligated/exempt)",
+   "quote": "exempt to keep it in business",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61,
+     62
+    ],
+    "quote": "ואינו חייב להעמידה"
+   },
+   "problem": "Rashi says the borrower is not obligated to keep it in business; with line 61 the English reads 'he is not exempt', the opposite.",
+   "fix": "obligated to keep it in business so that it will be available whenever he claims it from him; ..."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "הא מני רבי היא"
+   },
+   "problem": "Nothing on the page or in Rashi says how the Rambam rules.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "הא מני רבי היא"
+   },
+   "problem": "The topic states no ruling; it only explains how the baraita fits two views. The write-up fills in a halacha.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "the Gemara uses them to explain a Mishnah about kiddushin",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "הא מני רבי היא"
+   },
+   "problem": "Rabbi's view is used to explain the baraita, not a Mishnah (Rashi: the latter clause of the baraita is by a tanna who holds like Rabbi).",
+   "fix": "the Gemara uses them to explain a baraita about kiddushin"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 67,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Old French and German glosses in Rashi 11-12 checked only for sense",
+  "Zevachim cross-reference in Rashi 59 not verifiable from the packet"
+ ]
+}

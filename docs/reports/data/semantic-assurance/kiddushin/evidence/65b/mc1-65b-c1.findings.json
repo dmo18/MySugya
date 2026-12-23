@@ -1,0 +1,300 @@
+{
+ "reviewId": "mc1-65b-c1",
+ "daf": "65b",
+ "pageReading": "1-5: end of the answer begun on 65a: one side does not say that witnesses of seclusion are witnesses of intercourse; Beit Hillel do say it, but concede for one divorced from betrothal, since he is not accustomed to her. 5-8: Rav Yitzchak bar Shmuel bar Marta in Rav's name: betrothal before one witness is no concern even if both concede. 8-13: Rabba bar Rav Huna: the Great Court say so, meaning Rav; another version, he said it in Rav's name and the Great Court is Rabbi. 14-19: Rav Achadvoi bar Ami objects from a source: two men, a woman and a bundle, each claims all; she says both are her slaves; she needs two bills of divorce and collects her ketubah from the bundle. 19-22: with witnesses on both sides she could not say this, so it must be one witness each. 22-27: rejected: one contradicted witness is not believed; all agree she is permitted to others; the two bills are for collecting the ketubah from the bundle, following Rabbi Meir that movables are pledged. 27-34: what came of it: Rav Kahana no concern, Rav Pappa concern; Rav Ashi challenges Rav Kahana from davar-davar and a litigant's admission; he answers that here others lose. No ruling. 34-40: Mar Zutra and Rav Adda the Elder, sons of Rav Mari bar Isur, divided property and ask Rav Ashi if witnesses are needed; witnesses were created only for liars. 40-48: Abaye: one witness is believed on forbidden fat and on impurity when the other is silent, each supported by inference from a Tanna's case of denial (exempt). 48-49: a third statement of Abaye opens and is cut off; 49 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Rashi given as Gemara)",
+   "quote": "The Gemara states the reasoning: once people saw that she was secluded with him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "משראוה שנתייחדה עמו אין צריך להעיד על הביאה"
+   },
+   "problem": "The reasoning (no need to testify about intercourse; we presume he came to her for betrothal) is Rashi's comment. The Gemara on lines 1-3 only states the formula. Step 2 of the same topic credits it to Rashi.",
+   "fix": "Rashi explains the reasoning: once people saw that she was secluded with him"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice added)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     5
+    ],
+    "quote": "ומודים ודאי בנתגרשה מן האירוסין"
+   },
+   "problem": "Nothing on the page speaks of later practice; the lines only record the two views and the concession.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three men",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "שנים שבאו ממדינת הים"
+   },
+   "problem": "The source speaks of two men, not three. Step 4 and the memory anchor of the same topic say two men.",
+   "fix": "two men (and in the visual: \"Each of the two men\")"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[7].text",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three bills",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "צריכה שני גיטין"
+   },
+   "problem": "She needs two bills of divorce, one from each man, not three. The page summary and the source-link notes say two.",
+   "fix": "two bills (of divorce) in every place"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "these are my three slaves",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     18
+    ],
+    "quote": "אלו שני עבדי"
+   },
+   "problem": "The woman says \"these are my two slaves\", about the two men.",
+   "fix": "these are my two slaves"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabba bar Rav Huna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     14
+    ],
+    "quote": "מתיב רב אחדבוי בר אמי"
+   },
+   "problem": "The source about the two men is cited by Rav Achadvoi bar Ami as his objection, not by Rabba bar Rav Huna. The topic's own \"whats\" says so.",
+   "fix": "Rav Achadvoi bar Ami, citing a source"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[0].text",
+    "sugyot[3].argumentFlow[1].speaker",
+    "sugyot[3].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name (P8)",
+   "quote": "Rav Mari bar Isur the Elder",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "מר זוטרא ורב אדא סבא בני דרב מרי בר איסור"
+   },
+   "problem": "The names are exchanged: the brothers are Mar Zutra and Rav Adda the Elder, and their father is Rav Mari bar Isur. The text makes Rav Mari a brother and Rav Adda the father.",
+   "fix": "Mar Zutra and Rav Adda the Elder, the sons of Rav Mari bar Isur"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "They became pure",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "עד אחד אומר נטמאו"
+   },
+   "problem": "The witness says that the items became impure, not pure.",
+   "fix": "They became impure"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     46
+    ],
+    "quote": "ואמר אביי אמר לו עד אחד נטמאו טהרותיך והלה שותק נאמן"
+   },
+   "problem": "The page records Abaye's statements with support and states no halachic conclusion. The topic's resolution also says the third case is cut off at the end of the page, so under P3 the field must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en",
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 (English of two lines exchanged)",
+   "quote": "I am holding what is his and he what is mine, for ... in doubt: \"Rather, is it not with one witness\" - for each one,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11,
+     11
+    ],
+    "quote": "בספק: אלא לאו בעד אחד. לכל אחד"
+   },
+   "problem": "The English of Rashi 11 and Rashi 49 is exchanged. Line 11 says \"in doubt: Rather, is it not with one witness - for each one\"; line 49 (אני מחזיק בשלו והוא בשלי שאין) says \"I am holding what is his and he what is mine, for\".",
+   "fix": "Rashi 11: in doubt: \"Rather, is it not with one witness\" - for each one, / Rashi 49: I am holding what is his and he what is mine, for"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en",
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 (English of two lines exchanged)",
+   "quote": "witnesses? Because if he wants to go back and say, \"It was not ... for an oath, and here an oath does not apply:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17,
+     17
+    ],
+    "quote": "לשבועה והכא שבועה לא שייכא"
+   },
+   "problem": "The English of Rashi 17 and Rashi 43 is exchanged. Line 17 says one witness comes only \"for an oath, and here an oath does not apply\"; line 43 (עדים משום דאי בעי למיהדר ולומר לא) says \"witnesses? Because if he wants to go back and say, It was not\".",
+   "fix": "Rashi 17: for an oath, and here an oath does not apply: / Rashi 43: witnesses? Because if he wants to go back and say, \"It was not"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "the offering is invalid",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53,
+     53
+    ],
+    "quote": "העד וכשר הקרבן ואין כאן משום"
+   },
+   "problem": "Rashi says the offering is valid (kosher). The English says the opposite and contradicts the write-up of the topic.",
+   "fix": "the witness is, and the offering is valid, and there is no problem here of"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S3",
+   "rule": "P16",
+   "quote": "The word \"not\" that belongs to Beit Shammai's view is not printed on this page",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "אמרינן הן הן עדי יחוד"
+   },
+   "problem": "A field other than the background item describes a word that stands only on the previous amud. It mainly places the text, so it is minor.",
+   "fix": "The page starts in the middle of a sentence begun on 65a (see the background note), so the opening words can be misread if taken alone.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 560,
+  "rashiLinesChecked": 58,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "relatedSugyot id kiddushin-065a-s04: the topic list of 65a is not in the packet",
+  "The tractate page references added in the shown English (Karetot 11b, 12a) and in Rashi (Ketubot 80b, Yevamot 87b): those pages are not in the packet",
+  "The Hebrew letters against a printed Vilna page"
+ ]
+}

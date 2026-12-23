@@ -1,0 +1,239 @@
+{
+ "reviewId": "mc1-50a-d2",
+ "daf": "50a",
+ "pageReading": "L1-6: continued from 49b, proof from 'yakriv oto': he is forced until he says I want; rejected, we testify he is content to have atonement. L7-11: proof from gittin and slaves; rejected, mitzvah to listen to the Sages. L11-15: Rav Yosef, mistaken betrothal (kohenet/leviah, poor/rich), betrothed; Abaye: perhaps as a stringency. L15-18: Abaye, 'it was in my heart'; perhaps she cannot uproot his condition. L18-22: Rav Chiyya bar Avin, agent told to bring from window or box, owner committed me'ilah. L22-25: perhaps to escape an offering; could have said deliberate; one does not make himself wicked; could have said I remembered (mishnah: owner remembered, agent not, agent commits me'ilah). No answer. L25-28: seller who went up and could not settle, Rava, two versions. L28-30: seller who did not go up, Rav Ashi, two versions; difference is an ones on the way. L30-33: Mishnah, agent and place. L33-39: Gemara, same for get, why both. L39-43: Mishnah, vows and blemishes. L44-46: Gemara, ketubot and kiddushin. L46-48: Mishnah, two women for a perutah or one for less, sivlonot sent after; cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "In one version Rav Ashi says that whoever goes up intends to live there",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "אמר רבא כל דסליק אדעתא למידר"
+   },
+   "problem": "Rava and Rav Ashi are exchanged throughout the topic. Rava speaks in the first case (lines 26-27) and Rav Ashi in the second (line 29, אמר רב אשי אי בעי סליק).",
+   "fix": "Rava for the first seller (step 2, first quiz); Rav Ashi for the second (step 5, coreMove, ahaMoment, misconception, second quiz, end of whats)."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[13].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     24
+    ],
+    "quote": "הוה ליה לומר נזכרתי"
+   },
+   "problem": "The objection 'he could have said I remembered' is the anonymous Gemara; no Abaye is named.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[13].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction (Rashi: owner exempt)",
+   "quote": "and that the owner is then liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "ובעל הבית פטור דכיון שנזכר לא"
+   },
+   "problem": "Rashi says that if the owner remembered, the owner is exempt and the agent is liable.",
+   "fix": "and that the owner is then exempt and the agent is liable"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The first five proofs are each met with",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "אלא אמר רב חייא בר אבין עובדא"
+   },
+   "problem": "Only four proofs (offering, get, Rav Yosef, Abaye) come before the proof from the sender brought by Rav Chiyya bar Avin.",
+   "fix": "The first four proofs are each met with \"perhaps it is different there\"."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "ודלמא שאני התם דלמיפטר נפשיה מקרבן"
+   },
+   "problem": "The topic is analytical and states no halachic ruling; the page says no such conclusion is followed as halacha.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice added)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "כנסה סתם ונמצאו עליה נדרים תצא שלא בכתובה"
+   },
+   "problem": "Nothing on the amud or in Rashi speaks of later accepted practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.learnerQuestion"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "the case that this baraita is about to judge",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     46
+    ],
+    "quote": "מתני' המקדש שתי נשים"
+   },
+   "problem": "The text is a Mishnah, not a baraita.",
+   "fix": "What is the case that this Mishnah is about to judge?"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en",
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says something else",
+   "quote": "\"The owner has committed misuse\" - for the agent carried out",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9,
+     9
+    ],
+    "quote": "צריכה גט אף משני"
+   },
+   "problem": "The English of Rashi 9 and Rashi 22 is exchanged. Line 9 is about needing a get from the second man too, and line 22 is 'the owner committed misuse, for the agent carried out'.",
+   "fix": "Swap the two English lines."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning (P7)",
+   "quote": "To obligated himself from an offering",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26,
+     26
+    ],
+    "quote": "למיפטר נפשיה מקרבן"
+   },
+   "problem": "למיפטר means to exempt himself, the opposite of obligate.",
+   "fix": "his mission. \"To exempt himself from an offering"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en",
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says something else",
+   "quote": "an unintentional act on his part; and the agent is liable, for he took",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39,
+     39
+    ],
+    "quote": "שגגה היא גביה ושליח חייב שהוציא"
+   },
+   "problem": "The English of Rashi 35 and Rashi 39 is exchanged: line 35 is 'I remembered, after I went to spend it', and line 39 is 'inadvertent for him, and the agent is liable'.",
+   "fix": "Swap the two English lines."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].label",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording (tense)",
+   "quote": "If he wants to, he goes up",
+   "problem": "אי בעי סליק is said of a past case; Rashi reads it as 'had he wanted, he would have gone up'. The present tense suggests he can still go.",
+   "fix": "If he had wanted to, he could have gone up"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 559,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "The '(62a)' location added in the shown English of kiddushin-050a-l11 (project correction) cannot be verified from the packet.",
+  "Me'ilah, Gittin, Ketubot and Bekhorot references were not checked against those texts."
+ ]
+}

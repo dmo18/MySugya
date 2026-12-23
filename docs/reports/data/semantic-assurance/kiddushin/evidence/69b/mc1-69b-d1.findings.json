@@ -1,0 +1,271 @@
+{
+ "reviewId": "mc1-69b-d1",
+ "daf": "69b",
+ "pageReading": "Lines 1-7: the verse begun on 69a (\"matters of dispute in your gates, and you shall rise and go up\") is finished; Rashi: it shows the Temple is higher than Eretz Yisrael. The Gemara asks for the source that Eretz Yisrael is higher than all lands and quotes Jeremiah 23:7-8 (\"who brought up\"). Lines 7-10: why does the Mishnah say \"went up from Babylonia\" and not \"to Eretz Yisrael\"? It supports R. Elazar: Ezra did not go up until he made Babylonia like clean fine flour. Lines 11-15: Abaye reads \"they went up\", by themselves; Rava reads \"they brought them up\". They dispute R. Elazar's statement (Abaye rejects, Rava accepts), or all accept it and dispute whether the separated people went willingly or by force. Lines 15-18: \"went up\" fits Shmuel (via Rav Yehuda) that all lands are dough to Eretz Yisrael and it is dough to Babylonia; for \"brought up\", they were known! Known to that generation, not to later ones. Lines 18-21: \"went up\" fits Ezra 8:15; for \"brought up\", they were careful! Careful about the unfit, not about the fit. Lines 21-23: priests, Levites, Israelites from Ezra 2:70. Lines 23-29: chalalim from the baraita of R. Yosei, \"great is chazakah\": families whose record was not found were removed from the priesthood, barred from the most holy things, yet left with the holy things of the border (Rashi: terumah). Lines 29-30: for the one who raises from terumah to lineage, they will be raised! Their status was weakened. Lines 30-31: then what is great? From rabbinic terumah to Torah terumah. Lines 31-35: or, even now only rabbinic terumah, which does not raise to lineage; what is great is that they kept it although there was now reason to decree. Lines 35-41: but the verse bars only the most holy things! It means neither what is called kodesh (terumah, Leviticus 22:10) nor what is called kodashim (Leviticus 22:12); the Master's reading of that verse is cut off at the foot, with the catchword on line 41.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "מסייע ליה לרבי אלעזר"
+   },
+   "problem": "The topic is a source for the height of Eretz Yisrael and an analysis of the Mishnah's wording. No line states a halachic ruling; the Gemara only says the wording supports Rabbi Elazar.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1, wrong layer: verses called Mishnahs",
+   "quote": "answers with the Mishnahs in Jeremiah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "לכן הנה ימים באים"
+   },
+   "problem": "The source quoted is a passage of verses in Jeremiah (23:7-8), introduced by \"as it is written\". There are no Mishnahs in Jeremiah.",
+   "fix": "...and answers with the verses in Jeremiah."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2, beyond the page: added general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "נהי דאיזהור בפסולים בכשירים לא איזדהור"
+   },
+   "problem": "The passage ends with the answer that care was taken about the unfit and not the fit. Neither the Gemara nor Rashi states any rule about treating doubts stringently.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].text"
+   ],
+   "severity": "S2",
+   "rule": "S2, wrong layer credited (Rashi given as Gemara)",
+   "quote": "The Gemara states that a report of their unfitness spread",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "יצא קול פסול עליהם"
+   },
+   "problem": "The Gemara says only \"they surely knew them\". The report of unfitness that went out, and everyone being careful, are Rashi's explanation.",
+   "fix": "Rashi explains that a report of their unfitness spread, and everyone who went up was careful about them."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[8].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "אלא למאן דאמר העלום"
+   },
+   "problem": "This is the anonymous Gemara's objection against the view \"they brought them up\", which is Rava's own view. Rava does not speak here, and the direction of the argument is reversed by naming him.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1, reversed term",
+   "quote": "it could not be permitted to them because in Babylonia they were presumed fit to eat it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "תרומה איני יכול לאסור עליכם מפני חזקתכם"
+   },
+   "problem": "Rashi says the opposite: terumah I cannot FORBID to you, because of your presumed status.",
+   "fix": "it could not be forbidden to them because in Babylonia they were presumed fit to eat it"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "ואיבעית אימא לעולם השתא נמי בדרבנן אכול"
+   },
+   "problem": "The Gemara gives two answers, not three: they moved from rabbinic to Torah-law terumah, or (ואיבעית אימא) they ate only rabbinic terumah then and now. The fields give \"three accounts\", \"three answers\", \"three meanings\" and \"The three answers\", while listing only two; the rest of the screen also has two.",
+   "fix": "Change \"three\" to \"two\" in all four fields (\"two accounts\", \"two answers\", \"two meanings\", \"The two answers\")."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "are occupied with checking lineage, because the priests",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "אפרושי אפרושינהו. ומתוך שהופרשו"
+   },
+   "problem": "The English does not translate this line; it belongs to Rashi line 32. The Hebrew says \"They did separate them\", and since they were separated.",
+   "fix": "\"They did separate them\" - and since they were separated,"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "\"They did separate them\" - and since they were separated,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "עסוקין לבדוק ביוחסים לפי שהכהנים"
+   },
+   "problem": "The English does not translate this line; it belongs to Rashi line 18. The Hebrew says the people of Eretz Yisrael are occupied with checking lineage, because the priests [are found there].",
+   "fix": "are occupied with checking lineage, because the priests"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "we have nothing with which to touch the strings of the harps.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "יחוס הוא אצל בבל שנעשית בבל"
+   },
+   "problem": "The English does not translate this line; it belongs to Rashi line 50. The Hebrew continues \"a doubt of lineage next to Babylonia, for Babylonia was made\".",
+   "fix": "of lineage next to Babylonia, for Babylonia was made"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "of lineage next to Babylonia, for Babylonia was made",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50
+    ],
+    "quote": "אין לנו במה למשמש בנימי הכנורות"
+   },
+   "problem": "The English does not translate this line; it belongs to Rashi line 25. The Hebrew says the Levites have nothing with which to touch the strings of the harps.",
+   "fix": "we have nothing with which to touch the strings of the harps."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed meaning",
+   "quote": "They forbidden him to drink the wine of idol worshipers",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56
+    ],
+    "quote": "התירו לו יין של עובדי כוכבים לשתות"
+   },
+   "problem": "התירו means they permitted. Rashi derives the title Tirshata from this permission; the English says the opposite.",
+   "fix": "They permitted him to drink the wine of idol worshipers"
+  },
+  {
+   "id": "F13",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].argumentFlow[8].sourceRefs[0]"
+   ],
+   "severity": "S3",
+   "rule": "P2, first line of the right segment",
+   "quote": "But they were careful",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "מיזהר זהירי"
+   },
+   "problem": "The link names the right segment, but gives line 20; the words \"they were careful\" stand on line 21.",
+   "fix": "vilnaLine 21",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 500,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page (no scan in the packet).",
+  "Verse references and wording were checked from knowledge only; no Bible text is in the packet.",
+  "writeupFieldsChecked is a program count of the non-empty text values in the write-up, all of which were read."
+ ]
+}

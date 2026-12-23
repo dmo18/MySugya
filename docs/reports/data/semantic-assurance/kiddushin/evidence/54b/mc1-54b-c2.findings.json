@@ -1,0 +1,262 @@
+{
+ "reviewId": "mc1-54b-c2",
+ "daf": "54b",
+ "pageReading": "Lines 1: answer, two Tannaim over Rabbi Yehuda. 1-6: Ulla for bar Padda, Rabbi Meir: hekdesh used intentionally is desacralized, in error not; 'in error desacralized' said only about the offering; Gemara asks what offering then. 6-9: Ravin's version: said about eating. 9-13: Rav Nachman in the name of Rav Adda bar Ahava: halakha like Rabbi Meir on tithe, like Rabbi Yehuda on hekdesh, each with an unattributed teaching. 13-23: mishnah of fourth-year vineyard (Beit Shammai and Beit Hillel); Beit Hillel learn kodesh from tithe and so hold like Rabbi Meir. 23-26: mishnah of agent and storekeeper for Rabbi Yehuda. 26-31: challenge from redeeming second tithe given as gift; 31-33: answered, given as tevel. 34-37: challenge from fourth-year planting; 38-40: answered, given as bud, not like Rabbi Yosei who forbids a bud. 40-45: challenge from pulled tithe; 45-46: granted as Rabbi Yehuda, one unattributed versus two. 47-48: asks why number matters; 48-49: Rav Nachman bar Yitzchak: halakha like Rabbi Meir, taught in Bechirata. 50: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three Tannaim",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "תרי תנאי נינהו"
+   },
+   "problem": "The page says two Tannaim, not three. It also contradicts the step label and the summary.",
+   "fix": "two Tannaim"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling; P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "והלכה כר' יהודה בהקדש"
+   },
+   "problem": "The page states no ruling for Ravin's version of Rabbi Meir, and it rules like Rabbi Yehuda, not Rabbi Meir, about consecrated property.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[5].label",
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P8",
+   "quote": "in the name of Rabbi Meir",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "אמר רב אדא בר אהבה הלכה כר\"מ"
+   },
+   "problem": "Rabbi Meir and Rav Adda bar Ahava are exchanged throughout the topic. Rav Nachman speaks in the name of Rav Adda bar Ahava, and the halakha follows Rabbi Meir about second tithe (Beit Hillel hold like Rabbi Meir).",
+   "fix": "Rav Nachman, in the name of Rav Adda bar Ahava: the halakha follows Rabbi Meir about second tithe and Rabbi Yehuda about consecrated property."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer or speaker",
+   "quote": "Gemara, for Beit Hillel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "ב\"ש אומרים יש לו פרט ויש לו עוללות"
+   },
+   "problem": "This step is the mishnah's dispute, giving Beit Shammai's view as well as Beit Hillel's; it is not the Gemara speaking for Beit Hillel.",
+   "fix": "Gemara, citing a mishnah",
+   "doubt": true
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "הלכה כר' מאיר הואיל ותנן בבחירתא כוותיה"
+   },
+   "problem": "Nothing on the page or in Rashi speaks of any rule about doubt or stringency.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "a bud is permitted because it is fruit",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "דאמר סמדר אסור מפני שהוא פרי"
+   },
+   "problem": "Rabbi Yosei says a bud is forbidden, not permitted.",
+   "fix": "a bud is forbidden because it is fruit"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[7].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited to the Gemara)",
+   "quote": "The Gemara states that consecrated property is not acquired by pulling",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     67
+    ],
+    "quote": "אין הקדש נקנה במשיכה"
+   },
+   "problem": "The Gemara on lines 43-45 only quotes the verse and draws the inference; the statement about pulling is Rashi's.",
+   "fix": "Rashi explains that consecrated property is not acquired by pulling, while tithe that is an ordinary person's property is."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong content",
+   "quote": "this that was given to him is as if it is not his",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "כי תכלה לעשר"
+   },
+   "problem": "The English belongs to another line; this line is the verse 'When you finish tithing' and the opening of 'It has, as it is derived'.",
+   "fix": "\"When you finish tithing\" and so on. \"It has\" - as it is derived"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong content",
+   "quote": "When you finish tithing",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55
+    ],
+    "quote": "זה שניתן לו כאילו אינו שלו"
+   },
+   "problem": "The English belongs to another line; this line says that what was given to him is as if it is not his.",
+   "fix": "this that was given to him is as if it is not his, and no one"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong content",
+   "quote": "one who says elsewhere that they are considered as if they were separated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "חשיב להו דהלכה כמותן"
+   },
+   "problem": "The English belongs to another line; this line says Beit Hillel are treated so because the halakha follows them.",
+   "fix": "he considers them, for the halakha follows them. \"And like Rabbi"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong content",
+   "quote": "for the halakha follows them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "בעלמא כמי שהורמו דמיין"
+   },
+   "problem": "The English belongs to another line; this line speaks of the one who holds elsewhere that unseparated gifts are considered separated.",
+   "fix": "one who says elsewhere that they are considered as if they were separated, and he"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "are not exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47
+    ],
+    "quote": "ולא מחייבי"
+   },
+   "problem": "Rashi says the intentional ones are not liable for misuse; the English says they are not exempt, the opposite.",
+   "fix": "and are not liable"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 71,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Mishnah citations in the shown English were checked from memory only, not against a source.",
+  "The content of 54a beyond the context lines given."
+ ]
+}

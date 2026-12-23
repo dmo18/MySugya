@@ -1,0 +1,254 @@
+{
+ "reviewId": "mc1-74a-c2",
+ "daf": "74a",
+ "pageReading": "L1-3: why not look at who paid the seller? He took money from two people, one willingly and one against his will, unknown which. L3-6 (baraita continued from 73b): a judge is believed to say whom he found for and against, only while the litigants stand before him. L7-8: look at who holds the verdict? The documents were torn. Judge again? A case of shuda dedayanei. L9-12: Rav Nachman: midwife (at once), mother (seven days), father (always) are believed on the firstborn; baraita on yakir. L12-15: Rabbi Yehuda: a man is believed on his firstborn, and likewise on son of a divorcee or chalutza; Sages: not believed. L15-32: Abba Shaul calls a shetuki beduki; if the mother is examined, that is Rabban Gamliel, already taught (Mishnah: Rabban Gamliel and Rabbi Eliezer believe her, Rabbi Yehoshua does not; Shmuel: halacha like Rabban Gamliel). Answer: to fit her and her daughter; for the view that the daughter is fit anyway, Abba Shaul adds the case where most are unfit. Rava: halacha like Abba Shaul. L32-37 Mishnah: those barred may marry one another; Rabbi Yehuda forbids; Rabbi Eliezer permits only definite with definite; doubtful: shetuki, asufi, Kuti. L37-47 Gemara: whom is meant (the first clause already taught mamzer etc.), what does Rabbi Yehuda forbid (not definite with doubtful; not convert with mamzeret, as the Mishnah speaks of those barred). Rav Yehuda begins; catchword; left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].visualizableElements[0].item",
+    "sugyot[0].visualizableElements[2].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The other three are about the judge's verdict.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "מתרוייהו ואמר חד מדעתאי וחד בעל כורחי"
+   },
+   "problem": "Numbers are wrong: only two of the three questions concern the judge; the seller took money from two people (one willing, one not), not 'three payments, one from each of three people'; and nothing gives three litigants ('three litigants stand before him').",
+   "fix": "'The other two are about the judge's verdict.'; 'A seller holding two payments, one from each of two people.'; 'two litigants'."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added later practice beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15
+    ],
+    "quote": "וחכמים אומרים אינו נאמן"
+   },
+   "problem": "The page records the dispute of Rabbi Yehuda and the Sages and states no ruling; the Rambam is nowhere on it, and the topic's own resolution says the dispute is not decided.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged)",
+   "quote": "Rabban Gamliel and Shmuel say that she is believed.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     24
+    ],
+    "quote": "רבן גמליאל ור' אליעזר"
+   },
+   "problem": "Rabbi Eliezer and Shmuel are exchanged: the Mishnah's opinion is Rabban Gamliel and Rabbi Eliezer, and Rav Yehuda reports in the name of Shmuel that the halacha follows Rabban Gamliel.",
+   "fix": "'Rabban Gamliel and Rabbi Eliezer say that she is believed'; 'Shmuel rules like Rabban Gamliel'; step speaker 'Rav Yehuda, in the name of Shmuel'."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[9].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yehuda, in the name of Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "אמר רבא הלכה"
+   },
+   "problem": "The ruling that the halacha follows Abba Shaul is said by Rava, not by Rav Yehuda in the name of Shmuel; the step's own label says 'Rava's ruling'.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "Those of definite status with those of definite status are forbidden.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "ודאן בודאן מותר"
+   },
+   "problem": "Rabbi Eliezer permits definite with definite; the text says forbidden.",
+   "fix": "Those of definite status with those of definite status are permitted."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line not stated on the page",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     36
+    ],
+    "quote": "ודאן בספיקן וספיקן בודאן וספיקן בספיקן אסור"
+   },
+   "problem": "The Mishnah gives Rabbi Eliezer's view as one of three and nothing on the page says the halacha follows it; the topic's resolution says the Mishnah does not decide.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].misconceptions[1].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "the baraita does not teach about a convert with a mamzeret",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "גר בממזרת קתני כל"
+   },
+   "problem": "The wording under discussion is the Mishnah's ('all who are forbidden to enter the congregation'), not a baraita's.",
+   "fix": "The Gemara answers that the Mishnah does not teach about a convert with a mamzeret."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed meaning",
+   "quote": "All who are permitted to enter the congregation",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47
+    ],
+    "quote": "כל האסורין לבא בקהל"
+   },
+   "problem": "The Hebrew says 'all who are forbidden', the English says 'permitted'.",
+   "fix": "Mishnah: \"All who are forbidden to enter the congregation"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "Abba Shaul say, like his words.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "שזה היה רגיל אצלו יותר לזה נתן"
+   },
+   "problem": "The English belongs to line 32; this line says that this one was more often with him, so he gave to this one.",
+   "fix": "that this one was more often with him; to this one he gave.\""
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "that this one was more often with him; to this one he gave.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "אבא שאול אומר כדבריו"
+   },
+   "problem": "The English belongs to line 19; this line is 'Abba Shaul says, in accordance with his words' and the lemma 'and he is a priest'.",
+   "fix": "Abba Shaul says, like his words.\" \"And he is a priest\" -"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "are fit in relation to her\" - such as an unmarried woman where most of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "וכיון שפסק כן אם בא לחזור אינו"
+   },
+   "problem": "The English belongs to line 42; this line says that once he has ruled so, if he comes to retract, he may not.",
+   "fix": "And once he has ruled so, if he comes to go back on it, he may not"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "And once he has ruled so, if he comes to go back on it, he may not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "כשרים אצלה. כגון פנויה ורוב"
+   },
+   "problem": "The English belongs to line 20; this line explains 'fit in relation to her', for example an unmarried woman where most of...",
+   "fix": "are fit in relation to her\" - such as an unmarried woman where most of"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 409,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "The bracketed page number 72b in rashi[66] (the cited page is not in the packet).",
+  "The Ketubot 13a citation in the shown English and Rashi's Ketubot references.",
+  "Verse numbers in II Kings and Deuteronomy checked from memory only."
+ ]
+}

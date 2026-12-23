@@ -1,0 +1,328 @@
+{
+ "reviewId": "mc1-67a-d1",
+ "daf": "67a",
+ "pageReading": "Lines 1-3 continue Rabbi Shimon's challenge to Rabbi Yochanan from the foot of 66b: a convert who married a mamzeret is betrothal without transgression, yet the child follows the flawed parent, by a baraita of Rabbi Yosei. Lines 3-6: Rabbi Yochanan replies that the Mishnah is Rabbi Yehuda's, who forbids the marriage. Lines 6-7: why not list it? 'Any case' of the latter clause includes it. Lines 7-8: or it is Rabbi Yosei's and 'which is this' excludes. Lines 8-11: is the list closed? A chalal with an Israelite woman; answered by Rabbi Dostai ben Rabbi Yehuda. Lines 12-14: an Israelite with a chalala; 'any case' of the first clause includes it. Lines 14-17: it could not be listed, since a chalala is not fit for a priest. Lines 17-20: Rabba bar bar Chana in Rabbi Yochanan's name, a second-generation Egyptian man and first-generation woman, son is third; included by 'any case'. Lines 20-21: for Rav Dimi he is second; excluded by 'which is this'. Lines 21-24: Ravin in Rabbi Yochanan's name, among nations follow the male, if converted the flawed of the two; excluded by 'which is this'. Lines 24-27: what is this? Granted if the Mishnah is Rabbi Yehuda's, the first clause's 'any case' includes the chalala and Rabba bar bar Chana's case, and 'which is this' excludes Rav Dimi and Ravin. The other side is left open. Line 28 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "a woman born of certain permitted unions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "ממזרת הולד ממזר"
+   },
+   "problem": "A mamzeret is born of certain forbidden unions, not permitted ones. The page's own glossary says forbidden, and the topic turns on her flawed lineage (הפגום).",
+   "fix": "a woman born of certain forbidden unions"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three cases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "והרי ישראל שנשא חללה"
+   },
+   "problem": "The topic raises two cases only: a chalal who married an Israelite woman (line 9) and an Israelite who married a chalala (line 12). The text says three marriages, three cases and three questions, then itself describes only two.",
+   "fix": "Two marriages outside the list; the two cases; the Gemara's two questions."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "the baraita's first clause",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "תנא כל מקום דרישא לאתויי"
+   },
+   "problem": "'Any case' and its first clause are words of the Mishnah, not of a baraita. Lines 8 to 17 cite no baraita.",
+   "fix": "belongs in the Mishnah's first clause"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Ravin, in the name of Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "ולרב דימי דאמר שני הוי"
+   },
+   "problem": "This step is the Gemara explaining the Mishnah according to Rav Dimi. Ravin is first cited afterwards, on lines 21 to 22.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.title",
+    "sugyot[3].display.whats",
+    "sugyot[3].display.hint",
+    "sugyot[3].learning.learnerQuestion",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].argumentFlow[1].label",
+    "sugyot[3].argumentFlow[1].text",
+    "sugyot[3].argumentFlow[2].label",
+    "sugyot[3].misconceptions[0].misconception",
+    "sugyot[3].misconceptions[0].correction",
+    "sugyot[3].visualizableElements[0].item",
+    "sugyot[3].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name through the topic",
+   "quote": "Rav Dimi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "בשלמא מתניתין רבי יהודה היא"
+   },
+   "problem": "The Gemara says 'granted, if you say the Mishnah is Rabbi Yehuda's'. The topic names Rav Dimi as the authority of the Mishnah throughout, exchanging the two sages.",
+   "fix": "Rabbi Yehuda wherever the topic says whose opinion the Mishnah follows."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.memoryAnchor",
+    "sugyot[3].argumentFlow[2].text",
+    "sugyot[3].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name",
+   "quote": "Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "איזו זו למעוטי דרב דימי ורבין"
+   },
+   "problem": "What 'And which is this?' excludes is the case of Rav Dimi (and Ravin), and Rashi 64 likewise says 'if he holds like Rav Dimi' about the Egyptian couple. The text names Rabbi Yehuda instead.",
+   "fix": "the cases of Rav Dimi and Ravin; 'If one holds like Rav Dimi'"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: later practice added",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "האי מאי אי אמרת"
+   },
+   "problem": "Nothing on the page speaks of any later practice. These lines are an open challenge about the Mishnah's wording.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 Bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "אי אמרת בשלמא מתניתין רבי יהודה היא"
+   },
+   "problem": "The lines state no ruling. They set out one side of a challenge that is cut off at the foot of the amud, as the topic's own resolution says.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "the flawed one: \"And which is this, and no more?\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "גר שנשא ממזרת דיש קידושין ואין עבירה"
+   },
+   "problem": "The English belongs to Rashi line 14. This line quotes the convert who married a mamzeret and begins 'for a convert is permitted'.",
+   "fix": "Gemara: \"A convert who married a mamzeret, where there is betrothal and there is no transgression\" - because a convert is permitted"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "because a convert is permitted",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "אחר הפגום: ואיזו זו ותו לא"
+   },
+   "problem": "The English belongs to Rashi line 1. This line ends the previous comment and opens the comment on 'And which is this, and no more?'.",
+   "fix": "the flawed one: \"And which is this, and no more?\" -"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "a first-generation Egyptian woman her son is second-generation",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "שיש קידושין ואין עבירה הולד הולך"
+   },
+   "problem": "The English belongs to Rashi line 65. This line has nothing about Egyptians.",
+   "fix": "there is betrothal and there is no transgression, the child follows"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[65].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "there is betrothal and there is no transgression, the child follows",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     65
+    ],
+    "quote": "מצרית ראשונה בנה שני אשמועינן"
+   },
+   "problem": "The English belongs to Rashi line 13. This line says that her son is second-generation and that 'And which is this?' of the Mishnah teaches us to exclude.",
+   "fix": "a first-generation Egyptian woman her son is second-generation, then \"And which is this?\" of our Mishnah lets us know to exclude"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "who says that a convert is permitted to a mamzeret",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57
+    ],
+    "quote": "דאמר גר אסור בממזרת"
+   },
+   "problem": "Rashi says that for Rabbi Yehuda a convert is forbidden (אסור) to a mamzeret. The English says the opposite.",
+   "fix": "who says that a convert is forbidden to a mamzeret"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].label"
+   ],
+   "severity": "S3",
+   "rule": "S3 imprecise label",
+   "quote": "The son of two Egyptian converts",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "מצרי שני. שנתגייר אביו"
+   },
+   "problem": "Rashi explains that the second-generation man is one whose father converted; only the woman converted herself. The label makes both parents converts, against the topic's own learningBlocker.",
+   "fix": "The son of an Egyptian couple, second-generation and first-generation",
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].argumentFlow[5].sourceRefs[1].vilnaLine"
+   ],
+   "severity": "S3",
+   "rule": "P2 line inside the named segment",
+   "quote": "16",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "לכהן מי חזיא"
+   },
+   "problem": "The words 'is she fit for a priest?' stand on line 17, the last line of the segment and shared with the next one; the link gives line 16.",
+   "fix": "17 (if the checker allows it)"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 395,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Talmud cross-references in Rashi (73a, 77a, Yevamot 78a) could not be checked from the packet.",
+  "The Hebrew letters were not compared with a scan of the printed page."
+ ]
+}

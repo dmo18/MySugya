@@ -1,0 +1,278 @@
+{
+ "reviewId": "mc1-46a-d2",
+ "daf": "46a",
+ "pageReading": "L1-3: the student's words seem right (Ulla, continued); Rava: Rav Huna's reason is that an orphan-like act was done in the father's lifetime. L3-17: Rav (her or her father can stop) v. Rav Asi (father, not she); Rav Huna or Chiya bar Rav objects from 'im maen yemaen'; Rav: it can be answered (seduced not for marriage); Gemara: need a verse? Rav Nachman bar Yitzchak: to make him pay the fine; Rav Yosef: that is what we learned, she needs kiddushin; Abaye: kiddushin with father's consent. L17-24 Mishnah: dates. L24-26 Rabbah: Rabbi Shimon. L26-43: to which case is eating; loan problem; Rabbi Yochanan; Rav and Shmuel first case; Rabbi Ami latter case, last date; Rava three conclusions, third cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].argumentFlow[5].speaker",
+    "sugyot[1].argumentFlow[6].speaker",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].misconceptions[1].correction",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yosef says that it teaches that the man pays the fine",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "אמר ר\"נ בר יצחק לומר שמשלם קנס כמפותה"
+   },
+   "problem": "Rav Nachman bar Yitzchak and Rav Yosef are swapped. Rav Nachman bar Yitzchak says the verse teaches the fine; Rav Yosef brings 'this is what we learned' (line 13), and Abaye answers Rav Yosef.",
+   "fix": "Rav Nachman bar Yitzchak gives the fine answer; Rav Yosef cites the teaching about kiddushin; Abaye answers Rav Yosef."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "she can retract before he disagrees",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "קודם שיתרצה האב"
+   },
+   "problem": "Rashi says she can retract before the father agrees, not before he disagrees.",
+   "fix": "she can retract before the father agrees, and then his agreement no longer helps"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong addition",
+   "quote": "is an admission [that he disagrees]",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "או שתיקתו הודאה"
+   },
+   "problem": "Rashi's second reading is that the father's silence is consent. The bracket says the opposite.",
+   "fix": "is consent."
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "to say that her father can prevent it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "בחדא שתיקה מרתח רתח"
+   },
+   "problem": "The English belongs to a different line (the line of rashi 18). This line says that at one silence he would be angry, but all this much.",
+   "fix": "[At] one silence he would be angry, but all this"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "about a single silence that he is angry; but this",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "למימר דאביה יכול לעכב"
+   },
+   "problem": "The English belongs to rashi 7. This line says 'Is a verse needed: to say that her father can prevent it'.",
+   "fix": "\"Is a verse needed\" - to say that her father can prevent it"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "\"be betrothed, be betrothed\". \"Rather, to the latter case\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "אלא לאשמועינן דכי מעכבא"
+   },
+   "problem": "The English belongs to rashi 42. This line says 'but to teach us that when she is the one who prevents it'.",
+   "fix": "but to teach us that when she is the one who prevents it"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "but to teach us that when she is the one who prevents it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "התקדשי התקדשי"
+   },
+   "problem": "The English belongs to rashi 23. This line reads 'be betrothed, be betrothed: Rather, to the latter case'.",
+   "fix": "\"be betrothed, be betrothed\". \"Rather, to the latter case\" -"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav and Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "רבי אמי אמר לעולם אסיפא"
+   },
+   "problem": "The latter-case explanation is Rabbi Ami's, not Rav and Shmuel's.",
+   "fix": "Rabbi Ami"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 derived ruling",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "לעולם אסיפא ומאי עד שיהא"
+   },
+   "problem": "The page states no halachic ruling; the text presents two explanations without deciding, as the resolution field also says.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "מאי טעמא דרב הונא"
+   },
+   "problem": "Nothing on the page or in Rashi says how the Rambam rules.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that he accepted the objection that an eaten date is a loan",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57,
+     58
+    ],
+    "quote": "מדקביל הך אתקפתא"
+   },
+   "problem": "It is Rashi, not the Gemara, that says Rabbi Ami accepted the objection.",
+   "fix": "Rashi says that he accepted the objection that an eaten date is a loan."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].argumentFlow[2].text"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "his silence is an admission",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "או שתיקתו הודאה"
+   },
+   "problem": "Here הודאה means consent or agreement; 'admission' is unclear.",
+   "fix": "his silence is consent"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S3",
+   "rule": "P8 names",
+   "quote": "Rabbi Yirmeya",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "דברי ר' ירמיה"
+   },
+   "problem": "The student is Rav Yirmeya bar Abba (45b lines in context); 'Rabbi Yirmeya' can be read as a different sage. Rashi's abbreviation is the source.",
+   "fix": "Rav Yirmeya bar Abba",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 64,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "External facts such as the Rambam's ruling"
+ ]
+}

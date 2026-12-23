@@ -1,0 +1,270 @@
+{
+ "reviewId": "mc1-70b-c1",
+ "daf": "70b",
+ "pageReading": "Lines 1-4: continuing from 70a, Rav Yehuda quotes Shmuel: one does not send greetings to a woman; Rav Nachman: through her husband; Rav Yehuda: Shmuel said not at all. Rav Nachman's wife (Rashi: Yalta) sends to him: release him, so he does not make you like any am haaretz. 4-11: Rav Nachman asks why he came; Rav Yehuda says you sent a summons; Rav Nachman: I do not even know your speech, would I summon you? He shows the document; Rav Nachman: since you came, state your case so people do not say Sages flatter each other. 11-15: why the ban? He vexed the Sages' agent. Then flog him, as Rav did. I did something greater. 15-18: why proclaim him a slave? He calls people slaves, and a baraita and Shmuel (disqualifies with his own flaw). Objection: that is to suspect, not to proclaim; no reply. 18-21: the litigant claims Hasmonean descent; Rav Yehuda quotes Shmuel that whoever says so is a slave. 21-24: objection from Rabbi Abba, Rav Huna, Rav: a scholar is heeded only if he said it before the case; answer: Rav Mattana stands with me. 24-28: Rav Mattana comes after thirteen years and reports the same, with the girl on the roof. 28-29: she fell and died; he was proclaimed a slave. 29-33: contracts torn; they go to stone Rav Yehuda; he threatens to reveal the houses of dove and raven; they drop the stones and a blockage arises in the Malka River. 33-37: Rav Yehuda in Pumbedita, Rava in Machoza (five groups), Rav Yehuda on Govaei and Durnunita, Rav Yosef on Bei Kubei. 37-41: Rav Yehuda quoting Shmuel on the 400 or 4000 slaves of Pashchur ben Immer and brazen priests; Abaye: they sit in the row of Nehardea; disagrees with Rabbi Elazar (Hosea 4:4); undecided. 41-44: Rabbi Avin bar Rav Adda in the name of Rav: no testimony about one who marries an unfit woman (Psalms 122:4). 44-47: Rabbi Chama son of Rabbi Chanina: the Presence rests only on families of lineage (Jeremiah). 47-50: Rabba bar Rav Huna: extra level of Israel over converts, by the order in the verses. 50-53: Rabbi Chelbo: converts are hard for Israel like sapachat (Isaiah 14:1, Leviticus 14:56). 53: Rabbi Chama bar Chanina begins a statement, cut off; 54 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 mistranslation",
+   "quote": "and it held back the flow of the water. \"Atma.\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "אהיה אני שליח לדבר"
+   },
+   "problem": "Rashi 3 says \"I will be the messenger for the matter\" and opens the comment on not greeting a woman at all. The English shown is that of Rashi 47, about the river.",
+   "fix": "I will be the messenger for the matter. \"One does not send greetings to a woman at all.\" - For he accustoms"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 mistranslation",
+   "quote": "I will be the messenger for the matter.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47
+    ],
+    "quote": "ומנע את מהלך המים"
+   },
+   "problem": "Rashi 47 says the blockage held back the flow of the water and opens the comment on \"atma\". The English shown is that of Rashi 3, about sending greetings.",
+   "fix": "and it held back the flow of the water. \"Atma.\" -"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 mistranslation",
+   "quote": "the letter of summons.\" - He took out the document",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "פטור אותו מלפניך"
+   },
+   "problem": "Rashi 5 explains \"release his quarrel\": let him go from before you, this is the wording of the Gemara. The English shown is that of Rashi 14, about the summons.",
+   "fix": "Let him go from before you. This is the wording of the Gemara,"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 mistranslation",
+   "quote": "Let him go from before you. This is the wording of the Gemara,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "דיסקא דאזמנותא. הוציא שטר"
+   },
+   "problem": "Rashi 14 is about the letter of summons: he took out the document. The English shown is that of Rashi 5.",
+   "fix": "the letter of summons.\" - He took out the document"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 reversed term",
+   "quote": "and he is exempt to lashes.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "וחייב מלקות"
+   },
+   "problem": "Rashi says that one who disgraces the agent is liable to lashes. The English says exempt, the opposite.",
+   "fix": "and he is liable to lashes. \"For Rav would flog one who vexed"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number; also S2 same-screen contradiction",
+   "quote": "Which of Rav Yehuda's three acts against the man",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15
+    ],
+    "quote": "מאי טעמא אכריז מר עליה"
+   },
+   "problem": "The lines give two acts against the man, the ban (line 12) and the proclamation (line 15). Flogging was not done. The coreMove of the same topic also counts only the ban and the proclamation.",
+   "fix": "Which of Rav Yehuda's two acts against the man does Rav Nachman still question at the end, and on what ground?"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "a person born of certain permitted unions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "יהודה בר פפא ממזירא"
+   },
+   "problem": "A mamzer is a person born of certain forbidden unions, as the page glossary itself says. \"Permitted\" reverses the meaning and contradicts the glossary.",
+   "fix": "a person born of certain forbidden unions"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "אמר רב יוסף האי בי כובי"
+   },
+   "problem": "The statement about Bei Kubei is by Rav Yosef, as the step text itself says. Abaye speaks only on line 39.",
+   "fix": "Rav Yosef"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1/S2 wrong layer",
+   "quote": "cites the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "שנא' ועמך כמריבי כהן"
+   },
+   "problem": "Rabbi Elazar cites a verse (Hosea 4:4), introduced by \"as it is stated\", not a Mishnah. The step and the source note of this same topic call it a verse.",
+   "fix": "cites the verse"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[0].speaker",
+    "sugyot[3].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Avin bar Rabbi Chanina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "אמר רבי אבין בר רב אדא"
+   },
+   "problem": "The Hebrew names Rabbi Avin bar Rav Adda. The patronymic was exchanged with that of the other speaker of this topic.",
+   "fix": "Rabbi Avin bar Rav Adda"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].argumentFlow[2].speaker",
+    "sugyot[3].argumentFlow[3].speaker",
+    "sugyot[3].misconceptions[1].correction",
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Chama son of Rav Adda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44
+    ],
+    "quote": "ר' חמא ברבי חנינא"
+   },
+   "problem": "The Hebrew names Rabbi Chama son of Rabbi Chanina. The patronymic was exchanged with that of the other speaker of this topic.",
+   "fix": "Rabbi Chama son of Rabbi Chanina"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45
+    ],
+    "quote": "אין משרה אלא על משפחות מיוחסות שבישראל"
+   },
+   "problem": "Nothing in lines 41 to 47 speaks of doubts or of a rule to treat them stringently. The sentence adds a general rule the page does not state.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47
+    ],
+    "quote": "אמר רבה בר רב הונא זו"
+   },
+   "problem": "The topic is a comparison of verses with no ruling, and its last statement is cut off on this amud. No line says that the halacha follows anything, so the bottom line must be empty.",
+   "fix": "Leave finalRuling empty."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 763,
+  "rashiLinesChecked": 71,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "The shown English numbers the Jeremiah verse on line 46 as 30:25; chapter division there differs between editions, and this cannot be settled from the packet.",
+  "The Hebrew letters were not compared with a scan of the printed page."
+ ]
+}
