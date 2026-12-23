@@ -9934,7 +9934,7 @@ const DAF_CONTENT = {
   "45a": {
     canonicalRef: "Kiddushin 45a",
     daf: "45a",
-    summary: "The amud opens with an agreed rule that a father may sell his daughter, when she is a widow, to a High Priest. The next question is how she became a widow, since a man does not sell his daughter into servitude after betrothing her. Rav Amram answers in the name of Rabbi Yitzchak that she was widowed from betrothal by designation. The Gemara then turns to a woman who came for yibum before the brother of the man who died. Rav Huna says in the name of Rav that she makes a refusal for the brother's ma'amar (his betrothal of her) but not for his bond, so with ma'amar she needs a get, chalitzah (the release from yibum) and refusal, and without it only chalitzah. The amud ends with two people drinking wine in Babylonia: one gives the other a cup to betroth the other's daughter to his own son, and Ravina's words about it are cut off at the foot of the amud.",
+    summary: "The amud opens with an agreed rule that a father may sell his daughter, when she is a widow, to a High Priest. The next question is how she became a widow, since a man does not sell his daughter into servitude after betrothing her. Rav Amram answers in the name of Rabbi Yitzchak that she was widowed from betrothal by designation. The Gemara then turns to a girl who was betrothed without her father's knowledge, and who came for yibum before the brother of the man who died. Rav Huna says in the name of Rav that she makes a refusal for the brother's ma'amar (his betrothal of her) but not for his bond, so with ma'amar she needs a get, chalitzah (the release from yibum) and refusal, and without it only chalitzah. The amud ends with two people drinking wine in Babylonia: one gives the other a cup to betroth the other's daughter to his own son, and Ravina's words about it are cut off at the foot of the amud.",
     sugyot: [
       {
         id: "kiddushin-045a-s01",
@@ -10665,7 +10665,7 @@ const DAF_CONTENT = {
       {
         he: "קידושי יעוד",
         translit: "kiddushei yi'ud",
-        en: "Betrothal by designation. Rashi explains that it takes hold through the labor she owes her master, and not through her father."
+        en: "Betrothal by designation. Rashi explains, for the view of Rabbi Yosei son of Rabbi Yehuda, that it takes hold through the labor she owes her master, and not through her father."
       },
       {
         he: "מאמר",
