@@ -1,0 +1,236 @@
+{
+ "reviewId": "mc1-53b-d1",
+ "daf": "53b",
+ "pageReading": "Lines 1-2: end of the unit from 53a. 'Is it not understood by itself?' (Rashi: Israel is compared to terumah, so terumah is also holy to the Lord). Ravin the Elder answers before Rav: the verse says 'hu', as it is it shall be (Rashi: about tithe).\nLines 3-5: Mishnah quoted. Hekdesh: Rabbi Meir, on purpose betrothed, in error not; Rabbi Yehuda, the reverse.\nLines 5-9: Rabbi Yaakov heard from Rabbi Yochanan two things: error with tithe for Rabbi Yehuda, error with hekdesh for Rabbi Meir, no betrothal in either. One because she does not want it, one because neither does; he does not know which is which.\nLines 9-13: Rabbi Yirmeya: tithe, she objects (trouble of the road), he is pleased; hekdesh, both object to its being made ordinary through them (Rashi: a forbidden thing).\nLines 14-20: Rabbi Yaakov: the opposite is more reasonable. Tithe, both object (his reason: mishap on the road); hekdesh, only she objects. Not decided.\nLines 20-23: Rava asks Rav Chisda whether the money becomes ordinary; Rav Chisda: she is not betrothed, how would it?\nLines 23-24: Rav Chiyya bar Avin asks Rav Chisda about a sale; Rav Chisda: there too he did not acquire.\nLines 25-29: objection to Rav Chisda from the storekeeper dispute (Rashi: Mishnah in Me'ilah): all agree that if he spent it there is misuse.\nLines 29-32: answer: Rabbi Meir spoke within Rabbi Yehuda's view; for himself there is no misuse. Rabbi Yehuda: no, like a money changer.\nLines 32-33: 'Rav said' and the catchword; the statement is left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara (continued from 53a)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "תרגמה רבין סבא"
+   },
+   "problem": "The reading 'as it is, it shall be' is Ravin the Elder's own answer before Rav, in one sentence with the previous step. It is not the Gemara's question continued from 53a.",
+   "fix": "Ravin the Elder, before Rav"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (one case turned into a general rule)",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "איפכא מסתברא"
+   },
+   "problem": "Nothing in lines 3 to 20 or in Rashi states a rule about treating doubts stringently. The lines only discuss which reason fits which case.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, against Rashi",
+   "quote": "Rashi explains that this is a permitted thing.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "שהוא דבר איסור"
+   },
+   "problem": "Rashi says that making consecrated property ordinary is a forbidden thing, which is why neither of them is pleased with it.",
+   "fix": "Rashi explains that this is a forbidden thing."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: Both reasons that Rabbi Yaakov heard",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "ולא ידענא הי מינייהו"
+   },
+   "problem": "The lines state no halachic conclusion. The topic's own resolution says these lines do not decide between Rabbi Yirmeya and Rabbi Yaakov, so the bottom line must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].argumentFlow[5].speaker",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Chiyya bar Avin",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "בעא מינה רב חייא בר אבין מרב חסדא"
+   },
+   "problem": "Rav Chisda and Rav Chiyya bar Avin are exchanged through the whole topic. Rava asks Rav Chisda, and Rav Chisda answers; Rav Chiyya bar Avin then asks Rav Chisda about a sale, Rav Chisda answers, and Rav Chiyya bar Avin raises the objection. The page summary and the source notes have it right, so the screen also contradicts itself.",
+   "fix": "Exchange the two names in all listed fields: step 1 'Rava, to Rav Chisda'; steps 2 and 4 'Rav Chisda'; step 3 'Rav Chiyya bar Avin, to Rav Chisda'; step 5 'Rav Chiyya bar Avin, citing Rabbi Meir and Rabbi Yehuda'; step 6 'Rav Chiyya bar Avin'; whats, coreTension, takeaway and quiz question name Rav Chisda as the one who answers."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Rashi explains that this is a baraita about consecrated money",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57
+    ],
+    "quote": "משנה היא במעילה"
+   },
+   "problem": "Rashi says it is a Mishnah in tractate Me'ilah, not a baraita.",
+   "fix": "Rashi explains that this is a Mishnah in Me'ilah about consecrated money that the Temple treasurer left with someone."
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English belongs to another line",
+   "quote": "for we say that she is not betrothed by an error with consecrated property, according to Rabbi Meir.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "אין אשה מתקדשת בהן: חדא לפי"
+   },
+   "problem": "The English is that of entry 51. This line says that a woman is not betrothed with them, and opens the comment 'One, because'.",
+   "fix": "that a woman is not betrothed with them. \"One, because"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English belongs to another line",
+   "quote": "that a woman is not betrothed with them. \"One, because",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "הא קאמרינן דאינה מקודשת בשגגת הקדש לרבי מאיר: מעות מהו"
+   },
+   "problem": "The English is that of entry 13. This line says that she is not betrothed by an error with consecrated property according to Rabbi Meir, and opens the comment on the money.",
+   "fix": "for we say that she is not betrothed by an error with consecrated property, according to Rabbi Meir. \"The money, what about"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "this one would be exempt for it to an offering for misuse",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52
+    ],
+    "quote": "וזה יתחייב בהן קרבן מעילה"
+   },
+   "problem": "The Hebrew says that he would be obligated in an offering for misuse, not exempt.",
+   "fix": "and this one would be obligated for it in an offering for misuse"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English belongs to another line",
+   "quote": "he spent it, neither this one nor that one committed misuse, for there is no misuse with money, only with food.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57
+    ],
+    "quote": "שהן שם הקדש עליהם: חנוני כבעל הבית. משנה היא במעילה גזבר"
+   },
+   "problem": "The English is that of entry 64. This line says that the name of consecrated property is on the money wherever it is, and that the storekeeper text is a Mishnah in Me'ilah.",
+   "fix": "where it is, the name of consecrated property is on it. \"A storekeeper is like a householder\" - this is a Mishnah in [tractate] Me'ilah: a treasurer"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[64].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English belongs to another line",
+   "quote": "where it is, the name of consecrated property is on it.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     64
+    ],
+    "quote": "הוציא לא מעל לא זה ולא זה שאין מעילה במעות אלא באוכלין"
+   },
+   "problem": "The English is that of entry 57. This line explains Rabbi Meir's 'for me' and 'for you': there is no misuse with money, only with food.",
+   "fix": "he spent it, neither this one nor that one committed misuse, for there is no misuse with money, only with food. \"For you\" - who hold that there is misuse with money. \"Concede to me at least that a storekeeper is like a householder\" - and he committed misuse, and not the treasurer,"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 351,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 10
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page.",
+  "The text of the Me'ilah Mishnah itself, which is not in the packet; checked only against Rashi."
+ ]
+}

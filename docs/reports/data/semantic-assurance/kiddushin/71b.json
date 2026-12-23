@@ -1,0 +1,223 @@
+{
+ "schemaVersion": "1.1",
+ "standardVersion": "1.2",
+ "module": "kiddushin",
+ "daf": "71b",
+ "candidateFingerprint": "bbdb1f608e0f36a3f0258037fa1bfe235d7ba738f456f6b1874077b7d8210f8d",
+ "layerFingerprints": {
+  "writeup": "7e7d10028d179c0bbf427585d0ae6ceba3b1f81afcaf45fa5786ac0ab89fec49",
+  "rashiEn": "99b2ca44ebb093663da3e227e2a83b6ad1a121868bb565fb1ec6332f122dfcd0",
+  "rashiLink": "f58bbbee98be9e8a44d1f090d7277082a415de672363886b818bb7abe8781389",
+  "segmentEn": "3b42bc21a639a5691a0d4aa54e5187da31d7d03631defd15c1969654e68df16c",
+  "layout": "40a698dd52af17edc67ab1e5ef8f01a82005bb84af208dad91db1987c74fa268",
+  "rashiHe": "d2f69ca9a0af4c3c3ac0d6edd7d9c605f4919c11e21a7efd55ee66f4934b48c5"
+ },
+ "reviews": [
+  {
+   "reviewId": "mc1-71b-d1",
+   "contextId": "ab2e99fcd3e135cfa",
+   "role": "discovery",
+   "candidateFingerprint": "88c2c9c67493b6242031bb18b3325bf55dd43c904e3cc1984fef190d5e141403",
+   "reviewerModel": "opus",
+   "agentId": "ab2e99fcd3e135cfa",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0,
+    "ownerFlagged": 3,
+    "ownerFlaggedIds": [
+     "F14",
+     "F15",
+     "F16"
+    ]
+   },
+   "evidence": {
+    "findings": "2f479721bbd8cab974f76d122cb7b4fe99ede8d280d1c082daa9e2817060a959",
+    "handback": "abd5b056470974ce58d55d0ba0d924f552cfa5155be4a655e28b105601db1354",
+    "key": "6f5463bb9fa68e454b1664918cf4277c746fe0eccc84fd74f6354307dd2654fe"
+   }
+  },
+  {
+   "reviewId": "mc1-71b-c1",
+   "contextId": "a48fbd76fcca60a79",
+   "role": "discovery",
+   "candidateFingerprint": "cdf28792e6d0a3999ed3d86664f890d0fe3d9682bb70a1c6137bfe3c0a3488c0",
+   "reviewerModel": "opus",
+   "agentId": "a48fbd76fcca60a79",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0,
+    "ownerFlagged": 3,
+    "ownerFlaggedIds": [
+     "F15",
+     "F16",
+     "F17"
+    ]
+   },
+   "evidence": {
+    "findings": "2ea288b37f3574221464b4abab984f564abdf6e5b5474f571280da662d5121c1",
+    "handback": "fec62c600805e28ea7c79daa2147467800612e2b37a24954568736d2cd8bfae7",
+    "key": "e72733703b257d4570e74dfeca33b2309a48fde5260e1fd491a591cd33188afc"
+   }
+  },
+  {
+   "reviewId": "mc1-71b-c2",
+   "contextId": "a6894ccceeef1aa16",
+   "role": "discovery",
+   "candidateFingerprint": "cdf28792e6d0a3999ed3d86664f890d0fe3d9682bb70a1c6137bfe3c0a3488c0",
+   "reviewerModel": "sonnet",
+   "agentId": "a6894ccceeef1aa16",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 2,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "4a7847ce84daa420b456718b31d33bbfb73a8aa9c80329ade740923fa2be42fd",
+    "handback": "f91944549c699dfb52a6b0fdee72e90e0a2d7d58fbbcc37b3ec6fb517dafd792",
+    "key": "3aac42cf62a560867954dfcd4dfc8dca502594becb0927a958369cf1ad195466"
+   }
+  },
+  {
+   "reviewId": "mc1-71b-l1",
+   "contextId": "a467072f5e5080884",
+   "role": "ledger",
+   "candidateFingerprint": "cdf28792e6d0a3999ed3d86664f890d0fe3d9682bb70a1c6137bfe3c0a3488c0",
+   "reviewerModel": "opus",
+   "agentId": "a467072f5e5080884",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "dcb449d32a47e436e723090cd1eeec0f0fc3396ad680773eb8dddcadedbc063c",
+    "handback": "d1ff1a19d1cd444cda86f79a463df9437b76479c94ffcd9b8b5343ac68e929bb"
+   },
+   "ledgerEntries": 363,
+   "ledgerClaims": 563
+  },
+  {
+   "reviewId": "mc1-71b-c3",
+   "contextId": "a6f1fbb283dce5497",
+   "role": "confirmation",
+   "candidateFingerprint": "bbdb1f608e0f36a3f0258037fa1bfe235d7ba738f456f6b1874077b7d8210f8d",
+   "reviewerModel": "opus",
+   "agentId": "a6f1fbb283dce5497",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "f7a2c1e0600c1db233b755555f9753acc1fba5248745ebb2cbf44c45485a1437",
+    "handback": "b1c7277bec9203727fbcb6bd0e7da1398f0295910430456fda390935d69b66a8",
+    "key": "2d4fd23bf0f5c6157999785aa2e3594b25b6896517cc45346740cc9f7627184d"
+   }
+  },
+  {
+   "reviewId": "mc1-71b-c4",
+   "contextId": "a9b582a3463c0689e",
+   "role": "confirmation",
+   "candidateFingerprint": "bbdb1f608e0f36a3f0258037fa1bfe235d7ba738f456f6b1874077b7d8210f8d",
+   "reviewerModel": "sonnet",
+   "agentId": "a9b582a3463c0689e",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "eaba34d7d0f0950a26307608bd0ea026d7a3aeb3a1fee2c8712b513dd62f523d",
+    "handback": "6f03528a52040b383655abce447c12ac2ded61f3cbe076f36ad0b0ad4c7d08a1",
+    "key": "539dc39700c296190e8e4edc2de47f5091deb4385d74c86aa3198d868d45954f"
+   }
+  },
+  {
+   "reviewId": "mc1-71b-l2",
+   "contextId": "ac64d1e50fc3aa440",
+   "role": "ledger",
+   "candidateFingerprint": "bbdb1f608e0f36a3f0258037fa1bfe235d7ba738f456f6b1874077b7d8210f8d",
+   "reviewerModel": "opus",
+   "agentId": "ac64d1e50fc3aa440",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "e3f6deb8b70ea1ed33aaf20da96986adb10cfe3fbfa3ae8b70ec654870ce9d6f",
+    "handback": "3595c9c19258a08e675a43f6d7656c5d6bc8cffde93ee68b89cfb8ba072d0996"
+   },
+   "ledgerEntries": 363,
+   "ledgerClaims": 523,
+   "ledgerCheck": "PASS"
+  }
+ ],
+ "adjudicationSha256": "2852ed43d5718fcf0969884afcf5c284c82d44d3cf397857bb1aff9fb7d974ef",
+ "independentRulingsSha256": "511dce74acdf474fd266ab79f90518e9b147dee8273f653e71dbcda5499c0dd4",
+ "openFindings": {
+  "S1": 0,
+  "S2": 0,
+  "S3": 0
+ },
+ "ownerFlaggedFindings": [
+  "mc1-71b-d1 F14",
+  "mc1-71b-d1 F15",
+  "mc1-71b-d1 F16",
+  "mc1-71b-c1 F15",
+  "mc1-71b-c1 F16",
+  "mc1-71b-c1 F17"
+ ],
+ "ownerLayerFlags": [
+  "mc1-71b-d1 F14 (S1), segments[kiddushin-071b-l43].en: The added gloss makes 'below on the Tigris' south. Rashi 58-59 explains it as toward the north (לצפון), and the write-up follows Rashi, so the screen contradicts itself.",
+  "mc1-71b-d1 F15 (S1), segments[kiddushin-071b-l46].en: The added gloss makes 'above on the Euphrates' north. Rashi 65-66 explains it as how far the length is drawn toward the south (ארכה משוך לדרום). The closing gloss 'extended the border too far north' has the same fault.",
+  "mc1-71b-d1 F16 (S1), segments[kiddushin-071b-l48].en: The added explanation relies on 'above' being north. In Rashi (66-67) the border is drawn toward the south, so Shmuel's bridge adds southward, and 'lower' is northward; 'farther south' at the end is reversed in the same way.",
+  "mc1-71b-c1 F15 (S1), segments[kiddushin-071b-l43].en: Rashi (lines 57-59) explains 'below on the Tigris' as toward the north. The added gloss says southward and also contradicts our topic text, which gives Rashi's directions.",
+  "mc1-71b-c1 F16 (S1), segments[kiddushin-071b-l46].en: Rashi (lines 65-66) explains 'above on the Euphrates' as its length drawn toward the south. The gloss says northward, and the closing gloss 'too far north' repeats the mistake.",
+  "mc1-71b-c1 F17 (S1), segments[kiddushin-071b-l48].en: For Rashi 'above' on the Euphrates is south (lines 65-66), so Shmuel's bridge, which adds to the area, is further south, and when it stood 'lower down' it was north of Tulbaknei. The glosses 'further north', 'farther south' and 'to the south of Tulbaknei' reverse this.",
+  "mc1-71b-c2 F12 (S1), segments[kiddushin-071b-l43].en: Rashi (lines 57-59) takes 'below on the Tigris' as toward the north.",
+  "mc1-71b-c2 F13 (S1), segments[kiddushin-071b-l46].en: Rashi (lines 65-66) takes 'above on the Euphrates' as drawn toward the south; the write-up also says so."
+ ],
+ "limitations": [
+  "The Hebrew letters were compared with one scan of the Vilna page by program and by eye at the flagged spots, not letter by letter by a person.",
+  "The shown Sefaria English (owner layer) and the Hebrew layout were read by the reviewers but are flagged for the owner, not certified.",
+  "Planted errors are mechanical (names, numbers, direction, layer, bottom line, added sentence, exchanged or reversed Rashi lines). Real errors can be subtler, so recall on real errors is lower than recall on planted ones.",
+  "S3 (minor) findings that are left on the page are logged here; they do not fail a page under the standard."
+ ],
+ "notes": [
+  "New page: written from the Hebrew, then read in full a second time by another reader before the first measured version.",
+  "The first versions were each reviewed once; the two final reviews, on opus and sonnet, read exactly the final page. The lead ran on opus and the independent adjudicators on sonnet.",
+  "Minor (S3) findings that stay on the page are logged in the lead's and the independent adjudicator's rulings.",
+  "Sefaria's north and south on the Euphrates and Tigris clashed with the page's own Rashi; changed to upstream and downstream after two outside checks, while the page was being measured."
+ ]
+}

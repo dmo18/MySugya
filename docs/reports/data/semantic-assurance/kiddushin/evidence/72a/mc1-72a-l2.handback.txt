@@ -1,0 +1,11 @@
+Ledger audit of Kiddushin 72a, clean packet, all five topics.
+Entries filled: 415 of 415 (every semantic field has its own Hebrew quotes, every label field its own note). Claims quoted: 632.
+Defects by level: S1: 0. S2: 0. S3: 3, all in kiddushin-072a-s01 and all the same point (P16, the previous amud named outside the background item):
+- S3 argumentFlow[s01-step-01].label: "(continued from 71b)" stands in a label, not in the speaker field where P15 calls for it. It only places the text.
+- S3 argumentFlow[s01-step-01].text: "meaning the bridge named at the end of 71b". Line 1 says only "raised it" (דליוה) and Rashi 1 "built it above". The link is correct and openly marked, but it rests on 71b.
+- S3 display.whats: the first sentence says "(continued from 71b) about a bridge". Same point.
+Not recorded as a defect: visualizableElements[0].item of the same topic also calls the thing moved a bridge; it does not mention 71b, and line 7 and Rashi 22 speak of the bridge. I left a note on that entry.
+Checker result: FAIL, only because of these three recorded S3 defects, which wait for a repair or a lead ruling. It reports no quote, line, range, coverage or stock-answer problem.
+Added: the continuity declaration for s01 (71b lines 46 to 51). dafEndState: COMPLETE for s01 to s04, whose own last lines close, and MID_SENTENCE for s05, which ends the amud. The stale-content sweep has no category marked found.
+Owner layers (Sefaria English, Hebrew layout): no error noticed while reading; I did not audit those layers as such.
+Review id: mc1-72a-l2

@@ -1,0 +1,273 @@
+{
+ "reviewId": "mc1-50b-c1",
+ "daf": "50b",
+ "pageReading": "Lines 1-2: end of the Mishnah begun on 50a: she is not betrothed, since he sent because of the first kiddushin; so too a minor who betrothed. Lines 2-12: Gemara, why each case is needed: a perutah (he errs since money left him), less than a perutah (he might know and send for kiddushin), a minor (everyone knows it is nothing). Lines 12-18: Rav Huna and Rabbah are concerned about gifts; Rabbah objects from the Mishnah, Abaye answers from its stated reason. Lines 18-25: second version, Rabbah proves it from that reason; for Abaye the Mishnah speaks in the style of no need to say. Lines 25-31: Rav Pappa rules by local custom; needed for a majority and minority place. Lines 31-39: Rav Acha bar Rav Huna asks Rava about a ketubah known in the market; Rava answers with a rhetorical question; Rav Ashi rules by local custom; needed where a scribe is not common. Lines 40-45: Mishnah, a woman and her daughter or sister at once are not betrothed; five women and the basket of figs; the sisters are not betrothed. Lines 45-50: Rami bar Chama derives it from the verse; Rava objects from karet, puts the verse in the case of one after the other and explains the Mishnah by Rabbah. Lines 50-52: Rabbah's rule itself; Abaye's objection opens and is cut off, with the catchword on line 52.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states: we do not say that he knew",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "ולא אמרינן יודע היה"
+   },
+   "problem": "This is Rashi's comment on the Mishnah, not a statement of the Gemara.",
+   "fix": "Rashi explains: we do not say that he knew that his kiddushin was not kiddushin and then sent gifts for the sake of kiddushin."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "In the three versions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "איכא דאמרי אמר רבה"
+   },
+   "problem": "The page has two versions of Rabbah's statement, the first and one \"some say\" version. The same sentence then lists only one and the other.",
+   "fix": "In the two versions"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Ashi Huna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "רב אחא בר רב הונא"
+   },
+   "problem": "The one who asks Rava is Rav Acha bar Rav Huna. Rav Ashi speaks only later, in the answer.",
+   "fix": "Rav Acha bar Rav Huna"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Acha bar Rav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "אמר רב אשי"
+   },
+   "problem": "The rule about the custom of the place is said by Rav Ashi, not by the one who asked the question. The page summary also names Rav Ashi.",
+   "fix": "Rav Ashi"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page, a single case made into a general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "מקדשי לא חיישינן"
+   },
+   "problem": "Nothing on the page says that this is a source for a general rule about doubts, and in the other kind of place the page says that we are not concerned.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara, citing Rabbah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "מתני' המקדש אשה ובתה"
+   },
+   "problem": "These lines are the Mishnah, not the Gemara citing Rabbah.",
+   "fix": "Mishnah"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "is he exempt to karet?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49
+    ],
+    "quote": "כרת מי מחייב"
+   },
+   "problem": "The Hebrew asks whether he is liable to karet. Exempt reverses it.",
+   "fix": "is he liable to karet?"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[9].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava, citing Rabbah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     51
+    ],
+    "quote": "איתיביה אביי"
+   },
+   "problem": "Abaye raises this objection against Rabbah, as the label and text of the same step say.",
+   "fix": "Abaye"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "with a wife's sister kiddushin does not take effect, when",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "אבל הכא דנחית להכי"
+   },
+   "problem": "The English belongs to another Rashi line (51). This line ends the comment on \"at all\" and opens the comment on \"but here, where he did turn to it\".",
+   "fix": "his mind. \"But here, where he did turn to it\" - and since"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "his mind. \"But here, where he did turn to it\" - and since",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "דבאחות אשה לא תפסי קידושין"
+   },
+   "problem": "The English belongs to another Rashi line (21). This line says that kiddushin does not take effect with a wife's sister.",
+   "fix": "with a wife's sister kiddushin does not take effect, when"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "cannot be done even at once. Therefore, since",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "מתני' כאחת. אמר"
+   },
+   "problem": "The English belongs to another Rashi line (50). This line ends the comment on the scribe and opens the Mishnah comment on \"at once\".",
+   "fix": "the kiddushin. Mishnah: \"At once\" - he said:"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "the kiddushin. Mishnah: \"At once\" - he said:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50
+    ],
+    "quote": "אפילו בבת אחת אינו הלכך כיון"
+   },
+   "problem": "The English belongs to another Rashi line (32). This line finishes Rabbah's rule and begins \"therefore, since\".",
+   "fix": "cannot be done even at once. Therefore, since"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "how is he exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "היכי מיחייב"
+   },
+   "problem": "Rashi asks how he could be liable to karet. Exempt reverses it.",
+   "fix": "how is he liable"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 497,
+  "rashiLinesChecked": 53,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "The Tosefta reference (Demai 8:10) in the shown English of segment l50: it cannot be checked from the packet.",
+  "The Hebrew letters against a printed Vilna page."
+ ]
+}

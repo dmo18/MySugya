@@ -1,0 +1,362 @@
+{
+ "reviewId": "mc1-73b-c1",
+ "daf": "73b",
+ "pageReading": "Lines 1-10: the end of a ruling begun on 73a (Rava bar Rav Huna: found circumcised), not an asufi. Then limbs set straight, oil, eye paint, beads, note, amulet: not an asufi. Palm tree: asufi only if an animal can reach him. Zardeta near town: asufi, else not. Synagogue near town with many people: not, else asufi. Lines 10-14, Ameimar: date-stone pit yes, swift river no, pishrei yes, sides of the public domain no, public domain yes.\nLines 14-25: Rava: in famine years no asufi status. On what? Not the public domain (does famine make her kill him?), not the sides (no famine needed). Rather on Rav's ruling (Rav Yehuda - R. Abba - R. Yehuda bar Zavdi - Rav): in the market the parents are believed, once gathered not; Rava: because the name asufi went out; in famine years believed even once gathered.\nLines 25-37: Rav Chisda: three are believed immediately: foundling (above), midwife (baraita: first/second born, if she did not leave and return; R. Eliezer: if she stayed in her place; they differ where she turned her face), and one who clears her friends (Mishnah of three women in one bed; Rav Chisda: checked within shiur veset).\nLines 37-46: baraita: midwife believed on priest, Levite, netin, mamzer unless a challenge was raised. One challenger? R. Yochanan: no challenge under two. So two; or one, since R. Yochanan spoke where there is a presumption of fitness.\nLines 47-49: seller believed to whom he sold while the purchase is in his hand, not otherwise (Rashi: end of the same baraita). Line 50 is the catchword; the discussion is open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page, one list turned into a general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "אין בו משום אסופי"
+   },
+   "problem": "Nothing in these lines or Rashi says this is the source of a rule that doubts are always treated stringently; several of the cases are in fact ruled leniently.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Ameimar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     10
+    ],
+    "quote": "אמר אמימר האי פירא דסופלי"
+   },
+   "problem": "The limbs case (line 1) is part of the opening list, which continues Rava bar Rav Huna's ruling. Ameimar speaks only from line 10.",
+   "fix": "Rava bar Rav Huna (continued from 73a)"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited to the Gemara)",
+   "quote": "The Gemara states that he was hung in a tree of that name, and that the concern near a town is demons",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27,
+     32
+    ],
+    "quote": "אי תלי באילן ששמו זרדתא"
+   },
+   "problem": "The Gemara says only that a zardeta near the town makes him an asufi. The tree name, the demons and 'even though no animal can reach him' are Rashi's explanation.",
+   "fix": "Rashi explains that he was hung in a tree of that name, and that the concern near a town is demons, even though no animal can reach him."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[7].speaker",
+    "sugyot[2].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Eliezer lists three ... Rabbi Eliezer's three cases ... Rabbi Eliezer adds that she must have checked herself ... Rabbi Eliezer says that she must have checked herself within shiur veset",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "אמר רב חסדא שלשה נאמנים לאלתר"
+   },
+   "problem": "The list of three (lines 25-27) and the shiur veset condition (lines 36-37) are Rav Chisda's, not Rabbi Eliezer's. The page summary and relatedSugyot of this topic name Rav Chisda correctly, so the screen also contradicts itself.",
+   "fix": "Rav Chisda in each of these places."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].argumentFlow[3].label",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].argumentFlow[5].text",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Chisda says that she is believed if she was known to be still in her place ... Rav Chisda's condition ... according to Rav Chisda ... Rav Chisda does not believe her",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "רבי אליעזר אומר הוחזקה על עומדה נאמנת"
+   },
+   "problem": "The second opinion in the midwife baraita is Rabbi Eliezer's, not Rav Chisda's.",
+   "fix": "Rabbi Eliezer in each of these places."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (pure / impure)",
+   "quote": "When are two of them impure?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "היא טמאה וכולן טהורות"
+   },
+   "problem": "The answer describes the case where one checked and was found impure; then the other two are pure. The question as worded states the reverse (without a check all three are impure).",
+   "fix": "When are two of them pure?"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.memoryAnchor",
+    "sugyot[3].argumentFlow[3].text",
+    "sugyot[3].argumentFlow[4].label",
+    "sugyot[3].argumentFlow[4].text",
+    "sugyot[3].argumentFlow[6].text",
+    "sugyot[3].misconceptions[0].correction",
+    "sugyot[3].visualizableElements[1].item",
+    "sugyot[3].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "there is no challenge with fewer than three ... So three are meant ... the challenge came from three people ... a challenge needs three ... First answer: three ... the baraita means a challenge by three ... the baraita means three challengers ... three people raise a challenge",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "אין ערער פחות משנים אלא ערער תרי"
+   },
+   "problem": "Rabbi Yochanan says no challenge with fewer than two, and the first answer is a challenge by two. The write-up says three throughout.",
+   "fix": "two in every place."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Gemara gives three ways to read the baraita ... the Gemara offers three answers ... The Gemara offers three answers on whether one challenger is enough ... only the second of three answers",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "אלא ערער תרי ואיבעית אימא"
+   },
+   "problem": "The Gemara gives two answers: 'rather, two' and 'if you wish, say one'. There is no third; the page summary says two.",
+   "fix": "two ways / two answers."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3; S2 beyond the page",
+   "quote": "The halacha follows this conclusion: A seller is believed about which person he sold to when the purchase is in his hand",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     49
+    ],
+    "quote": "נאמן בעל מקח לומר"
+   },
+   "problem": "The lines are a baraita's rule. No one on the page says that the halacha follows it, and the discussion is still open at the foot of the amud ('and let us see').",
+   "fix": "Leave empty, or: The baraita rules that a seller is believed about which person he sold to when the purchase is in his hand, and not when it is not."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "P7; S1 English of another line",
+   "quote": "time [has passed]; but all the other people who are believed are believed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "אין בו משום אסופי. דאי לאו דכשר הוא לא הוה טרחא ביה"
+   },
+   "problem": "This English does not translate Rashi line 1. It is the translation of Rashi line 52.",
+   "fix": "\"He does not have the status of a foundling\" - for if he were not fit, she would not have troubled herself over him"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "P7; S1 English of another line",
+   "quote": "\"He does not have the status of a foundling\" - for if he were not fit, she would not have troubled herself over him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52,
+     52
+    ],
+    "quote": "זמן אבל כל שאר הנאמנין נאמנים"
+   },
+   "problem": "This English does not translate Rashi line 52. It is the translation of Rashi line 1.",
+   "fix": "time [has passed]; but all the other people who are believed are believed"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7; S1 English of another line",
+   "quote": "to wipe immediately. \"This one is a priest and this one is a Levite\" - women who gave birth in one house, the wife of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     3
+    ],
+    "quote": "משום אסופי. דאי פסול הוא לא הוה מתקנא ליה הואיל ודעתה"
+   },
+   "problem": "This English does not translate Rashi line 3. It is the translation of Rashi line 64.",
+   "fix": "the status of a foundling\" - for if he were unfit, she would not have set him right, since her mind was"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[64].en"
+   ],
+   "severity": "S1",
+   "rule": "P7; S1 English of another line",
+   "quote": "the status of a foundling\" - for if he were unfit, she would not have set him right, since her mind was",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     64,
+     64
+    ],
+    "quote": "לקנח מיד: זה כהן וזה לוי. נשים שילדו בבית אחת אשת"
+   },
+   "problem": "This English does not translate Rashi line 64. It is the translation of Rashi line 3.",
+   "fix": "to wipe immediately. \"This one is a priest and this one is a Levite\" - women who gave birth in one house, the wife of"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "P7; S1 English of another line",
+   "quote": "he is indeed exact. \"But when his purchase is not in his hand\" - and both of them are holding it, he is not believed, for since it does not fall on him, he is no longer exact to remember whose it is.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53,
+     53
+    ],
+    "quote": "נמי לאחר זמן: ופוטרת חברותיה."
+   },
+   "problem": "This English does not translate Rashi line 53. It is the translation of Rashi line 70.",
+   "fix": "even after time [has passed]. \"And a woman who clears her friends\" -"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[70].en"
+   ],
+   "severity": "S1",
+   "rule": "P7; S1 English of another line",
+   "quote": "even after time [has passed]. \"And a woman who clears her friends\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     70,
+     70
+    ],
+    "quote": "מידק דייק: אבל בזמן שאין מקחו בידו. ושניהם אוחזין בו אינו נאמן דכיון דלאו עליה רמיא תו לא דייק לזכור למי הוא:"
+   },
+   "problem": "This English does not translate Rashi line 70. It is the translation of Rashi line 53.",
+   "fix": "he is indeed exact. \"But when his purchase is not in his hand\" - and both of them are holding it, he is not believed, for since it does not fall on him, he is no longer exact to remember whose it is."
+  },
+  {
+   "id": "F16",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-073b-l33].en"
+   ],
+   "severity": "S3",
+   "rule": "gloss beside Rashi",
+   "quote": "needed for the onset of",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-073b-l33",
+    "quote": "כשיעור ווסת"
+   },
+   "problem": "The added words make shiur veset the time needed for menstruation to begin. Rashi (lines 60-64) explains it as right after the blood was found, the time in which a cloth standing by the doorpost is used to wipe. The 'i.e., immediately' that follows agrees with Rashi, so the practical sense is kept.",
+   "fix": "within the period of time called veset, i.e., immediately after the discovery of the blood",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 659,
+  "rashiLinesChecked": 71,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page.",
+  "Rashi's references to other tractates (Niddah, Shabbat, Eruvin, Pesachim) were checked only for faithful translation, not looked up."
+ ]
+}

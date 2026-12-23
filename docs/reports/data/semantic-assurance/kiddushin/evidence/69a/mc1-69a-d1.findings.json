@@ -1,0 +1,301 @@
+{
+ "reviewId": "mc1-69a-d1",
+ "daf": "69a",
+ "pageReading": "Lines 1-5 (word האומר at the foot of 68b): one who says to his maidservant 'you are free and your child is a slave': the child is like her, R. Yosei HaGelili; the Sages say his words stand, 'because it is said: the woman and her children shall be her master's'. The Gemara asks what the derivation is; Rava attaches the verse to R. Yosei HaGelili. Lines 5-7 Mishnah: R. Tarfon, mamzerim can be purified through a maidservant (child a slave, then freed); R. Eliezer: the child is a slave and a mamzer. Lines 7-15: did R. Tarfon permit this from the start or only after the fact? First proof (males but not females; a mamzeret could marry a slave) is answered: a slave has no lineage. Second proof, R. Simlai's host: if only after the fact, what was the advice? 'Steal and be sold as a Hebrew slave' is rejected since there was no Hebrew slave without the Jubilee; so he permits it from the start. Rav Yehuda in Shmuel's name: halacha like R. Tarfon. Lines 16-21: R. Elazar gives R. Eliezer's reason, 'lo', follow his flaw. Rabbis: that is about a Jew who married a mamzeret, to override 'by their fathers' houses'. R. Eliezer: so too it overrides 'the woman and her children'. Rabbis: a child in a Canaanite maidservant's womb is like an animal's young. Line 22 end of chapter. Lines 23-28 Mishnah: ten lineages, three groups that may intermarry, shetuki and asufi defined; Abba Shaul called a shetuki beduki. Lines 28-33: why 'came up from Babylonia'? A matter in passing, as in the baraita on 'arise and go up': the Temple is higher than the Land of Israel and the Land of Israel than all lands (two statements). The first is granted from the verse; the page is cut off at the quotation, catchword דברי.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title",
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.learnerQuestion",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].argumentFlow[1].sourceRefs[0].note",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Elazar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "אמר ר' אלעזר מאי טעמיה דרבי אליעזר"
+   },
+   "problem": "The two sages are exchanged through the whole topic. Rabbi Eliezer (אליעזר) holds the view in the Mishnah and is the one who replies on line 18; Rabbi Elazar (אלעזר) only explains his reason. The summary, topic 2 and relatedSugyot[0] have it right, so the screen also contradicts itself.",
+   "fix": "Exchange the names in every listed field: Rabbi Eliezer says the child is a slave who is a mamzer and gives the reply; Rabbi Elazar gives his reason."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "Rabbi Eliezer agrees and says",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "רבי אליעזר אומר הרי זה עבד ממזר"
+   },
+   "problem": "Rabbi Eliezer disputes Rabbi Tarfon: the child remains a mamzer, so the method does not purify. The step is itself typed as a dispute.",
+   "fix": "Rabbi Eliezer disagrees and says that this child is a slave who is a mamzer."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states: before the host married.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "אם הייתי מכירך קודם שנשאת"
+   },
+   "problem": "The Gemara says only 'had I reached you earlier'. That this means before he married is Rashi's explanation.",
+   "fix": "Rashi explains: before the host married."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abba Shaul",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "כולם מותרין לבא זה בזה"
+   },
+   "problem": "The third group is stated by the anonymous Mishnah. Abba Shaul speaks only on line 28, about the name beduki.",
+   "fix": "Mishnah"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice added)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "מילתא אגב אורחיה קמ\"ל"
+   },
+   "problem": "Nothing on the page mentions the Rambam or a ruling; the passage is about the Mishnah's wording and the height of the land.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "מילתא אגב אורחיה קמ\"ל"
+   },
+   "problem": "The topic is analytical, states no halacha, and its discussion is cut off at the foot of the page. The bottom line must be empty.",
+   "fix": "Empty string."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the baraita's three statements",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "שבית המקדש גבוה מכל ארץ ישראל וארץ ישראל גבוה מכל הארצות"
+   },
+   "problem": "The baraita makes two statements, as the next sentence of the same field shows.",
+   "fix": "Running the baraita's two statements together."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "What three things does the baraita teach about height?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "שבית המקדש גבוה מכל ארץ ישראל וארץ ישראל גבוה מכל הארצות"
+   },
+   "problem": "The baraita teaches two things about height, and the answer lists two.",
+   "fix": "What two things does the baraita teach about height?"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "what would he have said to him? Something forbidden",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "האומר לשפחתו. מעוברת: הרי את בת חורין. בגט שחרור זה"
+   },
+   "problem": "This is the English of Rashi line 39, not of this line.",
+   "fix": "\"One who says to his maidservant\" - who is pregnant. \"You are a free woman\" - with this bill of emancipation,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "\"One who says to his maidservant\" - who is pregnant.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39
+    ],
+    "quote": "מאי ניהו. מאי הוה אמר ליה איסורא"
+   },
+   "problem": "This is the English of Rashi line 1, not of this line.",
+   "fix": "\"What is it?\" - what would he have said to him? Something forbidden"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "we learned from it also that the Land of Israel is higher than Babylonia",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "ממזר נושא שפחה דקסבר דכי כתיב"
+   },
+   "problem": "This is the English of Rashi line 57, not of this line.",
+   "fix": "a mamzer may marry a maidservant, because he holds that when it is written"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "a mamzer may marry a maidservant",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57
+    ],
+    "quote": "ולמדנו עוד ממנו דא\"י גבוה מבבל"
+   },
+   "problem": "This is the English of Rashi line 14, not of this line.",
+   "fix": "new thing through the wording that he chose, and we learned from it also that the Land of Israel is higher than Babylonia. \"It is fine that the Temple is higher\" - for you hear this from it, since the verse is speaking in the Land of Israel."
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "forbidden to you",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "ותהא שפחה מותרת לך"
+   },
+   "problem": "The Hebrew says permitted. The advice works because a maidservant becomes permitted to a man the court sold as a Hebrew slave.",
+   "fix": "permitted to you; for when the court has sold him, his master"
+  },
+  {
+   "id": "F14",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[0].argumentFlow[1].sourceRefs[0].vilnaLine"
+   ],
+   "severity": "S3",
+   "rule": "P2",
+   "quote": "2",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "דבריו קיימים משום שנאמר"
+   },
+   "problem": "The note is 'his words stand', but those words stand on line 3; line 2 has only 'and the Sages say'. The quiz answer links the same words to line 3. The segment is right.",
+   "fix": "3"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 611,
+  "rashiLinesChecked": 58,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Whether related topic kiddushin-068b-s04 contains exactly what is said of it: only the 68b lines in the packet were available.",
+  "Hebrew letters against a printed Vilna page.",
+  "Citations of other tractates in Rashi (Arakhin, Yevamot 78b, Kiddushin 14b and 73a) were compared with the Hebrew line only."
+ ]
+}

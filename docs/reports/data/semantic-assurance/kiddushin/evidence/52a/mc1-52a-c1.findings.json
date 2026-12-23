@@ -1,0 +1,217 @@
+{
+ "reviewId": "mc1-52a-c1",
+ "daf": "52a",
+ "pageReading": "Lines 1-3 finish the source from 51b: the one brother performs chalitza with both, of the two brothers one performs chalitza and one yibum, and if they married first they are not removed. Lines 3-4: only chalitza and then yibum, else he meets a yevamah to an outsider. Lines 4-9: Tavyumei's baraita, five sons and five daughters, five gittin each; one son dies, four gittin and chalitza from one. Lines 9-12: the escape 'known and later mixed up' is rejected from the wording; Rava is refuted; halacha like Abaye in ya'al kagam. Lines 12-14: Mishnah lemma of the five women; Rav: four laws, he held three. Lines 14-19: Sabbatical produce betroths; stolen goods, even hers, do not; derived from 'theirs and of the Sabbatical year', ownerless. Lines 19-21: a woman is agent for another even where she becomes her fellow wife. Lines 21-23: the fourth is betrothal not given to relations, not counted since Rav doubts whether like Abaye or like Rava (Rashi: Abaye, both at once; Rava, only one). Lines 23-28: Rabbi Zeira states it before Rabbi Yochanan, 'did Rav say so?'; but he himself said neither robber nor owner can consecrate; he meant 'did Rav say like me?'. Lines 29-31: baraita objection, stolen goods betroth; answer, goods stolen from her. Lines 31-34: the last clause implies the first is about others' goods; answer, it explains the first. Line 35: catchword, discussion open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added claim about later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "והילכתא כוותיה דאביי"
+   },
+   "problem": "The Gemara states that the halacha follows Abaye. Nothing on the page speaks of practice in later generations.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, wrong layer",
+   "quote": "baraita, quoted by the Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "ש\"מ ממתניתין ארבע"
+   },
+   "problem": "The words 'it happened with five women' are quoted from the Mishnah: Rav says on them 'learn from our Mishnah', and the topic itself calls them the Mishnah's words.",
+   "fix": "Mishnah, quoted by the Gemara"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[10].text",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker: Abaye and Rava exchanged",
+   "quote": "Rava sets the Mishnah where the man betrothed both women at once, and Abaye sets it where he betrothed just one of them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48,
+     50
+    ],
+    "quote": "אי כאביי דמוקי לה בבת אחת שקידש שתיהן"
+   },
+   "problem": "Rashi says the reverse: Abaye sets the Mishnah where he betrothed both at one time, and Rava sets it where he betrothed only one. The other listed fields carry the same exchange as a reversed order of the names (the Gemara says 'like Abaye or like Rava').",
+   "fix": "Because he is in doubt whether it is like Abaye or like Rava. Rashi explains that Abaye sets the Mishnah where the man betrothed both women at once, and Rava sets it where he betrothed just one of them. Restore the order Abaye, Rava in the other fields."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion: From the Mishnah's mention of the Sabbatical year",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     19
+    ],
+    "quote": "טעמא דשביעית דהפקר הוא הא דשאר שני שבוע לא"
+   },
+   "problem": "These lines are the Gemara's derivation of one of Rav's laws from the Mishnah. No line in the topic says that the halacha follows it, so the bottom line is made up from the takeaway.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added later authority",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "קא מפרש קידשה בגזל"
+   },
+   "problem": "The Rambam is mentioned nowhere on the page, and the discussion is still open at the foot of the amud.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "כי סליק ר' זירא אמרה להא שמעתא קמיה דר' יוחנן"
+   },
+   "problem": "This step is the Gemara's narrative that Rabbi Zeira went up and stated the teaching before Rabbi Yochanan. Rabbi Yochanan is the listener and speaks only in the next step.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 opposite of the Hebrew",
+   "quote": "should not be forbidden",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "לא לישתרי דכיון דלא חלץ"
+   },
+   "problem": "Rashi says that yibum with one of the two first should not be permitted (lo lishtarei). The English says the opposite.",
+   "fix": "after his brother's chalitza, so that there is no sister of a bound woman here, should not be permitted. For since"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en",
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English exchanged between two lines",
+   "quote": "so that you should not say that the Torah said \"for eating\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "ארוסת המת היא וכל אחת עומדת"
+   },
+   "problem": "The helper English of lines 18 and 38 is exchanged. Line 18 speaks of the woman betrothed to the dead brother; line 38 of the Torah's words 'for eating'.",
+   "fix": "rashi 18: 'she is the one betrothed to the dead [brother], and each one stands'. rashi 38: 'else: so that you should not say that the Torah said \"for eating\"'."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en",
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English exchanged between two lines",
+   "quote": "he betrothed both of them; but if he betrothed one of them, she is betrothed even though he did not specify",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "לה צרה ואע\"פ שבכל עדות שהאשה"
+   },
+   "problem": "The helper English of lines 42 and 49 is exchanged. Line 42 speaks of the fellow wife and testimony; line 49 of Abaye's case of betrothing both or one of them.",
+   "fix": "rashi 42: 'her fellow wife\" - and although in all testimony for which a woman'. rashi 49: 'time, he betrothed both of them; but if he betrothed one of them, she is betrothed even though he did not specify,'."
+  },
+  {
+   "id": "F10",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-052a-l09].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 added gloss that contradicts Rashi on the page",
+   "quote": "who sins rebelliously",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-052a-l09",
+    "quote": "כְּוָותֵיהּ דְּאַבָּיֵי בְּיַעַ״ל קַגַ״ם"
+   },
+   "problem": "The gloss explains the last letter as an apostate who sins rebelliously. Printed Rashi on this mnemonic (lines 28 to 29) says a mumar who eats carcasses out of appetite (leteiavon), so the shown English and the Rashi beneath it disagree. The gloss may follow the discussion in Sanhedrin, which is not in the packet.",
+   "fix": "an apostate [mumar], with the kind of sin left out or given as Rashi gives it",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 297,
+  "rashiLinesChecked": 59,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "The Tosefta reference (4:5) and the other tractate page references could not be looked up in the packet.",
+  "Whether the mumar dispute in Sanhedrin 27a is about appetite or rebellion: that page is not in the packet.",
+  "Hebrew letters against a printed Vilna page."
+ ]
+}

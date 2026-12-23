@@ -1,0 +1,245 @@
+{
+ "reviewId": "mc1-49a-d2",
+ "daf": "49a",
+ "pageReading": "Lines 1-6: the Mishnah on ordinary and tied documents (end of Abaye's citation from 48b): witnesses inside or on the back, switched ones invalid, R. Chanina b. Gamliel validates a tied one signed inside, RSBG follows local custom. 6-14: the Gemara asks whether the first tanna rejects custom; Rav Ashi: with one custom all agree it is insistence; they differ where both are used and he asked for ordinary and got tied. 14-18: R. Elazar on a get received elsewhere: she was showing a place. 18-23: Ulla: dispute is only on money advantage; lineage advantage all agree not betrothed (shoe larger than foot); baraita. 23-26: Rav Ashi's proof from the Mishnah. 26-30: Mar bar Rav Ashi objects from grown daughter/maidservant; 30-32: rejection; 32-34: second answer, that case is also lineage. 34-38: baraita on karyana, three verses vs R. Yehuda reading and translating; our translation. 38-39: 'I am a reader' requires Torah, Prophets, Writings. 39-40: 'shoneh': Chizkiyah halachot, R. Yochanan Torah; objection from what is mishnah; left open at the foot. 41: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction",
+   "quote": "The first tanna says that if these were switched, both documents are valid",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "שניהם פסולים"
+   },
+   "problem": "The Mishnah says both switched documents are invalid; step 2 of the same topic says so too.",
+   "fix": "The first tanna says that if these were switched, both documents are invalid."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "קפידא ומר סבר מראה מקום"
+   },
+   "problem": "The page leaves the dispute between the two Sages and says nothing about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "tests whether the silence of the baraita about Rabbi Shimon's view shows that he agrees",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "תניא נמי הכי מודה ר' שמעון"
+   },
+   "problem": "The baraita is not silent: it says outright that Rabbi Shimon concedes. The silence that is tested is the Mishnah's.",
+   "fix": "...tests whether the silence of our Mishnah about Rabbi Shimon's view shows that he agrees."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The baraita's three opinions about \"one who reads\" are not decided here",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "ר' יהודה אומר עד שיקרא ויתרגם"
+   },
+   "problem": "The baraita has two opinions: the first tanna and Rabbi Yehuda.",
+   "fix": "The baraita's two opinions about \"one who reads\" are not decided here."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38
+    ],
+    "quote": "והני מילי דא\"ל קריינ'"
+   },
+   "problem": "The qualification about \"I am a reader\" is the Gemara's own statement, not Rabbi Yehuda's.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added later authority",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "חזקיה אמר הלכות ור' יוחנן אמר תורה"
+   },
+   "problem": "The page says nothing about the Rambam, and \"this view\" has no clear referent.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "ר' יהודה אומר עד שיקרא ויתרגם"
+   },
+   "problem": "The page states no halachic ruling and the baraita's dispute is left open; the write-up declares the first opinion the halacha.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "about this, because it is \"a shoe larger than my foot\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "שלא נעשו כתקון חכמים"
+   },
+   "problem": "This English belongs to Rashi line 58; line 18 says they were not made as the Sages enacted, \"because he can\".",
+   "fix": "for they were not made as the Sages enacted. \"Because he can"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "for they were not made as the Sages enacted. \"Because he can",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "בהא משום דמסאנא דרב מכרעאי הוא"
+   },
+   "problem": "This English belongs to Rashi line 18; line 58 is about the shoe larger than the foot, Rabbi Shimon's dispute and gadelet.",
+   "fix": "about this, because it is \"a shoe larger than my foot\"; if it were so that Rabbi Shimon disagrees about it, let it be taught. \"Gadelet\" - a woman of standing. \"It does not suit me\" - that I should have a maidservant of standing, \"who takes"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "ordinary, it is valid",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "פשוט פסול דכי עבדיה"
+   },
+   "problem": "Rashi says it is invalid.",
+   "fix": "ordinary, it is invalid, for when the husband made him an agent"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction",
+   "quote": "Rather, he agrees in the first clause",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54
+    ],
+    "quote": "אלא פליג ברישא"
+   },
+   "problem": "פליג means he disagrees.",
+   "fix": "\"Rather, he disagrees in the first clause\""
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-049a-l11].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording: missing word",
+   "quote": "there would no objection",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-049a-l11",
+    "quote": "מַרְאֶה מָקוֹם הוּא לוֹ"
+   },
+   "problem": "A word is missing in the shown English.",
+   "fix": "there would be no objection"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 200,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "The external citations in the shown English (Tosefta, Gittin 65a, Megilla 3:21) were not looked up."
+ ]
+}

@@ -1,0 +1,253 @@
+{
+ "reviewId": "mc1-47a-c1",
+ "daf": "47a",
+ "pageReading": "My own reading. 1-3: continuing Rava's statement from 46b: the teaching that foods she eats do not combine applies to \"with this and with this and with this\"; with \"with these\" she is betrothed even if she eats, for she eats her own. 3-11: a baraita supports Rava, in three parts: acorn, pomegranate and nut or \"with these\" (combined worth of a perutah suffices); \"with this and with this and with this\" (the same); \"with this\" and she took it and ate it, \"and also with this\" (one of them must be worth a perutah). 11-17: the Gemara asks what was said in the first part; \"or\" is rejected, \"and\" is rejected as identical to the second part, and \"with these\" is questioned since the baraita goes on to say \"or with these\". 18-19: the baraita is explaining itself. 20-25: the latter part deals with eating, the first does not separate eating from leaving, so with \"with these\" she eats her own. 25-28: the baraita's \"one of them\" suits the view (Rashi: Rabbi Ami) that the Mishnah's eating case refers to the latter clause and means the last one. 28-30: for Rav and Shmuel, who refer it to the first clause, the baraita lists general and not individual statements. 31-32: it is Rabbi, for whom each olive's amount is an individual statement with or without \"and\". 32-33: Rav: one who betroths with a loan has not betrothed, for a loan is given to be spent. 33-35: perhaps tannaim dispute this. 35-36: rejected, since they agree that in a sale he acquires. 36-39: Rav Nachman reports Huna: it is about a maneh found a dinar short, and whether she is embarrassed to ask for it. 39-43: Rabbi Elazar's ruling about one dinar given for a maneh does not depend on that dispute; ninety-nine missing is not embarrassing. 43-46: objection from a baraita: a deposit needs a perutah's worth left, a loan does not. 46-47: Rabbi Shimon ben Elazar in the name of Rabbi Meir begins on a loan, and the amud breaks off; line 47 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "It accepts \"or\" and \"and\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "והא או קאמר ואלא באלון וברמון ובאגוז היינו בזו ובזו ובזו"
+   },
+   "problem": "The Gemara rejects both readings: with \"or\" the foods could not combine, and \"and\" is the same as \"with this and with this and with this\".",
+   "fix": "It rejects \"or\" and \"and\""
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "כל היכא דאמר לה באלו כי קא אכלה מנפשה קא אכלה"
+   },
+   "problem": "The page ends with the Gemara's own inference. Neither the Gemara nor Rashi here mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence about the Rambam."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited; same-screen contradiction",
+   "quote": "how the Mishnah's words \"until one of them is worth a perutah\" fit two readings of an earlier teaching",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "בזו אינה מקודשת עד שיהא באחת מהן שוה פרוטה"
+   },
+   "problem": "The words being tested here against the two readings are the baraita's last clause (lines 8 to 11), as Rashi says (באחת דברייתא היכי מיתרצי) and as the page summary says. The Mishnah is the earlier teaching with the two readings, so this sentence credits the wrong layer.",
+   "fix": "how the baraita's words \"until one of them is worth a perutah\" fit two readings of an earlier teaching"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "It accepts this, because both sides agree that in a sale he acquires.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "ותסברא אימא סיפא ושוים במכר שזה קנה"
+   },
+   "problem": "The Gemara rejects the suggestion: the agreement about a sale shows that the dispute cannot be about whether a loan is given to be spent. The topic's own coreMove and step 3 say so.",
+   "fix": "It rejects this, because both sides agree that in a sale he acquires."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Shimon ben Elazar, in the name of Rabbi Meir",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "מיתיבי האומר לאשה התקדשי לי בפקדון שיש לי בידך והלכה ומצאתו שנגנב או שאבד"
+   },
+   "problem": "The objection is raised by the Gemara (מיתיבי) from the unnamed opening of a baraita. Rabbi Shimon ben Elazar is introduced only on line 46, with a separate statement about a loan.",
+   "fix": "Gemara, citing a baraita"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: Rav says that a woman is not betrothed with a loan.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "מיתיבי האומר לאשה התקדשי לי בפקדון"
+   },
+   "problem": "No line says that the halacha follows Rav. The amud ends inside an objection to Rav and the topic's resolution says that the discussion continues, so under P3 the bottom line must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 mistranslation",
+   "quote": "It is Rabbi's, who says: there is no difference between 'an olive's amount, an olive's amount' and",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "וכי אכלה מדידה קא אכלה ואפילו"
+   },
+   "problem": "The English belongs to Rashi line 45. This line says that when she eats, she eats of her own.",
+   "fix": "and when she eats, she eats of her own, and even if"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 mistranslation",
+   "quote": "and when she eats, she eats of her own, and even if",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "רבי היא דאמר"
+   },
+   "problem": "The English belongs to Rashi line 6. This line identifies the view as Rabbi's and starts his statement about an olive's amount.",
+   "fix": "It is Rabbi's, who says: there is no difference between 'an olive's amount, an olive's amount' and"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 mistranslation",
+   "quote": "'an olive's amount and an olive's amount', it is an individual statement\" - And this latter clause,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "נמי אמר ואפרטא דהתקדשי התקדשי"
+   },
+   "problem": "The English belongs to Rashi line 46. This line says that Rav and Shmuel include the first ones as well and refer the case to the individual statement \"be betrothed, be betrothed\".",
+   "fix": "as well, and that it refers to the individual statement, \"be betrothed, be betrothed\","
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 mistranslation",
+   "quote": "as well, and that it refers to the individual statement, \"be betrothed, be betrothed\",",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "כזית וכזית פרטא הוי. והך סיפא"
+   },
+   "problem": "The English belongs to Rashi line 34. This line ends Rabbi's words about an olive's amount and turns to the baraita's latter clause.",
+   "fix": "'an olive's amount and an olive's amount', it is an individual statement\" - And this latter clause,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 mistranslation",
+   "quote": "one is exempt to karet",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61
+    ],
+    "quote": "הוי פיגול וחייבין עליו כרת"
+   },
+   "problem": "Rashi says that one is liable to karet for it. The English says the opposite.",
+   "fix": "one is liable to karet"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[10].label"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "Compare the three clauses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     22,
+     23
+    ],
+    "quote": "ואילו רישא לא קא מפליג בין אוכלת למנחת"
+   },
+   "problem": "The step compares only two clauses, the latter clause and the first clause; the middle clause has no part in it.",
+   "fix": "Compare the two clauses",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 476,
+  "rashiLinesChecked": 67,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page.",
+  "Rashi's citation of Zevachim chapter 2 and the Old French and German glosses, which cannot be checked from the packet.",
+  "What the Mishnah and the views of Rav, Shmuel and Rabbi Ami say in full, since those lines are not in the packet."
+ ]
+}

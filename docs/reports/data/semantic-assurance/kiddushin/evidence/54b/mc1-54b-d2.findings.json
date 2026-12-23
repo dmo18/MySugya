@@ -1,0 +1,234 @@
+{
+ "reviewId": "mc1-54b-d2",
+ "daf": "54b",
+ "pageReading": "L1: two Tannaim on Rabbi Yehuda (answer to 54a). L1-6: Ulla in bar Padda's name: Rabbi Meir holds consecrated property is desacralized intentionally, not in error; 'in error desacralized' only for the offering; objection: then why an offering. L6-9: Ravin's version: only for eating. L9-13: Rav Nachman in Rav Adda bar Ahava's name: Rabbi Meir on tithe, Rabbi Yehuda on consecrated property, each by an unattributed teaching. L13-23: fourth-year vineyard mishnah; Beit Hillel learn from tithe and so hold like Rabbi Meir. L23-26: agent and storekeeper mishnah for Rabbi Yehuda. L26-33: redeeming second tithe with a gift, answered as given untithed. L34-40: fourth-year fruit gift, answered as given as a bud, not like Rabbi Yosei. L40-46: tithe pulled at a sela that rose to two, granted to Rabbi Yehuda; one against two unattributed. L47-49: what difference does number make; Rav Nachman bar Yitzchak rules like Rabbi Meir from Bechirata. L50 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction",
+   "quote": "for what is he exempt to bring an offering?",
+   "problem": "The Hebrew asks for what he is made liable, not exempt.",
+   "fix": "for what is he liable to bring an offering?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "קרבן במאי מחייב"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added rule beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "problem": "Nothing on the page speaks of doubt or a general rule of stringency.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "מתחלל אלא לענין אכילה בלבד"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "P3; contradicted by the ruling on lines 12-13",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The topic states no ruling for Rabbi Meir's view on consecrated property, and the page rules like Rabbi Yehuda about consecrated property.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "והלכה כר' יהודה בהקדש"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Ulla, in the name of bar Padda",
+   "problem": "This step is Ravin's report in bar Padda's name, not Ulla's.",
+   "fix": "Ravin, in the name of bar Padda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "אלא כי אתא רבין פריש משמיה"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 sentence beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "problem": "The page says nothing about later practice.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "חנווני מעל לכשיוציא"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that the fifth is added when the fruit is redeemed",
+   "problem": "The explanation of the fifth and of removal is Rashi's; the Gemara does not state it.",
+   "fix": "Rashi explains that the fifth is added when the fruit is redeemed, and that removal is ...",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "המחלל פירותיו להעלות הדמים לירושלים"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].display.hint",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].argumentFlow[6].text",
+    "sugyot[2].argumentFlow[8].text",
+    "sugyot[2].argumentFlow[9].text",
+    "sugyot[2].argumentFlow[8].label",
+    "sugyot[2].misconceptions[0]",
+    "sugyot[2].misconceptions[1].misconception",
+    "sugyot[2].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "here there is one unattributed teaching and there three",
+   "problem": "The page has one unattributed teaching against two (not three), two gift teachings (not three) and a price that stood at two (line 42, not three); Rashi says two places.",
+   "fix": "Use two: 'The first two', 'there two', 'it stood at two', 'two places', 'the two gift teachings', 'two sela'.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46
+    ],
+    "quote": "חד סתמא והכא תרי סתמי"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en",
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English exchanged between two lines",
+   "quote": "to it \"of his tithe\". \"And he holds\" and so on - for there is",
+   "problem": "The English of Rashi 10 and Rashi 57 is exchanged.",
+   "fix": "10: 'one who eats a loaf of consecrated property, for gone is'; 57: 'to it \"of his tithe\". \"And he holds\" and so on - for there is'.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "האוכל ככר של הקדש דאזל ליה"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en",
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English exchanged between two lines",
+   "quote": "to tithe, whose view do they hold about tithe,",
+   "problem": "The English of Rashi 18 and Rashi 34 is exchanged.",
+   "fix": "18: 'to add a fifth, even if he is its owner. \"It has no'; 34: 'to tithe, whose view do they hold about tithe,'.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "להוסיף חומש ואפי' בעליו"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[65].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "a bud of orlah is permitted because it is fruit",
+   "problem": "Rashi says forbidden, not permitted.",
+   "fix": "a bud of orlah is forbidden because it is fruit",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     65
+    ],
+    "quote": "סמדר ערלה אסור מפני שהוא פרי"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S3",
+   "rule": "S3 compressed attribution of the previous amud",
+   "quote": "says that misuse applies to stones that fell from Jerusalem, as Rabbi Yehuda's view",
+   "problem": "The context shows the baraita reads Rabbi Meir and the Gemara emends it to Rabbi Yehuda; the item skips the emendation.",
+   "fix": "a baraita which the Gemara emended to read as Rabbi Yehuda's view",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 71,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Mishnah chapter and paragraph numbers cited in the shown English and Rashi English (Pe'a 7:6, Ma'aser Sheni 4:3, 4:6, 5:5, Orlah) could not be looked up from the packet."
+ ]
+}

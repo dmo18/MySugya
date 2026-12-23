@@ -1,0 +1,314 @@
+{
+ "reviewId": "mc1-52b-d1",
+ "daf": "52b",
+ "pageReading": "1-3: objection that our Mishnah is property stolen from her and Rav says not betrothed; answer: arranged beforehand or not. 3-8: man snatches coins, throws them to a woman washing her feet; Rava: no one is concerned for Rabbi Shimon's view that the owner gives up in ordinary robbery. 8-12: sharecropper with a handful of onions; Rava: who gave it up to you; a bundle differs. 12-17: brewer with beer dregs, the owner says why not from this sharp one; Rava: 'go to the better ones' was said of terumah alone. 17-26: baraita on terumah separated without the owner's knowledge, valid if better ones are found or if the owners add. 26-27: here it was embarrassment, not betrothed. 28-34 Mishnah: portion of offerings, not betrothed; second tithe, Rabbi Meir never, Rabbi Yehuda knowingly only; consecrated property, Rabbi Meir knowingly only, Rabbi Yehuda unknowingly only. 34-41: does it fit Rabbi Yosei HaGelili (lesser offerings are his property)? Yes, he spoke of live animals; after slaughter they receive from the table of the Most High; the wording 'his portion' supports. 41-47: after Rabbi Meir's death Rabbi Yehuda bars his students; Sumakhos pushes in with Rabbi Meir's teaching; Rabbi Yehuda is angry: how is a woman in the courtyard? 47-50: Rabbi Yosei answers: a father, an agent, or she pushed in. 50-53: baraita, Rabbi Yehuda betrothed, Rabbi Yosei not; Rabbi Yochanan: one verse, 'yours' for all your needs against 'like fire' for eating. 53-54: a new statement of Rabbi Yochanan is cut off; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].learning.coreTension",
+    "sugyot[4].learning.coreMove",
+    "sugyot[4].learning.resolution",
+    "sugyot[4].learning.ahaMoment",
+    "sugyot[4].learning.learningBlocker",
+    "sugyot[4].argumentFlow[0].speaker",
+    "sugyot[4].argumentFlow[0].text",
+    "sugyot[4].argumentFlow[2].speaker",
+    "sugyot[4].argumentFlow[2].text",
+    "sugyot[4].argumentFlow[3].speaker",
+    "sugyot[4].argumentFlow[4].speaker",
+    "sugyot[4].argumentFlow[5].speaker",
+    "sugyot[4].argumentFlow[6].speaker",
+    "sugyot[4].argumentFlow[6].text",
+    "sugyot[4].argumentFlow[7].text",
+    "sugyot[4].misconceptions[0].misconception",
+    "sugyot[4].misconceptions[0].correction",
+    "sugyot[4].visualizableElements[0].item",
+    "sugyot[4].quizSeeds[0].question",
+    "sugyot[4].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yosei grew angry",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45
+    ],
+    "quote": "כעס ר' יהודה עליהם"
+   },
+   "problem": "Rabbi Yehuda and Rabbi Yosei are exchanged through the whole topic. Rabbi Yehuda barred Rabbi Meir's students, grew angry and objected (41-47); Rabbi Yosei answered him (47-50); Rabbi Yehuda says she is betrothed, from 'yours', and Rabbi Yosei says she is not, from 'fire' (50-53). The topic also contradicts the summary, its own step 3 source note and the English beside it.",
+   "fix": "Exchange the two names back in every listed field: Rabbi Yehuda gives the order, is angry, objects, says 'betrothed' and reads 'yours'; Rabbi Yosei answers, says 'not betrothed' and reads 'like fire'."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[6].text",
+    "sugyot[4].display.whats",
+    "sugyot[4].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yosei says she is betrothed",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50,
+     51
+    ],
+    "quote": "ר' יהודה אומר מקודשת"
+   },
+   "problem": "The dispute in the second baraita is reversed: Rabbi Yehuda says she is betrothed and Rabbi Yosei says she is not.",
+   "fix": "Rabbi Yehuda says she is betrothed. Rabbi Yosei says she is not betrothed."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Meir",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "רבי יהודה אומר בשוגג לא קידש"
+   },
+   "problem": "The step gives Rabbi Yehuda's view on second tithe (its label says so), but the speaker is given as Rabbi Meir.",
+   "fix": "Rabbi Yehuda"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "רבי יהודה אומר בשוגג קידש במזיד לא קידש"
+   },
+   "problem": "Nothing on the page mentions the Rambam or a later ruling; the Mishnah states two views and stops.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     34
+    ],
+    "quote": "ובהקדש במזיד קידש ובשוגג לא קידש דברי ר' מאיר רבי יהודה אומר בשוגג קידש במזיד לא קידש"
+   },
+   "problem": "An undecided dispute is presented as a halachic conclusion. The Mishnah does not decide, as the topic's own resolution says.",
+   "fix": "Leave empty, or give only the Mishnah's undisputed rule that one who betroths with his portion of offerings has not betrothed."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three disputes",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     32
+    ],
+    "quote": "במעשר שני בין שוגג בין מזיד לא קידש דברי רבי מאיר רבי יהודה אומר בשוגג לא קידש במזיד קידש ובהקדש"
+   },
+   "problem": "The Mishnah has two disputes, second tithe and consecrated property. The portion of offerings is undisputed.",
+   "fix": "the two disputes"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rabbi Yehuda's three rulings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "רבי יהודה אומר בשוגג קידש במזיד לא קידש"
+   },
+   "problem": "Rabbi Yehuda gives two rulings here, one on second tithe and one on consecrated property.",
+   "fix": "Rabbi Yehuda's two rulings"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[1].question",
+    "sugyot[2].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "when is a betrothal with consecrated property invalid?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "ובהקדש במזיד קידש ובשוגג לא קידש דברי ר' מאיר"
+   },
+   "problem": "Rabbi Meir says that knowingly he HAS betrothed. The question asks when it is invalid and answers 'knowingly', which reverses his view.",
+   "fix": "According to Rabbi Meir, when is a betrothal with consecrated property valid?"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that the owner says this out of embarrassment, but he is not pleased with what was already done.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "משום כיסופא הוא דקאמר ליה דלא נכסוף אבל למפרע לא ניחא ליה"
+   },
+   "problem": "That he is not pleased with what was already done is Rashi's explanation, not a statement of the Gemara, which says only 'out of embarrassment'.",
+   "fix": "Rashi explains that the owner says this out of embarrassment, but he is not pleased with what was already done."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "the meat. \"One who betroths with his portion\" - after",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "כלים פרק כו משנה ח ומייתינן לה"
+   },
+   "problem": "The English belongs to Rashi line 55. This line is the reference for Rabbi Shimon's teaching.",
+   "fix": "(Kelim, chapter 26, mishnah 8), and it is brought"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "(Kelim, chapter 26, mishnah 8), and it is brought",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55
+    ],
+    "quote": "הבשר: המקדש בחלקו. לאחר"
+   },
+   "problem": "The English belongs to Rashi line 5. This line ends 'permit the meat' and opens the comment on 'one who betroths with his portion'.",
+   "fix": "the meat. \"One who betroths with his portion\" - after"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "one does not swear about consecrated things, and one who swears",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "לענין תרומה בלבד דהא לתרום הן"
+   },
+   "problem": "The English belongs to Rashi line 47. This line speaks of terumah alone.",
+   "fix": "for the matter of terumah alone, since to have terumah separated is what they"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "for the matter of terumah alone, since to have terumah separated is what they",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47
+    ],
+    "quote": "דאין נשבעין על ההקדשות והנשבע"
+   },
+   "problem": "The English belongs to Rashi line 28. This line speaks of oaths about consecrated things.",
+   "fix": "one does not swear about consecrated things, and one who swears"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed meaning",
+   "quote": "to be exempt for them to an offering for an oath",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "להתחייב עליהם קרבן שבועה"
+   },
+   "problem": "להתחייב means to be liable, not exempt. The write-up of topic 4 has it right ('makes one liable').",
+   "fix": "to be liable for them to an offering for an oath, even though"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 565,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page: not possible from the packet",
+  "Works that Rashi cites (Bava Kamma 114a, Bava Metzia 42b, Sotah 44a, Kelim) were not opened",
+  "writeupFieldsChecked is a program count of all text values in the write-up, ids and types included"
+ ]
+}

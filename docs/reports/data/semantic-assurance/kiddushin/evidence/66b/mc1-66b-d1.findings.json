@@ -1,0 +1,293 @@
+{
+ "reviewId": "mc1-66b-d1",
+ "daf": "66b",
+ "pageReading": "1-3: 'From where do I say it' (speaker named at the foot of 66a: Rava). Rabbi Shimon reports the reservoir of Diskim in Yavne, presumed full, measured and found short. 3-5: R. Tarfon declares pure all that was done on it, R. Akiva impure. 5-9: R. Tarfon follows the mikveh's presumption of being full, R. Akiva the person's presumption of being impure. 9-14: R. Tarfon compares to a priest found to be son of a divorcee or chalutza (service valid), R. Akiva to one found blemished (service invalid). 14-19: R. Tarfon: see which it resembles. 19-23: R. Akiva: mikveh and blemish are disqualified by one, the son of a divorcee by two; also, theirs is in the thing itself, his is from others. 24-25: R. Tarfon concedes. 25-30: the proof: the blemished priest must be silent, so the son of a divorcee is silent too, and two are still needed. 30-34: Abaye: he denies it, and the witness is believed because he says strip and show me; this fits 'in itself / from others'. 34-38: source that the son of a divorcee's service is valid: Rav Yehuda in Shmuel's name, his seed, fit and unfit. 38-40: Shmuel's father: chullin in him. 40-42: R. Yannai: the priest in those days, fit and then desecrated. 42-45: source that a blemished priest's service is invalid: Rav Yehuda in Shmuel's name, shalom when whole; objection that shalom is written; Rav Nachman: the vav is cut. 45-50: Mishnah, four rules: betrothal without transgression, the male; with transgression, the flawed one; no betrothal with him but with others, mamzer; with no one, like her. 50-52: Gemara: R. Shimon asks R. Yochanan if the first rule is general; his objection is cut off at 'harei', catchword 'ger'.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "is invalid",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "שעבד כבר כשירה"
+   },
+   "problem": "Rashi here says the past service of the son of a divorced woman is valid (כשירה); the English says invalid.",
+   "fix": "\"That his service\" - which he has already performed - \"is valid\" - further on"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation, P7",
+   "quote": "the curtain he shall not come, etc., and he shall not desecrate",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "בא אחד ואמר בעל מום הוא"
+   },
+   "problem": "The English belongs to Rashi line 30 (Leviticus 21:23), not to this line, which speaks of one person who says the priest is blemished.",
+   "fix": "by one person\" - if one person came and said: He is blemished,"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation, P7",
+   "quote": "if one person came and said: He is blemished",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "הפרוכת לא יבא וגו' ולא יחלל את"
+   },
+   "problem": "The English belongs to Rashi line 16. This line continues the verse 'But to the curtain he shall not come'.",
+   "fix": "the curtain he shall not come, etc., and he shall not desecrate"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "that He declared it invalid",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "הוא דאכשר"
+   },
+   "problem": "דאכשר means He declared valid. Rashi says the verse validates service only of whole priests; the English reverses it.",
+   "fix": "that He declared it valid: Mishnah: \"Wherever"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Rashi given as Gemara)",
+   "quote": "The Gemara states the view",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "דאין עד אחד נאמן בדבר ערוה לפסול ואפילו"
+   },
+   "problem": "On this page the words 'one witness is not believed in a matter of forbidden relations to disqualify, even when no one contradicts him' are Rashi's explanation. The Gemara says only 'From where do I say it'. The topic's own display.whats credits Rashi.",
+   "fix": "Rashi explains the view: one witness is not believed ..."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later ruling added)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     32
+    ],
+    "quote": "ואביי אמר לעולם דקא"
+   },
+   "problem": "Nothing on the page mentions the Rambam or a later ruling. The lines end with Abaye's reading and no decision, as the topic's resolution says.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "Rabbi Akiva relies on the presumption that the person is pure",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "אדם זה בחזקת טמא הוא עומד"
+   },
+   "problem": "Rabbi Akiva says the person stands with a presumption of being impure.",
+   "fix": "Rabbi Akiva relies on the presumption that the person is impure."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].argumentFlow[6].speaker",
+    "sugyot[2].argumentFlow[6].text",
+    "sugyot[2].argumentFlow[7].speaker",
+    "sugyot[2].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50,
+     51
+    ],
+    "quote": "רבי שמעון לרבי יוחנן"
+   },
+   "problem": "The names are exchanged through the whole topic. Rabbi Shimon asks Rabbi Yochanan and opens the objection. The page summary has it right, so the screen also contradicts itself.",
+   "fix": "Rabbi Shimon asks Rabbi Yochanan; the speaker of steps 7 and 8 is Rabbi Shimon."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Shimon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46
+    ],
+    "quote": "ואיזה זו זו כהנת לויה וישראלית"
+   },
+   "problem": "These examples are the words of the Mishnah itself; no named sage speaks in it.",
+   "fix": "Mishnah"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the flawed one of the three",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "שבשניהם"
+   },
+   "problem": "Rashi says the flawed one of the two of them (the parents), not of three.",
+   "fix": "Rashi explains: the flawed one of the two."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "In both of the last three rules",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47
+    ],
+    "quote": "מקום שיש קידושין ויש עבירה"
+   },
+   "problem": "Only the last two rules (mamzer; like her) are about a woman who cannot be betrothed to this man. In the second rule the betrothal takes effect.",
+   "fix": "In both of the last two rules"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "In three of the rules the woman cannot be betrothed to this man",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48
+    ],
+    "quote": "וכל מי שאין לה עליו קידושין"
+   },
+   "problem": "The Mishnah has two such rules, not three (lines 48 and 49); in the first two rules there is betrothal.",
+   "fix": "In two of the rules the woman cannot be betrothed to this man."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     51
+    ],
+    "quote": "כללא הוא דכל מקום שיש קידושין ואין עבירה"
+   },
+   "problem": "No line says the halacha follows the Mishnah, and its first rule is being questioned when the amud is cut off, as the topic's resolution says. A summary of the rules is not a stated bottom line.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F14",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[0].quizSeeds[1].sourceRefs[0].vilnaLine",
+    "sugyot[0].quizSeeds[1].sourceRefs[0].note"
+   ],
+   "severity": "S3",
+   "rule": "P2 (line inside the named segment)",
+   "quote": "he can demand to see",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "שלח אחוי"
+   },
+   "problem": "The words 'strip and show me' stand on line 32; the link gives line 31. The segment is right.",
+   "fix": "vilnaLine 32"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 56,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "writeupFieldsChecked is an approximate count; every field was read.",
+  "The shown English calls the source a baraita while the Hebrew introduces it with 'ditnan'; where the source is actually found cannot be shown from the page.",
+  "The Hebrew letters against a printed Vilna."
+ ]
+}

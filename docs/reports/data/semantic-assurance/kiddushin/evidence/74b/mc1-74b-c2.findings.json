@@ -1,0 +1,224 @@
+{
+ "reviewId": "mc1-74b-c2",
+ "daf": "74b",
+ "pageReading": "Lines 1-4: Rav Yehuda (continued from 74a): the statement means those forbidden to the congregation of the priesthood, a convert girl under three years and a day (not like R. Shimon b. Yohai), permitted to one another. 4-11: why not a girl of three and a day; it would refute itself, since the younger one, permitted to priesthood by R. Shimon, would be implied forbidden. 11-16: two unanswered objections (widow, divorcee, chalala, zona; convert permitted to both). 16-19: R. Natan b. Hoshaya: whoever's daughter a priest may not marry, a convert who married a convert, as R. Eliezer b. Yaakov. 19-23: objection from chalal with Israelite wife, answered by R. Dostai b. Yehuda. 23-27: unanswered objections from chalal with chalala and convert with Israelite wife. 27-32: R. Nachman citing Rabba b. Avuh: they differ on mamzer from a sister. 32-36: already taught (R. Akiva, Shimon HaTimni with halakha like him, R. Yehoshua). 36-39: Rava: Ammonite and Moabite converts. 40-43: then what does R. Yehuda prohibit: only a convert fit to enter the congregation. 43-47: baraita on a nine-year-and-a-day male of the listed kinds disqualifying a woman; R. Yosei's offspring rule; Rabban Shimon b. Gamliel cut off; catchword line 48.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.title",
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.learnerQuestion",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].learning.memoryAnchor",
+    "sugyot[3].argumentFlow[0].speaker",
+    "sugyot[3].argumentFlow[1].label",
+    "sugyot[3].argumentFlow[1].text",
+    "sugyot[3].argumentFlow[2].text",
+    "sugyot[3].misconceptions[0].misconception",
+    "sugyot[3].quizSeeds[0].question",
+    "sugyot[3].quizSeeds[1].question",
+    "sugyot[3].finalRuling",
+    "sugyot[3].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehuda gives another explanation",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "אמר רבא גר עמוני ומואבי איכא בינייהו"
+   },
+   "problem": "Rava and Rabbi Yehuda are exchanged through the whole topic. Rava (line 37) gives the Ammonite/Moabite explanation; the one who prohibits (line 40-41, 'מאי ר' יהודה אוסר') is Rabbi Yehuda.",
+   "fix": "Rava gives this explanation; 'Rabbi Yehuda prohibits' wherever the topic says 'Rava prohibits'."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "רב נחמן אמר רבה בר אבוה הכא ממזר"
+   },
+   "problem": "The step's words are said by Rav Nachman citing Rabba bar Avuh, not the anonymous Gemara.",
+   "fix": "Rav Nachman, citing Rabba bar Avuh"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15
+    ],
+    "quote": "ותו הא מותר אסור"
+   },
+   "problem": "The lines state no halakhic ruling; the topic ends with unanswered objections and Rav Yehuda's explanation is abandoned ('אלא אמר רב נתן').",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (added later practice)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "תברה אלא טעמא דבת"
+   },
+   "problem": "Nothing on the page or in Rashi speaks of later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "a younger girl, who is forbidden to the priesthood",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "דמותרת לבא בקהל כהונה אסורה"
+   },
+   "problem": "The implied younger girl is one who is permitted into the congregation of the priesthood, not forbidden.",
+   "fix": "a younger girl, who is permitted to the priesthood, may not marry such people"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Its three later questions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15
+    ],
+    "quote": "ותו הא מותר אסור"
+   },
+   "problem": "After the older-girl question there are only two further questions: from the widow and other women (lines 11-15) and from the convert (lines 15-16).",
+   "fix": "Its two later questions"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 / S1 reversed term",
+   "quote": "is permitted to a mamzer",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "אית ליה דאסורה לממזר"
+   },
+   "problem": "Rashi says אסורה, forbidden to a mamzer; the English says permitted.",
+   "fix": "one who is less [than three], he holds, is forbidden to a mamzer."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en",
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 / S1 mistranslation",
+   "quote": "with a mamzeret and a mamzer with him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "אסורין לבא זה בזה"
+   },
+   "problem": "The English of Rashi lines 22 and 44 is exchanged.",
+   "fix": "rashi[22]: 'at its side. \"Forbidden to marry one another\" - [said] in astonishment:'; rashi[44]: 'with a mamzeret and a mamzer with him. For with a convert who married'"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en",
+    "rashi[65].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 / S1 mistranslation",
+   "quote": "ben Ya'akov; and Rabbi Yehuda heard the first tanna, who",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "בן יעקב ושמעיה ר' יהודה"
+   },
+   "problem": "The English of Rashi lines 51 and 65 is exchanged.",
+   "fix": "rashi[51]: 'ben Ya'akov; and Rabbi Yehuda heard the first tanna, who'; rashi[65]: '\"for which one is liable\" - for that intercourse, karet...'"
+  },
+  {
+   "id": "F10",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-074b-l32].en"
+   ],
+   "severity": "S3",
+   "rule": "segmentEn: verse number",
+   "quote": "(Deuteronomy 23:2)",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-074b-l32",
+    "quote": "אֵיזֶהוּ מַמְזֵר –"
+   },
+   "problem": "In Hebrew numbering 23:2 is the 'shall not enter' of one with crushed testicles; the mamzer's 'shall not enter' is 23:3. The mishna's 'בלא יבא' is not tied to 23:2.",
+   "fix": "Deuteronomy 23:3, or drop the verse number.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Rashi's cross-references to other pages (78a, 77a, Yevamot 49a) were not checked against those pages."
+ ]
+}

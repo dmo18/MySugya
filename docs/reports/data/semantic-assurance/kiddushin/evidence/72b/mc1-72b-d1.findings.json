@@ -1,0 +1,300 @@
+{
+ "reviewId": "mc1-72b-d1",
+ "daf": "72b",
+ "pageReading": "Lines 1-8: the amud continues Rabbi's words from 72a: today he sits in Abraham's lap (Rashi: some say he died, but it seems he was circumcised, and he is Rav Adda bar Ahava); today Rav Yehuda was born. The Master: as each righteous man died another was born (R. Akiva, Rabbi, Rav Yehuda, Rava, Rav Ashi), proved from the sun that rises and sets and from Eli and Samuel. Lines 8-9: Lamentations 1:17; Rav Yehuda: such as Homanya to Pum Nahara. Lines 9-22: Pelatiah's death, Rav and Shmuel, one for good (he sent slaves in place of the exiles to Meishan, and died in mid-life), one for evil (he was among the twenty-five men who uncovered themselves toward the Sanctuary, and died in his bed). Lines 22-28: attempt to prove that Shmuel said for evil, since he had no concern about slavery in Meishon; deflected, since Shmuel holds an ownerless slave is free. Left unresolved. Lines 29-35: Rav Yehuda from Shmuel: this Mishnah is R. Meir, but the Sages presume all lands fit. Ameimar permits a woman from Mechoza; Rav Ashi objects that three schools did not teach it so; Ameimar does not accept, having heard it from Rav Zevid of Nehardea. Lines 35-43: baraita, R. Yosei says mamzerim and netinim will be pure in the future, R. Meir says not; both read Ezekiel 36:25; Zechariah 9:6 is explained for R. Yosei by Rav Yosef's translation; Shmuel rules like R. Yosei; Rav Yosef on Elijah. Lines 43-46: baraita, R. Yosei permits a convert to marry a mamzeret, R. Yehuda forbids; convert, freed slave and chalal are permitted to a priest's daughter; R. Yosei's reason: five congregations are written. The count of the five is left open; line 46 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     5
+    ],
+    "quote": "ללמדך שאין צדיק נפטר"
+   },
+   "problem": "The lesson from the chain of births is part of the statement introduced by \"as the Master said\" (line 2). Rav Yehuda is a person named in the chain; he speaks only on line 9, about Homanya.",
+   "fix": "Gemara, citing the Master"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "שאין צדיק נפטר מן העולם"
+   },
+   "problem": "Nothing in the Gemara or Rashi on this page mentions the Rambam or any later ruling, and the teaching is aggadic.",
+   "fix": "Delete the sentence about the Rambam."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "four schools did not teach",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "והא בי רב כהנא לא מתני הכי ובי רב פפא לא מתני הכי ובי רב זביד"
+   },
+   "problem": "Rav Ashi names three schools: Rav Kahana, Rav Pappa and Rav Zevid. The topic's own memory anchor and bottom line say three.",
+   "fix": "three schools did not teach"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "אפ\"ה לא קיבלה מיניה"
+   },
+   "problem": "The lines never say that the halacha follows this. They report a disputed version of Shmuel's words and that Ameimar did not accept Rav Ashi's objection.",
+   "fix": "Delete \"The halacha follows this conclusion:\"; leave the field empty, or give only the attributed report without calling it the halacha."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "the Mishnah \"A mamzer shall dwell in Ashdod\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "היינו דכתיב וישב ממזר"
+   },
+   "problem": "The words are a verse (Zechariah 9:6), introduced by \"as it is written\", not a Mishnah.",
+   "fix": "In Rav Yosef's translation, the verse \"A mamzer shall dwell in Ashdod\" is about ..."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].learning.learnerQuestion",
+    "sugyot[4].learning.coreMove",
+    "sugyot[4].learning.resolution",
+    "sugyot[4].learning.takeaway.text",
+    "sugyot[4].learning.memoryAnchor",
+    "sugyot[4].argumentFlow[0].speaker",
+    "sugyot[4].argumentFlow[1].speaker",
+    "sugyot[4].argumentFlow[3].label",
+    "sugyot[4].argumentFlow[3].text",
+    "sugyot[4].misconceptions[0].misconception",
+    "sugyot[4].visualizableElements[0].item",
+    "sugyot[4].quizSeeds[0].question",
+    "sugyot[4].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, two sages exchanged",
+   "quote": "Rabbi Yehuda says that a convert may marry a mamzeret.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44
+    ],
+    "quote": "גר נושא ממזרת דברי ר' יוסי ר' יהודה אומר גר לא ישא ממזרת"
+   },
+   "problem": "The two sages are exchanged through the whole topic. Rabbi Yosei permits a convert to marry a mamzeret, Rabbi Yehuda forbids it, and the Gemara asks for the reason of Rabbi Yosei (line 45). The page summary and the source notes have it right.",
+   "fix": "Exchange the two names everywhere in this topic: Rabbi Yosei permits, Rabbi Yehuda forbids, and the question is \"What is the reason of Rabbi Yosei?\""
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "are all forbidden to marry the daughter of a priest",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45
+    ],
+    "quote": "אחד עבד משוחרר וחלל מותרים בכהנת"
+   },
+   "problem": "The baraita says that these three are permitted, not forbidden, to marry a priest's daughter.",
+   "fix": "are all permitted to marry the daughter of a priest"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "the Land of Israel, and Joshua allotted it to them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "ליה הא דנשתלחו עבדים למישן והאי"
+   },
+   "problem": "This is the English of Rashi line 59 (Ashdod and Joshua). Line 30 speaks of slaves sent to Meishan.",
+   "fix": "this, that slaves were sent to Meishan; and as for this"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[59].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "this, that slaves were sent to Meishan; and as for this",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59
+    ],
+    "quote": "ארץ ישראל ויהושע חלקה להם"
+   },
+   "problem": "This is the English of Rashi line 30. Line 59 says that Joshua allotted Ashdod to them although it was not conquered in his days, and quotes Joshua 13.",
+   "fix": "the Land of Israel, and Joshua allotted it to them even though it was not conquered in his days, as it is written (Joshua 13): \"You are old, advanced in days, and very much of the land remains"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "to be forbidden among Israel",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "להיות מותר בישראל"
+   },
+   "problem": "Rashi says that the freed slave needs no bill of release in order to be permitted among Israel.",
+   "fix": "to be permitted among Israel"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[63].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "fit daughters of priests were not permitted to marry unfit men",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     63
+    ],
+    "quote": "לא הוזהרו כהנות כשירות להנשא לפסולין"
+   },
+   "problem": "Rashi says that they were not prohibited from marrying such men, which is why these men are permitted to them.",
+   "fix": "fit daughters of priests were not forbidden to marry unfit men"
+  },
+  {
+   "id": "F12",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[2].argumentFlow[1].sourceRefs[1]",
+    "sugyot[3].argumentFlow[0].sourceRefs[1]"
+   ],
+   "severity": "S3",
+   "rule": "P2, first line of the right segment",
+   "quote": "marry a Mechoza woman",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "איתתא מחוזייתא"
+   },
+   "problem": "The links give the first line of the right segment. The Mechoza woman is on line 31 (the link says 30), and Rabbi Meir's \"not pure\" is on line 36 (the link says 35).",
+   "fix": "vilnaLine 31 and vilnaLine 36"
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-072b-l15].en"
+   ],
+   "severity": "S3",
+   "rule": "bold words the Hebrew does not have",
+   "quote": "Then a spirit lifted me up, and brought me",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-072b-l15",
+    "quote": "וַתָּבֵא אֹתִי אֶל שַׁעַר"
+   },
+   "problem": "The Gemara quotes the verse from \"and brought me\". \"Then a spirit lifted me up\" is in Ezekiel 11:1 but not in this Hebrew, and it is shown in bold as translated text.",
+   "fix": "Show \"Then a spirit lifted me up\" without bold."
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-072b-l25].en"
+   ],
+   "severity": "S3",
+   "rule": "added gloss that differs from Rashi",
+   "quote": "no longer had the status of slaves because their masters remained behind",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-072b-l25",
+    "quote": "עֶבֶד שֶׁאֵין לְרַבּוֹ רְשׁוּת עָלָיו"
+   },
+   "problem": "The added gloss gives a reason that is not in the Hebrew. Rashi (lines 34 to 39) says that they were taken by robbery and the owners gave up hope of them, which makes them ownerless.",
+   "fix": "... no longer had the status of slaves, because they had been taken from their masters, who gave up hope of recovering them.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 731,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "The Tosefta references in the shown English, and Rashi's references to other tractates: those texts are not in the packet.",
+  "The Hebrew letters against a scan of the printed page."
+ ]
+}

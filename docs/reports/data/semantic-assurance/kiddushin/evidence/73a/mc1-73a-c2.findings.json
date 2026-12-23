@@ -1,0 +1,290 @@
+{
+ "reviewId": "mc1-73a-c2",
+ "daf": "73a",
+ "pageReading": "L1-3: the five (continued from 72b) mentions of kahal go to priests, Levites, Israelites, mamzer with shetuki, shetuki with Israelite; the congregation of converts is not called kahal. L3-5: for R. Yehuda, priests and Levites are one mention, freeing one for converts. L5-10: or they are two, and both doubt permissions come from 'lo yavo mamzer' (definite mamzer, definite kahal). L10-13: or those are two too, and R. Yehuda learns from 'hakahal chukah achat'; R. Yosei says 'chukah achat' breaks off the topic. L13-16: convert, freed slave, chalal may marry a kohen's daughter (baraita), supporting Rav. L16-24: R. Zeira in Mechoza pelted with etrogim; Rava permits a kohenet, is loaded with silks, then permits mamzeret; choice of either. L24-26: halacha: both. L26-35: Rava: shetuki is fit by Torah law (majority if he went to her; kavua half and half if she went; verse permits doubtful); the Sages' disqualification: sister decree rejected as uncommon; higher standard. L35-43: Rava: asufi fit by Torah law (half and half, verse); same questions and higher standard. L43: Rava bar Rav Huna: found circumcised..., continues; L44 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "a child of certain permitted unions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "ממזר ודאי הוא דלא יבא"
+   },
+   "problem": "A mamzer is born of a forbidden union, not a permitted one; the glossary also says forbidden.",
+   "fix": "a child of certain forbidden unions"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "ולרבי יוסי חוקה אחת הפסיק הענין"
+   },
+   "problem": "Lines 1-13 state no halachic ruling; an analytic point is presented as the halacha.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 added sentence contradicted by the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "הא ממזר ספק יבא"
+   },
+   "problem": "Nothing on these lines states such a rule, and the amud says that a doubtful mamzer may enter.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].argumentFlow[6].label",
+    "sugyot[1].visualizableElements[2].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three permissions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "בכהנת ומותר בממזרת"
+   },
+   "problem": "There are two permissions for a convert (priest's daughter and mamzeret), not three; the same fields say 'both', 'A choice of three' and 'three choices'.",
+   "fix": "two permissions; 'A choice of two'"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "citing a Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "אחד גר ואחד"
+   },
+   "problem": "The quoted line is from the baraita brought at the foot of 72b (the shown English calls it the Tosefta), not from a Mishnah.",
+   "fix": "Gemara, citing a baraita"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].argumentFlow[0].speaker",
+    "sugyot[3].argumentFlow[0].text",
+    "sugyot[3].argumentFlow[1].speaker",
+    "sugyot[3].argumentFlow[2].speaker",
+    "sugyot[3].argumentFlow[3].speaker",
+    "sugyot[3].quizSeeds[0].question",
+    "sugyot[3].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Huna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "ואמר רבא דבר תורה"
+   },
+   "problem": "The statement that a foundling is fit by Torah law, with its reasoning, is Rava's, not Rav Huna's.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].argumentFlow[11].speaker",
+    "sugyot[3].argumentFlow[11].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Huna bar Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "אמר רבא בר רב הונא"
+   },
+   "problem": "The closing statement is by Rava bar Rav Huna; the name is reversed.",
+   "fix": "Rava bar Rav Huna"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava bar Rav Huna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "אלא מעתה אסופי אסופית לא ישא"
+   },
+   "problem": "This objection is the Gemara's; Rava bar Rav Huna first speaks on line 43, on a different point.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en",
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line",
+   "quote": "verses are needed, and if no verse were left over,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "כהנים קאמר אבל לוים"
+   },
+   "problem": "The English of lines 5 and 33 is exchanged. Line 5 says 'one, I would have said it means priests, but Levites'; line 33 says 'verses are needed, and if no verse were left over'.",
+   "fix": "Swap the two English lines."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en",
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line",
+   "quote": "\"disqualified men\" - Men disqualified from the priesthood: a convert, a chalal,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "דרשינן בקהל ודאי הוא דלא יבא"
+   },
+   "problem": "The English of lines 11 and 43 is exchanged. Line 11 says 'we expound it: it is a definite congregation that'; line 43 explains the disqualified men.",
+   "fix": "Swap the two English lines."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "There are women who are forbidden",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "בפרק יש מותרות"
+   },
+   "problem": "The chapter name Yesh Mutarot means 'There are women who are permitted', the opposite of what is written.",
+   "fix": "'There are women who are permitted'"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].visualizableElements[1].item"
+   ],
+   "severity": "S2",
+   "rule": "S1 mistranslation that changes the meaning",
+   "quote": "on silk",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "טענוהו בשיראי"
+   },
+   "problem": "Tana'uhu be-shira'ei means they loaded him with silks (gave him silk garments as an honor), not that they carried him on silk.",
+   "fix": "They loaded him with silks.",
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-073a-l16].en"
+   ],
+   "severity": "S2",
+   "rule": "S1 mistranslation that changes the meaning",
+   "quote": "They carried him on silk [<i>beshira’ei</i>]",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-073a-l16",
+    "quote": "טַעֲנוּהּ בְּשִׁירָאֵי"
+   },
+   "problem": "The Aramaic means they loaded him with silks, not that they carried him on silk.",
+   "fix": "They loaded him with silks",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 355,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Yevamot 84b citation in Rashi (not on the page).",
+  "Verse references checked from knowledge only."
+ ]
+}

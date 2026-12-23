@@ -1,0 +1,12 @@
+Ledger audit of Kiddushin 67b (4 topics, lines 1-40), done from the clean packet, the standard and the brief only.
+1. Entries filled: 280 of 280 (238 semantic, 42 metadata with their own notes).
+2. Claims quoted: 440, each with Hebrew copied from the cited Gemara line, Rashi entry, pointed segment or, for the topic 1 background item and its continued speaker label, 67a. I added the topic 1 continuity declaration (67a lines 5-28), which the checker requires for those quotes.
+3. Defects recorded: S1: 0, S2: 0, S3: 0. There is no defect path to list. All 64 stale-content sweep categories are found: false, each with its own note.
+4. Checker result: "ledger check: PASS" for ledger.json as it now stands.
+5. Remarks for the lead, not recorded as defects:
+   - dafLevel.summary, argumentFlow[s04-step-06].label and learning.resolution (topic 4) call the cut-off "אי הכי אפילו" a question. The opening formula is printed on line 39, so P13 applies (S3 at most); none of them says what is asked.
+   - relatedSugyot[0].reason (topic 2) rests on Rashi 4, which shows under topic 1. The statement is correct, but the ledger can only quote topic 2's own lines, so its quote (line 7) shows only that Ravin's statement is the subject; the entry's note explains this.
+   - Printed line 28 reads "לא תקדש" where the pointed segment l27 reads "לא תפסי בה קידושין". The write-up follows the pointed text and the sense is the same here. This belongs to the owner's layout layer.
+   - dafEndState is COMPLETE for topics 1-3 (each ends before the foot of the page) and MID_QUESTION for topic 4.
+Files: /home/user/rev/mc1-67b-l1/ledger.json (my input files fill_a.txt, fill_b.txt, sweep.txt and fill.py are beside it).
+Review id: mc1-67b-l1

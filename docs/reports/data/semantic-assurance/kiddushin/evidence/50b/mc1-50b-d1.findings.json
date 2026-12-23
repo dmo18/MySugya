@@ -1,0 +1,307 @@
+{
+ "reviewId": "mc1-50b-d1",
+ "daf": "50b",
+ "pageReading": "Lines 1-2: end of the Mishnah begun on 50a: she is not betrothed, because he sent on account of the first kiddushin; so too a minor. Lines 2-12: Gemara, why each case is needed: two women with a perutah (money left him, so he errs), less than a perutah (we might say he knows, and sends gifts as kiddushin), a minor (everyone knows it is nothing). Lines 12-18: Rav Huna, and so Rabbah: we are concerned about gifts; Rabbah raises the Mishnah against it; Abaye: the Mishnah's reason is the first kiddushin. Lines 18-21: second version, Rabbah brings that reason as proof. Lines 21-25: for Abaye the Mishnah speaks in a 'no need to say' style. Lines 25-31: Rav Pappa: by local custom; obvious, needed for a majority and minority. Lines 31-39: Rav Acha bar Rav Huna asks Rava about a ketubah known in the market; Rava answers with a rhetorical question; Rav Ashi: by local custom; needed where a scribe is not common. Lines 40-45: Mishnah: a woman and her daughter or sister at once are not betrothed; the case of five women and the figs; the Sages: the sisters are not betrothed. Lines 45-49: Rami bar Chama derives it from the verse; Rava objects from karet. Lines 49-50: Rava: the verse is one after the other, the Mishnah follows Rabbah. Lines 50-52: Rabbah's statement itself; Abaye's objection opens and is left open; line 52 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page, claim about later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     12
+    ],
+    "quote": "דקידושי קא משדר קא משמע לן"
+   },
+   "problem": "The Gemara ends with 'it teaches us'. Nothing on the page speaks of later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Pappa and Rabbah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "רב הונא אמר חוששין לסבלונות וכן אמר רבה"
+   },
+   "problem": "The opening statement that we are concerned about gifts is Rav Huna's, not Rav Pappa's. It also contradicts the page summary and the step's own source note.",
+   "fix": "Rav Huna and Rabbah (speaker: \"Rav Huna; Rabbah\"; text: \"Rav Huna said that we are concerned about gifts\")."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].argumentFlow[6].speaker",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Huna says that it depends on the custom of the place",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     27
+    ],
+    "quote": "אמר רב פפא באתרא דמקדשי והדר מסבלי חיישינן"
+   },
+   "problem": "The answer by local custom is Rav Pappa's, not Rav Huna's, in every one of these fields.",
+   "fix": "Replace Rav Huna with Rav Pappa in all these fields."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "In the three versions the same words of the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "איכא דאמרי אמר רבה מנא אמינא לה"
+   },
+   "problem": "There are two versions: the first, and one 'some say'. The sentence itself goes on to list only two.",
+   "fix": "In the two versions the same words of the Mishnah do different work for Rabbah"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The baraita teaches that if a man betroths a woman and her daughter",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "מתני' המקדש אשה ובתה או אשה ואחותה כאחת"
+   },
+   "problem": "This is the Mishnah, as the printed heading shows, not a baraita.",
+   "fix": "The Mishnah teaches that if a man betroths a woman and her daughter"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "ומעשה בחמש נשים ובהן שתי אחיות"
+   },
+   "problem": "The case of the five women is told by the Mishnah. Rava speaks only later, in the Gemara (line 47 on).",
+   "fix": "Mishnah"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "The Sages, in the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "אמר ליה רבא אי הכי היינו דכתיב ונכרתו"
+   },
+   "problem": "The karet objection to Rami bar Chama is Rava's, not the Sages' of the Mishnah.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "he would not be exempt to karet",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "אי קידושין לא תפסי בה כרת מי מחייב"
+   },
+   "problem": "Rava asks how he could be liable to karet if kiddushin does not take effect. 'Not be exempt' says the reverse.",
+   "fix": "he would not be liable to karet"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "after the other\" - that by the betrothal the first woman is",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17,
+     17
+    ],
+    "quote": "עלייהו אבל האי דלא קידש איכא"
+   },
+   "problem": "This is the English of Rashi line 44. Line 17 says: on it, but this one, who did not betroth, there is reason.",
+   "fix": "on it. But this one, who did not betroth, there is reason"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "on it. But this one, who did not betroth, there is reason",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44,
+     44
+    ],
+    "quote": "אחר זה שבקידושין הראשונה היא"
+   },
+   "problem": "This is the English of Rashi line 17. Line 44 says: after the other, that by the betrothal the first woman is (his wife).",
+   "fix": "after the other\" - that by the betrothal the first woman is"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "his wife, and it says that kiddushin does not take effect",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27,
+     27
+    ],
+    "quote": "שראו שטר כתובה מהו אם"
+   },
+   "problem": "This is the English of Rashi line 45. Line 27 says that people saw a ketubah document, and opens the comment on 'what is the law'.",
+   "fix": "that people saw a ketubah document. \"What is the law?\" - if"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "that people saw a ketubah document. \"What is the law?\" - if",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45,
+     45
+    ],
+    "quote": "אשתו וקאמר אין קידושין תופסין"
+   },
+   "problem": "This is the English of Rashi line 27. Line 45 says: his wife, and it says that kiddushin does not take effect.",
+   "fix": "his wife, and it says that kiddushin does not take effect"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "how is he exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "היכי מיחייב כרת אם בא עליהן"
+   },
+   "problem": "The Hebrew asks how he is liable to karet, not how he is exempt.",
+   "fix": "that the verse is written about both at once, how is he liable"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S3",
+   "rule": "S3 secondary detail left out",
+   "quote": "If only the case of a perutah's worth (a perutah is a small coin) had been taught",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     4
+    ],
+    "quote": "למיתני שתי נשים בפרוטה"
+   },
+   "problem": "The case is two women betrothed with one perutah. The overview and the picture item leave out the two women, so a reader may wonder why a perutah's worth does not work. Only the background item says it.",
+   "fix": "If only the case of two women with one perutah's worth had been taught",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 513,
+  "rashiLinesChecked": 53,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "The Tosefta reference (Demai 8:10) in the shown English of segment l50: the source is not in the packet.",
+  "The Hebrew letters against a printed Vilna page."
+ ]
+}

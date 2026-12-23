@@ -1,0 +1,278 @@
+{
+ "reviewId": "mc1-70b-d1",
+ "daf": "70b",
+ "pageReading": "1-4: statement of Shmuel (Rav Yehuda, continued from 70a): no greetings to a woman; Rav Nachman: through her husband; Shmuel: not at all. His wife sends to him: let him go, so he not make you like another am haaretz. 4-11: Rav Nachman asks why he came; you sent a summons; I do not even know your speech, would I summon you? Rav Yehuda shows the document; Rav Nachman: since you came, state the case so people not say the Sages flatter each other. 11-15: why the ban: he vexed an agent of the Sages; then flog him as Rav did; I did what is greater. 15-18: why proclaim him a slave: he calls people slaves, baraita and Shmuel; objection: Shmuel said to suspect, not to proclaim. 18-21: litigant claims Hasmonean descent; Shmuel: whoever says so is a slave. 21-24: objection to Rav Yehuda from Rav: a report counts only if made before the case; Rav Mattana stands with me. 24-29: Rav Mattana comes after thirteen years and repeats Shmuel with the story of the girl on the roof; she fell and died; man proclaimed a slave. 29-33: contracts torn, crowd wants to stone Rav Yehuda, he warns of the two families (dove, raven), stones thrown down and dam the Malka River. 33-37: proclamations: Rav Yehuda in Pumbedita, Rava in Machoza, Rav Yehuda on Govaei and Durnunita, Rav Yosef on Bei Kubei. 37-41: Rav Yehuda quoting Shmuel on Pashchur's 400 or 4000 slaves absorbed in the priesthood, brazen priests are from them; Abaye: they sit in the row of Nehardea; this disagrees with Rabbi Elazar (Hosea). 41-44: Rabbi Avin bar Rav Adda in Rav's name: God does not testify about one who marries an unfit woman (Psalms). 44-47: Rabbi Chama son of Rabbi Chanina: the Presence rests only on families of lineage (Jeremiah). 47-50: Rabba bar Rav Huna: Israel, 'their God' then 'My people'; converts, the reverse order. 50-53: Rabbi Chelbo: converts are hard like sapachat (Isaiah, Leviticus). 53-54: Rabbi Chama bar Chanina's statement opens and is left cut off; line 54 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].argumentFlow[5].speaker",
+    "sugyot[2].argumentFlow[5].text",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Abaye proclaims in Pumbedita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "מכריז רב יהודה בפומבדיתא"
+   },
+   "problem": "Rav Yehuda and Abaye are exchanged through the whole topic. Rav Yehuda proclaims in Pumbedita (line 33), identifies Govaei and Durnunita (lines 35-36) and quotes Shmuel about Pashchur's slaves (line 37). Abaye says only that they all sit in the row of Nehardea (line 39, אמר אביי כולהו יתבן בשורא).",
+   "fix": "Name Rav Yehuda in steps 1, 3 and 5, the misconception and the image item, and Abaye in step 6; correct both names in display.whats the same way."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "אכרוז עליה דעבדא הוא"
+   },
+   "problem": "The page tells only that the man was proclaimed a slave. It says nothing about practice in later generations.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "לא סבר לה מר להא"
+   },
+   "problem": "These words are spoken to Rav Yehuda inside the story (א\"ל לא סבר לה מר), by the person debating with him, Rav Nachman, as the shown English also says. They are not the Gemara's narration.",
+   "fix": "Rav Nachman, quoting Rav (to Rav Yehuda)"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that Bei Kubei is a village near Pumbedita.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60,
+     61
+    ],
+    "quote": "כפר הסמוך אל פומבדיתא"
+   },
+   "problem": "Only Rashi says that Bei Kubei is a village near Pumbedita. The Gemara gives only the name.",
+   "fix": "Rashi explains that Bei Kubei is a village near Pumbedita."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[6].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "Rabbi Elazar agrees",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "ופליגא דרבי אלעזר"
+   },
+   "problem": "The Gemara says the statement disagrees with Rabbi Elazar; the label says the opposite and contradicts its own step text.",
+   "fix": "Rabbi Elazar disagrees"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.coreTension",
+    "sugyot[4].learning.coreMove",
+    "sugyot[4].learning.ahaMoment",
+    "sugyot[4].learning.learningBlocker",
+    "sugyot[4].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "links three verses through a similar word",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     52
+    ],
+    "quote": "כתיב הכא ונספחו וכתיב התם לשאת"
+   },
+   "problem": "Rabbi Chelbo links two verses and two words (ונספחו and ספחת), and the verses compared by Rabba bar Rav Huna have two parts (My people, your God). All these fields say three.",
+   "fix": "Change three to two in every listed field (two parts, two verses, two promises, two similar words, two words)."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "זו מעלה יתירה יש בין ישראל לגרים"
+   },
+   "problem": "The topic is aggadic reading of verses. No line states a halacha or says that the halacha follows Rabba bar Rav Huna.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "(above, page 12b). \"Greater than it.\" - Something more severe",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "לומר מישרי ליה תיגריה כשממהר"
+   },
+   "problem": "The English belongs to Rashi line 22. This line says: to say 'release his quarrel' when one hurries.",
+   "fix": "to say \"release his quarrel\" when one hurries"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "to say \"release his quarrel\" when one hurries",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "דעדיפא מיניה חמורה"
+   },
+   "problem": "The English belongs to Rashi line 6. This line gives the reference to 12b and opens the comment on 'greater than it'.",
+   "fix": "(above, page 12b). \"Greater than it.\" - Something more severe"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "and he is exempt to lashes",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "וחייב מלקות"
+   },
+   "problem": "The Hebrew says he is liable to lashes, not exempt.",
+   "fix": "and he is liable to lashes"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "netinim it is called Durnunit. \"Bei Kubei",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47
+    ],
+    "quote": "ומנע את מהלך המים"
+   },
+   "problem": "The English belongs to Rashi line 59. This line says the blockage held back the flow of the water and opens the comment on atma.",
+   "fix": "and it held back the flow of the water. \"Atma.\" -"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[59].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "and it held back the flow of the water. \"Atma.\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59
+    ],
+    "quote": "נתיני נקרא דורנינות"
+   },
+   "problem": "The English belongs to Rashi line 47. This line says the place is called Durnunit because it is a village of netinim, and opens the comment on Bei Kubei.",
+   "fix": "netinim it is called Durnunit. \"Bei Kubei"
+  },
+  {
+   "id": "F13",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[4].argumentFlow[1].sourceRefs[1].vilnaLine"
+   ],
+   "severity": "S3",
+   "rule": "P2",
+   "quote": "they shall be My people",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49
+    ],
+    "quote": "יהיו לי לעם"
+   },
+   "problem": "The step quotes the verse written about Israel (Ezekiel), whose words 'and they shall be My people' stand on line 49. The link gives line 47, where the same words close the Jeremiah verse. Same segment.",
+   "fix": "vilnaLine 49"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 799,
+  "rashiLinesChecked": 71,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Hebrew letters against a scan of the printed page",
+  "Verse numbers were checked from memory only, without a Bible at hand; the shown English cites Jeremiah 30:25 for the verse numbered 31:1 in some editions, a numbering difference and not filed"
+ ]
+}

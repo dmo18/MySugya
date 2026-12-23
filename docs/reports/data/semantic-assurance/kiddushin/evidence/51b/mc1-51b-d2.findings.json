@@ -1,0 +1,279 @@
+{
+ "reviewId": "mc1-51b-d2",
+ "daf": "51b",
+ "pageReading": "Lines 1-4: continuation from 51a, 'rather, he said one of you, and sisters are not betrothed': resha hard for Rava, seifa for Abaye; each explains by his own view. 4-12: Abaye (as one not betrothed, one of them betrothed; 'fit for intercourse' not; story: 'the one of you fit for me'). 12-16: Rava (one of them is like both as one; story: all of you and one of two sisters). 16-23: challenge to Rava from 'one who betroths his daughter unspecified, grown ones excluded'; answer one grown one minor; 'grown' means in general; she made him agent; even if she gave him the money, he does not leave his own mitzvah. 23-30: two sets of daughters, Rabbi Meir: all forbidden but youngest of the younger; answered known then mixed up; excludes Rabbi Yosei (a person does not enter doubt). 30-35: betrothed one of two sisters, gets to both; known then mixed; latter clause: one brother halitza with both, two brothers halitza then yibum. 35-40: two men two sisters, two gets each; known then mixed; latter clause: each brother halitza with both; one brother versus two, cut off; line 40 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[5].label",
+    "sugyot[2].argumentFlow[5].text",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[1].question",
+    "sugyot[2].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yosei says that all of them are forbidden except the youngest of the younger group",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     29
+    ],
+    "quote": "דברי ר\"מ"
+   },
+   "problem": "Rabbi Meir and Rabbi Yosei are exchanged through the topic. The lenient-to-none ruling is Rabbi Meir's (lines 26-27), and the excluded view that a person does not put himself into a doubt is Rabbi Yosei's (lines 28-29).",
+   "fix": "Rabbi Meir says all are forbidden except the youngest of the younger group; the teaching excludes Rabbi Yosei, who says a person does not put himself into a doubt."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.learnerQuestion",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].argumentFlow[0].label",
+    "sugyot[3].argumentFlow[0].text",
+    "sugyot[3].argumentFlow[3].text",
+    "sugyot[3].argumentFlow[5].label",
+    "sugyot[3].argumentFlow[5].text",
+    "sugyot[3].argumentFlow[8].text",
+    "sugyot[3].misconceptions[0].misconception",
+    "sugyot[3].visualizableElements[0].item",
+    "sugyot[3].visualizableElements[1].item",
+    "sugyot[3].quizSeeds[0].question",
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "a man who betrothed one of three sisters",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     30
+    ],
+    "quote": "אחת משתי אחיות"
+   },
+   "problem": "The page speaks of two sisters, two brothers (היו לו שנים, line 33), two men betrothing two sisters who each give two gets (lines 35-37), and one brother against two (line 39). The topic says three throughout.",
+   "fix": "Replace 'three' with 'two' for sisters, brothers, men and gets."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "דוקא מיחליץ והדר יבומי"
+   },
+   "problem": "The page states no halachic decision in these words; it only explains the Mishnah's latter clause. The write-up adds that the halacha follows it.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 sentence beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "מצוה דרמיא עליה ועביד מצוה דלא רמיא עליה"
+   },
+   "problem": "Nothing on the page says anything about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "when he rejects the betrothal, he accepts it with her in mind",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "מקבל קידושי אדעתה דידה קא מקבל"
+   },
+   "problem": "The Hebrew says that when he accepts the betrothal he has her in mind; 'rejects' reverses it.",
+   "fix": "when he accepts the betrothal, he accepts it with her in mind"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[8].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "Rashi explains the mitzvah from the Mishnah \"and give your daughters to men\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51,
+     52
+    ],
+    "quote": "דכתיב (ירמיה כט) ואת"
+   },
+   "problem": "The words are a verse from Jeremiah 29, not a Mishnah.",
+   "fix": "Rashi explains the mitzvah from the verse \"and give your daughters to men\" (Jeremiah 29)."
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "'My betrothal is for you', it also teaches that she is not included:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15,
+     15
+    ],
+    "quote": "ממתני' אשה נעשית"
+   },
+   "problem": "The English does not translate this line; it belongs to entry 50.",
+   "fix": "below (page 52a) from our Mishnah: a woman can become"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "below (page 52a) from our Mishnah: a woman can become",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50,
+     50
+    ],
+    "quote": "קידושיי לדידך קתני נמי דאינה בכלל"
+   },
+   "problem": "The English does not translate this line; it belongs to entry 15.",
+   "fix": "'My betrothal is for you', it also teaches that she is not included:"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "her sister's bond was released from her by his brother's chalitzah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24,
+     24
+    ],
+    "quote": "וקטנה אחת. וכיון שאין הגדולה"
+   },
+   "problem": "The English does not translate this line; it belongs to entry 61.",
+   "fix": "and one minor daughter\" - and since the grown one is not"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "and one minor daughter\" - and since the grown one is not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61,
+     61
+    ],
+    "quote": "זיקת אחותה הימנה בחליצת אחיו"
+   },
+   "problem": "The English does not translate this line; it belongs to entry 24.",
+   "fix": "her sister's bond was released from her by his brother's chalitzah; and once she had chalitzah they made no decree about the sister of a woman who had chalitzah except for the one who performed the chalitzah alone. \"For he meets the sister of a bound woman\" - and as long as none of"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "all of them are forbidden to marry others",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55,
+     55
+    ],
+    "quote": "כולן מותרות להנשא לאחרים"
+   },
+   "problem": "The Hebrew says permitted (מותרות), not forbidden.",
+   "fix": "all of them are permitted to marry others"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S3",
+   "rule": "speaker label",
+   "quote": "Rabbi Meir",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "דברי ר\"מ"
+   },
+   "problem": "The step opens with the Gemara's 'Come and hear' citing a teaching; the parallel steps are labelled 'Gemara, citing a teaching'. The words are Rabbi Meir's, so this is only a loose label.",
+   "fix": "Gemara, citing a teaching (Rabbi Meir)",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Mishnah and tractate page numbers cited in the shown English (64b, Yevamot 23b) could not be verified from the packet."
+ ]
+}

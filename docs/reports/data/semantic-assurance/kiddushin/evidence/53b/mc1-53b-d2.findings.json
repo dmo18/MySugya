@@ -1,0 +1,335 @@
+{
+ "reviewId": "mc1-53b-d2",
+ "daf": "53b",
+ "pageReading": "L1-2: the Gemara (continuing 53a) asks whether it is not understood by itself; Ravin the Elder explained before Rav: the verse says 'hu', as it is it shall be. L3-5: the Mishnah's clause on consecrated property is quoted: Rabbi Meir: on purpose he betrothed, in error not; Rabbi Yehuda the reverse. L5-10: Rabbi Yaakov heard two things from Rabbi Yochanan (error with tithe for Rabbi Yehuda, with hekdesh for Rabbi Meir: no betrothal): one because the woman does not want it, one because neither wants it, he does not know which. L10-13: Rabbi Yirmeya: tithe, she does not (trouble of the road), he does; hekdesh, neither does. L14-20: Rabbi Yaakov: the opposite is more reasonable: tithe neither (mishap for him); hekdesh she does not, but he does. L20-23: Rava asks Rav Chisda whether the money becomes ordinary when she is not betrothed; answer: how would it. L23-24: Rav Chiyya bar Avin asks about a sale; Rav Chisda: in a sale too he did not acquire. L25-29: Rav Chiyya bar Avin objects from Rabbi Meir/Rabbi Yehuda on the storekeeper: all agree spending is misuse. L29-32: answer: Rabbi Meir spoke according to Rabbi Yehuda's view; Rabbi Yehuda said no, like a money changer. L32-33: Rav's statement begins; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rabbi Yaakov heard three things from Rabbi Yochanan",
+   "problem": "The Hebrew has two things (תרתי), two cases and two reasons, and only two parties (שניהם). The topic says three things, three clauses, three cases, three reasons, three Sages and the three of them / three people.",
+   "fix": "Two things, two clauses, two cases and two reasons; 'the two of them' / 'which of the two people'.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     9
+    ],
+    "quote": "תרתי שגגת מעשר דר' יהודה"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rashi gives three explanations",
+   "problem": "Rashi gives two explanations of the mishap (the first, then 'א\"נ'), and the step itself lists only two.",
+   "fix": "Rashi gives two explanations.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45,
+     45
+    ],
+    "quote": "א\"נ לא רמי אחריות"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Mishnah: Rabbi Meir and Rabbi Yehuda",
+   "problem": "The two reasons are what Rabbi Yaakov reports having heard from Rabbi Yochanan, not Mishnah text.",
+   "fix": "Rabbi Yaakov (from Rabbi Yochanan)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "חדא לפי שאין אשה רוצה"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added later ruling",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "Nothing on the page or in its Rashi mentions the Rambam or any ruling between these views; 'this view' also has no clear referent.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     14
+    ],
+    "quote": "ור' יעקב אמר איפכא מסתברא"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "Rashi explains that this is a permitted thing",
+   "problem": "Rashi says it is a forbidden thing (דבר איסור), the opposite.",
+   "fix": "Rashi explains that this is a forbidden thing.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28,
+     28
+    ],
+    "quote": "שהוא דבר איסור"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed meaning",
+   "quote": "for it is a permitted thing",
+   "problem": "איסור means prohibition, not permission.",
+   "fix": "the consecrated property, through them\" - for it is a forbidden thing,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28,
+     28
+    ],
+    "quote": "שהוא דבר איסור"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehuda asks him about a sale",
+   "problem": "Rav Chiyya bar Avin asks about the sale and then raises the objection from the storekeeper (with its inference). These fields give that role to Rabbi Yehuda.",
+   "fix": "Rav Chiyya bar Avin (step 3: Rav Chiyya bar Avin, to Rav Chisda; step 5: Rav Chiyya bar Avin, citing Rabbi Meir and Rabbi Yehuda; step 6: Rav Chiyya bar Avin).",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "בעא מינה רב חייא בר אבין"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].argumentFlow[6].label",
+    "sugyot[2].argumentFlow[6].text",
+    "sugyot[2].argumentFlow[7].speaker",
+    "sugyot[2].argumentFlow[7].text",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 two sages exchanged",
+   "quote": "Rabbi Meir was speaking according to Rav Chiyya bar Avin",
+   "problem": "Rabbi Meir speaks according to Rabbi Yehuda's view, and it is Rabbi Yehuda who holds 'like a money changer' and answers 'No'. These fields put Rav Chiyya bar Avin in Rabbi Yehuda's place.",
+   "fix": "Replace Rav Chiyya bar Avin with Rabbi Yehuda in these places.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "רבי מאיר לדבריו דר' יהודה"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that this shows that for Rabbi Meir the sale does take effect",
+   "problem": "The Gemara states only that all agree there is misuse if he spent it; the conclusion that for Rabbi Meir the sale takes effect is Rashi's.",
+   "fix": "Rashi explains that this shows that for Rabbi Meir the sale does take effect.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     63,
+     63
+    ],
+    "quote": "אלמא במכר לר' מאיר קנה"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The page states no halachic ruling; this is an amora's answer that is then challenged, and the claim about halacha is added.",
+   "fix": "Leave finalRuling empty (or state only Rav Chisda's answer as his).",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     23
+    ],
+    "quote": "אשה אין מתקדשת מעות היאך יצאו"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "be explained too, and be said: with tithe, because",
+   "problem": "This is the English of line 34; line 23 says that presumably he is pleased, then opens 'And I do not know'.",
+   "fix": "for presumably he is pleased with it. \"And I do not know",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23,
+     23
+    ],
+    "quote": "דמסתמא מינח ניחא ליה"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "for presumably he is pleased with it.",
+   "problem": "This is the English of line 23; line 34 says: can it not be explained and said, with tithe, because.",
+   "fix": "be explained too, and be said: with tithe, because",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34,
+     34
+    ],
+    "quote": "מי ליכא לפרושי ולמימר"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "Catchword: 'We went over'",
+   "problem": "Line 51 is a comment (we say she is not betrothed by an error with consecrated property for Rabbi Meir), not the catchword; its English is swapped with line 66.",
+   "fix": "for we say that she is not betrothed by an error with consecrated property, according to Rabbi Meir. \"The money, what about",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51,
+     51
+    ],
+    "quote": "הא קאמרינן דאינה מקודשת"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[66].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "for we say that she is not betrothed by an error",
+   "problem": "Line 66 is only the catchword; this English belongs to line 51.",
+   "fix": "Catchword: 'We went over' - printed at the foot of the page to show how the next amud begins; it is not a comment of its own.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     66,
+     66
+    ],
+    "quote": "חזרנו"
+   }
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-053b-l32].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 added gloss",
+   "quote": "a discussion as to the reasons for the rulings of Rabbi Meir and Rabbi Yehuda",
+   "problem": "The segment holds only 'Rav said'; the context lines show the statement that follows concerns Rabbi Meir, and nothing on this page shows it is about both Sages' reasons.",
+   "fix": "Rav says:",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-053b-l32",
+    "quote": "אָמַר רַב"
+   },
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 190,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 10
+ },
+ "notChecked": [
+  "Verse wording and chapter references were checked only as quoted on the page and in Rashi.",
+  "The Mishnah source cited by Rashi in tractate Me'ilah was not checked outside the packet."
+ ]
+}

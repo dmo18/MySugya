@@ -1,0 +1,10 @@
+Claim ledger for Kiddushin 65b, filled in at /home/user/rev/mc1-65b-l2/ledger.json.
+Entries filled: 313 of 313 in five topics (266 semantic entries, 47 type or difficulty entries with a note).
+Claims quoted: 502, each with Hebrew from the Gemara lines, the Rashi entries, the pointed segments or, for background, continued-speaker and related-topic fields only, 65a.
+Defects recorded: S1 0, S2 0, S3 2.
+- S3, dafLevel.summary (path "summary"): the first sentence says the page opens with Beit Shammai, a name printed only at the foot of 65a, without marking it as continued from there (P15, P16). The dispute itself is described correctly.
+- S3, sugyot[0].visualizableElements[0].item (kiddushin-065b-s01): one side of the picture is labelled "Beit Shammai" without the "continued from 65a" mark that the topic's other fields carry (P15, P16). The position itself is correct.
+Stale content sweep: nothing found in any topic. End states: topics 1 to 4 COMPLETE, topic 5 MID_SENTENCE (Abaye's third case is cut off at line 48, then the catchword).
+I filled the continuity block of topic 1 (65a lines 32 to 43), because the checker requires it for quotes from 65a.
+Checker result: FAIL, only because of these two recorded S3 defects (the summary one is repeated for each topic). It reports no problem with any quote. Each defect needs a repair or a lead ruling.
+Review id: mc1-65b-l2

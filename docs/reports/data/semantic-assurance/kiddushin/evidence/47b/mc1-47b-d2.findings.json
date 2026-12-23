@@ -1,0 +1,265 @@
+{
+ "reviewId": "mc1-47b-d2",
+ "daf": "47b",
+ "pageReading": "Lines 1-5: end of Rabbi Shimon ben Elazar in Rabbi Meir's name (loan is like a deposit); the Gemara infers both sides agree that betrothal with a loan works (against Rav). Lines 6-16: Rava says the baraita is corrupt (deposit with or without responsibility) and emends: with a loan, even if a peruta remains, not betrothed. Lines 16-28: the Rabbi Shimon ben Elazar line; Rabbah reports the scholars saying the dispute is retraction and accidents; he says all agree on accidents (borrower), so it is retraction only. Lines 28-34: Rav Huna's borrowed ax; not a tannaitic dispute, since a borrowed item returns as is. Lines 34-41: Rabbi Meir vs Sages on a promissory note or authorised loan; own note rejected; note of others, with note vs oral. Lines 41-52: loan with note: Rabbi vs Sages on delivery; or Rav Pappa's formula; or Shmuel, cut off at foot (catchword).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[1].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three opinions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "ומר סבר נשתייר הימנה"
+   },
+   "problem": "The Gemara sets out two opinions (one sage holds, and the other sage holds), not three.",
+   "fix": "two opinions"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "But everyone disagrees that when a man betroths a woman with a loan, she is betrothed",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "אבל דכולי עלמא מקדש במלוה"
+   },
+   "problem": "The Hebrew says that according to everyone one who betroths with a loan has betrothed her; the English says everyone disagrees.",
+   "fix": "But everyone agrees that when a man betroths a woman with a loan, she is betrothed."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "in the name of Rav Huna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "ר' שמעון בן אלעזר אומר משום ר\"מ"
+   },
+   "problem": "Rabbi Shimon ben Elazar speaks in the name of Rabbi Meir, not Rav Huna.",
+   "fix": "in the name of Rabbi Meir"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].argumentFlow[7].speaker",
+    "sugyot[1].argumentFlow[8].label",
+    "sugyot[1].misconceptions[1].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Meir's rule about",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "הא דאמר רב הונא השואל"
+   },
+   "problem": "The rule about the borrowed ax is Rav Huna's, not Rabbi Meir's (the step speaker and label make the same error).",
+   "fix": "Rav Huna's rule about a borrowed ax; speaker: Rav Huna, quoted by the Gemara; label: Does Rav Huna depend on this dispute?"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that Rabbi Shimon ben Elazar holds that it is in the owner's possession, so the man is giving it to her now.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36,
+     36
+    ],
+    "quote": "השתא הוא דיהבה ניהליה"
+   },
+   "problem": "The Gemara here says neither that the second sage is Rabbi Shimon ben Elazar nor that the man is giving her the money now; the latter is Rashi's explanation.",
+   "fix": "Rashi explains that Rabbi Shimon ben Elazar holds it is in the owner's possession, so the man is giving it to her now."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     28
+    ],
+    "quote": "לאונסים כולי עלמא לא פליגי"
+   },
+   "problem": "The page states no halachic ruling; it only reports Rabbah's account of what the dispute is.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added statement beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50,
+     51
+    ],
+    "quote": "דכולי עלמא אית להו דרב פפא"
+   },
+   "problem": "Nothing on the page states or derives any rule about treating a doubt stringently.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en",
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 helper English does not translate its line",
+   "quote": "responsibility that it teaches that if none is left",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     3
+    ],
+    "quote": "דקתני במלוה אע\"פ שלא נשתייר מקודשת"
+   },
+   "problem": "The English of Rashi 3 and Rashi 14 is exchanged: line 3 says 'for it teaches: with a loan, even if none is left, she is betrothed. If she accepted responsibility', and line 14 says 'responsibility it teaches that if none is left'.",
+   "fix": "rashi[3]: the text now on rashi[14]; rashi[14]: the text now on rashi[3]."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "the borrower is liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38,
+     38
+    ],
+    "quote": "דאי מתאנסי פטור הלוה"
+   },
+   "problem": "Rashi says the borrower is exempt (patur), the opposite of liable.",
+   "fix": "the borrower is exempt."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "the borrower is forbidden to buy merchandise",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "כיון דרשאי הלוה ליקח"
+   },
+   "problem": "Rashi says the borrower is permitted to buy merchandise with the money, not forbidden.",
+   "fix": "the borrower is permitted to buy merchandise"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[6].speaker"
+   ],
+   "severity": "S3",
+   "rule": "S3 loose speaker label (layer)",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "דתניא אותיות נקנות במסירה"
+   },
+   "problem": "The step is a baraita (introduced by 'as it is taught') with Rabbi and the Sages speaking, but the speaker says only Gemara.",
+   "fix": "Baraita (Rabbi; the Sages), cited by the Gemara",
+   "doubt": true
+  },
+  {
+   "id": "F12",
+   "layer": "rashiLink",
+   "paths": [
+    "rashi[63].links",
+    "rashi[64].links"
+   ],
+   "severity": "S3",
+   "rule": "S3 link omits the explained line",
+   "quote": "kiddushin-047b-l41",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     63,
+     64
+    ],
+    "quote": "אית ליה דרבי ומר לית ליה דרבי"
+   },
+   "problem": "These Rashi lines explain 'one holds like Rabbi and one does not' (segment l45) but are not shown under it.",
+   "fix": "Add kiddushin-047b-l45 to the links.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 67,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Printed Vilna scan letters and layout were not checked; only the packet text."
+ ]
+}

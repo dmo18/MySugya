@@ -1,0 +1,234 @@
+{
+ "reviewId": "mc1-65b-c3",
+ "daf": "65b",
+ "pageReading": "Lines 1-5: end of Beit Shammai (begun on 65a) and Beit Hillel: witnesses of seclusion are witnesses of intercourse; Beit Hillel concede for divorce from betrothal since he is not accustomed to her. 5-14: Rav Yitzchak bar Shmuel bar Marta in Rav's name: one witness, no concern even if both concede; Rabba bar Rav Huna: the Great Court (Rav; other version, from Rav, Rabbi). 14-22: Rav Achadvoi bar Ami objects from two men, a woman and a bundle: two gittin; must be one witness each. 22-27: rejected, a contradicted witness is not believed, all agree she is permitted; the two gittin are to collect the ketubah, following Rabbi Meir. 27-34: Rav Kahana no concern, Rav Pappa concern; Rav Ashi challenges Rav Kahana from money matters; answer: here it harms others. 34-40: sons of Rav Mari bar Isur ask Rav Ashi whether division needs witnesses; witnesses are only for liars. 40-49: Abaye: one witness believed if the other is silent (forbidden fat; impurity), each supported from a tanna; a third statement begins and is cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].display.whats",
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].argumentFlow[7].text",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].visualizableElements[1].item",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three bills of divorce",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "אומרת אלו שני עבדי וחבילה שלי צריכה"
+   },
+   "problem": "The page has two men, two slaves claimed by the woman, and two bills of divorce; the topic says three men, three slaves and three bills.",
+   "fix": "two men, \"these are my two slaves\", two bills of divorce"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed polarity",
+   "quote": "everyone agrees that she is forbidden",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "אלא למישרי לעלמא דכ\"ע לא פליגי דשרי"
+   },
+   "problem": "The Gemara says everyone agrees she is permitted to others, not forbidden.",
+   "fix": "As for marrying others, everyone agrees that she is permitted."
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en",
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "P7: English does not translate its line",
+   "quote": "We see, then, that money is pledged to the ketubah:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "אפי' לא מכחשא ליה איהי ליכא"
+   },
+   "problem": "The English of Rashi 15 and Rashi 33 is exchanged: 15 says she need not contradict him, and 33 says that money is pledged to the ketubah.",
+   "fix": "rashi[15]: \"Even if she herself does not contradict him, there is no\"; rashi[33]: \"We see, then, that money is pledged to the ketubah:\""
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en",
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "P7: English does not translate its line",
+   "quote": "in the first discussion of [the chapter]",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "מי מצי אמרה"
+   },
+   "problem": "The English of Rashi 9 and Rashi 56 is exchanged.",
+   "fix": "rashi[9]: \"also for that one: 'Could she say,' etc. -\"; rashi[56]: \"in the first discussion of [the chapter] 'HaIsha Rabbah' (daf 87b) [in tractate Yevamot]:\""
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "permitted fat",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52
+    ],
+    "quote": "בשוגג וחייב אתה קרבן"
+   },
+   "problem": "Chelev is forbidden fat; eating it by mistake obligates an offering. The English says permitted fat.",
+   "fix": "forbidden fat"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Pappa to Rav Kahana",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "רב פפא אמר חוששין לקדושיו אמר ליה רב אשי לרב"
+   },
+   "problem": "Rav Ashi and Rav Pappa are exchanged: Rav Pappa says there is concern, and Rav Ashi challenges Rav Kahana.",
+   "fix": "Rav Pappa holds that we are concerned; Rav Ashi challenges Rav Kahana (speakers, whats, resolution and quiz question accordingly)."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "מאי הוי עלה רב כהנא"
+   },
+   "problem": "The page states no ruling between Rav Kahana and Rav Pappa; the topic's own resolution says so.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "הן עדי ביאה מפני שאין לבו גס בה"
+   },
+   "problem": "A claim about later halachic ruling that nothing on the page states.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "מר זוטרא ורב אדא סבא"
+   },
+   "problem": "This step is the narration that the brothers divided their property and came to Rav Ashi; Rav Ashi does not say it.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "a question about the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "על פי שני עדים אמר רחמנא"
+   },
+   "problem": "The words quoted are a Torah verse (Deuteronomy 19:15), as the Hebrew says with אמר רחמנא, not a Mishnah.",
+   "fix": "with a question about the verse \"By the word of two witnesses\""
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 560,
+  "rashiLinesChecked": 58,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Text beyond the context lines shown, and outside sources (Keritot page numbers in the shown English, Ketubot 80b and Yevamot 87b references)."
+ ]
+}

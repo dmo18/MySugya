@@ -1,0 +1,9 @@
+Ledger audit of Kiddushin 65a, written to /home/user/rev/mc1-65a-l1/ledger.json.
+Entries filled: 352 of 352 (297 with Hebrew quotes, 55 labels with a written note), in 4 topics.
+Claims quoted: 580, each with its Hebrew words and line. The background from 64b (lines 8-43) is marked as previous-amud context, with a continuity declaration on topic 1.
+Defects recorded: S1 none, S2 none, S3 none. No path carries a defect, and no stale-content category is marked found.
+How the topics end: s01, s02 and s03 COMPLETE; s04 MID_SENTENCE (Beit Shammai's view is cut off at lines 42-43). No field states what 65b concludes.
+Remarks that are not defects: (1) s02 relatedSugyot[0].reason and [1].reason describe lines 23 and 32-33, which lie in the topics they point to, outside s02's own range; I confirmed them there and quoted the Mishnah words inside the range. (2) s04 argumentFlow[s04-step-07].speaker calls the inn source "a Mishnah"; the Hebrew page gives no label, the Sefaria English beside it does, and nothing on the page contradicts it. (3) s01 visualizableElements[0].item draws a middle daughter in the first group; lines 4-6 discuss her, while Rashi 27-28 reads the Mishnah's actual case as two daughters in each group.
+Sefaria English and Hebrew layout: I noticed no problem to flag for the owner, but I did not review those layers separately.
+Checker result: ledger check PASS.
+Review id: mc1-65a-l1

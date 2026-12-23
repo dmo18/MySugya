@@ -1,0 +1,303 @@
+{
+ "reviewId": "mc1-69b-c1",
+ "daf": "69b",
+ "pageReading": "Lines 1-7: end of the verse from 69a (Deut 17:8) for the height of the Temple; \"but that Eretz Yisrael is higher than all lands, from where?\" - Jeremiah 23:7-8, \"who brought up ... from all the lands\". 7-10: why does the Mishnah say \"from Babylonia\"? It supports Rabbi Elazar: Ezra did not leave until he made Babylonia like clean fine flour. 11-15: Abaye: \"they went up\", by themselves; Rava: \"they brought them up\". They dispute Rabbi Elazar's statement (Abaye rejects, Rava accepts), or all accept it and dispute whether the separated people then went by themselves or were taken by force. 15-18: Shmuel (via Rav Yehuda), all lands are dough to Eretz Yisrael and it is dough to Babylonia, fits \"went up\"; for \"brought them up\" they were known, but only to that generation. 18-21: Ezra 8:15 fits \"went up\"; for \"brought them up\", care was taken about the unfit, not the fit. 21-23: priests, Levites, Israelites from Ezra 2:70. 23-29: chalalim from Rabbi Yosei's baraita, \"great is chazakah\": families whose record was not found were removed from the priesthood, kept from the most holy things, but the Tirshata left them the holy things of the border (Rashi: terumah) as in exile. 29-30: according to the one who raises from terumah to lineage, they will be raised; no, their status was weakened. 30-31: then what is great? First rabbinic, later Torah terumah. 31-35: or only rabbinic terumah even now, and only Torah terumah raises; what is great is that they kept the rabbinic kind though there was now reason to decree. 35-37: but the verse bars only the most holy things. 37-40: it means neither \"holy\" (terumah, Lev 22:10) nor \"holy things\" (Lev 22:12); the Master's reading \"of what is lifted from the holy things\" is cut off. 41: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim beyond the page (added general rule)",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "לא עלה עזרא מבבל עד שעשאה כסולת נקיה ועלה"
+   },
+   "problem": "Nothing in these lines, or in Rashi on them, states or derives any rule about treating doubts stringently.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "From the Mishnahs in Jeremiah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "דכתיב לכן הנה ימים באים"
+   },
+   "problem": "The source is introduced by \"as it is written\": these are verses in Jeremiah, not Mishnahs.",
+   "fix": "From the verses in Jeremiah about God \"who brought up and who brought\" ..."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].display.title"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rabbi Elazar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "אביי אמר עלו מאיליהם תנן"
+   },
+   "problem": "Abaye, not Rabbi Elazar, says that we learned \"they went up\" of their own accord. Rabbi Elazar is the author of the statement about Ezra.",
+   "fix": "Speaker: Abaye. Title: \"Abaye and Rava: did they go up, or were they brought up?\""
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[2].label",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, two sages exchanged",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "וקמיפלגי בדרבי אלעזר דאמר רבי אלעזר לא עלה עזרא מבבל"
+   },
+   "problem": "The statement that Ezra made Babylonia like clean fine flour is Rabbi Elazar's. It is Abaye who, in the first explanation, does not accept it. The two names are exchanged through the topic, which also contradicts topic 1 and the summary.",
+   "fix": "Rabbi Elazar's statement; it is Abaye who does not accept it and Rava who does."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].display.whats",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, two sages exchanged",
+   "quote": "Rabbi Elazar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "אביי לית ליה דרבי אלעזר רבא אית ליה דרבי אלעזר"
+   },
+   "problem": "The dispute is between Abaye and Rava. These fields name Rabbi Elazar as Rava's opponent.",
+   "fix": "Replace \"Rabbi Elazar\" with \"Abaye\" as the party to the dispute with Rava."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "בקדשי הגבול אף כאן נמי בקדשי הגבול"
+   },
+   "problem": "The baraita has two kinds of holy food: the most holy things, withheld, and the holy things of the border, allowed. The sentence itself lists only two. The aha moment likewise says \"three purposes\" and lists two: proof for presumed status, and source for chalalim.",
+   "fix": "two kinds of holy food; two purposes"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / wrong layer",
+   "quote": "Gemara, citing the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "ואמר להם הרי אתם בחזקתכם"
+   },
+   "problem": "These words continue Rabbi Yosei's baraita (introduced by \"as it is taught\" on line 23) and report what the Tirshata told the families. They are not in the Mishnah.",
+   "fix": "Rabbi Yosei, in a baraita (reporting the Tirshata's words)"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "דתניא ר' יוסי אומר גדולה חזקה"
+   },
+   "problem": "No halachic ruling is given on these lines. The baraita is brought as a source that chalalim went up; \"the halacha follows\" is invented.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "only the most holy things were permitted to them",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "בקדש הקדשים הוא דלא יאכל הא כל מידי ניכול"
+   },
+   "problem": "The objection is that only the most holy things were forbidden and everything else was permitted. The question says the reverse.",
+   "fix": "... the claim that only the most holy things were forbidden to them?"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "How shall we sing the song of the LORD on foreign soil?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "וראה שהיו חכמי הדור עולין עמו"
+   },
+   "problem": "The Hebrew says that Ezra saw the Sages of the generation going up with him. The English belongs to Rashi line 48.",
+   "fix": "and he saw that the Sages of the generation were going up with him"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "and he saw that the Sages of the generation were going up with him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48
+    ],
+    "quote": "איך נשיר את שיר ה' על אדמת נכר"
+   },
+   "problem": "The Hebrew is the verse the Levites answered with. The English belongs to Rashi line 8.",
+   "fix": "\"How shall we sing the song of the LORD on foreign soil?\""
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "but of the fit ones he did not find any",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "עמו והדור שראו הפרשתם הכירו"
+   },
+   "problem": "The Hebrew speaks of the generation that saw the separation and recognized them. The English belongs to Rashi line 51.",
+   "fix": "with him. And the generation that saw their separation recognized"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "And the generation that saw their separation recognized",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "מאותן עלו ומן הכשרים לא מצא"
+   },
+   "problem": "The Hebrew says that some of those (the Levites without thumbs) went up, but of the fit ones he found none. The English belongs to Rashi line 11.",
+   "fix": "From those, [some] went up; but of the fit ones he did not find any,"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed meaning",
+   "quote": "we understand that they were not permitted terumah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57
+    ],
+    "quote": "שמעינן דלא אסירי בתרומה אלא"
+   },
+   "problem": "Rashi says they were NOT FORBIDDEN terumah, only the holy things of the Temple. The English says the opposite, and contradicts the next line (\"terumah I cannot forbid to you\").",
+   "fix": "we understand that they were not forbidden terumah, but only"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 569,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page",
+  "Whether Rashi's reference to the Jerusalem Talmud matches that text; only its translation was checked"
+ ]
+}

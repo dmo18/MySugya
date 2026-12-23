@@ -1,0 +1,269 @@
+{
+ "reviewId": "mc1-74a-d1",
+ "daf": "74a",
+ "pageReading": "Lines 1-3: The Gemara asks about the seller (from 73b): see from whom he took the money. Answer: he took from both, says one payment was willing and one forced, and it is not known which. Lines 3-6: a judge is believed to say whom he found in the right and whom liable while the litigants stand before him, not otherwise. Lines 7-8: see who holds the verdict; the documents were torn; judge again; it was judges' discretion (Rashi: no fixed reason, up to the judge). Lines 9-12: Rav Nachman: three are believed about a firstborn, midwife at once, mother seven days, father always, supported by a baraita on yakir. Lines 12-15: Rabbi Yehuda: a father is believed about his firstborn and likewise that a son is of a divorced woman or chalutza; the Sages: not believed (Rashi: the dispute is on the latter). Lines 15-32: Abba Shaul called a shetuki beduki. If this means the mother is examined and believed, that is Rabban Gamliel, already taught in the Mishnah of the pregnant woman, with Shmuel ruling like him. Answer: one for her, one for her daughter. That works only for the opinion that Rabban Gamliel's side disqualifies the daughter; for the other, Abba Shaul goes further, even where most are unfit. Rava: the halacha follows Abba Shaul. Lines 32-37: Mishnah: all barred from the congregation may marry one another; Rabbi Yehuda forbids; Rabbi Eliezer permits definite with definite and forbids every pairing with a doubtful one; the doubtful are shetuki, asufi and Kuti. Lines 37-47: Gemara: who are \"all\"? The four groups were taught in the first clause. And what does Rabbi Yehuda forbid? Not definite with doubtful, since the end gives that to Rabbi Eliezer; not a convert with a mamzeret, since the Mishnah speaks of those forbidden to the congregation. Rav Yehuda begins to answer; the page ends open with the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].misconceptions[1].correction",
+    "sugyot[1].quizSeeds[0].answer",
+    "sugyot[1].quizSeeds[1].question",
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehuda says that three people are believed about a firstborn ... From here Rav Nachman said that a man is believed to say",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     12
+    ],
+    "quote": "אמר רב נחמן שלשה נאמנין על הבכור"
+   },
+   "problem": "Rav Nachman and Rabbi Yehuda are exchanged through the whole topic. The list of three and the time for each are Rav Nachman's (line 9). \"A man is believed to say, this is my firstborn son\", and the extension to a son of a divorced woman or chalutza, are Rabbi Yehuda's (line 12: מכאן א\"ר יהודה), and he is the one the Sages dispute. The page summary has it right, so the screen also contradicts itself.",
+   "fix": "Exchange the two names in every listed field: Rav Nachman for the list of three and its times, Rabbi Yehuda for the father's credibility and the dispute with the Sages."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "I found this one in the right and I found this one exempt",
+   "hebrew": {
+    "src": "g",
+    "lines": 4,
+    "quote": "לזה זכיתי ולזה חייבתי"
+   },
+   "problem": "חייבתי means \"I found liable\", the opposite of exempt. The other fields of the topic say \"liable\".",
+   "fix": "\"I found this one in the right and I found this one liable.\""
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "חיה לאלתר אמו כל שבעה אביו לעולם"
+   },
+   "problem": "Neither the Gemara nor Rashi derives any general rule about doubt from this list. The lines give only how long each person is believed.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[6].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited to the Gemara)",
+   "quote": "The Gemara states that Rabban Gamliel believed her only about herself",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34,
+     38
+    ],
+    "quote": "ר\"ג דלא האמינה אלא לעצמה"
+   },
+   "problem": "The Gemara says only \"one to make her fit and one to make her daughter fit\" (lines 24-25). That Rabban Gamliel believed her only about herself and that Abba Shaul adds the daughter is Rashi's explanation.",
+   "fix": "\"Rashi explains that Rabban Gamliel believed her only about herself, and Abba Shaul makes even her daughter fit.\""
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     46
+    ],
+    "quote": "וכי תימא ר\"י אוסר אגר בממזרת"
+   },
+   "problem": "The suggestion \"and if you say\" is the anonymous Gemara's. Rav Yehuda is introduced only at line 46 (אמר רב יהודה), after this suggestion has been rejected.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: The Gemara has not yet found whom the Mishnah means",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "אמר רב יהודה הכי"
+   },
+   "problem": "No halacha is stated in these lines and the topic is left open at the foot of the page, as its own resolution says. The field presents an open question as a halachic ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Gemara is asking three separate questions.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     41
+    ],
+    "quote": "ותו ר' יהודה אוסר אהייא"
+   },
+   "problem": "The Gemara asks two questions: what \"all who are forbidden\" means (line 37) and what Rabbi Yehuda forbids (lines 40-41). The same field lists only two, and memoryAnchor says two.",
+   "fix": "\"The Gemara is asking two separate questions.\""
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "Let him teach this statement of Abba Shaul there: \"And so would",
+   "hebrew": {
+    "src": "r",
+    "lines": 6,
+    "quote": "שאין בעלי דינין עומדין לפניו תו"
+   },
+   "problem": "This is the English of Rashi line 31. Line 6 quotes \"that the litigants are not standing before him\" and begins \"it is no longer\".",
+   "fix": "\"That the litigants are not standing before him\" - it is no longer"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "\"That the litigants are not standing before him\" - it is no longer",
+   "hebrew": {
+    "src": "r",
+    "lines": 31,
+    "quote": "ליתני הא דאבא שאול התם וכן היה"
+   },
+   "problem": "This is the English of Rashi line 6. Line 31 says that Abba Shaul's view should be taught there, in the other Mishnah.",
+   "fix": "Let him teach this statement of Abba Shaul there: \"And so would"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "and netinim. \"Doubtful with doubtful\" - a shetuki",
+   "hebrew": {
+    "src": "r",
+    "lines": 10,
+    "quote": "למה לי כולי האי למימר אינו נאמן"
+   },
+   "problem": "This is the English of Rashi line 59. Line 10 asks why all this is needed, to say \"he is not believed\".",
+   "fix": "why do I need all this, to say \"he is not believed\"?"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[59].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "why do I need all this, to say \"he is not believed\"?",
+   "hebrew": {
+    "src": "r",
+    "lines": 59,
+    "quote": "ונתיני: ספיקן בספיקן. שתוקי"
+   },
+   "problem": "This is the English of Rashi line 10. Line 59 ends the previous comment and opens the comment on \"doubtful with doubtful\".",
+   "fix": "and netinim. \"Doubtful with doubtful\" - a shetuki"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[69].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "All who are permitted to enter the congregation",
+   "hebrew": {
+    "src": "r",
+    "lines": 69,
+    "quote": "כל האסורין לבא בקהל"
+   },
+   "problem": "האסורין means \"who are forbidden\". The English reverses the quoted words of the Mishnah.",
+   "fix": "\"All who are forbidden to enter the congregation\""
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-074a-l40].en"
+   ],
+   "severity": "S3",
+   "rule": "Bold words the Hebrew does not have",
+   "quote": "those whose flaws result from an uncertainty to marry with those with definite flaws",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-074a-l40",
+    "quote": "וַדָּאָן בִּסְפֵיקָן, וּסְפֵיקָן בִּסְפֵיקָן – אָסוּר"
+   },
+   "problem": "In this requotation of the Mishnah the Hebrew has only definite with doubtful and doubtful with doubtful. The shown English also has, in bold as translated text, doubtful with definite (וספיקן בודאן), which stands in the Mishnah at line 35 but not in this segment. The law stated is correct, so the meaning is not changed.",
+   "fix": "Remove the clause about doubtful with definite, or show it unbolded as an addition.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 595,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "Content of the other pages Rashi and the Gemara cite (Ketubot 13, 85b; Kiddushin 72b, 73a), beyond the context lines given",
+  "That the linked topic id kiddushin-073b-s05 is the right topic on 73b"
+ ]
+}

@@ -1,0 +1,12 @@
+Ledger audit of Kiddushin 70b, review mc1-70b-l1. Ledger: /home/user/rev/mc1-70b-l1/ledger.json
+Entries filled: 413 of 413 in five topics (351 semantic, 62 metadata notes).
+Claims quoted: 567, each with Hebrew from the Gemara lines, Rashi, or 70a for the continued speaker and the background item.
+Defects recorded: S1 none, S2 none, S3 none. No stale-content sweep category was marked found. So there is no defect path to list.
+Checker result: ledger check PASS.
+Points for the lead, none recorded as a defect:
+- dafEndState is MID_SENTENCE on all five topics, because the brief defines it as how the amud's last line ends (line 53 is cut off, line 54 is the catchword). Topics s01 to s04 themselves end before the foot of the page; if the field is meant per topic, those four should read COMPLETE.
+- I filled the continuity declaration on s01 (70a lines 30 to 46), which the checker requires for quotes from 70a.
+- The relatedSugyot reasons of s01, s02, s03 and s05 rest partly on lines of the linked topic, which the checker does not accept as quotes. I quoted the nearest support in range and named the other lines in each entry's note.
+- kiddushin-070b-s01 prerequisiteKnowledge[0] says Rav Nachman summoned Rav Yehuda. 70a line 30 says the man summoned him to judgment before Rav Nachman; 70b line 6 and Rashi 15 say Rav Nachman sent the summons. I judged the wording supported and left a note there.
+The ledger records support for the write-up fields and is not a claim that the page is free of error. The Rashi helper English and the Sefaria English have no ledger entries and were not audited here.
+Review id: mc1-70b-l1

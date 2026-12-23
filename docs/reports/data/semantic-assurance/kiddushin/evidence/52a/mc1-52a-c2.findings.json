@@ -1,0 +1,281 @@
+{
+ "reviewId": "mc1-52a-c2",
+ "daf": "52a",
+ "pageReading": "Lines 1-3: end of the source begun on 51b: the lone brother does chalitza with both, of the two brothers one does chalitza and one yibum; if they married first they are not removed. Lines 3-4: Gemara: chalitza must precede yibum, else a yevamah marries an outsider. Lines 4-9: baraita of Tavyumei, five sons and five daughters, one of your daughters to one of my sons: five gittin each; if a son dies, four gittin and chalitza. Lines 9-12: Gemara rejects the known-then-mixed reading, Rava is refuted, halacha follows Abaye in ya'al kagam. Lines 12-14: on the Mishnah's five women, Rav says it teaches four laws, he held three. Lines 14-21: Sabbatical produce betroths; stolen goods, even hers, do not (from theirs and of the Sabbatical year); a woman may be agent even where she becomes a fellow wife. Lines 21-23: the fourth is kiddushin not fit for relations, not counted because he doubted between Abaye and Rava. Lines 23-28: R. Zeira states it before R. Yochanan, who asks did Rav say so; R. Yochanan's own statement on stolen goods is cited; he meant did Rav say like me. Lines 29-34: baraita objection (she is betrothed), answered as her own stolen goods; last clause objection answered as explaining the first. Line 35 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].argumentFlow[0].label",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].argumentFlow[2].label",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yochanan went up and stated this teaching before Rabbi Zeira",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "כי סליק ר' זירא"
+   },
+   "problem": "Rabbi Zeira and Rabbi Yochanan are exchanged through the topic. Rabbi Zeira went up and stated it before Rabbi Yochanan, who asked 'Did Rav say so?' and whose own statement is then cited.",
+   "fix": "Exchange the two names in all these fields: Rabbi Zeira states it before Rabbi Yochanan; Rabbi Yochanan asks and is the one quoted."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "הא מדקתני סיפא"
+   },
+   "problem": "The objection from the last clause of the baraita is the anonymous Gemara's, not Rabbi Yochanan's.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "ממאי מדקתני שלהם"
+   },
+   "problem": "'From where?' is the anonymous Gemara asking how Rav's laws are derived; Rav does not ask it.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "the baraita's words \"it happened with five women\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "מעשה בחמש נשים"
+   },
+   "problem": "'It happened with five women' is quoted from the Mishnah, not from a baraita.",
+   "fix": "the Mishnah's words \"it happened with five women\""
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "הא דשאר שני שבוע לא"
+   },
+   "problem": "The topic's lines state no halachic ruling here; the write-up turns an inference within Rav's reading into a statement of halacha.",
+   "fix": "Leave the bottom line empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "supports three of the laws",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "ושל שביעית היתה טעמא דשביעית"
+   },
+   "problem": "The Sabbatical-year detail supports two laws (produce of the Sabbatical year works, stolen goods do not), and the sentence itself lists only two. Agency is not learned from it.",
+   "fix": "supports two of the laws"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[1].misconception"
+   ],
+   "severity": "S3",
+   "rule": "S3 loose wording, wrong number",
+   "quote": "make the three of them wives of the same man",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "שליח לחבירתה ואפילו במקום"
+   },
+   "problem": "The law concerns an agent and the one other woman she acts for, who become fellow wives; 'the three of them' has no referent.",
+   "fix": "make the two of them wives of the same man"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added generalisation",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "תיובתא דרבא תיובתא והילכתא"
+   },
+   "problem": "Nothing on the page states a general rule that doubt is always treated stringently, or that this passage is its source.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English of another line)",
+   "quote": "(Leviticus 25), and not for another purpose",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "האחד חולץ לשתיהן"
+   },
+   "problem": "The English is that of line 39 and does not translate this line.",
+   "fix": "\"The one performs chalitza with both of them\" - for he cannot marry [one of them], lest he run into the sister of"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English of another line)",
+   "quote": "for he cannot marry [one of them], lest he run into the sister of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39
+    ],
+    "quote": "ולא לדבר אחר"
+   },
+   "problem": "The English is that of line 1 and does not translate this line.",
+   "fix": "(Leviticus 25), and not for another purpose. \"And even"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "should not be forbidden",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "לא לישתרי"
+   },
+   "problem": "The Hebrew says she should not be permitted; the English says the opposite.",
+   "fix": "should not be permitted"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English of another line)",
+   "quote": "Catchword: 'But' - printed at the foot of the page",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43
+    ],
+    "quote": "אין הצרה נאמנת שליחותה"
+   },
+   "problem": "A real comment line is given the catchword note that belongs to line 59.",
+   "fix": "is fit, a fellow wife is not believed [regarding her], her agency,"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[59].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English of another line)",
+   "quote": "is fit, a fellow wife is not believed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59
+    ],
+    "quote": "והא"
+   },
+   "problem": "The catchword line is given the English of line 43.",
+   "fix": "Catchword: 'But' - printed at the foot of the page to show how the next amud begins; it is not a comment of its own."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 525,
+  "rashiLinesChecked": 59,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "The Tosefta 4:5 citation in the English of kiddushin-052a-l29 cannot be checked from the page.",
+  "Verse reference Leviticus 25 checked from memory only as the Sabbatical year passage."
+ ]
+}

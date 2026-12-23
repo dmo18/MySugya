@@ -1,0 +1,175 @@
+{
+ "schemaVersion": "1.1",
+ "standardVersion": "1.2",
+ "module": "kiddushin",
+ "daf": "66a",
+ "candidateFingerprint": "ee2980a0f8b0f6795efe3ed9357fcdef639f65e89740e899254c46b977794484",
+ "layerFingerprints": {
+  "writeup": "33ad54b652690eccedba3da40070c338de8a75ecd5879edef0c7d10a957c7b05",
+  "rashiEn": "bf39ee8936017a30473b7960616042391ae39c610750f43659bd56bac274335d",
+  "rashiLink": "2749e07ca7fc2a9cfe2ecc1f779d2a328f90dfae3f290ffcc7d42b9233a7b6ef",
+  "segmentEn": "99eae0dbee4609815a8635434c7dbc453e66eaf6f66985b576dd1be58693e261",
+  "layout": "272353dddab18c8160eac869353669d8fdb32de6a55fb366c717cad5d5e855ae",
+  "rashiHe": "8e2a1608478aec6c81d3ec69a21436a4491dc5b2df47e03acb8f27acd52ef62b"
+ },
+ "reviews": [
+  {
+   "reviewId": "mc1-66a-d1",
+   "contextId": "a96a6a54193557b08",
+   "role": "discovery",
+   "candidateFingerprint": "685829a64cba94eeeabd087567117963c94e602495c02af05471e00e39c80e80",
+   "reviewerModel": "opus",
+   "agentId": "a96a6a54193557b08",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 2
+   },
+   "evidence": {
+    "findings": "115656ed83b51c403e999048cafe5986aa09b4ec13cbaa8f5787a9065aea9c2c",
+    "handback": "8be57dfe060411975589a0d563bc0e6bd01632cb66e3f1492d4b1a170d8cb22b",
+    "key": "9f66be9264eec22b57d6ca43f176409d31740d0b1f6bcfbc2bf5b3a97cc50da2"
+   }
+  },
+  {
+   "reviewId": "mc1-66a-c1",
+   "contextId": "a164c13d47261d909",
+   "role": "discovery",
+   "candidateFingerprint": "8bd9b2512ed462c279c9d047892a0f66dd69ecc751d79d6df2d018f94206eb85",
+   "reviewerModel": "opus",
+   "agentId": "a164c13d47261d909",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "6a8ec9e2bf44e146de643f44a635ce1827ad233fff95495a889ae94a27bbc8b7",
+    "handback": "23dd0d2bb9d3f67d8c4b00fbc3fb99b033255cd5f7153b3017eede5beed23963",
+    "key": "c9d7bddde7ee0c98037922340572fc776a8eec561cccf9d6539fdf764d01d3b4"
+   }
+  },
+  {
+   "reviewId": "mc1-66a-l1",
+   "contextId": "a6344214d889e49bc",
+   "role": "ledger",
+   "candidateFingerprint": "8bd9b2512ed462c279c9d047892a0f66dd69ecc751d79d6df2d018f94206eb85",
+   "reviewerModel": "opus",
+   "agentId": "a6344214d889e49bc",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 3
+   },
+   "evidence": {
+    "ledger": "b5c1d8c394bf0c4cb6880334328393e6c337b503a0dc4d33cf18b498d8ef3bea",
+    "handback": "0226a82b4dcc2712b7db6ed9d1b50bb9214fd5e2643820adc814b50197776ebb"
+   },
+   "ledgerEntries": 309,
+   "ledgerClaims": 458
+  },
+  {
+   "reviewId": "mc1-66a-c2",
+   "contextId": "a63e64a8f110ae917",
+   "role": "confirmation",
+   "candidateFingerprint": "ee2980a0f8b0f6795efe3ed9357fcdef639f65e89740e899254c46b977794484",
+   "reviewerModel": "opus",
+   "agentId": "a63e64a8f110ae917",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "be8811dcf4576a679dff4bd636916a1bdb1c9ee382d172d4d36175bc383b75fc",
+    "handback": "1e10afcca92f2c245cf4fd55ab4941e88ee34754d659e48f8831253afe55783e",
+    "key": "8174994141ddd0ec80be24178f98984340745b61e16b273a263cebdde87ece5f"
+   }
+  },
+  {
+   "reviewId": "mc1-66a-c3",
+   "contextId": "a15b3124f513bb069",
+   "role": "confirmation",
+   "candidateFingerprint": "ee2980a0f8b0f6795efe3ed9357fcdef639f65e89740e899254c46b977794484",
+   "reviewerModel": "sonnet",
+   "agentId": "a15b3124f513bb069",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1,
+    "rejectedBlocking": 1
+   },
+   "evidence": {
+    "findings": "01adc185b70bcedcb81fe2ad0c39cd5c121cb34f6a23fc1b4e3f1535a73b96f6",
+    "handback": "cfb6cdb75b112eae37d3ec378fb021eb30c2f6135e042ef7e13628b4ba89ca22",
+    "key": "1341f0eb7322980e1102c5fb6a18e7979eaef518e3e18b9db265d80fd59c05d3"
+   }
+  },
+  {
+   "reviewId": "mc1-66a-l2",
+   "contextId": "a98adb3393dbc4add",
+   "role": "ledger",
+   "candidateFingerprint": "ee2980a0f8b0f6795efe3ed9357fcdef639f65e89740e899254c46b977794484",
+   "reviewerModel": "opus",
+   "agentId": "a98adb3393dbc4add",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "7b8b29c2e69042aac6d89a10b39c8923d13db4a571d5ebaa6419af5d846ff53e",
+    "handback": "82fd36b0b0a9703830003e88a92ed0a6b51e4e5ed3696c15b58a12b7e4d77435"
+   },
+   "ledgerEntries": 309,
+   "ledgerClaims": 482,
+   "ledgerCheck": "PASS"
+  }
+ ],
+ "adjudicationSha256": "7a2574b7c3eacd054816146f71131b60dfcbb76a27bde38ed0f08c427d26ef09",
+ "independentRulingsSha256": "e8113146f759a3403db5d2b87dce8c3c95473f4ec596509eb853a81b4f7faf94",
+ "openFindings": {
+  "S1": 0,
+  "S2": 0,
+  "S3": 2
+ },
+ "ownerLayerFlags": [
+  "mc1-66a-d1 F17 (S3), segments[kiddushin-066a-l37].en: The Hebrew says the Sages separated or were separated in anger; expulsion is an interpretation. Our write-up beside it says they \"parted in anger\". Rashi says only that the king was angry with them."
+ ],
+ "limitations": [
+  "The Hebrew letters were compared with one scan of the Vilna page by program and by eye at the flagged spots, not letter by letter by a person.",
+  "The shown Sefaria English (owner layer) and the Hebrew layout were read by the reviewers but are flagged for the owner, not certified.",
+  "Planted errors are mechanical (names, numbers, direction, layer, bottom line, added sentence, exchanged or reversed Rashi lines). Real errors can be subtler, so recall on real errors is lower than recall on planted ones.",
+  "S3 (minor) findings that are left on the page are logged here; they do not fail a page under the standard."
+ ],
+ "notes": [
+  "New page: written from the Hebrew, then read in full a second time by another reader before the first measured version.",
+  "The first versions were each reviewed once; the two final reviews, on opus and sonnet, read exactly the final page. The lead ran on opus and the independent adjudicators on sonnet.",
+  "Minor (S3) findings that stay on the page are logged in the lead's and the independent adjudicator's rulings.",
+  "Rashi lines 5 to 6 (S3, logged): \"Do not [all] stand for the altar\" is awkward for לאו לגבי מזבח קיימי; the words after it and the Gemara line above keep the meaning. Reported in the Rashi negation check, ruled minor by an independent adjudicator on sonnet, 2026-12-23."
+ ]
+}

@@ -1,0 +1,274 @@
+{
+ "reviewId": "mc1-70a-c2",
+ "daf": "70a",
+ "pageReading": "L1 'lo tochal' completes 69b. L1-2 source for converts and freed slaves (Rav Chisda, Ezra verse). L2-5 source for mamzerim: Tobiah verses, assuming the child of a non-Jew or slave and a Jewess is a mamzer. L5-7 three objections. L7-11 rather from the Tel Melach verse: Sodom-like deeds, shetuki, asufi. L12-14 Rabbi Abbahu on Keruv Adon Immer, two versions. L14-16 Rabba bar bar Chana on unsuited marriage. L17-21 Rabba bar Rav Adda in Rav's name on marrying for money; Rav Nachman bar Yitzchak explains 'month'. L21-25 Rabba bar Rav Adda (or Rabbi Salla) in Rav Hamnuna's name; Tanna on Elijah writing and God sealing. L25-26 whoever disqualifies is disqualified; Shmuel. L26-33 man from Nehardea, ban, declared a slave, summons to Rav Nachman, Rav Huna says go. L33-45 Rav Yehuda and Rav Nachman: parapet, bench, etrog, drink, Donag, greetings to Yalta; L45 'so said Shmuel', left open; L46 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].quizSeeds[1].question",
+    "sugyot[0].visualizableElements[2].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three versions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "איכא דאמרי אמר רבי אבהו"
+   },
+   "problem": "Rabbi Abbahu's saying is given in two versions (the first, and one 'some say'), not three. The quiz answer and steps themselves show only two.",
+   "fix": "two versions"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added claim about later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "אלא מהכא ואלה"
+   },
+   "problem": "The page only replaces one proof verse with another; it says nothing about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "turning to the Mishnah about Tel Melach and Tel Charsha",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "ואלה העולים מתל מלח"
+   },
+   "problem": "The Gemara turns to a verse (Nehemiah 7:61), not to a Mishnah.",
+   "fix": "turning to the verse about those who came up from Tel Melach and Tel Charsha."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8",
+   "quote": "Rabba bar Rav Nachman bar Yitzchak",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "אמר רבה בר רב אדא"
+   },
+   "problem": "The speaker is Rabba bar Rav Adda (in the name of Rav, and on line 22 also the Elijah statement), not Rabba bar Rav Nachman bar Yitzchak.",
+   "fix": "Rabba bar Rav Adda"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].speaker",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Adda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "אמר רב נחמן בר יצחק"
+   },
+   "problem": "The explanation of 'month' (a month comes in, a month goes out) is given by Rav Nachman bar Yitzchak, not Rav Adda.",
+   "fix": "Rav Nachman bar Yitzchak"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "raises exactly this thought and accepts it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "תלמוד לומר חלקיהם"
+   },
+   "problem": "The teaching raises the thought that only his portion is lost and rejects it; it does not accept it.",
+   "fix": "The teaching raises exactly this thought and rejects it, because the verse says \"their portions\"."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line on a narrative topic",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "מיזל לא מיבעי לך למיזל"
+   },
+   "problem": "This is a story with Rav Huna's personal advice to Rav Yehuda; the page states no halachic ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation / P7",
+   "quote": "a disqualified person ever to speak in praise of people",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "והכא לא ידעו אם מישראל"
+   },
+   "problem": "The English belongs to another line (rashi 42). This line says: from Israel, but here they did not know whether from Israel.",
+   "fix": "from Israel, but here they did not know whether from Israel"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation / P7",
+   "quote": "from Israel, but here they did not know whether from Israel",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "לדבר בשבח הבריות לעולם"
+   },
+   "problem": "The English belongs to another line (rashi 11). This line says: a disqualified person ever to speak in praise of people.",
+   "fix": "a disqualified person to speak in praise of people, ever:"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation / P7",
+   "quote": "An insulting expression: a glutton who eats",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "אוי לו לפוסל זרעו"
+   },
+   "problem": "The English belongs to rashi 46. This line says: what it goes on to say, Woe to one who disqualifies his offspring.",
+   "fix": "[This is] what it goes on to say: Woe to the one who disqualifies his offspring"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation / P7",
+   "quote": "what it goes on to say: Woe to the one who disqualifies his offspring",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "לשון גנאי גרגרן"
+   },
+   "problem": "The English belongs to rashi 33. This line says: an insulting expression, a glutton who eats roast meat.",
+   "fix": "An insulting expression: a glutton who eats \"sheviska,\" roast meat,"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[59].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "It is permitted to do work in front of three people",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59
+    ],
+    "quote": "אסור לעשות מלאכה בפני שלשה"
+   },
+   "problem": "Rashi's lemma says it is forbidden, not permitted, to do work before three people.",
+   "fix": "\"It is forbidden to do work in front of three people.\""
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-070a-l05].en"
+   ],
+   "severity": "S3",
+   "rule": "P10 added gloss against Rashi",
+   "quote": "Jehohanan <b>had offspring</b> from this wife",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-070a-l05",
+    "quote": "מִמַּאי דַּהֲווֹ לֵיהּ בְּנֵי"
+   },
+   "problem": "Rashi (line 2) explains the question of children as about both Tobiah and his son and their wives; the gloss narrows it to Jehohanan, and differs from the write-up's step shown for the same words.",
+   "fix": "that Tobiah and his son had offspring from these wives",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 200,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Verse citations and cross-references (Pesachim 96a, Moed Katan 16a, Sanhedrin 109b and others) were checked from memory only, not from the sources."
+ ]
+}

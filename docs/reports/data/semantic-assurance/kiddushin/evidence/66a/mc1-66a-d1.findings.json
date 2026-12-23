@@ -1,0 +1,357 @@
+{
+ "reviewId": "mc1-66a-d1",
+ "daf": "66a",
+ "pageReading": "Lines 1-12: continuing Abaye's rulings, one witness says \"your ox was used for bestiality\" and the owner is silent: believed. A Mishnah supports it (2-3); its one-witness case must be a silent owner, since an admitting owner is listed separately (3-5). All three cases are needed (5-12): in the first he would not bring a non-sacred animal to the courtyard unless sure; with foods he may be silent because they are fit on his impure days; with foods there is a loss on his pure days, but not all oxen are for the altar. Rashi: the ox is forbidden as an offering, stoning needs two.\nLines 12-24: one witness says his wife committed adultery and he is silent. Abaye: believed. Rava: not believed, no davar she-be'ervah with fewer than two. Abaye's source is the blind man and Mar Shmuel (16-22): \"if he is trusted by you, divorce her\". Abaye: trusted as not a robber; Rava: trusted like two (22-24). Not decided.\nLines 24-54: Abaye cites a baraita. Yannai conquers sixty cities, feasts with the Sages on meluchim; Elazar ben Po'ira incites him, frontplate (32-37); Yehuda ben Gedidya tells him to leave the priesthood because of the rumour about his mother (37-41); looked into, not found, the Sages part in anger (41-42); Elazar advises crushing them; the Torah lies in the corner (42-48). Rav Nachman bar Yitzchak (48-50): heresy entered him, for he should have asked about the Oral Torah. The Sages are killed until Shimon ben Shatach restores the Torah (50-54).\nLines 54-57: what was the case? Two against two gives no reason to prefer one pair; so one witness contradicted by two, and otherwise he would be believed. Rava: two and two, as Rav Acha bar Rav Minyomi said, hazamah; or as Rabbi Yitzchak said, a maidservant was put in her place. Lines 57-58: \"Rava said\" and the catchword; his statement is left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 single case turned into a general rule; beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "אלא לאו דשתיק"
+   },
+   "problem": "Nothing on the page speaks of a rule that doubts are treated stringently. The Gemara only shows that the Mishnah's one-witness case is a silent owner.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that this is about what disqualifies an offering.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "פסולי קרבן"
+   },
+   "problem": "The Gemara does not say this. It is Rashi's comment on \"the tanna taught it\".",
+   "fix": "Rashi explains that this is about what disqualifies an offering."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "the ox only becomes permitted as an offering",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "ואסור להקרבה"
+   },
+   "problem": "Rashi says the ox becomes forbidden as an offering, not permitted. This also contradicts step 1 and the glossary.",
+   "fix": "Rashi explains that the ox only becomes forbidden as an offering. To stone it, two witnesses are required."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[6].text",
+    "sugyot[1].misconceptions[1].correction",
+    "sugyot[1].visualizableElements[1].item",
+    "sugyot[1].quizSeeds[0].answer",
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three witnesses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15
+    ],
+    "quote": "שבערוה פחות משנים"
+   },
+   "problem": "Rava says that a matter of forbidden relations needs no fewer than two witnesses, and reads Mar Shmuel as \"trusted like two\" (line 24, כבי תרי). The number three is wrong everywhere in this topic.",
+   "fix": "two witnesses"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "a matter of forbidden relations needs three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15
+    ],
+    "quote": "שבערוה פחות משנים"
+   },
+   "problem": "Rava requires two witnesses, not three.",
+   "fix": "a matter of forbidden relations needs two"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "he is like three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "כבי תרי"
+   },
+   "problem": "Rava says \"like two\", not like three.",
+   "fix": "he is like two"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three readings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "מאי לאו אי מהימן עלך דלאו גזלנא הוא ורבא"
+   },
+   "problem": "Only two readings of Mar Shmuel's words are given, Abaye's and Rava's. There is no third.",
+   "fix": "two readings"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: Abaye and Rava disagree about one witness",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "אמר אביי נאמן רבא אמר אינו נאמן"
+   },
+   "problem": "The page leaves this dispute undecided, and the topic's own resolution says so. It states no halacha.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Nachman bar Yitzchak",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     48
+    ],
+    "quote": "ותורה מה תהא עליה הרי כרוכה ומונחת בקרן זוית כל הרוצה ללמוד יבוא וילמוד אמר רב נחמן בר יצחק"
+   },
+   "problem": "This exchange between Yannai and Elazar is the baraita's narrative. Rav Nachman bar Yitzchak speaks only after it, from line 48.",
+   "fix": "Baraita"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yitzchak Minyomi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     56
+    ],
+    "quote": "וכדאמר רב אחא בר רב מניומי בעדי הזמה"
+   },
+   "problem": "The hazamah explanation is that of Rav Acha bar Rav Minyomi. The names of the two sages have been exchanged.",
+   "fix": "Rav Acha bar Rav Minyomi"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[5].speaker",
+    "sugyot[3].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Acha bar Rav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     57
+    ],
+    "quote": "כדרבי יצחק דאמר רבי יצחק שפחה הכניסו תחתיה"
+   },
+   "problem": "The maidservant answer is that of Rabbi Yitzchak, not Rav Acha.",
+   "fix": "Rabbi Yitzchak"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 reversed term",
+   "quote": "are forbidden to those who are pure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "ומותרים לטהורים"
+   },
+   "problem": "The Hebrew says the foods are permitted to pure people, since the silence is not an admission. The English says the opposite.",
+   "fix": "and they [the foods] are permitted to those who are pure."
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "she was taken captive; and how can it say",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "כשהיו עסוקים בבנין. בית שני שבאו"
+   },
+   "problem": "The English is that of Rashi line 54. This line explains \"when they were busy with the building\" as the Second Temple.",
+   "fix": "\"When they were busy with the building\" - of the Second Temple, when they came"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "of the Second Temple, when they came",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54
+    ],
+    "quote": "אשתבאי והיכי קאמר ולא מצאו ואי"
+   },
+   "problem": "The English is that of Rashi line 22. This line continues \"who say she was taken captive\" and asks how it can say \"they did not find\".",
+   "fix": "she was taken captive; and how can it say, \"and they did not find\"? And if"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, wrong added fact",
+   "quote": "[it is forbidden,]",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33,
+     35
+    ],
+    "quote": "ואע\"ג דלאו שעת עבודה כדאמר בפ\"ב (לעיל נד.) בגדי כהונה ניתנו ליהנות בהם"
+   },
+   "problem": "Rashi says the frontplate may be worn even when it is not the time of service, because the priestly garments were given to have benefit from them. The bracket says the opposite.",
+   "fix": "And even though it is not the time of the Temple service, [it is permitted,] as it says"
+  },
+  {
+   "id": "F16",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].argumentFlow[6].sourceRefs[0]",
+    "sugyot[1].quizSeeds[1].sourceRefs[1]"
+   ],
+   "severity": "S3",
+   "rule": "P2, line inside the named segment",
+   "quote": "trusted like two",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "כבי תרי"
+   },
+   "problem": "The link gives line 23, but the words \"like two\" stand on line 24, the last line of the same segment, which it shares with the next one.",
+   "fix": "vilnaLine 24, if the source-reference checker allows it"
+  },
+  {
+   "id": "F17",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-066a-l37].en"
+   ],
+   "severity": "S3",
+   "rule": "P10, wording",
+   "quote": "were expelled in",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-066a-l37",
+    "quote": "וַיִּבָּדְלוּ חַכְמֵי יִשְׂרָאֵל בְּזַעַם"
+   },
+   "problem": "The Hebrew says the Sages separated or were separated in anger; expulsion is an interpretation. Our write-up beside it says they \"parted in anger\". Rashi says only that the king was angry with them.",
+   "fix": "And the Sages of Israel parted in anger",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 537,
+  "rashiLinesChecked": 67,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Whether the topic id kiddushin-065b-s05 is the right one on 65b: its write-up is not in the packet.",
+  "The pointed text reads מינות where the printed line 49 reads אפיקורסות; which reading is original cannot be decided from the packet. The English 'heresy' fits both.",
+  "The cited sources outside the page (Bekhorot 41a, Bava Kamma 44a, Kiddushin 54a, Bava Batra) were not opened; verse references were checked from memory only."
+ ]
+}

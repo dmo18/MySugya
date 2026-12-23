@@ -1,0 +1,128 @@
+{
+ "schemaVersion": "1.1",
+ "standardVersion": "1.2",
+ "module": "kiddushin",
+ "daf": "73b",
+ "candidateFingerprint": "32d6da999f1776b4c7fa3f0b3bbe45fcfb9d9780a2da333b2c4b75b654009a88",
+ "layerFingerprints": {
+  "writeup": "232fdeeafe31a9b15f607f91086df64356a4c31bb3f8249f6d5b479743e117ae",
+  "rashiEn": "607bd0a93d19be38d5046cbe49cfbb2f85ff7b56f200fb39ded205b3b7ad6fe0",
+  "rashiLink": "65b3fc03bc1efa316dc1e8c0b7c90b0478281efb70e421893e9114ac304587de",
+  "segmentEn": "5de7c4952c60fec8b852d2ce2c112524ee52a8a4e2d7edacf84a247b213f4843",
+  "layout": "73aa01d6095a34e8a0d437c1bee9d15b7354064890abbfee395a476ab04de5ed",
+  "rashiHe": "a24306f9ed8eeb1b88984336fff13e948aa6ceac92f348fef69376a99fd8d188"
+ },
+ "reviews": [
+  {
+   "reviewId": "mc1-73b-d1",
+   "contextId": "a4048f6117ea8b6ca",
+   "role": "discovery",
+   "candidateFingerprint": "6de5dc1266ab14856863e2952bd46f4e1fed20f4f221cf51f032b28f8e7f30bd",
+   "reviewerModel": "opus",
+   "agentId": "a4048f6117ea8b6ca",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "a875eeecf69176bcdb127411f46761c539ba21eeb45d49a7be08ab05b6e1aa02",
+    "handback": "4dcf10e7d5895a2e635727394eb08a425b0aeefb113b3f71aab6658225587f04",
+    "key": "6a4088235b9736b06e0f9eba1f306f2e2edf5b391fca00cb35f6604cdfb4e017"
+   }
+  },
+  {
+   "reviewId": "mc1-73b-c1",
+   "contextId": "ad7775a77958a7523",
+   "role": "confirmation",
+   "candidateFingerprint": "32d6da999f1776b4c7fa3f0b3bbe45fcfb9d9780a2da333b2c4b75b654009a88",
+   "reviewerModel": "opus",
+   "agentId": "ad7775a77958a7523",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "7c4f46c8aa681723f7e5ed1e56fe7e6f885a59160424e02b79069dd3aaefc104",
+    "handback": "48415523e80a65db92d57fe090da4a8cf134f3eb0017b5bcf2ec006c96852434",
+    "key": "1b9ee08d0c22645a3ee1110bd5070b05e63319fe29d21ec0d2518e65c92d7235"
+   }
+  },
+  {
+   "reviewId": "mc1-73b-c2",
+   "contextId": "a22cc28bec9433d3d",
+   "role": "confirmation",
+   "candidateFingerprint": "32d6da999f1776b4c7fa3f0b3bbe45fcfb9d9780a2da333b2c4b75b654009a88",
+   "reviewerModel": "sonnet",
+   "agentId": "a22cc28bec9433d3d",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "7a01282cd4e7eeb806ee0ead5bc97fd6c682e209ea428727dbfc0b8029cb03f3",
+    "handback": "af59cd4e50c7e684da718f5eea9ffc0117456dd4c2d4608bd9626a521973cf82",
+    "key": "5999d2e5c62e0dd37349eb3e3b0550063af92d736a7504a9e173602ad0955f7f"
+   }
+  },
+  {
+   "reviewId": "mc1-73b-l1",
+   "contextId": "ad641b704a266a010",
+   "role": "ledger",
+   "candidateFingerprint": "32d6da999f1776b4c7fa3f0b3bbe45fcfb9d9780a2da333b2c4b75b654009a88",
+   "reviewerModel": "opus",
+   "agentId": "ad641b704a266a010",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "fd1fe87d2e84171dae00f77e6dbde9601a9b4f0ab341194e12b728ac6b080735",
+    "handback": "722b4c16ccf3d637bd2aa8f4d35d700a8cbc7e7cfe93bd9c0dc0df26f7b513f3"
+   },
+   "ledgerEntries": 361,
+   "ledgerClaims": 576,
+   "ledgerCheck": "PASS"
+  }
+ ],
+ "adjudicationSha256": "0c2df0ee5e55ffc96aa07686ef25ce0202c7f32380ef39aa905b12fd09ce780f",
+ "independentRulingsSha256": "66f9079ab7b98569debf11dc08243fcfe7a3084f697beb79a5872fd9afe9d198",
+ "openFindings": {
+  "S1": 0,
+  "S2": 0,
+  "S3": 1
+ },
+ "ownerLayerFlags": [
+  "mc1-73b-c1 F16 (S3), segments[kiddushin-073b-l33].en: The added words make shiur veset the time needed for menstruation to begin. Rashi (lines 60-64) explains it as right after the blood was found, the time in which a cloth standing by the doorpost is used to wipe. The 'i.e., immediately' that follows agrees with Rashi, so the practical sense is kept."
+ ],
+ "limitations": [
+  "The Hebrew letters were compared with one scan of the Vilna page by program and by eye at the flagged spots, not letter by letter by a person.",
+  "The shown Sefaria English (owner layer) and the Hebrew layout were read by the reviewers but are flagged for the owner, not certified.",
+  "Planted errors are mechanical (names, numbers, direction, layer, bottom line, added sentence, exchanged or reversed Rashi lines). Real errors can be subtler, so recall on real errors is lower than recall on planted ones.",
+  "S3 (minor) findings that are left on the page are logged here; they do not fail a page under the standard."
+ ],
+ "notes": [
+  "New page: written from the Hebrew, then read in full a second time by another reader before the first measured version.",
+  "The first versions were each reviewed once; the two final reviews, on opus and sonnet, read exactly the final page. The lead ran on opus and the independent adjudicators on sonnet.",
+  "Minor (S3) findings that stay on the page are logged in the lead's and the independent adjudicator's rulings."
+ ]
+}

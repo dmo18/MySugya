@@ -1,0 +1,205 @@
+{
+ "reviewId": "mc1-67a-c2",
+ "daf": "67a",
+ "pageReading": "L1-3: (continuing Rabbi Shimon's challenge from 66b) a convert who married a mamzeret has betrothal without transgression yet the child follows the flawed one, per the baraita of Rabbi Yosei. L3-6: reply: the Mishnah is Rabbi Yehuda's, who forbids it. L6-7: let it teach it; 'any case' of the latter clause includes it. L7-8: or it is Rabbi Yosei's and 'which is this' excludes. L8-11: and no more? chalal who married an Israelite woman; the tanna holds like Rabbi Dostai b. Rabbi Yehuda. L12-14: Israelite who married a chalala; 'any case' of the first clause includes. L14-17: why not explicitly; it cannot be listed, a chalala is not fit for a priest. L17-20: Rabba bar bar Chana in Rabbi Yochanan's name, son is third-generation; included by 'any case'. L20-21: for Rav Dimi (second) 'which is this' excludes. L21-24: Ravin: nations follow the male, converted follow the flawed; excluded by 'which is this'. L24-28: what is this? Granted if Rabbi Yehuda: 'any case' includes chalala and Rabba b.b. Chana, 'which is this' excludes Rav Dimi and Ravin; sentence continues on 67b (catchword).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "לעולם רבי יוסי היא"
+   },
+   "problem": "Nothing on the page or in Rashi says anything about later practice; the Gemara only offers this as an alternative answer.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "a convert is forbidden to marry a mamzeret",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "גר מותר בממזרת"
+   },
+   "problem": "Rashi says that in Rabbi Yosei's view a convert is permitted to a mamzeret; forbidding is Rabbi Yehuda's view.",
+   "fix": "In Rabbi Yosei's view, as Rashi explains, a convert is permitted to marry a mamzeret, yet the child is a mamzer."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "ואיבעית אימא"
+   },
+   "problem": "The page gives two answers (Rabbi Yehuda with 'any case', or Rabbi Yosei with 'which is this'), not three; the takeaway itself lists only two.",
+   "fix": "'can fit the Mishnah in two ways' and 'The two answers rest on different words in different clauses.'"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "תנא כל מקום"
+   },
+   "problem": "The lines state no halachic ruling; this is an analytical answer about the Mishnah's wording, turned into a bottom line.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[2].label",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].visualizableElements[0].item",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Dimi bar bar Chana",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "רבה בר בר חנה אמר רבי יוחנן"
+   },
+   "problem": "The third-generation statement is Rabba bar bar Chana's, and the second-generation view (son follows the mother) is Rav Dimi's (line 20 ולרב דימי). The topic exchanges them: 'Rav Dimi bar bar Chana' for third-generation and 'Rabba' for second-generation. This also contradicts the page summary.",
+   "fix": "Replace 'Rav Dimi bar bar Chana' with 'Rabba bar bar Chana' and 'Rabba' (second-generation) with 'Rav Dimi' throughout the topic."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabba bar bar Chana, in the name of Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "תנא איזו זו למעוטי"
+   },
+   "problem": "The answer 'it taught which is this to exclude' is the Gemara's anonymous reply, not a statement of Rabba bar bar Chana or Rabbi Yochanan.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en",
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "who come from two nations [as below]",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "נישנית לו לתנא עם השאר בלשון"
+   },
+   "problem": "The English of lines 31 and 50 is exchanged: line 31 says it is (not) taught by the tanna with the rest in a short wording, and line 50 speaks of those from two nations who converted.",
+   "fix": "rashi[31]: 'taught by the tanna together with the rest in a'; rashi[50]: 'who come from two nations [as below]: \"They converted\" - where there is betrothal and there is no transgression:'"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en",
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "the flawed one, that which \"when Ravin came, etc.\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "או מצרי שנשא ישראלית"
+   },
+   "problem": "The English of lines 42 and 49 is exchanged: line 42 is about an Egyptian man who married an Israelite woman, and line 49 about Ravin's statement.",
+   "fix": "rashi[42]: 'or an Egyptian man who married an Israelite woman, where there is betrothal and there is a transgression. Until three generations'; rashi[49]: the Ravin sentence now on rashi[42]."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "the earlier answer that the baraita may follow Rabbi Yosei",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55,
+     56
+    ],
+    "quote": "ואי בעית אימא רבי יוסי היא"
+   },
+   "problem": "The earlier answer challenged is that the Mishnah follows Rabbi Yosei (line 8 לעולם רבי יוסי היא). The baraita is explicitly Rabbi Yosei's and is not in question.",
+   "fix": "the earlier answer that the Mishnah may follow Rabbi Yosei"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 190,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Rashi's cross-references to other dapim (73a, 77a, 78a) and verse numbers beyond the reference itself",
+  "the 66b statements beyond the context lines given"
+ ]
+}

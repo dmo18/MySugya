@@ -1,0 +1,12 @@
+Ledger audit of Kiddushin 73a, all four topics, filled in place at /home/user/rev/mc1-73a-l1/ledger.json.
+Entries filled: 372 of 372 (314 semantic entries with quotes, 58 metadata entries with a specific note).
+Claims quoted: 580, each chosen from my own reading of the Vilna lines, the pointed segments, Rashi, and for the continued speaker, the background item and one related-topic reason, 72b lines 43 to 46 (continuity declared on s01).
+Defects recorded: S1 none, S2 none, S3 none. There is therefore no defect path to list. All 16 sweep categories in each topic are found: false.
+Checker result: ledger check: PASS.
+Remarks, none of them recorded as a defect:
+- sugyot[2].learning.coreMove says "such a match is not common", which follows the first of Rashi's two explanations (Rashi 62-63); Rashi calls the second the main one, and s03-step-11 states both correctly.
+- sugyot[1].argumentFlow[0].speaker says "citing a baraita"; on this amud the rule is only quoted, without a baraita formula, and the genre is inferred from its being brought as support for Rav.
+- Five related-topic reasons (s01 [1] and [2], s02 [0], s03 [0] and [1]) and the s04 [0] reason point to other topics on this same page. The checker allows only lines inside the topic's own range, so I quoted the shared side there and named the other lines, which I did read, in the entry's note.
+- dafEndState: s01, s02 and s03 are COMPLETE because each topic ends in a finished statement; s04 is MID_SENTENCE because the amud breaks off after "found him circumcised", with only the catchword below.
+- Owner layers (Sefaria English and Hebrew layout): I noticed nothing to flag while reading, but did not audit them separately.
+Review id: mc1-73a-l1

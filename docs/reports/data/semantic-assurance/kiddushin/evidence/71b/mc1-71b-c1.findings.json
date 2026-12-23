@@ -1,0 +1,342 @@
+{
+ "reviewId": "mc1-71b-c1",
+ "daf": "71b",
+ "pageReading": "1: end of the answer begun on 71a: one statement is about marrying a woman to him, the other about removing her from him. 2-3: Rav Yosef: one whose speech is Babylonian is given a wife; nowadays there are deceivers, so we are concerned. 3-8: Ze'eiri avoids Rabbi Yochanan, who offers his daughter; while carried over water Rabbi Yochanan asks: our Torah is fit and our daughters are not? 8-13: he rejects a proof from 'ten lineages went up': not all went up, some of each remained. The Gemara: he overlooked Rabbi Elazar, that Ezra made Babylonia like clean fine flour before going up. 13-19: Ulla asks Rav Yehuda why his son Rav Yitzchak is unmarried; from where shall I take a wife; do we know our own origins (Lam. 5:11)? 20-29: if the child of a gentile or slave is fit, perhaps we are from those of Amos 6:4; Rabbi Yosei b. Rabbi Chanina: they urinated naked before their beds; Rabbi Abbahu ridicules this from Amos 6:7 and says they exchanged wives. 29-31: what to do? Follow silence: when two quarrel, the first to fall silent is of better lineage. 31-33: Rav: Babylonia's silence is its lineage; his check at Bar Shapi Chala was of silence. 33-37: Rav Yehuda in Rav's name on two people, Rabbi Yehoshua b. Levi on two families: a trace of unfitness in one, not let join (Rashi: from Heaven). 37-39: Rav Pappa the Elder in Rav's name: Babylonia healthy, Mishon dead, Media sick, Eilam dying. 39-42: width: Rav Azak, Shmuel Yo'ani; above on the Tigris (Rashi: south): Rav Bagda and Avna, Shmuel Mushekanei, included. 43-46: below (Rashi: north): Rav Shmuel, Lower Appamya; two Appamyas, the unfit one speaks Mishon's language. 46-48: above on the Euphrates (Rashi: south): Rav Tulbaknei, Shmuel the bridge, Rabbi Yochanan the Gizma crossing. 48-50: Abaye or Rav Yosef cursed over Rav's; either all the more over Shmuel's, or not, since the bridge then stood lower. Not decided. 51: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 single case turned into a general rule / beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "כאן להוציא אשה מידו"
+   },
+   "problem": "Nothing on these lines states a general rule about doubt or is called its source. The page even goes the other way for an existing marriage: Rashi says an unknown case is not a reason to remove her.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Huna bar Tachlifa in the name of Rav (continued from 71a)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "אמר רב יוסף כל שסיחתו בבבל"
+   },
+   "problem": "The statement about Babylonian speech is introduced by 'Rav Yosef said'. It is not a continuation of Rav Huna bar Tachlifa's answer, and the topic's other fields credit Rav Yosef.",
+   "fix": "Rav Yosef"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[8].text",
+    "sugyot[2].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "when three people quarrel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "כי מינצו בי תרי בהדי הדדי"
+   },
+   "problem": "The Hebrew says two people quarrel, not three.",
+   "fix": "when two people quarrel"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "A first reading of the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     23
+    ],
+    "quote": "דכתיב בהו השוכבים על מטות שן וסרוחים על ערסותם ואמר רבי יוסי"
+   },
+   "problem": "Rabbi Yosei son of Rabbi Chanina explains a verse (Amos 6:4, introduced by 'it is written'), not a Mishnah.",
+   "fix": "A first reading of the verse"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: Ulla tells Rav Yehuda to look for silence",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "זיל בתר שתיקותא כי האי דבדקי בני מערבא"
+   },
+   "problem": "The page records Ulla's advice in a conversation. No words here say that the halacha follows it.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yochanan the Elder",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "א\"ר פפא סבא משמיה דרב"
+   },
+   "problem": "The statement on the four lands is said by Rav Pappa the Elder in the name of Rav, as the page summary also has it.",
+   "fix": "Rav Pappa the Elder"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].argumentFlow[8].speaker",
+    "sugyot[4].argumentFlow[8].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Pappa said: to the crossing of Gizma",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "ור' יוחנן אמר עד מעברת דגיזמא"
+   },
+   "problem": "The third opinion on the Euphrates border is Rabbi Yochanan's, not Rav Pappa's (also in 'Rav, Shmuel and Rav Pappa').",
+   "fix": "Rabbi Yochanan said: to the crossing of Gizma (speaker: Rav, Shmuel and Rabbi Yochanan; whats: Rav, Shmuel and Rabbi Yochanan name three different places)"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "people born of certain permitted unions",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "ממזרים גמורים כולם"
+   },
+   "problem": "Mamzerim are the unfit offspring of forbidden unions. 'Permitted' reverses the meaning and makes no sense of Rashi's explanation of 'dead'.",
+   "fix": "people born of certain forbidden unions"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "between them. \"And Shmuel\" - he adds to its length",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "בריאה מיוחסת ונקייה מתה"
+   },
+   "problem": "The English does not translate this line; it belongs to line 54 (the two lines' English is exchanged).",
+   "fix": "\"Healthy\" - of good lineage and clean. \"Dead\" -"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "\"Healthy\" - of good lineage and clean. \"Dead\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54
+    ],
+    "quote": "ביניהן ושמואל מוסיף בארכה"
+   },
+   "problem": "The English does not translate this line; it belongs to line 26.",
+   "fix": "between them. \"And Shmuel\" - he adds to its length"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "the west, and they come and run from the south",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "ומיעוטן כשרין עד היכן היא בבל"
+   },
+   "problem": "The English does not translate this line; it belongs to line 35 (the two lines' English is exchanged).",
+   "fix": "and a minority of them are fit. \"How far is Babylonia\" -"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "and a minority of them are fit. \"How far is Babylonia\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "המערב ובאין ומושכין מן הדרום"
+   },
+   "problem": "The English does not translate this line; it belongs to line 30.",
+   "fix": "the west, and they come and run from the south"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "toward the north; and on the bank of the Tigris, on the east of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "לצפון וסופו של פרת שופך בחדקל"
+   },
+   "problem": "The line says that the end of the Euphrates empties into the Tigris. The English shown belongs to line 58 (exchanged).",
+   "fix": "to the north, and the end of the Euphrates empties into the Tigris."
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "to the north, and the end of the Euphrates empties into the Tigris.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "לצפון ועל שפת חדקל במזרחה של"
+   },
+   "problem": "The line speaks of the bank of the Tigris on the east of Babylonia. The English shown belongs to line 36.",
+   "fix": "toward the north; and on the bank of the Tigris, on the east of"
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-071b-l43].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 added gloss contradicts Rashi",
+   "quote": "meaning southward,",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-071b-l43",
+    "quote": "לְתַחְתִּית בְּדִיגְלַת עַד הֵיכָא"
+   },
+   "problem": "Rashi (lines 57-59) explains 'below on the Tigris' as toward the north. The added gloss says southward and also contradicts our topic text, which gives Rashi's directions.",
+   "fix": "meaning downstream (northward, according to Rashi),"
+  },
+  {
+   "id": "F16",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-071b-l46].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 added gloss contradicts Rashi",
+   "quote": "meaning northward,",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-071b-l46",
+    "quote": "לְעֵיל בִּפְרָת עַד הֵיכָא"
+   },
+   "problem": "Rashi (lines 65-66) explains 'above on the Euphrates' as its length drawn toward the south. The gloss says northward, and the closing gloss 'too far north' repeats the mistake.",
+   "fix": "meaning upstream (southward, according to Rashi), ... extended the border too far."
+  },
+  {
+   "id": "F17",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-071b-l48].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 added gloss contradicts Rashi",
+   "quote": "is further north than the fortress of Tulbaknei",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-071b-l48",
+    "quote": "וְגִישְׁרָא דְּבֵי פְרָת לְתַתַּאיה הֲוָה קָאֵי"
+   },
+   "problem": "For Rashi 'above' on the Euphrates is south (lines 65-66), so Shmuel's bridge, which adds to the area, is further south, and when it stood 'lower down' it was north of Tulbaknei. The glosses 'further north', 'farther south' and 'to the south of Tulbaknei' reverse this.",
+   "fix": "is further upstream than the fortress of Tulbaknei ... stood lower down, i.e., farther downstream ... below Tulbaknei"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 588,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Content of topics on 71a named in related topics, beyond the context lines given.",
+  "Identification of the places and rivers outside what the page and Rashi say.",
+  "The Hebrew letters against a printed page or scan."
+ ]
+}

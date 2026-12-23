@@ -1,0 +1,281 @@
+{
+ "reviewId": "mc1-49a-c1",
+ "daf": "49a",
+ "pageReading": "Lines 1-6: continuing Abaye's words from 48b, a Mishnah: ordinary document, witnesses inside; tied, on the back; switched, both invalid. R. Chanina ben Gamliel validates a tied one signed inside since it can be made ordinary; Rabban Shimon ben Gamliel: all by local custom. Lines 6-14: does the first tanna not accept custom? Rav Ashi: with one custom all agree it is insistence; they disagree where both are used, he asked for ordinary and got tied: insistence or showing a place. Lines 14-18: R. Elazar validates a bill of divorce received elsewhere, so he holds she is showing a place. Lines 18-23: Ulla: the dispute is about money, but in lineage all agree she is not betrothed (shoe larger than my foot); a baraita says R. Shimon concedes. Lines 23-26: Rav Ashi infers it from the Mishnah's silence. Lines 26-30: Mar bar Rav Ashi objects from the grown daughter or maidservant, a money case where silence does not mean agreement. Lines 30-32: rejected, lineage is a different matter and would be taught. Lines 32-34: or that case too is lineage, a woman of standing who carries tales. Lines 34-38: baraita, karyana: three verses; R. Yehuda: reads and translates, meaning our translation. Lines 38-39: 'kara ana' requires Torah, Prophets, Writings precisely. Lines 39-40: 'shoneh': Chizkiyah halachot, R. Yochanan Torah. Line 40: objection: mishnah is halachot (R. Meir) or midrash (R. Yehuda). Line 41 catchword; left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].argumentFlow[7].text",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "ר' יהודה אומר עד שיקרא ויתרגם"
+   },
+   "problem": "The view that he must read and translate, the baraita on one who translates a verse as it stands, and the view that mishnah is midrash (line 40) are all Rabbi Yehuda's. The topic gives them to Rabbi Yochanan, against the Hebrew and against the page summary and glossary.",
+   "fix": "Rabbi Yehuda in all of these fields"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[6].speaker",
+    "sugyot[2].argumentFlow[6].text",
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "ור' יוחנן אמר תורה"
+   },
+   "problem": "The one who says that 'I learn' means Torah, opposite Chizkiyah, is Rabbi Yochanan, not Rabbi Yehuda.",
+   "fix": "Rabbi Yochanan said that it means Torah; in whats: Chizkiyah and Rabbi Yochanan explain"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "אלא מאי תרגום תרגום דידן"
+   },
+   "problem": "This is the Gemara's own answer explaining Rabbi Yehuda's words after its challenge. Rabbi Yehuda does not say it.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The baraita's three opinions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "הרי זו מקודשת ר' יהודה אומר עד שיקרא ויתרגם"
+   },
+   "problem": "The baraita has two opinions about one who reads: the first opinion (three verses) and Rabbi Yehuda (reads and translates).",
+   "fix": "The baraita's two opinions"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page, added general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "אבל אמר לה קרא אנא עד דקרי אורייתא נביאי וכתובי בדיוקא"
+   },
+   "problem": "The lines only distinguish two wordings of the condition. Nothing on the page speaks of doubt or a rule of stringency.",
+   "fix": "Delete the sentence"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction of an argument",
+   "quote": "shows that he disagrees",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "ולא פליג ר\"ש"
+   },
+   "problem": "Rav Ashi's proof is that the Mishnah's silence shows that Rabbi Shimon does not disagree about lineage. The sentence says the opposite.",
+   "fix": "shows that he agrees (does not disagree)"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that the first clause is the poor man who was found to be rich",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54
+    ],
+    "quote": "בבבא קמייתא גבי עני ונמצא עשיר"
+   },
+   "problem": "The Gemara says only 'the first clause'. Identifying it as the poor man found to be rich is Rashi's explanation, as step 6 of the same topic says.",
+   "fix": "Rashi explains that the first clause is the poor man who was found to be rich"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "מר סבר קפידא ומר סבר מראה מקום הוא לו"
+   },
+   "problem": "The page explains an undecided dispute and gives no halacha. The field also contradicts the topic's resolution, which says the dispute is not decided here.",
+   "fix": "Leave the field empty"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 mistranslation",
+   "quote": "from that same year but from the year after it.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "שיטה חלק וכותב שיטה ושיטה חלק"
+   },
+   "problem": "The English belongs to Rashi line 25 (the date of a tied document). This line describes leaving a blank line and writing a line.",
+   "fix": "a blank line, and writes a line, and [leaves] a blank line,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 mistranslation",
+   "quote": "a blank line, and writes a line, and [leaves] a blank line,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "מאותה שנה אלא משנה של אחריה"
+   },
+   "problem": "The English belongs to Rashi line 6. This line says that a tied document is dated not from that year but from the following one.",
+   "fix": "from that same year but from the year after it."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 reversed meaning",
+   "quote": "\"Both are valid\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "שניהם פסולין"
+   },
+   "problem": "The Hebrew says both are invalid; the English says the opposite.",
+   "fix": "\"Both are invalid\" -"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 mistranslation",
+   "quote": "with an advantage in lineage\" - [he said] \"on condition that I am a mamzer\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "כשר ותנאי קמאי פליגי עליה ואמרי"
+   },
+   "problem": "The English belongs to Rashi line 48. This line says the document is valid and that the first tannaim disagree with Rabban Shimon ben Gamliel.",
+   "fix": "it is valid. And the first tannaim disagree with him and say"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 mistranslation",
+   "quote": "it is valid. And the first tannaim disagree with him and say",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48
+    ],
+    "quote": "בשבח יוחסין. על מנת שאני ממזר"
+   },
+   "problem": "The English belongs to Rashi line 40. This line opens the comment on an advantage in lineage, with the case of one who says he is a mamzer.",
+   "fix": "with an advantage in lineage\" - [he said] \"on condition that I am a mamzer\""
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 489,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Tosefta, Gittin, Bava Batra, Yevamot and Megillah references were not looked up; only the packet was used",
+  "Hebrew letters were not compared with a printed Vilna page"
+ ]
+}

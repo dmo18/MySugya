@@ -1,0 +1,313 @@
+{
+ "reviewId": "mc1-66b-c2",
+ "daf": "66b",
+ "pageReading": "Lines 1-24: Rava (אמר רבא at the foot of 66a) cites his support: Rabbi Shimon's account of the Diskim reservoir in Yavne, presumed full and found short (1-3). Rabbi Tarfon declares the taharot pure, Rabbi Akiva impure (3-5). Tarfon relies on the mikveh's presumption, Akiva on the person's (5-9). Tarfon's parable: son of a divorcee or chalutza, service valid; Akiva's: blemished priest, service invalid (9-14). Tarfon proposes testing which it resembles (14-19). Akiva: mikveh and blemish are disqualified by one, unlike the two needed for the divorcee's son (19-21); also flaw in itself vs from others (21-23). Tarfon: whoever leaves you leaves life (24-25). 25-30: the blemished priest must be silent, so is the divorcee's son, yet two are needed. 30-34: Abaye: he denies, and the witness is believed because he can say strip and show me. 34-42: source that the divorcee's/chalutza's son's service is valid: Rav Yehuda in Shmuel's name (Num 25:13), Shmuel's father (Deut 33:11), Rabbi Yannai (Deut 26:3). 42-45: source that a blemished priest's service is invalid: Rav Yehuda in Shmuel's name (Num 25:12); objection shalom; Rav Nachman: the vav is cut. 45-50: Mishnah, four rules of lineage with examples. 50-52: Gemara: Rabbi Shimon asks Rabbi Yochanan whether the first rule is general and starts an objection (הרי), cut off; catchword גר.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     4
+    ],
+    "quote": "אמר ר' שמעון מעשה"
+   },
+   "problem": "The report that Rabbi Tarfon declared pure and Rabbi Akiva impure is part of the taught account opened by 'Rabbi Shimon said'. Abaye does not speak until line 30.",
+   "fix": "Rabbi Shimon"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "His service is invalid.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "שעבודתו כשירה"
+   },
+   "problem": "Rabbi Tarfon's parable says the service of the son of a divorced woman or chalutza is valid.",
+   "fix": "His service is valid."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].argumentFlow[6].speaker",
+    "sugyot[2].argumentFlow[7].speaker",
+    "sugyot[2].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (sages exchanged); P10",
+   "quote": "Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50,
+     51
+    ],
+    "quote": "אמר ליה רבי שמעון לרבי יוחנן"
+   },
+   "problem": "Rabbi Shimon puts the question to Rabbi Yochanan and begins the objection; the topic reverses the two, contradicting the page summary and the English shown.",
+   "fix": "Rabbi Shimon asks Rabbi Yochanan; Rabbi Shimon is the speaker of the question and of the objection."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added sentence beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46
+    ],
+    "quote": "הולד הולך אחר הזכר"
+   },
+   "problem": "Nothing in the Mishnah or elsewhere on the amud says anything about treating doubts stringently.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     51
+    ],
+    "quote": "כללא הוא דכל מקום שיש קידושין"
+   },
+   "problem": "The lines state no 'halacha follows' conclusion, and the topic ends with the first rule being challenged in a sentence cut off at the foot of the amud.",
+   "fix": "Leave finalRuling empty, or give only the Mishnah's rules named as the Mishnah's."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49,
+     50
+    ],
+    "quote": "ולא על אחרים קידושין הולד כמותה"
+   },
+   "problem": "The fourth rule is part of the Mishnah, not a baraita.",
+   "fix": "Mishnah"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the flawed one of the three",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "אחר הפגום שבשניהם"
+   },
+   "problem": "Rashi says the flawed one of the two of them (the two parents), not of three.",
+   "fix": "Rashi explains: the flawed one of the two."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47
+    ],
+    "quote": "מקום שיש קידושין ויש עבירה"
+   },
+   "problem": "Only two rules (mamzer and like her) concern a woman who cannot be betrothed to this man; the second rule has betrothal. 'both of the last three' and 'three of the rules' are false.",
+   "fix": "In the last two rules / In two of the rules"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term; P7",
+   "quote": "is valid",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "כבר פסולה"
+   },
+   "problem": "The Hebrew says the service already performed is invalid (פסולה); the English says valid.",
+   "fix": "already performed - \"is invalid\" - and even if he was unaware; further on"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 helper English exchanged between lines",
+   "quote": "that we do not declare him valid from this verse",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "בין זרע פסול חלל ולכתחילה לא"
+   },
+   "problem": "This line carries the English of Rashi line 32; its Hebrew says 'whether unfit seed, a chalal; and in the first place it does not'.",
+   "fix": "whether unfit seed, a chalal. And that he may do so in the first place it does not"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 helper English exchanged between lines",
+   "quote": "whether unfit seed, a chalal",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "דלא מכשרינן ליה מהאי קרא דוהיתה"
+   },
+   "problem": "This line carries the English of Rashi line 23; its Hebrew says 'that we do not declare him valid from this verse of And it shall be'.",
+   "fix": "that we do not declare him valid from this verse of \"And it shall be"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term; P7",
+   "quote": "that He declared it invalid",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "בשלימים הוא דאכשר"
+   },
+   "problem": "דאכשר means He declared fit/valid (only for whole ones); the English says invalid.",
+   "fix": "that He declared it valid"
+  },
+  {
+   "id": "F13",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[0].argumentFlow[11].sourceRefs[1].vilnaLine"
+   ],
+   "severity": "S3",
+   "rule": "P2 source link line inside the segment",
+   "quote": "rather, he is silent",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "דשתיק ודכותיה"
+   },
+   "problem": "The word 'silent' (דשתיק) stands on line 27; the link gives line 26.",
+   "fix": "vilnaLine 27"
+  },
+  {
+   "id": "F14",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[0].argumentFlow[13].sourceRefs[0].vilnaLine"
+   ],
+   "severity": "S3",
+   "rule": "P2 source link line inside the segment",
+   "quote": "the priest does deny it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "מכחיש ליה"
+   },
+   "problem": "The words saying he denies it (מכחיש ליה) are on line 31; the link gives line 30.",
+   "fix": "vilnaLine 31"
+  },
+  {
+   "id": "F15",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[0].quizSeeds[0].sourceRefs[0].vilnaLine"
+   ],
+   "severity": "S3",
+   "rule": "P2 source link line inside the segment",
+   "quote": "mikveh presumed full",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "בחזקת שלם הוא עומד"
+   },
+   "problem": "The presumption of being full is stated on line 6; the link gives line 5.",
+   "fix": "vilnaLine 6"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 190,
+  "rashiLinesChecked": 56,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Contents of the related topic 66a-s04 named in requiresUnderstanding and relatedSugyot (not in the packet).",
+  "Whether the account introduced by דתנן is a Mishnah or a baraita (the shown English says baraita); the page alone does not settle where it is taught, so no finding was filed.",
+  "Verse references were checked from knowledge of the verses, not from a text in the packet."
+ ]
+}

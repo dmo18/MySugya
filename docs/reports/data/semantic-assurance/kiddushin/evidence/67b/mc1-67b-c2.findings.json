@@ -1,0 +1,228 @@
+{
+ "reviewId": "mc1-67b-c2",
+ "daf": "67b",
+ "pageReading": "Lines 1-7: continuing from 67a, 'any case' of the latter clause adds a convert who married a mamzeret; if the Mishnah is Rabbi Yosei, the first clause's two phrases are explained, but what does the latter 'any case' add? Counter: even for Rabbi Yehuda, why 'which is this' in the latter clause? Because the first clause used it; so too 'any case'.\nLines 7-21: Ravin in Rabbi Yochanan's name: among nations follow the male; if converted follow the flawed one. First half: baraita (nation man with Canaanite woman, son may be bought; slave with maidservant of the nations, not, 'born in your land' not those who reside). Second: not Egyptian man with Ammonite woman (no flaw, Ammonite not Ammonitess); rather Ammonite man with Egyptian woman, son follows father, daughter mother.\nLines 21-29: Mishnah 'whoever has no betrothal with him': source from 'another man' (Rabbi Chiyya bar Abba / Rabbi Yochanan, or Rabbi Yannai, or Rabbi Yosei HaGelili): others not relatives. Rabbi Abba: only the son? Son has own verse. Both about son (outset/after)? Outset is from a wife's sister kal vachomer. Both about wife's sister? Yes.\nLines 29-40: other arayot: from wife's sister by penalties (liable to karet/chatat); refuted for brother's wife and married woman; Rabbi Yona or Rav Huna b. Rav Yehoshua: verse linking all abominations. 'If so' begins, cut off; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "There are three phrases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "איזו זו כדאמרן אלא כל מקום"
+   },
+   "problem": "The page discusses two phrases (כל מקום and איזו זו) and two readings (Rabbi Yehuda and Rabbi Yosei). The write-up says three phrases, and 'three views' in the resolution.",
+   "fix": "There are two phrases; 'These lines do not say which view the Mishnah follows'; 'the two phrases'."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "תנא נמי סיפא כל מקום"
+   },
+   "problem": "The page states no halachic ruling; this is an analytical explanation of the Mishnah's wording.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "אין הכי נמי"
+   },
+   "problem": "The page grants only that the two verses can be read about a wife's sister; nothing is said about doubts.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[4].speaker",
+    "sugyot[3].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8",
+   "quote": "Rav Huna, or some say Rabbi Yona son of Rav Yehoshua",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "ואיתימא רב הונא בריה דרב יהושע"
+   },
+   "problem": "The names are exchanged: it is Rabbi Yona, or some say Rav Huna son of Rav Yehoshua.",
+   "fix": "Rabbi Yona, or some say Rav Huna son of Rav Yehoshua"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yona, or some say Rav Huna son of Rav Yehoshua",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "לא תפסי בה קידושין אי הכי"
+   },
+   "problem": "'If so' opens the Gemara's challenge to the derivation just given; it is not said by Rabbi Yona or Rav Huna.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "one is exempt to karet",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "על זדונה כרת ועל שגגתה חטאת"
+   },
+   "problem": "The Hebrew says one is liable (חייבין) to karet and a sin offering, not exempt.",
+   "fix": "one is liable to karet (being cut off) for a deliberate act and to a sin offering for an unwitting one"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "How does the Mishnah \"any of all these abominations\" solve the problem?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "אמר קרא כל אשר יעשה"
+   },
+   "problem": "The words are a verse of the Torah (Leviticus 18:29), not a Mishnah.",
+   "fix": "How does the verse \"any of all these abominations\" solve the problem?"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "and in Torat Kohanim we read: \"and not from",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "מאת הגוים אשר סביבותיכם"
+   },
+   "problem": "The English belongs to another Rashi line (36). This line says 'from the nations that are around you, who are not'.",
+   "fix": "from the nations that are around you,\" who are not"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "from the nations that are around you,\" who are not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "ובתורת כהנים גרסינן ולא מן"
+   },
+   "problem": "The English belongs to Rashi line 22. This line says 'and in Torat Kohanim we read: and not from'.",
+   "fix": "and in Torat Kohanim we read: \"and not from"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "those exempt to karet",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55
+    ],
+    "quote": "תופסין בחייבי כריתות"
+   },
+   "problem": "חייבי כריתות are those liable to karet, not exempt.",
+   "fix": "with those liable to karet"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[68].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "for her husband forbids her with a bill of divorce",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     68
+    ],
+    "quote": "שבעלה מתירה בגט"
+   },
+   "problem": "Rashi says her husband permits her with a bill of divorce.",
+   "fix": "for her husband permits her with a bill of divorce"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 190,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Verse references were checked from memory, not against a Tanakh text."
+ ]
+}

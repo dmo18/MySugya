@@ -1,0 +1,126 @@
+{
+ "schemaVersion": "1.1",
+ "standardVersion": "1.2",
+ "module": "kiddushin",
+ "daf": "67a",
+ "candidateFingerprint": "ae46c8d1790c1b7e59f478e224778f4840604191e48efcd69bbd79a9221afa65",
+ "layerFingerprints": {
+  "writeup": "3d222454fe6395841ca22ad96b314b1aa38be2b94d8f9d7574441971f0089869",
+  "rashiEn": "f349892f01c495509570ea2579b8ec789ffc9cb2284138ce08161b0fb7cb48c4",
+  "rashiLink": "ad18d8b306be71d5b9c062f07189019cc81df5265987b1006426aea3194c1fc7",
+  "segmentEn": "e444d87272963eb453d707e3006a5467640d95a4c5b39347d0cc26b9671fc4a8",
+  "layout": "645b4eac750e111f6c9615e930e31cc9554ce897716891227667129885bf46ce",
+  "rashiHe": "838662dda476c339dae1c6d14fd9808e0b62964a9697eb347c36b8470d7a3feb"
+ },
+ "reviews": [
+  {
+   "reviewId": "mc1-67a-d1",
+   "contextId": "a6560623ea454924d",
+   "role": "discovery",
+   "candidateFingerprint": "692395bf702c55bba1fbf12f6e91a7c127025fcd2c3e001f2209feaf9b9cd679",
+   "reviewerModel": "opus",
+   "agentId": "a6560623ea454924d",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 2
+   },
+   "evidence": {
+    "findings": "7e8f3633d68b2d2bea77e01f245fc03e748b2e52e9158403b6b29832568eb868",
+    "handback": "612b14014c34b4b31c4cf7afc825f275be603709bb76af3793c1ac79691e9910",
+    "key": "8641f4e8e9edbfd00f006a0b1aa7f31b33dbaf3fc8ce60c8f3b9ebd25a03a527"
+   }
+  },
+  {
+   "reviewId": "mc1-67a-c1",
+   "contextId": "ab09b0f5991b82595",
+   "role": "confirmation",
+   "candidateFingerprint": "ae46c8d1790c1b7e59f478e224778f4840604191e48efcd69bbd79a9221afa65",
+   "reviewerModel": "opus",
+   "agentId": "ab09b0f5991b82595",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "a8b3f4798adc1b841d6169661b4d34d2c184929e4f3d99f4ac19d9dc4483e5bf",
+    "handback": "8c94b670613488c62bfc42699da285fd1fb9a83f149d81d86d0bc40800d24ec6",
+    "key": "34bcd988fa4ab31857a4cc9c42ab9a4ab5cab32a18d80b5d60eae905fc64042d"
+   }
+  },
+  {
+   "reviewId": "mc1-67a-c2",
+   "contextId": "a1992bda99b5b55d4",
+   "role": "confirmation",
+   "candidateFingerprint": "ae46c8d1790c1b7e59f478e224778f4840604191e48efcd69bbd79a9221afa65",
+   "reviewerModel": "sonnet",
+   "agentId": "a1992bda99b5b55d4",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "46f1072f14c023f618ba34293d1d3f072e2f25bd15387c72b0270e7ed6f50161",
+    "handback": "ddb36b406d14a301a19256b77d4790b7a6ebdf51f4081dbfb5ce3995c434ec49",
+    "key": "eb2a7dc46b81b1c876bc22a0d157036ce896a1ce3e87737ef26cb0e07383e13b"
+   }
+  },
+  {
+   "reviewId": "mc1-67a-l1",
+   "contextId": "a670fbc45f3f447fe",
+   "role": "ledger",
+   "candidateFingerprint": "ae46c8d1790c1b7e59f478e224778f4840604191e48efcd69bbd79a9221afa65",
+   "reviewerModel": "opus",
+   "agentId": "a670fbc45f3f447fe",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "ledger": "e27223e2e06802acddb5e4632a35c01cfa524ec84ffc7c0f03a92f9f5416e716",
+    "handback": "f26aa28678f78c53e145659e90b446bd50f2e15fc1867c75c210e335b366ffed"
+   },
+   "ledgerEntries": 252,
+   "ledgerClaims": 443,
+   "ledgerCheck": "PASS"
+  }
+ ],
+ "adjudicationSha256": "c6971f1b39ac8350e2a23ca527fe307cb7da456e3893c4f87af1b90ca357de3e",
+ "independentRulingsSha256": "16c0e943f1a02dfb114d459f63bbca4358df42807905470d2873e5277b923aa8",
+ "openFindings": {
+  "S1": 0,
+  "S2": 0,
+  "S3": 1
+ },
+ "ownerLayerFlags": [],
+ "limitations": [
+  "The Hebrew letters were compared with one scan of the Vilna page by program and by eye at the flagged spots, not letter by letter by a person.",
+  "The shown Sefaria English (owner layer) and the Hebrew layout were read by the reviewers but are flagged for the owner, not certified.",
+  "Planted errors are mechanical (names, numbers, direction, layer, bottom line, added sentence, exchanged or reversed Rashi lines). Real errors can be subtler, so recall on real errors is lower than recall on planted ones.",
+  "S3 (minor) findings that are left on the page are logged here; they do not fail a page under the standard."
+ ],
+ "notes": [
+  "New page: written from the Hebrew, then read in full a second time by another reader before the first measured version.",
+  "The first versions were each reviewed once; the two final reviews, on opus and sonnet, read exactly the final page. The lead ran on opus and the independent adjudicators on sonnet.",
+  "Minor (S3) findings that stay on the page are logged in the lead's and the independent adjudicator's rulings."
+ ]
+}

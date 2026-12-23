@@ -1,0 +1,212 @@
+{
+ "reviewId": "mc1-69a-c2",
+ "daf": "69a",
+ "pageReading": "Lines 1-5: A master frees his (Rashi: pregnant) maidservant and says her child stays a slave. R. Yosei HaGelili: the child is like her. The Rabbis: his words stand, followed by the verse. The Gemara asks what the derivation is; Rava: the verse goes with R. Yosei HaGelili. Lines 5-7, Mishnah: R. Tarfon: mamzerim can be purified through a maidservant, whose child is a slave and when freed is free; R. Eliezer: he is a slave who is a mamzer. Lines 7-15: did R. Tarfon permit this from the start or only after the fact? Proof from 'you purified the males, not the females', rejected since a slave has no lineage. Proof from R. Simlai and his host; the alternative (steal and be sold as a Hebrew slave) fails because that law applies only when the Jubilee does. Conclusion: from the start. Rav Yehuda in Shmuel's name: halacha like R. Tarfon. Lines 16-21: R. Elazar gives R. Eliezer's reason, 'lo', follow his flaw. The Rabbis apply it to a Jew who married a mamzeret; R. Eliezer: it overrides the maidservant verse just the same; the Rabbis: her child is like an animal's young. No ruling. Line 22: end of chapter. Lines 23-28, Mishnah: ten lineages, three groups that may intermarry, shetuki and asufi defined, Abba Shaul's 'beduki'. Lines 28-32: why 'came up from Babylonia'? In passing it teaches, as in a baraita, that the Temple is higher than the Land of Israel and the Land higher than all lands. The Temple's height is fine, as it is written; the verse is left open at the foot. Line 33 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     5
+    ],
+    "quote": "משום שנאמר האשה וילדיה תהיה לאדוניה מאי תלמודא אמר רבא אדרבי יוסי הגלילי"
+   },
+   "problem": "The lines speak only of the status of a freed maidservant's child. Nothing on the page mentions doubt or a general rule of stringency.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[9].speaker",
+    "sugyot[1].argumentFlow[9].text",
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Yehuda says the child is a slave who is a mamzer. ... Rabbi Eliezer says in the name of Shmuel that the halacha follows Rabbi Tarfon.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     15
+    ],
+    "quote": "רבי אליעזר אומר הרי זה עבד ממזר"
+   },
+   "problem": "The two names are exchanged through the topic. The Mishnah's dissenter (line 7) is Rabbi Eliezer, and the one who reports Shmuel's ruling (line 15, אמר רב יהודה אמר שמואל) is Rav Yehuda.",
+   "fix": "Rabbi Eliezer says the child is a slave who is a mamzer (whats, step 2 speaker and text); Rav Yehuda says in the name of Shmuel that the halacha follows Rabbi Tarfon (whats, step 10 speaker and text, finalRuling)."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "a maidservant would then be forbidden to him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "ותהא שפחה מותרת לך"
+   },
+   "problem": "Rashi says the maidservant would become permitted to him; that is the point of the advice. The text says the opposite.",
+   "fix": "a maidservant would then be permitted to him"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Closing formula of the chapter",
+   "hebrew": {
+    "src": "g",
+    "lines": 16,
+    "quote": "אמר ר' אלעזר מאי טעמיה דרבי אליעזר"
+   },
+   "problem": "This step is Rabbi Elazar's question and answer. The closing formula stands only on line 22.",
+   "fix": "Rabbi Elazar"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: Rabbi Eliezer learns from the word \"lo\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     21
+    ],
+    "quote": "ורבנן כל ולד במעי שפחה כנענית כולד במעי בהמה דמי"
+   },
+   "problem": "These lines state no halachic ruling, and the topic's own resolution says so. The field presents both sides of a dispute as a halachic conclusion.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "גירי וחרורי ממזירי ונתיני שתוקי ואסופי כולם מותרין לבא זה בזה"
+   },
+   "problem": "The third group is part of the Mishnah, before the Gemara opens on line 28. It is not a baraita.",
+   "fix": "Mishnah"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.learningBlocker",
+    "sugyot[4].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Running the baraita's three statements together. ... What three things does the baraita teach about height?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "מלמד שבית המקדש גבוה מכל ארץ ישראל וארץ ישראל גבוה מכל הארצות"
+   },
+   "problem": "The baraita teaches two things about height, as the rest of the blocker and the quiz answer themselves show.",
+   "fix": "the baraita's two statements; What two things does the baraita teach about height?"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en",
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "\"Ten lineages came up from Babylonia\" - when the people of the exile came up. ... \"and your child is a slave.\" Her child is like her - freed",
+   "hebrew": {
+    "src": "r",
+    "lines": 2,
+    "quote": "וולדך עבד: ולדה כמוה. משוחרר כדיליף בסיפא שנאמר האשה"
+   },
+   "problem": "The English of Rashi 2 and Rashi 50 is exchanged: entry 2 (the maidservant's child) shows the comment on the ten lineages, and entry 50 (עשרה יוחסין עלו מבבל) shows the comment on the child.",
+   "fix": "Exchange the two English texts."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en",
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "\"There shall not be a kadesh\" (Deuteronomy 23), which we translate ... from the disqualification of their offspring, so that there will not be mamzerim among their children.",
+   "hebrew": {
+    "src": "r",
+    "lines": 9,
+    "quote": "מפסול זרעם שלא יהו בניהם ממזרים"
+   },
+   "problem": "The English of Rashi 9 and Rashi 19 is exchanged: entry 9 explains how mamzerim are purified, and entry 19 quotes לא יהיה קדש and its Targum.",
+   "fix": "Exchange the two English texts."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "forbidden to you; for when the court has sold him, his master",
+   "hebrew": {
+    "src": "r",
+    "lines": 43,
+    "quote": "מותרת לך דמכרוהו בית דין רבו"
+   },
+   "problem": "The Hebrew says permitted to you; the English says forbidden.",
+   "fix": "permitted to you; for when the court has sold him, his master"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 647,
+  "rashiLinesChecked": 58,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "Content of the related topics on 68b beyond the context lines in the packet"
+ ]
+}

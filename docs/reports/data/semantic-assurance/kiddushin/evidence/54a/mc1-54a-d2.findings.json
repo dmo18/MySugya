@@ -1,0 +1,223 @@
+{
+ "reviewId": "mc1-54a-d2",
+ "daf": "54a",
+ "pageReading": "Lines 1-2: (Rav, continued from 53b) we reviewed all of Rabbi Meir's words and did not find that hekdesh is not desacralized unwittingly but is intentionally. Lines 3-5: our Mishnah is about priestly tunics not worn out, given to be benefited from since the Torah was not given to the ministering angels. Lines 5-7: objection from worn-out tunics (Rabbi Meir: misuse); answer: specifically worn out. Lines 7-10: teaching: Rabbi Yehuda: misuse with new, not old shekels; Rabbi Meir: even old, as he holds misuse with the remainder of the chamber. Lines 10-16: why, the wall comes from the remainder (Mishnah); do not say Rabbi Meir, say Rabbi Yehuda. Lines 16-19: baraita of Rabbi Yishmael bar Rabbi Yitzchak: fallen stones of Jerusalem, misuse, Rabbi Meir; say Rabbi Yehuda. Lines 19-25: is Jerusalem consecrated for Rabbi Yehuda? Mishnah: one who says Jerusalem said nothing; perhaps because he did not say like Jerusalem; baraita: even like Jerusalem is nothing until he vows by what is offered there. Line 26: catchword; question open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker and wrong direction of an argument",
+   "quote": "do not say Rabbi Yehuda, say Rabbi Meir",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "לא תימא ר\"מ אלא אימא"
+   },
+   "problem": "Rabbi Meir and Rabbi Yehuda are exchanged through the whole topic. On the page Rabbi Yehuda permits no misuse with the old shekels, Rabbi Meir says there is misuse even with them (lines 8-10), and the answer is do not say Rabbi Meir, say Rabbi Yehuda.",
+   "fix": "Rabbi Yehuda: misuse with the new and not the old. Rabbi Meir: even the old, since he holds there is misuse with the remainder of the chamber. Answer: do not say Rabbi Meir, say Rabbi Yehuda."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "labels on three collection chests",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "שופרות היו במקדש"
+   },
+   "problem": "Rashi describes two chests (one, and on the second), not three. The topic's own visual item says two.",
+   "fix": "labels on two collection chests"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "כתנות כהונה שבלו"
+   },
+   "problem": "Nothing on the page or in Rashi says anything about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "The Gemara raises this possibility and accepts it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "בלו לא בלו דוקא"
+   },
+   "problem": "The Gemara rejects the possibility that the statement covers tunics not worn out; it does not accept it.",
+   "fix": "The Gemara raises this possibility and rejects it: the statement is specifically about tunics that are worn out."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yishmael bar Rabbi Yitzchak, in a baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "וכי תימא משום דלא אמר כירושלים"
+   },
+   "problem": "The suggestion 'and if you say' is the Gemara's own, not Rabbi Yishmael's and not from a baraita.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "According to Rabbi Yehuda in the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "והתניא ר' יהודה אומר"
+   },
+   "problem": "The condition of vowing by something offered in Jerusalem is Rabbi Yehuda's statement in a baraita, not in the Mishnah.",
+   "fix": "According to Rabbi Yehuda in the baraita"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "ירושלים מי מיקדשא"
+   },
+   "problem": "The topic is an open question at the foot of the amud; the page states no halachic ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en",
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "the priests, as quick as angels to take them off",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "מעילה במעות הקדש"
+   },
+   "problem": "The English of Rashi 6 and Rashi 14 is exchanged; neither translates its own line.",
+   "fix": "rashi[6]: misuse with consecrated money, and since he committed misuse, / rashi[14]: the priests, as quick as angels to take them off"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en",
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "to misuse, since they stand to be used for the wall of the city",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39
+    ],
+    "quote": "למעילה מאחר שעומדין לחומת העיר"
+   },
+   "problem": "The English of Rashi 19 and Rashi 39 is exchanged; neither translates its own line.",
+   "fix": "rashi[19]: to be benefited from. \"One commits misuse with the new ones\" etc. - / rashi[39]: to misuse, since they stand to be used for the wall of the city, for the Torah was not given to the ministering angels,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "for individual offerings",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "שהרי לקרבנות צבור"
+   },
+   "problem": "צבור means communal (public), the opposite of individual.",
+   "fix": "for communal offerings"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 110,
+  "rashiLinesChecked": 49,
+  "segmentsChecked": 9
+ },
+ "notChecked": [
+  "External citations added in the shown English (Shekalim 4:2, Nedarim 10b, Tosefta Nedarim 1:6) cannot be verified from the packet."
+ ]
+}

@@ -1,0 +1,9 @@
+Ledger audit of Kiddushin 65b. The filled ledger is at /home/user/rev/mc1-65b-l1/ledger.json.
+Entries filled: 313 of 313, over 5 topics, plus all 80 sweep notes (every category found: false). Claims quoted: 447.
+Defects recorded: S1: 0, S2: 0, S3: 2.
+S3, kiddushin-065b-s01 display.whats: it names the previous amud ("continued from 65a") outside a background field. It only places the text and is marked as continued (P16).
+S3, kiddushin-065b-s01 learning.coreTension: "Beit Shammai do not count them" rests on a name and a "not" printed only on 65a (lines 42-43), without the "continued from 65a" mark. Beit Hillel's contrary "we do say" on line 2 makes the sense clear. The Beit Shammai side of visualizableElements[0].item has the same basis; I noted it there and did not record it separately.
+Checker result: FAIL, only because of these two recorded S3 defects, which need a repair or a lead ruling. It reports no quote, line, range or stock-answer problem.
+Choices to know about: dafEndState is COMPLETE for s01 to s04, which end before the foot of the page, and MID_SENTENCE for s05, where the amud breaks off. I filled the continuity block of s01 with 65a lines 32-43, because the checker requires it for the background quotes.
+I found nothing to report in the Rashi helper English, the Sefaria English or the layout. These are not ledger entries, so I read them but did not audit them claim by claim.
+Review id: mc1-65b-l1

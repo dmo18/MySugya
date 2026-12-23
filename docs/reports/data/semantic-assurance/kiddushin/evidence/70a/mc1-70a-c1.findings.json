@@ -1,0 +1,302 @@
+{
+ "reviewId": "mc1-70a-c1",
+ "daf": "70a",
+ "pageReading": "Line 1: end of the Master's statement from 69b, 'she may not eat'. 1-2: source for converts and freed slaves, Rav Chisda from 'all who separated themselves'. 2-5: source for mamzerim from Tobiah and his son, on the view that the child of a non-Jew or slave and a Jewish woman is a mamzer. 5-7: three objections (the view that the child is fit; perhaps no children; perhaps they were in the Land of Israel). 7-12: replaced by the verse of Tel Melach (deeds like Sodom), Tel Charsha (silenced by his mother), 'could not tell' (foundling). 12-14: Rabbi Abbahu on Cherub, Addon, Immer, two versions. 14-16: Rabba bar bar Chana, unsuited wife, the verse treats him as if he plowed the world and sowed it with salt. 17-21: Rabba bar Rav Adda in Rav's name, marrying for money; Hosea verse excludes that the money is spared, that her portion is spared, that it takes long; Rav Nachman bar Yitzchak explains 'month'. 21-25: Rabba bar Rav Adda or Rabbi Salla in Rav Hamnuna's name, Elijah binds and God lashes; baraita, Elijah writes and God seals. 25-26: whoever disqualifies is disqualified and never speaks in praise; Shmuel: with his own flaw. 26-30: man from Neharde'a insults Rav Yehuda in Pumbedita, is banned and announced a slave. 30-33: he summons Rav Yehuda before Rav Nachman; Rav Yehuda asks Rav Huna, who says he need not go but should for the honor of the Nasi's house. 33-46: Rav Yehuda finds Rav Nachman making a parapet and corrects his acts and words (gundrita, karpita, etrunga, anbaga), then Donag serving and greetings to Yalta, quoting Shmuel. Line 45 ends with 'This is what Shmuel said'; line 46 is the catchword. Left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added claim about later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "הן חשובים לפני ככרוב"
+   },
+   "problem": "The unit ends with the second version of Rabbi Abbahu's saying. Nothing on the page speaks of accepted practice or later generations, and the unit contains no practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1/S2 wrong layer credited",
+   "quote": "is treated by the Mishnah as if he had plowed the whole world",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15
+    ],
+    "quote": "מעלה עליו הכתוב כאילו"
+   },
+   "problem": "Rabba bar bar Chana says the verse (הכתוב) treats him this way, not the Mishnah. Step 1 of the same topic says \"the verse\".",
+   "fix": "is treated by the verse as if he had plowed the whole world"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The sages read the words of three verses closely",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "תלמוד לומר עתה יאכלם חדש את חלקיהם"
+   },
+   "problem": "Only two verses are read here: the list of those who came up from Tel Melach and Tel Charsha, and the one verse in Hosea that holds both \"strange children\" and \"month ... their portions\". The display text itself calls the latter \"the rest of the verse\".",
+   "fix": "The sages read the words of two verses closely"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction of argument",
+   "quote": "raises exactly this thought and accepts it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "ושמא תאמר חלקו ולא חלקה תלמוד לומר חלקיהם"
+   },
+   "problem": "The thought that only his portion is lost is raised in order to be rejected: \"their portions\" shows that hers is lost too.",
+   "fix": "raises exactly this thought and rejects it"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Huna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "אזל רב יהודה לקמיה דרב הונא אמר ליה איזיל או לא איזיל"
+   },
+   "problem": "The question \"Shall I go or shall I not go?\" is asked by Rav Yehuda. Rav Huna is the one asked, and he answers in the next step. The step text itself says Rav Yehuda asked.",
+   "fix": "Rav Yehuda"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.title",
+    "sugyot[3].display.whats",
+    "sugyot[3].display.hint",
+    "sugyot[3].learning.learnerQuestion",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].learning.memoryAnchor",
+    "sugyot[3].argumentFlow[0].text",
+    "sugyot[3].argumentFlow[1].speaker",
+    "sugyot[3].argumentFlow[1].text",
+    "sugyot[3].argumentFlow[3].text",
+    "sugyot[3].argumentFlow[4].speaker",
+    "sugyot[3].argumentFlow[4].text",
+    "sugyot[3].argumentFlow[5].text",
+    "sugyot[3].argumentFlow[6].speaker",
+    "sugyot[3].argumentFlow[6].text",
+    "sugyot[3].argumentFlow[7].speaker",
+    "sugyot[3].argumentFlow[7].text",
+    "sugyot[3].argumentFlow[8].speaker",
+    "sugyot[3].argumentFlow[8].text",
+    "sugyot[3].argumentFlow[9].speaker",
+    "sugyot[3].argumentFlow[9].text",
+    "sugyot[3].argumentFlow[10].speaker",
+    "sugyot[3].argumentFlow[10].text",
+    "sugyot[3].argumentFlow[11].label",
+    "sugyot[3].argumentFlow[11].text",
+    "sugyot[3].misconceptions[0].misconception",
+    "sugyot[3].misconceptions[0].correction",
+    "sugyot[3].visualizableElements[0].item",
+    "sugyot[3].quizSeeds[0].question",
+    "sugyot[3].quizSeeds[0].answer",
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged through the topic)",
+   "quote": "finds Shmuel making a parapet",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "לא סבר לה מר להא דאמר רב הונא בר אידי אמר שמואל"
+   },
+   "problem": "Shmuel and Rav Nachman are exchanged throughout the topic. Rav Yehuda was summoned before Rav Nachman (line 31) and it is Rav Nachman whom he finds at the parapet and who makes the offers. The teachings Rav Yehuda quotes are Shmuel's (אמר שמואל, lines 34, 39, 42, 43, 45). Rashi 64 and 65 name Rav Nachman as the one who says \"she is a minor\" and offers a messenger.",
+   "fix": "Exchange the two names back in every listed field: Rav Nachman is the host and answerer, Shmuel is the author of the quoted teachings."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "הכי אמר שמואל אין"
+   },
+   "problem": "The topic is a narrative conversation cut off at the end of the amud (its own resolution says so). No halacha is decided here, and the text given is only a description of the conversation.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 English of another line",
+   "quote": "\"amar\" [said]: \"Adon.\" The Holy One, Blessed be He: \"As a cherub.\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "תהוי גבך עד דמעברא"
+   },
+   "problem": "The Hebrew continues the Sodom story from line 5: she miscarried, and they told him to let her be with you until she conceives. The English shown belongs to Rashi 14.",
+   "fix": "and she miscarried, they would say to him: Let her be with you until she conceives."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 English of another line",
+   "quote": "and she miscarried, they would say to him: Let her be with you until she conceives.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "אמר אדון הקבה ככרוב"
+   },
+   "problem": "The Hebrew explains Immer as \"said\", Adon as the Holy One, and opens the comment on \"as a cherub\". The English shown belongs to Rashi 6.",
+   "fix": "\"amar\" [said]: \"Adon.\" The Holy One, Blessed be He: \"As a cherub.\""
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 English of another line",
+   "quote": "Exilarch and a son-in-law of the house of the Nasi",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "פני הכרוב"
+   },
+   "problem": "The Hebrew only cites Ezekiel 10, \"the face of the cherub\". The English shown, about Rav Nachman, belongs to Rashi 58.",
+   "fix": "as it is written of it (Ezekiel 10) [10:14]: \"the face of the cherub\":"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 English of another line",
+   "quote": "as it is written of it (Ezekiel 10) [10:14]: \"the face of the cherub\":",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "גלותא וחתניה דבי נשיאה כדאמרינן"
+   },
+   "problem": "The Hebrew says Rav Nachman was judge for the Exilarch and son-in-law of the house of the Nasi, citing Chullin 124a. The English shown belongs to Rashi 16.",
+   "fix": "Exilarch and a son-in-law of the house of the Nasi, as we say in the chapter HaOr VehaRotev (Chullin 124a): \"Because Rav Nachman is a son-in-law of the house of the Nasi, does he belittle the teaching of Rabbi Yochanan?\""
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 reversed term",
+   "quote": "since she did not do anything permitted",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "דהיא לאו איסורא עבדא"
+   },
+   "problem": "איסורא means something forbidden. Rashi says her property might be spared because she did nothing forbidden in seeking to marry a man of good lineage. \"Permitted\" reverses this.",
+   "fix": "since she did not do anything forbidden"
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-070a-l05].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 added gloss narrower than Rashi",
+   "quote": "Jehohanan <b>had offspring</b> from this wife",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-070a-l05",
+    "quote": "מִמַּאי דַּהֲווֹ לֵיהּ בְּנֵי"
+   },
+   "problem": "The Hebrew names nobody. The added gloss limits the question to Jehohanan, while Rashi 2 explains it of both Tobiah and his son, with the daughters of Shecaniah and of Meshullam.",
+   "fix": "that they (Tobiah and his son) had offspring from these wives",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 718,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "Outside passages cited by Rashi (Sanhedrin 109b, Makkot 22b, Moed Katan 16a, Pesachim 96a, Chullin 124a, Berakhot 51a) and the target topic ids on 69b"
+ ]
+}

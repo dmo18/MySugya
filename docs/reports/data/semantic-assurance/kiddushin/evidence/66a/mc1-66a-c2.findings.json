@@ -1,0 +1,327 @@
+{
+ "reviewId": "mc1-66a-c2",
+ "daf": "66a",
+ "pageReading": "Lines 1-5: Abaye's statement (begun on 65b): one witness says \"your ox was used for bestiality\" and the owner is silent, the witness is believed; support from a Mishnah about an animal used for sin or that killed, known by one witness or the owner; one witness must mean a silent owner. 5-12: why each case is needed (forbidden fat: he would not bring a non-sacred animal to the courtyard; impure food: usable on days of impurity; ox: not all oxen are for the altar). 12-15: wife's adultery by one witness with a silent husband: Abaye believed, Rava not believed, since a davar shebe'ervah needs two. 16-24: Abaye's source, the blind man and Mar Shmuel's \"if he is trusted by you\"; Abaye: that he is not a robber; Rava: like two. 24-32: Abaye's second source, baraita of King Yannai: Kochalit, sixty cities, meluchim on gold tables. 32-37: Elazar ben Po'ira and the frontplate. 37-42: Yehuda ben Gedidya, the crown of priesthood, mother captive in Modi'in, looked into and not found, Sages part in anger (Rashi: the king's). 42-48: Elazar advises crushing them; the Torah lies in the corner. 48-51: Rav Nachman bar Yitzchak on the Oral Torah. 51-54: the Sages killed until Shimon ben Shatach restores the Torah. 54-56: what was the case? Not two against two; rather one witness contradicted by two, so uncontradicted he is believed. 56-57: Rava: two and two, with hazamah as Rav Acha bar Rav Minyomi, or a maidservant put in her place as Rabbi Yitzchak. 57-58: \"Rava said\", cut off, and the catchword. The dispute is left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].argumentFlow[1].label",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[2].label",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].argumentFlow[5].label",
+    "sugyot[1].argumentFlow[5].speaker",
+    "sugyot[1].argumentFlow[6].label",
+    "sugyot[1].argumentFlow[6].speaker",
+    "sugyot[1].misconceptions[1].misconception",
+    "sugyot[1].misconceptions[1].correction",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[1].question",
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava says the witness is believed. Abaye says he is not believed",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "אמר אביי נאמן רבא אמר אינו נאמן"
+   },
+   "problem": "Abaye and Rava are exchanged through the whole topic. In the Hebrew Abaye believes the witness and brings the Mar Shmuel story (line 16 אמר אביי מנא אמינא לה); Rava does not believe him and explains \"like two\" (line 23 ורבא). The page summary and the source notes have it right, so the screen also contradicts itself.",
+   "fix": "Exchange the two names in every listed field: Abaye says the witness is believed, tells the story and reads \"not a robber\"; Rava says he is not believed and reads \"like two witnesses\"."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "אמר אביי נאמן רבא אמר אינו נאמן"
+   },
+   "problem": "The lines give an undecided dispute and state no halacha; the topic's own resolution says it is not decided. The bottom line must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.title",
+    "sugyot[3].display.whats",
+    "sugyot[3].display.hint",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].learning.memoryAnchor",
+    "sugyot[3].argumentFlow[1].label",
+    "sugyot[3].argumentFlow[1].text",
+    "sugyot[3].argumentFlow[3].label",
+    "sugyot[3].argumentFlow[3].text",
+    "sugyot[3].argumentFlow[4].text",
+    "sugyot[3].misconceptions[0].correction",
+    "sugyot[3].visualizableElements[0].item",
+    "sugyot[3].quizSeeds[0].question",
+    "sugyot[3].quizSeeds[0].answer",
+    "sugyot[3].quizSeeds[1].question",
+    "sugyot[3].quizSeeds[1].answer",
+    "sugyot[3].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three witnesses said she was taken captive and three said she was not",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     54,
+     55
+    ],
+    "quote": "דבי תרי אמרי אישתבאי ובי תרי אמרי לא"
+   },
+   "problem": "The Hebrew has two witnesses on each side (בי תרי) and two who contradict the one witness (מכחשי ליה בי תרי, line 56; תרי ותרי for Rava). The write-up says three throughout.",
+   "fix": "Change three to two wherever it counts witnesses, in the title, text, label (\"Two against two?\"), quiz, misconception and visual items."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rava has three ways to keep the case",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     56,
+     57
+    ],
+    "quote": "ואיבעית אימא כדרבי יצחק"
+   },
+   "problem": "Only two ways are given: hazamah, and the maidservant of Rabbi Yitzchak. The same sentence lists only two.",
+   "fix": "Rava has two ways to keep the case as two witnesses against two: hazamah, or the maidservant."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49,
+     50
+    ],
+    "quote": "תינח תורה שבכתב תורה שבעל פה מאי"
+   },
+   "problem": "Nothing on the page speaks of a practice accepted in later generations.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states the \"law\" of a commoner as bearing the insult",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42,
+     44
+    ],
+    "quote": "לסבול חרפתו"
+   },
+   "problem": "Bearing the insult, and \"crush them\" as kill them (רומסם. הרגם), are Rashi's explanations. The Gemara says only כך הוא דינו and רומסם.",
+   "fix": "Rashi explains the \"law\" of a commoner as bearing the insult, and \"crush them\" as kill them."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "food that has become pure",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "נטמאו טהרותיך"
+   },
+   "problem": "The case is pure food that became impure, not food that became pure.",
+   "fix": "food that has become impure, with its owner silent"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "does the witness make her permitted to him?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "מהו ליאסר העד עליו"
+   },
+   "problem": "ליאסר means to be forbidden; the English says permitted.",
+   "fix": "and he is silent; what is the law, does the witness make her forbidden to him?"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "and they think that this is she, and they stole her [the woman] from them after",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "הכהנים של חשמונאים הוה"
+   },
+   "problem": "This is the English of Rashi line 64. Line 18 says Yannai was of the Hasmonean priests and opens the comment on Kochalit.",
+   "fix": "the priests of the Hasmoneans. \"To Kochalit\" -"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[64].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "the priests of the Hasmoneans. \"To Kochalit\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     64
+    ],
+    "quote": "וסבורים שהיא זאת וגנבוה מהם לאחר"
+   },
+   "problem": "This is the English of Rashi line 18. Line 64 says the captors thought the maidservant was the woman, who was stolen from them.",
+   "fix": "and they think that this is she, and they stole her [the woman] from them after"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "he was, and she hid him. \"What is the case\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "ומה אעשה. לידע שכן הוא"
+   },
+   "problem": "This is the English of Rashi line 51. Line 29 explains \"And what shall I do\": to know that it is so.",
+   "fix": "\"And what shall I do\" - to know that it is so? \"Make"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "\"And what shall I do\" - to know that it is so? \"Make",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "היה והחביאתו: היכי דמי"
+   },
+   "problem": "This is the English of Rashi line 29. Line 51 ends the comment that Shimon ben Shatach was hidden by his sister, and opens \"What is the case\".",
+   "fix": "he was, and she hid him. \"What is the case\" - \"And the matter was looked into"
+  },
+  {
+   "id": "F13",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].argumentFlow[6].sourceRefs[0].vilnaLine",
+    "sugyot[1].quizSeeds[1].sourceRefs[1].vilnaLine"
+   ],
+   "severity": "S3",
+   "rule": "P2",
+   "quote": "trusted like two",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "כבי תרי זיל אפקה"
+   },
+   "problem": "The words \"like two\" stand on line 24, the last line of the segment, shared with the next one; the link gives line 23, inside the same segment.",
+   "fix": "Line 24 if the checker allows it."
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-066a-l54].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 speaker not named in the Hebrew",
+   "quote": "Abaye asks: <b>What are the circumstances</b>",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-066a-l54",
+    "quote": "הֵיכִי דָמֵי"
+   },
+   "problem": "The Hebrew names no speaker for this question; the unbolded gloss assigns it to Abaye, while the write-up says \"Gemara\". It continues the proof for Abaye, so this is minor.",
+   "fix": "The Gemara asks:",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 484,
+  "rashiLinesChecked": 67,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Statements about 65b beyond the context lines, and the contents of Bekhorot 41a, Bava Kamma 44a and Kiddushin 54a cited on the page.",
+  "The Hebrew letters against a printed page. The printed line 49 has אפיקורסות where the pointed text has מינות; the write-up word \"heresy\" fits both."
+ ]
+}

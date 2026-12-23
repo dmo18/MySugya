@@ -1,0 +1,276 @@
+{
+ "reviewId": "mc1-69a-c3",
+ "daf": "69a",
+ "pageReading": "69a. L1-5 (baraita, continued from 68b): one who tells his maidservant 'you are free, your child a slave': R. Yosei HaGelili: child like her; Sages: his words stand, because of the verse 'the woman and her children'. Gemara: what is the derivation? Rava: the verse goes with R. Yosei HaGelili. L5-7 Mishnah: R. Tarfon: mamzerim can be purified (mamzer marries maidservant, child a slave, freed is free); R. Eliezer: slave mamzer. L7-15 Gemara: did R. Tarfon mean ab initio or after the fact? Baraita 'purified males not females' (slave has no lineage); R. Simlai and his mamzer host; 'go steal and be sold' rejected since no Hebrew slave without Jubilee; conclude ab initio; Shmuel: halacha like R. Tarfon. L16-22: R. Elazar: R. Eliezer's reason is 'lo'; Sages apply it to a Jew who married a mamzeret; R. Eliezer: it can override here too; Sages: child of a Canaanite maidservant is like an animal's. Chapter ends. L23-28 Mishnah: ten lineages, three marriage groups, shetuki and asufi, Abba Shaul's beduki. L28-33 Gemara: why 'came up'? teaches in passing, baraita: Temple higher than Eretz Yisrael, which is higher than all lands; Temple part is fine as written; cut off (catchword).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yosei HaGelili",
+   "problem": "The step 'The words stand' is the Rabbis' view, not Rabbi Yosei HaGelili's.",
+   "fix": "The Rabbis",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "וחכ\"א דבריו קיימים"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "born of certain permitted unions",
+   "problem": "A mamzer is born of a forbidden union; the glossary and s03 on the same screen say forbidden.",
+   "fix": "people born of certain forbidden unions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "ממזרין ליטהר"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Rabbi Eliezer, in the baraita",
+   "problem": "Rabbi Eliezer's words are part of the Mishnah, not a baraita.",
+   "fix": "Rabbi Eliezer, in the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "רבי אליעזר אומר הרי זה עבד ממזר"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title",
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.learnerQuestion",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].quizSeeds[1].question",
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (the two sages exchanged)",
+   "quote": "Why Rabbi Elazar says the child is still a mamzer",
+   "problem": "Rabbi Eliezer (Mishnah) holds the child is a slave mamzer; Rabbi Elazar (amora) explains his reason. The two are exchanged throughout the topic.",
+   "fix": "Exchange the names: Rabbi Eliezer holds the view, Rabbi Elazar gives the reason, and the reply in step 4 is made for Rabbi Eliezer.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "אמר ר' אלעזר מאי טעמיה דרבי אליעזר"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "P3: bottom line the lines do not state",
+   "quote": "The halacha follows this conclusion",
+   "problem": "No ruling is stated on these lines (the topic's own resolution says so), and the page rules like Rabbi Tarfon, against Rabbi Eliezer.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15
+    ],
+    "quote": "הלכה כר' טרפון"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].misconceptions[0].misconception",
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Levites and Israelites are in the first three groups",
+   "problem": "'Two' has become 'three': the Mishnah defines two names (shetuki, asufi); Levites and Israelites are in the first two groups and converts and freed slaves in the last two; the quiz answer names two lineages.",
+   "fix": "the last two names; the first two groups; the last two; two names for the same person; Which two lineages",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "ואלו הם שתוקי כל שהוא מכיר את"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added statement beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "problem": "Nothing on the page says anything about treating doubts stringently.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "שבית המקדש גבוה מכל ארץ ישראל"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "permitted to you; for when the court has sold him, his master",
+   "problem": "This English belongs to Rashi line 43; line 7 says the verse refers to Rabbi Yosei: her child is like her, because it is stated.",
+   "fix": "Yosei it refers: her child is like her, because it is stated, etc.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "יוסי קאי ולדה כמוה"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "Yosei it refers: her child is like her, because it is stated, etc.",
+   "problem": "This English belongs to Rashi line 7.",
+   "fix": "permitted to you; for when the court has sold him, his master",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43
+    ],
+    "quote": "מותרת לך דמכרוהו בית דין רבו"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "Catchword: 'Matters of' - printed at the foot of the page",
+   "problem": "Line 27 is a real comment line; the catchword note belongs to line 58.",
+   "fix": "in secret, since there are people who protest against her. We see from this that",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "בסתר מאחר שיש מוחין בידה אלמא"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "in secret, since there are people who protest against her. We see from this that",
+   "problem": "The catchword line carries the English of line 27.",
+   "fix": "Catchword: 'Matters of' - printed at the foot of the page to show how the next amud begins; it is not a comment of its own.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "דברי"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "Something permitted",
+   "problem": "איסורא means a prohibited thing; with line 40 the English now says he would not have advised something permitted.",
+   "fix": "What would he have said to him? A prohibited thing",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39
+    ],
+    "quote": "מאי הוה אמר ליה איסורא"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].sourceRefs[1].note"
+   ],
+   "severity": "S3",
+   "rule": "P2 line inside the named segment",
+   "quote": "the last four names",
+   "problem": "Two of the last four names (shetukim, asufim) stand on Vilna line 24, not 23.",
+   "fix": "vilnaLine 24, or note the last two names on line 23"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 200,
+  "rashiLinesChecked": 58,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Related sugyot and requiresUnderstanding on 68b, beyond the context lines given",
+  "The verse numbers of Numbers 4:2 as the Gemara's source (the phrase recurs in several verses)"
+ ]
+}

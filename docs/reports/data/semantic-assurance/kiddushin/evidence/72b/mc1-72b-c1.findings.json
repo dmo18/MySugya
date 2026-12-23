@@ -1,0 +1,308 @@
+{
+ "reviewId": "mc1-72b-c1",
+ "daf": "72b",
+ "pageReading": "Lines 1-2: Rabbi's words from 72a continue: today he sits in Abraham's lap (Rashi: some say died, but preferably entered circumcision); today Rav Yehuda was born. Lines 2-8: the Master's chain: R. Akiva - Rabbi - Rav Yehuda - Rava - Rav Ashi; no righteous person leaves before one like him is created (Eccl. 1:5); Eli and Samuel (I Sam. 3:3). Lines 8-9: Lam. 1:17, Rav Yehuda: Homanya to Pum Nahara. Lines 9-22: Ezekiel's cry over Pelatiah, Rav and Shmuel, one for good (he offered slaves in place of the important people to the governor of Meishan; should he die at half his days?), one for evil (Ezek. 11:1 and 8:16, the men exposed themselves toward Heaven; should he die in his bed?). Lines 22-25: attempted proof that Shmuel said for evil, from no concern about slavery in Meishon. Lines 25-28: the Gemara rejects it: Shmuel may have said for good, since a slave whose master has no authority over him is not called a slave. Lines 29-30: Rav Yehuda in Shmuel's name: this is R. Meir, but the Sages presume all lands fit. Lines 30-35: Ameimar permitted Rav Huna bar Natan a woman of Mechoza; Rav Ashi objects from three schools; Ameimar did not accept, having heard it from Rav Zevid of Nehardea. Lines 35-39: baraita, mamzerim and netinim pure in the future: R. Yosei yes, R. Meir no, from Ezek. 36:25. Lines 39-41: Zech. 9:6 fits R. Meir; for R. Yosei, Rav Yosef's translation. Lines 41-43: Shmuel rules like R. Yosei; Rav Yosef on Elijah. Lines 43-45: baraita, convert and mamzeret: R. Yosei permits, R. Yehuda forbids; convert, freed slave and chalal permitted to a priest's daughter; R. Yosei's reason begins: five congregations are written. Line 46: catchword. The reason is left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong names and order",
+   "quote": "when Rav Yehuda died, Rav Ashi was born",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     5
+    ],
+    "quote": "כשמת רב יהודה נולד רבא"
+   },
+   "problem": "Rava and Rav Ashi are exchanged. The page says that Rava was born when Rav Yehuda died, and Rav Ashi when Rava died.",
+   "fix": "When Rav Yehuda died, Rava was born. When Rava died, Rav Ashi was born."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong names and order",
+   "quote": "Rav Yehuda, Rav Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "כשמת רבא נולד רב אשי"
+   },
+   "problem": "The order of the last two sages is reversed: Rava comes before Rav Ashi.",
+   "fix": "Rabbi Akiva, Rabbi, Rav Yehuda, Rava, Rav Ashi"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].question",
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong names and order",
+   "quote": "when Rav Ashi died",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "כשמת רבא נולד רב אשי"
+   },
+   "problem": "The quiz teaches that Rava was born when Rav Ashi died. The page says that Rav Ashi was born when Rava died.",
+   "fix": "Ask who was born when Rava died; answer: Rav Ashi was born when Rava died."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "ללמדך שאין צדיק נפטר מן העולם"
+   },
+   "problem": "This is an aggadic teaching. The page gives no halachic ruling here, so the bottom line must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "עבד שאין לרבו רשות עליו אין קרוי עבד"
+   },
+   "problem": "Nothing on the page says anything about later practice. It only gives Shmuel's reasoning.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[9].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "לעולם אימא לך שמואל אמר לטובה"
+   },
+   "problem": "This rejection is the Gemara's own words on lines 25 to 27, not Rashi's.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "Ameimar forbidden Rav Huna bar Natan to marry a woman from Mechoza",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "אמימר שרא ליה לרב הונא בר נתן למינסב"
+   },
+   "problem": "שרא means permitted. The sentence says the opposite, and contradicts the rest of the topic.",
+   "fix": "Ameimar permitted Rav Huna bar Natan to marry a woman from Mechoza"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[4].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that the mamzerim will be separated and live by themselves.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55,
+     56
+    ],
+    "quote": "יבדלו הממזרים מהם וישבו בפני עצמם"
+   },
+   "problem": "This explanation is Rashi's. The Gemara only quotes the verse.",
+   "fix": "Rashi explains that the mamzerim will be separated and live by themselves."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "them even in their exile.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "היום יושב בחיקו של אברהם"
+   },
+   "problem": "The English belongs to Rashi line 11. This line opens the comment on sitting in Abraham's lap.",
+   "fix": "\"Today he is sitting in the lap of Abraham.\" Some say: he died that day; and if so, this is not the Rav Adda"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "Some say: he died that day",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "אותם אף בגלותם כגון הומניא דכולה"
+   },
+   "problem": "The English belongs to Rashi line 1. This line says that the foes surround them in exile too, for example Homanya.",
+   "fix": "them even in their exile. \"For example, Homanya,\" which is entirely"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "They had no concern about it because of slavery",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "אל ההיכל. שהיה במערב"
+   },
+   "problem": "The English belongs to Rashi line 31. This line speaks of the backs toward the Sanctuary, which was in the west.",
+   "fix": "were to the Sanctuary,\" which was on the west side of"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "which was on the west side of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "דקאמר לא חשו לה משום עבדות"
+   },
+   "problem": "The English belongs to Rashi line 21. This line quotes Shmuel's statement that there was no concern about slavery.",
+   "fix": "that he said, \"They had no concern about it because of slavery,\""
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "to be forbidden among Israel",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "להיות מותר בישראל"
+   },
+   "problem": "מותר means permitted. The freed slave needs no bill of release in order to be permitted to marry among Israel.",
+   "fix": "to be permitted among Israel"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "glossary[3].translit"
+   ],
+   "severity": "S3",
+   "rule": "P6",
+   "quote": "bechezkat kashrut",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-072b-l29",
+    "quote": "בְּחֶזְקַת כְּשֵׁרוֹת"
+   },
+   "problem": "The pointed text reads kesherot (fit, plural adjective, of the lands), not the noun kashrut. The sense is the same.",
+   "fix": "bechezkat kesherot"
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-072b-l15].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 bold words without Hebrew",
+   "quote": "Then a spirit lifted me up",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-072b-l15",
+    "quote": "וַתָּבֵא אֹתִי אֶל שַׁעַר"
+   },
+   "problem": "The bold words translate the opening of Ezekiel 11:1, which the Gemara does not quote. The quotation starts at \"and brought me.\" The verse itself is right, so nothing changes in meaning.",
+   "fix": "Take \"Then a spirit lifted me up, and\" out of bold."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 697,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Tosefta references in the shown English, and Rashi's cross-references to other tractates: those texts are not in the packet.",
+  "The Hebrew letters against a printed Vilna page."
+ ]
+}

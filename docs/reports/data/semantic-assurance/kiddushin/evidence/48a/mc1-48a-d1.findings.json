@@ -1,0 +1,299 @@
+{
+ "reviewId": "mc1-48a-d1",
+ "daf": "48a",
+ "pageReading": "Lines 1-3: Shmuel's rule (begun at the foot of 47b): the seller of a note who forgives the debt has forgiven it, even an heir; one side accepts it, one does not. 3-7: or all accept it and dispute whether a woman relies on the note. 7-12: an oral loan: they dispute whether Rav's rule of the presence of all three covers a loan or only a deposit. 13-16: suggested as a dispute of Tannaim: with a document, Rabbi Meir not betrothed, Rabbi Elazar betrothed, Sages appraise the paper. 16-19: which document? A note of others makes Rabbi Meir contradict himself, so her own debt and the dispute is about a loan. 19-25: Rav Nachman bar Yitzchak: a betrothal document without witnesses; Rabbi Meir: signing witnesses; Rabbi Elazar: handing-over witnesses; Sages in doubt. 26-34: or not written for her sake, and Reish Lakish's question with two comparisons, resolved from 'and she leaves, and she becomes'. 35-40: or for her sake without her knowledge: Rava and Ravina betrothed, Rav Pappa and Rav Sherevya not. 41-43: baraita of the jewelry: Rabbi Meir once made, Sages until money reaches her hand. 44-48: other money, so the dispute is about a loan, all holding that wages build up from beginning to end. 48-50: No, all agree a loan does not betroth and the dispute is about wages; cut off after 'one holds'.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "the borrower was exempt to the buyer only through the seller",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "שהלוה לא נתחייב ללוקח כלום אלא"
+   },
+   "problem": "Rashi says the borrower was not obligated to the buyer except through the seller. 'Exempt' reverses the reason that the seller can forgive.",
+   "fix": "the borrower was obligated to the buyer only through the seller, who has forgiven him"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: In the second explanation, the dispute about the note depends on whether the woman relies on it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "ואיבעית אימא דכ\"ע אית להו דשמואל"
+   },
+   "problem": "The Gemara offers two alternative explanations and gives no ruling; the topic's own resolution says it does not choose between them. No halacha is stated on these lines.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].argumentFlow[6].text",
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Pappa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "ר\"מ אומר אינה מקודשת"
+   },
+   "problem": "The Tanna who says she is not betrothed, whose two statements conflict, and who holds that the signing witnesses bring about the divorce is Rabbi Meir, not Rav Pappa, an amora named only in lines 37 and 40.",
+   "fix": "Rabbi Meir in every one of these places"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[11].text",
+    "sugyot[1].argumentFlow[12].speaker",
+    "sugyot[1].argumentFlow[12].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Meir and Rav Sherevya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "רב פפא ורב שרביא אמרי אינה מקודשת"
+   },
+   "problem": "The amora who disputes with Rava and Ravina together with Rav Sherevya is Rav Pappa, not Rabbi Meir. The step's own source note names Rav Pappa.",
+   "fix": "Rav Pappa and Rav Sherevya"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Reish Lakish",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "האי שטר ה\"ד אילימא שט\"ח דאחרים"
+   },
+   "problem": "The question what the document is comes from the anonymous Gemara. Reish Lakish enters only at line 27 with a different question.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Reish Lakish's three comparisons",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     31
+    ],
+    "quote": "או דלמא הויות להדדי מקשינן"
+   },
+   "problem": "Reish Lakish weighs two comparisons: becoming to leaving, or the ways of becoming to each other. The item itself then lists only two.",
+   "fix": "Reish Lakish's two comparisons"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49
+    ],
+    "quote": "והכא בישנה לשכירות מתחלה ועד סוף קמיפלגי"
+   },
+   "problem": "Nothing on these lines speaks of a doubt or of treating doubts stringently; the lines are about whether wages build up from beginning to end.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that as each perutah's worth is finished, the owner owes it to the worker.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     67
+    ],
+    "quote": "כל פרוטה ופרוטה כשנגמרה נתחייב בה בעל המלאכה לפועל"
+   },
+   "problem": "The explanation perutah by perutah is Rashi's. The Gemara says only that wages build up from beginning to end and it is a loan. The glossary and learningBlocker credit Rashi correctly.",
+   "fix": "Rashi explains that as each perutah's worth is finished, the owner owes it to the worker."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "with a loan. \"Be betrothed to me with a document\" - this is the reading,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "סבר ר\"מ דסמכה דעתה דכיון"
+   },
+   "problem": "The English belongs to Rashi line 18. This line says Rabbi Meir holds that she relies on it, since.",
+   "fix": "Rabbi Meir holds that she relies on it, since"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "Rabbi Meir holds that she relies on it, since",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "במלוה: התקדשי לי בשטר. גרס"
+   },
+   "problem": "The English belongs to Rashi line 10. This line ends the previous comment (with a loan) and gives the reading 'Be betrothed to me with a document'.",
+   "fix": "with a loan. \"Be betrothed to me with a document\" - this is the reading,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "for her sake. \"Without her knowledge\" - she did not know",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "פרוטה כדמפרש טעמא לקמן אי"
+   },
+   "problem": "The English belongs to Rashi line 56. This line says: a perutah, as the reason is explained below, either.",
+   "fix": "a perutah, as the reason is explained below: either"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "a perutah, as the reason is explained below: either",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56
+    ],
+    "quote": "הוא: שלא מדעתה. לא ידעה"
+   },
+   "problem": "The English belongs to Rashi line 24. This line ends the comment 'for her sake' and explains 'without her knowledge': she did not know.",
+   "fix": "for her sake. \"Without her knowledge\" - she did not know"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "it is invalid, for the witnesses sign the get",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39
+    ],
+    "quote": "כשר שאין העדים חותמים על הגט"
+   },
+   "problem": "Rashi says that for Rabbi Elazar the get is valid (kasher) without signed witnesses. 'Invalid' reverses his view.",
+   "fix": "it is valid, for the witnesses sign the get"
+  },
+  {
+   "id": "F14",
+   "layer": "layout",
+   "paths": [
+    "segments[kiddushin-048a-l44].layout"
+   ],
+   "severity": "S3",
+   "rule": "S3 minor letter difference in the shown Hebrew",
+   "quote": "כּוּ מִקַּדְּשָׁא",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-048a-l44",
+    "quote": "אלא במאי כו מקדשא"
+   },
+   "problem": "The pointed text reads kaf vav where the printed line 45 and Rashi 66 read bet vav (with it). It looks like a letter slip in the shown Hebrew, for the owner.",
+   "fix": "בו מקדשא, as in the printed line",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 562,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "The Hebrew letters against a scan of the printed page",
+  "Rashi's references to tractate Gittin and to 9b, which are not in the packet",
+  "The stored Vilna print of line breaks beyond the lines in the packet"
+ ]
+}

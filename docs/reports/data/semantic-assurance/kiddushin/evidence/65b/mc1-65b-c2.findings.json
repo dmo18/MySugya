@@ -1,0 +1,249 @@
+{
+ "reviewId": "mc1-65b-c2",
+ "daf": "65b",
+ "pageReading": "Lines 1-5: end of the explanation begun on 65a. Beit Shammai do not say that witnesses of seclusion are witnesses of intercourse; Beit Hillel do, but concede for a woman divorced from betrothal, since he is not accustomed to her.\nLines 5-14: Rav Yitzchak bar Shmuel bar Marta in Rav's name: betrothal before one witness is of no concern even if both concede. Rabba bar Rav Huna: so says the Great Court, which is Rav; in another version he says it in Rav's name and the Great Court is Rabbi.\nLines 14-22: Rav Achadvoi bar Ami objects from a source: two men, a woman and a bundle; she says they are her two slaves; she needs two bills of divorce and collects her ketubah from the bundle. With witnesses on each side she could not say this, so it must be one witness each.\nLines 22-27: Rejected: a contradicted single witness is not believed. All agree she is permitted to others; the two bills are for collecting the ketubah, following Rabbi Meir that movables are pledged to it.\nLines 27-34: Conclusion? Rav Kahana: no concern. Rav Pappa: concern. Rav Ashi asks Rav Kahana: if derived from money matters, admission should be like a hundred witnesses. He answers: there no loss to others, here there is. No ruling.\nLines 34-40: Mar Zutra and Rav Adda the Elder divided property and ask Rav Ashi whether witnesses are only against retraction or are needed for the matter to stand. He answers: witnesses were created only for liars.\nLines 40-49: Abaye: one witness is believed about forbidden fat when the other is silent, supported by inference from a Tanna; the same for impurity. A third statement is cut off at the foot of the page; line 49 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 (one side of an undecided dispute given as the ruling)",
+   "quote": "The halacha follows this conclusion: For Beit Hillel, witnesses of seclusion count as witnesses of intercourse",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "ובית הלל סברי אמרינן הן הן עדי יחוד הן"
+   },
+   "problem": "The lines set out Beit Shammai's and Beit Hillel's views and state no ruling. The topic's own resolution says that no ruling is given.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].argumentFlow[7].text",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "אלו שני עבדי וחבילה שלי צריכה"
+   },
+   "problem": "The Hebrew has two men, two slaves and two bills of divorce (שני גיטין) throughout. The write-up says three bills of divorce and three slaves.",
+   "fix": "\"two bills of divorce\" and \"two slaves\" in every listed field."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three men",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "שנים שבאו"
+   },
+   "problem": "Two men came from overseas (שנים שבאו), not three.",
+   "fix": "\"the two men\" in every listed field."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     29
+    ],
+    "quote": "אמר אין חוששין לקידושיו רב פפא אמר"
+   },
+   "problem": "The page records Rav Kahana's and Rav Pappa's opposing views and Rav Kahana's answer. It says nothing about later practice, and the resolution says no ruling is stated.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited to the Gemara)",
+   "quote": "The Gemara states that in money matters no one loses except the person who admits",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38,
+     40
+    ],
+    "quote": "בהודאתו זו שאין נפסד אלא הוא"
+   },
+   "problem": "The explanation that only the admitter loses, and that the relatives become forbidden, is Rashi's. The Gemara says only that there he does not cause loss to others and here he does.",
+   "fix": "\"Rashi explains that in money matters no one loses except the person who admits, while here ...\""
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later ruling)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "לא איברו סהדי אלא לשקרי"
+   },
+   "problem": "Neither the Gemara nor Rashi on this page mentions the Rambam or a later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "הדרי בהו ואנן לא הדרי או דלמא"
+   },
+   "problem": "\"Or perhaps\" is the second half of the question that the brothers put to Rav Ashi (אמרו ליה ... או דלמא ... אמר להו). The Gemara is not speaking.",
+   "fix": "\"Mar Zutra and Rav Adda the Elder\""
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 English of another line",
+   "quote": "in [the chapter] \"A woman to whom property fell\" (daf 80b), regarding",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "למאן דאמר דאין האחד בא אלא"
+   },
+   "problem": "This English belongs to Rashi line 29. Line 16 says that there is no one who says he is believed, for one witness comes only for an oath.",
+   "fix": "\"one who says [that he is believed], for one [witness] comes only\""
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 English of another line",
+   "quote": "one who says [that he is believed], for one [witness] comes only",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "בהאשה שנפלו לה נכסים"
+   },
+   "problem": "This English belongs to Rashi line 16. Line 29 cites the Ketubot chapter and daf.",
+   "fix": "\"in [the chapter] 'A woman to whom property fell' (daf 80b), regarding\""
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "is exempt to her for a ketubah by his own word",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "מיחייב לה כתובה על פיו"
+   },
+   "problem": "מיחייב means he is obligated. Rashi's point is that by his own claim he owes her a ketubah, so she may collect.",
+   "fix": "\"is obligated to her for a ketubah by his own word, and so too that one,\""
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "permitted fat",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51,
+     52
+    ],
+    "quote": "חלב. בשוגג וחייב אתה קרבן"
+   },
+   "problem": "חלב is forbidden fat. Eating permitted fat would not bring an obligation of an offering.",
+   "fix": "\"forbidden fat\" - by mistake, and you owe an offering"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 475,
+  "rashiLinesChecked": 58,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "The Karetot 11b and 12a citations in the shown English of segments l40 and l44, the Ketubot 80b and Yevamot 87b references in Rashi, and the content of the related topic on 65a beyond the context lines: these cannot be shown from the packet.",
+  "The Hebrew letters against a printed Vilna page."
+ ]
+}

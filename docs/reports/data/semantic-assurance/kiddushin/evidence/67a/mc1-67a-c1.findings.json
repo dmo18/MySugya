@@ -1,0 +1,312 @@
+{
+ "reviewId": "mc1-67a-c1",
+ "daf": "67a",
+ "pageReading": "Lines 1-3: (continuing Rabbi Shimon's challenge to Rabbi Yochanan from 66b) a convert who married a mamzeret has betrothal and no transgression, yet the child follows the flawed parent; a baraita, Rabbi Yosei: the child is a mamzer. Lines 3-6: he answered him, the Mishnah is Rabbi Yehuda's, who forbids the marriage, so there is a transgression. Lines 6-7: let it be taught; \"any case\" of the latter clause includes it. Lines 7-8: alternatively it is Rabbi Yosei's, and \"which is this\" excludes. Lines 8-11: and no more? A chalal who married an Israelite woman: the tanna holds like Rabbi Dostai son of Rabbi Yehuda. Lines 12-14: an Israelite who married a chalala: \"any case\" of the first clause includes it. Lines 14-17: it is not explicit because a chalala cannot join a list that includes marriage to a priest. Lines 17-21: Rabba bar bar Chana in Rabbi Yochanan's name, a second-generation Egyptian man and first-generation Egyptian woman have a third-generation son: included by \"any case\"; for Rav Dimi, who says second-generation, \"which is this\" excludes. Lines 21-24: Ravin in Rabbi Yochanan's name, among the nations follow the male, if converted follow the flawed one: excluded by \"which is this\". Lines 24-27: what is this? Granted if the Mishnah is Rabbi Yehuda's, \"any case\" of the first clause includes the chalala and Rabba bar bar Chana's case, \"which is this\" excludes Rav Dimi's and Ravin's. Line 28 is the catchword; the other side of the challenge is left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Shimon (continued from 66b)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "תנא כל מקום דסיפא לאתויי"
+   },
+   "problem": "This is the answer that the Mishnah taught \"any case\" in the latter clause to include. It is the Gemara's answer to \"let it teach it\"; Rabbi Shimon is the challenger, and nothing here assigns the answer to him.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "while Rashi explains that Rabbi Yosei forbids it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "דגר מותר בממזרת לר' יוסי"
+   },
+   "problem": "Rashi says a convert is permitted to a mamzeret according to Rabbi Yosei. The correction says the opposite, removes the disagreement it describes, and contradicts the rest of the topic.",
+   "fix": "while Rashi explains that Rabbi Yosei permits it"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three marriages outside the list",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "והרי ישראל שנשא חללה"
+   },
+   "problem": "The Gemara raises two marriages in these lines: a chalal who married an Israelite woman (line 9) and an Israelite who married a chalala (line 12). There is no third.",
+   "fix": "two marriages outside the list"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three cases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "והרי חלל שנשא בת ישראל"
+   },
+   "problem": "Only two cases are raised (lines 9 and 12), and each field itself goes on to describe only two.",
+   "fix": "The two cases"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "as the Gemara's three questions put it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "והרי ישראל שנשא חללה"
+   },
+   "problem": "The two couples come from two questions (lines 9 and 12), not three.",
+   "fix": "as the Gemara's two questions put it"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that a chalala is forbidden only to priests",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25,
+     27
+    ],
+    "quote": "דלא אסורה אלא לכהנים"
+   },
+   "problem": "These two statements are Rashi's explanation (Rashi 25-27). The Gemara on lines 12-13 says only that there is betrothal, no transgression, and that the child follows the male.",
+   "fix": "Rashi explains that a chalala is forbidden only to priests"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "נתגיירו הלך אחר הפגום שבשניהם תנא איזו זו למעוטי"
+   },
+   "problem": "Neither the Gemara nor Rashi on this page mentions the Rambam or any practical ruling. The claim is outside the page.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.title",
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name",
+   "quote": "Rav Dimi",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56
+    ],
+    "quote": "ואי בעית אימא רבי יוסי היא"
+   },
+   "problem": "The challenged answer is that the Mishnah is Rabbi Yosei's (line 8, Rashi 56). Rav Dimi is an amora whose statement is one of the excluded cases; no one says the Mishnah follows him.",
+   "fix": "Rabbi Yosei"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.memoryAnchor",
+    "sugyot[3].argumentFlow[2].text",
+    "sugyot[3].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name",
+   "quote": "Rabbi Yosei",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "למעוטי דרב דימי ורבין"
+   },
+   "problem": "The Gemara says \"which is this\" excludes the cases of Rav Dimi and Ravin, and Rashi 64 says \"if he holds like Rav Dimi\". Rabbi Yosei is named here in place of Rav Dimi.",
+   "fix": "Rav Dimi"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "אי אמרת בשלמא מתניתין רבי יהודה היא"
+   },
+   "problem": "There is no ruling here. The lines give one conditional side of an analytical challenge that is cut off at the end of the amud, and the topic's own resolution says so. The field must be empty.",
+   "fix": "Leave the field empty."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "the male: \"It taught: Which is this?\" - of the first clause, to exclude",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "דלא פריש לה בהדיא: ואיבעית"
+   },
+   "problem": "The English belongs to another printed line (Rashi 52). This line says \"which it did not spell out explicitly: And if\".",
+   "fix": "which it did not spell out explicitly: \"And if"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "which it did not spell out explicitly: \"And if",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52
+    ],
+    "quote": "אחר הזכר: תנא איזו זו. דרישא למעוטי"
+   },
+   "problem": "The English belongs to Rashi 6. This line finishes \"the male\" and explains that \"which is this\" of the first clause excludes and shows that the Mishnah is not stating a general rule.",
+   "fix": "the male: \"It taught: Which is this?\" - of the first clause, to exclude, and to let us know that our Mishnah is not"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "a convert is forbidden to a mamzeret",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "גר מותר בממזרת"
+   },
+   "problem": "The Hebrew says permitted. Rashi is giving Rabbi Yosei's view, which is the opposite of what the English says.",
+   "fix": "a convert is permitted to a mamzeret"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "\"But there is\" - a case of betrothal and no transgression",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "הולך אחר הזכר דתנן לקמן"
+   },
+   "problem": "The English belongs to Rashi 35. This line says the child follows the male, as we learned below.",
+   "fix": "follows the male, as we learned below (there):"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "follows the male, as we learned below (there):",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "והאיכא. יש קידושין ואין עבירה"
+   },
+   "problem": "The English belongs to Rashi 26. This line opens the comment on \"But there is\": a case of betrothal and no transgression.",
+   "fix": "\"But there is\" - a case of betrothal and no transgression"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 392,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Rashi's cross-references to Yevamot 78a and Kiddushin 73a and 77a were not compared with those pages, which are not in the packet.",
+  "The Hebrew letters were not compared with a printed Vilna page."
+ ]
+}

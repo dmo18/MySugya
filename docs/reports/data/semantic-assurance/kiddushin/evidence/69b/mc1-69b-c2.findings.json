@@ -1,0 +1,266 @@
+{
+ "reviewId": "mc1-69b-c2",
+ "daf": "69b",
+ "pageReading": "L1-2: end of the verse for the Temple (begun on 69a), then the question for Eretz Yisrael's height, answered from Jeremiah (L2-7). L7-10: why the Mishnah says 'from Babylonia': supports Rabbi Elazar (Ezra made Babylonia like fine flour). L11-21: Abaye ('went up' of their own accord) vs Rava ('brought them up'); explained by Rabbi Elazar's statement, or alternatively all accept it and differ on willingness; Shmuel's dough statement and Ezra 8:15 fit Abaye, and are answered for Rava (later generations; care only about the unfit). L21-23: verse for priests, Levites, Israelites. L23-29: chalalim from Rabbi Yosei's baraita 'great is chazakah', families eat holy things of the border. L29-35: would they be raised to lineage? status weakened; what is great: two answers (rabbinic to Torah terumah; still only rabbinic despite reason to decree). L35-40: objection from 'most holy things', answered: neither 'holy' nor 'holy things'; the Master's reading is cut off; L41 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Abaye says the baraita's word is",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "אביי אמר עלו מאיליהם תנן"
+   },
+   "problem": "The dispute is about the wording of the Mishnah (תנן), not of a baraita.",
+   "fix": "Abaye says the Mishnah's word is \"they went up,\""
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Gemara gives three different explanations of the dispute.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "איבעית אימא דכולי עלמא"
+   },
+   "problem": "The Gemara gives only two explanations: the first, and the 'if you wish, say' one.",
+   "fix": "The Gemara gives two different explanations of the dispute."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "One word, three readings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "ורבא אמר העלום תנן"
+   },
+   "problem": "There are two readings, Abaye's and Rava's.",
+   "fix": "One word, two readings"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "איבעית אימא"
+   },
+   "problem": "The topic states no ruling; the dispute is left undecided, as learning.resolution says.",
+   "fix": "Empty"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yosei, in a baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "מנלן דסליקו"
+   },
+   "problem": "The question about priests, Levites and Israelites is the anonymous Gemara's; Rabbi Yosei's baraita comes later, for chalalim.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "ואיבעית אימא לעולם"
+   },
+   "problem": "Nothing on the page or in Rashi mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "בדרבנן אכול בדאורייתא לא אכול"
+   },
+   "problem": "The page says nothing about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "only the most holy things were permitted to them",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "הוא דלא יאכל הא כל מידי ניכול"
+   },
+   "problem": "The claim is that only the most holy things were forbidden, with everything else permitted.",
+   "fix": "the claim that only the most holy things were forbidden to them"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "recognize them so well, and there are some who became attached to them:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "לישנא יתירא לאשמועינן"
+   },
+   "problem": "The English belongs to a different Rashi line (27); this line says 'an extra expression, to teach us that his whole'.",
+   "fix": "an extra expression, to teach us that the whole purpose"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "an extra expression, to teach us that the whole purpose",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "ויש שנדבקו עמהם"
+   },
+   "problem": "The English belongs to Rashi line 5; this line says they did not recognize them so well and some attached to them.",
+   "fix": "recognize them so well, and there are some who became attached to them:"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "From those, [some] went up; but of the fit ones he did not find any,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "ואין עוד בבבל שיתעסק"
+   },
+   "problem": "The English belongs to Rashi line 51; this line says no one else in Babylonia would check them.",
+   "fix": "and there was no one left in Babylonia who would take up checking them"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "and there was no one left in Babylonia who would take up checking them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "ומן הכשרים לא מצא"
+   },
+   "problem": "The English belongs to Rashi line 9; this line says some of those went up and he found none of the fit.",
+   "fix": "From those, [some] went up; but of the fit ones he did not find any,"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "They forbidden him to drink the wine of idol worshipers",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56
+    ],
+    "quote": "התירו לו יין"
+   },
+   "problem": "Rashi says they permitted him to drink the wine of idol worshipers; the English says the opposite.",
+   "fix": "They permitted him to drink the wine of idol worshipers"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 180,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Verse chapter and verse numbers checked from memory only",
+  "Related sugya ids on 69a not visible in the packet"
+ ]
+}

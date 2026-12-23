@@ -1,0 +1,257 @@
+{
+ "reviewId": "mc1-49a-c2",
+ "daf": "49a",
+ "pageReading": "Lines 1-6: the Mishnah on a plain and a tied document (first tanna; R. Chanina ben Gamliel; Rabban Shimon ben Gamliel). Lines 6-14: does the first tanna not accept custom; Rav Ashi: one custom, all agree it is insistence; both customary is the dispute. Lines 14-18: R. Elazar and the get received elsewhere. Lines 18-23: Ulla, lineage, all agree; shoe; baraita. Lines 23-26: Rav Ashi's proof from the Mishnah. Lines 26-30: Mar bar Rav Ashi objects. Lines 30-32: answer one. Lines 32-34: answer two. Lines 34-39: karyana three verses, R. Yehuda translate, our translation, kara. Lines 39-40: shoneh, Chizkiyah and R. Yochanan, objection, left open. Line 41 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Ashi ben Gamliel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "ר' חנינא בן"
+   },
+   "problem": "The sage who validates the tied document with witnesses inside is Rabbi Chanina ben Gamliel.",
+   "fix": "Rabbi Chanina ben Gamliel"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].argumentFlow[5].speaker",
+    "sugyot[0].argumentFlow[6].speaker",
+    "sugyot[0].argumentFlow[7].speaker",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Chanina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "ואמר רב אשי באתרא דנהיגי בפשוט"
+   },
+   "problem": "The explanation of where the dispute lies is Rav Ashi's, not Rabbi Chanina's.",
+   "fix": "Rav Ashi"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabban Shimon ben Gamliel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "פשוט שכתבו עדיו מאחוריו ומקושר שכתבו"
+   },
+   "problem": "The ruling that both switched documents are invalid is the first tanna's; Rabban Shimon ben Gamliel speaks later, about local custom.",
+   "fix": "First tanna"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "gives three answers",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     32
+    ],
+    "quote": "הכי השתא התם אידי"
+   },
+   "problem": "The Gemara gives two answers to Mar bar Rav Ashi's objection (hachi hashta, and ibaeit eima). The first clause proposal is part of the objection itself.",
+   "fix": "The Gemara gives two answers to the objection against Rav Ashi's reading of the Mishnah."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "so he agrees in the first clause",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "פליג ברישא והוא הדין בסיפא"
+   },
+   "problem": "The Hebrew says he disagrees in the first clause.",
+   "fix": "so he disagrees in the first clause and the same applies to the last"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en",
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "with an advantage in lineage\" - [he said] \"on condition that I am a mamzer\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "חלק הראשון על הכתב ותופר וחוזר"
+   },
+   "problem": "The English of entries 9 and 48 is swapped: entry 9 is about folding the first blank part, entry 48 about an advantage in lineage.",
+   "fix": "9: the first blank part over the writing and sews it, and again. 48: with an advantage in lineage\" - [he said] \"on condition that I am a mamzer\""
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en",
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "to write, he appointed him to follow the custom of the place.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "עדיו שלשה וכל כפל וכפל קרוי קשר"
+   },
+   "problem": "The English of entries 14 and 29 is swapped.",
+   "fix": "14: has three witnesses, and each fold is called a tie. 29: to write, he appointed him to follow the custom of the place."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed meaning",
+   "quote": "he agrees in the first clause",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54
+    ],
+    "quote": "אלא פליג ברישא"
+   },
+   "problem": "Palig means he disagrees, and the same entry goes on to say that he disagrees.",
+   "fix": "\"Rather, he disagrees in the first clause\""
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "ר' יהודה אומר עד שיקרא ויתרגם"
+   },
+   "problem": "The page states no halachic ruling and leaves the first opinion and Rabbi Yehuda undecided, as the topic's resolution says.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "אלא מאי תרגום תרגום דידן"
+   },
+   "problem": "Nothing on the page or its Rashi says how the Rambam rules.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Gemara, citing a Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "והתניא ר' יהודה אומר המתרגם פסוק"
+   },
+   "problem": "The source is introduced by vehatanya, so it is a baraita, not a Mishnah.",
+   "fix": "Gemara, citing a baraita"
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-049a-l06].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 gloss that muddles the Hebrew",
+   "quote": "that they have a dispute in a case where one instructed",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-049a-l06",
+    "quote": "כּוּלֵּי עָלְמָא לָא"
+   },
+   "problem": "The added gloss says Rav Ashi places the dispute in these cases, but the Hebrew says that in these cases nobody disagrees.",
+   "fix": "Rav Ashi says: in a case where one instructed a scribe, ...",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Tosefta and Mishnah citation numbers in the shown English, not provable from the packet"
+ ]
+}

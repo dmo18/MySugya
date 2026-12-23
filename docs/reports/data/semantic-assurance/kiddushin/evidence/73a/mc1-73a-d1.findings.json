@@ -1,0 +1,303 @@
+{
+ "reviewId": "mc1-73a-d1",
+ "daf": "73a",
+ "pageReading": "Lines 1-3: continuing Rabbi Yosei's reason from 72b, the five mentions of kahal are assigned: priests, Levites, Israelites, one to permit a mamzer with a shetuki, one to permit a shetuki with an Israelite. The congregation of converts is not called kahal. Lines 3-5: Rabbi Yehuda derives priests and Levites from one mention, so one is left for converts. Lines 5-10: or priests and Levites are two, but both permissions about doubt come from one verse (definite mamzer only, definite congregation only). Lines 10-13: or those too need two mentions, and Rabbi Yehuda's source is 'the congregation, one statute for you and for the convert'; for Rabbi Yosei 'one statute' interrupts. Lines 13-16: the baraita permitting a convert, freed slave and chalal to a priest's daughter supports Rav (via Rav Yehuda): fit women were not warned against marrying the disqualified. Rashi: only men disqualified from the priesthood. Lines 16-24: Rabbi Zeira teaches in Mechoza that a convert may marry a mamzeret and is pelted with etrogim; Rava criticises teaching this there, teaches that a convert may marry a priest's daughter and is carried on silk, then teaches the mamzeret law; they say he spoiled the first; he says it is for their good. Lines 24-26: the law permits both, the second like Rabbi Yosei. Lines 26-32: Mishnah lemma on shetuki; Rava: by Torah law he is fit; majority if the men went to her, fixed and half and half if she went to them, but the Torah bars only a definite mamzer. Lines 32-35: why unfit? A decree lest he marry his paternal sister; challenged from a female shetuki (rejected: do they stray so much?) and from her daughter; it is not common; rather a higher standard for lineage. Rashi gives two explanations of 'not common' and prefers the second. Lines 35-40: Rava: a foundling is fit by Torah law; a married woman attributes to her husband; the betrothed and those with husbands overseas against the unmarried and hunger make half and half; the Torah bars only the definite. Lines 40-43: the same challenge and the same answer. Line 43: Rava bar Rav Huna begins: if one found him circumcised; cut off. Line 44: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "One forbids a mamzer (a child of certain forbidden unions) to marry a shetuki",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "וחד למישרי ממזר בשתוקי"
+   },
+   "problem": "The Gemara says this mention comes to permit (למישרי) a mamzer to marry a shetuki. The text says it forbids it, and contradicts step 2 of the same topic.",
+   "fix": "One permits a mamzer (a child of certain forbidden unions) to marry a shetuki"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: In this discussion, whether converts are called a congregation depends on how the mentions of 'congregation' are assigned",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "ואיבעית אימא הני נמי תרי קהלי נינהו"
+   },
+   "problem": "These lines only explain two views with alternative explanations. They state no halacha, and the topic's own resolution says that the Gemara does not decide between them here. The field must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "והילכתא גר מותר בכהנת ומותר בממזרת"
+   },
+   "problem": "The Rambam is not mentioned on this page, in the Gemara or in Rashi. The ruling here is the Gemara's own.",
+   "fix": "Delete the sentence about the Rambam."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "דרש רבא במחוזא גר מותר בכהנת"
+   },
+   "problem": "The teaching in this step is Rava's, as its own label and text say. The parallel steps name the teacher as speaker (Rabbi Zeira in step 3, Rava in step 6).",
+   "fix": "Rava"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "the permission comes from the Mishnah instead",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "והתורה אמרה לא יבא ממזר ממזר ודאי הוא דלא יבא"
+   },
+   "problem": "In the fixed case Rava permits the shetuki from the Torah verse, which bars only a definite mamzer. The Mishnah lists the shetuki as unfit and gives no such permission.",
+   "fix": "the permission comes from the Torah verse instead"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[10].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rashi offers three explanations",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62,
+     63
+    ],
+    "quote": "אי נמי שתוקי מילתא דלא שכיחא"
+   },
+   "problem": "Rashi gives two explanations, joined by one אי נמי, and says that the second is the main one. The sentence itself lists only two.",
+   "fix": "Rashi offers two explanations"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].visualizableElements[1].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong number, contradicts itself",
+   "quote": "with three columns below it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "ממזר ודאי הוא דלא יבא הא ממזר ספק יבא"
+   },
+   "problem": "The reading has two categories, definite and doubtful, and the item names only two columns.",
+   "fix": "with two columns below it"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].argumentFlow[0].speaker",
+    "sugyot[3].argumentFlow[0].text",
+    "sugyot[3].argumentFlow[1].speaker",
+    "sugyot[3].argumentFlow[2].speaker",
+    "sugyot[3].argumentFlow[3].speaker",
+    "sugyot[3].misconceptions[0].correction",
+    "sugyot[3].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Huna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "ואמר רבא דבר תורה אסופי כשר"
+   },
+   "problem": "The statement that a foundling is fit by Torah law, with its whole argument, is Rava's, not Rav Huna's. The page summary and the English shown for these lines also say Rava.",
+   "fix": "Replace \"Rav Huna\" with \"Rava\" in every listed field."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].argumentFlow[11].speaker",
+    "sugyot[3].argumentFlow[11].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name, P8",
+   "quote": "Rav Huna bar Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "אמר רבא בר רב הונא מצאו מהול"
+   },
+   "problem": "The speaker is Rava bar Rav Huna, Rava the son of Rav Huna. The write-up turns the name around. The page summary has it right.",
+   "fix": "Replace \"Rav Huna bar Rava\" with \"Rava bar Rav Huna\" in every listed field."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "is fit and permitted to marry a mamzeret",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "כשר ואסור לישא ממזרת"
+   },
+   "problem": "Rashi says that we are not concerned that the shetuki may be fit and so forbidden (ואסור) to marry a mamzeret. The English says permitted, which reverses the concern.",
+   "fix": "is fit and forbidden to marry a mamzeret, for this is how"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "in the city? \"The daughter of a female shetuki\" - Who was born through marriage, for she [the female shetuki] married someone permitted to her. \"He should not marry her\" - The shetuki; perhaps he is the son of the female shetuki's husband, who had relations with",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "כלומר להנך תרתי דרשות תרי"
+   },
+   "problem": "The Hebrew says that for these two expositions two (verses are needed). The English is about the daughter of a female shetuki and belongs to Rashi line 61.",
+   "fix": "That is to say, for these two expositions two"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "That is to say, for these two expositions two",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61
+    ],
+    "quote": "בת שתוקית. שנולדה על ידי נשואין שנשאת למותר לה"
+   },
+   "problem": "The Hebrew explains the daughter of a female shetuki, born through marriage. The English is that of Rashi line 32, about two expositions.",
+   "fix": "in the city? \"The daughter of a female shetuki\" - Who was born through marriage, for she [the female shetuki] married someone permitted to her. \"He should not marry her\" - The shetuki; perhaps he is the son of the female shetuki's husband, who had relations with"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "in this act of relations the man went to her, so that he has now moved from his fixed place and is not to be judged by the law of 'fixed', which is judged as half and half, we should say that whoever separates",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "משוחרר שהכהנים הוזהרו על"
+   },
+   "problem": "The Hebrew says \"a freed slave. For the priests were warned about\". The English is about the man leaving his fixed place and belongs to Rashi line 58.",
+   "fix": "a freed slave. For the priests were warned about"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "a freed slave. For the priests were warned about",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "בבעילה זו הלך הבועל אצלה דהשתא נד ליה ממקום קביעתו"
+   },
+   "problem": "The Hebrew explains that the man went to her and so left his fixed place. The English is that of Rashi line 44, about a freed slave and the priests.",
+   "fix": "in this act of relations the man went to her, so that he has now moved from his fixed place and is not to be judged by the law of 'fixed', which is judged as half and half, we should say that whoever separates"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 672,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "The text of the Mishnah that the lemma on line 26 quotes, and the Yevamot 84b passage that Rashi cites: neither is in the packet",
+  "Rashi line 3 cites the verse about the Egyptian and Edomite with בכם; not compared with an edition"
+ ]
+}

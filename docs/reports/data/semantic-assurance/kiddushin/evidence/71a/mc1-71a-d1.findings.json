@@ -1,0 +1,274 @@
+{
+ "reviewId": "mc1-71a-d1",
+ "daf": "71a",
+ "pageReading": "Lines 1-8: The sentence begun at the foot of the last amud continues: when God purifies the tribes, Levi is first (Malachi 3:3). R. Yehoshua ben Levi: money purifies mamzerim, from the same verse. The end of the verse is explained by R. Yitzchak: God's tzedakah is that a family that mixed in stays so; Rashi: He will not separate them.\nLines 8-20: Rav Yehuda in the name of Shmuel: all lands are isah to Eretz Yisrael, and it is isah to Babylonia. In Rabbi's days people sought to reverse this; Rabbi (of Babylonian descent, Rashi) refers them to R. Chanina bar Chama, who gives the tradition of R. Yishmael son of R. Yosei. In R. Pinchas's days the same; he says two things (bird slaughter, then the ranking) and is carried off. They check families until danger and withdraw.\nLines 20-29: R. Yochanan swears it is in our power to reveal, but the great of the generation are mixed in; he holds like R. Yitzchak. Abaye supports this from the Mishnah on Beit HaTzerifa, ben Tziyon and Elijah: only known families. A baraita: another family, passed on once or twice in seven years; Rav Nachman bar Yitzchak prefers once, from the nazir baraita.\nLines 29-43: Rabba bar bar Chana in the name of R. Yochanan on the four-letter Name, once or twice in seven years; Rav Nachman bar Yitzchak prefers once, from le'alem; Rava and the elder; R. Avina's contradiction and answer (written one way, read another). Baraita on the twelve-letter Name; R. Tarfon's report. Rav Yehuda in the name of Rav on the forty-two-letter Name.\nLines 43-49: Shmuel in the name of an elder: Babylonia presumed fit, other lands unfit, Eretz Yisrael by its known presumption. The Gemara finds the two halves contradictory about the unspecified case. Rav Huna bar Tachlifa in the name of Rav: not difficult. Line 49 is the catchword; the answer is left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "he announced that they are disqualified. \"Elijah comes\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "מיוחסות ולבדוק אחר משפחות בבל"
+   },
+   "problem": "The English belongs to another Rashi line (45). This line completes 'to hold the families of Eretz Yisrael as of good lineage, and to check the families of Babylonia'.",
+   "fix": "being of good lineage, and [to require] checking the families of Babylonia"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "being of good lineage, and [to require] checking the families of Babylonia",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "הכריז שהן פסולין"
+   },
+   "problem": "The English belongs to Rashi line 15. This line says ben Tziyon announced they were disqualified, and opens the comment on Elijah. The shown English says the opposite about the family.",
+   "fix": "he announced that they are disqualified. \"Elijah comes\" -"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "Tziyon brought near. \"The four-letter Name\" - its reading,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "אתם משימים בין עיני"
+   },
+   "problem": "The English belongs to Rashi line 53. This line continues the 'thorns' comment.",
+   "fix": "are you putting between my eyes?\" - because"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "are you putting between my eyes?\" - because",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53
+    ],
+    "quote": "שם בן ארבע אותיות. קריאתו"
+   },
+   "problem": "The English belongs to Rashi line 17. This line ends the comment on ben Tziyon and opens the one on the four-letter Name.",
+   "fix": "Tziyon brought near. \"The four-letter Name\" - its reading,"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term; P7",
+   "quote": "after the individual service of the morning daily offering",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62
+    ],
+    "quote": "לאחר עבודת ציבור של תמיד של שחר"
+   },
+   "problem": "Rashi says the communal service, not an individual one.",
+   "fix": "after the communal service of the morning daily offering"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "The Gemara says that he disagrees with Rabbi Yitzchak",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "סבר לה כר' יצחק"
+   },
+   "problem": "The Gemara says Rabbi Yochanan holds like Rabbi Yitzchak. The topic's own second step also says he agrees.",
+   "fix": "The Gemara says that he agrees with Rabbi Yitzchak"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three versions are given",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "פעם אחת בשבוע ואמרי לה פעמים בשבוע"
+   },
+   "problem": "Only two versions are given: once, or twice, in seven years.",
+   "fix": "two versions are given"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "הריני נזיר אם לא אגלה משפחות יהיה נזיר ולא יגלה משפחות"
+   },
+   "problem": "Nothing on the page says anything about the practice of later generations.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: By Abaye's reading, Elijah comes for families whose status is known",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "כגון אלו דידעין אבל משפחה שנטמעה נטמעה"
+   },
+   "problem": "The page states no halachic ruling here. Abaye is explaining a Mishnah about what Elijah will do, and the claim that the halacha follows it is added.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "A Mishnah says that the twelve-letter Name was first passed on to everyone",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "ת\"ר בראשונה שם בן שתים עשרה אותיות"
+   },
+   "problem": "The source opens with 'the Sages taught' (tanu rabbanan), so it is a baraita, as step 6 and the misconception correction say.",
+   "fix": "A baraita says that the twelve-letter Name was first passed on to everyone"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Tarfon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "רבי אבינא רמי כתיב זה"
+   },
+   "problem": "Rabbi Avina sets the two phrases against each other. Rabbi Tarfon speaks only later, about the platform.",
+   "fix": "Rabbi Avina"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].learning.takeaway.text",
+    "sugyot[4].argumentFlow[0].speaker",
+    "sugyot[4].argumentFlow[1].speaker",
+    "sugyot[4].argumentFlow[2].speaker",
+    "sugyot[4].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Huna bar Tachlifa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "אמר שמואל משמיה דסבא"
+   },
+   "problem": "The statement on the presumptions of the lands is Shmuel's, in the name of an elder. Rav Huna bar Tachlifa only gives the answer on line 48. The page summary has it right, so the screen also contradicts itself.",
+   "fix": "Shmuel (in the name of an elder)"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].learning.resolution",
+    "sugyot[4].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48
+    ],
+    "quote": "אמר רב הונא בר תחליפא משמיה דרב לא קשיא"
+   },
+   "problem": "The answer 'it is not difficult' is given by Rav Huna bar Tachlifa in the name of Rav, not by Shmuel.",
+   "fix": "Rav Huna bar Tachlifa (in the name of Rav)"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 576,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "Tosefta and Mishnah references in the shown English, against the sources themselves",
+  "The place name abbreviated in Rashi line 11",
+  "What follows after the foot of the page, beyond the context lines"
+ ]
+}

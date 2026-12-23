@@ -1,0 +1,219 @@
+{
+ "reviewId": "mc1-71a-c2",
+ "daf": "71a",
+ "pageReading": "Lines 1-8: end of the statement begun on 70b that God purifies Levi first (Malachi 3:3); R. Yehoshua ben Levi: money purifies mamzerim; Gemara asks on 'mincha bitzdaka', R. Yitzchak: a mixed-in family stays. Lines 8-20: Shmuel's ranking (Bavel above Eretz Yisrael above other lands); attempt in Rabbi's days answered via R. Chanina bar Chama; attempt in R. Pinchas's days, two statements, litter, checking until danger. Lines 20-29: R. Yochanan (holding like R. Yitzchak) will not reveal; Abaye from the Mishnah of ben Tziyon; tanna of another family passed on once or twice a shavua; R. Nachman bar Yitzchak prefers once, from a nazir baraita. Lines 29-43: four-letter, twelve-letter, forty-two-letter Names. Lines 43-49: Shmuel citing an elder on presumptions; Gemara's contradiction about Eretz Yisrael; Rav Huna bar Tachlifa's answer begins and is cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "people born of certain permitted unions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "כסף מטהר ממזרים"
+   },
+   "problem": "Mamzerim are born of forbidden unions, not permitted ones; the glossary on the same page says 'forbidden'.",
+   "fix": "people born of certain forbidden unions"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "שמשפחה שנטמעה נטמעה"
+   },
+   "problem": "The page says nothing about what became accepted practice in later generations.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].argumentFlow[1].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yitzchak swears by the Sanctuary",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "יוחנן היכלא בידינו היא"
+   },
+   "problem": "Rabbi Yochanan is the one who says 'Heichala, it is in our power'; the Gemara says he holds like Rabbi Yitzchak. The two names are exchanged.",
+   "fix": "Rabbi Yochanan swears by the Sanctuary; the Gemara says he agrees with Rabbi Yitzchak."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line not stated on the page",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "אבל משפחה שנטמעה נטמעה"
+   },
+   "problem": "No line states that the halacha follows this; it is Abaye's reading of a Mishnah.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "from the baraita's words \"such as these\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "אנן נמי תנינא"
+   },
+   "problem": "'Such as these' is from the Mishnah that Abaye cites (tenina), not from a baraita; the baraita comes afterwards.",
+   "fix": "from the Mishnah's words \"such as these\""
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yehuda in the name of Rav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "סבר למידרשיה בפירקא"
+   },
+   "problem": "The account of Rava and the elder is the Gemara's narration; Rav Yehuda in the name of Rav does not speak until line 39.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.coreTension",
+    "sugyot[4].learning.coreMove",
+    "sugyot[4].learning.takeaway.text",
+    "sugyot[4].learning.ahaMoment",
+    "sugyot[4].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three halves of the statement about Eretz Yisrael",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46
+    ],
+    "quote": "מוחזק לפסול פסול מוחזק לכשר כשר"
+   },
+   "problem": "The statement about Eretz Yisrael has two halves (presumed unfit, presumed fit), with two opposite implications, not three.",
+   "fix": "two halves / two known cases / two opposite implications"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en",
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate its line",
+   "quote": "a family that became mixed in\" - because its disqualification did not become known,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "מגישי מנחה בצדקה צדקתו"
+   },
+   "problem": "The English of Rashi lines 5 and 50 is exchanged: line 5 quotes 'those who bring an offering with tzedakah', line 50 says 'a family that became mixed in, because it was not known'.",
+   "fix": "Swap the two English lines."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en",
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate its line",
+   "quote": "it is mixed in. \"There was yet another\" - another",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "בהיכלו של מקום"
+   },
+   "problem": "The English of Rashi lines 36 and 51 is exchanged: line 36 says 'by the Sanctuary of God. It is in our power', line 51 says 'mixed in. There was yet another'.",
+   "fix": "Swap the two English lines."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (communal/individual)",
+   "quote": "after the individual service of the morning daily offering",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62
+    ],
+    "quote": "עבודת ציבור של תמיד"
+   },
+   "problem": "Rashi says avodat tzibbur, the communal service, not the individual one.",
+   "fix": "after the communal service of the morning daily offering"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 330,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Tosefta, Ketubot and Mishnah references named in the shown English or Rashi were not looked up outside the packet."
+ ]
+}

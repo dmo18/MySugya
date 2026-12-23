@@ -1,0 +1,287 @@
+{
+ "reviewId": "mc1-54b-d1",
+ "daf": "54b",
+ "pageReading": "Line 1: end of the answer from 54a: two Tannaim differ over Rabbi Yehuda (Rashi: whether Jerusalem was consecrated). Lines 1-5: Ulla in the name of bar Padda: for Rabbi Meir, consecrated property used intentionally loses its consecration, in error it does not; 'loses it in error' was said only about an offering. Lines 5-6: the Gemara asks why there is an offering if it stays consecrated. Lines 6-9: Ravin's version: it was said only about eating.\nLines 9-13: Rav Nachman in the name of Rav Adda bar Ahava: halakha like Rabbi Meir about tithe and like Rabbi Yehuda about consecrated property, each because of an unattributed mishnah. Lines 13-17: the Gemara cites the fourth-year vineyard mishnah (Beit Shammai: no fifth, no removal, but peret and olelot; Beit Hillel: it has them, all to the winepress). Lines 17-20: Beit Hillel learn holy, holy from tithe; Beit Shammai do not. Lines 21-23: so Beit Hillel hold like Rabbi Meir about tithe. Lines 23-26: for Rabbi Yehuda, the mishnah of the competent agent and the storekeeper.\nLines 26-31: is there no unattributed mishnah like Rabbi Yehuda about tithe? One who redeems tithe given as a gift adds a fifth. Lines 31-33: it is Rabbi Meir, given while untithed. Lines 34-37: the same from fourth-year fruit. Lines 38-40: Rabbi Meir, given as a bud, not like Rabbi Yosei who forbids a bud. Lines 40-45: pulled tithe worth a sela that rose to two. Lines 45-46: that one is Rabbi Yehuda, but one unattributed teaching stands against two. Lines 47-48: what does the number matter? Lines 48-49: Rav Nachman bar Yitzchak: halakha like Rabbi Meir since it was learned in Bechirata (Rashi: Eduyot). Line 50: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three Tannaim",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "תרי תנאי נינהו"
+   },
+   "problem": "The Hebrew says two Tannaim, not three. The step's own label and the summary say two.",
+   "fix": "two Tannaim"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "אלא כי אתא רבין פריש משמיה דבר פדא"
+   },
+   "problem": "These lines only report Ravin's version of what bar Padda says Rabbi Meir held. No ruling is stated here, and lines 12-13 rule like Rabbi Yehuda about consecrated property.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     26
+    ],
+    "quote": "חנווני מעל לכשיוציא"
+   },
+   "problem": "Neither the Gemara nor Rashi on this page mentions the Rambam or later rulings.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Nachman, in the name of Rav Adda bar Ahava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "כר\"מ במעשר מאי היא דתנן"
+   },
+   "problem": "The question 'which is it?' and the quotation 'as we learned' are the Gemara's clarification of the ruling, citing a mishnah. Rav Nachman's statement ends before them.",
+   "fix": "Gemara, citing a mishnah"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that the treasurer and the agent both remembered",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "ואוקמינן התם כשהוזכרו שניהם גיזבר ושליח"
+   },
+   "problem": "The Gemara on lines 23-26 says nothing about both having remembered. This explanation is found only in Rashi.",
+   "fix": "Rashi explains that the treasurer and the agent both remembered"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title",
+    "sugyot[2].display.whats",
+    "sugyot[2].display.hint",
+    "sugyot[2].learning.learnerQuestion",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].argumentFlow[0].label",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].argumentFlow[7].text",
+    "sugyot[2].argumentFlow[8].text",
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name",
+   "quote": "Is there none like Rav Nachman bar Yitzchak?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "וכר' יהודה במעשר מי לא תנן"
+   },
+   "problem": "The view about second tithe that the Gemara tests in all three teachings is that of Rabbi Yehuda, not Rav Nachman bar Yitzchak, who appears only on line 48 as the one giving the final ruling.",
+   "fix": "Rabbi Yehuda in each of these places"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].argumentFlow[10].speaker",
+    "sugyot[2].misconceptions[1].misconception",
+    "sugyot[2].quizSeeds[1].question",
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehuda says that the halakha follows Rabbi Meir",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "אמר רב נחמן בר יצחק הלכה כר' מאיר"
+   },
+   "problem": "The ruling like Rabbi Meir because of Bechirata is stated by Rav Nachman bar Yitzchak. Rabbi Yehuda is the Sage whose view is not followed.",
+   "fix": "Rav Nachman bar Yitzchak in each of these places (in topicTags the tag rabbi-yehuda is not affected)"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "a bud is permitted because it is fruit",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "סמדר אסור מפני שהוא פרי"
+   },
+   "problem": "Rabbi Yosei says that a bud is forbidden, not permitted.",
+   "fix": "a bud is forbidden because it is fruit"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, says the opposite",
+   "quote": "he agrees with Rav",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "פליג אדרב"
+   },
+   "problem": "The Hebrew says that bar Padda disagrees with Rav.",
+   "fix": "he disagrees with Rav"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "Tanna learned from tithe, for if he did not learn it,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "מעל כשיוציא דשגגה גביה איתיה"
+   },
+   "problem": "The English belongs to entry 62. This line says that the storekeeper commits misuse when he spends it, because the error is with him.",
+   "fix": "commits misuse when he spends it\", for the error is with him."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "commits misuse when he spends it\", for the error is with him.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62
+    ],
+    "quote": "תנא גמר ממעשר דאי לא גמיר"
+   },
+   "problem": "The English belongs to entry 46. This line says that the Tanna learned fourth-year fruit from tithe, for if he did not learn it.",
+   "fix": "Tanna learned from tithe, for if he did not learn it,"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "he calls tractate Eduyot Bechirata",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "שהפריש ניתן לו וקתני מוסיף חומש"
+   },
+   "problem": "The English belongs to entry 70. This line says that after he separated it, it was given to him, and it teaches that he adds a fifth.",
+   "fix": "he separated it, it was given to him, and it teaches that he adds a fifth,"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[70].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "he separated it, it was given to him, and it teaches that he adds a fifth,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     70
+    ],
+    "quote": "מסכת עדיות קרי בחירתא שכל דבריהם העידו מפי הגדולים"
+   },
+   "problem": "The English belongs to entry 51. This line explains the question about one unattributed teaching and the name Bechirata for tractate Eduyot.",
+   "fix": "is decisive, what difference is it to me if there is one unattributed teaching\" and so on. \"Since we learned in Bechirata like him\" - he calls tractate Eduyot Bechirata [\"chosen\"], for all its words were testified from the mouths of the great ones, and the halakha follows them."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 395,
+  "rashiLinesChecked": 71,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Mishnah chapter numbers and verse references were checked from memory only, since no outside source may be opened.",
+  "The Hebrew letters were not compared with a printed Vilna page."
+ ]
+}

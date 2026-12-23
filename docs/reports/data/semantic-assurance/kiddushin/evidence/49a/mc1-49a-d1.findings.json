@@ -1,0 +1,300 @@
+{
+ "reviewId": "mc1-49a-d1",
+ "daf": "49a",
+ "pageReading": "Lines 1-6: continuing the Mishnah that Abaye began to quote on 48b: witnesses inside a plain document, behind a tied one; switched, both invalid; R. Chanina b. Gamliel validates a tied one signed inside, since it can be made plain; Rabban Shimon b. Gamliel: all by local custom. Lines 6-14: does the first tanna reject custom? Rav Ashi: with one custom all agree there is insistence; the dispute is where both are used, he asked for plain and got tied: insistence or showing a place. Lines 14-18: R. Elazar validates a get received elsewhere, so she is showing a place. Lines 18-23: Ulla: the dispute is in monetary advantage, but in lineage all agree she is not betrothed (shoe larger than my foot); a baraita says R. Shimon concedes. Lines 23-26: Rav Ashi infers this from the Mishnah, where R. Shimon does not disagree. Lines 26-30: Mar bar Rav Ashi objects from the grown daughter or maidservant: he disagrees in the first clause and it applies to the last, so too for lineage. Lines 30-32: first answer, money is unlike lineage. Lines 32-34: second answer, that case too is lineage, gadelet, a woman of standing who carries tales. Lines 34-38: baraita: karyana, three verses in synagogue; R. Yehuda: read and translate, meaning our Targum. Lines 38-39: kara requires Torah, Prophets and Writings precisely. Lines 39-40: shoneh: Chizkiyah halachot, R. Yochanan Torah; objection: what is mishnah, R. Meir halachot, R. Yehuda midrash. Line 41: catchword. The shoneh discussion is left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew (P7)",
+   "quote": "\"Both are valid\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "שניהם פסולין"
+   },
+   "problem": "The lemma says both are invalid. The English says valid, against the Hebrew and against the next Rashi line (not made as the Sages enacted).",
+   "fix": "\"Both are invalid\" -"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line (P7)",
+   "quote": "her agent in another place. \"About an advantage in money\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "רשב\"ג סבר מראה מקום הוא לו"
+   },
+   "problem": "This English belongs to Rashi line 45. Line 37 says that Rabban Shimon ben Gamliel holds that he is showing him a place.",
+   "fix": "Rabban Shimon ben Gamliel holds that he is showing him a place,"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line (P7)",
+   "quote": "Rabban Shimon ben Gamliel holds that he is showing him a place,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "שלוחה במקום אחר: בשבח ממון"
+   },
+   "problem": "This English belongs to Rashi line 37. Line 45 finishes \"this one is not her agent in another place\" and opens the comment on an advantage in money.",
+   "fix": "her agent in another place. \"About an advantage in money\" -"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew (P7)",
+   "quote": "if it were so that Rabbi Shimon agrees about it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "אם איתא דפליג ר' שמעון עליה"
+   },
+   "problem": "The Hebrew says \"if it were so that Rabbi Shimon disagrees about it\". The English reverses it and the proof no longer makes sense.",
+   "fix": "if it were so that Rabbi Shimon disagrees about it, let it be taught"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that this is a parable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52,
+     53
+    ],
+    "quote": "ומשל הוא"
+   },
+   "problem": "The remark that this is a parable, that she cannot walk in the shoe, and the mamzer and natin case are all Rashi. The Gemara only gives the saying.",
+   "fix": "Rashi explains that this is a parable: she cannot walk in such a shoe."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Ulla",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "איבעית אימא הכא נמי שבח יוחסים"
+   },
+   "problem": "The second answer to Mar bar Rav Ashi is given by the anonymous Gemara, not by Ulla, whose statement ended on lines 18 to 20.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Gemara gives three answers to the objection",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     32
+    ],
+    "quote": "איבעית אימא הכא נמי"
+   },
+   "problem": "There are two answers: the cases are not alike (line 30), and \"if you wish, say\" that here too it is lineage (line 32). The display and the steps also give two.",
+   "fix": "The Gemara gives two answers to the objection against Rav Ashi's reading of the Mishnah."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Why does the Gemara say that the three cannot be compared?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "הכי השתא התם אידי"
+   },
+   "problem": "The question names two things, the maidservant case and the lineage cases, and the Gemara compares two (there, money; here, lineage).",
+   "fix": "Why does the Gemara say that the two cannot be compared?"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "shows that he disagrees",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "ולא פליג ר\"ש"
+   },
+   "problem": "Rav Ashi infers from the silence of the Mishnah that Rabbi Shimon does not disagree about lineage. The sentence says that the silence is tested as proof that he disagrees, which reverses the inference being tested.",
+   "fix": "tests whether the silence of the Mishnah about Rabbi Shimon's view shows that he agrees."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].argumentFlow[7].text",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "ר' יהודה אומר עד שיקרא ויתרגם"
+   },
+   "problem": "Rabbi Yehuda, not Rabbi Yochanan, requires reading and translating, is quoted on the liar and the one who adds (line 36), and says midrash in the definition of mishnah (line 40). The summary and glossary name Rabbi Yehuda.",
+   "fix": "Rabbi Yehuda in all these places"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[6].speaker",
+    "sugyot[2].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "ור' יוחנן אמר תורה"
+   },
+   "problem": "The one who explains \"that I learn\" as Torah beside Chizkiyah is Rabbi Yochanan. The source note on the same step and the summary say Rabbi Yochanan.",
+   "fix": "Rabbi Yochanan in all these places"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "קרא אנא עד דקרי אורייתא נביאי וכתובי"
+   },
+   "problem": "Nothing in the Gemara or Rashi on this page mentions the Rambam or a later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "הרי זו מקודשת ר' יהודה אומר עד שיקרא ויתרגם"
+   },
+   "problem": "No halachic decision is stated on the page. The first opinion and Rabbi Yehuda are left undecided, as the topic's own resolution says, so the field must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-049a-l01].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 loose gloss beside Rashi",
+   "quote": "document by untying it.",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-049a-l01",
+    "quote": "שֶׁיָּכוֹל לַעֲשׂוֹתוֹ פָּשׁוּט"
+   },
+   "problem": "The unbolded gloss says that he makes it ordinary by untying it. Rashi lines 18 to 19 explain it as not sewing the ties. The result is the same, so this is minor.",
+   "fix": "by not sewing the ties",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 423,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "The Tosefta, Gittin, Bava Batra, Yevamot and Megillah references were not checked against those texts, which are not in the packet.",
+  "The Hebrew letters were not compared with a printed Vilna page."
+ ]
+}

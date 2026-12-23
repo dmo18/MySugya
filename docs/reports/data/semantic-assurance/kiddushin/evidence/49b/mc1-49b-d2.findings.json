@@ -1,0 +1,260 @@
+{
+ "reviewId": "mc1-49b-d2",
+ "daf": "49b",
+ "pageReading": "Lines 1-3: 'Torah' is midrash Torah; 'I learn' versus 'I am a tanna' (halakha, Sifra, Sifrei, Tosefta). Lines 3-16: student (not Ben Azzai or Ben Zoma), sage (not the sages of Yavneh, Rabbi Akiva and colleagues), strong (not Avner or Yoav), rich (not Rabbi Elazar ben Charsom or ben Azarya). Lines 16-20: righteous or wicked, betrothed since he may have had such a thought. Lines 20-29: ten kabim of wisdom, beauty, wealth, poverty, arrogance. Lines 29-35: did arrogance not reach Babylonia (Zechariah, Rabbi Yochanan)? It did and was drawn to Elam. Lines 36-38: poverty as sign of arrogance is poverty in Torah; Rabbi Yochanan: Elam learned but did not teach. Lines 38-45: rest of the list. Lines 45-50: Mishnah, false conditions, not betrothed even if she was willing, also when she misled. Lines 50-53: man who sold to go up to the Land of Israel; Rava: matters in the heart are not matters; source search (a Mishnah) begins and breaks off; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name; P8",
+   "quote": "like Rabbi Elazar and his colleagues",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "כחכמי יבנה כר' עקיבא וחביריו"
+   },
+   "problem": "The sage example is Rabbi Akiva and his colleagues, not Rabbi Elazar. The same wrong name stands in the takeaway and the misconception.",
+   "fix": "Rabbi Akiva and his colleagues"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].text",
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name; P8",
+   "quote": "Rabbi Akiva ben Azarya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "אלעזר בן חרסום וכרבי אלעזר בן עזריה"
+   },
+   "problem": "The wealthy examples are Rabbi Elazar ben Charsom and Rabbi Elazar ben Azarya, not Rabbi Akiva.",
+   "fix": "Rabbi Elazar ben Charsom and Rabbi Elazar ben Azarya"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S1 wrong number (lower level taken)",
+   "quote": "The three phrases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "תנינא אבל אמר לה תנא אנא"
+   },
+   "problem": "The page contrasts two phrases, 'I learn' and 'I am a tanna', and the field itself names only two.",
+   "fix": "The two phrases",
+   "doubt": true
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "עשרה קבים גבורה ירדו לעולם"
+   },
+   "problem": "Nothing on the page or in Rashi says anything became accepted practice; this is an aggadic list.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that \"here\" is Babylonia and \"there\" is Elam.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "להכא. לבבל: להתם. לעילם"
+   },
+   "problem": "The Gemara says only 'to here' and 'to there'; it is Rashi who names Babylonia and Elam.",
+   "fix": "Rashi explains that \"here\" is Babylonia and \"there\" is Elam."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[8].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "וא\"ר יוחנן זו עילם"
+   },
+   "problem": "The identification of the little sister as Elam is said by Rabbi Yochanan, not the anonymous Gemara.",
+   "fix": "Rabbi Yochanan"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of the argument",
+   "quote": "The Gemara disagrees that it came down to Babylonia",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "אין להכא נחית ואשתרבובי"
+   },
+   "problem": "The Gemara affirms that arrogance did come down to Babylonia; the correction says it denies this.",
+   "fix": "The Gemara agrees that it came down to Babylonia, and says that it was drawn away from there to Elam."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     36
+    ],
+    "quote": "להכא נחית ואשתרבובי"
+   },
+   "problem": "This aggadic topic states no ruling; the field invents a halachic bottom line.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term; P7",
+   "quote": "is permitted to her husband like a niddah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6,
+     6
+    ],
+    "quote": "אסורה לבעלה כנדה"
+   },
+   "problem": "Rashi says a bride without a blessing is forbidden to her husband like a niddah.",
+   "fix": "is forbidden to her husband like a niddah"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en",
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "he does not attend [his teachers] as much as he needs",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20,
+     20
+    ],
+    "quote": "וגסות הרוח כדכתיב ורוח בכנפיהם"
+   },
+   "problem": "The English of Rashi lines 20 and 33 is exchanged.",
+   "fix": "20: and arrogance, as it is written, \"and wind in their wings\": ; 33: he does not attend [his teachers] as much as he needs, and does not go back over"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en",
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "the province\", and so too Mordechai",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32,
+     32
+    ],
+    "quote": "נוחה על גסי הרוח דמתוך גסותו"
+   },
+   "problem": "The English of Rashi lines 32 and 38 is exchanged.",
+   "fix": "32: at ease with the arrogant, because out of his arrogance ; 38: the province, and so too Mordechai; and their generation was not"
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-049b-l50].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "that which we learn in a <i>baraita</i>",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-049b-l50",
+    "quote": "מֵהָא דִּתְנַן"
+   },
+   "problem": "The Hebrew introduces the source with דתנן, the formula for a Mishnah, but the English calls it a baraita.",
+   "fix": "that which we learned in a mishna"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 482,
+  "rashiLinesChecked": 62,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "The pointed segment l20 reads Rome in the singular where the Vilna line reads the old Romans; not judged as an error."
+ ]
+}

@@ -1,0 +1,281 @@
+{
+ "reviewId": "mc1-72a-c4",
+ "daf": "72a",
+ "pageReading": "L1-4: tail about the Persians moving the bridge; Abaye asks Rav Yosef the limit across the Euphrates; Rav Yosef: Pumbedita marries from Biram. L4-7: Rav Pappa extends the dispute to gittin; Rav Yosef: lineage only, for gittin all agree to the second lake of the bridge. L7-13: Rami bar Abba, Ravina, baraita on Chavel Yama; Rav Pappa on Samaritans, rejected; Chavel Yama is Euphrates of Bursi. L13-17: Shot Mishot between the rivers, like the exile; R. Yochanan from Ihi DeKira up vs Gizma; a strip. L17-21: Rav Ika bar Avin / Rav Chananel / Rav on Chilazon Nihavnad; Abaye's objection; confirmed. L21-27: R. Abba bar Kahana on II Kings verse; Shmuel on companion towns; R. Yochanan all unfit; Mushekhei vs Mushekanei. L27-31: Daniel ribs and bear. L31-34: Rabbi and Levi. L34-40: Rabbi's dying statements, cut off at Akra DeAgma; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].display.hint",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[6].speaker",
+    "sugyot[2].argumentFlow[6].text",
+    "sugyot[2].argumentFlow[8].speaker",
+    "sugyot[2].argumentFlow[8].text",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "איקא בר אבין אמר רב חננאל אמר רב"
+   },
+   "problem": "Shmuel and Rav Ika bar Avin are exchanged throughout the topic. Rav Ika bar Avin reports Chilazon Nihavnad (and is the one Abaye rejects and who answers); Shmuel names the companion towns (line 24) and Rabbi Chiya bar Avin cites Shmuel about Mushekanei (line 26).",
+   "fix": "Swap the two names: Rav Ika bar Avin for the Chilazon report and reply; Shmuel for the companion towns and the Mushekanei statement."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].misconceptions[1].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three statements",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "והא אמר רבי יוחנן עד מעברתא דגיזמא"
+   },
+   "problem": "Only two statements of Rabbi Yochanan are reconciled here: from Ihi DeKira and up, and until the crossing of Gizma.",
+   "fix": "two statements"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "ניהוונד הרי היא כגולה ליוחסין ופליגא"
+   },
+   "problem": "Nothing on the page or Rashi speaks of later practice, and the dispute with Rabbi Abba bar Kahana is left open.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "ניהוונד הרי היא כגולה ליוחסין ופליגא"
+   },
+   "problem": "The Gemara states a disagreement and does not rule; the topic's own resolution says it is undecided.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "children of certain permitted unions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "מסגריא איכא בבבל כולה דממזירא היא"
+   },
+   "problem": "A mamzer is the child of certain forbidden unions, not permitted ones.",
+   "fix": "meaning children of certain forbidden unions"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     36
+    ],
+    "quote": "בירקא איכא בבבל שני אחים"
+   },
+   "problem": "The Birka statement is part of Rabbi's words as he was dying, not the Gemara's own.",
+   "fix": "Rabbi"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states his words as prophecy.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59
+    ],
+    "quote": "נזרקה נבואה בפומיה"
+   },
+   "problem": "The Gemara only says that Rabbi said this as he was dying; that it was prophecy is Rashi's explanation.",
+   "fix": "Rashi explains that his words were prophecy."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation: Rashi English exchanged between lines",
+   "quote": "did not give [her] to him. And some say: Rav Pappa asked",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "שבאת לישאל"
+   },
+   "problem": "The English of rashi 6 and rashi 31 is exchanged; this line shows the other line's translation.",
+   "fix": "\"your thought\" - that you came to ask: \"Because of Biram\" -"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation: Rashi English exchanged between lines",
+   "quote": "your thought\" - that you came to ask",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "לא נתנו לו ויש אומרים"
+   },
+   "problem": "The English of rashi 6 and rashi 31 is exchanged; this line shows the other line's translation.",
+   "fix": "did not give [her] to him. And some say: Rav Pappa asked"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation: Rashi English exchanged between lines",
+   "quote": "to Babylonia does not need to say it; and Babylonia",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "כך מחלוקת לגיטין"
+   },
+   "problem": "The English of rashi 12 and rashi 17 is exchanged; this line shows the other line's translation.",
+   "fix": "of Babylonia: \"so is the dispute with regard to bills of divorce\" -"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation: Rashi English exchanged between lines",
+   "quote": "of Babylonia: \"so is the dispute with regard to bills of divorce\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "לבבל אינו צריך לומר"
+   },
+   "problem": "The English of rashi 12 and rashi 17 is exchanged; this line shows the other line's translation.",
+   "fix": "to Babylonia does not need to say it; and Babylonia"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation: Rashi English exchanged between lines",
+   "quote": "\"And three ribs in its mouth\" - this is written about the second beast",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "גולה בראש השנה"
+   },
+   "problem": "The English of rashi 35 and rashi 52 is exchanged; this line shows the other line's translation.",
+   "fix": "\"the exile\" in Rosh HaShana (23b): \"From Ihi"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation: Rashi English exchanged between lines",
+   "quote": "\"the exile\" in Rosh HaShana (23b)",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52
+    ],
+    "quote": "ותלת עלעין בפומה"
+   },
+   "problem": "The English of rashi 35 and rashi 52 is exchanged; this line shows the other line's translation.",
+   "fix": "\"And three ribs in its mouth\" - this is written about the second beast in Daniel's vision, and it is Babylonia ..."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 250,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "Vilna Hebrew against a printed page scan",
+  "Rashi's source citations in other tractates (Gittin 2a, Shabbat, Nedarim, Rosh HaShana) against those pages"
+ ]
+}

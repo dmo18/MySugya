@@ -1,0 +1,290 @@
+{
+ "reviewId": "mc1-71b-c4",
+ "daf": "71b",
+ "pageReading": "L1: end of the answer from 71a (Rav Huna bar Tachlifa in Rav's name): one for marrying a woman to him, one for removing a woman from him. L2-3: Rav Yosef: Babylonian speech suffices to marry; nowadays with deceivers we are concerned. L3-13: Ze'eiri avoids marrying R. Yochanan's daughter; carries him over water; R. Yochanan asks why, raises the Mishnah of ten lineages and rejects it (some of each stayed); Gemara: R. Elazar's statement about Ezra escaped him. L13-29: Ulla asks Rav Yehuda why his son is unmarried; do we know our origins (Lam 5:11; Amos 6:4 per R. Yosei b. R. Chanina; R. Abbahu ridicules via Amos 6:7 and reads wife exchange). L29-31: what to do: follow silence. L31-33: Rav: silence of Babylonia is its lineage; Rav's check at Bar Shapi Chala was of silence. L34-37: Rav Yehuda in Rav's name: two people quarrelling; R. Yehoshua b. Levi: two families. L37-39: Rav Pappa Sava in Rav's name: Babylonia healthy, Mishon dead, Media sick, Eilam dying. L39-50: borders: width (Azak/Yo'ani), upper Tigris (Bagda and Avna / Mushekanei, included, via R. Chiyya b. Abba), lower Tigris (Rav Shmuel: lower Appamya; two Appamyas), upper Euphrates (Rav, Shmuel, R. Yochanan); Abaye or Rav Yosef cursed over Rav's; whether also Shmuel's, two answers. L51: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "אמר רב יוסף כל שסיחתו בבבל"
+   },
+   "problem": "The step's statement is Rav Yosef's, not the unnamed Gemara's.",
+   "fix": "Rav Yosef"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "והאידנא דאיכא רמאי חיישינן"
+   },
+   "problem": "The page states no general rule about doubts; it even distinguishes marrying from removing a woman.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited to the Gemara)",
+   "quote": "The Gemara states: which woman is of good lineage.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "איזו אשה מיוחסת"
+   },
+   "problem": "These words are Rashi's explanation; the Gemara does not say them.",
+   "fix": "Rashi explains: which woman is of good lineage."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[3].text",
+    "sugyot[3].argumentFlow[4].text",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     36
+    ],
+    "quote": "ראית שתי משפחות המתגרות"
+   },
+   "problem": "The page speaks of two people (Rav) and two families (Rabbi Yehoshua ben Levi), not three.",
+   "fix": "two people / two families"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line derived by the write-up",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "אמר רב שתיקותיה דבבל"
+   },
+   "problem": "The page states no halachic ruling here; these are statements of Rav and an explanation of his check.",
+   "fix": "Leave finalRuling empty, or state it only as Rav's statement."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "people born of certain permitted unions",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "ממזרים גמורים כולם"
+   },
+   "problem": "A mamzer is born of a forbidden union, not a permitted one.",
+   "fix": "people born of certain forbidden unions"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[4].speaker",
+    "sugyot[4].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Shmuel bar Abba",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "והאמר רבי חייא בר אבא אמר"
+   },
+   "problem": "The one who reports Shmuel's statement is Rabbi Chiyya bar Abba.",
+   "fix": "Rabbi Chiyya bar Abba"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[6].speaker",
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Chiyya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "אמר רב שמואל עד אפמייא"
+   },
+   "problem": "The border below on the Tigris is named by Rav Shmuel, not Rabbi Chiyya.",
+   "fix": "Rav Shmuel"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English belongs to another Rashi line)",
+   "quote": "the two rivers and also further on, from the Tigris to",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "להשיאו אשה. סתמא בעי בדיקה"
+   },
+   "problem": "The English does not translate this line at all; it matches Rashi line 49.",
+   "fix": "\"To marry a woman to him\" - an unspecified case needs checking. \"To remove a woman from him\" - one whom he has already married,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English belongs to another Rashi line)",
+   "quote": "\"To marry a woman to him\" - an unspecified case needs checking.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49
+    ],
+    "quote": "שני הנהרות ועוד להלן"
+   },
+   "problem": "The English does not translate this line at all; it matches Rashi line 1.",
+   "fix": "the two rivers and also further on, from the Tigris to"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English belongs to another Rashi line)",
+   "quote": "for lineage. \"To the River Azak,\" \"to the River Yo'ani\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "ולא היה חפץ בה"
+   },
+   "problem": "The English does not translate this line at all; it matches Rashi line 31.",
+   "fix": "my daughter\" - and he [Ze'eiri] did not want her, because"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English belongs to another Rashi line)",
+   "quote": "my daughter\" - and he [Ze'eiri] did not want her, because",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "עד נהר עזק עד נהר יואני"
+   },
+   "problem": "The English does not translate this line at all; it matches Rashi line 5.",
+   "fix": "for lineage. \"To the River Azak,\" \"to the River Yo'ani\" -"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English belongs to another Rashi line)",
+   "quote": "the Tigris and outward, how far does the width",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "מחזיק בבבל במיוחסים"
+   },
+   "problem": "The English does not translate this line at all; it matches Rashi line 45.",
+   "fix": "presume Babylonia to be among those of good lineage, as we learned (above,"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English belongs to another Rashi line)",
+   "quote": "presume Babylonia to be among those of good lineage, as we learned (above,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "חדקל ולחוץ עד היכן מתפשט"
+   },
+   "problem": "The English does not translate this line at all; it matches Rashi line 10.",
+   "fix": "the Tigris and outward, how far does the width"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 190,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Vocabulary of other amudim (71a topic ids in requiresUnderstanding and relatedSugyot) beyond the context lines shown."
+ ]
+}

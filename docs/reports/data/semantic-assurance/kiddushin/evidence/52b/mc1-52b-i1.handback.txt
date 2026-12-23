@@ -1,0 +1,5 @@
+Ruled all 53 findings from the four reviews; rulings are in /tmp/adj/mc1-52b-i1/rulings.json.
+52 rejected: the clean packet text is correct at those paths, so each finding describes only a planted change.
+1 confirmed: mc1-52b-d2 F14, S3, owner layer, the typo "The was" in Sefaria's English on l08 (already project-corrected in packet-v2).
+No ledger defects were listed, so ledgerRulings is empty.
+mc1-52b-i1: CONFIRMED=1 REJECTED=52 SPILLOVER=0 LEDGER S1=0 S2=0 S3=0 NONE=0

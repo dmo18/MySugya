@@ -1,0 +1,290 @@
+{
+ "reviewId": "mc1-74a-c1",
+ "daf": "74a",
+ "pageReading": "Lines 1-3: continuing the seller from 73b, the Gemara asks to see whose money he took; the case is where he took from both, one willingly and one not, and it is unknown which. 3-6: a judge is believed to say whom he found in the right only while the litigants stand before him. 7-8: let us see who holds the verdict; it was torn; let them be judged again; it was a case of judges' discretion. 9-12: Rav Nachman: three are believed about a firstborn, midwife at once, mother seven days, father always, as a baraita reads yakir, he makes him recognized to others. 12-15: from here Rabbi Yehuda says a man is believed that this is his firstborn, and likewise that this is the son of a divorced woman or chalutza; the Sages say he is not believed (Rashi: about the latter). 15-32: Abba Shaul called a shetuki beduki. If his mother is examined and believed, that is Rabban Gamliel, already taught in a Mishnah (pregnant woman; Rabban Gamliel and Rabbi Eliezer believe her, Rabbi Yehoshua does not; Rav Yehuda in the name of Shmuel rules like Rabban Gamliel). Answer: one for her, one for her daughter; that fits only the view that the one who makes her fit makes her daughter unfit. For the other view, Abba Shaul goes further, even where most are unfit. Rava: the halacha follows Abba Shaul. 32-37: Mishnah: all barred from the congregation may marry one another; Rabbi Yehuda forbids; Rabbi Eliezer permits definite with definite and forbids any pairing with a doubt; the doubtful are shetuki, asufi and Kuti. 37-46: Gemara: who are \"all\"? The first clause already permitted mamzerim, netinim, shetukim and asufim. What does Rabbi Yehuda forbid? Not definite with doubtful, since Rabbi Eliezer says that, implying Rabbi Yehuda does not hold so; not a convert with a mamzeret, since the Mishnah speaks of those barred from the congregation. 46: Rav Yehuda begins to speak; 47 is the catchword. Both questions are left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[0].item",
+    "sugyot[0].visualizableElements[2].item",
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "A seller holding three payments, one from each of three people. ... three litigants stand before him ... The other three are about the judge's verdict.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "לא צריכא דנקט מתרוייהו"
+   },
+   "problem": "The seller took money from both of two people (one payment willing, one unwilling), and the judge speaks of two litigants (\"this one\" and \"this one\", line 4). After the money question only two questions about the verdict follow (who holds it, line 7; judge again, line 8), not three.",
+   "fix": "Two payments, one from each of two people; two litigants; \"The other two are about the judge's verdict.\""
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].misconceptions[1].correction",
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehuda says that three people are believed about a firstborn",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     9
+    ],
+    "quote": "אמר רב נחמן שלשה נאמנין על הבכור"
+   },
+   "problem": "The list of three people and their times is Rav Nachman's, not Rabbi Yehuda's. It also contradicts the page summary, which names Rav Nachman.",
+   "fix": "Name Rav Nachman as the speaker of the list and the times in all these fields."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[1].question",
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "From here Rav Nachman said that a man is believed to say",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     12
+    ],
+    "quote": "מכאן א\"ר יהודה נאמן אדם לומר"
+   },
+   "problem": "The inference \"from here a man is believed\", extended to the son of a divorced woman or a chalutza, and the dispute with the Sages belong to Rabbi Yehuda, not Rav Nachman. The step's own source note says \"from here Rabbi Yehuda said\".",
+   "fix": "Name Rabbi Yehuda as the speaker of the inference and as the Sages' opponent in all these fields."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "A baraita says that a pregnant woman who names a priest as the father",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     19
+    ],
+    "quote": "דתנן היתה מעוברת ואמרו"
+   },
+   "problem": "The source is introduced by \"ditnan\", so it is a Mishnah, not a baraita. The argument step for the same lines correctly says \"citing a Mishnah\", so the screen contradicts itself.",
+   "fix": "A Mishnah says that a pregnant woman who names a priest as the father ..."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[9].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara, citing a Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "אמר רבא הלכה כאבא שאול"
+   },
+   "problem": "The ruling that the halacha follows Abba Shaul is spoken by Rava. It is not a Mishnah.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     36
+    ],
+    "quote": "וספיקן בספיקן אסור"
+   },
+   "problem": "The Mishnah only records Rabbi Eliezer's view beside two others. Nothing on the page speaks of later practice or acceptance.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: For Rabbi Eliezer",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "רבי יהודה אוסר רבי אליעזר אומר ודאן בודאן מותר"
+   },
+   "problem": "The Mishnah lists three views and decides nothing; the topic's own resolution says so. One side of an undecided dispute is presented as the halacha.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "are forbidden to enter into marriage with one another",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "ממזירי ונתיני שתוקי ואסופי מותרים לבא זה בזה"
+   },
+   "problem": "The quoted first clause says that these groups are permitted to marry one another, not forbidden.",
+   "fix": "\"Mamzerim and netinim, shetukim and asufim are permitted to enter into marriage with one another.\""
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "definite congregation he may not enter, but into a doubtful congregation he may enter",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46,
+     46
+    ],
+    "quote": "ואין רוב העיר משיאין לכהונה"
+   },
+   "problem": "The English is that of Rashi line 52. This line says that most of the city do not marry into the priesthood.",
+   "fix": "where most of the city do not marry into the priesthood."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "where most of the city do not marry into the priesthood",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52,
+     52
+    ],
+    "quote": "ודאי לא יבא אבל בקהל ספק יבא"
+   },
+   "problem": "The English is that of Rashi line 46. This line is the derivation about a definite and a doubtful congregation.",
+   "fix": "definite congregation he may not enter, but into a doubtful congregation he may enter."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 opposite of the Hebrew",
+   "quote": "And Rabbi Yehuda permits",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54,
+     54
+    ],
+    "quote": "ורבי יהודה אוסר"
+   },
+   "problem": "The Hebrew says that Rabbi Yehuda forbids.",
+   "fix": "\"And Rabbi Yehuda forbids\" - in the Gemara it explains"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[67].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 opposite of the Hebrew",
+   "quote": "in any other matter we have not heard that he agrees with regard to",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     67,
+     67
+    ],
+    "quote": "ובמידי אחרינא לא שמעינן דפליג לענין"
+   },
+   "problem": "The Hebrew says we have not heard that he disagrees (deplig) in any other matter of lineage. \"Agrees\" reverses it.",
+   "fix": "and in any other matter we have not heard that he disagrees with regard to"
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-074a-l40].en"
+   ],
+   "severity": "S3",
+   "rule": "bold words the Hebrew does not have",
+   "quote": "to marry with those with definite flaws, and it is prohibited for those",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-074a-l40",
+    "quote": "וַדָּאָן\nבִּסְפֵיקָן, וּסְפֵיקָן בִּסְפֵיקָן – אָסוּר"
+   },
+   "problem": "The English gives in bold, as translated words, a case of doubtful with definite that this segment's Hebrew does not have: the quotation here has only definite with doubtful and doubtful with doubtful. The case does stand in the Mishnah itself (line 35), so the content is not false.",
+   "fix": "Drop the clause \"for those whose flaws result from an uncertainty to marry with those with definite flaws\", or put it outside bold.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 567,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Whether the linked topic kiddushin-073b-s05 exists and matches its description (not in the packet).",
+  "The content of the Ketubot pages that Rashi and the shown English cite (not in the packet).",
+  "The Hebrew letters against a printed Vilna page."
+ ]
+}

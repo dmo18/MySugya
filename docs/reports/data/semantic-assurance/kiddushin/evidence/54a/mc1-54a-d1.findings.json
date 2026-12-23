@@ -1,0 +1,279 @@
+{
+ "reviewId": "mc1-54a-d1",
+ "daf": "54a",
+ "pageReading": "Lines 1-5: continuing Rav (named at the foot of 53b): we reviewed all sides of Rabbi Meir and did not find that consecrated property keeps its holiness when used unwittingly and loses it when used intentionally; our Mishnah is about priestly tunics not worn out, given to be benefited from since the Torah was not given to angels. Lines 5-7: challenge from Rabbi Meir's teaching of misuse with worn-out tunics; answer: only worn out. Lines 7-10: Rabbi Yehuda: misuse with new shekels, not old; Rabbi Meir: also old, for there is misuse with the remainder of the chamber. Lines 10-15: why, since the city wall comes from it (Mishnah), say it was given to be benefited from. Lines 15-16: say Rabbi Yehuda, not Rabbi Meir. Lines 16-19: Rabbi Yishmael bar Rabbi Yitzchak: misuse with fallen stones of Jerusalem, words of Rabbi Meir; again say Rabbi Yehuda. Lines 19-23: does Rabbi Yehuda hold Jerusalem is consecrated? In the Mishnah he says one who says 'Jerusalem' said nothing. Lines 23-25: if because he did not say 'like', a baraita says the same of 'like Jerusalem' until he vows by something offered there. Line 26: catchword; the question is open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "in the following year and puts it into this chest,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "כלומר אע\"פ ששנינו לר\"מ בשוגג"
+   },
+   "problem": "The English belongs to Rashi line 28 (the old-shekels chest). This line opens Rashi's comment on 'we reviewed all sides of Rabbi Meir'.",
+   "fix": "\"We reviewed all sides of Rabbi Meir's words\" etc. - meaning: although we learned that according to Rabbi Meir, when it was unwitting,"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "We reviewed all sides of Rabbi Meir's words\" etc. - meaning: although we learned that according to Rabbi Meir, when it was unwitting,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28,
+     28
+    ],
+    "quote": "לשנה הבאה ונותנן לתוך שופר זה"
+   },
+   "problem": "The English belongs to Rashi line 1. This line says he brings last year's shekel in the following year and it goes into this chest.",
+   "fix": "in the following year and puts it into this chest,"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "that people should be so careful as not to benefit from the wall, by sitting in its shade and upon it. Rather, you are forced to say [that]",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     4
+    ],
+    "quote": "במזיד ואין מתחלל בשוגג אלא בין בשוגג בין במזיד מתחלל"
+   },
+   "problem": "The English belongs to Rashi line 40 (the wall). This line says the property loses its holiness whether unwittingly or intentionally.",
+   "fix": "intentionally and does not lose it unwittingly. Rather, whether unwittingly or intentionally, it loses its holiness, and they do not stand,"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "intentionally and does not lose it unwittingly. Rather, whether unwittingly or intentionally, it loses its holiness, and they do not stand,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40,
+     40
+    ],
+    "quote": "שיהיו זריזים מליהנות מן החומה לישב בצילה"
+   },
+   "problem": "The English belongs to Rashi line 4. This line speaks of people taking care not to benefit from the wall by sitting in its shade.",
+   "fix": "that people should be so careful as not to benefit from the wall, by sitting in its shade and upon it. Rather, you are forced to say [that]"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word (communal / individual), P7",
+   "quote": "for they, for individual offerings,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31,
+     31
+    ],
+    "quote": "שהרי לקרבנות צבור הן"
+   },
+   "problem": "Rashi says communal offerings (korbanot tzibbur), not individual ones.",
+   "fix": "that are new\" - for they, for communal offerings,"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word (communal / individual)",
+   "quote": "new shekels stand for individual offerings",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "לקרבנות צבור הן עומדין"
+   },
+   "problem": "Rashi says the new shekels stand for communal offerings.",
+   "fix": "Rashi explains that new shekels stand for communal offerings"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S2",
+   "rule": "P15; S1 wrong speaker considered",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     3
+    ],
+    "quote": "ומשנתינו בכתנות כהונה שלא בלו"
+   },
+   "problem": "This sentence continues Rav's statement that opens the amud; no new speaker comes between. Steps 1 and 3 of the same topic label the same statement 'Rav (continued from 53b)', so the screen contradicts itself.",
+   "fix": "Rav (continued from 53b)",
+   "doubt": true
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     12
+    ],
+    "quote": "ואמאי נימא הואיל וניתנו ליהנות"
+   },
+   "problem": "Nothing on the page speaks of later practice; line 10 to 12 is only a question.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited to the Gemara)",
+   "quote": "The Gemara states that it is Rabbi Yehuda who says that one commits misuse with the old ones, and that he holds: although priestly tunics were given to the priests to benefit from after the service",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42,
+     44
+    ],
+    "quote": "דקסבר אע\"פ שניתנו כתנות כהונה ליהנות לכהנים לאחר"
+   },
+   "problem": "The Gemara says only 'do not say Rabbi Meir, say Rabbi Yehuda'. The rest is Rashi's explanation (lines 42 to 44).",
+   "fix": "Rashi explains that it is Rabbi Yehuda who says that one commits misuse with the old ones, and that he holds: ..."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name, P8",
+   "quote": "Rabbi Yishmael bar Rabbi Meir",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "אמר ר' ישמעאל בר רבי יצחק"
+   },
+   "problem": "The baraita is taught by Rabbi Yishmael bar Rabbi Yitzchak.",
+   "fix": "Rabbi Yishmael bar Rabbi Yitzchak"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "in the words of Rabbi Yitzchak ... do not say Rabbi Yitzchak ... these are the words of Rabbi Yitzchak",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     18
+    ],
+    "quote": "מועלים בהם דברי ר\"מ לא תימא ר\"מ אלא"
+   },
+   "problem": "The statement is Rabbi Meir's, and the Gemara says 'do not say Rabbi Meir'. Rabbi Yitzchak is only the father of the one who reports it. The step's own source notes say Rabbi Meir.",
+   "fix": "in the words of Rabbi Meir; do not say Rabbi Meir, say Rabbi Yehuda"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three teachings about vows in Rabbi Yehuda's name",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     25
+    ],
+    "quote": "והתניא ר' יהודה אומר כל האומר כירושלים"
+   },
+   "problem": "The page brings two such teachings, one in a Mishnah (lines 21 to 23) and one in a baraita (24 to 25); the field itself then lists only two.",
+   "fix": "The two teachings about vows in Rabbi Yehuda's name"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: On this amud, the Gemara is left with a question",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "אי ר' יהודה ירושלים מי מיקדשא"
+   },
+   "problem": "No halacha is stated in these lines, and the topic's own resolution says the question is left standing.",
+   "fix": "Leave empty."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 341,
+  "rashiLinesChecked": 49,
+  "segmentsChecked": 9
+ },
+ "notChecked": [
+  "The exact Mishnah and Tosefta reference numbers in the shown Sefaria English (Shekalim 4:2, Nedarim 10b, Tosefta Nedarim 1:6): those texts are not in the packet."
+ ]
+}

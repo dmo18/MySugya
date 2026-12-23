@@ -1,0 +1,231 @@
+{
+ "reviewId": "mc1-72b-c2",
+ "daf": "72b",
+ "pageReading": "Lines 1-6: end of Rabbi's dying words (today sitting in Abraham's lap; today Rav Yehuda born), then the Master's chain of deaths and births and the teaching with Ecclesiastes 1:5. 7-8: Eli and Samuel (I Sam 3:3). 8-9: Lam 1:17, Rav Yehuda: Homanya to Pum Nahara. 9-22: Ezek 11:13; Rav and Shmuel, for good or evil; governor of Meishan and Pelatiah; twenty-five men (Ezek 11:1, 8:16). 22-28: attempt to show Shmuel said for evil (Mushkanei, Meishon), rejected: ownerless slave is not called a slave. 29-35: Shmuel: the Mishnah is Rabbi Meir, Sages presume all lands fit; Ameimar permits Rav Huna bar Natan a Mechoza woman; Rav Ashi objects; Ameimar had it from Rav Zevid of Nehardea. 35-41: baraita, mamzerim and netinim pure in future (R. Yosei) or not (R. Meir); Zech 9:6 via Rav Yosef. 41-43: halakha like R. Yosei; Rav Yosef on Elijah. 43-46: baraita, convert and mamzeret; priest's daughter; five congregations, continues on 73a.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "in servitude: \"Do I not know that their backs",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "דורות אחרונים בימי רב נחמן בר יצחק"
+   },
+   "problem": "The line says Rav Adda lived into later generations, in the days of Rav Nachman bar Yitzchak (Bava Batra); the English is that of a different line (entry 20).",
+   "fix": "later generations, in the days of Rav Nachman bar Yitzchak, as we say in Bava Batra"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "later generations, in the days of Rav Nachman bar Yitzchak, as we say in Bava Batra",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "לעבדות: איני יודע שאחוריהם"
+   },
+   "problem": "The line says \"into servitude: 'Do I not know that their backs\"; the English is that of entry 4.",
+   "fix": "into servitude: \"Do I not know that their backs"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "(page 39b): \"I have given up hope of so-and-so my slave.\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "סנחריב בבבל והיו מצירים לישראל"
+   },
+   "problem": "The line says Sennacherib settled them in Babylonia and they oppressed Israel; the English is that of entry 36.",
+   "fix": "by Sennacherib in Babylonia, and they would oppress the Jews"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "by Sennacherib in Babylonia, and they would oppress the Jews",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "נתייאשתי מפלוני עבדי"
+   },
+   "problem": "The line says \"(page 39b): I have given up hope of so-and-so my slave\"; the English is that of entry 13.",
+   "fix": "(page 39b): \"I have given up hope of so-and-so my slave.\""
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S1/S2 wrong number",
+   "quote": "The page opens with three short sayings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "היום יושב בחיקו של אברהם היום נולד רב"
+   },
+   "problem": "The page opens with two 'today' sayings (sitting in Abraham's lap; Rav Yehuda's birth), and the field itself lists only two.",
+   "fix": "The page opens with two short sayings",
+   "doubt": true
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "reads three verses as saying that the new righteous person comes before the earlier one is gone",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     8
+    ],
+    "quote": "ובא השמש עד שלא כבתה שמשו של עלי"
+   },
+   "problem": "Only two verses support this teaching (Ecclesiastes 1:5 and I Samuel 3:3); the Lamentations verse is about foes around Jacob.",
+   "fix": "reads two verses as saying that the new righteous person comes before the earlier one is gone"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion: A righteous person does not leave the world until a righteous person like him has been created.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "ללמדך שאין צדיק נפטר מן העולם"
+   },
+   "problem": "An aggadic teaching is presented as a halakhic ruling; the page states no ruling here.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yehuda in the name of Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "והא בי רב כהנא לא מתני הכי"
+   },
+   "problem": "The step reports Rashi's explanation of what the three schools taught (that they did not teach it in Shmuel's name), so Rav Yehuda in the name of Shmuel is not the speaker of this step.",
+   "fix": "Rashi"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "mamzerim (children of certain permitted unions)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44
+    ],
+    "quote": "גר נושא ממזרת"
+   },
+   "problem": "A mamzer is born of certain forbidden unions, not permitted ones; the page's other fields say forbidden.",
+   "fix": "mamzerim (children of certain forbidden unions)"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "חמשה קהלי כתיבי"
+   },
+   "problem": "Nothing on the page says anything about doubts or a general rule of stringency.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that although priests may not marry a convert, a freed maidservant or a chalala",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45
+    ],
+    "quote": "וחלל מותרים בכהנת"
+   },
+   "problem": "The Gemara says only that these men are permitted to marry a priest's daughter; the explanation about priests and fit daughters of priests is Rashi's.",
+   "fix": "Rashi explains that although priests may not marry a convert, a freed maidservant or a chalala, the fit daughters of priests were not forbidden to marry such men."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 200,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Tosefta citations in the shown English and the Bava Batra, Sanhedrin, Gittin and Yevamot page references in Rashi were not looked up outside the packet.",
+  "Verse wording and numbering were checked from memory only."
+ ]
+}

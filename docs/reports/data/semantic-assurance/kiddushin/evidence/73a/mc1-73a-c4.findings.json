@@ -1,0 +1,277 @@
+{
+ "reviewId": "mc1-73a-c4",
+ "daf": "73a",
+ "pageReading": "Lines 1-3: the Gemara (continuing 72b, R. Yosei's five 'congregation') assigns them: priests, Levites, Israelites, mamzer with shetuki, shetuki with Israelite; converts not called a congregation. 3-13: three explanations of R. Yehuda (priests and Levites from one; or the two doubt permissions from one verse; or all needed and he learns from 'one statute', which R. Yosei says is interrupted). 13-16: baraita clause on convert, freed slave, chalal supports Rav. 16-26: R. Zeira pelted; Rava teaches both in Mechoza; halacha permits both. 26-35: Rava: shetuki fit by Torah law (majority, fixed, only definite mamzer barred); Sages' decree on sister rejected; higher lineage standard. 35-43: Rava: foundling likewise fit, same structure, higher standard. 43-44: Rava bar Rav Huna begins on a child found circumcised; cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].argumentFlow[0].speaker",
+    "sugyot[3].argumentFlow[0].text",
+    "sugyot[3].argumentFlow[1].speaker",
+    "sugyot[3].argumentFlow[2].speaker",
+    "sugyot[3].argumentFlow[3].speaker",
+    "sugyot[3].misconceptions[0].correction",
+    "sugyot[3].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P8",
+   "quote": "Rav Huna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "ואמר רבא דבר תורה"
+   },
+   "problem": "The statement that a foundling is fit by Torah law, and its reasoning, is Rava's, not Rav Huna's.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].argumentFlow[11].speaker",
+    "sugyot[3].argumentFlow[11].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P8",
+   "quote": "Rav Huna bar Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "אמר רבא בר רב הונא"
+   },
+   "problem": "The closing statement is by Rava bar Rav Huna; the names are reversed.",
+   "fix": "Rava bar Rav Huna"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "מעלה עשו ביוחסים"
+   },
+   "problem": "The topic's lines state no halachic ruling formula; the page does not say the halacha follows this.",
+   "fix": "Rava states that by Torah law a foundling is fit; the Sages called him unfit as a higher standard for lineage."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "a child of certain permitted unions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "לא יבא ממזר בקהל"
+   },
+   "problem": "A mamzer is born of a forbidden union, not a permitted one.",
+   "fix": "a child of certain forbidden unions"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 false; beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "ספק יבא"
+   },
+   "problem": "The page states no such rule here, and it rules leniently on doubt: a doubtful mamzer may enter.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that his mother is known to be unmarried",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56
+    ],
+    "quote": "דכיון דמכירים את אמו דפנויה"
+   },
+   "problem": "That his mother is known and unmarried, and that the unfit are mamzerim and relatives, is Rashi's explanation; the Gemara does not say it.",
+   "fix": "Rashi explains that his mother is known to be unmarried, and that the unfit minority are men such as mamzerim and relatives."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[10].text",
+    "sugyot[2].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     63
+    ],
+    "quote": "אי נמי שתוקי מילתא דלא שכיחא"
+   },
+   "problem": "Rashi gives two explanations, not three (and the text itself lists two); the graphic likewise names only two columns.",
+   "fix": "two explanations; two columns"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "That is to say, for these two expositions two",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "דרשינן בקהל ודאי הוא דלא יבא"
+   },
+   "problem": "This English belongs to line 32; line 11 says 'we expound: it is a definite congregation that he may not enter'.",
+   "fix": "we expound it: it is a definite congregation that he may not enter"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "we expound it: it is a definite congregation that",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "כלומר להנך תרתי דרשות תרי"
+   },
+   "problem": "This English belongs to line 11; line 32 says 'that is to say, for these two expositions two'.",
+   "fix": "That is to say, for these two expositions two"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "'congregation' they are derived\" - For they are one tribe, and it is not right",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "כדלקמן שמא ישא אחותו מאביו"
+   },
+   "problem": "This English belongs to line 20; line 17 says 'as is said below: perhaps he will marry his sister from his father'.",
+   "fix": "as is said below: perhaps he will marry his sister from his father."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "as is said below: perhaps he will marry his sister from his father.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "דשבט אחד הם ואין"
+   },
+   "problem": "This English belongs to line 17; line 20 says the two are derived from one 'congregation', for they are one tribe.",
+   "fix": "'congregation' they are derived - For they are one tribe, and it is not right"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "P7; reversed term",
+   "quote": "married someone forbidden to her",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61
+    ],
+    "quote": "שנשאת למותר לה"
+   },
+   "problem": "Rashi says she married someone permitted to her.",
+   "fix": "married someone permitted to her"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[6].speaker"
+   ],
+   "severity": "S3",
+   "rule": "same-screen consistency",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "ומה טעם אמרו שתוקי פסול"
+   },
+   "problem": "The question (step 6) is labelled Gemara but its answer is labelled Rava, although no new speaker is named; the parallel answer for the foundling is labelled Gemara.",
+   "fix": "Gemara",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 704,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Printed Hebrew letters against a Vilna scan"
+ ]
+}
