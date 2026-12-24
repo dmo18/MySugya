@@ -1,6 +1,6 @@
 // Kiddushin diagrams, one per sugya id. Every fact is from that sugya's Gemara
 // or from Rashi on it (named in the picture).
-import { INK, CARD, MUTED, RED, BLUE, GREEN, SAND, STONE, text, lines, title, rect, card, dot, path, person, sheep } from './kit.mjs';
+import { INK, CARD, MUTED, RED, BLUE, GREEN, SAND, GOLD, STONE, text, lines, title, rect, card, dot, path, person, sheep } from './kit.mjs';
 
 export default {
   'kiddushin-055a-s01': {
@@ -172,6 +172,33 @@ export default {
         + names.map((n, i) => (i ? path(`M60 ${y0 + i * h}H1140`, { stroke: SAND, sw: 3 }) : '') + text(60, y0 + i * h + 38, n, { weight: 700 })).join('')
         + bar(380, 0, 2, BLUE) + bar(640, 1, 5, GREEN) + bar(900, 4, 9, RED)
         + lines(60, 724, ['Shetuki: knows his mother, not his father.', 'Asufi: gathered from the market, knows neither.'], { gap: 44, weight: 600, size: 32 });
+    },
+  },
+
+  'kiddushin-017a-s02': {
+    alt: 'The gift to a Hebrew slave who goes free, in three opinions. Rabbi Meir: fifteen sela, five each from the flock, the threshing floor and the winepress. Rabbi Yehuda: thirty, like the thirty of a slave. Rabbi Shimon: fifty, like the fifty of valuations.',
+    draw() {
+      const coins = (x, y, n, fill, per = 25) => Array.from({ length: n }, (_, i) => dot(x + (i % per) * 30, y + Math.floor(i / per) * 32, 12, fill)).join('');
+      return title('The gift to a Hebrew slave who goes free')
+        + card(36, 106, 1128, 256) + text(60, 158, 'R. Meir: 15 sela', { weight: 700, size: 38 }) + text(1140, 158, '5 of each, like redeeming a firstborn', { anchor: 'end', size: 32, fill: MUTED })
+        + [['flock', GREEN], ['threshing floor', GOLD], ['winepress', RED]].map(([s, c], i) => coins(74, 200 + i * 52, 5, c) + text(240, 212 + i * 52, `5 from the ${s}`, { weight: 600 })).join('')
+        + card(36, 376, 1128, 142) + text(60, 428, 'R. Yehuda: 30 sela', { weight: 700, size: 38 }) + text(1140, 428, 'like the thirty of a slave', { anchor: 'end', size: 32, fill: MUTED }) + coins(74, 476, 30, BLUE, 35)
+        + card(36, 532, 1128, 166) + text(60, 584, 'R. Shimon: 50 sela', { weight: 700, size: 38 }) + text(1140, 584, 'like the fifty of valuations', { anchor: 'end', size: 32, fill: MUTED }) + coins(74, 626, 50, INK, 35)
+        + text(60, 752, 'R. Meir: less of one kind and more of another is fine, if it is 15.', { weight: 600 });
+    },
+  },
+
+  'kiddushin-060a-s02': {
+    alt: 'A stepped stack of bricks, staggered so that part of the brick below stays free for the next. In the same way, says Rav Mesharshiya, the betrothals of many men in a row, each made “from now and after” some days, can all take hold, because each leaves room for the next.',
+    draw() {
+      const brick = (x, y, s, fill) => rect(x, y, 300, 74, fill, { sw: 4, rx: 4 }) + text(x + 150, y + 49, s, { anchor: 'middle', weight: 700, fill: '#fff' });
+      return title('“Even a hundred take hold of her”')
+        + lines(60, 142, ['Each man says: “from now', 'and after so many days”'], { weight: 700, fill: BLUE, gap: 44 })
+        + brick(90, 420, 'first man', RED) + brick(240, 346, 'second man', BLUE) + brick(390, 272, 'third man', GREEN) + brick(540, 198, 'fourth man', '#7a5a2e') + text(720, 178, '… and so on', { weight: 700 })
+        + [[390, 0, 300], [690, 0, 300], [990, 0, 150], [540, 1, 300], [840, 1, 300], [690, 2, 300], [990, 2, 150], [840, 3, 300]].map(([x, i, w]) => rect(x, 420 - i * 74, w, 74, STONE, { sw: 4, rx: 4 })).join('')
+        + path('M60 496H1160', { sw: 8 })
+        + lines(60, 562, ['R. Yochanan: even a hundred such betrothals take hold.', 'Rav Mesharshiya: like a row of bricks, each leaves room for the next.'], { gap: 48, weight: 600, size: 33 })
+        + lines(60, 678, ['Rashi: the bricks are staggered, so part of the one below stays free.', 'So each man found free time for his betrothal, and all forbid her.'], { gap: 48, size: 33 });
     },
   },
 };
