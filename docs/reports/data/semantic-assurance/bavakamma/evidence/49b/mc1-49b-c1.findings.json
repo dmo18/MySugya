@@ -1,0 +1,278 @@
+{
+ "reviewId": "mc1-49b-c1",
+ "daf": "49b",
+ "pageReading": "Lines 1-15: end of the reply from 49a (read: she acquired). Is it a dispute of tannaim? A Jewish woman married to a convert, pregnant and injured: in his lifetime the payment for offspring is his; after his death one baraita says liable, one exempt. For Rabbah surely tannaim; for Rav Chisda, no: Rabbis versus Rabban Shimon ben Gamliel (half in his lifetime, all after death), or both are Rabban Shimon ben Gamliel, one on the increase and one on the payment for offspring. Objection: learn one from the other; answer: she has a share in the increase and none in the payment. Lines 15-22: Rav Yeiva the Elder asks Rav Nachman about one who takes hold of a convert's documents: is his mind on the land only or on the document too? Rav Nachman: does he need it to cover his flask? Rav Yeiva: yes, to cover. Lines 22-35: Rabbah's two rulings on collateral: a Jew's collateral held by a convert who died is taken from the one who seized it since the lien lapsed; a convert's collateral held by a Jew is split between the holder (his money) and the seizer (the rest). Why does his courtyard not acquire? He is not present. Halacha: when it is not in his courtyard he does not acquire (Rashi: the collateral). Lines 35-37: Mishnah, three pits, liable. Lines 38-47: baraita, Rabbi Yishmael and Rabbi Akiva on the pit stated in the Torah; Rabbah: all agree on the public domain, from the two verbs open and dig; they disagree only (cut off, catchword).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "דמי ולדות דלא שייכא ידה בגוייהו לא זכיא בהו כלל"
+   },
+   "problem": "The lines give an answer (\"they said: no\") that defends one way of explaining the baraitot. Nothing in lines 1 to 15 states a halacha, so a bottom line saying the halacha follows it is invented.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Nachman",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "בעי מיניה רב ייבא סבא מר\"נ"
+   },
+   "problem": "The two Sages are exchanged through the whole topic. Rav Yeiva the Elder asks Rav Nachman; the topic says Rav Nachman the Elder asks Rav Yeiva, and gives the flask reply to Rav Yeiva. It also contradicts the page summary and the shown English.",
+   "fix": "Rav Yeiva the Elder is the asker (steps 1, 2, 3 and the final \"to cover, to cover\"); Rav Nachman gives the reply \"Answer me, my master: does he need it to cover the mouth of his flask?\" Correct every listed field."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three rulings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "אמר רבה משכונו של ישראל ביד גר"
+   },
+   "problem": "Rabbah gives two rulings on lines 22 to 28: a Jew's collateral held by a convert, and a convert's collateral held by a Jew. The same fields then describe only two.",
+   "fix": "\"Rabbah gives two rulings\" and \"The two rulings are mirror images\"."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "divided in three parts",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "זה קנה כנגד מעותיו וזה קנה את השאר"
+   },
+   "problem": "The collateral is divided in two: up to the value of the lender's money, and the rest. The item itself lists only two parts.",
+   "fix": "A convert's collateral divided in two parts: the value of the lender's money, and the rest"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "ברה\"י ופתחו לרה\"י אחר חייב"
+   },
+   "problem": "The Mishnah states liability in three pit cases. Neither it nor Rashi mentions a doubt or a general rule of stringency.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "A Mishnah says that one who digs a pit",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38
+    ],
+    "quote": "ת\"ר החופר בור ברה\"י"
+   },
+   "problem": "The words are introduced by \"the Sages taught\" in the Gemara, so this is a baraita, not a Mishnah. The topic's own steps call it a baraita.",
+   "fix": "A baraita says that one who digs a pit"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita, Rabbi Akiva",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "אמר רבה בבור ברה\"ר כ\"ע לא פליגי דמיחייב"
+   },
+   "problem": "Rabbah says that no one disagrees about a pit in the public domain. It is not Rabbi Akiva's statement in the baraita.",
+   "fix": "Rabbah"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "\"obligated\", is the Rabbis",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "והא דתני פטור רבנן היא"
+   },
+   "problem": "Rashi's word is \"exempt\": the baraita that exempts is the Rabbis. The English says the opposite.",
+   "fix": "\"exempt\", is the Rabbis, who say that all of it belongs to the husband,"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "in the town. \"And the halacha is\" - that which we said, \"that one",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "רבה לא מצי לתרוצי מידי דהא איהו"
+   },
+   "problem": "This English belongs to Rashi line 46. The Hebrew here says that Rabbah cannot explain the baraitot in this way, for he himself said that the woman acquired.",
+   "fix": "Rabbah cannot explain anything [in this way], for he himself"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "Rabbah cannot explain anything [in this way], for he himself",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "בעיר והלכתא הא דאמרינן זה"
+   },
+   "problem": "This English belongs to Rashi line 14. The Hebrew here ends the comment on the lender not being in the town and opens the comment on the halacha.",
+   "fix": "in the town. \"And the halacha is\" - that which we said, \"that one"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[70].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, dropped negative",
+   "quote": "where the ground is his",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     70
+    ],
+    "quote": "דהיינו ברשות הרבים שאין הקרקע שלו"
+   },
+   "problem": "The Hebrew says that the ground is not his. The English drops the negative and reverses Rashi's reason.",
+   "fix": "that is, in the public domain, where the ground is not his."
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-049b-l11].en"
+   ],
+   "severity": "S2",
+   "rule": "added gloss that contradicts Rashi",
+   "quote": "since there is no dispute between them with regard to the payment of compensation for miscarried offspring",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-049b-l11",
+    "quote": "וּמֵרַבָּן שִׁמְעוֹן בֶּן גַּמְלִיאֵל לִישְׁמַע לְרַבָּנַן"
+   },
+   "problem": "Rashi (entries 29 to 33) explains the second inference differently: from Rabban Shimon ben Gamliel, that she acquired his share, learn for the Rabbis that she acquires all of it, because the Rabbis disagree only about the husband's lifetime and not about acquisition at his death. The gloss gives another reason, about the payment for the offspring.",
+   "fix": "since the Rabbis disagree with him only about the husband's lifetime, not about what she acquires at his death",
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[71].en"
+   ],
+   "severity": "S3",
+   "rule": "P1, P7",
+   "quote": "The one responsible for",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     71
+    ],
+    "quote": "בעל"
+   },
+   "problem": "The catchword is the single word \"baal\" (owner of, master of). \"Responsible for\" is taken from the phrase it begins on the next amud, not from the word on this line.",
+   "fix": "Owner of",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 659,
+  "rashiLinesChecked": 71,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page or any outside edition.",
+  "Content of 49a and 50a beyond the context lines in the packet."
+ ]
+}

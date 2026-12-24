@@ -1,0 +1,126 @@
+{
+ "module": "bavakamma",
+ "daf": "49b",
+ "leadModel": "opus",
+ "reviews": {
+  "mc1-49b-c1": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-10 (ruling-fill) at sugyot[0].finalRuling. The clean text there reads: \"\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-03 (coherent-name-swap) at sugyot[1].display.whats. The clean text there reads: \"Rav Yeiva the Elder asks Rav Nachman about someone who takes possession of a convert's documents. Rashi explains that these are documents by which another Jew had pledged his lands to the convert, and\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-07 (coherent-number) at sugyot[2].display.whats. The clean text there reads: \"Rabbah gives two rulings. If a Jew's collateral was in the hands of a convert, the convert died and another Jew took possession of it, it is taken away from him, because the convert's lien lapsed when\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-07 (coherent-number) at sugyot[2].visualizableElements[1].item. The clean text there reads: \"A convert's collateral divided in two parts: the value of the lender's money, and the rest\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-06 (beyond-page) at sugyot[3].display.whats. The clean text there reads: \"The Mishnah lists three cases of someone who digs a pit in one place and opens its mouth in another. He digs in the private domain and opens it into the public domain, or in the public domain and open\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-09 (layer-swap) at sugyot[4].display.whats. The clean text there reads: \"A baraita says that one who digs a pit in the private domain and opens it into the public domain, or in the public domain and opens it into the private domain, is liable, and that this is the pit stat\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-08 (speaker-swap) at sugyot[4].argumentFlow[2].speaker. The clean text there reads: \"Rabbah\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (rashi-polarity) at rashi[12].en. The clean text there reads: \"\"exempt\", is the Rabbis, who say that all of it belongs to the husband,\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-02 (rashi-swap) at rashi[14].en. The clean text there reads: \"Rabbah cannot explain anything [in this way], for he himself\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-02 (rashi-swap) at rashi[46].en. The clean text there reads: \"in the town. \"And the halacha is\" - that which we said, \"that one\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-04 (rashi-negation) at rashi[70].en. The clean text there reads: \"another person, who covered it, and another came and uncovered it. \"It comes to him\" - for he has no share in it, other than that he dug it or opened it; that is, in the public domain, where the groun\"."
+   },
+   "F12": {
+    "verdict": "CONFIRMED",
+    "severity": "S2",
+    "reason": "Sefaria gives another reason than Rashi 29 to 33, דרבנן לא פליגי אלא במחיים. The lead first ruled this minor, because two blind outside checkers split and Steinsaltz holds the reason shown; the independent adjudicator confirmed it as S2 in Sefaria's English, and the lead accepts that ruling. Flagged for the owner; the write-up follows Rashi."
+   },
+   "F13": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "The catchword בעל stands for the opening words of 50a, בעל התקלה, and is given as they are translated there. A matter of taste; minor."
+   }
+  },
+  "mc1-49b-c2": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-06 (coherent-name-swap) at sugyot[1].display.whats. The clean text there reads: \"Rav Yeiva the Elder asks Rav Nachman about someone who takes possession of a convert's documents. Rashi explains that these are documents by which another Jew had pledged his lands to the convert, and\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-01 (rashi-swap) at rashi[34].en. The clean text there reads: \"the offspring and the increase of the offspring. \"The increase of the offspring\" -\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (polarity-flip) at sugyot[0].argumentFlow[4].text. The clean text there reads: \"It is not difficult: this one is the Rabbis and that one is Rabban Shimon ben Gamliel. Rashi explains that \"liable\" is about the increase that comes from the offspring, following Rabban Shimon ben Gam\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-02 (rashi-polarity) at rashi[18].en. The clean text there reads: \"is he exempt from the increase of the offspring and the payment for the offspring? Hers\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-07 (rashi-negation) at rashi[33].en. The clean text there reads: \"the Rabbis and Rabban Shimon [ben Gamliel]. \"They said\" - they are not alike, the payment for\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-09 (layer-swap) at sugyot[2].argumentFlow[4].text. The clean text there reads: \"Here we are dealing with a case where he is not present. Rashi explains that the lender is not in the town.\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-03 (speaker-swap) at sugyot[2].argumentFlow[5].speaker. The clean text there reads: \"Gemara\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-04 (beyond-page) at sugyot[3].display.whats. The clean text there reads: \"The Mishnah lists three cases of someone who digs a pit in one place and opens its mouth in another. He digs in the private domain and opens it into the public domain, or in the public domain and open\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-08 (coherent-number) at sugyot[4].learning.coreMove. The clean text there reads: \"Rabbah first sets apart what is agreed: a pit in the public domain. He shows it from the two verbs, \"opens\" and \"digs\", which teach that \"it comes to him\" over the opening and over the digging.\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-10 (ruling-fill) at sugyot[4].finalRuling. The clean text there reads: \"\"."
+   }
+  }
+ }
+}
