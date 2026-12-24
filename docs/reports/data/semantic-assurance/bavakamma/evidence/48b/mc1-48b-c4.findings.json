@@ -1,0 +1,220 @@
+{
+ "reviewId": "mc1-48b-c4",
+ "daf": "48b",
+ "pageReading": "Lines 1-5: end of the statement begun on 48a (both with or without permission: injured each other liable, injured one another exempt; inference for one with permission). Lines 5-15: fouled water; Rava's limit (at the fall), objection fine for Shmuel not Rav, restated as body versus smell (grama exempt). Lines 15-26: kofer for a tam; Rav (mu'ad for falling), objection, Rav Yosef (saw grass); Shmuel (R. Yosei HaGelili, half kofer); Ulla (full, like R. Tarfon); why father or son: usual case. Lines 26-52: Rav and Shmuel on the halakha; baraita guard it / I will guard it; contradiction raised by the Gemara; R. Elazar, Rava, Rav Pappa answer. Lines 52-56: Mishnah on offspring, ox exempt, person pays, assessment, R. Shimon ben Gamliel cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[0].answer",
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Shmuel limits it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "אמר רבא לא שנו"
+   },
+   "problem": "Shmuel and Rava are exchanged through the topic: Rava states the limit (lo shanu), and the objection says it is fine for Shmuel (who says any hazard is a pit), not for Rav. The write-up gives the limit to Shmuel and the hazard rule to Rava.",
+   "fix": "Rava limits the liability; the reasoning fits Shmuel, who says any hazard is a pit, but not Rav. Restate every field with Rava for the limit and Shmuel for the pit rule."
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "\"But for Shmuel\" - who says half kofer, \"why",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "דחזא ירוקא. עשב על פי"
+   },
+   "problem": "The English belongs to another Rashi line; this line says 'it is. \"That it saw grass\" - grass at the mouth of'.",
+   "fix": "it is. \"That it saw grass\" - grass at the mouth of"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "it is. \"That it saw grass\" - grass at the mouth of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60
+    ],
+    "quote": "אלא לשמואל דאמר חצי כופר מאי"
+   },
+   "problem": "The English belongs to another Rashi line; this line says 'But for Shmuel, who says half kofer, why'.",
+   "fix": "\"But for Shmuel\" - who says half kofer, \"why"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "But this one did come up from the pit by itself",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "אבל זה לא עלה מן הבור"
+   },
+   "problem": "Rashi says this ox did NOT come up from the pit by itself; the negation is dropped.",
+   "fix": "But this one did not come up from the pit by itself,"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[65].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "and if it was hurt he is obligated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     65
+    ],
+    "quote": "הזיק חייב הוזק פטור"
+   },
+   "problem": "Rashi says hukaz patur: if it was hurt he is exempt. The English says he is obligated.",
+   "fix": "and if it was hurt he is exempt. And the reason it used"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "baraita, quoted by the Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "דקתני היה אביו או בנו"
+   },
+   "problem": "The line about his father or son being in the pit is from the Mishnah (Rashi: matnitin), not a baraita.",
+   "fix": "Mishnah, quoted by the Gemara"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "שמואל אמר הא מני"
+   },
+   "problem": "The page states no halakha here; the Gemara gives the answers of Rav, Shmuel and Ulla without choosing, so a bottom line must be empty.",
+   "fix": "(empty)"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Pappa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "אתאן לרבי דאמר"
+   },
+   "problem": "The objection that the first half is the Rabbis and the second Rabbi is the anonymous Gemara; Rav Pappa speaks only later (line 45) with his own answer.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].learning.takeaway.text",
+    "sugyot[4].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "compares three cases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     52,
+     53
+    ],
+    "quote": "שור שהיה מתכוין לחבירו"
+   },
+   "problem": "The Mishnah compares two cases (an ox and a person), and the assessment has two amounts (before and after), not three.",
+   "fix": "two cases; 'which two amounts are considered?'"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     53,
+     54
+    ],
+    "quote": "משלם דמי ולדות"
+   },
+   "problem": "Nothing on the page derives a rule about doubts from this case; it is added and wrong.",
+   "fix": "Delete the second sentence."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 170,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 22
+ },
+ "notChecked": [
+  "Rashi verse and page cross references (32a, 41a, 42a, 44a) were not looked up, as they are outside the packet."
+ ]
+}

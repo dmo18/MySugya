@@ -1,0 +1,260 @@
+{
+ "reviewId": "mc1-48b-c3",
+ "daf": "48b",
+ "pageReading": "Lines 1-5: the statement begun at the foot of 48a (Rava, some say Rav Pappa): both with or both without permission, if they injured each other they are liable, if they were injured by one another they are exempt; inferred that when only one has permission he is exempt and the other liable. Rashi: injured means by hand, even without intent.\nLines 5-15: Mishnah line, ox fell into a pit and fouled the water, liable. Rava limits it to fouling at the time of the fall; afterwards the ox is a pit and water is utensils. That fits Shmuel, not Rav, who needs hefker. Restated: with its body liable, with its smell exempt, as merely gerama.\nLines 15-26: Mishnah line, his father or son was in the pit, he pays kofer. But it is a tam! Rav: a mu'ad for falling on people in pits. Then it should be killed! Rav Yosef: it saw grass and fell. Shmuel: Rabbi Yosei HaGelili, a tam pays half kofer. Ulla: Rabbi Yosei HaGelili, holding like Rabbi Tarfon, so full kofer. Father or son fits Ulla; for Shmuel it is the usual way.\nLines 26-52: brought in with permission. Rav: halakha like the first Tanna; Shmuel: like Rabbi. Baraita, guard it / I will guard it; the two halves imply opposite rules when nothing is said. Rabbi Elazar: two teachers. Rava: all the Rabbis, wording matched. Rav Pappa: all Rabbi, who holds like Rabbi Tarfon; guard it means no place transferred, full damage; otherwise a courtyard of partners, half damage. No decision.\nLines 52-56: Mishnah. An ox aiming at its fellow that struck a woman: exempt from payment for offspring; a person: pays. Assessed by her worth before and after birth. Rabban Shimon ben Gamliel's words are cut off; line 56 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].display.hint",
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].visualizableElements[1].item",
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three people",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "שניהם ברשות או שניהם שלא ברשות"
+   },
+   "problem": "The rule is about two people (shneihem, both of them). The text says three, against the Hebrew and against the title and the other fields of the same topic.",
+   "fix": "two people"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P15)",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "הוזקו זה בזה פטורין"
+   },
+   "problem": "This is the second half of the same statement that step 1 credits to Rava, and some say Rav Pappa (introduced at the foot of 48a). No new speaker comes in between; the Gemara's words are not here.",
+   "fix": "Rava, and some say Rav Pappa (continued from 48a)"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew (P7)",
+   "quote": "They are exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "חייבין. דבנזקין"
+   },
+   "problem": "Rashi quotes the word 'liable' (chayavin) and explains that lack of intent makes no difference in damages. The English says exempt, the opposite.",
+   "fix": "\"They are liable\" - for in damages"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation (P7)",
+   "quote": "intent; he is exempted by a decree of Scripture,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "דממילא ובדלא ידע ליה"
+   },
+   "problem": "The English is not of this line. The Hebrew says: that came about by itself, and when he did not know of him; then the new comment 'that it fouled'. The English belongs to line 38.",
+   "fix": "that came about by itself, and when he did not know of him. \"That it fouled"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation (P7)",
+   "quote": "that came about by itself, and when he did not know of him. \"That it fouled",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "בכוונה פטר ליה מגזירת הכתוב"
+   },
+   "problem": "The English is not of this line. The Hebrew says: [without] intent; he is exempted by a decree of Scripture. The English belongs to line 9.",
+   "fix": "intent; he is exempted by a decree of Scripture,"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew (P7)",
+   "quote": "it did intend",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "לא איכוין ומיהו כופר שלא בכוונה"
+   },
+   "problem": "Rashi says the ox did NOT intend this fall, which is why it is not stoned. The English says it did intend it.",
+   "fix": "it did not intend. Even so, kofer [for a death caused] without intent"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].visualizableElements[0].item",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rabbi Tarfon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "אמר רב יוסף דחזא ירוקא ונפל"
+   },
+   "problem": "The answer that the ox saw grass and fell is Rav Yosef's, not Rabbi Tarfon's.",
+   "fix": "Rav Yosef"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[6].text",
+    "sugyot[2].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "like Rav Yosef",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "דאמר כר' טרפון דאמר קרן בחצר הניזק"
+   },
+   "problem": "Ulla says that Rabbi Yosei HaGelili holds like Rabbi Tarfon, who says that keren in the injured party's courtyard pays full damage. Rav Yosef is named instead, also in the next sentence of the step.",
+   "fix": "like Rabbi Tarfon"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "ה\"נ כופר שלם משלם"
+   },
+   "problem": "Nothing on these lines speaks of doubt or of treating it stringently. The sentence invents a general rule and credits it to this passage.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[7].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that this makes it keren in the injured party's courtyard.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58,
+     59
+    ],
+    "quote": "דהוי קרן בחצר הניזק דמשלם כופר שלם"
+   },
+   "problem": "The Gemara only says that the wording fits Ulla. The reason, that it is keren in the injured party's courtyard, is Rashi's explanation.",
+   "fix": "Rashi explains that this makes it keren in the injured party's courtyard."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: The baraita's two halves lead to opposite inferences about a case where nothing was said.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "אלעזר תברא מי ששנה זו לא שנה זו רבא אמר כולה רבנן היא"
+   },
+   "problem": "The lines give three explanations and an open dispute of Rav and Shmuel over the halakha, with no decision. The topic's own resolution says so. The field presents an analysis as a halachic ruling.",
+   "fix": "Leave the field empty."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "The owner of the ox is obligated.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     52,
+     53
+    ],
+    "quote": "ילדיה פטור מדמי ולדות"
+   },
+   "problem": "The Mishnah exempts the owner of the ox from the payment for offspring. The answer says the opposite, and contradicts its own source note and the rest of the topic.",
+   "fix": "The person pays. The owner of the ox is exempt."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 688,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 24
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page, and Rashi's cross-references to 41a, 42a, 44a and 32a, because only this folder may be opened."
+ ]
+}
