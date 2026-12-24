@@ -1,0 +1,109 @@
+{
+ "schemaVersion": "1.1",
+ "standardVersion": "1.2",
+ "module": "bavakamma",
+ "daf": "57a",
+ "candidateFingerprint": "519d72169559791c47d7c0d1ac25da93536a5c78b833b274713c06aab66b98b8",
+ "layerFingerprints": {
+  "writeup": "2fc2030291a3370af3b12bdf7b0c62d8d917720568c57a2fd31c048e119105a7",
+  "rashiEn": "bdd148b50a1329e112ff1f1e2b2c1aeac6d164feb09a381b000c6a8d3a57e6b0",
+  "rashiLink": "204903307c40b7a2177a4f66c31dd526045f5cb18f97ad65f6802d9a0caf196c",
+  "segmentEn": "3b00b53fbd13fc5b27d7f0574a52410a0edce8c8ae01f8d84593ba1145e60518",
+  "layout": "6b50aab89c610db96595bd1d23cb2eb622fba254c800f4c7c3ee379188223c29",
+  "rashiHe": "8004dda2460640f5b7399a1a4f862f1a452f024f7715e680badabc402e43ac5f"
+ },
+ "reviews": [
+  {
+   "reviewId": "mc1-57a-c1",
+   "contextId": "a2ae3a2d0d04dd12a",
+   "role": "confirmation",
+   "candidateFingerprint": "519d72169559791c47d7c0d1ac25da93536a5c78b833b274713c06aab66b98b8",
+   "reviewerModel": "opus",
+   "agentId": "a2ae3a2d0d04dd12a",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 2
+   },
+   "evidence": {
+    "findings": "053a468b175c35f287164244bb12f891944d28e94b04e2425af0c72ae437c56c",
+    "handback": "acfc3615feb2c0e8a0c361bb03ecd154626f09bc38cf39a8a1fcc76de586c038",
+    "key": "73d28b282ce31ac3404af14755e5003afc5cdf4d02b7691b8a80739b7a0d5bba"
+   }
+  },
+  {
+   "reviewId": "mc1-57a-c2",
+   "contextId": "a49e256a72e0d2f50",
+   "role": "confirmation",
+   "candidateFingerprint": "519d72169559791c47d7c0d1ac25da93536a5c78b833b274713c06aab66b98b8",
+   "reviewerModel": "sonnet",
+   "agentId": "a49e256a72e0d2f50",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "6925c15af3232fdd32ff62298163e5ec8ebc6698f3c19a386d15fe1c0788c80b",
+    "handback": "15372397476b45cd5fe5fe101069e5babab3950d4a511e2dfaf93dfcd354c396",
+    "key": "01087ea3ad01078d7305b811f9231eb9466244f0d7493a45bfed5f2a02bb4fec"
+   }
+  },
+  {
+   "reviewId": "mc1-57a-l1",
+   "contextId": "a063c4d1ddb4ffbf4",
+   "role": "ledger",
+   "candidateFingerprint": "519d72169559791c47d7c0d1ac25da93536a5c78b833b274713c06aab66b98b8",
+   "reviewerModel": "opus",
+   "agentId": "a063c4d1ddb4ffbf4",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "607818371db879dec50792041e8e18d9a8825c7a18010908502e52d93f0ed628",
+    "handback": "1fbe017d2d9358d011ea180a951bab07e30f9db43c8c4aa61c28004f0a3bf5c3"
+   },
+   "ledgerEntries": 228,
+   "ledgerClaims": 387,
+   "ledgerCheck": "PASS"
+  }
+ ],
+ "adjudicationSha256": "555bcd288163156fcc3511384730aebbf1f0cb484354bb341d4828705870ed23",
+ "independentRulingsSha256": "d221cd7aca66cb26cadf344800f1aaafc6dfe611b47f0704a23773fc4bac0169",
+ "openFindings": {
+  "S1": 0,
+  "S2": 0,
+  "S3": 2
+ },
+ "ownerLayerFlags": [
+  "mc1-57a-c1 F13 (S3), segments[bavakamma-057a-l14].en: The added gloss sets the extra guarding at a paid guardian's level. Rashi 7-12 says the liability is not because of reward but because theft or loss of animals is negligence, so even an unpaid guardian is liable.",
+  "mc1-57a-c1 F14 (S3), segments[bavakamma-057a-l36a].en: Rav Yosef's reason is that the armed bandit hides from people. The added gloss says he in fact steals openly and that using a weapon shows the fear of people, which the Hebrew does not say."
+ ],
+ "limitations": [
+  "The Hebrew letters were compared with one scan of the Vilna page by program and by eye at the flagged spots, not letter by letter by a person, and not with a second scan.",
+  "The shown Sefaria English (owner layer) and the Hebrew layout were read by the reviewers but are flagged for the owner, not certified.",
+  "Planted errors are mechanical (names, numbers, direction, layer, bottom line, added sentence, exchanged or reversed Rashi lines). Real errors can be subtler, so recall on real errors is lower than recall on planted ones.",
+  "Ids that point to topics on other amudim (relatedSugyot, requiresUnderstanding) were not checked against the final text of those topics.",
+  "S3 (minor) findings that are left on the page are logged here; they do not fail a page under the standard."
+ ],
+ "notes": [
+  "New page: written from the Hebrew, then read in full a second time by another author before any blind review.",
+  "The two final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet.",
+  "Before measuring, the printed Hebrew was compared with one scan of the Vilna page (National Library copy): no word difference that needs a fix.",
+  "Minor (S3) findings that stay on the page are logged in the lead's and the independent adjudicator's rulings."
+ ]
+}

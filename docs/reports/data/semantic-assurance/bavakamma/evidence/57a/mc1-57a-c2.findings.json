@@ -1,0 +1,224 @@
+{
+ "reviewId": "mc1-57a-c2",
+ "daf": "57a",
+ "pageReading": "Lines 1-6: continuing 56b, Rav Yosef cites a baraita (returned where the owner will see it: no need to deal with it; stolen or lost: liable) and reads it as from the finder's house; Rabbah says from the place of return; Rav Yosef: but he need not deal with it; Rabbah: returned at midday. 6-11: two cases, morning (no duty) and midday (liable). 11-15: Rav Yosef objects from 'always liable until returned to his property'; Rabbah concedes for animals, which need extra guarding. 16-22: Rabbah objects to Rav Yosef from hashev teshivem (garden and ruin), unguarded, so like an unpaid guardian. 22-28: Rav Yosef: guarded, teaching that owner's knowledge is not needed, as Rabbi Elazar (all need it except returning a lost item). 28-33: Abaye challenges Rav Yosef from Rabbi Yochanan's double payment for a thief claim. 34-36: Rav Yosef: armed bandit; Abaye: that is a robber; Rav Yosef: he hides from people, so a thief. 36-37: an objection opens and continues on 57b; line 37 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three cases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "ותרתי קתני"
+   },
+   "problem": "The Gemara says the baraita teaches two cases (morning and midday), not three.",
+   "fix": "two cases"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Mishnah says both",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "והא קתני"
+   },
+   "problem": "The source under discussion is a baraita cited by Rav Yosef, not a Mishnah, and the rest of the screen calls it a baraita.",
+   "fix": "The baraita says both"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "מודינא לך בבעלי חיים"
+   },
+   "problem": "The page states only Rabbah's concession about animals; it gives no halachic ruling.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].misconceptions[1].misconception",
+    "sugyot[1].quizSeeds[1].question",
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbah objects to Rabbi Elazar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "איתיביה רבה לרב יוסף"
+   },
+   "problem": "Rav Yosef and Rabbi Elazar are exchanged throughout the topic: Rabbah objects to Rav Yosef, Rav Yosef answers, and it is Rabbi Elazar who says all need the owner's knowledge except for returning a lost item.",
+   "fix": "Exchange the two names: Rav Yosef receives and answers the objection; the dictum about the owner's knowledge is Rabbi Elazar's."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yosef",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "ואי ס\"ד שומר שכר הוי"
+   },
+   "problem": "The question why a paid guardian would pay double is Abaye's challenge to Rav Yosef, not Rav Yosef's words.",
+   "fix": "Abaye"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "גנב הוא איתיביה"
+   },
+   "problem": "Nothing on the page speaks of later practice; the discussion breaks off with an objection.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "a paid guardian is not exempt if bandits really came",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "לא מיחייב שומר שכר"
+   },
+   "problem": "Rashi says a paid guardian is not liable if the claim is true, since it was beyond his control.",
+   "fix": "a paid guardian is exempt if bandits really came"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en",
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "from the start, when he claimed that it was stolen, he was making himself",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "שכיח איניש בביתיה"
+   },
+   "problem": "The English of Rashi lines 3 and 32 is exchanged: line 3 is about a person being at home in the morning and in the field at midday; line 32 is about making himself liable from the start.",
+   "fix": "rashi[3]: the English now at rashi[32]; rashi[32]: the English now at rashi[3]."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed statement",
+   "quote": "he is an unpaid guardian he is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "הוי שומר חנם חייב"
+   },
+   "problem": "Rashi says that even an unpaid guardian is liable for the animals; the English says exempt.",
+   "fix": "he is an unpaid guardian he is liable; but one who guards a lost item"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed statement",
+   "quote": "a paid guardian is liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "לא מיחייב שומר שכר"
+   },
+   "problem": "Rashi says a paid guardian is not liable; the English drops the negation.",
+   "fix": "and as for liability, a paid guardian is not liable"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 44,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "Deuteronomy verse wording was checked from memory only",
+  "Rabbi Elazar/Yochanan attributions in other editions not compared"
+ ]
+}
