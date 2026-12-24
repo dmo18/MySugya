@@ -1,0 +1,313 @@
+{
+ "reviewId": "mc1-56b-c1",
+ "daf": "56b",
+ "pageReading": "Lines 1-2: continuing from the end of 56a (the bandits who took the animal out are liable), the Gemara says this is obvious: once they took it out it is in their domain for everything. Lines 2-5: needed where they only stood before it, like Rabba in the name of Rav Mattana in the name of Rav: one who stands another's animal at another's standing grain is liable; that too is obvious, and is needed where he stood before it. Lines 5-7: Abaye to Rav Yosef: you told us the case is that he hit it, and the bandits too hit it. Rashi: with a stick, which counts as pulling. Lines 7-12: Mishnah, he gave it to a shepherd, the shepherd enters in his place. Whose? Not the owner's, since that was already taught of the four guardians, so a guardian's. Lines 12-14: then the first guardian is completely exempt; is this a refutation of Rava, who holds a guardian who gave to a guardian liable? (Rashi: even for accidents, as the depositor trusts the first by oath and not the second.) Lines 14-16: Rava answers that the shepherd gave it to his assistant, as is usual. Lines 16-19: another version infers this from the word shepherd rather than another person, proposes it as support for Rava, and rejects it: perhaps it only states the usual way and the same holds for another. Lines 19-24: dispute about one who guards a lost item: Rabba, like an unpaid guardian, for what benefit has he; Rav Yosef, like a paid guardian, because of the benefit of not having to give bread to a poor person (Rashi: one busy with a mitzvah is exempt from another), or, as others explain Rav Yosef, because the Torah obligated him against his will. Line 24: a mnemonic, then Rav Yosef opens an objection to Rabba. Line 25: catchword. The dispute is open at the end.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Yosef then says to Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "אמר ליה אביי לרב יוסף"
+   },
+   "problem": "The Hebrew says Abaye said to Rav Yosef. The two sages are exchanged (the summary and the shown English have it right).",
+   "fix": "Abaye then says to Rav Yosef"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Yosef, citing what Abaye had told them",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "אמר ליה אביי לרב יוסף"
+   },
+   "problem": "The speaker is Abaye, citing what Rav Yosef had told them (הכישה אמרת לן).",
+   "fix": "Abaye, citing what Rav Yosef had told them"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Yosef, to Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "אמר ליה אביי לרב יוסף"
+   },
+   "problem": "The step's speaker is Abaye, addressing Rav Yosef. The step's own source note also says so.",
+   "fix": "Abaye, to Rav Yosef"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[1].question",
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Yosef",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "אמר ליה אביי לרב יוסף"
+   },
+   "problem": "The question and the answer credit Rav Yosef with the statement about the bandits hitting the animal. Abaye says it.",
+   "fix": "How does the case Abaye mentions differ ...? / ... Abaye says that they hit it."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited to the Gemara)",
+   "quote": "The Gemara states that the word sounds as if he holds the animal in his hand and leads it to the standing grain.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "משמע שאוחזה בידו ומוליכה לקמה"
+   },
+   "problem": "The Gemara only says it is obvious. The explanation that the word implies holding and leading is Rashi's.",
+   "fix": "Rashi explains that the word sounds as if he holds the animal in his hand and leads it to the standing grain."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "can be heard in three ways",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "מעמיד פשיטא לא צריכא דקם לה באפה"
+   },
+   "problem": "Only two readings exist on the page, and the field itself lists two: holding and leading the animal (Rashi), and standing before it (Gemara).",
+   "fix": "can be heard in two ways"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "As Rashi explains the three cases",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     4
+    ],
+    "quote": "שלא משכוה אלא עמדו בפניה לכל צד"
+   },
+   "problem": "The item itself lists two cases, standing before the animal and hitting it with a stick, and Rashi explains those two.",
+   "fix": "As Rashi explains the two cases"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "אמרי לא דלמא אורחא דמילתא קתני"
+   },
+   "problem": "No line of the topic states a halachic decision. The Gemara only says that the Mishnah neither refutes nor surely supports Rava. The page does not rule that the halacha follows him.",
+   "fix": "Remove the claim: leave the field empty, or give only Rava's statement in his name."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "רבה אמר כשומר חנם דמי רב יוסף אמר"
+   },
+   "problem": "Nothing on the page speaks of a rule about doubts. The sentence is added, and the dispute is simply left open here.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "one who is busy with a commandment is obligated from another commandment",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "דהעוסק במצוה פטור מן המצוה"
+   },
+   "problem": "Rashi says he is exempt. The field says the opposite and contradicts the topic's own display text.",
+   "fix": "one who is busy with a commandment is exempt from another commandment"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara, explaining Rabbah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "איכא דמפרשי הכי רב יוסף אמר כש\"ש דמי"
+   },
+   "problem": "This second explanation is of Rav Yosef's view, not Rabbah's, as the step's own text says.",
+   "fix": "Gemara, explaining Rav Yosef"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7: English of another line",
+   "quote": "another person's lost item into his house, as it is written",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "ומוליכה לקמה הכישה במקל אמרת לן"
+   },
+   "problem": "This English belongs to Rashi line 17. Line 4 says that he leads it to the standing grain, and begins the comment on hitting.",
+   "fix": "and leads it to the standing grain. \"He hit it\" - with a stick, you told us about that case of \"one who stands [an animal]\", and because of"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7: English of another line",
+   "quote": "and leads it to the standing grain. \"He hit it\" - with a stick",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "אבידת חבירו לביתו כדכתיב ואספתו"
+   },
+   "problem": "This English belongs to Rashi line 4. Line 17 speaks of bringing another person's lost item into his house, with the verse.",
+   "fix": "another person's lost item into his house, as it is written, \"and you shall gather it"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7: negative dropped",
+   "quote": "he is trusted by me with an oath",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "איהו לא מהימן לי בשבועה"
+   },
+   "problem": "The Hebrew says that the second guardian is NOT trusted by the depositor. The English reverses it and removes the reason for the liability.",
+   "fix": "he is not trusted by me with an oath that an unavoidable accident happened to it."
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7: reversed term",
+   "quote": "is liable from [another] commandment",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "במצוה פטור מן המצוה"
+   },
+   "problem": "פטור means exempt, not liable. This is the reason he need not give bread to the poor person.",
+   "fix": "with a commandment is exempt from [another] commandment; from \"and when you walk"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 393,
+  "rashiLinesChecked": 22,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "References to other places (Mishnah 44b, Bava Metzia 36b, Sukkah 25a, Deuteronomy 22) were not looked up in their sources, as only the packet was open.",
+  "That the objection cut off at the foot of the page comes from a baraita (shown English of l24b): the packet does not show its source formula.",
+  "The Hebrew letters were not compared with a printed Vilna page."
+ ]
+}

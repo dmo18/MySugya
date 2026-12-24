@@ -1,0 +1,147 @@
+{
+ "module": "bavakamma",
+ "daf": "56b",
+ "adjudications": [
+  {
+   "adjudicatorId": "mc1-56b-i1",
+   "adjudicatorModel": "sonnet",
+   "agentId": "a5abc5af3399f3305",
+   "rulings": {
+    "mc1-56b-c1": {
+     "F1": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean display.whats reads 'Abaye then says to Rav Yosef', which is what אמר ליה אביי לרב יוסף (lines 5-6) says. The reversal is only a planted change. The rest of the field agrees with דקם לה באפה and with Rashi's שלא משכוה אלא עמדו בפניה."
+     },
+     "F2": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean learning.resolution has 'Abaye, citing what Rav Yosef had told them', matching אמר ליה אביי לרב יוסף: הכישה אמרת לן. The finding describes only a planted change; 'with a stick' is Rashi's במקל and is credited to him."
+     },
+     "F3": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean argumentFlow[5].speaker is 'Abaye, to Rav Yosef', exactly אמר ליה אביי לרב יוסף (lines 5-6). The reversed speaker was only in the reviewer's planted copy."
+     },
+     "F4": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean quiz question says 'the case Abaye mentions' and the answer 'Abaye says that they hit it', matching אביי לרב יוסף הכישה אמרת לן ולסטים נמי דהכישוה. The swap of sages is only a planted change."
+     },
+     "F5": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean argumentFlow[3].text says 'Rashi explains that the word sounds as if he holds the animal in his hand', credited to Rashi as in מעמיד. משמע שאוחזה בידו ומוליכה לקמה. The Gemara attribution was only planted."
+     },
+     "F6": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean learningBlocker says 'two ways', matching the two readings: Rashi's משמע שאוחזה בידו ומוליכה לקמה and the Gemara's דקם לה באפה. 'Three' is only a planted number."
+     },
+     "F7": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean visualizableElements item says 'the two cases' and lists them: standing before it (Rashi: עמדו בפניה לכל צד) and hitting it with a stick (הכישה. במקל). The number three was only planted."
+     },
+     "F8": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean sugyot[1].finalRuling is empty, as it should be where the Gemara only says דלמא אורחא דמילתא קתני והוא הדין לאחר. The quoted 'The halacha follows this conclusion' is not on the clean page."
+     },
+     "F9": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean takeaway states only רבה כשומר חנם / רב יוסף כשומר שכר and that the amud ends undecided. No sentence about doubts is there, so the finding describes only a planted addition."
+     },
+     "F10": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean argumentFlow[2].text says 'is exempt from another commandment', matching Rashi's דהעוסק במצוה פטור מן המצוה, and the rest renders בההיא הנאה דלא בעיא למיתבי ליה ריפתא לעניא. 'Obligated' was only planted."
+     },
+     "F11": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean argumentFlow[3].speaker is '\"There are those who explain\"', matching איכא דמפרשי הכי רב יוסף אמר. It does not say 'explaining Rabbah'; that was only a planted change."
+     },
+     "F12": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi[4].en renders its own line ומוליכה לקמה: הכישה. במקל אמרת לן בההיא דהמעמיד ומשום, in order. The exchange with line 17 is only a planted change."
+     },
+     "F13": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi[17].en 'another person's lost item into his house, as it is written, and you shall gather it' is exactly אבידת חבירו לביתו כדכתיב ואספתו. The exchange is only planted."
+     },
+     "F14": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi[14].en reads 'he is not trusted by me with an oath', keeping the negative of איהו לא מהימן לי בשבועה שנאנסה. The dropped 'not' was only in the planted copy."
+     },
+     "F15": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi[20].en says 'is exempt from [another] commandment', matching במצוה פטור מן המצוה מובלכתך. 'Liable' was only a planted reversal."
+     }
+    },
+    "mc1-56b-c2": {
+     "F1": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "All five clean fields name the direction correctly (display.whats 'Abaye then says to Rav Yosef', speaker 'Abaye, to Rav Yosef', resolution and quiz 'Abaye ... hit it'), as אמר ליה אביי לרב יוסף (lines 5-6) requires. Only a planted swap is described."
+     },
+     "F2": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean argumentFlow[3].speaker is 'Gemara', right for the anonymous מעמיד פשיטא; לא צריכא דקם לה באפה. 'Abaye, to Rav Yosef' on this step was only planted."
+     },
+     "F3": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean argumentFlow[5].text already says 'the Mishnah teaches us that hitting it with a stick counts as pulling', which is Rashi's ואשמועינן מתני' דהכישה במקל זו היא משיכה. 'Baraita' was only planted."
+     },
+     "F4": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi[2].en says 'that they did not pull it, but stood before it', matching שלא משכוה אלא עמדו בפניה. The dropped negative was only planted."
+     },
+     "F5": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi[9].en renders לרועה נכנס הרועה תחתיו ואזלי and rashi[12].en renders לשומר חייב. אפילו באונסין דאמר; they are not exchanged. The clean 'for there says' is clumsy but, read on into line 13 (ליה מפקיד), still means the depositor says to him."
+     },
+     "F6": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi[20].en has 'exempt', the sense of במצוה פטור מן המצוה. The reading 'obligated' was only a planted reversal."
+     },
+     "F7": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean argumentFlow[6].text of the second topic says the guardian 'is liable', as in דאמר רבא שומר שמסר לשומר חייב (lines 18-19). 'Exempt' was only planted."
+     },
+     "F8": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean ahaMoment only says the words מסרה לרועה serve first as a difficulty for Rava and then as possible support (לימא מסייע ליה), which the page shows. No sentence on later practice is there; it was planted."
+     },
+     "F9": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean coreMove and learningBlocker both say two explanations of Rav Yosef, matching the benefit of דלא בעיא למיתבי ליה ריפתא and the איכא דמפרשי הכי version of שעבדיה בעל כורחיה. 'Three' was only planted."
+     },
+     "F10": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean sugyot[2].finalRuling is empty, correct for the open dispute רבה אמר כשומר חנם דמי רב יוסף אמר כש\"ש דמי, cut off at איתיביה. The quoted bottom line was only planted."
+     },
+     "F11": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "P16: the clean speaker reads 'Gemara (continued from 56a)', but the question פשיטא כיון דאפקוה opens on 56b line 1; on 56a the lone פשיטא after לסטים חייבין is only the catchword (P1). It merely misplaces the text and names no content or speaker from 56a, so it is minor."
+     }
+    }
+   }
+  }
+ ]
+}
