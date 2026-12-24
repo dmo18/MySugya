@@ -83,8 +83,7 @@ jobs:
           cd android-app/android/app/build/outputs/apk
           adb install -r debug/app-debug.apk
           adb install -r androidTest/debug/app-debug-androidTest.apk
-          adb shell svc wifi disable
-          adb shell svc data disable
+          adb shell cmd connectivity airplane-mode enable
           sleep 5
           adb shell am instrument -w com.mysugya.app.test/androidx.test.runner.AndroidJUnitRunner | tee "$RUNNER_TEMP/tests.txt"
           adb pull /sdcard/Android/data/com.mysugya.app/files "$RUNNER_TEMP/screens" || true

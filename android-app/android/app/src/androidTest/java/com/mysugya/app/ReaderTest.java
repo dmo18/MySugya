@@ -83,7 +83,10 @@ public class ReaderTest {
 
     @Test
     public void readsWithoutANetwork() throws Exception {
-        assertEquals("the network must be off for this test", "false", js("navigator.onLine"));
+        // navigator.onLine is always true in an app without the network-state permission.
+        js("(window.__net = '', fetch('https://dmo18.github.io/MySugya/favicon.svg', { mode: 'no-cors', cache: 'no-store' }).then(() => { window.__net = 'on'; }, () => { window.__net = 'off'; }), 0)");
+        waitFor("window.__net !== ''");
+        assertEquals("the network must be off for this test", "off", js("window.__net"));
         picture("home");
         go("?module=yoma&daf=2a");
         waitForDaf("yoma", "2a");
