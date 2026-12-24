@@ -1,0 +1,207 @@
+{
+ "reviewId": "mc1-43a-c1",
+ "daf": "43a",
+ "pageReading": "Line 1: end of the baraita from 42b: or a convert, he gains (Rashi: pregnant from a convert, both died, no heirs, the striker already holds the money). Lines 1-2: Rabbah, and likewise Rav Nachman: the baraita is about a divorced woman. Lines 2-3: objection, a divorced woman should also share in the payment for the offspring. Lines 3-5: Rav Pappa: the Torah awarded it to the husband even if he had relations outside marriage, from \"the husband of the woman\". Lines 6-7: let it be explained for Rabbah where money was collected and for Rav Nachman where land was. Lines 7-9: Rabbah: land he has, money he does not; Rav Nachman the reverse. Lines 9-10: those words are for the people of the West according to the Rabbis; here they speak according to Rabbi. Lines 10-16: Rabbi Shimon ben Lakish: an ox that killed a slave unintentionally, exempt from thirty shekels, since payment goes with stoning. Lines 16-21: Rabbah: the same for a free person and kofer. Lines 21-23: Abaye objects: one who admits my ox killed so-and-so pays on his own word; is it not kofer? No, value. Lines 24-26: Abaye: if value, why does the second part say that for a slave he does not pay on his own word? Lines 26-28: Rabbah: I could have said first part value, second part fine, but I will not give a forced answer; both are about value. Line 29: catchword. The discussion is left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "from kofer and from stoning. \"Or so-and-so's ox\" - we explained it as a mu'ad,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "והוי ראוי והכא נמי לוקמא ר\"נ כגון"
+   },
+   "problem": "The English is not a translation of this line. It belongs to Rashi line 55 (exempt from kofer and stoning, so-and-so's ox).",
+   "fix": "and it is [only] something due to come. And here too, let Rav Nachman explain it where"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "and it is [only] something due to come. And here too, let Rav Nachman explain it where",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55
+    ],
+    "quote": "מכופר ומסקילה קאמר: או שורו של פלוני"
+   },
+   "problem": "The English is not a translation of this line. It belongs to Rashi line 30 (Rav Nachman and collected land).",
+   "fix": "from kofer and from stoning. \"Or so-and-so's ox\" - we explained it as a mu'ad,"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement, P7",
+   "quote": "If the ox is subject to stoning, the owner does not pay kofer",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49
+    ],
+    "quote": "אין השור בסקילה אין הבעלים משלמין כופר"
+   },
+   "problem": "The first \"not\" is missing. The Hebrew says that if the ox is NOT subject to stoning the owner does not pay kofer; the English reverses the rule.",
+   "fix": "\"If the ox is not subject to stoning, the owner does not pay kofer\""
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "a verse was needed to liable him in the case of a tam",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "קרא למפטריה בתם שלא בכוונה"
+   },
+   "problem": "למפטריה means to exempt him. The English says the verse makes him liable, which reverses Rashi's argument that a mu'ad is therefore liable.",
+   "fix": "for since a verse was needed to exempt him in the case of a tam"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page, added general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "אמר קרא כאשר ישית עליו בעל האשה"
+   },
+   "problem": "Nothing on the page speaks of doubt or stringency. The verse is cited only as the reason that the payment for the offspring goes to the man.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "אליבא דרבנן כי קאמרי הכא כרבי"
+   },
+   "problem": "The lines only assign two statements to two opinions. No halacha is stated, and the topic is analytical, so the bottom line must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "obligated from thirty shekels and from kofer",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "בכוונה פטור משלשים שקלים"
+   },
+   "problem": "The Hebrew says exempt (פטור), for both the thirty shekels and kofer. The title says obligated.",
+   "fix": "An ox that killed unintentionally: exempt from thirty shekels and from kofer"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Shimon ben Lakish",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "אמר רבה שור שהמית בן חורין"
+   },
+   "problem": "The statement about a free person and kofer is Rabbah's, not Rabbi Shimon ben Lakish's, who spoke about a slave.",
+   "fix": "Rabbah"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that such an ox is exempt from stoning.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47
+    ],
+    "quote": "שלא בכוונה פטור מסקילה"
+   },
+   "problem": "The Gemara here says only that payment depends on stoning. That an ox that killed unintentionally is exempt from stoning is Rashi's explanation, as the topic's own summary and first step say.",
+   "fix": "Rashi explains that such an ox is exempt from stoning."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "There are three payments here.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "התורה זכתה דמי ולדות"
+   },
+   "problem": "The field goes on to describe two payments: the one that goes to her heirs and the separate one for the offspring. The topic's visualizableElements also says two payments.",
+   "fix": "There are two payments here."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 67,
+  "rashiLinesChecked": 67,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "That the source Abaye quotes is a Mishnah (Ketubot 41a, as the shown English says) cannot be confirmed from the Hebrew on the page.",
+  "Parallel passages cited by Rashi and the shown English (Bava Batra 124b, 41b, 44a, 49a) were not opened."
+ ]
+}
