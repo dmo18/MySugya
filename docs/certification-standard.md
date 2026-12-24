@@ -295,6 +295,22 @@ added here in the same pull request, and applies to all later pages.
   in no Mishnah, and the Ritva quotes the line with דתניא). Any other line is
   rated as before: a wrong layer is S2, and the line goes to the outside
   check.
+- **P20 A name the print spells differently from the pointed text.** The
+  study view shows the pointed Hebrew; the Vilna page view shows the print's
+  own wording. Where the two name different people, the page alone cannot
+  decide which is right. A write-up that follows the pointed text is right,
+  and not a finding, only when outside witnesses for that very line were
+  checked and are listed here. Lines settled this way so far: Kiddushin 36b
+  line 8, where the pointed text has רבי אלעזר and the print רבי אליעזר.
+  Elazar is right: the same exchange has רבי אלעזר in Sotah 19a and in the
+  Yalkut Shimoni (Torah 708), Rashi on Sotah 19a dates this Rabbi Yoshiya to
+  the generation of ר"א בן פדת, the amora Rabbi Elazar, and Seder HaDorot
+  quotes the Kiddushin line itself with ר' אלעזר. The Steinsaltz Hebrew
+  commentary on 36b keeps the print's spelling. A comparison by program of
+  every place in Kiddushin and Yoma where both texts spell the name out
+  (2026-12-24) found no other line where one has Eliezer and the other
+  Elazar. Any other such line goes to the outside check first, and a name
+  that matches neither text is S1 as before (P8).
 
 ## The process for one amud
 
