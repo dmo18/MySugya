@@ -1,0 +1,300 @@
+{
+ "reviewId": "mc1-50a-c1",
+ "daf": "50a",
+ "pageReading": "Lines 1-6: Rabbah (from 49b): the dispute is about a pit on one's own property. Rabbi Akiva: liable, 'owner of the pit' is a pit with an owner; Rabbi Yishmael: the one responsible for the hazard. Rabbi Akiva's 'this is the pit' means the verse begins with it for payment. Lines 6-20: Rav Yosef: all agree on private property; the dispute is the public domain. Rabbi Yishmael learns liability from opening and digging; Rabbi Akiva needs both phrases for the law of covering. Rabbi Yishmael's 'this is the pit' means the verse begins with it for damages. Lines 21-32: a baraita: dug in the public domain and opened to private, exempt; dug on private and opened to public, liable; beside the public domain for foundations, exempt, and Rabbi Yosei son of Rabbi Yehuda makes liable. Inference: not for foundations, liable. For Rabbah first clause Rabbi Yishmael, last Rabbi Akiva; for Rav Yosef the first clause fits neither. Rav Yosef: he made nothing ownerless. Rav Ashi: for Rabbah too, all Rabbi Yishmael, where he widened it into the public domain. Lines 32-36: a second baraita; for Rabbah all Rabbi Yishmael, for Rav Yosef the last clause is about foundations and is the view of all. Lines 36-39: dug, opened and gave over to the public, exempt; not given over, liable; Nechunya's practice; 'this halakha too'. Lines 39-44: Nechunya's daughter and Rabbi Chanina ben Dosa. Lines 45-47: Rabbi Acha and Rabbi Nechunya on God's exactness. Lines 48-49: Rabbi Chanina against saying God gives way. Lines 49-50: Rabbi Chana or Rabbi Shmuel bar Nachmani opens a question on a verse, cut off; line 50 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].display.whats",
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].argumentFlow[5].speaker",
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].argumentFlow[6].text",
+    "sugyot[1].argumentFlow[8].text",
+    "sugyot[1].argumentFlow[9].speaker",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Akiva",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "אמר לך רב יוסף כולה דברי הכל היא"
+   },
+   "problem": "Throughout the topic the two names are exchanged. The one who is asked about the baraitot beside Rabbah, and who answers, is Rav Yosef, not Rabbi Akiva.",
+   "fix": "Put Rav Yosef wherever these fields have Rabbi Akiva as the explainer (title: Two baraitot tested against Rabbah and Rav Yosef)."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "the last clause is Rav Yosef",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "רישא ר' ישמעאל וסיפא ר\"ע"
+   },
+   "problem": "For Rabbah the last clause is Rabbi Akiva, not Rav Yosef, and the difficulty is for Rav Yosef. The same exchange stands in the overview (\"the last to Rav Yosef\") and in step 9 (\"neither Rabbi Yishmael nor Rav Yosef\").",
+   "fix": "the last clause is Rabbi Akiva. For Rav Yosef the last clause is the view of all, but whose view is the first clause? It is neither Rabbi Yishmael nor Rabbi Akiva."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1, wrong layer",
+   "quote": "as the pit with which the Mishnah begins about payment",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "זהו בור שפתח בו הכתוב תחלה לתשלומין"
+   },
+   "problem": "The Hebrew says that the verse (hakatuv) begins with it, not the Mishnah.",
+   "fix": "as the pit with which the verse begins about payment"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "can be read in three ways",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "ור' ישמעאל סבר בעל התקלה"
+   },
+   "problem": "The page gives two readings, a pit that has an owner and the one responsible for the hazard, and the sentence itself lists only two.",
+   "fix": "can be read in two ways"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "did not give it over to the public, he is exempt",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "ולא מסר לרבים חייב"
+   },
+   "problem": "The baraita makes him liable when he did not give it over.",
+   "fix": "did not give it over to the public, he is liable"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "אלא אימא אף הלכה זו"
+   },
+   "problem": "Nothing on the page speaks of later practice; the Gemara only corrects the wording of what the Sages said.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Chana, and some say Rabbi Shmuel bar Nachmani",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "רבי חנינא בן דוסא שעה ראשונה אמר להם שלום"
+   },
+   "problem": "The one who says \"Peace\" and \"She has come up\" is Rabbi Chanina ben Dosa. Rabbi Chana and Rabbi Shmuel bar Nachmani appear only on line 49.",
+   "fix": "Rabbi Chanina ben Dosa, in the baraita"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "מלמד שהקדוש ברוך הוא מדקדק עם סביביו"
+   },
+   "problem": "This is an aggadic teaching in a narrative topic. The page states no halacha here, so the bottom line must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "for certain, as we say below, that it was clear to him that she would not die there",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "זהו בור האמור בתורה אצל תשלומין"
+   },
+   "problem": "The English belongs to Rashi line 65 (the daughter, the ram, Avraham), not to this line.",
+   "fix": "this is the pit stated in the Torah beside payment."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[65].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "this is the pit stated in the Torah beside payment",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     65
+    ],
+    "quote": "זכר של רחלים. אילו של יצחק"
+   },
+   "problem": "The English belongs to Rashi line 12. This line is about the daughter, the ram of Yitzchak and Avraham.",
+   "fix": "for certain, as we say below, that it was clear to him that she would not die there. \"A male sheep\" - the ram of Yitzchak. \"And an old man leading it\" - Avraham. \"Takes pains over it\" -"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed",
+   "quote": "covered in the public domain, he is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "וכסה ברה\"ר חייב"
+   },
+   "problem": "Rashi says he is liable if the arch in the public domain caved in, and the next line gives the reason.",
+   "fix": "the arch that he arched and covered in the public domain, he is liable,"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed, negative dropped",
+   "quote": "But if it is for foundations, he is liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "הא לאו לאושין חייב"
+   },
+   "problem": "The word lav (not) is missing, which reverses the inference.",
+   "fix": "\"But if it is not for foundations, he is liable\" - we see that for a pit"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].sourceRefs[0].note"
+   ],
+   "severity": "S3",
+   "rule": "S3 shortened name (P8)",
+   "quote": "Rabbi Yosei makes him liable",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "ור' יוסי בר' יהודה מחייב"
+   },
+   "problem": "The speaker is Rabbi Yosei son of Rabbi Yehuda; the short name alone is another tanna. The step's speaker field has it right.",
+   "fix": "Rabbi Yosei son of Rabbi Yehuda makes him liable",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-050a-l36].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording, P10",
+   "quote": "<b>dug or opened</b> a well <b>and transferred</b>",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-050a-l36",
+    "quote": "חָפַר וּפָתַח וּמָסַר לָרַבִּים"
+   },
+   "problem": "The Hebrew has \"dug and opened\", as our write-up says; the shown English has \"or\" in bold, in both clauses.",
+   "fix": "dug and opened a well and transferred",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 525,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 24
+ },
+ "notChecked": [
+  "Hebrew letters against a printed page",
+  "Verse and Gemara citations were checked from memory only, no outside source was opened"
+ ]
+}
