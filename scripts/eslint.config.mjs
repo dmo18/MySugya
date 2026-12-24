@@ -21,6 +21,8 @@ export default [
     ignores: [
       "modules/**",
       "dist/**",
+      "android-app/www/**",
+      "android-app/android/**",
       "node_modules/**",
       "tests/fixtures/**",
       "playwright-report/**",
@@ -41,6 +43,8 @@ export default [
       "scripts/**/*.mjs",
       "scripts/**/*.js",
       "scripts/**/*.jsx",
+      "android-app/*.mjs",
+      "android-app/*.js",
       "tests/**/*.js",
       "tests/**/*.mjs",
       "playwright.config.js",

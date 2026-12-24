@@ -1,9 +1,7 @@
 {
- "type": "tractate-onboarding",
- "module": "bavakamma",
- "targets": [
-  "2a"
- ],
+ "type": "docs-tooling",
+ "module": "yoma",
+ "targets": [],
  "workerRole": "bounded-implementation-worker",
  "paused": false,
  "lifecycle": "pr",
@@ -17,6 +15,11 @@
   "docs/*",
   "scripts/*",
   "shared/*",
+  "modules/*/module.json",
+  "modules/*/assets/images/*",
+  "modules/<module>/scripts/*.py",
+  "modules/<module>/scripts/allowlists/*",
+  "modules/<module>/MODULE.md",
   ".github/workflows/*",
   "githooks/*",
   "package.json",
@@ -34,19 +37,23 @@
   "app.jsx",
   "tweaks-panel.jsx",
   "index.html",
+  "about.html",
+  "android-app/*",
   "styles.css",
   "manifest.js",
-  "modules/<module>/*"
+  "modules/<module>/scripts/*"
  ],
  "allowedJsonPaths": [],
  "forbiddenFiles": [
-  "modules/<any module already on the base branch>/*"
+  "modules/yoma/assets/learning/*",
+  "modules/yoma/assets/talmuddev/*",
+  "modules/yoma/assets/daftexts/*",
+  "modules/yoma/source_store.js"
  ],
  "allowlistPolicy": "restructure-with-env",
  "structurePolicy": "not-applicable",
  "requiredValidators": [
-  "validate:offline:yoma",
-  "validate:offline:<module>"
+  "validate:offline:yoma"
  ],
  "generationCommands": [],
  "buildTestCommands": [
@@ -57,13 +64,12 @@
  ],
  "escalationTriggers": [
   "any existing gate would be weakened",
-  "a source line cannot be placed on its printed line",
-  "a known-finding exception would be needed"
+  "workflow permission changes would be needed"
  ],
  "allowlistDrain": null,
  "scaffoldDebt": null,
  "repetitionDrain": null,
  "auditRecordIds": [],
  "migrationKinds": [],
- "purpose": "Bava Kamma: the printed text and outside witnesses of all 236 pages, no page in the reader yet"
+ "purpose": "Android app: the website's reader packaged with every page stored in it"
 }

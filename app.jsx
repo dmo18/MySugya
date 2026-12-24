@@ -2805,6 +2805,7 @@ function App() {
 
       <footer className="app-footer">
         <span>Version {PLATFORM_VERSION}</span>
+        <a className="footer-about" href="about.html">Credits and privacy</a>
         <span className="footer-dedication" lang="he" translate="no" dir="rtl">לרפואת יעקב בן דינה · לעילוי נשמת אהרן בן יהודה ואהרן בן יוסף</span>
       </footer>
       <MySugyaTweaksPanel tweaks={tweaks} setTweak={setTweak}/>
@@ -3743,7 +3744,7 @@ function LandingPage() {
             </h1>
             <p className="landing-hero-sub">
               Every daf, mapped sugya by sugya. Hebrew and English side by side,
-              Rashi inline, the argument laid bare. Free, in your browser.
+              Rashi inline, the argument laid bare. Free, with no ads.
             </p>
             <div className="landing-cta-row">
               <a className="lcta lcta-primary" href={startUrl}>
@@ -3850,6 +3851,7 @@ function LandingPage() {
       <footer className="landing-footer">
         <div className="landing-footer-inner">
           <span className="footer-dedication" lang="he" translate="no" dir="rtl">לרפואת יעקב בן דינה · לעילוי נשמת אהרן בן יהודה ואהרן בן יוסף</span>
+          <a className="footer-about" href="about.html">Credits and privacy</a>
           {/* The unmarked way into the raw data view (shared/raw_data_view.jsx).
               It looks like plain text and is skipped by the keyboard on purpose. */}
           <button type="button" className="lf-version" tabIndex={-1}

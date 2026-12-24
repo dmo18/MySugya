@@ -1,0 +1,27 @@
+{
+  "name": "mysugya-android",
+  "private": true,
+  "license": "UNLICENSED",
+  "description": "My Sugya for Android: the same reader, with every page stored in the app",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "www": "node build-www.mjs",
+    "sync": "npm run www && cap sync android",
+    "test:www": "node test-www.mjs",
+    "apk": "npm run sync && cd android && ./gradlew assembleDebug",
+    "bundle": "npm run sync && cd android && ./gradlew bundleRelease"
+  },
+  "dependencies": {
+    "@capacitor/android": "^9.2.1",
+    "@capacitor/app": "^9.0.3",
+    "@capacitor/core": "^9.2.1",
+    "@capacitor/share": "^9.0.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.2.1",
+    "esbuild": "^0.28.2"
+  }
+}

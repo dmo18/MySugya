@@ -1,0 +1,148 @@
+package com.mysugya.app;
+
+import static org.junit.Assert.assertEquals;
+import static org.junit.Assert.assertTrue;
+
+import android.graphics.Bitmap;
+import android.os.SystemClock;
+import androidx.lifecycle.Lifecycle;
+import androidx.test.core.app.ActivityScenario;
+import androidx.test.ext.junit.runners.AndroidJUnit4;
+import androidx.test.platform.app.InstrumentationRegistry;
+import java.io.File;
+import java.io.FileOutputStream;
+import java.util.concurrent.CountDownLatch;
+import java.util.concurrent.TimeUnit;
+import java.util.concurrent.atomic.AtomicReference;
+import org.junit.After;
+import org.junit.Before;
+import org.junit.Test;
+import org.junit.runner.RunWith;
+
+/** The built app on a device. CI turns the network off before it runs. */
+@RunWith(AndroidJUnit4.class)
+public class ReaderTest {
+
+    private static final String HOME = "https://localhost/";
+
+    private ActivityScenario<MainActivity> app;
+
+    @Before
+    public void open() {
+        app = ActivityScenario.launch(MainActivity.class);
+        waitFor("document.querySelector('.landing') !== null");
+    }
+
+    @After
+    public void close() {
+        app.close();
+    }
+
+    private String js(String expression) {
+        AtomicReference<String> result = new AtomicReference<>();
+        CountDownLatch done = new CountDownLatch(1);
+        app.onActivity((a) ->
+            a.getBridge().getWebView().evaluateJavascript("String(" + expression + ")", (r) -> {
+                result.set(r == null ? "" : r.replaceAll("^\"|\"$", ""));
+                done.countDown();
+            })
+        );
+        try {
+            assertTrue("no answer to: " + expression, done.await(30, TimeUnit.SECONDS));
+        } catch (InterruptedException e) {
+            throw new AssertionError(e);
+        }
+        return result.get();
+    }
+
+    private void waitFor(String condition) {
+        long end = SystemClock.elapsedRealtime() + 90_000;
+        while (SystemClock.elapsedRealtime() < end) {
+            if ("true".equals(js(condition))) return;
+            SystemClock.sleep(250);
+        }
+        throw new AssertionError("never true: " + condition + " at " + js("location.href") + "\n" + js("document.body.innerText.slice(0, 300)"));
+    }
+
+    private void go(String address) {
+        app.onActivity((a) -> a.getBridge().getWebView().loadUrl(HOME + address));
+    }
+
+    private void waitForDaf(String module, String daf) {
+        waitFor("location.search === '?module=" + module + "&daf=" + daf + "' && document.querySelectorAll('.sugya[id]').length > 0");
+    }
+
+    private void picture(String name) throws Exception {
+        SystemClock.sleep(1500);
+        Bitmap shot = InstrumentationRegistry.getInstrumentation().getUiAutomation().takeScreenshot();
+        File dir = InstrumentationRegistry.getInstrumentation().getTargetContext().getExternalFilesDir(null);
+        try (FileOutputStream out = new FileOutputStream(new File(dir, name + ".png"))) {
+            shot.compress(Bitmap.CompressFormat.PNG, 100, out);
+        }
+    }
+
+    @Test
+    public void readsWithoutANetwork() throws Exception {
+        assertEquals("the network must be off for this test", "false", js("navigator.onLine"));
+        picture("home");
+        go("?module=yoma&daf=2a");
+        waitForDaf("yoma", "2a");
+        picture("yoma-2a");
+        go("?module=kiddushin&daf=40b");
+        waitForDaf("kiddushin", "40b");
+        picture("kiddushin-40b");
+        go("about.html");
+        waitFor("document.querySelector('#privacy') !== null");
+        picture("about");
+    }
+
+    @Test
+    public void everyPageIsInTheApp() {
+        app.onActivity((a) ->
+            a
+                .getBridge()
+                .getWebView()
+                .evaluateJavascript(
+                    "window.__pages = 'working';" +
+                    "(async () => { let n = 0; const bad = [];" +
+                    "for (const m of MYSUGYA_MANIFEST) { if (!m.split) continue;" +
+                    "const index = await (await fetch('modules/' + m.id + '/index.json')).json();" +
+                    "for (const d of Object.keys(index.dapim)) { n++;" +
+                    "for (const f of ['daf/', 'assets/talmuddev/', 'assets/tosafot/']) {" +
+                    "try { JSON.parse(await (await fetch('modules/' + m.id + '/' + f + d + '.json')).text()); } catch (e) { bad.push(m.id + ' ' + f + d); } } } }" +
+                    "window.__pages = n >= 335 && !bad.length ? 'all' : n + ' pages, unreadable: ' + bad.join(', '); })()",
+                    null
+                )
+        );
+        waitFor("window.__pages !== 'working'");
+        assertEquals("all", js("window.__pages"));
+    }
+
+    @Test
+    public void backTurnsOnePageAndThenLeaves() {
+        go("?module=yoma&daf=2b");
+        waitForDaf("yoma", "2b");
+        js("document.dispatchEvent(new KeyboardEvent('keydown', { key: 'ArrowRight', bubbles: true }))");
+        waitForDaf("yoma", "3a");
+        back();
+        waitForDaf("yoma", "2b");
+        back();
+        waitFor("document.querySelector('.landing') !== null");
+        back();
+        long end = SystemClock.elapsedRealtime() + 15_000;
+        while (app.getState() == Lifecycle.State.RESUMED && SystemClock.elapsedRealtime() < end) SystemClock.sleep(200);
+        assertTrue("Back from the first page leaves the app", app.getState() != Lifecycle.State.RESUMED);
+    }
+
+    private void back() {
+        app.onActivity((a) -> a.getOnBackPressedDispatcher().onBackPressed());
+    }
+
+    @Test
+    public void aSharedLinkIsTheWebsites() {
+        assertEquals(
+            "https://dmo18.github.io/MySugya/?module=yoma&daf=2a#yoma-002a-s01",
+            js("MySugyaNative.publicUrl(location.origin + '/?module=yoma&daf=2a#yoma-002a-s01')")
+        );
+    }
+}
