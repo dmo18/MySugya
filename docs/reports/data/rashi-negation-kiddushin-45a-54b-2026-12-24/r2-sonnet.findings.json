@@ -1,0 +1,82 @@
+{
+ "read": 77,
+ "findings": [
+  {
+   "module": "kiddushin",
+   "daf": "48a",
+   "lines": "22-26",
+   "severity": "S2",
+   "hebrew": "כדמפרש טעמא לקמן",
+   "english": "as the reason is not explained below",
+   "problem": "A negative was added: Rashi says the reason IS explained below.",
+   "fix": "as the reason is explained below",
+   "doubt": false
+  },
+  {
+   "module": "kiddushin",
+   "daf": "48b",
+   "lines": "3-13",
+   "severity": "S1",
+   "hebrew": "ודכ\"ע המקדש במלוה אינה מקודשת",
+   "english": "and all agree that one who betroths with a loan has betrothed her",
+   "problem": "Ruling reversed: a lost 'not'.",
+   "fix": "and all agree that one who betroths with a loan has not betrothed her",
+   "doubt": false
+  },
+  {
+   "module": "kiddushin",
+   "daf": "48b",
+   "lines": "23-26",
+   "severity": "S1",
+   "hebrew": "דרבי נתן סבר אפילו הוסיף לה אינה מקודשת",
+   "english": "Rabbi Natan holds that even if he added for her she is betrothed",
+   "problem": "Ruling reversed: a lost 'not'.",
+   "fix": "even if he added for her she is not betrothed",
+   "doubt": false
+  },
+  {
+   "module": "kiddushin",
+   "daf": "49a",
+   "lines": "17-18",
+   "severity": "S1",
+   "hebrew": "שניהם פסולין",
+   "english": "\"Both are valid\"",
+   "problem": "Quoted heading says the opposite (invalid).",
+   "fix": "\"Both are invalid\"",
+   "doubt": false
+  },
+  {
+   "module": "kiddushin",
+   "daf": "49a",
+   "lines": "60-61",
+   "severity": "S2",
+   "hebrew": "לומר לא אתרגם פסוק זה אלא כצורתו",
+   "english": "saying, \"I will / translate this verse except as it stands\"",
+   "problem": "The 'not' is lost, so the 'only' restriction is broken.",
+   "fix": "saying, \"I will not translate this verse except as it stands\"",
+   "doubt": false
+  },
+  {
+   "module": "kiddushin",
+   "daf": "49a",
+   "lines": "62-63",
+   "severity": "S1",
+   "hebrew": "ואונקלוס כשהוסיף לא מדעתו הוסיף",
+   "english": "And Onkelos, when he added, did add from his own mind",
+   "problem": "Negative lost: opposite meaning.",
+   "fix": "did not add from his own mind",
+   "doubt": false
+  },
+  {
+   "module": "kiddushin",
+   "daf": "49b",
+   "lines": "30-31",
+   "severity": "S1",
+   "hebrew": "ולא בנו",
+   "english": "and they did build",
+   "problem": "Negative lost: opposite meaning.",
+   "fix": "and they did not build",
+   "doubt": false
+  }
+ ]
+}

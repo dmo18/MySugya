@@ -15,3 +15,5 @@ drawn by a seeded shuffle, whole pages, up to 90 comments a sheet. The first sam
 An independent judge (sonnet, a01e08183db12a47b) ruled on the two reports: 39a lines 61 to 62 REJECTED, 35b lines 59 to
 60 a small point of wording (S3, logged). So 175 comments gave no S1 or S2. The other comments of these pages keep
 their two earlier readings, which had no planted errors; that is what this sample does not change.
+
+Later: all of 45a to 54b was read with planted errors on 2026-12-24, see `../rashi-negation-kiddushin-45a-54b-2026-12-24/`.
