@@ -1,0 +1,132 @@
+{
+ "module": "bavakamma",
+ "daf": "61b",
+ "adjudications": [
+  {
+   "adjudicatorId": "mc1-61b-i1",
+   "adjudicatorModel": "sonnet",
+   "agentId": "a9534b4d1aaa88255",
+   "rulings": {
+    "mc1-61b-c1": {
+     "F1": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Describes only a planted change. All the listed fields in the clean packet name Rabbi Shimon (whats, hint, steps 6, 9, 11, quiz, finalRuling and the rest), matching ר\"ש אומר שלם ישלם המבעיר את הבערה הכל לפי הדליקה and הלכה כר\"ש. Reading them whole shows no Rabbi Elazar in his place and no other error of this kind."
+     },
+     "F2": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Describes only a planted change. The clean whats and argumentFlow[2].speaker both read Rabbi Elazar ben Azarya, as the Hebrew has it: רבי אלעזר בן עזריה אומר רואין אותו כאילו הוא באמצע בית כור."
+     },
+     "F3": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Describes only a planted change. The clean takeaway ends at the reason שכן דרך בני אדם להניח בבתים (it is the way of people to put things in houses) and has no sentence about accepted practice in later generations."
+     },
+     "F4": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Describes only a planted change. The clean finalRuling opens 'The Mishnah:' and its content matches היה גדי כפות לו ועבד סמוך לו ... חייב, עבד כפות לו וגדי סמוך לו ... פטור and ומודים חכמים לר\"י במדליק את הבירה."
+     },
+     "F5": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Describes only a planted change. The clean question reads 'In which of the two cases', which fits the two cases גדי כפות לו ועבד סמוך לו and עבד כפות לו וגדי סמוך לו."
+     },
+     "F6": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Describes only a planted change. The clean whats says Rabbi Yehuda makes him liable for hidden things and the Sages do not, which is דר\"י מחייב אטמון באש ורבנן סברי לא מחייב. The rest of the field also follows the Hebrew."
+     },
+     "F7": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Describes only a planted change. The clean argumentFlow[8].speaker is 'The baraita', not Rava, which is right for ורואין מקום כלים כאילו הוא מלא תבואה inside the passage opened by תנו רבנן."
+     },
+     "F8": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Describes only a planted change. The clean finalRuling of the third topic is empty, so no ruling is drawn from אלא אמר רבא בתרתי פליגי."
+     },
+     "F9": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Describes only a planted change. The clean rashi[7].en reads 'so that the fire should not burn the ceiling', matching עליו שלא תבער האש בתקרה."
+     },
+     "F10": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Describes only a planted change. The clean rashi[23].en reads 'he is exempt even', matching אבל היה עבד כפות לו פטור אפילו, and the next line completes it with על הגדי ועל הגדיש."
+     },
+     "F11": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Describes only a planted change (two lines exchanged). The clean rashi[26].en is '21), and he stands under the greater penalty of the two. And even if they did not', which translates כא) וקם ליה בדרבה מיניה ואפי' לא."
+     },
+     "F12": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Describes only a planted change (two lines exchanged). The clean rashi[36].en is 'he placed a coal on it and it was burned, he is liable, there', which translates הניח גחלת עליו ונשרף חייב התם."
+     }
+    },
+    "mc1-61b-c2": {
+     "F1": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Describes only a planted change. Every listed field in the clean packet gives the objection אי הכי אדתני סיפא and the conclusion אמר רבא בתרתי פליגי to Rava, not to Rabbi Yehuda. I read the fields whole and they match the Hebrew, including steps 3 to 7 and the quiz question."
+     },
+     "F2": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Describes only a planted change. The clean title, whats, step texts and misconception correction name Rabbi Yehuda as the one who obligates, as in דרבי יהודה מחייב אנזקי טמון באש and דר\"י סבר משלם כל מה שבתוכו. Rava appears only as the amora explaining the dispute."
+     },
+     "F3": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Describes only a planted change. The clean finalRuling of the third topic is an empty string; the write-up states no halacha on אמר רבא בתרתי פליגי."
+     },
+     "F4": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Describes only a planted change. The clean ahaMoment speaks only of 'Everything is according to the fire' (הכל לפי הדליקה) having a measure per fire, and names neither the Rambam nor any later ruling."
+     },
+     "F5": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Describes only a planted change. The clean argumentFlow[0].speaker of the second topic is 'Mishnah', right for the case המדליק את הגדיש והיו בו כלים ודלקו."
+     },
+     "F6": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Describes only a planted change. The clean argumentFlow[3].speaker is 'Mishnah', right for היה גדי כפות לו ועבד סמוך לו, which stands under מתני׳."
+     },
+     "F7": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Describes only a planted change. The clean question says 'two cases with a goat and a slave', matching גדי כפות לו ... חייב and עבד כפות לו ... פטור."
+     },
+     "F8": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Describes only a planted change. The clean answer says that when the goat was tied and the slave was next to it he is liable, as in ונשרף עמו חייב, and exempt when the slave was tied (פטור)."
+     },
+     "F9": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Describes only a planted change. The clean rashi[2].en says 'he is exempt', matching אם יש לו חצי בית כור לכל רוח פטור ובקולחת שדילגה; the rest of the line is also right."
+     },
+     "F10": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Describes only a planted change. The clean rashi[6].en reads 'He may not set up' - the people of the town can stop, which keeps the negation of לא יעמיד. בני העיר מעכבין."
+     },
+     "F11": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Describes only a planted change (two lines exchanged). In the clean text rashi[15].en translates חטין או גדיש של שעורין. אם חטין and rashi[41].en translates הבירה. בתוך של חבירו הוא ואפ\"ה."
+     }
+    }
+   }
+  }
+ ]
+}
