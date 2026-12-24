@@ -1,0 +1,253 @@
+{
+ "reviewId": "mc1-43b-c2",
+ "daf": "43b",
+ "pageReading": "Lines 1-9: Rabbah's contrast continued from 43a: with witnesses not knowing tam or mu'ad and the owner admitting mu'ad, kofer is paid for a free man on admission, so without witnesses value is paid; for a slave no fine on admission, so no value. 9-13: Rav Shmuel bar Rav Yitzchak objects (whoever is liable for a free man is liable for a slave); he or Rabbah answers: witnesses cases. 13-25: Rava: then fire without intent should pay value; source for Rava sought (Mishnah goat and slave, answered by Reish Lakish; baraita fire vs pit, maybe omitted); Rava himself was in doubt; teiku. 25-34: Rav Dimi in R. Yochanan on 'if kofer'; Abaye objects from 'if slave' and Reish Lakish; one man against another; Ravin: R. Yochanan on 'if slave'; Reish Lakish learns from 'if kofer' as it is written by payment. 34-39: Mishnah quote, baraita on son or daughter, logic challenge and kal vachomer cut off; line 39 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[6].label",
+    "sugyot[1].argumentFlow[6].text",
+    "sugyot[1].argumentFlow[7].speaker",
+    "sugyot[1].argumentFlow[8].speaker",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Reish Lakish says to Rabbah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     14
+    ],
+    "quote": "רבא אי הכי אשו שלא בכוונה"
+   },
+   "problem": "The one who challenges Rabbah about fire, whose source is sought, and who is himself in doubt is Rava, not Reish Lakish. The same topic's source notes and the summary say Rava.",
+   "fix": "Replace Reish Lakish with Rava in all of these fields."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].display.whats",
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "But Rava said that this is where he set fire",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     16
+    ],
+    "quote": "האמר ריש לקיש כגון שהצית"
+   },
+   "problem": "The explanation that the Mishnah speaks of setting fire to the slave's own body is Reish Lakish's, not Rava's.",
+   "fix": "Gemara, citing Reish Lakish: But Reish Lakish said that this is where he set fire to the slave's own body."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "a goat was next to it and was burned with it, he is obligated",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     16
+    ],
+    "quote": "ונשרף עמו פטור"
+   },
+   "problem": "The Mishnah says that when the slave was tied and the goat was next to it, he is exempt, not obligated.",
+   "fix": "he is exempt"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "כופר כתיב במקום תשלומין"
+   },
+   "problem": "The page states no halachic ruling. It only explains Reish Lakish's reading, one side of a dispute with Rabbi Yochanan.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added later practice",
+   "quote": "This became the accepted practice in later generations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     35
+    ],
+    "quote": "לחייב על הקטנים כגדולים"
+   },
+   "problem": "Nothing on the page says anything about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     34
+    ],
+    "quote": "וכן בבן או בבת"
+   },
+   "problem": "The words And so for a son or for a daughter are the Mishnah's, quoted by the Gemara before the baraita opens with Tanu Rabbanan. The topic's own summary says the Gemara quotes them and then brings a baraita.",
+   "fix": "Mishnah (quoted by the Gemara)"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page, wrong number",
+   "quote": "an ox that has not gored four times",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "אי תם הוה אי מועד הוה"
+   },
+   "problem": "The page does not define tam by four gorings. An ox is mu'ad once it has gored three times, so one that gored three times (not four) is not tam.",
+   "fix": "tam (an ox not yet established as a gorer; it becomes mu'ad after goring three times)",
+   "doubt": true
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "is liable for a slave; still, one who admits to a fine is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "דהכא ודאי משלם כופר"
+   },
+   "problem": "The English belongs to Rashi line 15. Line 2 says that where witnesses came, he surely pays kofer since kofer is atonement and not.",
+   "fix": "\"where witnesses came\", etc. - for here he surely pays kofer, since kofer is atonement and not"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "for here he surely pays kofer, since kofer is atonement",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15,
+     15
+    ],
+    "quote": "חייב בעבד מיהו מודה בקנס פטור"
+   },
+   "problem": "The English belongs to Rashi line 2. Line 15 says he is liable for a slave, but one who admits to a fine is exempt.",
+   "fix": "is liable for a slave; still, one who admits to a fine is exempt;"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 dropped negative",
+   "quote": "for which you make him liable for a free person and he is liable for a slave",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "דמחייבת בבן חורין דלא מיחייב בעבד"
+   },
+   "problem": "Rashi says there is nothing that makes him liable for a free person for which he is not liable for a slave. The not is missing.",
+   "fix": "for which you make him liable for a free person and he is not liable for a slave."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "for in both cases he is liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40,
+     40
+    ],
+    "quote": "דהכא והכא פטור"
+   },
+   "problem": "The Hebrew says that in both cases he is exempt.",
+   "fix": "for in both cases he is exempt"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 492,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 25
+ },
+ "notChecked": [
+  "The tam and mu'ad definition (F7) is not stated on this page.",
+  "The daf references to 61b and 10a in the shown English were not looked up."
+ ]
+}
