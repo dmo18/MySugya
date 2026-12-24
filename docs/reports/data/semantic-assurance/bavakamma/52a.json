@@ -1,0 +1,106 @@
+{
+ "schemaVersion": "1.1",
+ "standardVersion": "1.2",
+ "module": "bavakamma",
+ "daf": "52a",
+ "candidateFingerprint": "fbcffd33367d83802cc3698d2b39e915d80ea904deaf7c0520852d0cfe9bdb08",
+ "layerFingerprints": {
+  "writeup": "ddc389050cd66072c4ca6ed352804108b9dd39a37ad640312db0c0b8bdab9e81",
+  "rashiEn": "0a8c36c36ab9fae13319927e5cf02f7ffb42c1ce1094abf8eb4fc027aa7bd2cd",
+  "rashiLink": "934447f6c96f3b8fbbc659dfafd27fed6b6867bcf1b3afa67996b83b282af68e",
+  "segmentEn": "19d223cfe9005fc2fa423300ae8649945c2bf15dd46b90fb6872a5e45eb47ae9",
+  "layout": "679e51ac8d6a2133bc9e1352f8a41b39e9ba3a52d85d42016dc59495aff11a32",
+  "rashiHe": "db274afa0dfcbee4c21ee4e35a9da67dd4daf7be16255d09ef4a9119f6d8b8a5"
+ },
+ "reviews": [
+  {
+   "reviewId": "mc1-52a-c1",
+   "contextId": "a09726af154ed26da",
+   "role": "confirmation",
+   "candidateFingerprint": "fbcffd33367d83802cc3698d2b39e915d80ea904deaf7c0520852d0cfe9bdb08",
+   "reviewerModel": "opus",
+   "agentId": "a09726af154ed26da",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "df03408833537800f539d19515ee216d77853773da48a385114380c9cee10b5b",
+    "handback": "01c4ae8bc22d4f919cced7560b575b5389f8cc0f078ec7ee60d334a382718219",
+    "key": "4f3c8975b68d2e1be8d0d278f4932f6667004ca6766fb7b7817b9148554fcfaa"
+   }
+  },
+  {
+   "reviewId": "mc1-52a-c2",
+   "contextId": "a626dcb7392950c55",
+   "role": "confirmation",
+   "candidateFingerprint": "fbcffd33367d83802cc3698d2b39e915d80ea904deaf7c0520852d0cfe9bdb08",
+   "reviewerModel": "sonnet",
+   "agentId": "a626dcb7392950c55",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "ba73429733fd00fc872743358d69059764aa41783f635606d1831783fed4da61",
+    "handback": "1e52a1a633c4ca90f3e9a92976ba14bb97889be8a11b7163c162f635d325b0f3",
+    "key": "c196a2fa710dd9c803d42bfe46d8661f1047495e3adae17e93d3f7a013a300b0"
+   }
+  },
+  {
+   "reviewId": "mc1-52a-l1",
+   "contextId": "aa89b6ffe0b91f465",
+   "role": "ledger",
+   "candidateFingerprint": "fbcffd33367d83802cc3698d2b39e915d80ea904deaf7c0520852d0cfe9bdb08",
+   "reviewerModel": "opus",
+   "agentId": "aa89b6ffe0b91f465",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "6543792e34e2513d8dc62dd568af97c98f9075c511d17fe93e3c623b4b4c94bd",
+    "handback": "7587c9f9c231d6c6e3c4ad82bc398e87e65206c8af29865df2223001e7cc9367"
+   },
+   "ledgerEntries": 307,
+   "ledgerClaims": 469,
+   "ledgerCheck": "PASS"
+  }
+ ],
+ "adjudicationSha256": "24c2a0f2084fe975b9b1aceab2f3f637ae070360ed06108d3c23aadf47e0d236",
+ "independentRulingsSha256": "d301bd17f942996aee737a8f33659951e59654858f5d70b61efc73bb011634a0",
+ "openFindings": {
+  "S1": 0,
+  "S2": 0,
+  "S3": 0
+ },
+ "ownerLayerFlags": [],
+ "limitations": [
+  "The Hebrew letters were compared with one scan of the Vilna page by program and by eye at the flagged spots, not letter by letter by a person, and not with a second scan.",
+  "The shown Sefaria English (owner layer) and the Hebrew layout were read by the reviewers but are flagged for the owner, not certified.",
+  "Planted errors are mechanical (names, numbers, direction, layer, bottom line, added sentence, exchanged or reversed Rashi lines). Real errors can be subtler, so recall on real errors is lower than recall on planted ones.",
+  "Ids that point to topics on other amudim (relatedSugyot, requiresUnderstanding) were not checked against the final text of those topics.",
+  "S3 (minor) findings that are left on the page are logged here; they do not fail a page under the standard."
+ ],
+ "notes": [
+  "New page: written from the Hebrew, then read in full a second time by another author before any blind review.",
+  "The two final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet.",
+  "Before measuring, the printed Hebrew was compared with one scan of the Vilna page (National Library copy): no word difference that needs a fix.",
+  "Minor (S3) findings that stay on the page are logged in the lead's and the independent adjudicator's rulings."
+ ]
+}
