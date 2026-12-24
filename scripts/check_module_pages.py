@@ -103,7 +103,13 @@ def page_of(line_id: str) -> str | None:
 
 
 def base_pages(tree: Tree, module: str) -> set:
-    return {Path(p).stem for p in tree.base_files(f"modules/{module}/assets/pages")}
+    return {Path(p).stem for p in tree.base_files(f"modules/{module}/assets/pages") if p.endswith(".json")}
+
+
+def grows_by_page(tree: Tree, module: str) -> bool:
+    """The base branch holds the module's page folder. Before the first finished
+    page lands it holds only a .gitkeep (Bava Kamma, 2026-12-24)."""
+    return bool(tree.base_files(f"modules/{module}/assets/pages"))
 
 
 def list_errors(path: str, old: list, new: list, daf_of, added: set) -> list:
@@ -211,8 +217,8 @@ def addition_errors(tree: Tree, module: str, targets: list, measured=assurance_e
     head = {p.stem for p in (tree.root / pages_dir).glob("*.json")}
     added = head - before
     errors = []
-    if not before:
-        errors.append(f"{pages_dir}: no page files on the base branch; this type only adds to a module that lists its pages there")
+    if not grows_by_page(tree, module):
+        errors.append(f"{pages_dir}: no page folder on the base branch; this type only adds to a module that lists its pages there")
     if before - head:
         errors.append(f"pages removed from the reader: {sorted(before - head)}")
     if not added:
@@ -249,7 +255,7 @@ def extension_errors(tree: Tree, module: str) -> list:
     now = {p.stem for p in (tree.root / root / "assets" / "pages").glob("*.json")}
     if now != reader:
         errors.append(f"the reader had {sorted(reader)} and the page files are {sorted(now)}; use {ADDITION} to add a page")
-    if not reader:
+    if not reader and not grows_by_page(tree, module):
         errors.append(f"modules/{module} has no page on the base branch")
     for status, path in tree.changed():
         if path.endswith("/literal_en/progress.json"):

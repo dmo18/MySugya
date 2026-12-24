@@ -152,6 +152,30 @@ case("a pull request that adds nothing is refused",
                                                               (f"{M}/assets/pages/2b.json", f"{M}/assets/learning/demo/2b.learning.json")],
      "no page is added")
 
+print("the first page of a module whose text is stored already")
+for folder, needle in ((True, ""), (False, "no page folder")):
+    with tempfile.TemporaryDirectory() as tmp:
+        r = Repo(tmp)
+        r.git("checkout", "-q", "main")
+        for p in (f"{M}/assets/pages/2a.json", f"{M}/assets/learning/demo/2a.learning.json"):
+            (r.root / p).unlink()
+        if folder:
+            r.put(f"{M}/assets/pages/.gitkeep", "")
+        r.edit(f"{M}/assets/en_corrections.json", lambda x: x["corrections"].clear())
+        r.edit(f"{V}/daf_topics.json", lambda x: x["topics"].clear())
+        r.edit(REGISTRY, lambda x: x["records"].clear())
+        r.data({})
+        r.git("add", "-A")
+        r.git("commit", "-q", "-m", "no page yet")
+        r.git("checkout", "-q", "-B", "pr")
+        errs = r.extension() if folder else []
+        check(not errs, "the stored text may grow before any page is there", errs)
+        r.add_page("2b")
+        r.data({"2b": "new"})
+        errs = r.addition(["2b"])
+        check(not errs if not needle else any(needle in e for e in errs),
+              "is added like any other" if folder else "but not to a module without a page folder", errs)
+
 print("known findings of a new page")
 row = lambda f: json.dumps(f, sort_keys=True, ensure_ascii=False)  # noqa: E731
 approved = json.dumps({"approval": OWNER, "exceptions": [finding("2b"), finding("2a")]})

@@ -1,6 +1,7 @@
 import { build } from 'esbuild';
 import { cp, mkdir, readFile, rm, writeFile } from 'node:fs/promises';
 import { dirname, join, resolve } from 'node:path';
+import { existsSync, readdirSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { createRequire } from 'node:module';
 import { splitModule } from './split_module_data.mjs';
@@ -74,9 +75,22 @@ function validateManifestDataScripts(source) {
 
 validateManifestDataScripts(await readFile(join(root, 'manifest.js'), 'utf8'));
 
+// A tractate that is added page by page (modules/<id>/assets/pages/) is not
+// built before its first finished page is there: it has nothing to show yet.
+const withoutPages = searchRootAbs ? [] : listModules(root).filter((key) => {
+  const pages = join(root, 'modules', key, 'assets', 'pages');
+  return existsSync(pages) && !readdirSync(pages).some((name) => name.endsWith('.json'));
+});
+for (const key of withoutPages) console.log(`build.mjs: ${key} has no page yet, not built`);
+
+if (cli.modules.length && cli.modules.every((key) => withoutPages.includes(key))) {
+  throw new Error(`build.mjs: nothing to build, no page yet in ${cli.modules.join(', ')}`);
+}
+
 const selected = [];
 if (cli.modules.length) {
   for (const key of cli.modules) {
+    if (withoutPages.includes(key)) continue;
     const descriptor = resolveModule(key, root, searchRootAbs ?? undefined);
     if (descriptor.publishable === false && isDefaultDist) {
       throw new Error(
@@ -193,6 +207,7 @@ if (selected.length) {
   }
 } else {
   await cp(join(root, 'modules'), join(dist, 'modules'), { recursive: true });
+  for (const key of withoutPages) await rm(join(dist, 'modules', key), { recursive: true, force: true });
 }
 
 // Sugya images. modules/<id>/assets/images/images.json lists, by sugya id,

@@ -4,6 +4,8 @@ MySugya is a universal React Talmud study app. Tractates are loaded as self-cont
 
 The second module is Kiddushin, the whole tractate: 162 pages, 2a to 82b. It was published page by page from 2026-12-22 ("All of kiddushin"), each page only when finished and `MEASURED` (task type `module-page-addition`, `scripts/check_module_pages.py`), and has been complete since VERSION 15.952. The page list still comes from the files in `modules/kiddushin/assets/pages/`; a page that is in the reader changes only by the ordinary task types and is then measured again. See `modules/kiddushin/MODULE.md`; live state: `npm run measured:status:kiddushin`. Its gates are `npm run validate:offline:kiddushin` and `npm run test:browser:kiddushin`. The published site is built with `npm run build:site`, which names the published modules one by one; a module missing from that script is never deployed.
 
+The third module is Bava Kamma (`bavakamma`), 236 pages, 2a to 119b, added page by page in the same way since 2026-12-24. Its printed text is stored for every page; only finished, `MEASURED` pages are in the reader. See `modules/bavakamma/MODULE.md`; live state: `npm run measured:status:bavakamma`. Its gates are `npm run validate:offline:bavakamma` and `npm run test:browser:bavakamma`.
+
 Yoma scope: 173 daf, 492 sugyot. The `en_lit:` layer stores literal translation data for Yoma.
 
 For the full, granular, step-by-step process behind schema backfill, perek review, source-text contradiction resolution, `takeaway.type` normalization, Rashi audit prep, validation gates, CI/deploy troubleshooting, and stale-container recovery, see `docs/tractate-build-process.md`. For the concrete record of how Yoma reached its current state, see `docs/yoma-completion-report.md`.
@@ -77,6 +79,7 @@ MySugya/
     test_measured_batch.py      Proves a measured batch is as strict as its pages landed one by one
     test_ci_workflow.py         Proves the required build check runs every gate and waits for its background suites
     content_lints.py            Regression lints for defect classes found on certified pages
+    offline_gates.py            Which gates run for a tractate that has no finished page yet, and which after
     check_module_pages.py       Scope gate of the two pull request types that grow a partial tractate page by page
     terminology_lint.py         Common-terminology check of our own text, every module (list: scripts/terminology.json)
     sefaria_en_audit.py         Candidate finder for errors in Sefaria's Gemara English (docs/sefaria-english-corrections.md)

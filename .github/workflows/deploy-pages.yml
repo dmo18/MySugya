@@ -74,6 +74,7 @@ jobs:
           scripts/ci_background.sh start browser "
             SCHEMA_FIELDS_DAF=all npm run test:browser
             npm run test:browser:kiddushin
+            npm run test:browser:bavakamma
             npm run test:fixture-onboarding
             npm run test:module-scaffold"
 
@@ -82,6 +83,9 @@ jobs:
 
       - name: Kiddushin offline validation gates
         run: npm run validate:offline:kiddushin
+
+      - name: Bava Kamma offline validation gates
+        run: npm run validate:offline:bavakamma
 
       - name: Semantic toolchain syntax check
         run: python3 -m py_compile scripts/semantic_certification.py scripts/validate_semantic_certification.py scripts/semantic_self_heal.py scripts/semantic_daf_packet.py scripts/semantic_review_state.py scripts/semantic_repair_scope_v2.py scripts/make_semantic_repair_manifest.py scripts/migrate_certification_schema_v2.py scripts/campaign_packet.py scripts/test_semantic_certification.py scripts/test_semantic_self_heal.py scripts/test_semantic_certification_v2.py scripts/test_campaign_packet.py
@@ -100,11 +104,13 @@ jobs:
           python3 scripts/test_measured_batch.py
           python3 scripts/content_lints.py --module yoma
           python3 scripts/content_lints.py --module kiddushin
+          python3 scripts/content_lints.py --module bavakamma
           python3 scripts/test_terminology_lint.py
           python3 scripts/terminology_lint.py --check-markdown
           python3 scripts/terminology_lint.py
           python3 scripts/measured_cert.py validate --module yoma
           python3 scripts/measured_cert.py validate --module kiddushin
+          python3 scripts/measured_cert.py validate --module bavakamma
 
       - name: Measured history only grows
         if: github.event_name == 'pull_request'
@@ -112,11 +118,13 @@ jobs:
           git fetch --no-tags origin ${{ github.base_ref }}
           python3 scripts/measured_cert.py history-check --module yoma --base origin/${{ github.base_ref }}
           python3 scripts/measured_cert.py history-check --module kiddushin --base origin/${{ github.base_ref }}
+          python3 scripts/measured_cert.py history-check --module bavakamma --base origin/${{ github.base_ref }}
 
       - name: Semantic certification status
         run: |
           python3 scripts/validate_semantic_certification.py --module yoma --report
           python3 scripts/validate_semantic_certification.py --module kiddushin --report
+          python3 scripts/validate_semantic_certification.py --module bavakamma --report
 
       - name: Rashi PR scope check
         if: github.event_name == 'pull_request'
@@ -159,6 +167,7 @@ jobs:
           MB=$(git merge-base origin/${{ github.base_ref }} HEAD)
           python3 scripts/validate_semantic_certification.py --module yoma --ratchet --base "$MB"
           python3 scripts/validate_semantic_certification.py --module kiddushin --ratchet --base "$MB"
+          python3 scripts/validate_semantic_certification.py --module bavakamma --ratchet --base "$MB"
 
       - name: Build production site
         # Explicit module selection (Phase 3 Step 4A): GitHub Pages deploys
@@ -188,7 +197,10 @@ jobs:
         run: |
           npm run build:site
           npm run check:deploy-html
-          test "$(ls dist/modules | sort | xargs)" = "kiddushin yoma" || { echo "dist/modules is not exactly the published tractates: $(ls dist/modules)"; exit 1; }
+          # A tractate that is added page by page is published from its first page on.
+          want="kiddushin yoma"
+          if ls modules/bavakamma/assets/pages/*.json >/dev/null 2>&1; then want="bavakamma $want"; fi
+          test "$(ls dist/modules | sort | xargs)" = "$want" || { echo "dist/modules is not exactly the published tractates ($want): $(ls dist/modules)"; exit 1; }
 
       - name: Configure Pages
         if: github.event_name == 'push' && github.ref == 'refs/heads/main'
