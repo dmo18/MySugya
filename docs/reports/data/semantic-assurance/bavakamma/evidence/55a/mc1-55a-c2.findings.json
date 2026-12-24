@@ -1,0 +1,256 @@
+{
+ "reviewId": "mc1-55a-c2",
+ "daf": "55a",
+ "pageReading": "L1-12: end of R. Chanina ben Agil's question (from 54b) why 'good' is said; the answerer (R. Chiya bar Abba) says to ask first whether it is said, and sends him to R. Tanchum bar Chanilai, often with R. Yehoshua ben Levi, expert in aggada. L6-10: R. Tanchum did not hear it from him, but Shmuel bar Nachum told him: since they were to be broken. L10-12: Gemara asks what of it; Rav Ashi: God forbid good would cease from Israel. L12-19: R. Yehoshua: tet in a dream is a good sign; three verse objections (l14, l16, l17) with answers one tet, tet-bet; rather because Scripture first opened with it for good. L19-20: R. Yehoshua ben Levi: hesped in a dream, Heaven pitied and redeemed him; only in writing. L20-23: Mishnah quote; Reish Lakish: rooster, peacock, pheasant are kilayim; obvious, Rav Chaviva: raised together. L23-28: Shmuel: goose and wild goose are kilayim; Rava bar Rav Chanan objects (beak vs camels' necks); Abaye: testicles; Rav Pappa: eggs. L28-30: R. Yirmeya in Reish Lakish's name: mating two sea kinds, lashes; Rav Adda bar Ahava in Ulla's name: leminehu from dry land. L30-32: Rachava's question, goat and shibbuta. L32-35: Ravina objects from wheat and barley across the border; answered: there one place is not liable, here both are. L36: end of chapter; question left without a ruling.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that this is about honoring father and mother",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "גבי כיבוד אב ואם"
+   },
+   "problem": "The Gemara on this amud never mentions honoring parents; the identification and the verse quotation are Rashi's.",
+   "fix": "Rashi explains that this is about honoring father and mother, where it is written \"so that it will be good for you\"."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "חס ושלום פסקה טובה"
+   },
+   "problem": "The topic is aggadic and states no halachic ruling; the field invents one.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "After four objections from verses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "אימא טבעו בארץ שעריה"
+   },
+   "problem": "There are only three objections from verses (broom of destruction, impurity in her hems, gates sunk).",
+   "fix": "After three objections from verses"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "ופתח בו הכתוב לטובה"
+   },
+   "problem": "Nothing on the amud or in Rashi speaks of later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].display.whats",
+    "sugyot[2].finalRuling",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Pappa says that a goose and a wild goose are kilayim with each other.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "אמר שמואל אווז ואווז הבר כלאים זה בזה"
+   },
+   "problem": "Shmuel, not Rav Pappa, states that the goose and wild goose are kilayim; Rav Pappa and Shmuel are exchanged throughout the topic.",
+   "fix": "Shmuel says that a goose and a wild goose are kilayim with each other (and Rav Pappa gives the egg difference)."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[7].speaker",
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "רב פפא אמר הא טעונה חדא ביעתא"
+   },
+   "problem": "The difference in the number of eggs is Rav Pappa's, not Shmuel's.",
+   "fix": "Rav Pappa"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rachava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "אמר רב אדא בר אהבה משמיה"
+   },
+   "problem": "The derivation from \"according to its kind\" is given by Rav Adda bar Ahava in the name of Ulla, not Rachava.",
+   "fix": "Rav Adda bar Ahava, in the name of Ulla"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English",
+   "quote": "he tied a wagon to a goat and a fish; this one [the fish] floats on the water",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "דכל עופות כלאים זה בזה"
+   },
+   "problem": "The English belongs to another line (rashi 14); this line says all birds are kilayim with each other.",
+   "fix": "to birds, we have learned that all birds are kilayim with each other, a kind with one that is not its kind:"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English",
+   "quote": "to birds, we have learned that all birds are kilayim with each other",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "קשר קרון לעז ודג"
+   },
+   "problem": "The English belongs to rashi 4; this line says he tied a wagon to a goat and a fish.",
+   "fix": "he tied a wagon to a goat and a fish; this one [the fish] floats on the water"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed polarity",
+   "quote": "Kilayim outside the Land does apply",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "כלאים בחוצה לארץ לא נהגה"
+   },
+   "problem": "Rashi says kilayim does not apply outside the Land.",
+   "fix": "Kilayim outside the Land does not apply, for it is a commandment"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed polarity",
+   "quote": "two kinds, he would be exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "שני מינין חייב"
+   },
+   "problem": "Rashi says he is liable (חייב), not exempt.",
+   "fix": "two kinds, he is liable, for we expound \"according to its kind\","
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-055a-l28].en"
+   ],
+   "severity": "S3",
+   "rule": "segmentEn verse wording",
+   "quote": "(Genesis 1:21), referring to sea creatures",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-055a-l28",
+    "quote": "״לְמִינֵהוּ״–״לְמִינֵהוּ״ מִיַּבָּשָׁה"
+   },
+   "problem": "The English says the same term leminehu stands in Genesis 1:21 for sea creatures, but from memory of the verse the sea creatures there are לְמִינֵהֶם (leminehem); לְמִינֵהוּ in that verse is said of birds.",
+   "fix": "Say that Genesis 1:21 has the related form leminehem for sea creatures.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 23,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Genesis 1:21 wording is from memory; the verse is not in the packet.",
+  "Hebrew letters against a printed Vilna page."
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "schemaVersion": "1.1",
+ "standardVersion": "1.2",
+ "module": "bavakamma",
+ "daf": "55a",
+ "candidateFingerprint": "d0134f29a899f0fe1ed913e889ab9df23b73953146dc819faf6f730cc359e48c",
+ "layerFingerprints": {
+  "writeup": "7731ddcbea42ec28658f2a84dd895a17ef45ac9ba47ccf8c76d0fafe4e9dc4e0",
+  "rashiEn": "7a0a9b2d0e0e847edc7cf877ecc2536411fb634195c10812095a2881238e6a68",
+  "rashiLink": "1ecadbc6b0720fb6f7f3566a210bcb527646be8993b6123cc4646cfdc7e4e9d3",
+  "segmentEn": "628bdd1ce2d438992a1c4c2737717023554fe5ff9377788851c4b7fe498015fe",
+  "layout": "b13601b2d0454b68e9cb92e23ee68e7e2eea97ed5997adb5a88af9f97fa76c58",
+  "rashiHe": "1901e6f8a94eab21090a959d9f2e671826dddfbc7f6a0ffede6237182e1fa8fa"
+ },
+ "reviews": [
+  {
+   "reviewId": "mc1-55a-c1",
+   "contextId": "afa600cd1e0ead37f",
+   "role": "confirmation",
+   "candidateFingerprint": "d0134f29a899f0fe1ed913e889ab9df23b73953146dc819faf6f730cc359e48c",
+   "reviewerModel": "opus",
+   "agentId": "afa600cd1e0ead37f",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "97d6b1f34a97b0fd658805b63999b66b4229df7ab1a66f0a008887d5bc956e08",
+    "handback": "0e4f8be93cf3d288d038205f6b75b2224577579184027da185491012dd27dd87",
+    "key": "70e55c9716ee517270cd8aa68b593c564c292de76f2c94d297d1725ffb4088d8"
+   }
+  },
+  {
+   "reviewId": "mc1-55a-c2",
+   "contextId": "aaa3a398f0eea8d52",
+   "role": "confirmation",
+   "candidateFingerprint": "d0134f29a899f0fe1ed913e889ab9df23b73953146dc819faf6f730cc359e48c",
+   "reviewerModel": "sonnet",
+   "agentId": "aaa3a398f0eea8d52",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "fc10b1c492a48af4cf20e704d458b11cbb1bd0e8af224ff5106672c197248784",
+    "handback": "f860bcd0f772d5d411f049de590ee202231ba8b2e72a4f70a4a60f8fc3449540",
+    "key": "ece2617490978ce95b3b11e3138918d2a5a6e6ee11c06bef0f3f6935c2cb8a19"
+   }
+  },
+  {
+   "reviewId": "mc1-55a-l1",
+   "contextId": "a1bf486d8ad755a81",
+   "role": "ledger",
+   "candidateFingerprint": "d0134f29a899f0fe1ed913e889ab9df23b73953146dc819faf6f730cc359e48c",
+   "reviewerModel": "opus",
+   "agentId": "a1bf486d8ad755a81",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "389c83f0d9d5f6b3fe4691560a59a4821cd24bd04ee8833d0ae7629ab2429e10",
+    "handback": "b6c3ff6668f80a7b7e3caeceb86df0ae6e2cf9655c1d0a375f785535239e969f"
+   },
+   "ledgerEntries": 304,
+   "ledgerClaims": 461,
+   "ledgerCheck": "PASS"
+  }
+ ],
+ "adjudicationSha256": "e659bf95b58b04c1b730ddc8c706111fb2f18a1b0a6fe1f4f88e384daf204dab",
+ "independentRulingsSha256": "7cf90b5d762c50143c9918e71d9c6656bbfb129f3b00e657f78a896edc6f09ee",
+ "openFindings": {
+  "S1": 0,
+  "S2": 0,
+  "S3": 1
+ },
+ "ownerLayerFlags": [
+  "mc1-55a-c2 F12 (S3), segments[bavakamma-055a-l28].en: The English says the same term leminehu stands in Genesis 1:21 for sea creatures, but from memory of the verse the sea creatures there are לְמִינֵהֶם (leminehem); לְמִינֵהוּ in that verse is said of birds."
+ ],
+ "limitations": [
+  "The Hebrew letters were compared with one scan of the Vilna page by program and by eye at the flagged spots, not letter by letter by a person, and not with a second scan.",
+  "The shown Sefaria English (owner layer) and the Hebrew layout were read by the reviewers but are flagged for the owner, not certified.",
+  "Planted errors are mechanical (names, numbers, direction, layer, bottom line, added sentence, exchanged or reversed Rashi lines). Real errors can be subtler, so recall on real errors is lower than recall on planted ones.",
+  "Ids that point to topics on other amudim (relatedSugyot, requiresUnderstanding) were not checked against the final text of those topics.",
+  "S3 (minor) findings that are left on the page are logged here; they do not fail a page under the standard."
+ ],
+ "notes": [
+  "New page: written from the Hebrew, then read in full a second time by another author before any blind review.",
+  "The two final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet.",
+  "Before measuring, the printed Hebrew was compared with one scan of the Vilna page (National Library copy): no word difference that needs a fix.",
+  "Minor (S3) findings that stay on the page are logged in the lead's and the independent adjudicator's rulings.",
+  "Rashi line 17: the scan looks like a printer's slip for the word our text has (התלויה). Our text stays."
+ ]
+}
