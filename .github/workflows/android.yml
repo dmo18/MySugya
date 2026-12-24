@@ -65,12 +65,16 @@ jobs:
 
       - name: Run it on an emulator with no network
         run: |
+          # avdmanager and the emulator do not agree on a default folder here.
+          export ANDROID_AVD_HOME="$HOME/.android/avd"
+          mkdir -p "$ANDROID_AVD_HOME"
+          trap 'tail -40 "$RUNNER_TEMP/emulator.log"' ERR
           export PATH="$ANDROID_HOME/cmdline-tools/latest/bin:$ANDROID_HOME/platform-tools:$ANDROID_HOME/emulator:$PATH"
           yes | sdkmanager --licenses > /dev/null || true
           sdkmanager emulator "system-images;android-36;google_apis;x86_64" > /dev/null
           echo no | avdmanager create avd -n phone -k "system-images;android-36;google_apis;x86_64" -d pixel_7
-          emulator -avd phone -no-window -no-audio -no-boot-anim -no-snapshot -gpu swiftshader_indirect > emulator.log 2>&1 &
-          timeout 300 adb wait-for-device
+          emulator -avd phone -no-window -no-audio -no-boot-anim -no-snapshot -gpu swiftshader_indirect > "$RUNNER_TEMP/emulator.log" 2>&1 &
+          timeout 120 adb wait-for-device
           timeout 300 adb shell 'while [ "$(getprop sys.boot_completed)" != 1 ]; do sleep 2; done'
           adb shell input keyevent 82
           cd android-app/android/app/build/outputs/apk
