@@ -48,7 +48,7 @@ import unicodedata
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
-TITLES = {"yoma": "Yoma", "kiddushin": "Kiddushin"}
+TITLES = {"yoma": "Yoma", "kiddushin": "Kiddushin", "bavakamma": "Bava_Kamma"}
 
 DUMP_JS = r"""
 const fs = require('fs'), vm = require('vm');

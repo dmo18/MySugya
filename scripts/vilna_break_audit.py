@@ -122,23 +122,43 @@ def load_settled(module):
     "words": the segment's words, "print": the printed words they stand
     against, "lines": the printed line of each word, "reason"}]}. A ruling
     counts only for exactly these words at exactly this place, and only for a
-    line between the printed lines around them."""
+    line between the printed lines around them.
+
+    A row with "expand" instead of "print" spells out printed abbreviations:
+    {"daf", "expand": the printed words, "line": their printed line, "words":
+    what they stand for, "reason"}. It is for a phrase the page repeats, where
+    the abbreviation would send the words to the wrong copy (Bava Kamma 28a)."""
     path = ROOT / 'modules' / module / 'assets' / 'print_placements.json'
     if not path.exists():
         return []
     rows = json.loads(path.read_text(encoding='utf-8'))['placements']
     for r in rows:
-        if len(r['lines']) != len(r['words'].split()) or not r.get('reason'):
+        placed = type(r.get('line')) is int if 'expand' in r else len(r['lines']) == len(r['words'].split())
+        if not placed or not r.get('reason'):
             sys.exit(f"ERROR: print_placements.json: bad entry for {r.get('daf')}")
     return rows
 
 
 def settled_lines(settled, daf, words, toks, prev, nxt):
     for r in settled:
-        if r['daf'] == daf and r['words'] == ' '.join(words) and r['print'] == ' '.join(toks):
+        if 'expand' not in r and r['daf'] == daf and r['words'] == ' '.join(words) and r['print'] == ' '.join(toks):
             if r['lines'] == sorted(r['lines']) and prev <= r['lines'][0] and r['lines'][-1] <= nxt:
                 return r['lines']
     return None
+
+
+def expand_printed(settled, daf, toks, lines):
+    """Spell out the printed words an "expand" row names, once each, on its line."""
+    for r in settled:
+        if r['daf'] != daf or 'expand' not in r:
+            continue
+        old, new = r['expand'].split(), r['words'].split()
+        at = [i for i in range(len(toks)) if toks[i:i + len(old)] == old
+              and set(lines[i:i + len(old)]) == {r['line']}]
+        if len(at) != 1:
+            sys.exit(f"ERROR: print_placements.json: {r['expand']} is not once on line {r['line']} of {daf}")
+        toks[at[0]:at[0] + len(old)] = new
+        lines[at[0]:at[0] + len(old)] = [r['line']] * len(new)
 
 
 def audit_daf(daf, segs, printed, breaks_despite_label=False, settled=()):
@@ -161,6 +181,7 @@ def audit_daf(daf, segs, printed, breaks_despite_label=False, settled=()):
             n = print_token(w)
             if letters(n):
                 T.append(n); Tline.append(i + 1)
+    expand_printed(settled, daf, T, Tline)
     Tl = [letters(x) for x in T]
     flags, changes = [], []
     if not A or not T:

@@ -1,0 +1,34 @@
+{
+  "key": "bavakamma",
+  "displayNameEn": "Bava Kamma",
+  "displayNameHe": "בָּבָא קַמָּא",
+  "sefariaTractate": "Bava Kamma",
+  "status": "production",
+  "publishable": true,
+  "seder": "Nezikin",
+  "dafRange": { "first": "2a", "last": "119b" },
+  "totalDaf": 236,
+  "paths": {
+    "root": "modules/bavakamma",
+    "scriptsRoot": "modules/bavakamma/scripts",
+    "sourceAssetsRoot": "modules/bavakamma/assets",
+    "generatedAssetsRoot": "modules/bavakamma/assets",
+    "sourceStore": "modules/bavakamma/source_store.js",
+    "learningDataDir": "modules/bavakamma/assets/learning/bavakamma",
+    "learningDataFile": "modules/bavakamma/learning_data.js",
+    "coverageFile": "modules/bavakamma/coverage.json",
+    "chapterMetadataLocation": "embedded in learningDataFile (PERAKIM constant)"
+  },
+  "schemaMapRef": "shared/schema_map.js",
+  "capabilities": {
+    "rashi": { "enabled": true, "allowlistsRoot": "modules/bavakamma/scripts/allowlists" },
+    "literalTranslation": { "enabled": true, "assetsDir": "modules/bavakamma/assets/literal_en" },
+    "sourceAcquisition": {
+      "strategy": "remote-fetch",
+      "sourceSystem": "talmud.dev (Vilna layout) + Sefaria API (he/en text)",
+      "fetchScript": "modules/bavakamma/scripts/fetch_talmuddev.py"
+    }
+  },
+  "browserTest": { "defaultTargetDaf": "2a" },
+  "buildRuntime": { "dataScript": "modules/bavakamma/learning_data.js" }
+}

@@ -247,6 +247,13 @@ Rashi English and links, corrections to Sefaria's English, topic line, certifica
 - The packet of a page shows lines of its neighbours. A change to stored printed text therefore makes
   the records of the pages beside it stale.
 
+- A new tractate starts with its stored text and no page (Bava Kamma, 2026-12-24): `assets/pages/`
+  holds a `.gitkeep`, `manifest.js` does not list it, `scripts/offline_gates.py` checks the stored text
+  only, and the site is built without it. The first batch of pages is an ordinary
+  `module-page-addition`; the build lists the tractate by itself.
+- Before that first batch, try a few throwaway pages in a private copy with the browser suites. Tests
+  that count tractates break only once the new one is listed, and a page batch may not change tests.
+
 ## Lessons from measuring 31a to 40b (2026-12-22)
 
 - **A second full read of every rewrite before the final reviews pays for

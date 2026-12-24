@@ -1,3 +1,4 @@
+/* global MYSUGYA_MANIFEST */
 /* global DAF_INDEX, DAF_CONTENT */
 import { readFileSync } from 'node:fs';
 import { test, expect } from '@playwright/test';
@@ -133,7 +134,8 @@ test.describe('Search', () => {
     await box(page).fill('שבעת ימים קודם יום הכפורים');
     await expect(rows(page).first().locator('.n')).toContainText('Yoma 2a');
     await expect(rows(page).first().locator('.picker-he')).toContainText('שבעת ימים קודם יום הכפורים');
-    expect(seen.length).toBe(2);
+    // One list for each tractate in the app.
+    expect(seen.length).toBe(await page.evaluate(() => MYSUGYA_MANIFEST.length));
   });
 
   test('no match says so', async ({ page }) => {
