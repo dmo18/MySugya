@@ -1,0 +1,257 @@
+{
+ "reviewId": "mc1-60a-c2",
+ "daf": "60a",
+ "pageReading": "L1 end of 59b statement (Rabbi Yochanan): thin wood and a candle, his own act caused it. L2-6 lemma of Mishnah (competent agent liable); Rav Nachman bar Yitzchak: libba and nibba both correct, with verses. L7-9 lemma 'wind fanned it'; baraita: liable only if his fanning sufficed; objection from winnowing. L10-17 Abaye (two sides), Rava (ordinary vs unusual wind), Rabbi Zeira (warmed), Rav Ashi (Shabbat planned work vs indirect damage, exempt). L17-21 Mishnah: fire consuming wood, stones, earth liable, Exod 22:5. L21-35 Rava: why thorns, stack, standing grain, field; R. Yehuda and Rabbis on standing grain and the two 'or's; field for plowed land and stones; why not only field. L35-39 R. Shmuel bar Nachmani from R. Yonatan: punishment only when wicked exist, begins with righteous. L39-43 Rav Yosef taught on Exod 12:22 and Ezek 21; cries; Abaye: benefit (Isa 57:1). L43 Rav Yehuda from Rav begins; L44 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation / P7",
+   "quote": "and not the ground itself. Therefore it wrote",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "עצים דקים"
+   },
+   "problem": "The helper English belongs to another line (rashi 27). This line says 'Silta: thin pieces of wood. Nibba: when a person speaks he moves his lips and breath'.",
+   "fix": "\"Silta\" - thin pieces of wood. \"Nibba\" - when a person speaks, he moves his lips and breath"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation / P7",
+   "quote": "\"Silta\" - thin pieces of wood. \"Nibba\" - when a person speaks, he moves his lips and breath",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "ולא קרקע ממש"
+   },
+   "problem": "The helper English belongs to another line (rashi 1). This line says 'the verse (means), and not the actual ground; therefore it wrote'.",
+   "fix": "the verse means, and not the ground itself. Therefore it wrote"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "who is exempt for work on Shabbat",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "דחייב משום מלאכה בשבת"
+   },
+   "problem": "Rashi says the winnower is liable (דחייב), not exempt.",
+   "fix": "who is liable for work on Shabbat"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 negation dropped",
+   "quote": "for this is fanning at all.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "דאין זה ליבוי כלל"
+   },
+   "problem": "Rashi says this is not fanning at all.",
+   "fix": "for this is not fanning at all."
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 catchword wording",
+   "quote": "When",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "בכי"
+   },
+   "problem": "The catchword בכי opens 'בכי טוב' on 60b (while it is still light); 'When' is not what it says.",
+   "fix": "\"Be-khi\" (first word of the next amud)",
+   "doubt": true
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "The Gemara then quotes the baraita: if he sent the fire by a competent person",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "שלח ביד פקח הפקח חייב וכו"
+   },
+   "problem": "The line quoted is the Mishnah (59b), not a baraita.",
+   "fix": "The Gemara then quotes the Mishnah: if he sent the fire by a competent person"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "בעלמא הוא וגרמא בנזקין פטור"
+   },
+   "problem": "Nothing on the page says Rav Ashi's answer became accepted practice in later generations; it is one of four answers.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "If it was not enough, he is liable.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "ואם לאו פטור"
+   },
+   "problem": "The baraita says that if his fanning was not enough he is exempt.",
+   "fix": "If it was not enough, he is exempt."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three uses of \"or\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "או השדה שדה למה לי"
+   },
+   "problem": "The verse has only two uses of 'or' (או הקמה, או השדה), and the Gemara discusses only those two.",
+   "fix": "the two uses of \"or\""
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[12].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S1/S2 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "צריכא דאי כתב רחמנא שדה"
+   },
+   "problem": "The answer to 'let it write field' is unnamed on the page, like the question before it (labelled Gemara); Rava is named only for the opening question at line 21.",
+   "fix": "Gemara",
+   "doubt": true
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[0].speaker",
+    "sugyot[3].argumentFlow[1].speaker",
+    "sugyot[3].argumentFlow[2].speaker",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].misconceptions[0].correction",
+    "sugyot[3].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / names exchanged",
+   "quote": "Rabbi Yonatan bar Nachmani",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "בר נחמני א\"ר יונתן"
+   },
+   "problem": "The speaker is Rabbi Shmuel bar Nachmani in the name of Rabbi Yonatan; the two names are exchanged throughout this topic (also the short form 'Rabbi Shmuel' in the core move, aha moment, misconception correction and quiz question, where it should be Rabbi Yonatan or Rabbi Shmuel bar Nachmani).",
+   "fix": "Rabbi Shmuel bar Nachmani, in the name of Rabbi Yonatan"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line on an aggadic topic",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "אין פורענות באה לעולם"
+   },
+   "problem": "This is aggadah; the page states no halachic ruling, so finalRuling must be empty.",
+   "fix": "(empty)"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 623,
+  "rashiLinesChecked": 34,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Printed Hebrew letters against a Vilna scan",
+  "Verse numbering of Ezekiel 21 beyond memory"
+ ]
+}
