@@ -83,6 +83,7 @@ MySugya/
     vilna_break_audit.py        Word-level check of printed-line breaks against the cached Vilna lines; --apply moves breaks only
     check_line_break_only.py    Proves a source_store.js change moved line breaks and nothing else (vilna-line-breaks scope gate)
     vilna_scan/                 Compares printed-line Hebrew with scans of the Vilna page (docs/printed-page-check.md)
+    sugya_diagrams.mjs          Draws, approves and checks the sugya diagrams; drawings in scripts/diagrams/
     build_image_prompts.py      On-demand infographic prompt builder (never stored in module data)
     semantic_repair_scope_v2.py One-daf holistic semantic repair scope guard
     test_fixture_onboarding.py  Phase 3 Step 6 end-to-end fixture onboarding proof
@@ -495,6 +496,15 @@ Every sugya that is not both `CERTIFIED` in the registry and on a page whose ass
 ## Sugya images
 
 A picture shows under its sugya's title when `modules/<id>/assets/images/images.json` lists it: `{ "<sugya id>": { "file", "alt", "width", "height", "approved" } }`, with the file beside the list. `scripts/build.mjs` builds only entries with `approved: true` into `TRACTATE_META.sugyaImages`; a malformed entry or a missing file fails the build. The list sits outside the learning files on purpose, so adding a picture never touches certified text. Set `approved` only after the picture was checked against its sugya.
+
+The pictures are diagrams drawn by our own code, not by an image model (owner decision 2026-12-24: diagrams, best sugyot first; sugyot a diagram would not help stay without one). One function per sugya in `scripts/diagrams/<module>.mjs`, on the shared look in `scripts/diagrams/kit.mjs`:
+
+1. Read the sugya's Hebrew and Rashi, then draw only what they say. Name Rashi when a fact is his, and say so in the picture when something is drawn by assumption.
+2. `npm run build:diagrams` draws them (it refuses text off the canvas or touching other text). Look at every picture.
+3. A blind reader, given only the picture and the Hebrew, checks it. Then `node scripts/sugya_diagrams.mjs --approve <checker> <sugya id ...>`.
+4. `npm run validate:diagrams` (in `validate:offline:yoma`) fails when a drawing or its sugya's Hebrew changed after the picture was made. It does not watch Rashi's text.
+
+Task type: `docs-tooling`. When the project's Playwright version does not match the installed browser, set `CHROMIUM_PATH`.
 
 ---
 
