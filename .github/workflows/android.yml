@@ -43,6 +43,7 @@ jobs:
         with:
           distribution: temurin
           java-version: 21
+          cache: gradle
 
       - name: Build the reader for the app
         run: |
@@ -55,7 +56,7 @@ jobs:
       - name: Build the app
         run: |
           cd android-app/android
-          ./gradlew --no-daemon assembleDebug assembleDebugAndroidTest bundleRelease
+          ./gradlew --no-daemon --init-script ../maven-mirror.gradle assembleDebug assembleDebugAndroidTest bundleRelease
 
       - name: Let the emulator use hardware speed
         run: |

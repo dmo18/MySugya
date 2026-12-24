@@ -9,6 +9,7 @@ The app is the website's reader with every page stored inside it, packaged with
 | `build-www.mjs` | Runs the website's own build for the published tractates (`build:site`), then copies only what the reader asks for into `www/` |
 | `test-www.mjs` | Every page is in the app, no working file is, and nothing loads from the internet |
 | `native.js` | The bridge to the phone: sharing, the Back button, the color of the system bars. The website never loads it |
+| `maven-mirror.gradle` | CI only: downloads build tools from Google's mirror of Maven Central |
 | `android/` | The Android project. `ThemeBarsPlugin.java` is the only native code of our own |
 | `android/app/src/androidTest/` | `ReaderTest`: the built app on a device with the network off |
 
