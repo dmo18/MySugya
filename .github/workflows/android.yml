@@ -56,6 +56,8 @@ jobs:
       - name: Build the app
         run: |
           cd android-app/android
+          # Fetches Gradle itself; that download times out now and then.
+          for attempt in 1 2 3; do ./gradlew --version && break; sleep 15; done
           ./gradlew --no-daemon --init-script ../maven-mirror.gradle assembleDebug assembleDebugAndroidTest bundleRelease
 
       - name: Let the emulator use hardware speed
