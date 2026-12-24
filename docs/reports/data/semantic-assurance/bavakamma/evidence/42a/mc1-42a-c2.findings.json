@@ -1,0 +1,260 @@
+{
+ "reviewId": "mc1-42a-c2",
+ "daf": "42a",
+ "pageReading": "Lines 1-4: end of Rav Kahana's fisherman comparison (big taken, small also taken), then Rav Tavyumei in Rava's name: 'killed' was said first, like a fisherman who discards small fish for big. Lines 5-8: baraita, Rabbi Yosei HaGelili: the owner is clear from the payment for offspring; Rabbi Akiva: 'if men fight' means men and not oxen; Gemara: he says well. Lines 8-12: Rav Ulla b. Rav Idi: verse needed, else tam liable. 12-13: Rava objects. 13-17: Rava: else mu'ad and tam both exempt, verse makes mu'ad liable. 17-24: Abaye objects from humiliation and that the baraita should say so. 24-28: Abaye and Rava: harm to the woman distinction. 28-29: Rav Adda bar Ahava: depends on intent. 30-34: his version. 34-36: Rav Chaggai from the South brought a supporting baraita. 36-37: baraita, Rabbi Akiva: clear from payment for a slave. 38: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yosei HaGelili, in a baraita",
+   "problem": "The answer 'if men fight... men, and not oxen' is Rabbi Akiva's reply to Rabbi Yosei HaGelili, not Rabbi Yosei HaGelili's own words.",
+   "fix": "Rabbi Akiva, in a baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "אמר לו ר\"ע"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Abaye and Rav Chaggai",
+   "problem": "The joint explanation is by Abaye and Rava, not Abaye and Rav Chaggai.",
+   "fix": "Abaye and Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "אביי ורבא דאמרי"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].argumentFlow[7].speaker",
+    "sugyot[2].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name (P8)",
+   "quote": "Rava",
+   "problem": "The one who came from the South with a baraita is Rav Chaggai, not Rava.",
+   "fix": "Rav Chaggai",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "רב חגי מדרומא"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "that he is liable",
+   "problem": "The Gemara says the verse teaches that he is exempt (דפטור), not liable.",
+   "fix": "that he is exempt",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "השור נקי דפטור"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (P7)",
+   "quote": "those that are tam should be exempt",
+   "problem": "ליחייבו means they should be liable. The English says the opposite.",
+   "fix": "that it exempted, but those that are tam should be liable.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "תמין ליחייבו"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "to the woman, are not punished with the payment for the offspring, since there stands",
+   "problem": "This English belongs to line 27; line 22 says 'And if you say it is indeed so, that for Rabbi Yosei HaGelili there pays'.",
+   "fix": "\"And if you say it is indeed so\" - that for Rabbi Yosei HaGelili payment is made",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "דלרבי יוסי הגלילי משלם"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "for Rabbi Yosei HaGelili payment is made",
+   "problem": "This English belongs to line 22; line 27 says they are not punished with the payment for the offspring, since there stands.",
+   "fix": "to the woman, are not punished with the payment for the offspring, since there stands",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "לא יענשו בדמי ולדות"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The page states no halachic ruling; these are two comparisons about the order of arguments and they are not decided.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "משמיה דרבא אמר המית"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added later practice",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "Nothing on the page or in Rashi mentions the Rambam or any ruling.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "משל לצייד ששולה דגים"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "an ox that has not gored four times",
+   "problem": "A tam is an ox that has not gored three times; the page's own glossary says three, and nothing on the page says four.",
+   "fix": "an ox that has not gored three times",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "הא תם מיחייב"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-042a-l05].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 added gloss beyond the page",
+   "quote": "if an innocuous ox causes a woman to miscarry, the owner is not liable to pay half",
+   "problem": "The Hebrew says only 'clear from the payment for the offspring', with nothing about an innocuous ox or half. Lines 17-28 go on to reject limiting the exemption to a tam.",
+   "fix": "the owner of the ox is not liable to pay compensation for the miscarried offspring",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-042a-l05",
+    "quote": "נָקִי מִדְּמֵי וְלָדוֹת"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "As The Gemara states them",
+   "problem": "Stray capital and awkward opening.",
+   "fix": "As the Gemara states them"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S3",
+   "rule": "S3 secondary detail left out",
+   "quote": "These lines give no answer to Abaye's objection.",
+   "problem": "Abaye's objection is followed by 'Rather' and a new explanation by Abaye and Rava, so Rava's explanation is replaced rather than left hanging.",
+   "fix": "After Abaye's objection, Abaye and Rava give a different explanation instead.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 479,
+  "rashiLinesChecked": 47,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Rashi citations of Sanhedrin 79a and Bava Kamma 87a were not looked up; they match the Hebrew of the Rashi lines only."
+ ]
+}
