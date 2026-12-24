@@ -1,0 +1,279 @@
+{
+ "reviewId": "mc1-16a-c3",
+ "daf": "16a",
+ "pageReading": "Lines 1-5: end of the Middot mishna begun on 15b: southeast chamber for the shewbread, northeast where the Hasmoneans stored the defiled altar stones, northwest down to the immersion room. Lines 5-6: Rav Huna: the tanna of Middot is R. Eliezer ben Yaakov. Lines 6-20: a mishna is quoted: Women's Courtyard 135 by 135 with four corner chambers: nazirs, wood, lepers; on the southwest one R. Eliezer ben Yaakov says I forgot, Abba Shaul says wine and oil. Rashi infers that the first clause is also R. Eliezer ben Yaakov's. Lines 20-32: the Gemara adds support: all walls were high except the eastern one, so the priest of the red heifer could see the Sanctuary entrance. Entrances 20 high; steps 12, 15 and 12 of half a cubit make nineteen and a half; R. Eliezer ben Yaakov adds a one-cubit step and a platform with three half-cubit steps. On his view the entrance is hidden; on the Rabbis' view half a cubit shows; so it is his. Lines 33-34: Rav Adda bar Ahava: it is Rabbi Yehuda's, whose baraita centers the altar in the courtyard, thirty-two cubits. The baraita is cut off. Line 35: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "he is the one reciting the other four",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "וארבע לשכות היו בד' מקצועותיה"
+   },
+   "problem": "There are four chambers in all and he forgot one, so there are three others, not four.",
+   "fix": "A sage's admission that he forgot one chamber is the evidence that he is the one reciting the other three."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the one who forgot the fourth chamber recited the first four",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "וארבע לשכות היו בד' מקצועותיה"
+   },
+   "problem": "The forgotten chamber is itself the fourth, so he recited the first three.",
+   "fix": "the one who forgot the fourth chamber recited the first three."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Huna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     8
+    ],
+    "quote": "דתנן עזרת נשים היתה אורך"
+   },
+   "problem": "The words of this step are the quoted mishna on the Women's Courtyard, opened by דתנן. They are not Rav Huna's statement.",
+   "fix": "Mishnah (Middot)"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that it follows that the first clause is his statement too.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "מכלל דרישא ר\"א בן יעקב קאמר לה"
+   },
+   "problem": "This inference is Rashi's. The Gemara lines 17 to 20 do not state it, and the topic's own coreMove and takeaway credit Rashi.",
+   "fix": "Rashi explains that it follows that the first clause is his statement too."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "רבי יהודה אומר המזבח ממוצע ועומד באמצע עזרה"
+   },
+   "problem": "Nothing on these lines concerns doubt or stringency. The topic is about who taught a mishna on Temple measurements.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     33
+    ],
+    "quote": "רב אדא בר אהבה אמר הא מני רבי יהודה היא"
+   },
+   "problem": "The page states no practice and no later acceptance, and the same field says the matter is not closed.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: On this amud the low eastern wall is read two ways",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "שמע מינה רבי אליעזר בן יעקב היא רב אדא בר אהבה אמר הא מני רבי יהודה היא"
+   },
+   "problem": "The topic is an unresolved question of attribution with no halachic ruling, and learning.resolution says it is not settled. The field must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line, P7",
+   "quote": "were aligned one opposite the other: the gate of the Temple Mount",
+   "hebrew": {
+    "src": "r",
+    "lines": 12,
+    "quote": "מבערב: אמר ר\"א בן יעקב שכחתי"
+   },
+   "problem": "The Hebrew says 'the evening before' and opens the lemma 'R. Eliezer ben Yaakov said, I forgot'. The English belongs to entry 35.",
+   "fix": "the evening before. 'Rabbi Eliezer ben Yaakov said, I have forgotten"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line, P7",
+   "quote": "the evening before. 'Rabbi Eliezer ben Yaakov said, I have forgotten",
+   "hebrew": {
+    "src": "r",
+    "lines": 35,
+    "quote": "מכוונים זה כנגד זה שער הר הבית"
+   },
+   "problem": "The Hebrew says the gates were aligned one opposite the other. The English belongs to entry 12.",
+   "fix": "were aligned one opposite the other: the gate of the Temple Mount"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line, P7",
+   "quote": "and the gate of the Courtyard opposite the entrance of the Sanctuary - he would not",
+   "hebrew": {
+    "src": "r",
+    "lines": 33,
+    "quote": "אל נוכח פני אהל מועד"
+   },
+   "problem": "The Hebrew is the end of the verse, 'toward the front of the Tent of Meeting, etc. And if'. The English belongs to entry 38.",
+   "fix": "toward the front of the Tent of Meeting,' etc. And if"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line, P7",
+   "quote": "toward the front of the Tent of Meeting,' etc. And if",
+   "hebrew": {
+    "src": "r",
+    "lines": 38,
+    "quote": "ושער העזרה כנגד פתח ההיכל לא"
+   },
+   "problem": "The Hebrew speaks of the gate of the Courtyard opposite the Sanctuary entrance and opens 'he would not'. The English belongs to entry 33.",
+   "fix": "and the gate of the Courtyard opposite the entrance of the Sanctuary - he would not"
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-016a-l29].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 added gloss against Rashi",
+   "quote": "for a total of twenty-two cubits",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-016a-l29",
+    "quote": "מעלה היתה שם וגבוה אמה"
+   },
+   "problem": "The added total counts the platform into the ascent. Rashi 56 to 57 counts only the extra one-cubit step and puts the Sanctuary floor twenty and a half cubits above the lower floor.",
+   "fix": "with a height of half a cubit (Rashi: with the extra step the Sanctuary floor stood twenty and a half cubits above the lower floor)",
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S3",
+   "rule": "P16",
+   "quote": "which names them as the chambers of the Hall of the Hearth",
+   "hebrew": {
+    "src": "p",
+    "lines": 26,
+    "quote": "ארבע לשכות היו לבית המוקד"
+   },
+   "problem": "A field other than the background item mentions the previous amud and gives a detail (Hall of the Hearth) that only 15b shows. It is marked as from 15b and mainly places the text.",
+   "fix": "Say only that the list was begun on 15b; keep the Hall of the Hearth in prerequisiteKnowledge.",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 wording",
+   "quote": "on the eighth day of their purification",
+   "hebrew": {
+    "src": "r",
+    "lines": 10,
+    "quote": "טובלין בשמיני לטהרתן"
+   },
+   "problem": "The Hebrew says they immerse on the eighth day, for their purification.",
+   "fix": "immerse on the eighth day for their purification, when they come"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 101,
+  "rashiLinesChecked": 61,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "Whether the quoted mishnayot match the text of tractate Middot itself: only this packet was used.",
+  "Hebrew letters against a scan of the printed page.",
+  "writeupFieldsChecked is an approximate count; every field was read."
+ ]
+}

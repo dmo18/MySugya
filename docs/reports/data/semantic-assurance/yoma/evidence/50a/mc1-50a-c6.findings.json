@@ -1,0 +1,217 @@
+{
+ "reviewId": "mc1-50a-c6",
+ "daf": "50a",
+ "pageReading": "1-3: R. Yitzchak Nappacha objects to R. Ami from 'he shall take out the whole bull'; answer: all of it. Second verse, bull and goat of sin-offering. 3-6: Rav Pappa: all agree on hide, flesh, dung; dispute on blood. 6-11: Rav Ashi: blood called bull (Lev 16:3); other view: what qualifies Aaron. 11-15: why not owners-died sin-offering; Rav Amram via Ravin to Rava: communal. 15-23: inference from R. Meir in a mishna, rejected via R. Yaakov. 23-34: both answer the first tanna. 34-38: rule of fixed time. 38-45: Abaye objects from lost bull and goat (R. Yehuda die; R. Eliezer/Shimon graze). 45-47: bull of communal error, 'Yom Kippur' refers to goat. 47-52: baraita names bull of Yom Kippur. 52-55: read 'partners'; difference: priests bring no bull for a ruling. 55-56: come and hear, R. Eliezer's question begins; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en",
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "an individual - so too, none of them die when owned by the community, nor",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26,
+     26
+    ],
+    "quote": "קרבן צבור דוחה קרבן יחיד אינו"
+   },
+   "problem": "The helper English of Rashi lines 26 and 48 is exchanged. Line 26 says a communal offering overrides and an individual one does not; line 48 (יחיד אף כולן אינן מתות בצבור) speaks of none of them dying.",
+   "fix": "Line 26: 'a communal offering overrides [Shabbat and impurity], an individual offering does not'. Line 48: 'an individual - so too, none of them die when owned by the community, nor'."
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term; P7",
+   "quote": "'a individual",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "בעליה היא: חטאת צבור היא"
+   },
+   "problem": "Rashi quotes חטאת צבור היא, a communal sin-offering, and the English says individual, the opposite.",
+   "fix": "it is a sin-offering whose owners have died. 'A communal"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negation; P7",
+   "quote": "The chagigah's time is fixed enough to override Shabbat",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30,
+     30
+    ],
+    "quote": "אין זמנה קבוע לדחות שבת"
+   },
+   "problem": "Rashi says the chagigah's time is not fixed so as to override Shabbat; the English drops the 'not'.",
+   "fix": "The chagigah's time is not fixed so as to override Shabbat,"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added later ruling, beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "במה הוכשר אהרן לבא אל הקדש"
+   },
+   "problem": "The page neither mentions the Rambam nor rules between the two views about the blood.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three verses about taking out the bull",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "את כל הפר שיוציא את כולו ואת פר החטאת"
+   },
+   "problem": "Only two verses about taking out the bull are quoted (והוציא את כל הפר, and ואת פר החטאת ואת שעיר החטאת); coreMove itself says two.",
+   "fix": "the two verses about taking out the bull"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "with it an offering overrides even for an communal",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "דוחה את השבת ואת הטומאה אפילו ביחיד"
+   },
+   "problem": "The rule says a fixed-time offering overrides even if it is an individual's, not communal.",
+   "fix": "with it an offering overrides even for an individual"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "But a Mishnah says in so many words",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     47
+    ],
+    "quote": "והתניא פר של יוה"
+   },
+   "problem": "The source is introduced by והתניא, which is a baraita, not a Mishnah.",
+   "fix": "But a baraita says in so many words"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     47
+    ],
+    "quote": "אמר ליה מאי פר פר העלם דבר של צבור והא של יוה\"כ קתני כי קתני"
+   },
+   "problem": "'When it teaches of Yom Kippur, it is about the goat' is the defence of the one answering Abaye (Rava), not Abaye, who is the objector.",
+   "fix": "Rava (named by Rashi)"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[6].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S1/S2 wrong speaker (the Gemara asks about Rava)",
+   "quote": "Rava (named by Rashi)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     54,
+     54
+    ],
+    "quote": "ומאי נפקא מינה"
+   },
+   "problem": "'What difference does it make' is the Gemara's unattributed question about why Rava changed the name (Rashi: what did it matter to Rava); Rava does not ask it.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     52,
+     54
+    ],
+    "quote": "לא תימא שאין חטאת צבור מתה"
+   },
+   "problem": "The lines state no halachic ruling; this is a dialectical reply about a reading, and the page then opens a further 'come and hear'.",
+   "fix": "Leave finalRuling empty."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Whether the name printed in parentheses (אליעזר) should read Elazar as in the shown English",
+  "Outside verification of verse wording beyond the page"
+ ]
+}

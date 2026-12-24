@@ -1,0 +1,286 @@
+{
+ "reviewId": "mc1-63a-c12",
+ "daf": "63a",
+ "pageReading": "L1-3 (continuing Ravina from 62b): slaughtered outside before the Heichal doors opened, exempt, lacking the opening is like lacking an action. L3-9: does Rav Chisda accept hoil? Pesach outside off-season lishmo exempt, not lishmo liable; unspecified counts as lishmo; why not hoil; answer: there uprooting needed, here not. L9-10: Rabbah bar Shimi taught them in Rabbah's name, same difficulty and answer. L10-17: Rav Dimi, R. Yirmeya, R. Yochanan: exempt either way; outside uprooting is not uprooting. L17-20: Ravin, same chain: liable either way. L20-29: objection from the mishnah on lacking time in owners, Rav Chilkiya bar Tovi limits to lishmo; why not hoil; there uprooting needed, Pesach off-season is a peace offering. L30-33: Rav Ashi teaches liable, Rav Yirmeya of Difti exempt, disagreeing with Rav Chilkiya. L33-35: the Master: after lots liable for God's goat, exempt for Azazel's. L35-38: baraita quotes Lev 17:3-4, continues; L39 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "since it is fit for its own sake inside",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "דאינו ראוי לשמו בפנים"
+   },
+   "problem": "Rashi says it is NOT fit for its own sake inside.",
+   "fix": "since it is not fit for its own sake inside"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[5].text",
+    "sugyot[0].quizSeeds[2].answer",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "הני תרתי שמעתתא"
+   },
+   "problem": "Rabbah bar Shimi's 'them' is two teachings of Rav Chisda (Rashi 14 to 18), not three statements or cases.",
+   "fix": "two statements / the two cases"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[1]"
+   ],
+   "severity": "S2",
+   "rule": "S2: contradicts the previous amud's context lines",
+   "quote": "on the three goats of Yom Kippur slaughtered outside",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "משהגריל עליהן חייב על של שם"
+   },
+   "problem": "The previous amud (62b context) speaks of two goats (שני שעירי יום הכיפורים), and the same item says 'both'.",
+   "fix": "on the two goats of Yom Kippur slaughtered outside"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Ravina (continued from 62b)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "ואמאי לימא הואיל"
+   },
+   "problem": "The inference and objection on lines 5 to 8 are the Gemara's own, on Rav Chisda's words; Ravina's statement ended at line 3.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "unspecified, it is for its own sake and he is obligated",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "הא סתמא לשמו הוא ופטור"
+   },
+   "problem": "The Hebrew says he is exempt, not obligated.",
+   "fix": "unspecified, it is for its own sake and he is exempt"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].visualizableElements[0].item",
+    "sugyot[1].visualizableElements[2].item",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[0].answer",
+    "sugyot[1].glossary[0].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "אמר ר' ירמיה אמר ר' יוחנן"
+   },
+   "problem": "The one who reports R. Yochanan and answers Rav Dimi is R. Yirmeya, not Rav Ashi.",
+   "fix": "R. Yirmeya"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[10].speaker",
+    "sugyot[1].argumentFlow[10].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Yirmeya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "רב אשי מתני חייב"
+   },
+   "problem": "The one who teaches 'liable' at the end is Rav Ashi, not R. Yirmeya.",
+   "fix": "Rav Ashi"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line filled in",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "רב ירמיה מדפתי מתני פטור"
+   },
+   "problem": "The page states no halachic ruling; the dispute is left standing and the resolution field says so.",
+   "fix": "(empty)"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "משהגריל עליהן חייב על של שם"
+   },
+   "problem": "Nothing on the page speaks of doubt or a rule of stringency.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.memoryAnchor"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Then the Mishnah: 'any man of the house of Israel'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "תנו רבנן איש איש"
+   },
+   "problem": "The source that quotes the verse is a baraita, not the Mishnah.",
+   "fix": "Then the baraita: 'any man of the house of Israel'"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (swapped line)",
+   "quote": "'And which is lacking time because of its owner? The zav,'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "ששחטו בחוץ. גרס בכולה"
+   },
+   "problem": "This English belongs to another line; the Hebrew says 'that he slaughtered outside' is the reading throughout.",
+   "fix": "that he slaughtered outside' - is the reading throughout this whole passage. 'Uprooting"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (swapped line)",
+   "quote": "that he slaughtered outside' - is the reading throughout this whole passage.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "ואיזהו מחוסר זמן בבעלים"
+   },
+   "problem": "This English belongs to Rashi 20; line 32 asks which is lacking time because of its owner.",
+   "fix": "'And which is lacking time because of its owner? The zav,'"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "outside - they are liable, since these are not accepted inside",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "פטורין שאינן מתקבלים בפנים"
+   },
+   "problem": "Rashi says they are exempt, not liable.",
+   "fix": "outside - they are exempt, since these are not accepted inside"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 250,
+  "rashiLinesChecked": 59,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Leviticus verse numbering checked from memory only, not against a source text"
+ ]
+}

@@ -1,0 +1,343 @@
+{
+ "reviewId": "mc1-11b-c11",
+ "daf": "11b",
+ "pageReading": "Lines 1 to 10: end of a baraita on mezuza. From 'house' it excludes a gatehouse, portico and balcony (not for dwelling, 1 to 3), a bathroom, tannery, bathhouse and immersion house (not made for honor, 3 to 6), and the Temple Mount, chambers and courtyards (sacred, 7 to 9). Line 10: teyuvta; Rashi: the unspecified case is a tannaitic dispute.\nLines 10 to 15: Rav Shmuel bar Yehuda teaches before Rava six exempt gates but lists seven; Rava objects; reply: the Median gate is a tannaitic dispute. Lines 16 to 18: baraita on a dome, R. Meir obligates, the Sages exempt, all agree when there are ten at its foot. Lines 18 to 24: Abaye: ten high without three at the foot, or three at the foot and not ten high, is nothing to all; the dispute is ten high, three at the foot, not four wide, with room to carve. R. Meir: one carves to complete; Rabbis: one does not. Left undecided. Rashi: the foot is four wide and the width narrows below four before ten.\nLines 24 to 31: baraita, synagogue, woman's house and partners' house are obligated in mezuza; 'your house' does not exclude, because of 'so that your days be multiplied'; it serves Rava's 'way of your entering', right foot first. Lines 31 to 36: another baraita, the same houses contract house plagues; 'land of your possession' includes them; 'his' is one who will not lend his vessels and is exposed when he empties his house, excluding one who lends.\nLines 36 to 42: challenge from a baraita that excludes synagogues and study halls. Answer one: R. Meir and the Rabbis, from their mezuza dispute on a synagogue without a residence. Answer two: both the Rabbis, with or without a residence. A third answer, both without a residence, begins on line 41 and is cut off; line 42 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "'the Mishnah says house'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "ת\"ל בית מה"
+   },
+   "problem": "The baraita answers with the verse (talmud lomar), not a Mishnah. No Mishnah is cited here.",
+   "fix": "'the verse says house'"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     10
+    ],
+    "quote": "יצאו אלו שהן קודש תיובתא"
+   },
+   "problem": "The lines state no halachic ruling: a baraita is quoted and a refutation declared. The field adds a ruling derived by the write-up itself.",
+   "fix": "Leave finalRuling empty (null)."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "are liable from mezuza according to everyone",
+   "hebrew": {
+    "src": "p",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "ולרב יהודה סתמא דברי הכל פטור"
+   },
+   "problem": "11a says that for Rav Yehuda the unspecified case is exempt according to everyone. The item says liable, which would also make the refutation senseless.",
+   "fix": "are exempt from mezuza according to everyone"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].topicTags[4]"
+   ],
+   "severity": "S3",
+   "rule": "P16 / P4",
+   "quote": "rav-yehuda-refuted",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     10
+    ],
+    "quote": "תיובתא"
+   },
+   "problem": "The Hebrew of this amud does not name who is refuted; the name comes only from the previous amud, outside a background item.",
+   "fix": "Use a tag such as 'refutation'.",
+   "doubt": true
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S3",
+   "rule": "P16",
+   "quote": "Who is refuted is set out on the previous amud",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     10
+    ],
+    "quote": "תיובתא"
+   },
+   "problem": "A non-background field mentions the previous amud. It only places the text.",
+   "fix": "Drop the sentence; the background items carry it."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.oneLine",
+    "sugyot[1].display.shortSummary",
+    "sugyot[1].display.whats",
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[1].question",
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, two sages exchanged through the topic",
+   "quote": "Rav Shmuel bar Yehuda taught before R. Meir ... Rava obligates and the Rabbis exempt",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     24
+    ],
+    "quote": "קמיה דרבא"
+   },
+   "problem": "Rava and R. Meir are exchanged through the whole topic. Rav Shmuel bar Yehuda taught before Rava, who objected 'six and seven' (lines 10 to 15); R. Meir is the tanna who obligates a dome and holds one carves to complete (lines 16 and 23: ר\"מ מחייב, ר\"מ סבר). In Rashi 18 it is also R. Meir who concedes.",
+   "fix": "Restore Rava as the one taught and objecting, and R. Meir as the disputant of the Rabbis, in every listed field."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     31
+    ],
+    "quote": "ביתך למה לי כדרבא דאמר רבא דרך ביאתך"
+   },
+   "problem": "Nothing on the page speaks of later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara, citing Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "תניא אידך בית הכנסת"
+   },
+   "problem": "The step quotes another baraita (תניא אידך) and the Gemara's question on it. Rava is not the source.",
+   "fix": "Gemara, citing a baraita"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.shortSummary",
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.learnerQuestion",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.reasoningPattern.notes",
+    "sugyot[3].argumentFlow[2].label",
+    "sugyot[3].misconceptions[0].misconception",
+    "sugyot[3].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three baraitot seem to give opposite answers",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     41
+    ],
+    "quote": "הא ר\"מ הא רבנן"
+   },
+   "problem": "The number two has become three through the topic. Two baraitot contradict, they are assigned to two sides (R. Meir and the Rabbis), and two answers are complete. The answer 'both are the Rabbis, with a residence or without' (line 40) is answer two; only the one that breaks off is the third. The fields also contradict oneLine, resolution, memoryAnchor and the quiz.",
+   "fix": "two baraitot; two tannaim (R. Meir and the Rabbis); two complete answers; 'Answer two' for the residence answer."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew",
+   "quote": "liable' - for there is no gate",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "וחכמים פוטרין"
+   },
+   "problem": "The Sages exempt (פוטרין); the English says liable, the opposite, and the reason that follows no longer fits.",
+   "fix": "exempt' - for there is no gate without a width of four handbreadths,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation of the line",
+   "quote": "it rose ten high its width diminished from four; and there is",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21,
+     21
+    ],
+    "quote": "מד' ואינה גבוהה יו\"ד בין הכל ולאו"
+   },
+   "problem": "This English belongs to line 24. Line 21 says the dome is not ten high in all; the English says it rose ten high. The English of lines 21 and 24 is exchanged.",
+   "fix": "from four, and it is not ten high in all, and it is"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation of the line",
+   "quote": "from four, and it is not ten high in all, and it is",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24,
+     24
+    ],
+    "quote": "שהגביהה י' נתמעט רחבה מד' ויש"
+   },
+   "problem": "This English belongs to line 21. In the disputed case the dome is ten high; the English says it is not ten high.",
+   "fix": "it rose ten high its width diminished from four; and there is"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 negation dropped",
+   "quote": "but it is four wide at its height of ten",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "ואינה רחבה ד' בגובהה י'"
+   },
+   "problem": "Rashi says it is not four wide at its height of ten. The English drops the 'not' and removes the very lack the dispute is about.",
+   "fix": "of four, but it is not four wide at its height of ten, for before"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en",
+    "rashi[27].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 wording across printed lines",
+   "quote": "for the wall does not go on, ... tapering on the outside",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "שאין החומה הולכת וכלה מבחוץ"
+   },
+   "problem": "הולכת וכלה is one expression, 'gradually tapers', and the negative governs all of it. With the comma the joined lines can be read as 'the wall stops, tapering on the outside', the reverse of Rashi's point, though the next line corrects it.",
+   "fix": "for the wall does not gradually / taper off on the outside following the inner hollow, like this;",
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-011b-l21].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 added gloss that contradicts Rashi",
+   "quote": "at <b>no</b> point is <b>the width</b> of the opening <b>four</b> handbreadths",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-011b-l21",
+    "quote": "וְאֵין בְּרׇחְבָּהּ אַרְבָּעָה"
+   },
+   "problem": "The Hebrew says only that its width is not four. The gloss 'at no point' contradicts Rashi 22 to 24 and 30: the three at its foot are four wide (ברוחב ד', התחיל בה ג' ברוחב ד'), and the width falls below four only before it reaches ten in height.",
+   "fix": "but its width is not four handbreadths along its full height of ten"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 235,
+  "rashiLinesChecked": 39,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page: only the packet text was available.",
+  "Whether the third answer's continuation matches later pages: outside this amud."
+ ]
+}

@@ -1,0 +1,272 @@
+{
+ "reviewId": "mc1-78a-c8",
+ "daf": "78a",
+ "pageReading": "Lines 1-7: the waters from under the Temple threshold grow to a flowing river at David's house where zavim, niddot and others bathe (Zech 13:1). 7-9: Rav Yosef's hint about a niddah's immersion, not halakha. 9-13: crossing water on Shabbat in shoes (R. Ami, R. Asi) and in sandals (Rav Richumi on Ravina; Rav Ashi: not ab initio). 14-19: Ravina and Rafram after the Exilarch's lecture. 19-25: wet clay (Yehuda bar Gerogarot, R. Yehoshua b. Levi, Abaye), cooling with fruit, a baby, silver cup (Rav Pappa, Rav). 25-34: soaked cloth on Yom Kippur and Ninth of Av eve (Ze'eira; Rabba bar Mari), R. Ya'akov to R. Yirmeya bar Tachlifa about wringing. 35-44: whether an elder of the yeshiva needs permission to permit firstborns (R. Tzadok; R. Abba's retelling, halakha like Rashbag). 44: a further question about a sandal, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 false ruling",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "ולית הילכתא כוותיה"
+   },
+   "problem": "The page says the halakha is not like Rav Yosef; the sentence says the opposite became practice, and nothing on the page speaks of later generations.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite meaning",
+   "quote": "'full is permitted' - lest the water spill",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "מלא אסור"
+   },
+   "problem": "Rashi quotes 'full is forbidden'; the English says permitted.",
+   "fix": "'full is forbidden' - lest the water spill"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation",
+   "quote": "this Nasi of our generation. 'kohanim are suspect regarding'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "בה ידיו ולמחר פושטה ומעבירה על"
+   },
+   "problem": "The English belongs to another Rashi line (44); this line is about the cloth.",
+   "fix": "with it his hands, and the next day he spreads it out and passes it over"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation",
+   "quote": "his hands with it, and the next day he spreads it out and passes it over",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "נשיא זה שבדורנו"
+   },
+   "problem": "The English belongs to Rashi line 18; this line speaks of the Nasi of our generation and priests being suspect.",
+   "fix": "this Nasi of our generation. 'kohanim are suspect regarding'"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "P8 wrong name",
+   "quote": "R. Yirmeya bar Tachlifa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "רבא מצטנן בכסא דכספא"
+   },
+   "problem": "It is Rava who cooled off with a silver cup, not R. Yirmeya bar Tachlifa.",
+   "fix": "Rava cooled off with a silver cup."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[10].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong person",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "אמר ליה ר' יעקב לרבי ירמיה בר תחליפא"
+   },
+   "problem": "R. Ya'akov speaks to R. Yirmeya bar Tachlifa, not to Rava.",
+   "fix": "R. Ya'akov, to R. Yirmeya bar Tachlifa"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "Rav permits it even when not full",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "חסר נמי אסור"
+   },
+   "problem": "Rav forbids the silver cup that is not full; the text says he permits it.",
+   "fix": "Rav forbids it even when not full"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     25
+    ],
+    "quote": "כסא דכספא חסר נמי אסור"
+   },
+   "problem": "The page states no halacha for this topic (the silver cup dispute is undecided, and the objection gets no reply); the field invents a conclusion.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Ravina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "ריש גלותא איקלע להגרוניא"
+   },
+   "problem": "This step is the Gemara's narration of the Exilarch's visit and Rafram's intention; Ravina says nothing in it.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong count, same screen contradiction",
+   "quote": "what three things does it bring about a sandal",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "רב אשי אמר סנדל לכתחלה לא"
+   },
+   "problem": "The answer and the question-and-answer unit on lines 12 to 13 give two things about a sandal (Rav Richumi's report and Rav Ashi's statement), not three.",
+   "fix": "what two things does it bring about a sandal",
+   "doubt": true
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states why a question about firstborn animals stands here at all",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "הכא משום דבעי למימר ותו"
+   },
+   "problem": "The reason is Rashi's explanation; the Gemara states no such reason.",
+   "fix": "Rashi states why a question about firstborn animals stands here."
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-078a-l22].en"
+   ],
+   "severity": "S1",
+   "rule": "P8 wrong speaker in shown English",
+   "quote": "Ashi <b>said: A silver cup that is not full",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-078a-l22",
+    "quote": "רַב אָמַר: כָּסָא דְכַסְפָּא"
+   },
+   "problem": "The Hebrew shown names Rav (the print: Rav (Pappa)), not Rav Ashi, who is a different person.",
+   "fix": "Rav said: A silver cup that is not full is also prohibited",
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-078a-l44].en"
+   ],
+   "severity": "S3",
+   "rule": "gloss against Rashi",
+   "quote": "dilemma</b> before <b>them,</b> the same Sages mentioned",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-078a-l44",
+    "quote": "וְתוּ קָא מִבַּעְיָא לְהוּ"
+   },
+   "problem": "The gloss says the question was put before the same Sages just mentioned; Rashi (line 51) says it was asked before R. Elazar.",
+   "fix": "They asked another question before Rabbi Elazar",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 52,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Verse text of Zechariah 13:1 only as quoted on the page",
+  "Wording of the next amud beyond the context lines"
+ ]
+}

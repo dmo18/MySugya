@@ -1,0 +1,232 @@
+{
+ "reviewId": "mc1-73a-c6",
+ "daf": "73a",
+ "pageReading": "Lines 1-3: end of the objection begun on 72b (verse 'who comes to the Tent of Meeting'; if so, he is fit). Lines 4-6: Rav Nachman bar Yitzchak answers: main anointing for the Tent of Meeting, not war. 6-8: meitivi, serves neither in four nor eight. 8-11: Abaye: not non-priest; not eight for eivah, not four because maalin bakodesh. 11-13: Rav Adda bar Abba to Rava: a tanna without eivah. 13-26: baraita of High Priest differences, what applies to merubeh begadim, former anointed, war priest (five things; R. Yehuda vs Sages on the killer). 26: answer, concerned about one lesser. 26-31: Rabbi Abbahu / some say Rabbi Chiyya bar Abba in Rabbi Yochanan's name; Ami and Asi turned away; Rav Pappa objects to the second. 31-32: Ravin: 'is consulted'; baraita. 32-41: baraita on how one asks (facing, wording, R. Yehuda, not aloud, not only in heart, one question, only first); David verse; objection; 'David asked' and catchword, continues.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "'They turned their faces from him' - meaning, Rabbi Yochanan did not say it.",
+   "problem": "The English on this line belongs to another Rashi line (58); the Hebrew says 'we read, for it is the same as the bull that comes for all'.",
+   "fix": "read this, for it is the same as 'the bull brought for any of the",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "גרסינן דהיינו"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "read this, for it is the same as 'the bull brought for any of the",
+   "problem": "The English on this line belongs to Rashi line 6; the Hebrew explains that they turned their faces, meaning Rabbi Yochanan did not say it.",
+   "fix": "'They turned their faces from him' - meaning, Rabbi Yochanan did not say it. 'Rabbi Abbahu' - he was important in the king's house, as we say in tractate Chagigah (14a), 'one who is received with honor,'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "אהדרינהו לאפייהו"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 pure/impure reversed",
+   "quote": "an ordinary priest becomes pure for those enumerated",
+   "problem": "The Hebrew says an ordinary priest becomes impure, not pure.",
+   "fix": "but an ordinary priest becomes impure for those enumerated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "אבל הדיוט מטמא"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 negation dropped",
+   "quote": "'And he does take a portion'",
+   "problem": "The lemma says he does not take a portion.",
+   "fix": "'And he does not take a portion'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "ואינו חולק"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Ravin",
+   "problem": "This answer is given by Rav Nachman bar Yitzchak, not Ravin.",
+   "fix": "Rav Nachman bar Yitzchak",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "אמר רב נחמן בר יצחק"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[10].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 pure/impure reversed",
+   "quote": "does not become pure for his relatives",
+   "problem": "The baraita says he does not become impure for his relatives.",
+   "fix": "does not become impure for his relatives",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "ולא מטמא לקרוביו"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].argumentFlow[9].text",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].visualizableElements[0].item",
+    "sugyot[0].visualizableElements[3].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "apart from three offerings",
+   "problem": "The number two is given as three throughout the topic: the excepted offerings (only two, bull of Yom Kippur and tenth of an ephah), the opening objections (two), Abaye's reasons (two) and Rashi's two wordings ('serves' and 'is consulted').",
+   "fix": "two offerings; not two; the two objections; Abaye's two reasons; Rashi's two wordings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "חוץ מפר יום הכפורים ועשירית האיפה"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[16].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "A Mishnah teaches the same",
+   "problem": "The source is introduced with תניא, so it is a baraita and not a Mishnah.",
+   "fix": "A baraita teaches the same",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "תניא נמי הכי"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion: Ravin says that 'is consulted' was stated",
+   "problem": "The page reports Ravin's version and a supporting baraita; it states no halachic ruling.",
+   "fix": "(leave empty)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "כי אתא רבין אמר"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion: In this baraita the question is spoken",
+   "problem": "The topic ends in an open objection and states no ruling, yet a halachic bottom line is filled in.",
+   "fix": "(leave empty)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "והא אמרת אין מחזירין אלא ראשון"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 adds a later rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "problem": "Nothing on the page says anything about treating doubts stringently.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "ואם שאל אין מחזירין אלא אחד"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 130,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "Scripture and tractate citations in the English checked from memory only, not looked up",
+  "Hebrew letters against a printed Vilna scan"
+ ]
+}

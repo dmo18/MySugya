@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "yoma",
  "daf": "50a",
- "candidateFingerprint": "0b766a06de283c20d60e5490566f79f9e0d06fe566deb6211f776c7f389a086f",
+ "candidateFingerprint": "43686db53bd7e5db15fa50c2f3e983107142cd022ddf6be7e66c8d84d226aab4",
  "layerFingerprints": {
-  "writeup": "06f3344818815dd01cbe1404297446411752d81fbe8f982c1980a4ecaba26de9",
+  "writeup": "d9d209379c03e7623a2d3f9e06a2d1b53562f8979e5c1eccea65c01d3ad9ad89",
   "rashiEn": "dbc032a277039a849d6b6f4c8ced4c826257b9c48f4d8fb8a9a86d5023cb0b73",
   "rashiLink": "e8861426c9b62b7661b50337365133e397135b646e863220fa0db50124034b84",
   "segmentEn": "0471abd408c364bdb0bc5801ec232a670b7ce560bfa8045d4c10394235a767ba",
@@ -147,7 +147,7 @@
   {
    "reviewId": "mc1-50a-c3",
    "contextId": "a003f8c5bffdeb105",
-   "role": "confirmation",
+   "role": "discovery",
    "candidateFingerprint": "0b766a06de283c20d60e5490566f79f9e0d06fe566deb6211f776c7f389a086f",
    "reviewerModel": "opus",
    "agentId": "a003f8c5bffdeb105",
@@ -175,7 +175,7 @@
   {
    "reviewId": "mc1-50a-c4",
    "contextId": "aabed5f829febea23",
-   "role": "confirmation",
+   "role": "discovery",
    "candidateFingerprint": "0b766a06de283c20d60e5490566f79f9e0d06fe566deb6211f776c7f389a086f",
    "reviewerModel": "sonnet",
    "agentId": "aabed5f829febea23",
@@ -220,16 +220,87 @@
     "handback": "76be9b37a3f39f0549d019fcac549b1b6e57946ba3068c271fb6a6ba6019841e"
    },
    "ledgerEntries": 213,
-   "ledgerClaims": 382,
+   "ledgerClaims": 382
+  },
+  {
+   "reviewId": "mc1-50a-c5",
+   "contextId": "ab6107f83136fa4ca",
+   "role": "confirmation",
+   "candidateFingerprint": "43686db53bd7e5db15fa50c2f3e983107142cd022ddf6be7e66c8d84d226aab4",
+   "reviewerModel": "opus",
+   "agentId": "ab6107f83136fa4ca",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1,
+    "ownerFlagged": 1,
+    "ownerFlaggedIds": [
+     "F14"
+    ]
+   },
+   "evidence": {
+    "findings": "aceff8814916d59ece8b4004716009b454f126031efda91caafd8a529d4e4357",
+    "handback": "6b9f6a5f837d661f4641300c899044ef00ed423a70013e2e083636199c23586c",
+    "key": "621ed5e694798b410e5c909dc85d793dc7ee169582a7bcbde9356a716235f3f3"
+   }
+  },
+  {
+   "reviewId": "mc1-50a-c6",
+   "contextId": "aa20d28c01b4aebf2",
+   "role": "confirmation",
+   "candidateFingerprint": "43686db53bd7e5db15fa50c2f3e983107142cd022ddf6be7e66c8d84d226aab4",
+   "reviewerModel": "sonnet",
+   "agentId": "aa20d28c01b4aebf2",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "42ea901e7426fd8c57facc92e9c3425111a0358cda0ed2897f3a406c3dbe6427",
+    "handback": "3867f8cf03d004e8167e0687a1d2e614ca6756f4c52a7d7dea3548913d59543c",
+    "key": "9d655ba02a8c7e3ec8a080656b7d7b27798377b8e11a35e008faecfca3184009"
+   }
+  },
+  {
+   "reviewId": "mc1-50a-l3",
+   "contextId": "ab7d3e22d7d0abe5b",
+   "role": "ledger",
+   "candidateFingerprint": "43686db53bd7e5db15fa50c2f3e983107142cd022ddf6be7e66c8d84d226aab4",
+   "reviewerModel": "opus",
+   "agentId": "ab7d3e22d7d0abe5b",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "56e230b1a9b1d3b4554b2382a1f1588a8f7fcd75f4523638f9ce841aa23cd7e8",
+    "handback": "ac4d5ea2434dc657175fb6681bfae3e29f0a2d09efef70aca3af5418f50dca1d"
+   },
+   "ledgerEntries": 213,
+   "ledgerClaims": 404,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "5a1fe11872c5c8d9c86e9fc836ed1f40363115cc5aeec514612aab80ce9bd5ca",
- "independentRulingsSha256": "f3d1de2a90b4cd6e377d87e8842d13ded1e1b89a5a7c71c8bfa384c516b95c4d",
+ "adjudicationSha256": "9052fe40a41aee20abec6004782a2c63116cf26d2b1f3c40738d50976ef60331",
+ "independentRulingsSha256": "8eba4e4c2c25b40ebfce88e798b6124ff079528e0c61f9afa16d6c93b6961ba5",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 5
+  "S3": 1
  },
  "ownerFlaggedFindings": [
   "mc1-50a-d1 F100",
@@ -244,7 +315,8 @@
   "mc1-50a-c3 F13",
   "mc1-50a-c3 F14",
   "mc1-50a-c4 F11",
-  "mc1-50a-c4 F12"
+  "mc1-50a-c4 F12",
+  "mc1-50a-c5 F14"
  ],
  "ownerLayerFlags": [
   "mc1-50a-c1 F15: Sefaria's English on yoma-050a-l38, yoma-050a-l47: The Hebrew shown has R. Eliezer, in parentheses, and the write-up says R. Eliezer, while the English beside it says Rabbi Elazar. The parentheses may mark a doubted reading, so the page does not settle which is right. Th (reported on version 2 of the page; not raised to S1 or S2 again on the final version)",
@@ -259,7 +331,9 @@
   "mc1-50a-d1 F100: Sefaria's English on yoma-050a-l38, yoma-050a-l47: The Hebrew says only \"all of them shall die\". Rashi explains that they die as a sin-offering whose owners gained atonement, that is, the animals left over after others atoned; the gloss instead fixes this as the replacem (version 1 of the page; same line as another flag here)",
   "mc1-50a-d1 F101: Sefaria's English on yoma-050a-l38, yoma-050a-l47, yoma-050a-l55: The Hebrew shown beside it reads Rabbi (Eliezer), in parentheses, while the English says Rabbi Elazar; the parentheses may mark a correction, so this is for the owner. (version 1 of the page; same line as another flag here)",
   "mc1-50a-d1 F102: Sefaria's English on yoma-050a-l52: Rashi gives another reason: the five that die were taught together, and substitution does not exist for partners. (version 1 of the page; same line as another flag here)",
-  "mc1-50a-d2 F67: Sefaria's English on yoma-050a-l52: Rashi explains that none of the five deaths apply to community or partners at all (by the law of substitution), not because some partners survive. (version 1 of the page; same line as another flag here)"
+  "mc1-50a-d2 F67: Sefaria's English on yoma-050a-l52: Rashi explains that none of the five deaths apply to community or partners at all (by the law of substitution), not because some partners survive. (version 1 of the page; same line as another flag here)",
+  "mc1-50a-c5 F13: Sefaria's English on yoma-050a-l38: The Hebrew shown has Eliezer (in parentheses), while the English has Elazar. The same happens in segments l47 and l55. The parentheses may mark a corrected reading, so this is doubtful.",
+  "mc1-50a-c5 F14: Sefaria's English on yoma-050a-l52: The gloss gives a reason the Hebrew does not have. Rashi 43 to 49 gives another: the five sin-offerings that die were taught together, and as a substitute does not exist for partners, none of the five die for partners."
  ],
  "limitations": [
   "The Hebrew letters were not compared with a photographed Vilna page.",
@@ -271,10 +345,7 @@
  "notes": [
   "The page as found largely described material that is not on this amud; it was rewritten from the Hebrew before the first repaired version was reviewed.",
   "The Rashi helper English of 41a to 50b was corrected in one batch pull request (docs/reports/rashi-step6-batch-measured-41a-50b-report.md); every review of a repaired version read that English.",
-  "The shown Sefaria English of 41a to 50b was checked against outside sources on 2026-12-22 (docs/reports/sefaria-english-outside-check-41a-50b-2026-12-22.md)."
- ],
- "withdrawn": {
-  "date": "2026-12-23",
-  "reason": "The owner asked for common terms in our own text in every tractate (2026-12-22; all 28 Yoma pages chosen 2026-12-23). This page's wording changes, so the record is withdrawn until the page is measured again on the changed text."
- }
+  "The shown Sefaria English of 41a to 50b was checked against outside sources on 2026-12-22 (docs/reports/sefaria-english-outside-check-41a-50b-2026-12-22.md).",
+  "2026-12-23, fourth version: the owner asked for common terms in our own text in every tractate (decision 2026-12-22, card answered 2026-12-23: all 28 Yoma pages). On this page 'Paschal offering' and its forms became 'korban pesach' in the write-up; no Rashi helper English changed. Three minor points logged on the third version in our own text were reworded in the same pass (the takeaway's 'both views can read', and 'the matter' left unnamed in the summary and in one overview). Two logged points on step speakers (lines 46 and 47, given as 'Gemara') were left as they are, because the page does not name the speaker and a guess would be worse; they stay logged. The claim audit of this version found no defect. This is the fourth and last version on the normal path. Lead rulings of this version were written on fable; leadModel is kept as first recorded."
+ ]
 }

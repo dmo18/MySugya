@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "yoma",
  "daf": "49a",
- "candidateFingerprint": "3e81416dddc06a74f39f6933af9e8e206f8cb4ed13e05fb3b32bc8977511baf8",
+ "candidateFingerprint": "8625918ab7628f504278c93c7b7330ecad1797a6b236cb26f27d19ff47ddd896",
  "layerFingerprints": {
-  "writeup": "329b8400897aa37a7e24d1116ade35bf25ba1df0c1abe4141d548ce3b6555294",
+  "writeup": "f7c1483a6cb4fa0a77070acb971cd2028b5c1980c6fd185af481d08778e6f8e8",
   "rashiEn": "5b16bccd4a1917f30bed76938756fa9f0ec4fe5048165a733fa72b56f3c0804c",
   "rashiLink": "8b3e5a324c59cad7ec5969efa0809111636a65261b758795bdf0f8d4b4789773",
   "segmentEn": "b481a539f9b769be0e985ca7e1f429d10b97f4a10d1a7f4ceb475cc4e8c9111d",
@@ -132,7 +132,7 @@
   {
    "reviewId": "mc1-49a-c3",
    "contextId": "a888b34709a8f04e5",
-   "role": "confirmation",
+   "role": "discovery",
    "candidateFingerprint": "3e81416dddc06a74f39f6933af9e8e206f8cb4ed13e05fb3b32bc8977511baf8",
    "reviewerModel": "opus",
    "agentId": "a888b34709a8f04e5",
@@ -154,7 +154,7 @@
   {
    "reviewId": "mc1-49a-c4",
    "contextId": "af2838f3bba1c683d",
-   "role": "confirmation",
+   "role": "discovery",
    "candidateFingerprint": "3e81416dddc06a74f39f6933af9e8e206f8cb4ed13e05fb3b32bc8977511baf8",
    "reviewerModel": "sonnet",
    "agentId": "af2838f3bba1c683d",
@@ -194,16 +194,83 @@
     "handback": "4989bdb4d4a6f8c283c7ad938f64980b46dcf4e75af5162e5597277168ac198a"
    },
    "ledgerEntries": 217,
-   "ledgerClaims": 422,
+   "ledgerClaims": 422
+  },
+  {
+   "reviewId": "mc1-49a-c5",
+   "contextId": "a7b135a8a43b49ed6",
+   "role": "confirmation",
+   "candidateFingerprint": "8625918ab7628f504278c93c7b7330ecad1797a6b236cb26f27d19ff47ddd896",
+   "reviewerModel": "opus",
+   "agentId": "a7b135a8a43b49ed6",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 2
+   },
+   "evidence": {
+    "findings": "d07a8c35a10f0070882f95038d82ae999e20bbc626381d0a4a97bf4ec9ee7107",
+    "handback": "cf698850a4f9106c55290993b2107db52e9778abb2bb9e74f4b6b31071e402c5",
+    "key": "891f9e2b71a235c05cf4b0b14bac3fa7647a6ae85d443b40024b16efdfe3ecbe"
+   }
+  },
+  {
+   "reviewId": "mc1-49a-c6",
+   "contextId": "a00d54fa879f32143",
+   "role": "confirmation",
+   "candidateFingerprint": "8625918ab7628f504278c93c7b7330ecad1797a6b236cb26f27d19ff47ddd896",
+   "reviewerModel": "sonnet",
+   "agentId": "a00d54fa879f32143",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "a663f27c65bc95c3925435eb9e6ff134dea2716bcb137b5f08f1c4cb2b3c718e",
+    "handback": "d464712530d37d585743ee990103190b99051d11d0c31bb85190196526fd6227",
+    "key": "16aa8195c8d6b759c9a96299705967236957f7fbdce9459c210a692de7f90ab3"
+   }
+  },
+  {
+   "reviewId": "mc1-49a-l3",
+   "contextId": "ad9f04af8d4ae435b",
+   "role": "ledger",
+   "candidateFingerprint": "8625918ab7628f504278c93c7b7330ecad1797a6b236cb26f27d19ff47ddd896",
+   "reviewerModel": "opus",
+   "agentId": "ad9f04af8d4ae435b",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "0540e390a70cbc6d3e95fc8294c394180a25ba95cf6070111061e8074f1ef223",
+    "handback": "250e365765b680df7919c2f48f4621a6eee1bdad31eb389aebc8e2ea6d83bdf9"
+   },
+   "ledgerEntries": 217,
+   "ledgerClaims": 461,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "62f54cf568af83969b9654a9058f007ddb62e976b7490d39ffb3829cfdd63f3e",
- "independentRulingsSha256": "6f863070bed0a45ace70917ee055a4abba4d69b2442f12bfbd824af6a26ff487",
+ "adjudicationSha256": "7980e32578a70463125af21d1038c5b59df368a2367d6df65367686bf6f03077",
+ "independentRulingsSha256": "220889fd7352c23044cc509ca44483b3be01b9f00572acd5245bc14901f13ae2",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 3
+  "S3": 2
  },
  "ownerFlaggedFindings": [
   "mc1-49a-d2 F34",
@@ -211,7 +278,9 @@
  ],
  "ownerLayerFlags": [
   "mc1-49a-d2 F34: Sefaria's English on yoma-049a-l03: מידם is 'from their hand' (Rashi: from the slaughterers), as the gloss itself then says. (version 1 of the page; the line was corrected through the correction file before the final version)",
-  "mc1-49a-d2 F35: Sefaria's English on yoma-049a-l41: The incense is not scooped from the coal pan, which holds the coals; the Hebrew does not say this. (version 1 of the page; the line was corrected through the correction file before the final version)"
+  "mc1-49a-d2 F35: Sefaria's English on yoma-049a-l41: The incense is not scooped from the coal pan, which holds the coals; the Hebrew does not say this. (version 1 of the page; the line was corrected through the correction file before the final version)",
+  "mc1-49a-c5 F14 (S3): segments[yoma-049a-l08].en: The shown English goes from the blemished priest straight to this gloss and leaves out the closing words of the segment: and likewise sitting, and likewise the left hand, is disqualified. The left hand is the clause that bears on Rav Sheshet's own ruling.",
+  "mc1-49a-c5 F15 (S3): segments[yoma-049a-l22].en: The name is in bold as if translated, but the Hebrew has only אלא. The identification itself is right."
  ],
  "limitations": [
   "The Hebrew letters were not compared with a photographed Vilna page.",
@@ -223,10 +292,7 @@
  "notes": [
   "The page as found largely described material that is not on this amud; it was rewritten from the Hebrew before the first repaired version was reviewed.",
   "The Rashi helper English of 41a to 50b was corrected in one batch pull request (docs/reports/rashi-step6-batch-measured-41a-50b-report.md); every review of a repaired version read that English.",
-  "The shown Sefaria English of 41a to 50b was checked against outside sources on 2026-12-22 (docs/reports/sefaria-english-outside-check-41a-50b-2026-12-22.md)."
- ],
- "withdrawn": {
-  "date": "2026-12-24",
-  "reason": "The owner asked for common terms in our own text in every tractate (2026-12-22; all 28 Yoma pages chosen 2026-12-23). This page's wording changes, so the record is withdrawn until the page is measured again on the changed text."
- }
+  "The shown Sefaria English of 41a to 50b was checked against outside sources on 2026-12-22 (docs/reports/sefaria-english-outside-check-41a-50b-2026-12-22.md).",
+  "2026-12-24: the owner asked for common terms in our own text in every tractate (decision 2026-12-22, card answered 2026-12-23: all 28 Yoma pages; full speed asked 2026-12-24). Fourth version of 49a: 'korban pesach' in one step; line 30 added to one step's links, a logged minor point. No Rashi helper English changed. Two minor points on the shown Sefaria English (l08, l22) are flagged for the owner again. Every Rashi comment with a negative whose wording changed was read whole again by two models (5 of 5 planted errors each). Lead rulings of this version were written on fable; leadModel is kept as first recorded."
+ ]
 }

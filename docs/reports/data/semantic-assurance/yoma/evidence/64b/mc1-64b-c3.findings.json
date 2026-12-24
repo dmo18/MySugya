@@ -1,0 +1,309 @@
+{
+ "reviewId": "mc1-64b-c3",
+ "daf": "64b",
+ "pageReading": "Line 1: end of Rabbi Yosei's ruling from 64a: if the second is better, he brings it. Lines 1 to 3: Rava: the Mishnah is precise like Rav, a baraita like Rabbi Yochanan. Lines 3 to 5: Mishnah: if the one for God died, the one on which the lot for God came up stands in its place; the other stays as it stood. Lines 5 to 9: baraita: 'second' could be of the first or second pair; 'it shall be stood alive' excludes the one whose partner died, since it already stood (Rashi: one standing, not two). Lines 9 to 14: Rabbi Yehuda in the Mishnah: blood spilled, the scapegoat dies; scapegoat died, the blood is spilled. Fine for Rabbi Yochanan (living animals are rejected), hard for Rav. Lines 14 to 16: Rav: I spoke according to the Rabbis, not Rabbi Yehuda. Lines 16 to 18: what do they dispute for Rabbi Yochanan? Rava: we said the Mishnah reads like Rav. Lines 18 to 21: a communal sin-offering does not die, so an individual's in such a case does; fine for Rabbi Yochanan, like Rabbi Abba in the name of Rav, whose words are cut off. Line 22: catchword. No decision on the amud.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "he does designate a substitute to disqualify it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אבל לחי אינו נותן תמורה להפסל הוא"
+   },
+   "problem": "Rashi says he does NOT give a substitute for the living goat so that it would be disqualified; the English says he does. Read with line 1 the comment is reversed.",
+   "fix": "he does not designate a substitute to disqualify it and have this new one take its place."
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation, P7",
+   "quote": "and it was lost, and set aside another in its place, and then the first was found, so both now stand:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "עליו ירעה איני יודע וכו': הכי גרסינן ולא שחבירו מת. ולא זה"
+   },
+   "problem": "The English belongs to Rashi line 32 (the lost sin-offering of Temurah), not to this line, which completes 'the second of which we taught it shall graze' and gives the reading 'and not the one whose partner died'.",
+   "fix": "shall graze - I do not know which, etc. This is how we read it: 'and not the one whose partner died' - meaning, not this one"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation, P7",
+   "quote": "shall graze - I do not know which, etc. This is how we read it: 'and not the one whose partner died' - meaning, not this one",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "ונאבדה והפריש אחרת תחתיה ונמצאת הראשונה והרי שתיהן עומדות"
+   },
+   "problem": "The English belongs to Rashi line 4. This line describes a sin-offering that was lost, replaced, and found, so that both stand.",
+   "fix": "and it was lost, and set aside another in its place, and then the first was found, so both now stand:"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "since a individual sin-offering does not die",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "שני ירעה שאין חטאת צבור מתה"
+   },
+   "problem": "Rashi says a communal sin-offering does not die. The English says individual, the opposite category, whose sin-offering does die in such a case.",
+   "fix": "since a communal sin-offering does not die"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P15",
+   "quote": "Rav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "ואם היה השני מובחר ממנו יביאנו"
+   },
+   "problem": "Line 1 is the end of Rabbi Yosei's ruling about the lost korban pesach, begun at the foot of 64a. Rav is not the speaker. The topic's own background item and the shown English also say Rabbi Yosei.",
+   "fix": "Rabbi Yosei (continued from 64a)"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1/S2 wrong layer",
+   "quote": "The baraita teaches: if the one for God died",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "מתניתין כוותיה דרב דקתני אם של שם מת"
+   },
+   "problem": "The quoted clause is from the Mishnah, which is the source that supports Rav. Calling it the baraita swaps the two sources and contradicts the step's own speaker and label.",
+   "fix": "The Mishnah teaches: if the one for God died"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the verse means one standing, not three",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "עמידה אחת ולא שתי עמידות"
+   },
+   "problem": "Rashi says one standing and not two standings.",
+   "fix": "the verse means one standing, not two"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "one standing, and not three standings",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "עמידה אחת ולא שתי עמידות"
+   },
+   "problem": "Rashi says one standing and not two standings.",
+   "fix": "one standing, and not two standings"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three sources turn on small wordings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "דיקא מתניתין כוותיה דרב וברייתא כוותיה"
+   },
+   "problem": "Rava names two sources, the Mishnah and the baraita, and the field itself lists only those two.",
+   "fix": "The two sources turn on small wordings"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "as Rashi explains the three views",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "דאמר רבנן נמי בשני שבזוג ראשון אמרו ירעה"
+   },
+   "problem": "There are two views, Rav's and Rabbi Yochanan's, and the item lists only two.",
+   "fix": "as Rashi explains the two views"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[2].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rabbi Yehuda's three cases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "נשפך הדם ימות המשתלח מת המשתלח ישפך הדם"
+   },
+   "problem": "Rabbi Yehuda states two cases: the blood spilled, and the scapegoat died. The item itself lists only two.",
+   "fix": "Rabbi Yehuda's two cases"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[2].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "The Gemara infers the opposite about an communal",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "הא דיחיד כי האי גוונא מתה"
+   },
+   "problem": "The inference is about an individual's sin-offering. The communal one does not die, so the opposite is not inferred about it.",
+   "fix": "The Gemara infers the opposite about an individual"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "As The Gemara states it, for Rav the Rabbis have the second goat of the first pair offered",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     15
+    ],
+    "quote": "לרבנן דאמרי שני שבזוג ראשון קרב"
+   },
+   "problem": "On this amud the statement that the Rabbis have the second of the first pair offered and the second of the second pair graze, and that Rabbi Yochanan reads 'it shall graze' as the second of the first pair, is Rashi's explanation (Rashi 13 to 15, 23 to 27). The Gemara's lines do not say it.",
+   "fix": "As Rashi states it, for Rav the Rabbis have the second goat of the first pair offered"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     18
+    ],
+    "quote": "אלא לר' יוחנן במאי פליגי אמר רבא הא אמרינן דייקא מתני' כוותיה דרב"
+   },
+   "problem": "Nothing on the amud or in Rashi speaks of later practice, and the discussion is undecided here.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: Rava divides the sources",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "דיקא מתניתין כוותיה דרב וברייתא כוותיה דר' יוחנן"
+   },
+   "problem": "No ruling is stated in these lines. The topic's own resolution says the amud does not decide and the last test is cut off, so the bottom line must be empty.",
+   "fix": "Leave finalRuling empty."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 109,
+  "rashiLinesChecked": 44,
+  "segmentsChecked": 7
+ },
+ "notChecked": [
+  "The Temurah 23a passage Rashi cites and the wording of the Mishnah itself were not looked up; only the packet was used.",
+  "Hebrew letters were not compared with a printed page."
+ ]
+}

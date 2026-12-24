@@ -1,0 +1,8 @@
+1. Entries filled: all 189 (4 topics), each with claims or a specific label note. All 64 sweep notes are written, none found true. End states are COMPLETE for s01 to s03 and OTHER_OPEN_CONTINUATION for s04.
+2. Claims quoted: 621, from Vilna lines and Rashi entries. The only previous-amud quotes are six for s01 `prerequisiteKnowledge[0]`. I filled the s01 continuity block for them (28a lines 24 to 30), as the checker requires.
+3. Defects recorded: S1 0, S2 0, S3 0. I weighed these and did not count them as defects:
+   - Matya ben Shmuel is written as the appointee himself, which rests on the bracketed (אומר). The shown Sefaria English instead has him quoting the appointee.
+   - s03 says the one on the ground "cannot see", which I took as the plain sense of מנא ידע.
+   - s02 `misconceptions[1]` names verse terms that are not in the page's Hebrew, inside a deliberately false statement.
+4. Checker result: `ledger check: PASS`. The first run failed only because the s01 continuity block was missing. No quote was changed to pass, and no leadRuling was written. There is nothing to report on the Hebrew layout. The ledger is `/tmp/yt/28b/mc1-28b-l4/ledger.json`; the script that wrote down my decisions is `/tmp/yt/28b/mc1-28b-l4/fill.py`.
+5. Auditor: mc1-28b-l4

@@ -1,0 +1,230 @@
+{
+ "reviewId": "mc1-79b-c4",
+ "daf": "79b",
+ "pageReading": "L1-4: inference that an egg-bulk requires sukka; objection: if the large date is more than an egg-bulk, two pitless dates are less than an egg-bulk, can one large date with pit be more? L4-7: R. Yirmeya: yes. L7-8: R. Pappa cites the saying on two kav of dates. L9-10: Rava: they were fruit, fruit needs no sukka. L10-14: objection from Rabbi's figs and grapes eaten casually outside sukka. L14-17: answered two ways. L17-21: support from minei targima, set aside two ways. L21-23: R. Zevid: large date is less than an egg-bulk, from Mishnah of Beit Shammai (se'or olive, chametz date). L23-28: why two measures. L28-31: proof. L31-32: rejected. L32-36: R. Meir and R. Yehuda on zimmun. L36-38: conclusion: less than egg-bulk; egg satisfies, date settles the mind. L38: baraita of Rabbi opens; L39 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction (accepts/rejects)",
+   "quote": "Rabbi Yirmeya rejects both facts",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "אין שתי כותבות בלא גרעינתן לא"
+   },
+   "problem": "Rabbi Yirmeya answers yes and affirms both: two pitless dates are not an egg-bulk and one large date with its pit is more.",
+   "fix": "Rabbi Yirmeya accepts both facts"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[9].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (permitted/forbidden)",
+   "quote": "is permitted in an olive-bulk",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "אסור בכזית שאור"
+   },
+   "problem": "The Gemara says chametz is forbidden at an olive-bulk, not permitted.",
+   "fix": "is forbidden in an olive-bulk"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning (not dropped)",
+   "quote": "the measure of this one is like the measure of that one",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "לא כשיעורו של זה"
+   },
+   "problem": "Rashi says the measure of the one is not like that of the other; the negation is missing.",
+   "fix": "'the measure of this one is not like the measure of that one.'"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation reversing the sense",
+   "quote": "should not be more lenient",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "דלא תהא ראיה חמורה"
+   },
+   "problem": "Rashi says seeing should not be more stringent (chamurah) than eating.",
+   "fix": "since 'seeing' [leaven] should not be more stringent"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "'they join for zimun' - they bless over the food after it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "בכזית מדאיצטריך קרא למכתבינהו"
+   },
+   "problem": "The English belongs to Rashi line 34; this line says 'at an olive-bulk, since the verse needed to write them'.",
+   "fix": "an olive's-bulk, since the verse needed to write them [both];"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "an olive's-bulk, since the verse needed to write them [both];",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "מברכין על המזון אחריו"
+   },
+   "problem": "The English belongs to Rashi line 25; this line explains mezamnin as blessing over the food after it.",
+   "fix": "'they join for zimun' - they bless over the food after it:"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[8].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "as we learned in a baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "דתנן בית שמאי אומרים"
+   },
+   "problem": "Ditnan introduces a Mishnah, not a baraita.",
+   "fix": "as we learned in a mishna"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "ככותבת מיתבא דעתיה"
+   },
+   "problem": "Nothing on the amud deals with doubts or states any rule of stringency.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "ככותבת מיתבא דעתיה"
+   },
+   "problem": "The page says nothing about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "אלא לאו שמע מינה"
+   },
+   "problem": "The topic states only an analytical conclusion about a measure and no halachic ruling in those words; finalRuling should be empty.",
+   "fix": "Empty the field."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[1].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Two kav of dates with their pits, containing a kav of pits and more (Rav Pappa's saying as The Gemara states it)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "תרי קבי דתמרי"
+   },
+   "problem": "The wording 'with their pits' and this reading of the saying are Rashi's; the Gemara's words do not say 'with their pits'.",
+   "fix": "(Rav Pappa's saying as Rashi explains it)"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 75,
+  "rashiLinesChecked": 35,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "Exodus and Deuteronomy verse numbers were checked from memory only, not against a text",
+  "Page layout not checked visually"
+ ]
+}

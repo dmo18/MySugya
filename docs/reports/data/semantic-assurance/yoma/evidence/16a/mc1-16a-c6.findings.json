@@ -1,0 +1,289 @@
+{
+ "reviewId": "mc1-16a-c6",
+ "daf": "16a",
+ "pageReading": "Lines 1-5: end of the Middot chamber list (southeast shewbread, northeast Hasmonean altar stones, northwest down to immersion). Lines 5-6: Rav Huna says Middot is R. Eliezer ben Yaakov's. Lines 6-20: Middot mishna on the four chambers of the Women's Courtyard (nazirites, woodshed, lepers, fourth forgotten by R. Eliezer ben Yaakov; Abba Shaul: wine and oil). Lines 20-32: Gemara supports from the low eastern wall and counts entrances, soreg, cheil, steps 12, 15, 12 and R. Eliezer's extra step and platform; concludes it is R. Eliezer's. Lines 33-35: Rav Adda bar Ahava assigns it to Rabbi Yehuda, baraita on the centered altar of 32 cubits, cut off; line 35 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "the walls, etc.' - and you cannot establish it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "מפרש בפירקין דלקמן ששם המצורעין"
+   },
+   "problem": "This English does not translate Rashi line 9, which says it is explained in the chapter below that there the metzora'im (it belongs to line 16).",
+   "fix": "It is explained in the chapter below that there the metzora'im"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "explained further on, in the chapter below, that there the metzora'im",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "ולא מצית מוקמת"
+   },
+   "problem": "This English belongs to line 9; line 16 says 'the walls etc. - and you cannot establish'.",
+   "fix": "the walls, etc.' - and you cannot establish"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "north to south. 'Fifteen steps' - the height of the floor of the Courtyard of Israel",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "שלפנים הימנו פתחו של היכל"
+   },
+   "problem": "Line 31 says 'that are within it, the entrance of the Sanctuary, when it'; the English is that of line 52.",
+   "fix": "that are within it, the entrance of the Sanctuary, when it"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "within it, the entrance of the Sanctuary, when he",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52
+    ],
+    "quote": "לצפון ולדרום: ט\"ו מעלות"
+   },
+   "problem": "Line 52 speaks of north and south, the fifteen steps and 'between the Hall and the altar, twelve'; the English is that of line 31.",
+   "fix": "to north and south. 'Fifteen steps' - the height of the Israelite Courtyard floor above the Women's Courtyard, so the mount rose thirteen and a half cubits. 'And we learned: between the Entrance Hall and the altar, twelve"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].authored.argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Huna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "מזרחית צפונית בה גנזו"
+   },
+   "problem": "The chamber list is the mishna in Middot; Rav Huna speaks only on line 5.",
+   "fix": "Mishnah (Middot)"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].authored.argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that it follows that the first clause is his statement too.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "שכחתי מה היתה משמשת"
+   },
+   "problem": "The Gemara says nothing of the first clause here; this inference is Rashi's (lines 12 to 14).",
+   "fix": "Rashi explains that it follows that the first clause is his statement too."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].authored.learning.ahaMoment",
+    "sugyot[0].authored.learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "reciting the other four",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "וארבע לשכות היו בד' מקצועותיה"
+   },
+   "problem": "There are only four chambers, so forgetting one leaves three others, not four; 'recited the first four' is also wrong.",
+   "fix": "the other three / recited the other three"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].authored.finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "P3 bottom line filled in",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "מאן תנא מדות ר\"א בן יעקב היא"
+   },
+   "problem": "The sugya only identifies a tanna; no halachic ruling is stated.",
+   "fix": ""
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].authored.display.whats",
+    "sugyot[1].authored.argumentFlow[8].text",
+    "sugyot[1].authored.quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "thirty-three cubits",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "ושלשים ושתים אמות היו לו"
+   },
+   "problem": "The altar in the baraita has thirty-two cubits, not thirty-three.",
+   "fix": "thirty-two cubits"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].authored.learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the low eastern wall is read three ways",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "רב אדא בר אהבה אמר הא מני"
+   },
+   "problem": "Only two attributions are given (R. Eliezer ben Yaakov and Rabbi Yehuda), and the text itself lists only two.",
+   "fix": "read two ways"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].authored.learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "רבי אליעזר בן יעקב היא רב אדא בר אהבה אמר"
+   },
+   "problem": "Nothing on the page concerns a doubt or stringency.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].authored.argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Adda bar Ahava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "ט\"ו מעלות עולות מתוכה היורדות"
+   },
+   "problem": "These are mishnayot cited by the anonymous Gemara; Rav Adda bar Ahava speaks only at line 33.",
+   "fix": "Gemara, citing mishnayot"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].authored.argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "twenty-three cubits",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "כ\"ב אמה ושתים עשרה מעלות"
+   },
+   "problem": "The distance between the Entrance Hall and the altar is twenty-two cubits.",
+   "fix": "twenty-two cubits"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-016a-l29].en"
+   ],
+   "severity": "S3",
+   "rule": "added gloss that disagrees with Rashi",
+   "quote": "for a total of twenty-two cubits",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-016a-l29",
+    "quote": "מַעֲלָה הָיְתָה שָׁם וּגְבוֹהָ אַמָּה"
+   },
+   "problem": "Rashi (line 57) puts the Sanctuary floor twenty and a half cubits above the lower floor on R. Eliezer ben Yaakov's view, not twenty-two.",
+   "fix": "Remove the total or give twenty and a half as Rashi does.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 200,
+  "rashiLinesChecked": 61,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "Whether Rashi's twenty and a half cubits is a textual variant for another total"
+ ]
+}

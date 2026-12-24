@@ -1,0 +1,267 @@
+{
+ "reviewId": "mc1-86b-c5",
+ "daf": "86b",
+ "pageReading": "Lines 1-6 R. Yochanan: repentance overrides a prohibition (Jer 3:1; Rashi: her first husband may not). 6-9 R. Yonatan: brings redemption near. 9-13 Reish Lakish: deliberate sins become like unwitting ones; 13-16 objection from his other saying, like merits; 16-17 answer: love and fear, not spelled out which is which. 17-20 R. Shmuel bar Nachmani for R. Yonatan: lengthens years. 20-26 R. Yitzchak, in the West, for Rabba bar Mari: a person provoked with words may or may not be appeased; God is appeased by words, counts it as a favor, as if bulls were offered, a freewill gift and not obligatory. 26-28 baraita, R. Meir: for one individual the whole world is forgiven. 28-29 Rav Yehuda: the penitent, same woman, time and place. 29-31 Rav Yehuda reports Rav's contradiction of verses: publicized or not. 31-32 Rav Zutra bar Toviya for Rav Nachman: against a fellow or against God. 32-36 baraita, R. Yosei bar Yehuda: forgiven three times, not the fourth; the second verse includes an individual. 36-38 baraita: do not confess again on another Yom Kippur unless repeated; dog verse. 38-40 R. Eliezer ben Yaakov: praiseworthy; dog verse read like Rav Huna, as if permitted. 41-42 R. Yehuda ben Bava: detail the sin. 42-44 R. Akiva: sin covered; Moses' words read like R. Yannai. 44-46 Moses and David. 46-49 parable of two lashed women. 49-50 exposing hypocrites. 50-51 repentance of the utterly wicked. 51-52 ease of the wicked, authority buries its holders. 52-53 Rav going out to judge. 53-54 Rava's words begin and are cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].visualizableElements[1].item",
+    "sugyot[0].quizSeeds[0].question",
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three sayings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "איני והאמר ריש לקיש גדולה תשובה שזדונות נעשות לו כזכיות"
+   },
+   "problem": "Only two sayings of Reish Lakish are quoted (like unwitting sins, lines 10-13; like merits, lines 13-16) and two kinds of repentance answer them (love, fear). \"Three\" is false and contradicts coreTension (\"Two sayings are quoted from Reish Lakish\").",
+   "fix": "Two sayings / the two are reconciled / two kinds of repentance, in every listed field."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (individual / communal)",
+   "quote": "because of one communal who repented the whole world is forgiven",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "גדולה תשובה שבשביל יחיד שעשה תשובה מוחלין לכל העולם כולו"
+   },
+   "problem": "The Hebrew says one individual (yachid). 'Communal' reverses R. Meir's point.",
+   "fix": "because of one individual who repented the whole world is forgiven"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1/S2 wrong layer",
+   "quote": "the Mishnah states: I will love them freely",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     26
+    ],
+    "quote": "שמא תאמר פרי חובה ת\"ל ארפא משובתם אוהבם נדבה"
+   },
+   "problem": "Talmud lomar introduces a verse (Hosea 14:5), not a Mishnah. No Mishnah is quoted here.",
+   "fix": "'lest you say obligatory bulls, the verse states: I will love them freely'"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     27
+    ],
+    "quote": "שבשביל יחיד שעשה תשובה מוחלין לכל העולם כולו"
+   },
+   "problem": "The topic is aggadic sayings about appeasement and forgiveness. The lines state no halachic ruling and never say the halacha follows anyone.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].argumentFlow[1].label",
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].argumentFlow[4].label",
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].misconceptions[1].misconception",
+    "sugyot[2].misconceptions[1].correction",
+    "sugyot[2].visualizableElements[0].item",
+    "sugyot[2].visualizableElements[1].item",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Nachman",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     31
+    ],
+    "quote": "היכי דמי בעל תשובה אמר רב יהודה"
+   },
+   "problem": "The two sages are exchanged through the whole topic. Rav Yehuda gives the example of the penitent, points to the same woman, and reports the contradiction Rav raised (lines 28-30). Rav Zutra bar Toviya speaks in the name of Rav Nachman, whose answer is fellow or God (line 31: אמר רב נחמן כאן בעבירות). The summary and glossary have it right, so the screen also contradicts itself.",
+   "fix": "Exchange the names back: Rav Yehuda for the penitent example and the report in the name of Rav; Rav Nachman for the answer between a fellow and God."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].learning.coreTension",
+    "sugyot[4].learning.coreMove",
+    "sugyot[4].learning.ahaMoment",
+    "sugyot[4].argumentFlow[2].label",
+    "sugyot[4].argumentFlow[2].text",
+    "sugyot[4].argumentFlow[3].label",
+    "sugyot[4].argumentFlow[3].text",
+    "sugyot[4].misconceptions[0].correction",
+    "sugyot[4].misconceptions[1].misconception",
+    "sugyot[4].visualizableElements[0].item",
+    "sugyot[4].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Huna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     42
+    ],
+    "quote": "ויעשו להם אלהי זהב דברי ר' יהודה בן בבא"
+   },
+   "problem": "The two sages are exchanged through the whole topic. Detailing the sin is the statement of R. Yehuda ben Bava (lines 41-42). The dog verse is explained in line with Rav Huna, who said that a repeated sin becomes as if permitted (line 39: כדרב הונא דאמר רב הונא). The summary and glossary credit R. Yehuda ben Bava with detailing.",
+   "fix": "Exchange the names back: R. Yehuda ben Bava requires detailing the sin; Rav Huna says that a repeated sin becomes as if permitted."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     42
+    ],
+    "quote": "רבי עקיבא אומר אשרי נשוי פשע כסוי חטאה"
+   },
+   "problem": "The Rambam is not on the page. The sentence also follows two disputes called undecided, so \"this view\" names nothing and suggests a decision the amud does not give.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "he rejects placations from him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     3
+    ],
+    "quote": "מתפייס הימנו. מקבל הימנו פיוסים"
+   },
+   "problem": "Mekabel means he accepts. The English says the opposite.",
+   "fix": "he accepts placations from him"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong line translated",
+   "quote": "'buries its holders' - as it says (Shemot 1),",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30,
+     30
+    ],
+    "quote": "סורחני שנאמר יען לא האמנתם בי. בכל מקום שנכתב מיתתו שם"
+   },
+   "problem": "This English belongs to Rashi line 53 (authority buries its holders). Line 30 is about the wrongdoing of Moses, the verse \"because you did not believe in Me\", and the places where his death is written.",
+   "fix": "my wrongdoing, as it says, because you did not believe in Me. In every place where his death is written, there"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong line translated",
+   "quote": "my wrongdoing, as it says, because you did not believe in Me. In every place where his death is written, there",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53,
+     53
+    ],
+    "quote": "מקברת בעליה. שנאמר (שמות א)"
+   },
+   "problem": "This English belongs to Rashi line 30. Line 53 opens the comment that authority buries its holders, citing Exodus 1, which line 54 continues (Yosef died first).",
+   "fix": "'buries its holders' - as it says (Shemot 1),"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 unbracketed clarifying word",
+   "quote": "they will know his true deeds",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49,
+     49
+    ],
+    "quote": "וידעו את מעשיו"
+   },
+   "problem": "The word 'true' is added without brackets; the Hebrew says only 'his deeds'. The sense is right.",
+   "fix": "and they will know his [true] deeds"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 521,
+  "rashiLinesChecked": 57,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "Verse citations were checked from memory, since no outside source may be opened.",
+  "Segment l17 shows 'he will preserve his life' (the wording of Ezekiel 18:27), while the Gemara prints (חיו) יחיה, a word it brackets itself. The verse form cannot be settled from the page.",
+  "Whether the baraita of lines 36-38 is in the Tosefta, as the shown English says, cannot be checked from the page."
+ ]
+}

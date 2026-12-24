@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "yoma",
  "daf": "31a",
- "candidateFingerprint": "4ab2e807759b00035c5c20bd4908d47b9784af55ff5df88af2b6d5bb79dfc6a5",
+ "candidateFingerprint": "97852bb6eaa6b9488cce1d04266835e260a76c07191c3603493ebbc0762c6828",
  "layerFingerprints": {
-  "writeup": "cd2c87d45c91381c2164c11973a1d71e6d794076372cf2c43e13d641c24048d2",
+  "writeup": "93dc01ef9ece6a305aeb585903fa0664b0951a3dce357323af2ac0a040767f8a",
   "rashiEn": "28d3ac057c18bab454a280ba678f1678ceddc4e2c142cc3e505b00928c51c7cd",
   "rashiLink": "2aafbb59fdb4e3727d20544389a4ec09a6c3b5386869b0f2156c738aaf5f8843",
   "segmentEn": "46a2036598b6f93a1cbff5c2fa56494f494514cb9b3eb266fa7893991606425a",
@@ -60,7 +60,7 @@
   {
    "reviewId": "mc1-31a-c1",
    "contextId": "a5fe8fc06ba07d1a0",
-   "role": "confirmation",
+   "role": "discovery",
    "candidateFingerprint": "4ab2e807759b00035c5c20bd4908d47b9784af55ff5df88af2b6d5bb79dfc6a5",
    "reviewerModel": "opus",
    "agentId": "a5fe8fc06ba07d1a0",
@@ -82,7 +82,7 @@
   {
    "reviewId": "mc1-31a-c2",
    "contextId": "ab5067af0dd2d68d0",
-   "role": "confirmation",
+   "role": "discovery",
    "candidateFingerprint": "4ab2e807759b00035c5c20bd4908d47b9784af55ff5df88af2b6d5bb79dfc6a5",
    "reviewerModel": "sonnet",
    "agentId": "ab5067af0dd2d68d0",
@@ -122,18 +122,87 @@
     "handback": "519f5e88dc84cf90c7602a77c2d92be1d72f83fde9ca58b7b8482bbf1f26f73d"
    },
    "ledgerEntries": 116,
-   "ledgerClaims": 242,
+   "ledgerClaims": 242
+  },
+  {
+   "reviewId": "mc1-31a-c3",
+   "contextId": "aa6b5ede848360b7d",
+   "role": "confirmation",
+   "candidateFingerprint": "97852bb6eaa6b9488cce1d04266835e260a76c07191c3603493ebbc0762c6828",
+   "reviewerModel": "opus",
+   "agentId": "aa6b5ede848360b7d",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 2
+   },
+   "evidence": {
+    "findings": "e84293ecb1cc870a558e67cefb1ade3935878a492bbefe90d64b2120b3333843",
+    "handback": "1e68ef2141c99fb0d4ffcead82db423334cae0ab1b7540025158d7d2a2c74cd4",
+    "key": "011ae79f5ef57c8b7eb4d42d012f26f818797966b6106b99acf2a3f3df117604"
+   }
+  },
+  {
+   "reviewId": "mc1-31a-c5",
+   "contextId": "a49e97e1ea2f0bd62",
+   "role": "confirmation",
+   "candidateFingerprint": "97852bb6eaa6b9488cce1d04266835e260a76c07191c3603493ebbc0762c6828",
+   "reviewerModel": "sonnet",
+   "agentId": "a49e97e1ea2f0bd62",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "956d19dfbca7618b682983425a9790ea3f4207757ad4c2558f51a717357f0ba7",
+    "handback": "5eeacf4561ed534a8f7db5979606c73b19a116ffce996ad15197436d2abfa6b8",
+    "key": "ebb965493c40fb7d422e883ee080994b4a5d5b2f9dd68cd2b079b994e0b4751b"
+   }
+  },
+  {
+   "reviewId": "mc1-31a-l2",
+   "contextId": "a598024defaed7541",
+   "role": "ledger",
+   "candidateFingerprint": "97852bb6eaa6b9488cce1d04266835e260a76c07191c3603493ebbc0762c6828",
+   "reviewerModel": "opus",
+   "agentId": "a598024defaed7541",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "adadc3c931f272227e52e5b4d501684263e74ea094ce41f571828e5ca7bb2699",
+    "handback": "920a3b48f3da2c363183cf2bb56429e60f38778e9d43ca45909ff64056a4ea7c"
+   },
+   "ledgerEntries": 116,
+   "ledgerClaims": 235,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "89e72f5c54752bb057e2e1ee622e73891af832c9fc9c3f88f5fead9b4c3b662a",
- "independentRulingsSha256": "18a559f8bd19d6f221cd38ff24236ab0c43a43a0b4aa83ef782180b717b34a31",
+ "adjudicationSha256": "f834c6e9c3b026da562ed85530c595e9b8a1e4007956ce038e32854dbed89372",
+ "independentRulingsSha256": "af81ce5b4077bc04561ebd338baeda0077b7a874c9d0df469e8dfeec35241f49",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 2
+  "S3": 3
  },
- "ownerLayerFlags": [],
+ "ownerLayerFlags": [
+  "mc1-31a-c5 F10 (S3): segments[yoma-031a-l20].en: Leviticus 15:13 reads 'wash his flesh in running water' (מים חיים), so the English cuts the verse short and cites a verse about spring water for a mikveh derivation. The reference may be wrong."
+ ],
  "limitations": [
   "The Hebrew letters were not compared with a photographed Vilna page.",
   "The shown Sefaria English (owner layer) and the Hebrew layout were read by the reviewers but are flagged for the owner, not certified.",
@@ -144,10 +213,8 @@
  "notes": [
   "The Rashi helper English of this page was corrected in a batch pull request for 31a to 40b (docs/reports/rashi-step6-batch-measured-31a-40b-report.md); every review of a repaired version read that English and those links.",
   "The shown Sefaria English of 31a to 40b was checked against outside sources on 2026-12-22 (docs/reports/sefaria-english-outside-check-31a-40b-2026-12-22.md).",
-  "The rewritten page had a second full read against the Hebrew by another author before the final reviews; that read is not counted as a review."
- ],
- "withdrawn": {
-  "date": "2026-12-23",
-  "reason": "The owner asked for common terms in our own text in every tractate (2026-12-22; all 28 Yoma pages chosen 2026-12-23). This page's wording changes, so the record is withdrawn until the page is measured again on the changed text."
- }
+  "The rewritten page had a second full read against the Hebrew by another author before the final reviews; that read is not counted as a review.",
+  "2026-12-23, third version: the owner asked for common terms in our own text in every tractate (decision 2026-12-22, card answered 2026-12-23: all 28 Yoma pages). On this page two stiff words became their common terms in the write-up; no Rashi helper English changed. One minor point logged on the second version was reworded in the same pass ('the baraita speaks only of places'). The logged point on Rashi's 'no person requires immersion' was left, because it also stands in Rashi helper English line 17 and is a literal rendering; it is logged again. Reviewer mc1-31a-c4 (not listed, see the note of 2026-12-24) caught 8 of 10 planted errors (it missed the Rashi negation plant and rated a planted reversal S3). The claim audit of this version found no defect. Lead rulings of this version were written on fable; leadModel is kept as first recorded.",
+  "2026-12-24: review mc1-31a-c4 of this same final version (sonnet) ran and was clean on our own text, but its closing message was shorter than the 200 characters the record rule asks of a kept hand-back, so it cannot be listed and is not counted. Nothing was added to its message. A fresh blind review of the same version on the same model, mc1-31a-c5, replaced it, and independent adjudicator mc1-31a-i4 ruled on its findings. Decision made by the lead without the owner."
+ ]
 }

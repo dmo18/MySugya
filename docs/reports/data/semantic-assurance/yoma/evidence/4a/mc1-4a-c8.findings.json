@@ -1,0 +1,261 @@
+{
+ "reviewId": "mc1-4a-c8",
+ "daf": "4a",
+ "pageReading": "Line 1: end of clause 'for the impurity of his house'. Lines 1-9: R. Yochanan says to Reish Lakish that his milu'im source explains the baraita of sprinkling both priests, Sinai does not; RL: blood there, water here; RY: R. Chiyya, water replaced blood; RY repeats the Sinai question; RL: merely a ma'alah. Lines 9-11: headers, a baraita for each. Lines 11-28: baraita for R. Yochanan (bezot, Aaron, generations, Sadducees, both priests, water, to do and to atone). Lines 28-35: Gemara on bezot and on 'and it says'. Lines 35-41: baraita for Reish Lakish; R. Yose HaGelili: after the Ten Commandments; R. Akiva: from Rosh Chodesh, cut off; line 42 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.oneLine",
+    "sugyot[1].display.shortSummary",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[7].label",
+    "sugyot[1].argumentFlow[8].label",
+    "sugyot[1].argumentFlow[8].speaker",
+    "sugyot[1].argumentFlow[8].text",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].misconceptions[1].misconception",
+    "sugyot[1].misconceptions[1].correction",
+    "sugyot[1].visualizableElements[2].item",
+    "sugyot[1].visualizableElements[3].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "A baraita supports R. Akiva",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "תניא כוותיה דריש לקיש"
+   },
+   "problem": "The second baraita supports Reish Lakish, not R. Akiva, and 'from Rosh Chodesh' is R. Akiva's view (lines 40-41: ר\"ע אומר), not Reish Lakish's. These fields swap the two names (also 'Reish Lakish says ... from Rosh Chodesh', 'for Reish Lakish this was before the Ten Commandments').",
+   "fix": "A baraita supports Reish Lakish; R. Akiva says 'from Rosh Chodesh'. Swap the names in every listed field."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversal pure/impure",
+   "quote": "so that he is pure seven days",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "ונמצא טמא שבעת ימים"
+   },
+   "problem": "Rashi says he is found impure for seven days, not pure.",
+   "fix": "so that he is impure seven days"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "אמר ליה ולטעמיך מי ניחא"
+   },
+   "problem": "The blood-versus-water objection is Reish Lakish's reply to R. Yochanan, not an anonymous Gemara voice.",
+   "fix": "Reish Lakish"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Reish Lakish",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "אלא לדידך הזאה בסיני"
+   },
+   "problem": "R. Yochanan repeats his question to Reish Lakish here; Reish Lakish is the one asked.",
+   "fix": "R. Yochanan"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "אמר ליה מעלה בעלמא"
+   },
+   "problem": "Nothing on the page or in Rashi mentions the Rambam or any ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "מאי בזאת שמעת מינה תרתי"
+   },
+   "problem": "The topic is analytical (a derivation from a verse) and its lines state no halachic ruling in these words; the field must be empty.",
+   "fix": "(empty)"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S3",
+   "rule": "layer credit (baraita, not Mishnah)",
+   "quote": "the Mishnah's sprinkling is with water",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "דתניא זה וזה מזין"
+   },
+   "problem": "The sprinkling discussed here is taught in a baraita (דתניא), not in a Mishnah on this page.",
+   "fix": "the baraita's sprinkling is with water",
+   "doubt": true
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "for this incident was after the Ten Commandments,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "טמא שבעת ימים כמשפט בועל נדה"
+   },
+   "problem": "The English is unrelated to this line, which says he is impure seven days like one who has relations with a niddah and cannot serve on Yom Kippur.",
+   "fix": "he is impure for seven days like one who has relations with a niddah, and he would be unable to serve on Yom Kippur"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "he is impure for seven days like one who has relations with a niddah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "מעשה היה אחר עשרת הדברות"
+   },
+   "problem": "The English is unrelated to this line, which says the incident was after the Ten Commandments.",
+   "fix": "was an incident after the Ten Commandments,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "the camp of the Divine Presence. 'A baraita was taught according to R.'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "וכתיב שבעת ימים ימלא את ידם"
+   },
+   "problem": "This line is the verse 'for seven days he shall fill your hand', not the camp of the Divine Presence or a baraita.",
+   "fix": "and it is written, 'seven days he shall fill their hand'; for all"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "and it is written, 'seven days he shall fill their hand'; for all",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "מחנה שכינה: תניא כוותיה דרבי"
+   },
+   "problem": "This line reads 'the camp of the Divine Presence: a baraita was taught according to R.'",
+   "fix": "the camp of the Divine Presence. 'A baraita was taught according to R.'"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "but one might think it does apply to later generations, since",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "אבל דורות הבאים לא תנהוג"
+   },
+   "problem": "Rashi says it would not apply to later generations (לא תנהוג), since only Aaron is stated.",
+   "fix": "but for later generations it would not apply, since"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 110,
+  "rashiLinesChecked": 56,
+  "segmentsChecked": 13
+ },
+ "notChecked": [
+  "External verse numbering beyond what the page and Rashi show was checked from memory only."
+ ]
+}

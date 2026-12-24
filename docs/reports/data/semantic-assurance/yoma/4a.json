@@ -1,12 +1,12 @@
 {
  "schemaVersion": "1.1",
- "standardVersion": "1.1",
+ "standardVersion": "1.2",
  "module": "yoma",
  "daf": "4a",
- "candidateFingerprint": "664d3e7def3264c7ebfaa3103293c5351ee9f514d2583a91e507d2a07080cdc1",
+ "candidateFingerprint": "ba1ba7c89c3f6d343dd3ebbcb3eea3c31955fe85843965134532cd30c4f3139a",
  "layerFingerprints": {
-  "writeup": "2039c7bfddc52ede1231f8c044c1264aad10fddf5d77d66c1f41b6d681144105",
-  "rashiEn": "c9d34959882ce8fc05c70c3d9a19806132a59d18f9a77f6d8cf0e2ba11229210",
+  "writeup": "7e606b8626ea5125baa3aada092d2468019c67d1ff712b1b8faee9b131913dc4",
+  "rashiEn": "a11cffdc2a06b465444b960a7d81b7db709686b3dded724b14c7455acbbd96c7",
   "rashiLink": "347c133dd8013259f7b40582b73d9b20b00a18da46ac0516ff6b4ce235d3c57d",
   "segmentEn": "64756454d51d20e6cb4a8b8ddaa1e83757ce13a3ccbc5d58a3487ebc212194eb",
   "layout": "7aad192273a4b7a5b3c98687af8d12b9269e19bdf13d10e18405b69e3749b41c",
@@ -128,13 +128,15 @@
    }
   },
   {
-   "reviewId": "mc1-4a-L",
-   "contextId": "isolated-agent-folder-mc1-4a-L",
-   "role": "ledger",
-   "candidateFingerprint": "664d3e7def3264c7ebfaa3103293c5351ee9f514d2583a91e507d2a07080cdc1",
+   "reviewId": "mc1-4a-c7",
+   "contextId": "a0f7a90a03a450949",
+   "role": "confirmation",
+   "candidateFingerprint": "ba1ba7c89c3f6d343dd3ebbcb3eea3c31955fe85843965134532cd30c4f3139a",
+   "reviewerModel": "opus",
+   "agentId": "a0f7a90a03a450949",
    "seeds": {
-    "planted": 0,
-    "caught": 0
+    "planted": 10,
+    "caught": 10
    },
    "confirmed": {
     "S1": 0,
@@ -142,18 +144,64 @@
     "S3": 1
    },
    "evidence": {
-    "ledger": "c0206be1d18ded7e53627a4dbf43b760df7df56b1e2946cd6979d01c0077d259"
+    "findings": "a28741a3cd9eb3fc0c1d570c9106c871696fa5c56d67a9e540b4103aa9caee20",
+    "handback": "14bfb1c5ff84d2ad9bd8b7a1eab8cf5a2381ad1011f1629a3bd0859e8a29e213",
+    "key": "b82d0754e753eae3793cc209cd0bcc0c76cbf3e33dc8595409616c75ec05ee9c"
+   }
+  },
+  {
+   "reviewId": "mc1-4a-c8",
+   "contextId": "a957d505ea3b8e366",
+   "role": "confirmation",
+   "candidateFingerprint": "ba1ba7c89c3f6d343dd3ebbcb3eea3c31955fe85843965134532cd30c4f3139a",
+   "reviewerModel": "sonnet",
+   "agentId": "a957d505ea3b8e366",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "9fe3cf19cd668b0759cf468538d39acdab89509a3ef32bdb72efa64996497c49",
+    "handback": "5d67adb0c5f2bc5e196c7fa9aade82a5bce5e8e9508cc52814ee42a0e4e0f1b6",
+    "key": "a2241518657eca595a8ad8aa697aa76ef5830389103bb302d5a17b7f90f9b848"
+   }
+  },
+  {
+   "reviewId": "mc1-4a-l1",
+   "contextId": "a4c5c959c92f5ad13",
+   "role": "ledger",
+   "candidateFingerprint": "ba1ba7c89c3f6d343dd3ebbcb3eea3c31955fe85843965134532cd30c4f3139a",
+   "reviewerModel": "opus",
+   "agentId": "a4c5c959c92f5ad13",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 6
+   },
+   "evidence": {
+    "ledger": "b286449bb27b05b587e4910e85067e82ad0918e501d2597823465ecad547a59c",
+    "handback": "d2f4ccd78243177d56639e3c086e252c8bc397e99dfc18e7f3300f612f0310a8"
    },
    "ledgerEntries": 172,
-   "ledgerClaims": 486,
+   "ledgerClaims": 395,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "0f70daf7d7ab623af7ee345f64db6f2d1147637ca8b3a32bcbad26b3f4a1fcff",
+ "adjudicationSha256": "3e1027e4e928c16590b841bc0b8b879ec067e098ebd2e6bdb11371ffb1e652bf",
+ "independentRulingsSha256": "e505fb5001ae08ebc9a326e524b8aacbb76e61921b81fcb82188a62d7ab0db0a",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 4
+  "S3": 7
  },
  "limitations": [
   "All reviewers are instances of one model family; an error that family reads the same way every time would pass every review.",
@@ -165,10 +213,7 @@
   "Two versions of the page went to reviewers: the page as it stood after an earlier independent audit and repair (mc1-4a-c1, mc1-4a-c2), and the final page, which differs from it only in Rashi helper English lines (entry 6, where a mishnah reference was cut back to what the print gives, and entry 1, a wording fix). Only the two later reviews count as clean reviews of the final page.",
   "The ledger was written by auditor mc1-4a-L for the first version. For the final page it was rebuilt by program from a fresh template: every write-up field is identical, so every entry carried over unchanged, and the program check was run again on the final page.",
   "This record replaces the one withdrawn on 2026-12-16 ahead of a correction to the Rashi Hebrew: Rashi line 49 (hayah to hayu), corrected to the wording of the Vilna print, which was read on a photograph of the page and on a typeset page and confirmed by an independent reader. The owner approved the correction on a decision card on 2026-12-16. Sefaria keeps the old reading, so the difference is recorded in verification/yoma/rashi_differences.json. No write-up field, link or line range changed. Two new blind reviewers (mc1-4a-c5, mc1-4a-c6) read freshly seeded packets of the corrected page; the packet they read equals the packet the page builds now. All earlier reviews are listed as discovery, since they read an earlier version. Counting the reviews listed here, three versions of this page have gone to reviewers. The earlier record is kept beside the evidence as a withdrawn copy.",
-  "Ledger: no write-up field changed, so every entry of the existing ledger was carried over by program onto the final page and the program check was run on it. The lead updated the Rashi quote in the entries that cite the corrected line to the corrected Hebrew; the claims are unchanged."
- ],
- "withdrawn": {
-  "date": "2026-12-24",
-  "reason": "The owner asked for common terms in our own text in every tractate (2026-12-22; all 28 Yoma pages chosen 2026-12-23). This page's wording changes, so the record is withdrawn until the page is measured again on the changed text."
- }
+  "Ledger: no write-up field changed, so every entry of the existing ledger was carried over by program onto the final page and the program check was run on it. The lead updated the Rashi quote in the entries that cite the corrected line to the corrected Hebrew; the claims are unchanged.",
+  "2026-12-24: the owner asked for common terms in our own text in every tractate (decision 2026-12-22, card answered 2026-12-23: all 28 Yoma pages; full speed asked 2026-12-24). Fourth version of 4a (the three earlier ones were measured under standard 1.1 and are listed as frozen): 'niddah' in Rashi helper English line 2. Logged minor points fixed in the same pass: the chapter name Hotzi'u Lo in Rashi helper English line 26, and four source links moved to the line the words stand on. Logged as minor: the previous amud named to place the opening words (six fields, P16) and one quiz link on the first line of its segment. Every Rashi comment with a negative whose wording changed was read whole again by two models (5 of 5 planted errors each). Lead rulings of this version were written on fable. The record measured under standard 1.1 named no lead model, so leadModel names the lead of this version."
+ ]
 }

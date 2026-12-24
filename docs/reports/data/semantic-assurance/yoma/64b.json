@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "yoma",
  "daf": "64b",
- "candidateFingerprint": "668eed9ffc065130eef9fc3c2f85df765a821b2c0609a8fb74baddd2d6aaf9cd",
+ "candidateFingerprint": "5cf0d7c9517c0dd70702b18785fe77b02b4cd068655ab2a8fe420efb99b145a7",
  "layerFingerprints": {
-  "writeup": "b589315fb7bb65e69f7b151ace6bc87d5e94c1fe0b8d55ac77e3553363189639",
+  "writeup": "4bed86eaabca0aa080736d642c5f71217f126bb34004c2ca5e1befb66134eb22",
   "rashiEn": "f75e9e6f69c0088b16d8317b716e9dc8a213f62e57ef1a5fa57a9bcdc1e02bb2",
   "rashiLink": "b1249543a8eedffd3553afd409c7264deecd179eefc9ae9751f1842d23dd10a9",
   "segmentEn": "6e6fdda6c30494436f53327fe7cbf7aababede73779b4c6786f36e925c76e1ee",
@@ -60,7 +60,7 @@
   {
    "reviewId": "mc1-64b-c1",
    "contextId": "acbdae20783680ee6",
-   "role": "confirmation",
+   "role": "discovery",
    "candidateFingerprint": "668eed9ffc065130eef9fc3c2f85df765a821b2c0609a8fb74baddd2d6aaf9cd",
    "reviewerModel": "opus",
    "agentId": "acbdae20783680ee6",
@@ -82,7 +82,7 @@
   {
    "reviewId": "mc1-64b-c2",
    "contextId": "ae2f1f7f7adb1a734",
-   "role": "confirmation",
+   "role": "discovery",
    "candidateFingerprint": "668eed9ffc065130eef9fc3c2f85df765a821b2c0609a8fb74baddd2d6aaf9cd",
    "reviewerModel": "sonnet",
    "agentId": "ae2f1f7f7adb1a734",
@@ -122,16 +122,83 @@
     "handback": "287b3965ce30cafcfc30be08b334651a8f80d9b8b1646eefb7bdd5699e84df05"
    },
    "ledgerEntries": 102,
-   "ledgerClaims": 264,
+   "ledgerClaims": 264
+  },
+  {
+   "reviewId": "mc1-64b-c3",
+   "contextId": "a961d8a6818a7c202",
+   "role": "confirmation",
+   "candidateFingerprint": "5cf0d7c9517c0dd70702b18785fe77b02b4cd068655ab2a8fe420efb99b145a7",
+   "reviewerModel": "opus",
+   "agentId": "a961d8a6818a7c202",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "40faa22bcab6c29a5d23a6bec5869dd9e4bf7d883b61a0056af3c008545a5c22",
+    "handback": "e0ff07e9b006a3a4b6d7909338a62d85101282e335e073e7507dd3b598a417ad",
+    "key": "99d2c905658144eab34bae65b8b9c50474e83ff92410a2d7c7e1ba60878f9c29"
+   }
+  },
+  {
+   "reviewId": "mc1-64b-c4",
+   "contextId": "aabaa69ac1e607db7",
+   "role": "confirmation",
+   "candidateFingerprint": "5cf0d7c9517c0dd70702b18785fe77b02b4cd068655ab2a8fe420efb99b145a7",
+   "reviewerModel": "sonnet",
+   "agentId": "aabaa69ac1e607db7",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "90a4ee6d1d557557a578a0239d9ee0d93454cec6c4ef341f53c45c6502b49252",
+    "handback": "52b5c792fb529f9c3594803bc9300b4bbf208d4bd5919291965dafeea0b0fc2e",
+    "key": "27a73388f283f861f59f84aa20ab467814b77d9970f7e449e73d8886d73fe620"
+   }
+  },
+  {
+   "reviewId": "mc1-64b-l2",
+   "contextId": "af7c099024ada8478",
+   "role": "ledger",
+   "candidateFingerprint": "5cf0d7c9517c0dd70702b18785fe77b02b4cd068655ab2a8fe420efb99b145a7",
+   "reviewerModel": "opus",
+   "agentId": "af7c099024ada8478",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "ledger": "37d7a0b229f08151066143f051eda263e18f65c32d039a7955bbeb21c4e01bfe",
+    "handback": "15d3d4bed22d75dae902fcb4e07d41b7b057c9b52e901670174402f4e9d964a5"
+   },
+   "ledgerEntries": 102,
+   "ledgerClaims": 217,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "1f4ed40e5606edad0caefabc62f89d224d42ba33b238938d7440ccf388cec4fc",
- "independentRulingsSha256": "5c1cdd1a0f0cc96edc4bac7d753e250ab8989f9b5a25b897f3fcdab3b27241e1",
+ "adjudicationSha256": "c9416a7ce3afd37816dfc148cf25f1716c9f9a010c74d383a2deeb5a81d52747",
+ "independentRulingsSha256": "7e92f0a47df27e543f5d21e50284855ca4d73ed79fc42f4bcea7b6eca2665263",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 3
+  "S3": 1
  },
  "ownerLayerFlags": [],
  "limitations": [
@@ -146,10 +213,7 @@
   "The Rashi helper English of this page was corrected in a batch pull request for 61a to 70b (288 lines, 132 placements; docs/reports/rashi-step6-batch-measured-61a-70b-report.md); every review of a repaired version read that English.",
   "Flagged lines of the shown Sefaria English of 61a to 70b were checked against outside sources on 2026-12-22 (docs/reports/sefaria-english-outside-check-61a-70b-2026-12-22.md).",
   "Where the lead first rated a finding lower than the independent adjudicator did, the lead's ruling was raised to the independent one and says so (for the shown Sefaria English, the owner's layer, the lead's S3 stands beside the independent ruling and the line is flagged here). Every such finding in the write-up or the Rashi English is on a version that was repaired afterwards.",
-  "The printed text (assets/talmuddev) of this page was compared with two copies of the Vilna print by another thread on 2026-12-22; no word needed a fix."
- ],
- "withdrawn": {
-  "date": "2026-12-23",
-  "reason": "The owner asked for common terms in our own text in every tractate (2026-12-22; all 28 Yoma pages chosen 2026-12-23). This page's wording changes, so the record is withdrawn until the page is measured again on the changed text."
- }
+  "The printed text (assets/talmuddev) of this page was compared with two copies of the Vilna print by another thread on 2026-12-22; no word needed a fix.",
+  "2026-12-23, third version: the owner asked for common terms in our own text in every tractate (decision 2026-12-22, card answered 2026-12-23: all 28 Yoma pages). On this page one stiff word became its common term in the write-up; no Rashi helper English changed. Three minor points logged on the second version were fixed in the same pass: the overview and the memory anchor now say that 'the other stays as it stood' is the Gemara's addition, and one source link gained line 18. The lead missed the same wording in one step label; the claim audit found it and it is logged as S3. The independent adjudicator rejected every reviewer finding as planted. Lead rulings of this version were written on fable; leadModel is kept as first recorded."
+ ]
 }

@@ -1,0 +1,330 @@
+{
+ "reviewId": "mc1-28b-c7",
+ "daf": "28b",
+ "pageReading": "Lines 1-7: baraita, five versions of the dawn saying: R. Yishmael barak barkai, R. Akiva alah barkai, Nachuma ben Apakshiyon even barkai in Hebron, Matya ben Shmuel (the appointee over the lotteries) the whole east is lit as far as Hebron, R. Yehuda ben Beteira adds that all went out to work. 7-8: if so it is very light; answer: to hire workers. 8-10: Rav Safra: Abraham's prayer is from when the walls blacken. 10-11 Rav Yosef: shall we learn from Abraham? 11-16 Rava: a tanna did (zealous come early to circumcision). 16-19 Rava: the real difficulty is the mishna of erev Pesach on erev Shabbat, tamid slaughtered at 6.5 hours, why not when the walls blacken. 19-24: three answers: Temple walls not aligned, Abraham's astronomy, elder in yeshiva. 23-32: R. Chama b. R. Chanina and verses. 32-34: Eliezer, two readings by R. Elazar. 34-36: Rav: Abraham kept the whole Torah; Rav Shimi bar Chiya's exchange. 36-37: Rav or Rav Ashi: even eruvei tavshilin. 37-42: who says yes: two arrangements between roof and ground, not decided. 42-44: are moon and sun confused, Rebbi's baraita; school of R. Yishmael: a cloudy day. 44: Rav Pappa: a cloudy day is all sun. 44-45: hides, or Rava on kneading. 45-46: Rav Nachman: haze (vinegar jar) and glare (drip) harsher than the sun. 47: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "לשכור פועלים קאמרינן"
+   },
+   "problem": "Nothing on these lines speaks of doubt or of a rule of stringency; the Gemara only explains going out as going to hire workers.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "עד שבחברון וא\"ל הן"
+   },
+   "problem": "The lines only assign the words of an exchange to two speakers. No rule about doubt is stated or derived.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[0].label",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.learnerQuestion"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "R. Elazar: Abraham's prayer is from when the walls blacken",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     10
+    ],
+    "quote": "אמר רב ספרא צלותיה דאברהם מכי משחרי כותלי"
+   },
+   "problem": "The Hebrew names Rav Safra as the speaker, not R. Elazar. The page summary has it right, so the screen also contradicts itself.",
+   "fix": "Rav Safra: Abraham's prayer is from when the walls blacken (in all four fields)."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[8].text",
+    "sugyot[1].argumentFlow[8].label",
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Safra: he ruled over his master's Torah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "אר\"א שמושל בתורת רבו הוא דמשק אליעזר א\"ר אלעזר שדולה ומשקה"
+   },
+   "problem": "Both readings about Eliezer are said by R. Elazar, not Rav Safra (also 'Rav Safra's two readings' and 'Rav Safra's readings that Eliezer ruled over').",
+   "fix": "R. Elazar in every place about Eliezer."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: Rava points out that a tanna learned from Abraham's rising early",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     21
+    ],
+    "quote": "מאי קושיא ודילמא כותלי דבית המקדש בשש ומחצה משחרי"
+   },
+   "problem": "The topic states no halachic conclusion; the Gemara gives three unchosen answers to a difficulty. The bottom line presents an analysis as a decided halacha.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: Matya ben Shmuel's saying is read as a two-person exchange",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "איבעית אימא הך דקאי אארעא ואיבעית אימא הך דקאי אאיגרא"
+   },
+   "problem": "The Gemara leaves two arrangements open and rules nothing; there is no halacha here.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "It offers three, each introduced by 'if you wish, say'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "איבעית אימא הך דקאי אארעא ואיבעית אימא הך דקאי אאיגרא"
+   },
+   "problem": "The Gemara offers two arrangements, not three: the one on the ground says yes, or the one on the roof does. The correction's 'It gives three' has the same error.",
+   "fix": "It offers two; It gives two."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "read as a three-person exchange",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "דקאי אאיגרא אמר איהו האיר פני כל המזרח וא\"ל הך דקאי אארעא"
+   },
+   "problem": "Only two people speak, the one on the roof and the one on the ground. coreMove's 'between the three' has the same error.",
+   "fix": "a two-person exchange; divides the words between the two."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].misconceptions[2].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states the haze as the heat of a cloudy day",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     65
+    ],
+    "quote": "אותו חום של יום המעונן"
+   },
+   "problem": "The Gemara says only that the sun's haze is harsher than the sun. That it means the heat of a cloudy day is Rashi's explanation, as other fields of the topic say.",
+   "fix": "Rashi explains the haze as the heat of a cloudy day."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "They were exactly aligned",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "דלא מכווני. לא הוו זקופים"
+   },
+   "problem": "The Hebrew is negative: they were not exactly aligned. The English says the opposite and contradicts the rest of the comment.",
+   "fix": "the seventh hour. They were not exactly aligned - they were not perfectly"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "and we find in the Jerusalem Talmud (chapter 3, halacha 1) that in order",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "איצטגנינות גדולה היתה בלבו וכל"
+   },
+   "problem": "This English belongs to entry 46. Line 33 says great astronomy was in Abraham's heart, and all (the kings).",
+   "fix": "there was great astronomical knowledge in his heart, and all"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "there was great astronomical knowledge in his heart, and all",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "ומצינו בתלמוד ירושלמי"
+   },
+   "problem": "This English belongs to entry 33. Line 46 cites the Jerusalem Talmud on mentioning Hebron.",
+   "fix": "and we find in the Jerusalem Talmud (chapter 3, halacha 1) that in order"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "Catchword: 'Thoughts of' - printed at the foot of the page",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39
+    ],
+    "quote": "שאינו הלכה למשה מסיני אלא תקנת סופרים שעתידין לתקן"
+   },
+   "problem": "Line 39 is the full comment on eruv tavshilin, not a catchword. The English belongs to entry 79.",
+   "fix": "since it is not a law given to Moses at Sinai, but rather a rabbinic enactment destined to be instituted."
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[79].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, P1, English of another line",
+   "quote": "since it is not a law given to Moses at Sinai, but rather a rabbinic enactment",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     79
+    ],
+    "quote": "הרהורי"
+   },
+   "problem": "Line 79 is only the catchword, the first word of the next amud. The English belongs to entry 39.",
+   "fix": "Catchword: 'Thoughts of' - printed at the foot of the page to show how the next amud begins; it is not a comment of its own."
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-028b-l19].en"
+   ],
+   "severity": "S2",
+   "rule": "S2, added gloss contradicts Rashi",
+   "quote": "did not cast a shadow on the wall opposite it until six and a half hours of the day",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-028b-l19",
+    "quote": "בְּשֵׁשׁ וּמֶחֱצָה\nמַשְׁחֲרִי, מִשּׁוּם דְּלָא מְכַוְּונִי טוּבָא"
+   },
+   "problem": "The added gloss has the shadow falling on an opposite wall. Rashi (entries 27 and 28, מיצל על זקיפתו) says the wall's top edge shades the wall's own upright face, and the write-up follows Rashi.",
+   "fix": "the upper edge of the wall did not cast a shadow on the wall's own face until six and a half hours of the day",
+   "doubt": true
+  },
+  {
+   "id": "F16",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-028b-l41].en"
+   ],
+   "severity": "S3",
+   "rule": "S3, gloss differs from Rashi",
+   "quote": "Do you mean that it is illuminated even",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-028b-l41",
+    "quote": "וְאָמַר לֵיהּ: ״עַד שֶׁבְּחֶבְרוֹן?״"
+   },
+   "problem": "The gloss makes the roof's reply a question about what the other meant. Rashi (entry 44, עד שבחברון האיר) reads it as a statement that it has lit up as far as Hebron, as the write-up says. The pointed text carries a question mark, so this is doubtful.",
+   "fix": "It is illuminated even to Hebron.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 454,
+  "rashiLinesChecked": 79,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Rashi's citations of Bava Batra 16b and the Jerusalem Talmud against those texts (not in the packet).",
+  "Whether Matya ben Shmuel is himself the appointee over the lotteries (the print brackets the word 'says', the shown English keeps it); the page alone does not decide."
+ ]
+}

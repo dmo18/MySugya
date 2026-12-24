@@ -1,0 +1,298 @@
+{
+ "reviewId": "mc1-15a-c5",
+ "daf": "15a",
+ "pageReading": "1-5: For the Rabbanan the Torah means: at the time of tending, burn the incense; otherwise the afternoon verse would mean lamps first and then incense. 6-9: a baraita on 'from evening until morning': give it its measure of oil; or, no service is valid from evening to morning but this. 9-12: so the afternoon verse means at the time of lighting, and the morning likewise. 12-13: Abba Shaul: the afternoon is different because of 'oto' (Rashi: there it must mean at the time of lighting, but in the morning the verse's order holds). 13-15: Rav Pappa: one mishna is the Rabbanan, the other Abba Shaul; the one here is the Rabbanan, the lottery Abba Shaul. 16-21: the later mishna is again the Rabbanan; Rav Pappa accepts Rabbanan, Abba Shaul, Rabbanan. 21-27: Abaye does not accept such a split; Rav Pappa objects to Abaye that two lamps would be taught before five; Abaye: the first is only instruction and the order is taught later. 27-33: the mishna on northeast and southwest; Rabbi Shimon Ish HaMitzpa in the tamid gives west and then south; why? 33-38: Rabbi Yochanan in the name of one of the school of Rabbi Yannai: the verse gives a burnt-offering a sin-offering procedure, one that is two and two that are two. 38-41: why not two that are four and four that are four? Blood does not atone twice. But half and half is also not found, the verse joined them? There it is only a division of placements. 41-43: one below and two above? No blood is half above and half below. 43-44: one up and seven down? Like one who whips. 44-46: seven on tohoro of the altar, meaning its middle? 46: Rabba bar Sheila: no; cut off. 47: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].argumentFlow[3].label",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].visualizableElements[1].item",
+    "sugyot[1].quizSeeds[1].question",
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three lamps",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "הטבת שתי נרות"
+   },
+   "problem": "The Hebrew says two lamps, taught before five; Rashi also says two throughout. The topic gives three everywhere, and contradicts the summary and the shown English.",
+   "fix": "two lamps (and \"five lamps, then two\", \"two in the third\")"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Gemara sets the three answers against each other",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "בשלמא אביי לא אמר כרב פפא"
+   },
+   "problem": "Only two answers are weighed on these lines, Rav Pappa and Abaye.",
+   "fix": "The Gemara sets the two answers against each other"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].prerequisiteKnowledge[1]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The lamps are tended in three stages, five lamps and then three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "הטבת שתי נרות והדר הטבת חמש נרות"
+   },
+   "problem": "The two groups are five lamps and two lamps, so there are two stages, not three, and the second group is two lamps.",
+   "fix": "The lamps are tended in two stages, five lamps and then two"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "ואביי אמר לך"
+   },
+   "problem": "Nothing on the page speaks of later practice, and the topic itself says the Gemara does not decide.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46
+    ],
+    "quote": "אמר רבה בר שילא לא"
+   },
+   "problem": "Nothing on the page speaks of later practice; the discussion is cut off mid-answer.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "ואבא שאול אמר לך שאני"
+   },
+   "problem": "No ruling is stated on these lines. The dispute is left undecided, as the same field admits.",
+   "fix": "Empty string."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "For the Rabbanan the Mishnah means: at the time of tending the lamps",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "אלא מאי קאמר רחמנא"
+   },
+   "problem": "The Rabbanan are interpreting what the Merciful One says, the verse, not a Mishnah.",
+   "fix": "For the Rabbanan the verse means: at the time of tending the lamps"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "Abba Shaul disagrees about the afternoon",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "ועל כרחך בעידן הדלקה תהא מיקטרא קטורת קאמר"
+   },
+   "problem": "Abba Shaul agrees that in the afternoon the incense is burned at the time of the lighting; he only says that afternoon is special because of oto. His disagreement is about the morning.",
+   "fix": "Abba Shaul agrees about the afternoon but credits the word 'oto', not the phrasing of the verse."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yochanan, in the name of one of the school of Rabbi Yannai",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     29
+    ],
+    "quote": "ותני עלה ר\"ש איש המצפה"
+   },
+   "problem": "This step is the Gemara quoting the mishna and a baraita and asking the reason. Rabbi Yochanan speaks only from line 33.",
+   "fix": "Gemara, citing a mishna and a baraita"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "You have no service that is invalid",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "אין לך עבודה שכשירה"
+   },
+   "problem": "The Hebrew says valid (kesherah), the opposite.",
+   "fix": "'You have no service that is valid'"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "an actual sin-offering procedure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56
+    ],
+    "quote": "וחוזרין ומכפרין כפרה אחרת"
+   },
+   "problem": "The English belongs to entry 59. This line says that the blood goes on to atone a second atonement.",
+   "fix": "and then goes on to atone a second, separate atonement"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[59].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "and then goes on to atone a second, separate atonement",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59
+    ],
+    "quote": "מעשה חטאת: וניתיב אחת"
+   },
+   "problem": "The English belongs to entry 56. This line ends the comment on the division of placements and opens the next lemma.",
+   "fix": "an actual sin-offering procedure. 'So then let him place one, etc.' -"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "The Sages: half a log for each lamp",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "ושיערו חכמים חצי לוג"
+   },
+   "problem": "\"The Sages\" repeats the subject already given at the end of entry 2, so the joined comment reads \"the Sages estimated The Sages: half a log\".",
+   "fix": "half a log for each lamp"
+  },
+  {
+   "id": "F14",
+   "layer": "lineRange",
+   "paths": [
+    "sugyot[0].lineRange"
+   ],
+   "severity": "S3",
+   "rule": "P11",
+   "quote": "12",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "התם דכתיב אותו"
+   },
+   "problem": "The last words of Abba Shaul stand at the head of line 13, the first line of the next topic, and the range does not declare the shared line.",
+   "fix": "endVilnaLine 13"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 327,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Mishnayot and Rashi cross references (14a, 25a, 31b, 53b) were not opened; only the text on this packet was used.",
+  "Related sugya ids and conceptRefs on other amudim were not opened."
+ ]
+}

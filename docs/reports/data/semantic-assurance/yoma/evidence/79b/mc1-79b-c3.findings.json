@@ -1,0 +1,260 @@
+{
+ "reviewId": "mc1-79b-c3",
+ "daf": "79b",
+ "pageReading": "Lines 1-4: the inference from 79a that an egg-bulk needs a sukka, and an objection to the view that the large date is more than an egg-bulk: two dates without pits are less than an egg-bulk, so how can one with its pit be more? 4-7: Rabbi Yirmeya says yes, that is so. 7-8: Rav Pappa cites the saying about two kav of dates. 9-10: Rava answers that dates are fruit and fruit needs no sukka. 10-17: Rabbi's report of figs and grapes is raised against Rava and answered in two ways. 17-21: a support from 'kinds of targima' is offered and set aside in two ways. 21-31: Rav Zevid says the large date is less than an egg-bulk, with a proof from Beit Shammai (leaven an olive-bulk, chametz a date-bulk). 31-32: the proof is rejected. 32-36: the zimmun dispute of Rabbi Meir and Rabbi Yehuda. 36-38: since an egg-bulk satisfies, the large date, which only settles the mind, is less than an egg-bulk. 38: a teaching of Rabbi opens and runs to the next amud. 39: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].argumentFlow[1].label",
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].argumentFlow[8].label",
+    "sugyot[0].argumentFlow[8].text",
+    "sugyot[0].misconceptions[1].misconception",
+    "sugyot[0].visualizableElements[0].item",
+    "sugyot[0].quizSeeds[0].question",
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Zevid said: Yes. Two dates without their pits are not an egg-bulk ... Rabbi Yirmeya said: The large date they spoke of is less than an egg-bulk",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "אמר ר' ירמיה אין שתי כותבות בלא גרעינתן"
+   },
+   "problem": "The two sages are swapped throughout the topic. Rabbi Yirmeya (lines 4 to 7) answers yes, two dates without pits are less than an egg-bulk but one large date with its pit is more. Rav Zevid (lines 21 to 22, רב זביד אמר כותבת הגסה שאמרו חסרה מכביצה) says the large date is less than an egg-bulk. The page summary and the shown English have it right.",
+   "fix": "Swap the names back in every listed field: Rabbi Yirmeya for the pit answer, Rav Zevid for 'the large date is less than an egg-bulk'."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[9].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "is permitted in an olive-bulk",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "שאין חמוצו קשה אסור בכזית"
+   },
+   "problem": "The Hebrew says chametz is forbidden (אסור) at an olive-bulk; 'permitted' reverses the kal vachomer.",
+   "fix": "is forbidden in an olive-bulk"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "שמע מינה כותבת הגסה שאמרו פחות מכביצה"
+   },
+   "problem": "The amud holds only the Gemara's inference; neither it nor Rashi mentions the Rambam or a later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "השתא כביצה שבועי משבעא דעתא לא מיתבא"
+   },
+   "problem": "Nothing on the amud speaks of accepted practice or later generations.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "שמע מינה כותבת הגסה שאמרו פחות מכביצה"
+   },
+   "problem": "No line on the amud states a ruling. The Gemara draws an inference about the size of a measure; saying that the halacha follows it is the write-up's own addition.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[1].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Rav Pappa's saying as The Gemara states it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "תרי קבי דתמרי בגרעינהון הוו קבא דקשייתא"
+   },
+   "problem": "That the dates are 'with their pits' and contain a kav of pits 'and more' is Rashi's explanation; the Gemara's saying is only 'two kav of dates, one kav of pits and a surplus'.",
+   "fix": "Rav Pappa's saying as Rashi explains it"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 mistranslation",
+   "quote": "Catchword: 'all' - printed at the foot of the page to show how the next amud begins; it is not a comment of its own.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "פחותות הן מכביצה"
+   },
+   "problem": "This is not the catchword but the end of the first comment and the start of the next. The right English stands at Rashi 35.",
+   "fix": "are less than an egg's-bulk. 'Two dates without their pits' - which Rabban"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 mistranslation",
+   "quote": "in an olive's-bulk' - regarding the prohibitions of 'it shall not be seen' and 'it shall not be found'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "בגרעינהון הוו קבא דקשייתא"
+   },
+   "problem": "The line is about pits in two kav of dates, not about leaven. This English belongs to Rashi 11.",
+   "fix": "with their pits, there is a kav of pits. 'And a surplus' - there is in them a kav of pits and more,"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 mistranslation",
+   "quote": "with their pits, there is a kav of pits. 'And a surplus' - there is in them a kav of pits and more,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "לענין בל יראה ובל ימצא"
+   },
+   "problem": "The line is about the prohibitions of leaven being seen and found, not about date pits. This English belongs to Rashi 4.",
+   "fix": "in an olive's-bulk' - regarding the prohibitions of 'it shall not be seen' and 'it shall not be found':"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 mistranslation",
+   "quote": "'the measure of this one is like the measure of that one.'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "לא כשיעורו של זה"
+   },
+   "problem": "The negative לא is dropped, so the English says the opposite of the Hebrew.",
+   "fix": "'the measure of this one is not like the measure of that one.'"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 wrong added clarification",
+   "quote": "one could not say [that he is exempt]",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "ליכא למימר דלא תהא ראיה חמורה"
+   },
+   "problem": "The bracket is reversed. Rashi explains why the measure of leaven cannot be less than an olive's-bulk: if one were liable for less, 'seeing' would be more stringent than eating. What cannot be said is that he is liable.",
+   "fix": "one could not say [that he is liable], since 'seeing' [leaven] should not be more stringent"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "P1 and P7, S1",
+   "quote": "are less than an egg's-bulk. 'Two dates without their pits' - which Rabban",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "כל"
+   },
+   "problem": "The Hebrew entry is only the page-end catchword כל. This English belongs to Rashi 2.",
+   "fix": "Catchword: 'all' - printed at the foot of the page to show how the next amud begins; it is not a comment of its own."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 159,
+  "rashiLinesChecked": 35,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "argumentFlow speakers: the packet holds no speaker fields, so speakers were checked in labels and texts only",
+  "Whether the letters match a printed Vilna page: no scan in the packet"
+ ]
+}

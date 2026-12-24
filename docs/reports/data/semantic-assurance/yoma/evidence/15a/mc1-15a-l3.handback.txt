@@ -1,0 +1,8 @@
+1. Entries filled: 208 of 208 over the 3 topics (s01 71, s02 59, s03 78), plus all 48 sweep categories (none found true). `dafEndState` is MID_SENTENCE on all three, because the amud stops after Rabba bar Sheila's "no" at the catchword. The file is /tmp/yt/15a/mc1-15a-l3/ledger.json.
+2. Claims quoted: 499. Quotes from 14b, marked as previous-amud context, stand only on s01's background item (14b lines 25-30) and its step-01 speaker (14b line 30). I filled s01's continuity block for 14b lines 25-31.
+3. Defects recorded: S1 0, S2 0, S3 0. Three points I judged not defects:
+   - The s01 title "Why the morning verse does not set an order" gives the Rabbanan's reading without naming them. Abba Shaul keeps the order in the morning (Rashi 10-11), and the lines under the title say so.
+   - s03 calls the cited passage "the mishna", though that word is not printed on 15a; the form ("gufa", then "taught on it") supports it.
+   - The last words of s01's final segment ("there, as 'oto' is written") stand on line 13, outside its range of 1-12 (P11), so I cited them by segment.
+4. Checker result: `ledger check: PASS`. The first run failed on line-range, Rashi-link and continuity problems. I fixed them by citing the segment, filling the continuity block and dropping one Rashi quote for a 14b quote.
+5. No `leadRuling` was written. I opened only this folder's files, ran only the ledger checker, and removed my temporary scripts. mc1-15a-l3

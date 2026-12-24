@@ -1,0 +1,306 @@
+{
+ "reviewId": "mc1-49a-c5",
+ "daf": "49a",
+ "pageReading": "Lines 1-3: a teaching (non-priest, onen, drunk, blemished, sitting, left hand are disqualified in receiving, carrying, tossing) is an objection and a teyuvta; per 48b and Rashi against Rav Sheshet, who validated the left hand. 3-10: but Rav Sheshet himself raised it against Rav Chisda, who validated carrying by a non-priest from a verse; answer: he raised it after he heard it. 11-12: Rav Chisda's verse: the non-priests acted as a bench. 12-15: Rav Pappa asks about another who scooped and put it in his hands: 'his full handfuls' is met, 'he shall take' and 'he shall bring' is not; teiku. 15-17: R. Yehoshua ben Levi: he scooped and died, may another enter with his scooping; R. Chanina: come and see the question of the early ones. 17-34: who was older; R. Chanina permitted him cress on Shabbat, grinding and drinking, in danger, the doubt being whether it heals; R. Chanina expert in cures, white mule wound; R. Chanina is older, and he meant their question is like that of the early ones. 34-40: but R. Chanina says 'with a bull and not its blood', and that scooping before the slaughter is nothing; he spoke by the view of R. Yehoshua ben Levi. 41-45: Rav Pappa: if he scoops again inside another may enter, if not it is a question; Rav Huna son of Rav Yehoshua: on the contrary, if he scoops again another may not enter, if not it is a question. 46-48: does he scoop again; proof from 'this was its measure' is rejected two ways; a further 'come and hear' opens. 49: catchword. Left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that the blood was set in their hands and they did not bring it toward the altar at all",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "הדם ביד הזרים ואין הזרים מקרבין"
+   },
+   "problem": "The Gemara says only that they did the work of a bench (lines 11 to 12). That the blood was set in their hands and not brought toward the altar is Rashi's explanation.",
+   "fix": "Rashi: the blood was set in their hands and they did not bring it toward the altar at all."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The same teaching bears on three rulings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "הולכה בזר מהו אמר ליה כשירה"
+   },
+   "problem": "The teaching bears on two rulings: Rav Sheshet's on the left hand and Rav Chisda's on a non-priest. The sentence itself lists only two.",
+   "fix": "The same teaching bears on two rulings"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "It is easy to mix up the three rulings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "הולכה בזר מהו אמר ליה כשירה"
+   },
+   "problem": "There are two rulings, not three: the left hand (Rav Sheshet) and the non-priest (Rav Chisda).",
+   "fix": "It is easy to mix up the two rulings"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "One teaching set against three rulings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     10
+    ],
+    "quote": "וכן יושב וכן שמאל פסול"
+   },
+   "problem": "Only two rulings are opposed by the teaching, as the item itself lists.",
+   "fix": "One teaching set against two rulings"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15
+    ],
+    "quote": "ליכא תיקו"
+   },
+   "problem": "The page ends the question in teiku and says nothing about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "בעי רב פפא חפן חבירו ונתן לתוך חפניו מהו מלא חפניו בעינן"
+   },
+   "problem": "This is the first side of Rav Pappa's own question. The other side (step 2) and the coreMove credit him, so the screen also contradicts itself.",
+   "fix": "Rav Pappa"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion: Rav Pappa's question turns on which words are required here",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15
+    ],
+    "quote": "ליכא תיקו"
+   },
+   "problem": "The topic ends in teiku, so there is no conclusion for the halacha to follow, and the page states no halacha. The field must be empty.",
+   "fix": "Empty the field."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "R. Chanina forbidden him to drink cress on Shabbat",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "לי התיר רבי חנינא לשתות שחליים בשבת"
+   },
+   "problem": "The Hebrew says he permitted it (התיר), the opposite.",
+   "fix": "R. Chanina permitted him to drink cress on Shabbat"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45
+    ],
+    "quote": "תיבעי לך"
+   },
+   "problem": "Two opposed views are given and the question stays open. The page says nothing about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew",
+   "quote": "how then could he mistakenly rule that it is invalid with the left hand",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "טעי למיפשט דכשרה בשמאל"
+   },
+   "problem": "Rashi says דכשרה, that it is valid with the left hand.",
+   "fix": "how then could he mistakenly rule that it is valid with the left hand"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "about the inner scooping, whether he must go back and scoop again or not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52
+    ],
+    "quote": "מדקא מבעיא ליה לרבי יהושע בן"
+   },
+   "problem": "This English belongs to entry 62. The line says: from the fact that it was a question for Rabbi Yehoshua ben (Levi).",
+   "fix": "- from the fact that it was a genuine dilemma for Rabbi Yehoshua ben"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "from the fact that it was a genuine dilemma for Rabbi Yehoshua ben",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62
+    ],
+    "quote": "גבי חפינת פנים אם צריך לחזור ולחפון או לא"
+   },
+   "problem": "This English belongs to entry 52. The line speaks of our question about the inner scooping and why another may enter with his scooping.",
+   "fix": "about the inner scooping, whether he must go back and scoop again or not, and you conclude that he must go back and scoop again, then his fellow may enter with his scooping, since a scooping is fulfilled."
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[63].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew",
+   "quote": "then his fellow does enter with his scooping",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     63
+    ],
+    "quote": "אז אין חבירו נכנס בחפינתו"
+   },
+   "problem": "A negative is dropped: Rashi says that then his fellow does NOT enter with his scooping, and the reason that follows supports only that.",
+   "fix": "then his fellow does not enter with his scooping"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-049a-l08].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 detail left out",
+   "quote": "This statement proves that carrying cannot be performed by a non-priest.",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-049a-l08",
+    "quote": "וְכֵן יוֹשֵׁב\nוְכֵן שְׂמֹאל — פָּסוּל"
+   },
+   "problem": "The shown English goes from the blemished priest straight to this gloss and leaves out the closing words of the segment: and likewise sitting, and likewise the left hand, is disqualified. The left hand is the clause that bears on Rav Sheshet's own ruling.",
+   "fix": "Add: And likewise if the priest was sitting, and likewise if he performed the rite with his left hand, it is disqualified.",
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-049a-l22].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 bold words the Hebrew lacks",
+   "quote": "Rather, Rabbi Yehoshua ben Levi’s",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-049a-l22",
+    "quote": "אֶלָּא: לִשְׁחוֹק וְלִשְׁתּוֹת"
+   },
+   "problem": "The name is in bold as if translated, but the Hebrew has only אלא. The identification itself is right.",
+   "fix": "Bold only the word Rather.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 64,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Whether 'the measure of the spoon' in the English of segment l46 fits the Mishnah quoted there: the Mishnah is not in the packet.",
+  "Hebrew letters against a printed Vilna page.",
+  "The writeupFieldsChecked count is approximate; all authored fields were read."
+ ]
+}

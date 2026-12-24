@@ -1,0 +1,233 @@
+{
+ "reviewId": "mc1-86b-c6",
+ "daf": "86b",
+ "pageReading": "Lines 1-20: sayings 'great is repentance': R. Yochanan (overrides a prohibition, Jer 3:1), R. Yonatan (brings redemption), Reish Lakish (deliberate sins as unwitting; objection from his saying they become merits; answer love versus fear), R. Shmuel bar Nachmani in R. Yonatan's name (lengthens years). Lines 20-28: R. Yitzchak, in the West in the name of Rabba bar Mari: flesh and blood versus God (words, favor, bulls, freely); baraita of R. Meir: the whole world forgiven for one. Lines 28-32: penitent (Rav Yehuda); Rav Yehuda reports Rav's contradiction on covering sin; answers publicized/not, and Rav Zutra bar Toviya/Rav Nachman: fellow/God. Lines 32-36: baraita of R. Yosei bar Yehuda, three times forgiven, not the fourth; second verse teaches also an individual. Lines 36-53: confessed sins not reconfessed unless repeated; R. Eliezer ben Yaakov praises; dog verse via Rav Huna; detailing sin (R. Yehuda ben Bava vs R. Akiva, R. Yannai); Moses and David with the parable of two women; exposing hypocrites; repentance of the utterly wicked; ease of the wicked and authority; Rav's words on going to judge; Rava's words cut off. Line 54 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].quizSeeds[0].question",
+    "sugyot[0].quizSeeds[0].answer",
+    "sugyot[0].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three sayings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "גדולה תשובה שזדונות"
+   },
+   "problem": "Reish Lakish has two sayings on this page (like unwitting sins, like merits), answered by love and fear; the write-up says three sayings and three kinds of repentance. The coreTension says two.",
+   "fix": "the two sayings of Reish Lakish; two kinds of repentance"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (names exchanged)",
+   "quote": "R. Yitzchak bar Mari",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "משמיה דרבה בר מרי"
+   },
+   "problem": "The Hebrew is R. Yitzchak saying they say in the West in the name of Rabba bar Mari. The write-up makes it Rabba reporting in the name of R. Yitzchak bar Mari, contradicting the summary.",
+   "fix": "R. Yitzchak: they say in the West in the name of Rabba bar Mari"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "R. Meir's Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "תניא היה"
+   },
+   "problem": "R. Meir's teaching is a baraita (tanya), not a Mishnah.",
+   "fix": "R. Meir's baraita"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "בעבירות שבין אדם"
+   },
+   "problem": "Nothing on these lines states any rule about treating doubts stringently.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction",
+   "quote": "The Gemara accepts this with the second verse",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "בציבור אבל ביחיד לא"
+   },
+   "problem": "The Gemara rejects the idea that it applies only to a community, using the second verse; the write-up says it accepts it.",
+   "fix": "The Gemara rejects this with the second verse: 'twice, three times, with a man'."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "תניא ר' יוסי בר יהודה"
+   },
+   "problem": "The page states no halachic ruling; this is R. Yosei bar Yehuda's aggadic baraita with the Gemara's analysis.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     53
+    ],
+    "quote": "רבא כי הוה נפיק"
+   },
+   "problem": "Nothing on the page says anything about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "in the wilderness, on account of saying listen now, you rebels",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "טוב לו שיודה ויתבייש"
+   },
+   "problem": "The Hebrew of line 14 says 'publicized: it is better that he admit and be ashamed, and not'; the English shown is that of line 34.",
+   "fix": "public sin - it is better for him to confess and be embarrassed, and not"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "public sin - it is better for him to confess and be embarrassed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "על שמעו נא המורים"
+   },
+   "problem": "The Hebrew of line 34 says 'in the wilderness, on account of hear now you rebels, he said'; the English shown is that of line 14.",
+   "fix": "in the wilderness, on account of saying 'listen now, you rebels' - he said,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (permitted for forbidden)",
+   "quote": "she had permitted relations",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "זנתה והתרו בה"
+   },
+   "problem": "Zinta means she committed forbidden relations (adultery or harlotry); 'permitted' is the reverse.",
+   "fix": "she had forbidden relations"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[57].en"
+   ],
+   "severity": "S3",
+   "rule": "P14 catchword is not a comment",
+   "quote": "it is a comment of its own",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57
+    ],
+    "quote": "בצבו"
+   },
+   "problem": "A page-end catchword is not a comment; it is only the first word of the next amud's Rashi.",
+   "fix": "Drop 'it is a comment of its own'."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 200,
+  "rashiLinesChecked": 57,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "Scripture chapter and verse numbers checked from memory only; no outside source opened."
+ ]
+}
