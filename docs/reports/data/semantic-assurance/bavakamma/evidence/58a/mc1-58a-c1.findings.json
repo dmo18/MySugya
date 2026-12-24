@@ -1,0 +1,225 @@
+{
+ "reviewId": "mc1-58a-c1",
+ "daf": "58a",
+ "pageReading": "Lines 1-4 (continuing 57b, on Rav's statement): it is phrased 'not necessary': it certainly pays its benefit if it ate; if it was struck, one might say the garden owner is chasing a lion from his fellow's property and even the benefit is unpaid, so we are taught otherwise. 4-7: why not say so? The lion chaser acts by his own will and this one does not; or he has no loss and this one has. 7-9: how did it fall? Rav Kahana: slipped on its urine; Rava: another animal pushed it. 9-13: Rava's view includes slipping all the more so; on Rav Kahana's view a push is negligence and full damage is paid ('lead them one by one'). 14-15: Rav Kahana: only in the same bed, from bed to bed it pays damage. 16-18: Rabbi Yochanan: even bed to bed, even all day, until it goes out and returns with knowledge. 18-20: Rav Pappa: only the going out need be with knowledge, since having learned the way it runs back there. 20-21: Mishnah line: went down in its usual way, pays damage. 21-22: Rabbi Yirmeya: damage by birth fluid? 22-24: no question for the view that negligence ending in accident is liable; the question is for the view that exempts. 24-25: exempt here too, or all negligence, since he saw it was near birth and should have guarded it. 26: catchword; the question is open at the foot of the amud.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: an added rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     7
+    ],
+    "quote": "מדעתו הוא האי לאו"
+   },
+   "problem": "The lines only distinguish the garden owner from one who chases a lion away. Nothing here speaks of doubts or of stringency.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "רב כהנא אמר שהוחלקה במימי רגליה רבא אמר שדחפתה חברתה"
+   },
+   "problem": "Only two answers are given, Rav Kahana's (it slipped) and Rava's (it was pushed). The text speaks of how \"the three relate\" and of \"the three answers\" and \"three descriptions\".",
+   "fix": "\"how the two relate\"; \"The two answers to 'how did it fall?' are more than two descriptions.\""
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[0].answer",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Pappa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     18
+    ],
+    "quote": "ורבי יוחנן אמר אפי' מערוגה לערוגה"
+   },
+   "problem": "The two sages are exchanged through the whole topic. Rabbi Yochanan says \"even from bed to bed, even all day, until it goes out and returns with knowledge\", and Rav Pappa explains him (line 18, א\"ר פפא לא תימא). The page summary has it right, so the screen also contradicts itself.",
+   "fix": "Exchange the names: Rabbi Yochanan disputes Rav Kahana, and Rav Pappa explains Rabbi Yochanan's words, in every listed field."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited to the Gemara)",
+   "quote": "The Gemara states that this means paying for what it benefited and not for what it damaged",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10,
+     13
+    ],
+    "quote": "דכיון דאנוסה היא בנפילה אנוסה היא נמי באכילתה"
+   },
+   "problem": "The explanation that the eating too was forced, since the animal sees grain beneath it and does not hold back, is Rashi's (entries 8 to 13). The Gemara says only that it was taught for the same garden bed.",
+   "fix": "\"Rashi explains that this means paying for what it benefited...\""
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yirmeya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "משלמת מה שהזיקה: בעי רבי ירמיה"
+   },
+   "problem": "The rule \"it went down in its usual way and caused damage, it pays\" is the Mishnah's line quoted by the Gemara. Rabbi Yirmeya begins speaking only afterwards, at בעי רבי ירמיה.",
+   "fix": "\"Mishnah, quoted by the Gemara\""
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (liable for exempt)",
+   "quote": "the end is an accident, he is liable. What is the law?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "תחלתו בפשיעה וסופו באונס פטור מאי"
+   },
+   "problem": "The question is asked according to the view that he is exempt (פטור). As written it is the same view as in the step before, where the Gemara says not to ask.",
+   "fix": "\"...the end is an accident, he is exempt. What is the law?\""
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3: bottom line on an unresolved question",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "או דלמא הכא כולה בפשיעה"
+   },
+   "problem": "The question is left open and its second side is cut off at the foot of the amud. No halacha is stated, and the text given as a conclusion is itself a question.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en",
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7: English of another line",
+   "quote": "in the fall, it was also forced in its eating,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "מרה\"ר לגינה דאונסא"
+   },
+   "problem": "The English of entries 6 and 11 is exchanged. Entry 6 says the animal slipped from the public domain into the garden, an accident; entry 11 (היא בנפילה אנוסה היא נמי באכילתה) speaks of the forced fall and eating.",
+   "fix": "rashi[6]: \"on its own urine\" - from the public domain into the garden, which is an accident. rashi[11]: in the fall, it was also forced in its eating,"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en",
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "P7: English of another line",
+   "quote": "hold itself back. \"But\" - if it went from one garden bed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "דלא סלקא אדעתיה הוא"
+   },
+   "problem": "The English of entries 7 and 13 is exchanged. Entry 7 says it would not enter his mind and opens \"They taught this only\"; entry 13 (מוקמה אנפשה: אבל. הלכה מערוגה) says it does not hold itself back and opens \"But\".",
+   "fix": "rashi[7]: that would not enter his mind. \"They taught this only\" -. rashi[13]: hold itself back. \"But\" - if it went from one garden bed"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "P7: dropped negative reverses the sense",
+   "quote": "to guard it so that it would go in and eat.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "לו לשומרה שלא תכנס ותאכל"
+   },
+   "problem": "Rashi says he had to guard it so that it would NOT go in and eat. The English drops the not.",
+   "fix": "to guard it so that it would not go in and eat."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 381,
+  "rashiLinesChecked": 25,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page, and anything on 57b or 58b beyond the context lines supplied."
+ ]
+}
