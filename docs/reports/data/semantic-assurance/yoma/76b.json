@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "yoma",
  "daf": "76b",
- "candidateFingerprint": "7f0d563f9a76e2d9e8be60e6051b36bc74af79880cd439d70182adb581491c83",
+ "candidateFingerprint": "486e894c20570aeb2a13d1cc259d48e06dd5dddc1d7170e000f9c28fefdd2dca",
  "layerFingerprints": {
-  "writeup": "492e041baa38b1c74b69cace89fb0be2dfa7f04cd6ba29a219f1a817db2f676c",
+  "writeup": "3f8a1ee1f4d27e102ed7e7477c279714e00b555b614ab4ea90c6db3cbb53be11",
   "rashiEn": "6c2f2cbced46183ac9670c5ae83e5ec6bec9e99a0f8bcbb7758f7e28a428bb0a",
   "rashiLink": "a700b7693c7ebe0d2b294608aa92db05aec327ce2c4f65458539d26b67110277",
   "segmentEn": "b1fc08f693c28b9e49ff08c50907da52da2d7a1f5f53b2018c348ef576384c6b",
@@ -62,7 +62,7 @@
   {
    "reviewId": "mc1-76b-c1",
    "contextId": "ae59e9a90c0c247ea",
-   "role": "confirmation",
+   "role": "discovery",
    "candidateFingerprint": "7f0d563f9a76e2d9e8be60e6051b36bc74af79880cd439d70182adb581491c83",
    "reviewerModel": "opus",
    "agentId": "ae59e9a90c0c247ea",
@@ -88,7 +88,7 @@
   {
    "reviewId": "mc1-76b-c2",
    "contextId": "af7a7132e30fd57f4",
-   "role": "confirmation",
+   "role": "discovery",
    "candidateFingerprint": "7f0d563f9a76e2d9e8be60e6051b36bc74af79880cd439d70182adb581491c83",
    "reviewerModel": "sonnet",
    "agentId": "af7a7132e30fd57f4",
@@ -132,24 +132,98 @@
     "handback": "b67f74ac1c2cc3e68c549ced95605372a36bff445a69a1a72fd2ed1c7aab1c1f"
    },
    "ledgerEntries": 174,
-   "ledgerClaims": 388,
+   "ledgerClaims": 388
+  },
+  {
+   "reviewId": "mc1-76b-c3",
+   "contextId": "afa1ecc57a22cbff5",
+   "role": "confirmation",
+   "candidateFingerprint": "486e894c20570aeb2a13d1cc259d48e06dd5dddc1d7170e000f9c28fefdd2dca",
+   "reviewerModel": "opus",
+   "agentId": "afa1ecc57a22cbff5",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "406dcc83290610d2a4a66e8b7801dffce64288f12da98ff9b9bbaa969ab5082e",
+    "handback": "987b4a704110fd177318b6c7fa45571bd868d3eed2fe22c419145db0b4392ad7",
+    "key": "8ec3d97b80799c43270d1e7627fc0fe85e5075b60c0b8a8f3385032a41345547"
+   }
+  },
+  {
+   "reviewId": "mc1-76b-c4",
+   "contextId": "af0666e1c91ccf6e7",
+   "role": "confirmation",
+   "candidateFingerprint": "486e894c20570aeb2a13d1cc259d48e06dd5dddc1d7170e000f9c28fefdd2dca",
+   "reviewerModel": "sonnet",
+   "agentId": "af0666e1c91ccf6e7",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1,
+    "ownerFlagged": 1,
+    "ownerFlaggedIds": [
+     "F12"
+    ]
+   },
+   "evidence": {
+    "findings": "99a150a5047b86bf2a7c74eea365d97844ee5c981bace85e68018a15aa2d78a7",
+    "handback": "9dfca1d9f58ef9bca3f333632d09b1d3171f5d5d326d233235c24f10c0ebd893",
+    "key": "32673d83a615220563bcd81f02401398f04e0664b93dd2e2bd1d3c52da9209b1"
+   }
+  },
+  {
+   "reviewId": "mc1-76b-l2",
+   "contextId": "abfc64102ed320d6d",
+   "role": "ledger",
+   "candidateFingerprint": "486e894c20570aeb2a13d1cc259d48e06dd5dddc1d7170e000f9c28fefdd2dca",
+   "reviewerModel": "opus",
+   "agentId": "abfc64102ed320d6d",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "541203177b5d40d86d4bdcc9d6405fe9ea6a6d94f122d04e2ac07dbb03dfb202",
+    "handback": "31ea3d862d9ee308ab7d1c9c3187bd6368cd3b2aacd1c88d1b6a7f4d128e3cf5"
+   },
+   "ledgerEntries": 174,
+   "ledgerClaims": 354,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "8659a99aa801584e8004c2ed92e4e405839829b9799eb78d2b43c04adbb01573",
- "independentRulingsSha256": "5ffbd576b632a8280c1ea240da3f9f003d2ce857f19d54d30fe6e0320a11319e",
+ "adjudicationSha256": "a7c6ea3b1de3767a19ccb4809c346e81dd919f70b8d5c6d19a7d6cbbf3013dc2",
+ "independentRulingsSha256": "684a2c7939bcc41914e7fa5638c3f5b103f9e1128834a826b99785f31215ff6f",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 0
+  "S3": 1
  },
  "ownerFlaggedFindings": [
   "mc1-76b-c1 F15",
-  "mc1-76b-c2 F15"
+  "mc1-76b-c2 F15",
+  "mc1-76b-c4 F12"
  ],
  "ownerLayerFlags": [
   "mc1-76b-c1 F15 S2 segments[yoma-076b-l27].en: The verse is being used here to derive bathing, so the objection is that the water means drinking rather than bathing. The added gloss names smearing oil instead, though the next sentences correctly speak of bathing. The outside-source research of 2026-12-22 rated this line minor or a recognised reading, so it was not corrected.",
-  "mc1-76b-c2 F15 S2 segments[yoma-076b-l27].en: The alternative is that the water means drinking rather than washing; the comparison to oil is then used to say it is external. The English says \"drinking rather than smearing oil\". The outside-source research of 2026-12-22 rated this line minor or a recognised reading, so it was not corrected."
+  "mc1-76b-c2 F15 S2 segments[yoma-076b-l27].en: The alternative is that the water means drinking rather than washing; the comparison to oil is then used to say it is external. The English says \"drinking rather than smearing oil\". The outside-source research of 2026-12-22 rated this line minor or a recognised reading, so it was not corrected.",
+  "mc1-76b-c4 F12 S2 segments[yoma-076b-l27].en: The alternative to drinking for 'like water' is bathing, not smearing oil; the objection is that the water means drinking rather than washing.",
+  "mc1-76b-c4 F13 S3 segments[yoma-076b-l02].en: The gloss says wine may be called tirosh by extension, but Rashi (entries 12 to 13) says that in this answer wine is never called tirosh, only the grapes."
  ],
  "limitations": [
   "The Hebrew letters were not compared with a photographed Vilna page.",
@@ -162,10 +236,7 @@
   "The write-up of the page as found was largely wrong or about other pages. It was rewritten from the Hebrew by one author and cross-checked by a second author against the Hebrew and the discovery findings before the first repaired version was measured.",
   "The hand-back texts of the two discovery reviews were lost before they were filed; their findings, seed keys and agent ids are kept (provenance not-recorded).",
   "The Rashi helper English and placement of 71a to 80b were corrected in a batch pull request (docs/reports/rashi-step6-batch-measured-71a-80b-report.md); every review of a repaired version read that English.",
-  "The shown Sefaria English of 71a to 80b was checked against outside sources on 2026-12-22 (docs/reports/sefaria-english-outside-check-71a-80b-2026-12-22.md)."
- ],
- "withdrawn": {
-  "date": "2026-12-23",
-  "reason": "The owner asked for common terms in our own text in every tractate (2026-12-22; all 28 Yoma pages chosen 2026-12-23). This page's wording changes, so the record is withdrawn until the page is measured again on the changed text."
- }
+  "The shown Sefaria English of 71a to 80b was checked against outside sources on 2026-12-22 (docs/reports/sefaria-english-outside-check-71a-80b-2026-12-22.md).",
+  "2026-12-23, third version: the owner asked for common terms in our own text in every tractate (decision 2026-12-22, card answered 2026-12-23: all 28 Yoma pages). On this page 'nazirite' became 'nazir' in the write-up. No Rashi helper English changed, so this page has no line in the Rashi pull request of its group. The claim audit of this version found no defect. Lead rulings of this version were written on fable; leadModel is kept as first recorded."
+ ]
 }

@@ -1,0 +1,273 @@
+{
+ "reviewId": "mc1-76b-c4",
+ "daf": "76b",
+ "pageReading": "Line 1: end of the 76a baraita (liable); Gemara: shekhar from nazir means wine. Lines 2-10: is tirosh wine; baraita on vows; verses maidens (answered: what comes from tirosh), vats (same answer), Hosea; rather all agree tirosh is wine and vows follow common speech. Lines 10-12: why yayin, why tirosh. 13-14: Rav Kahana, tirash/tirosh, rosh or rash. 15-17: Rava, yeshamach/yesamach; Rava: wine and scents made me wise. 17-27: bathing and anointing as affliction from Daniel 10:3 and 10:12; pure wheat bread. 27-31: bathing from Psalms 109:18, Rav Zutra; water like oil. 31-36: tanna uses verse the other way; Rav Ashi learns bathing from Daniel 10:3. 36-40: what is 'I came because of your words'; Ezekiel 8:11 and 8:3, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].argumentFlow[8].speaker",
+    "sugyot[0].argumentFlow[8].text",
+    "sugyot[0].argumentFlow[9].speaker",
+    "sugyot[0].argumentFlow[9].text",
+    "sugyot[0].misconceptions[2].correction",
+    "sugyot[0].quizSeeds[2].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged)",
+   "quote": "Rava: it is written tirash and we read tirosh",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "רב כהנא רמי כתיב תירש"
+   },
+   "problem": "Rav Kahana and Rava are exchanged: Rav Kahana raises tirash/tirosh (lines 13 to 14); Rava raises yeshamach/gladdens (lines 15 to 16) and it is Rava who said wine and scents made me perceptive (line 17).",
+   "fix": "Rav Kahana: tirash/tirosh. Rava: written with a shin, read gladdens; this is what Rava said."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "The amud opens with the single word 'exempt'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "(חייב) אלא יליף"
+   },
+   "problem": "The opening word is חייב, liable, not exempt.",
+   "fix": "The amud opens with the single word 'liable'."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "the Mishnah means something that comes from tirosh",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "דבר הבא מן התירוש"
+   },
+   "problem": "The two quoted texts are verses (Zechariah, Proverbs) and the answer is the Gemara's; no Mishnah is involved.",
+   "fix": "the verse means something that comes from tirosh"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "the Curtain for your sake. 'What is the meaning of, and I have come'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "וכל יקב שבמקרא הוא הבור"
+   },
+   "problem": "The English belongs to another entry; the Hebrew says every yekev in Scripture is the pit.",
+   "fix": "yifrotzu' - and every 'yekev' in Scripture is the pit"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "with tirosh' - and every 'yekev' in Scripture is the pit",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "הפרגוד בשבילך: מאי ואני באתי"
+   },
+   "problem": "The English belongs to another entry; the Hebrew says the Curtain for your sake, what is 'and I have come'.",
+   "fix": "the Curtain for your sake. 'What is the meaning of, and I have come'"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 negation dropped",
+   "quote": "and it is their way to call",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "ואין דרכן לקרות"
+   },
+   "problem": "Rashi says it is NOT people's way to call wine tirosh.",
+   "fix": "and it is not their way to call"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "as 'dachyata' [impure]",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "(בראשית כז) דכייתא"
+   },
+   "problem": "Dachyata means pure or clean (Rashi: fine, clean wheat), not impure.",
+   "fix": "as 'dachyata' [pure, clean]"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "רחיצה מגופיה דקרא שמיע"
+   },
+   "problem": "Nothing on the amud says anything about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "רחיצה מגופיה דקרא שמיע ליה"
+   },
+   "problem": "The topic is analytical and its lines state no halachic ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "One verse is used in three opposite directions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "והא תנא איפכא קא נסיב לה"
+   },
+   "problem": "The verse about water and oil is used in two ways on this page (Rav Zutra and the tanna), not three; the blocker itself lists only two.",
+   "fix": "two opposite directions; used for two different things"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S3",
+   "rule": "S3 step speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "אמר רב זוטרא ברבי טוביה"
+   },
+   "problem": "The step's answer and source are Rav Zutra son of Rabbi Toviya's; only the opening question is the Gemara's.",
+   "fix": "Gemara; Rav Zutra son of Rabbi Toviya",
+   "doubt": true
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-076b-l27].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 gloss contradicts the Hebrew and Rashi",
+   "quote": "is referring to <b>drinking</b> rather than smearing oil",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-076b-l27",
+    "quote": "וְאֵימָא כִּשְׁתִיָּה"
+   },
+   "problem": "The alternative to drinking for 'like water' is bathing, not smearing oil; the objection is that the water means drinking rather than washing.",
+   "fix": "referring to drinking rather than bathing"
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-076b-l02].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 gloss against Rashi",
+   "quote": "Perhaps wine is called <i>tirosh</i> only by extension",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-076b-l02",
+    "quote": "דָּבָר הַבָּא מִן הַתִּירוֹשׁ"
+   },
+   "problem": "The gloss says wine may be called tirosh by extension, but Rashi (entries 12 to 13) says that in this answer wine is never called tirosh, only the grapes.",
+   "fix": "Delete the sentence.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 44,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Verse wording checked from memory, not against an external text.",
+  "Printed Vilna layout against a scan."
+ ]
+}
