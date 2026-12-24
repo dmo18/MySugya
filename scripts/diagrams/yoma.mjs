@@ -1,0 +1,204 @@
+// Yoma diagrams, one per sugya id. Every fact is from that sugya's Gemara or
+// from Rashi on it (named in the picture); directions follow the text.
+import { INK, CARD, MUTED, RED, BLUE, GREEN, GOLD, STONE, text, lines, title, rect, card, dot, badge, path, north, curtain, person, walker, sun } from './kit.mjs';
+
+const drop = (x, y, on) => `<path d="M${x} ${y - 30}C${x + 8} ${y - 14} ${x + 20} ${y - 4} ${x + 20} ${y + 9}A20 20 0 0 1 ${x - 20} ${y + 9}C${x - 20} ${y - 4} ${x - 8} ${y - 14} ${x} ${y - 30}Z" fill="${on ? BLUE : 'none'}" stroke="${on ? BLUE : '#b9ac93'}" stroke-width="3"/>`;
+const ramp = (x, y, w, h) => rect(x, y, w, h, '#e3dac6') + text(x - 14, y + h - 40, 'Ramp', { size: 32, weight: 600, anchor: 'end' });
+// A bull seen from above, tail at (x, y), body running down the page.
+const bull = (x, y, head) => `<g fill="${RED}"><path d="M${x} ${y + 24}q-16 -22 2 -44" stroke="${RED}" stroke-width="8" fill="none"/><ellipse cx="${x}" cy="${y + 110}" rx="46" ry="92"/>${head}</g>`;
+
+export default {
+  'yoma-008a-s02': {
+    alt: 'Chart of the seven days. R. Meir: both priests are sprinkled on all seven. R. Yosei: both only on the third and seventh. R. Chanina Segan HaKohanim: the priest who burns the parah on all seven, the High Priest of Yom Kippur only on the third and seventh.',
+    draw() {
+      const all = [1, 2, 3, 4, 5, 6, 7], two = [3, 7];
+      let s = title('On which of the seven days is he sprinkled?');
+      for (const [x, h] of [[60, 'High Priest of Yom Kippur'], [640, 'Priest who burns the parah']]) {
+        s += text(x, 160, h, { size: 36, weight: 700, fill: BLUE });
+        for (const d of all) s += text(x + 24 + (d - 1) * 76, 212, d, { size: 32, anchor: 'middle', fill: MUTED, weight: 600 });
+      }
+      [['R. Meir', all, all], ['R. Yosei', two, two], ['R. Chanina Segan HaKohanim', two, all]].forEach(([n, l, r], i) => {
+        const y = 228 + i * 160;
+        s += card(36, y, 1128, 148) + text(60, y + 46, n, { size: 36, weight: 700 });
+        for (const [x, on] of [[60, l], [640, r]]) for (const d of all) s += drop(x + 24 + (d - 1) * 76, y + 102, on.includes(d));
+      });
+      return s + drop(80, 752, true) + text(112, 764, 'sprinkled', { size: 32 }) + drop(330, 752, false) + text(362, 764, 'not sprinkled', { size: 32 });
+    },
+  },
+
+  'yoma-15b-s02': {
+    alt: 'The outer altar from above. The base runs along the north and west sides and one cubit into the east and south, so the southeast corner has none. Starting from the south, where the ramp is, he goes around to the right, passes the southeast corner, places blood first at the northeast and then at the southwest.',
+    draw() {
+      const x = 420, y = 170, w = 380, b = 34;
+      return title('Why northeast first, then southwest?')
+        + `<path d="M${x - b} ${y - b}H${x + w + b}V${y + b}H${x + w}V${y}H${x}V${y + w}H${x + b}V${y + w + b}H${x - b}Z" fill="${GOLD}" stroke="${INK}" stroke-width="4"/>`
+        + rect(x, y, w, w, STONE) + ramp(530, y + w, 160, 140)
+        + text(610, 375, 'Outer altar', { size: 36, weight: 700, anchor: 'middle' })
+        + path('M700 655H890V240', { stroke: BLUE, sw: 7, arrow: true })
+        + badge(x + w, y, 1, RED) + badge(x, y + w, 2, RED)
+        + path(`M${x + w - 24} ${y + w - 24}l48 48m0 -48l-48 48`, { stroke: INK, sw: 9 })
+        + lines(912, 470, ['He goes around', 'to the right'], { size: 32, fill: BLUE, weight: 600 })
+        + lines(912, 580, ['Southeast:', 'no base here'], { size: 32, weight: 600 })
+        + rect(56, 206, 34, 34, GOLD) + text(106, 235, 'Base (yesod)', { weight: 600 })
+        + badge(73, 310, 1, RED, 24) + text(106, 322, 'First blood', { weight: 600 })
+        + badge(73, 390, 2, RED, 24) + text(106, 402, 'Then here', { weight: 600 })
+        + north(1090, 150)
+        + text(60, 752, 'An olah’s blood needs a base under it. Rashi: he stands on the floor.', { size: 30 });
+    },
+  },
+
+  'yoma-16b-s01': {
+    alt: 'The width of the courtyard from south to north, 135 cubits, as Middot counts it: ramp and altar 62, then 8, the rings 24, 4, 4, and 8 to the wall, with the remainder by the south wall and at the pillars. Most of the altar is south of the middle.',
+    draw() {
+      const k = 8, x0 = 60, y = 260, h = 130;
+      let at = 0, s = title('Is the altar in the middle of the courtyard?');
+      const cells = [[12.5, 'url(#rest)', ''], [30, '#e3dac6', 'Ramp'], [32, GOLD, 'Altar'], [8, CARD, '8'], [24, '#b9cbd6', '24'], [4, CARD, '4'], [4, CARD, '4'], [12.5, 'url(#rest)', ''], [8, CARD, '8']];
+      const mid = [];
+      for (const [n, fill, label] of cells) {
+        const x = x0 + at * k; mid.push(x + n * k / 2);
+        s += rect(x, y, n * k, h, fill, { sw: 3 });
+        if (label) s += text(x + n * k / 2, y + 78, label, { anchor: 'middle', weight: 700, size: label.length > 2 ? 36 : 32 });
+        at += n;
+      }
+      const m = x0 + 67.5 * k;
+      s += path(`M${m} 200V440`, { stroke: RED, sw: 6, dash: '14 8' }) + text(m, 184, 'middle of the 135 cubits', { anchor: 'middle', fill: RED, weight: 700, size: 32 })
+        + text(60, 236, 'South wall', { size: 32, weight: 600 }) + text(1140, 236, 'North wall', { size: 32, weight: 600, anchor: 'end' })
+        + path('M160 425V408H656V425', { sw: 4 }) + text(330, 462, 'ramp and altar: 62', { anchor: 'middle', weight: 600 })
+        + text(60, 530, 'North of the altar, in cubits:', { weight: 700 })
+        + lines(60, 580, ['8 to the rings', '24 for the rings', '4 to the tables'], { gap: 46 })
+        + lines(480, 580, ['4 to the pillars', 'the place of the pillars', '8 to the courtyard wall'], { gap: 46 })
+        + rect(890, 552, 34, 34, 'url(#rest)', { sw: 3 }) + lines(938, 580, ['the remainder', '(drawn here as', 'two equal parts)'], { size: 30, gap: 46 })
+        + text(60, 756, 'Middot’s count: most of the altar stands in the south.', { size: 36, weight: 700, fill: RED });
+      return s;
+    },
+  },
+
+  'yoma-021b-s03': {
+    alt: 'The altar smoke and the four directions. Leaning north: the poor are glad and householders sad. Leaning south: the poor are sad and householders glad. Leaning east: all are glad. Leaning west: all are sad.',
+    draw() {
+      const arm = (d) => path(d, { stroke: MUTED, sw: 9, arrow: true });
+      return title('Which way does the altar smoke lean?')
+        + arm('M600 385V315') + arm('M600 525V595') + arm('M680 455H750') + arm('M520 455H450')
+        + rect(540, 395, 120, 120, STONE) + text(600, 465, 'Altar', { anchor: 'middle', weight: 700 })
+        + card(290, 120, 620, 176) + lines(600, 166, ['North', 'The poor are glad, householders sad', 'Much rain: their fruit rots'], { anchor: 'middle', gap: 50, weight: 600 })
+        + card(290, 616, 620, 164) + lines(600, 660, ['South', 'The poor are sad, householders glad', 'Little rain: their fruit keeps'], { anchor: 'middle', gap: 48, weight: 600 })
+        + card(772, 380, 370, 150) + lines(957, 440, ['East', 'All are glad'], { anchor: 'middle', gap: 52, weight: 600, fill: GREEN })
+        + card(58, 380, 370, 150) + lines(243, 440, ['West', 'All are sad'], { anchor: 'middle', gap: 52, weight: 600, fill: RED })
+        + lines(60, 160, ['As the last', 'day of the', 'Chag ends'], { size: 30, fill: MUTED });
+    },
+  },
+
+  'yoma-033b-s01': {
+    alt: 'The Sanctuary from above. The table is in the north and the menorah in the south, each two and a half cubits from its wall and in sight of each other. The altar is centered between them but drawn a little east, toward the entrance, so one who enters meets it first.',
+    draw() {
+      const menorah = (x, y) => path([18, 36, 54].map(r => `M${x - r} ${y - 30}v6a${r} ${r} 0 0 0 ${2 * r} 0v-6`).join('') + `M${x} ${y - 30}V${y + 52}M${x - 26} ${y + 52}H${x + 26}`, { stroke: '#a87a12', sw: 7 });
+      const gap = (y1, y2) => path(`M430 ${y1}V${y2}`, { stroke: MUTED, sw: 4 }) + path(`M418 ${y1}h24M418 ${y2}h24`, { stroke: MUTED, sw: 4 });
+      return title('What does he meet first in the Sanctuary?')
+        + path('M960 330V140H90V680H960V490', { sw: 14 })
+        + curtain(150, 160, 660) + text(186, 420, 'Curtain', { fill: RED, weight: 600, size: 32 })
+        + rect(420, 210, 180, 80, '#c98f4e') + text(510, 262, 'Table', { anchor: 'middle', weight: 700 })
+        + menorah(510, 552) + text(590, 572, 'Menorah', { weight: 700 })
+        + gap(150, 206) + text(452, 190, '2½ cubits', { size: 30, fill: MUTED })
+        + gap(612, 670) + text(452, 654, '2½ cubits', { size: 30, fill: MUTED })
+        + path('M510 302V506', { stroke: BLUE, sw: 5, dash: '12 9' })
+        + lines(490, 396, ['in sight of', 'each other'], { size: 30, fill: BLUE, anchor: 'end', gap: 38 })
+        + rect(600, 360, 110, 100, GOLD) + text(655, 421, 'Altar', { anchor: 'middle', weight: 700 })
+        + path('M1080 410H730', { stroke: RED, sw: 8, arrow: true })
+        + lines(985, 460, ['He enters', 'and meets', 'the altar', 'first'], { size: 30, fill: RED, weight: 600, gap: 38 })
+        + north(1090, 150)
+        + text(60, 756, 'The altar stands slightly outward. Rashi: east, toward the entrance.', { size: 32 });
+    },
+  },
+
+  'yoma-036a-s02': {
+    alt: 'Two drawings from above with the Sanctuary in the west and the altar in the east. Why not stand the bull straight, its rear to the altar? It might drop dung. This way: its tail to the north, its head to the south, and its head bent so that its face is to the west.',
+    draw() {
+      const side = (x, h, fill) => card(x, 110, 548, 590) + text(x + 24, 160, h, { size: 36, weight: 700, fill })
+        + rect(x + 20, 250, 74, 330, '#e3dac6') + `<text transform="translate(${x + 68} 415) rotate(-90)" text-anchor="middle" font-size="32" font-weight="700" fill="${INK}">Sanctuary</text>`
+        + rect(x + 390, 330, 138, 250, STONE) + text(x + 459, 466, 'Altar', { anchor: 'middle', weight: 700 });
+      const headW = x => `<ellipse cx="${x - 34}" cy="${424}" rx="40" ry="24" fill="${RED}"/><path d="M${x - 14} 404q6 -20 -12 -30M${x - 14} 444q6 20 -12 30" stroke="${INK}" stroke-width="7" fill="none"/>`;
+      return title('Head to the south, face to the west: how?')
+        + side(36, 'Why not stand it straight?', MUTED)
+        + `<g transform="translate(30 0) rotate(90 260 455)">${bull(260, 345, `<ellipse cx="260" cy="568" rx="24" ry="40"/><path d="M240 548q-20 6 -30 -12M280 548q20 6 30 -12" stroke="${INK}" stroke-width="7" fill="none"/>`)}</g>`
+        + lines(60, 634, ['Its rear would face the altar', 'Abaye: it might drop dung'], { size: 32 })
+        + side(616, 'Rav: it bends its head', RED)
+        + bull(830, 222, '') + headW(806)
+        + lines(640, 634, ['Tail north, head south (Rashi)', 'Face turned west'], { size: 32 })
+        + text(60, 756, 'Seen from above, north at the top. The place of the tail follows Rashi.', { size: 32 });
+    },
+  },
+
+  'yoma-037a-s04': {
+    alt: 'Three positions of a student walking with his teacher, seen from above. Alongside him: a boor. Directly behind him: arrogant. Partly to the side and partly behind, so that part of the teacher’s side is covered: the answer, as Rashi explains.',
+    draw() {
+      const panel = (i, sx, sy, head, res, fill) => {
+        const x = 36 + i * 382, c = x + 150;
+        return card(x, 110, 364, 560) + text(x + 182, 164, head, { anchor: 'middle', weight: 700, size: 34 })
+          + path(`M${c} 262V212`, { stroke: MUTED, arrow: true })
+          + walker(c + sx, 330 + sy, fill) + walker(c, 330, INK)
+          + lines(x + 182, 582, res, { anchor: 'middle', weight: 700, fill, size: 34 });
+      };
+      return title('Where does a student walk with his teacher?')
+        + panel(0, 132, 0, 'Alongside him', ['A boor'], RED)
+        + panel(1, 0, 110, 'Behind him', ['Arrogant'], RED)
+        + panel(2, 92, 76, 'Partly to the side', ['This is how', 'he walks'], GREEN)
+        + walker(90, 736, INK).replace('<g ', '<g transform="translate(27 220) scale(.7)" ') + text(150, 746, 'teacher', { size: 32 })
+        + text(330, 746, 'Rashi: he covers part of his teacher’s side.', { size: 32 });
+    },
+  },
+
+  'yoma-052b-s02': {
+    alt: 'Plan of the route to the Ark, seen from above. He enters at the southern opening of the outer curtain, walks north between the two curtains, enters at the northern opening of the inner curtain, then turns south and walks along the curtain to the Ark. The Gemara asks which Temple had both two curtains and an Ark.',
+    draw() {
+      const y0 = 130, y1 = 610;
+      return title('The Mishnah’s route to the Ark')
+        + path(`M1140 ${y0}H60V${y1}H1140`, { sw: 14 })
+        + curtain(560, 244, y1 + 1) + curtain(740, y0 + 8, 490)
+        + rect(255, 315, 110, 110, GOLD) + text(310, 381, 'Ark', { anchor: 'middle', weight: 700 })
+        + path('M1060 550H650V195H480V370H385', { stroke: BLUE, sw: 8, arrow: true })
+        + badge(850, 550, 1, BLUE) + badge(650, 390, 2, BLUE) + badge(560, 195, 3, BLUE) + badge(480, 290, 4, BLUE)
+        + lines(120, 190, ['Holy of', 'Holies'], { weight: 700, size: 36 })
+        + text(775, 190, 'Sanctuary', { weight: 700, size: 36 })
+        + lines(775, 380, ['Outer curtain:', 'open at the south'], { fill: RED, weight: 600, size: 32 })
+        + lines(100, 520, ['Inner curtain:', 'open at the north'], { fill: RED, weight: 600, size: 32 })
+        + north(1100, 165)
+        + lines(60, 656, ['1  In at the southern opening', '2  North between the curtains'], { size: 32, gap: 44 })
+        + lines(600, 656, ['3  In at the northern opening', '4  South along the curtain to the Ark'], { size: 32, gap: 44 })
+        + text(60, 762, 'The Gemara asks: which Temple had both two curtains and an Ark?', { size: 32, weight: 700, fill: RED });
+    },
+  },
+
+  'yoma-058b-s01': {
+    alt: 'The golden altar from above. The corners are numbered in the order of the Mishnah’s first view: northeast, northwest, southwest, southeast. R. Eliezer: he stood in his place. When he sprinkles on the curtain, on Yom Kippur he stands on the inner side, between the altar and the curtain; for the other bull he stands on the outer side (R. Nechemya).',
+    draw() {
+      const go = d => path(d, { arrow: true });
+      return title('The golden altar, seen from above')
+        + curtain(80, 130, 650) + text(116, 160, 'Curtain', { size: 36, weight: 700, fill: RED })
+        + rect(500, 250, 280, 280, GOLD) + lines(640, 382, ['Golden', 'altar'], { size: 36, weight: 700, anchor: 'middle' })
+        + go('M738 250H542') + go('M500 292V488') + go('M542 530H738')
+        + badge(780, 250, 1) + badge(500, 250, 2) + badge(500, 530, 3) + badge(780, 530, 4)
+        + person(285, 385, BLUE) + text(285, 480, 'Yom Kippur:', { size: 36, anchor: 'middle', weight: 700, fill: BLUE }) + text(285, 522, 'inner side', { size: 36, anchor: 'middle', fill: BLUE })
+        + person(990, 385, RED) + text(990, 480, 'The other bull:', { size: 36, anchor: 'middle', weight: 700, fill: RED }) + text(990, 522, 'outer side', { size: 36, anchor: 'middle', fill: RED })
+        + lines(990, 562, ['(Rashi: the anointed', 'priest’s bull and the', 'community’s bull)'], { size: 30, gap: 36, anchor: 'middle', fill: RED })
+        + north(1110, 120)
+        + lines(60, 706, ['1 to 4: the first view in the Mishnah. R. Eliezer: he stood in place.', 'Figures: where he stands to sprinkle on the curtain (R. Nechemya)'], { gap: 50, weight: 600 });
+    },
+  },
+
+  'yoma-062b-s01': {
+    alt: 'The altar from above. The morning daily offering is slaughtered at the northwest corner and the afternoon one at the northeast corner, each at the second ring, on the side away from the sun. Rashi: in the morning this keeps it far from the shadow of the high east wall.',
+    draw() {
+      const ring = (x, y, on, c) => `<circle cx="${x}" cy="${y}" r="24" fill="${on ? c : 'none'}" stroke="${on ? c : MUTED}" stroke-width="7"/>`;
+      return title('Where is each daily offering slaughtered?')
+        + rect(440, 400, 320, 230, STONE) + text(600, 526, 'Altar', { anchor: 'middle', weight: 700, size: 36 })
+        + ring(470, 340, false) + ring(470, 250, true, BLUE) + ring(730, 340, false) + ring(730, 250, true, RED)
+        + lines(600, 262, ['2nd ring'], { anchor: 'middle', size: 32, weight: 600 }) + text(600, 352, '1st ring', { anchor: 'middle', size: 32, fill: MUTED })
+        + lines(420, 216, ['Morning lamb', 'northwest corner'], { anchor: 'end', fill: BLUE, weight: 700 })
+        + lines(780, 216, ['Afternoon lamb', 'northeast corner'], { fill: RED, weight: 700 })
+        + sun(960, 420) + lines(960, 530, ['Morning sun,', 'from the east'], { anchor: 'middle', fill: BLUE, weight: 600, size: 32 })
+        + sun(190, 480) + lines(190, 590, ['Afternoon sun,', 'from the west'], { anchor: 'middle', fill: RED, weight: 600, size: 32 })
+        + north(1110, 270)
+        + lines(60, 706, ['“Two for the day”: opposite the day.', 'Rashi: in the morning, far from the high east wall and its shadow.'], { gap: 50, weight: 600 });
+    },
+  },
+};
