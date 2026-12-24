@@ -1,0 +1,8 @@
+1. Entries filled: all 154 of 154 (topic s01 has 69, topic s02 has 85), plus dafEndState and all 32 sweep notes in /tmp/yt/16a/mc1-16a-l2/ledger.json. I also filled s01's continuity block (15b lines 21 to 30), which the checker requires for the background item. I wrote no leadRuling.
+2. Claims quoted: 293, every quote accepted by the checker. The semantic entries carry Hebrew quotes, and each metadata entry has its own note.
+3. Defects recorded: S1 0, S2 3, S3 4.
+   - **S2 (P16):** s01 `dafLevel.summary`, s01 `display.whats` and s01 `visualizableElements[0].item` name the "Hall of the Hearth". That name stands only on 15b (l26), and these are not background fields. The sweep category `claim_unsupported_by_physical_daf` is therefore `found: true` for s01.
+   - **S3:** s01 `argumentFlow[step-01].label` says "begun on 15b". The last sentence of s01 `learning.resolution` rests on line 33, outside the topic's range; the matching sweep category stays `found: false`, with this said in its note. s02 `learning.ahaMoment` and s02 `visualizableElements[1].item` count the platform in what raises the floor or hides the entrance, while Rashi reaches 20.5 cubits from the extra step alone. The summary has the same platform wording, noted inside its S2 entry.
+   - **For the owner, Sefaria English, not in the sweep:** segment l29 totals "twenty-two cubits" by counting the platform, while Rashi 57 has twenty and a half. Segment l23 calls the soreg a "latticed gate", while Rashi 48 calls it a partition.
+4. Checker result: FAIL, only because of the seven recorded defects above (the summary one is printed under both topics). No quote, note or continuity problems remain.
+5. Reviewer: mc1-16a-l2

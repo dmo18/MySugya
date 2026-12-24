@@ -1,0 +1,298 @@
+{
+ "reviewId": "mc1-12a-c4",
+ "daf": "12a",
+ "pageReading": "Lines 1: city/village answer to two baraitot on synagogue tzaraat. 1-8: challenge from a baraita excluding Jerusalem and Rabbi Yehuda's 'only the Temple site'; emended to 'sanctified site'. 8-10: dispute is whether Jerusalem was divided among the tribes. 10-19: baraita on Judah's and Benjamin's portions, strip with altar, Benjamin host to the Shekhina. 19-24: other tanna, not divided, houses not rented, hides taken by force. 24-26: Abaye, leave jug and hide to host. 26-32: village synagogues challenged by baraita on 'for a possession'; answer dropped, rely on first answers. 33-35: replacement priest, before or after morning tamid. 36-41: Rav Adda bar Ahava, belt; works only on one view. 42-44: Abaye, eight garments and turning with fork, per Rav Huna. 44-45: Rav Pappa's statement begins, continues on 12b.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The baraita splits the Temple between three tribes",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "ומה היה בחלקו של בנימין"
+   },
+   "problem": "The baraita divides the Temple between two tribes only, Judah and Benjamin.",
+   "fix": "The baraita splits the Temple between two tribes"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "meets three baraitot ... a dispute it finds between three other baraitot",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "ובפלוגתא דהני תנאי"
+   },
+   "problem": "The city/village answer meets two baraitot (Jerusalem, and for a possession), and the Jerusalem dispute is matched to two other baraitot (the portions, and renting).",
+   "fix": "meets two baraitot; a dispute it finds between two other baraitot"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number; P9",
+   "quote": "three baraitot disagree on whether a synagogue becomes impure with tzaraat of houses",
+   "hebrew": {
+    "src": "p",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "ובית הכנסת מי מטמא בנגעים והתניא"
+   },
+   "problem": "On the previous amud two baraitot disagree about tzaraat of a synagogue (lines 31 to 38); the other baraita there about a synagogue is about mezuza.",
+   "fix": "two baraitot disagree on whether a synagogue becomes impure with tzaraat of houses"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[8].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "ודכפרים מי מטמא בנגעים והתניא"
+   },
+   "problem": "The challenge about village synagogues is the anonymous Gemara's; Abaye's statement ended on line 26 before it.",
+   "fix": "Gemara, citing a baraita"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     32
+    ],
+    "quote": "אלא מחוורתא כדשנין מעיקרא"
+   },
+   "problem": "No line of the topic states a halachic ruling; the finalRuling turns an analytical summary of an undecided discussion into halacha.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: later practice added",
+   "quote": "The Rambam rules in accordance with this view",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "אין משכירין בתים בירושלים לפי שאינה שלהן"
+   },
+   "problem": "Nothing on the page or in Rashi says how the Rambam rules.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: later practice added",
+   "quote": "The Rambam rules in accordance with this view",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "לובש שמונה ומהפך בצינורא"
+   },
+   "problem": "Nothing on the page or in Rashi says how the Rambam rules.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.shortSummary"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara takes up the baraita's words",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     33
+    ],
+    "quote": "ומתקינין לו כהן אחר"
+   },
+   "problem": "'And they prepare another priest for him' is the Mishnah's wording, not a baraita's.",
+   "fix": "The Gemara takes up the Mishnah's words"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "a non-priest who turns [it] with a fork is exempt to death",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "זר שהפך בצינורא חייב מיתה"
+   },
+   "problem": "Rav Huna says such a non-priest is liable to death, the opposite of exempt.",
+   "fix": "is liable to death"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "'and Jerusalem does not become pure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "ואין ירושלים מטמאה בנגעים"
+   },
+   "problem": "מטמאה means becomes impure, not pure.",
+   "fix": "'and Jerusalem does not become impure"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "that they did divide",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "שלא חלקו אחוזת המשפחה לגברים"
+   },
+   "problem": "Rashi says they did not divide the family's holding among the individuals.",
+   "fix": "that they did not divide"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line",
+   "quote": "Priest' - of all the days of the year, was of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23,
+     23
+    ],
+    "quote": "יחוף ראשו"
+   },
+   "problem": "This English belongs to another Rashi line (entry 54); the Hebrew here is 'rub his head (Nazir 42a). ushpizchan'.",
+   "fix": "rub his head') (Nazir daf 42a). 'ushpizchan' -"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line",
+   "quote": "rub his head') (Nazir daf 42a). 'ushpizchan' -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54,
+     54
+    ],
+    "quote": "של כל ימות השנה היה של"
+   },
+   "problem": "This English belongs to entry 23; the Hebrew here says the High Priest's belt all year round was of (mixed kinds).",
+   "fix": "Priest' - all the days of the year, was of"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "at the place of the altar's base",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18,
+     18
+    ],
+    "quote": "שבמקום מושב המזבח"
+   },
+   "problem": "מושב המזבח is where the altar sits; 'base' can be read as the altar's yesod, a specific part.",
+   "fix": "at the place where the altar stands",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 110,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Rashi's source citations (Sifrei, Zevachim 116b, Nazir 42a) not looked up.",
+  "Verse numbers checked from memory only."
+ ]
+}

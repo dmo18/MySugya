@@ -1,0 +1,230 @@
+{
+ "reviewId": "mc1-31b-c4",
+ "daf": "31b",
+ "pageReading": "L1-4: objection that a cubit of ceiling and a cubit of plaster should be counted; answered: Temple gates are marble and made tiny; objected the tiny amount remains; answered it is not a cubit so not counted. L4-8: why was the sheet of linen; Rav Kahana's reason, so he recognizes the day's service is in linen garments. L8-18: Mishnah: undress, immerse, dry, gold garments, sanctify, daily offering, another completes the slaughter, receive and throw blood, incense, lamps, head, limbs, griddle cakes, wine; incense timing; hot water for an old or delicate High Priest. L18-21: Rabbis before Rav Pappa: not like Rabbi Meir, who would require two sanctifications for donning. L22-29: Rav Pappa: all agree one for removing sacred garments and one for donning; dispute from the verse whether removal's sanctification comes after undressing (Meir) or while dressed (Rabbis). L29-36: Rabbis cite a baraita where Meir has two at the first change; Rav Pappa accepts. L37-38: a new sentence, granted according to Rabbi Meir, continues on the next amud; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "What three thicknesses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "אמה תקרה ואמה מעזיבה"
+   },
+   "problem": "The objection raises two thicknesses, the ceiling and the plaster, not three.",
+   "fix": "What two thicknesses does the opening objection raise?"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "answers in three steps",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     4
+    ],
+    "quote": "במשהו עבדי להו והא איכא האיך משהו"
+   },
+   "problem": "The Gemara gives two answers (marble made it tiny; less than a cubit is not counted), and the text itself lists only First and Second.",
+   "fix": "The Gemara answers in two steps.",
+   "doubt": true
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "כיון דלא הואי אמתא לא חשיב לה"
+   },
+   "problem": "The lines state no halachic ruling; this is an analytical answer about a measurement.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "כדי שיכיר שעבודת היום בבגדי בוץ"
+   },
+   "problem": "The page states a reason for the linen sheet, not a halachic ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states why he needs this",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "לפי שאינו רגיל לשרת בלא"
+   },
+   "problem": "The reason about the eight garments is Rashi's; the Gemara says only that he should recognize the day's service is in linen.",
+   "fix": "Rashi states why he needs this: he is not accustomed to serve without the eight garments, some of which are of gold."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "אמר להו אי תניא תניא"
+   },
+   "problem": "Nothing on the page speaks of doubt or stringency; Rav Pappa only accepts a baraita.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[9].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "second immersion in our baraita",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62
+    ],
+    "quote": "מפלוגתא דטבילה שניה דמתני'"
+   },
+   "problem": "Rashi refers to the dispute about the second immersion in our Mishnah, not in a baraita.",
+   "fix": "the dispute about the second immersion in our Mishnah"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction",
+   "quote": "who agrees in the mishnah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "דפליג במתני'"
+   },
+   "problem": "Rashi says Rabbi Meir disagrees in the Mishnah, not agrees.",
+   "fix": "This is not according to Rabbi Meir - who disagrees in the mishnah"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "and the verse placed the bathing between the undressing and the dressing",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "אפשיטה. והלכך הכא דפשיטה"
+   },
+   "problem": "This English does not translate the line, which says 'on the undressing. And therefore here, where the undressing'; it matches the text of line 53.",
+   "fix": "on the undressing. And therefore here, where the undressing"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "for the undressing - and therefore here, since the undressing",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53
+    ],
+    "quote": "והטיל הכתוב רחיצה בין פשיטה ללבישה"
+   },
+   "problem": "This English does not translate the line, which says the verse placed the bathing between undressing and dressing; it matches line 46.",
+   "fix": "his garments' - and the verse placed the bathing between the undressing and the dressing; and this 'and he shall bathe'"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[63].en"
+   ],
+   "severity": "S3",
+   "rule": "P14 Rashi catchword is not a comment",
+   "quote": "it is a comment of its own",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     63
+    ],
+    "quote": "עשרה"
+   },
+   "problem": "The Rashi catchword is the first word of the next amud's Rashi printed alone, not a comment.",
+   "fix": "Delete 'it is a comment of its own'.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 10
+ },
+ "notChecked": [
+  "Verse and tractate citations inside Rashi checked from the packet and general knowledge only, not against outside texts"
+ ]
+}

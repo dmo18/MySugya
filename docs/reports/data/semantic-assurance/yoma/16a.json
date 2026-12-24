@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "yoma",
  "daf": "16a",
- "candidateFingerprint": "d00c450356a1b387b09b12fc2207abd5c46b99f86520b5b7b92a85326e981a41",
+ "candidateFingerprint": "a1ac7cec85674756dd262f9b0740a15ef2cfbf2cdcc056caddfe05f11a3f01a3",
  "layerFingerprints": {
-  "writeup": "40e360dbdeadf3b90772e5a6b8a2c3b8b357043075791cb77649f06fb89cfcdb",
+  "writeup": "570a0aa9ee70ed48e93cc0fa9959b7642ec31d54483273be268527de6705afba",
   "rashiEn": "6d64b97fef18cc35697f58b3ebd7896d9404161e7152fee1db2ca8ae467ce373",
   "rashiLink": "74efc6c13f95207e4c247572a15b6be212f6438c0d5d11f15bed15da889ceccd",
   "segmentEn": "2a4a0fb2eeb31563dada5eeae4e7c6653742b8870c001a04e333fa010338fc3c",
@@ -60,7 +60,7 @@
   {
    "reviewId": "mc1-16a-c1",
    "contextId": "a1b7c3ec11787c8dc",
-   "role": "confirmation",
+   "role": "discovery",
    "candidateFingerprint": "d00c450356a1b387b09b12fc2207abd5c46b99f86520b5b7b92a85326e981a41",
    "reviewerModel": "opus",
    "agentId": "a1b7c3ec11787c8dc",
@@ -82,7 +82,7 @@
   {
    "reviewId": "mc1-16a-c2",
    "contextId": "abae82ee9bf0a0842",
-   "role": "confirmation",
+   "role": "discovery",
    "candidateFingerprint": "d00c450356a1b387b09b12fc2207abd5c46b99f86520b5b7b92a85326e981a41",
    "reviewerModel": "sonnet",
    "agentId": "abae82ee9bf0a0842",
@@ -122,21 +122,179 @@
     "handback": "62ce5b27d0dc1680a5e7636a98bc65836fd2f7a317ab49a5a5dd06503cc5b5ee"
    },
    "ledgerEntries": 154,
-   "ledgerClaims": 336,
+   "ledgerClaims": 336
+  },
+  {
+   "reviewId": "mc1-16a-c3",
+   "contextId": "aa42c1cbe671b65ef",
+   "role": "discovery",
+   "candidateFingerprint": "9f5c620e2243a802eaeec2c0b9f38b61594165081169b36d3f9e501f193df1a9",
+   "reviewerModel": "opus",
+   "agentId": "aa42c1cbe671b65ef",
+   "seeds": {
+    "planted": 10,
+    "caught": 8
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 1,
+    "S3": 0,
+    "ownerFlagged": 1,
+    "ownerFlaggedIds": [
+     "F12"
+    ]
+   },
+   "evidence": {
+    "findings": "85f1ebbd661942184103c0c4b53657d75be42da4181286566c8cab3160a82f00",
+    "handback": "38be8eb6f11c62bbbbabe089e20c19e3952f3fb2f263d1c61dc9a6a1b3742528",
+    "key": "3a7535ddce17f2350b0c568157d7cd53f1ab248ad0fe36e2cda30fdc1757019d"
+   }
+  },
+  {
+   "reviewId": "mc1-16a-c4",
+   "contextId": "adfacaf1ecb152a76",
+   "role": "discovery",
+   "candidateFingerprint": "9f5c620e2243a802eaeec2c0b9f38b61594165081169b36d3f9e501f193df1a9",
+   "reviewerModel": "sonnet",
+   "agentId": "adfacaf1ecb152a76",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 1,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "993ce1470e1a8e97eaa9d72f49d42fc6a77da964687ee8691017be2e02f6c8a0",
+    "handback": "5796586196ec8d82ba5a68481b2b447cef5bda5a036e4ee787a244bcf3ef058d",
+    "key": "00f76ea88dfd5f39273558073ebddba1b352fff27c7a9aaec6c4865446a0ba28"
+   }
+  },
+  {
+   "reviewId": "mc1-16a-l2",
+   "contextId": "a0fa22beaa9e94b52",
+   "role": "ledger",
+   "candidateFingerprint": "9f5c620e2243a802eaeec2c0b9f38b61594165081169b36d3f9e501f193df1a9",
+   "reviewerModel": "opus",
+   "agentId": "a0fa22beaa9e94b52",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 4
+   },
+   "evidence": {
+    "ledger": "3a5bace6e837a4ccf9b3984e2569ddcf7ed9787d2969f942c30c787a19ae51b6",
+    "handback": "548935c42b10c71edcb1ef4c9509a5807d65cef9fe2a22d04d438bc2fc2e8d55"
+   },
+   "ledgerEntries": 154,
+   "ledgerClaims": 293
+  },
+  {
+   "reviewId": "mc1-16a-c5",
+   "contextId": "a462c68f18689f186",
+   "role": "confirmation",
+   "candidateFingerprint": "a1ac7cec85674756dd262f9b0740a15ef2cfbf2cdcc056caddfe05f11a3f01a3",
+   "reviewerModel": "opus",
+   "agentId": "a462c68f18689f186",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1,
+    "ownerFlagged": 2,
+    "ownerFlaggedIds": [
+     "F13",
+     "F14"
+    ]
+   },
+   "evidence": {
+    "findings": "d0d38fbc70b6b02d161e58a409f4f80e15cf51444ed7029c01352309cc13e2b0",
+    "handback": "c2d0f06d2877b0feec966f55425b41c0927a7051e4cb358d8971647b9b5d430f",
+    "key": "975798a10dafa75671a36c92a923db726646097feb9206dbeb90c8fd4cefaf0f"
+   }
+  },
+  {
+   "reviewId": "mc1-16a-c6",
+   "contextId": "a2623c97e20c34212",
+   "role": "confirmation",
+   "candidateFingerprint": "a1ac7cec85674756dd262f9b0740a15ef2cfbf2cdcc056caddfe05f11a3f01a3",
+   "reviewerModel": "sonnet",
+   "agentId": "a2623c97e20c34212",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0,
+    "ownerFlagged": 1,
+    "ownerFlaggedIds": [
+     "F14"
+    ]
+   },
+   "evidence": {
+    "findings": "7c81cf4d3ad2a1133bb4ddaabb9cccb23e88d27972a895c26a17a0e32523fae7",
+    "handback": "dbcdb97a9fdc7d13c6515bbab00bf8765583f48e062a21b59371b84f5df94d92",
+    "key": "73fcb765bbaa28529f8651f828950dc5677e8dc6a9cbbfb75614006a647c6a96"
+   }
+  },
+  {
+   "reviewId": "mc1-16a-l3",
+   "contextId": "a4a79ba6b1ba27561",
+   "role": "ledger",
+   "candidateFingerprint": "a1ac7cec85674756dd262f9b0740a15ef2cfbf2cdcc056caddfe05f11a3f01a3",
+   "reviewerModel": "opus",
+   "agentId": "a4a79ba6b1ba27561",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 3
+   },
+   "evidence": {
+    "ledger": "fc5571ac1d4175475fd7c7126b12156d69d38b8167b5113e3b8f2e697e3d5484",
+    "handback": "51b839a16aa657bb443c62a6dc33eb27f8a7cbfd1ef85dff535e56aa5fe978bd"
+   },
+   "ledgerEntries": 154,
+   "ledgerClaims": 291,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "28ca312034f112636deab6f5adee596fa29229f230815df2335249625cb87e12",
- "independentRulingsSha256": "f596a19d883a5d0a9b38478f60979764b587e89db896794449349fe6c570ea2b",
+ "adjudicationSha256": "acba987a5fb4549102914812b5bba85620e34952269508d87a35e58c7d4fab68",
+ "independentRulingsSha256": "bdc2819fea461d5a615fc7b2c94e91059399d953137b28dae904f26c291c29d4",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 7
+  "S3": 4
  },
+ "ownerFlaggedFindings": [
+  "mc1-16a-c3 F12",
+  "mc1-16a-c5 F13",
+  "mc1-16a-c5 F14",
+  "mc1-16a-c6 F14"
+ ],
  "ownerLayerFlags": [
   "yoma-016a-l29 English shown: \"for a total of twenty-two cubits\", and l31 English \"the two and a half cubits of the stair and the platform\", while Rashi 56 to 57 on the same lines gives the Sanctuary floor at twenty and a half cubits (כ' אמה וחצי) on R. Eliezer ben Yaakov's view. The two parts of the screen give different totals.",
   "yoma-016a-l01 English shown: \"descended through tunnels\" adds tunnels; the Hebrew (בה יורדין לבית הטבילה, line 4) says only that one went down to the immersion room.",
-  "yoma-016a-l32 English shown: duplicated word \"that that\"."
+  "yoma-016a-l32 English shown: duplicated word \"that that\".",
+  "mc1-16a-c3 F12 (S2): segments[yoma-016a-l29].en: The added total counts the platform into the ascent. Rashi 56 to 57 counts only the extra one-cubit step and puts the Sanctuary floor twenty and a half cubits above the lower floor.",
+  "mc1-16a-c5 F13 (S2): segments[yoma-016a-l29].en: The gloss adds the platform's three steps to the rise of the floor. Rashi lines 55 to 57 say those steps only go up to the Levites' platform, and that the Sanctuary floor was twenty and a half cubits above the lower floor (כ' אמה וחצי). The write-up's quiz answer also has twenty and a half, so the screen disagrees with itself.",
+  "mc1-16a-c5 F14 (S2): segments[yoma-016a-l31].en: Same matter as the previous finding: by Rashi lines 56 and 57 the difference between the views in the height of the floor is the one-cubit step alone (twenty and a half against nineteen and a half), not two and a half cubits.",
+  "mc1-16a-c5 F15 (S3): segments[yoma-016a-l23].en: The soreg is a lattice partition (Rashi line 48: מחיצה העשויה נקבים נקבים), not a gate.",
+  "mc1-16a-c6 F14 (S2): segments[yoma-016a-l29].en: Rashi (line 57) puts the Sanctuary floor twenty and a half cubits above the lower floor on R. Eliezer ben Yaakov's view, not twenty-two."
  ],
  "limitations": [
   "The Hebrew letters were not compared with a photographed Vilna page.",
@@ -146,10 +304,8 @@
   "S3 (minor) findings are logged here and were not repaired; they do not fail a page under the standard."
  ],
  "notes": [
-  "The Rashi helper English of this page was corrected in a batch pull request for 16a to 20b (87 lines); every review of a repaired version read that English."
- ],
- "withdrawn": {
-  "date": "2026-12-24",
-  "reason": "The owner asked for common terms in our own text in every tractate (2026-12-22; all 28 Yoma pages chosen 2026-12-23). This page's wording changes, so the record is withdrawn until the page is measured again on the changed text."
- }
+  "The Rashi helper English of this page was corrected in a batch pull request for 16a to 20b (87 lines); every review of a repaired version read that English.",
+  "2026-12-24: the owner asked for common terms in our own text in every tractate (decision 2026-12-22, card answered 2026-12-23: all 28 Yoma pages; full speed asked 2026-12-24). Third version of 16a: one stiff word became its common term, and the lead reworded the logged minor points in the same pass. The rewording still gave the name Hall of the Hearth from 15b outside a background item, which the claim audit, both reviewers and the independent adjudicator found (S2 under P16). This version therefore failed and was repaired. Lead rulings of this version were written on fable; leadModel is kept as first recorded.",
+  "2026-12-24: the owner asked for common terms in our own text in every tractate (decision 2026-12-22, card answered 2026-12-23: all 28 Yoma pages; full speed asked 2026-12-24). Fourth version of 16a: the name Hall of the Hearth is no longer given outside the background item, and the sentence about the next topic was taken out of the resolution. One source link now names line 31 and one background item names line 5. Logged again as minor: the previous amud is named to place lines 1 to 5, and 'step and platform' follows the Gemara's quotation. The shown Sefaria English of lines l29, l31 and l23 is flagged for the owner. Every Rashi comment with a negative whose wording changed was read whole again by two models (5 of 5 planted errors each). Lead rulings of this version were written on fable; leadModel is kept as first recorded."
+ ]
 }

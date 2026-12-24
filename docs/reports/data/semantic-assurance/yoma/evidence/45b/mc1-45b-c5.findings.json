@@ -1,0 +1,292 @@
+{
+ "reviewId": "mc1-45b-c5",
+ "daf": "45b",
+ "pageReading": "Lines 1-4: end of the baraita begun on 45a: the limbs are arranged on the altar, or on the ramp or ledge until the great arrangement is made, from 'asher tochal ha'esh' (Rashi: not needed for the beginning of the offering, so applied to its end). Lines 4-9: R. Meir uses that verse for returning consumed pieces of a burnt-offering but not of incense, as taught in the school of R. Eliezer ben Yaakov. Lines 9-12: the Gemara: all hold that an arrangement is added on that day, from 'veha'esh', even for one who does not expound a vav alone. Lines 12-16: 'esh tamid' is for a baraita: the second arrangement, of incense, is only on the outer altar. Lines 16-23: the baraita asks about the fire of the coal pan and menorah; comparison to incense gives the outer altar, or alternatively the one near it (Rashi: the inner altar); 'esh tamid' decides for the menorah. Lines 23-29: the coal pan is compared to the menorah, or alternatively to the incense; 'from upon the altar from before the Lord' decides for the outer altar, which is only partly before the Lord. Lines 29-31: the Gemara explains why both phrases are needed; the second explanation is cut off. Line 32 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the second of the three explanations is cut off at the foot of the amud",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "ואיצטריך למיכתב מעל המזבח ואיצטריך למיכתב מלפני"
+   },
+   "problem": "The Gemara explains the need for two phrases, so there are two explanations, not three.",
+   "fix": "the second of the two explanations is cut off at the foot of the amud"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The same comparison to the incense can be drawn in three ways",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "או כלך לדרך זו"
+   },
+   "problem": "The baraita gives two ways to draw the comparison (upon the outer altar, or near it), and the field itself lists only two.",
+   "fix": "The same comparison to the incense can be drawn in two ways"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page, later practice",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "אש תמיד שאמרתי לך לא תהא אלא בראשו של מזבח החיצון"
+   },
+   "problem": "Nothing in the Gemara or Rashi here mentions the Rambam or a later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that for the incense the nearby altar is the outer one",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "במזבח החיצון הסמוך לפנימי"
+   },
+   "problem": "The Gemara says only 'near it'. Rashi (entries 12 to 16) identifies which altar is near the incense, the menorah and the innermost chamber.",
+   "fix": "Rashi explains that for the incense the nearby altar is the outer one"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer or source",
+   "quote": "R. Meir uses the Mishnah to teach",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "אשר תאכל האש את העולה על המזבח"
+   },
+   "problem": "R. Meir's source is the verse in Leviticus 6:3, as expounded in the school of R. Eliezer ben Yaakov. No Mishnah is cited.",
+   "fix": "R. Meir uses the verse to teach"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita (continued from 45a)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     11
+    ],
+    "quote": "דכולי עלמא מיהת מוסיפין בו ביום אית להו מנא להו נפקא להו מוהאש"
+   },
+   "problem": "This is the anonymous Gemara comparing what all the tannaim hold and asking for their source. It is not the baraita begun on 45a, which ended on line 4.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[8].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara, for R. Meir",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "או כלך לדרך זו נאמרה אש בקטורת ונאמרה אש במחתה"
+   },
+   "problem": "This is the same baraita continuing its own reasoning, as in the parallel objection on line 19. R. Meir is not involved.",
+   "fix": "Baraita"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     29
+    ],
+    "quote": "הוי אומר זה מזבח החיצון"
+   },
+   "problem": "The page derives sources in a baraita and states no halachic ruling that the law follows it. The text is the takeaway with a claim of practical ruling added.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 opposite of the Hebrew",
+   "quote": "if it is needed to teach about its beginning",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "אם אינו ענין לתחילתה"
+   },
+   "problem": "Rashi says the phrase is NOT needed for the beginning of the burnt-offering, and therefore it is applied to its end. The English drops the negative.",
+   "fix": "if it is not needed to teach about its beginning"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, wrong translation",
+   "quote": "lampstand, concerning which it is stated, 'to kindle a perpetual lamp.'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "על מוקדה תנהו לענין סופה עיכולי עולה"
+   },
+   "problem": "The English belongs to Rashi entry 18, not to this line.",
+   "fix": "upon its hearth', apply it to teach about its end. The consumed pieces of the burnt-offering - bits that burst off from upon"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, wrong translation",
+   "quote": "upon its hearth', apply it to teach about its end",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "מנורה שנאמר בה להעלות נר תמיד"
+   },
+   "problem": "The English belongs to Rashi entry 2. This line is about the menorah, of which 'to raise a perpetual lamp' is said.",
+   "fix": "menorah, concerning which it is stated, 'to kindle a perpetual lamp.'"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, wrong translation",
+   "quote": "for the daily lighting of the lamps: from where do we know that it must be",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "האש וקרי ביה אשר תאכל את העולה על המזבח"
+   },
+   "problem": "The English belongs to Rashi entry 8, not to this line.",
+   "fix": "the fire; and read the verse in this way: 'which [the fire] consumes of the burnt-offering on the altar.' A perpetual fire shall burn -"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, wrong translation",
+   "quote": "the fire; and read the verse in this way",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "דהדלקת נרות דכל יומא מניין שתהא"
+   },
+   "problem": "The English belongs to Rashi entry 3. This line asks about the daily lighting of the lamps.",
+   "fix": "for the daily lighting of the lamps: from where do we know that it must be"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en",
+    "rashi[7].en",
+    "rashi[14].en",
+    "rashi[16].en"
+   ],
+   "severity": "S3",
+   "rule": "P18",
+   "quote": "lampstand",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "אש מחתה ומנורה"
+   },
+   "problem": "The write-up on the same screen says menorah, the common term; 'lampstand' is the stiff translation word.",
+   "fix": "menorah",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 97,
+  "rashiLinesChecked": 29,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "The Hebrew letters and line breaks against a printed Vilna page: no scan in the packet.",
+  "The related topic on 45a beyond the 45a lines in the packet context."
+ ]
+}

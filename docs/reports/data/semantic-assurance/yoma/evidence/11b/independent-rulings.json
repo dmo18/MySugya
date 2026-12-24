@@ -935,6 +935,170 @@
      }
     }
    }
+  },
+  {
+   "adjudicatorId": "mc1-11b-i9",
+   "adjudicatorModel": "sonnet",
+   "agentId": "a011527e2736bb239",
+   "rulings": {
+    "mc1-11b-c11": {
+     "F1": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Describes only a planted change. The clean coreMove reads 'the verse says house', not a Mishnah, as the page has it: ת\"ל בית מה בית מיוחד לדירה."
+     },
+     "F2": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Describes only a planted change. The clean finalRuling is empty (null), which fits a topic ending in a refutation: יצאו אלו שהן קודש תיובתא (lines 9 and 10)."
+     },
+     "F3": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Describes only a planted change. The clean item says 'exempt according to everyone', which is what the refuting baraita on this amud answers: יצאו אלו שאין מיוחדין לדירה."
+     },
+     "F4": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "The tag rav-yehuda-refuted names a sage whom this amud's Hebrew does not name (יצאו אלו שהן קודש תיובתא). The name is right and also shows in the background item and the Sefaria English here, and the tag claims no result beyond the refutation, so it is a loose tag (P4, P16), not a misleading statement."
+     },
+     "F5": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "The clean whats still says who is refuted is set out on the previous amud, a non-background mention that only places the text beside יצאו אלו שהן קודש תיובתא (P16)."
+     },
+     "F6": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Describes only a planted change. The clean topic has the teaching before Rava and R. Meir obligating, as the page does: כיפה ר\"מ מחייב במזוזה וחכמים; the Rashi addition about R. Meir also matches."
+     },
+     "F7": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Describes only a planted change. The clean takeaway has no sentence on later practice; it keeps to the page, for example ביתך למה לי כדרבא דאמר רבא דרך."
+     },
+     "F8": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Describes only a planted change. The clean speaker of this step is 'Baraita', which matches תניא אידך בית (line 31) with הכנסת ובית השותפין ובית האשה מטמאין בנגעים; Rava is not credited."
+     },
+     "F9": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Describes only a planted change. The clean fields speak of two baraitot and two complete answers, matching ואיבעית אימא הא והא רבנן ולא קשיא and the third answer that breaks off."
+     },
+     "F10": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Describes only a planted change. The clean rashi[7] says 'exempt', which matches the comment opened by וחכמים and continued in פוטרין. שאין שער בלא רוחב ד'."
+     },
+     "F11": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Describes only a planted change. The clean rashi[21] says 'it is not ten high in all', matching מד' ואינה גבוהה יו\"ד בין הכל ולאו."
+     },
+     "F12": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Describes only a planted change. The clean rashi[24] says it rose ten high and its width diminished, matching שהגביהה י' נתמעט רחבה מד' ויש."
+     },
+     "F13": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Describes only a planted change. The clean rashi[23] keeps the negative, 'it is not four wide at its height of ten', matching ד' ואינה רחבה ד' בגובהה י' שקודם."
+     },
+     "F14": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Rashi's כמדה של מטה שאין החומה הולכת, continued by וכלה מבחוץ, is one expression, the wall does not gradually taper. 'does not go on, tapering' reads awkwardly across the two printed lines, but the next entry (the wall runs long above on the outside) keeps the meaning clear, so it is wording only (P7)."
+     },
+     "F15": {
+      "verdict": "CONFIRMED",
+      "severity": "S2",
+      "reason": "The Gemara says only ואין ברחבה ד', and Rashi on the page gives the three at the foot a width of four: ברוחב ד' ואינה רחבה ד' בגובהה י' (also הואיל והתחיל בה ג' ברוחב ד'). Sefaria's gloss 'at no point is the width of the opening four handbreadths' contradicts this, and a learner would picture an opening that is never four wide.",
+      "ownerLayer": true
+     }
+    },
+    "mc1-11b-c12": {
+     "F1": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Describes only a planted change. The clean title says 'End of the baraita', which fits the amud opening inside a baraita: ת\"ל בית מה בית מיוחד לדירה."
+     },
+     "F2": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Describes only a planted change. The clean ahaMoment has no sentence on later practice; it quotes only the page's מה בית שהוא חול אף כל שהוא חול."
+     },
+     "F3": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Describes only a planted change. The clean background item says 'exempt according to everyone', not liable; the amud then records the refutation at יצאו אלו שהן קודש תיובתא."
+     },
+     "F4": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Describes only a planted change. The clean topic has R. Meir obligating and holding that one carves, and Abaye limiting the dispute, as in ר\"מ סבר חוקקין להשלים and אמר אביי דכ\"ע גבוהה י'."
+     },
+     "F5": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Describes only a planted change. The clean fields say three houses, matching הכנסת ובית השותפין ובית האשה מטמאין בנגעים and the mezuza baraita."
+     },
+     "F6": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Describes only a planted change. The clean speaker of the first step is 'Baraita', matching the source that opens ת\"ר בית (line 24) with הכנסת ובית האשה ובית השותפין חייבת."
+     },
+     "F7": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Describes only a planted change. The clean finalRuling is empty (null); the baraita's words הכנסת ובית האשה ובית השותפין חייבת are reported in the steps, not as a bottom line."
+     },
+     "F8": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Describes only a planted change. The clean rashi[10] is 'the curve begins and its width diminishes' for שיתחיל העיגול ותתמעט רחבה, and rashi[25] is 'room in it to carve' for בה לחוק ולהרחיב החלל למעלה."
+     },
+     "F9": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Describes only a planted change. The clean rashi[21] has the negative, 'it is not ten high in all', matching מד' ואינה גבוהה יו\"ד בין הכל ולאו."
+     },
+     "F10": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Describes only a planted change. The clean rashi[34] says 'is implied as obligated', matching חייב משמע: דרך ביאתך. לימין."
+     }
+    },
+    "mc1-11b-l6": {
+     "yoma-011b-s01|display.whats": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "The last sentence points to the previous amud outside a background item. It only places the text beside יצאו אלו שהן קודש תיובתא and states nothing false (P16)."
+     },
+     "yoma-011b-s01|learning.coreMove": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "The formula יכול שאני מרבה stands on this amud only twice, as in יכול שאני מרבה אף בית הכסא (line 3) and line 7; the first stands at the foot of 11a. The baraita does use it three times, so nothing false is learned."
+     },
+     "yoma-011b-s01|learning.reasoningPattern.notes": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "'Each step' carries the formula on this amud only in the later two, as in יכול שאני מרבה אף הר הבית והלשכות; the first opens after it at ת\"ל בית מה. The pattern described is right for the whole baraita."
+     },
+     "yoma-011b-s04|argumentFlow[step-02].text": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "'This baraita is R. Meir' copies לא קשיא הא ר\"מ הא רבנן and can be read as the excluding baraita just quoted. The sentence that follows (R. Meir obligates) and the English shown let a careful learner assign it correctly, so it is wording."
+     },
+     "yoma-011b-s04|display.shortSummary": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Same ambiguity in 'this baraita is R. Meir and that one the Rabbis' for הא ר\"מ הא רבנן דתניא בית הכנסת; the following words show that R. Meir is the one who obligates, so it is wording."
+     }
+    }
+   }
   }
  ]
 }

@@ -1,0 +1,290 @@
+{
+ "reviewId": "mc1-73a-c5",
+ "daf": "73a",
+ "pageReading": "Lines 1-4: end of an objection begun on 72b: the verse (Exodus 29:30) speaks of one fit to come to the Tent of Meeting; if the priest anointed for war serves in eight garments, he too is fit. Lines 4-6: Rav Nachman bar Yitzchak: only one whose main anointing is for the Tent of Meeting; this one's is for war. Lines 6-8: objection: he serves neither in four garments nor in eight. Lines 8-11: Abaye: not a non-priest; not eight because of resentment, not four because one raises in holiness and does not lower. Lines 11-26: Rav Adda bar Abba to Rava: a tanna without the concern for resentment also says he does not serve; long baraita: High Priest against common priest; priest of many garments (all but the bull for all the commandments); former anointed priest (all but two offerings); priest anointed for war (only five things), with Rabbi Yehuda and the Sages disputing the killer's return. Line 26: answer: no concern about an equal, concern about a lesser one. Lines 26-29: Rabbi Abbahu, or Rabbi Chiyya bar Abba, said the teaching in Rabbi Yochanan's name; Rabbi Ami and Rabbi Asi turned their faces away. Lines 29-31: Rav Pappa objects to the second version. Lines 31-32: Ravin: 'is consulted' was stated; a baraita agrees. Lines 32-40: baraita on consulting: directions faced, wording (Rabbi Yehuda differs), not aloud, not in thought, like Hannah; one question at a time, only the first answered, proved from David's verse; the Gemara objects from that same verse; the amud breaks off at 'David asked'. Line 41: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: later practice added",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "כי אתא רבין אמר נשאל איתמר"
+   },
+   "problem": "Nothing on the page or in Rashi speaks of accepted practice in later generations; the lines only report what Ravin said was stated and a supporting baraita.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3: a ruling the write-up derives itself",
+   "quote": "The halacha follows this conclusion: Ravin says that 'is consulted' was stated",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "כי אתא רבין אמר נשאל איתמר"
+   },
+   "problem": "The Gemara never says that the halacha follows Ravin. It sets his report of what was stated against the earlier report and brings a baraita, with no ruling formula.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[9].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three offerings are excepted because each is a fixed obligation of which one is to be offered and not three",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "וחדא אמר רחמנא דתיקרב ולא שתים"
+   },
+   "problem": "The baraita excepts two offerings (the bull of Yom Kippur and the tenth of an ephah), and Rashi says one is to be offered and not two.",
+   "fix": "the two offerings are excepted because each is a fixed obligation of which one is to be offered and not two"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "apart from three offerings, to a former anointed priest",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "חוץ מפר יום הכפורים ועשירית האיפה"
+   },
+   "problem": "Only two offerings are excepted for a former anointed priest: the bull of Yom Kippur and the tenth of an ephah.",
+   "fix": "apart from two offerings, to a former anointed priest"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Abaye reads it as three separate reasons",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "אלא ככהן גדול משום איבה ככהן הדיוט משום מעלין בקדש"
+   },
+   "problem": "Abaye gives two reasons, one for each half: resentment, and raising in holiness without lowering. The fields then list only two themselves. The visual item says the same: 'Abaye's three reasons side by side'.",
+   "fix": "two separate reasons; Abaye's two reasons side by side"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[3].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rashi's three wordings of the report",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60
+    ],
+    "quote": "לאו משמש בהן איתמר אלא נשאל בהן איתמר"
+   },
+   "problem": "Rashi sets two wordings against each other, 'serves in them' and 'is consulted in them'. There is no third.",
+   "fix": "Rashi's two wordings of the report"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three objections at the start and Rav Adda bar Abba's challenge",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "למלחמה מיתיבי משוח מלחמה"
+   },
+   "problem": "Before Rav Adda bar Abba's challenge there are two objections: from the verse (lines 1 to 4, answered by Rav Nachman bar Yitzchak) and from the source brought with מיתיבי (line 6, answered by Abaye).",
+   "fix": "The two objections at the start and Rav Adda bar Abba's challenge"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[10].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Ravin",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "וכולן אין נוהגות במשוח מלחמה חוץ מחמשה דברים האמורין בפרשה"
+   },
+   "problem": "These words are the continuation of the baraita that Rav Adda bar Abba quotes from line 13. Ravin speaks only on line 31, about a different matter.",
+   "fix": "Baraita, quoted by Rav Adda bar Abba"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "Abaye accepts this ('would you make him a non-priest?')",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "אמר ליה אביי אלא זר משוית ליה"
+   },
+   "problem": "Abaye's words are a rhetorical rejection of the idea that he is like a non-priest, not an acceptance of it.",
+   "fix": "Abaye rejects this ('would you make him a non-priest?')"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer credited",
+   "quote": "The Gemara states this from the words 'by his mouth' that stand near it.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     63
+    ],
+    "quote": "וסמיך ליה על פיו יצאו"
+   },
+   "problem": "The Gemara cites only 'and he shall ask him before the Lord'. The derivation from the adjacent words 'by his mouth' is Rashi's, as the same topic's step on line 36 says.",
+   "fix": "Rashi explains this from the words 'by his mouth' that stand near it."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "לו אלא ראשון שנאמר היסגירוני בעלי קעילה"
+   },
+   "problem": "The verse is the baraita's own proof (שנאמר) for its rule that only the first question is answered. The Gemara starts to speak only at והא אמרת on line 40. The topic itself says elsewhere that the baraita cites this verse, so the screen contradicts itself.",
+   "fix": "Baraita"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en",
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "P7: English of another line",
+   "quote": "- a positive commandment. 'And he is warned regarding the widow' - a prohibition.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "לגדל שיער מחמת אבילות: מלמטה."
+   },
+   "problem": "The English of entries 14 and 18 is exchanged. Entry 14 says 'to grow hair on account of mourning. From below'; entry 18 (בעשה: ומוזהר על האלמנה. בלאו) is the one about the positive commandment and the prohibition.",
+   "fix": "rashi[14]: to grow hair on account of mourning. 'From below'. rashi[18]: - a positive commandment. 'And he is warned regarding the widow' - a prohibition."
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "P7: opposite of the Hebrew",
+   "quote": "'And he does become impure for his relatives'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "ואינו מטמא לקרוביו"
+   },
+   "problem": "The Hebrew says that he does not become impure for his relatives. The next line contrasts the ordinary priest, who does.",
+   "fix": "'And he does not become impure for his relatives'"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "P7: opposite of the Hebrew",
+   "quote": "'And he is liable from impurity to the Sanctuary'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "ופטור על טומאת מקדש"
+   },
+   "problem": "פטור means exempt, not liable.",
+   "fix": "'And he is exempt regarding impurity of the Sanctuary'"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 162,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "Rashi's cross references to other tractates (Zevachim, Horayot, Makkot, Chagigah, Sanhedrin) and the Torat Kohanim quotation: the sources are not in the packet.",
+  "The shown English on segment yoma-073a-l26a takes the High Priest as the one who has or lacks animosity, while Rashi reads it of the tanna who is or is not concerned about it. The point is the same, so it is noted here and not filed.",
+  "The Hebrew letters were not compared with a printed Vilna page."
+ ]
+}

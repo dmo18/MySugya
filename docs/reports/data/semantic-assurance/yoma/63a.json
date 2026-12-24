@@ -3,10 +3,10 @@
  "standardVersion": "1.2",
  "module": "yoma",
  "daf": "63a",
- "candidateFingerprint": "943c95ba9f76439ef276f5099bb9eafdf77f71318b6ba288a64ab66c0dfe8cf6",
+ "candidateFingerprint": "7de5dfce0255f74807c0cfab3b68fe68d85f53a012f2cecfd730514bf4cf0f14",
  "layerFingerprints": {
-  "writeup": "eba8104631d46c1f9ab1cc4edb1e79d8bbe73e27fe5f9a72cb6221c3944aca58",
-  "rashiEn": "596ac31fea5a252b5e68b7a3c554c5ee189b9824a964680925642814df2472bf",
+  "writeup": "4ca4b0fa16b9c75cf35b9b3b5fe413217ed82e4eb1fe5a2f5cf3a2621b3d3d1c",
+  "rashiEn": "5d58c9aedc0a7ee044cce3dbc4b2a5dcdbb2ea55763d9d35fe6ae3f8e14ca6fe",
   "rashiLink": "bc43c5a18f3127666c349630e0ba586e991385c8d445691c08e8ba6b40deccc8",
   "segmentEn": "9004b6aa3892fdaa2651e600355438a165f9acec9f0baf068f56d8170ed8dec7",
   "layout": "8496e512f20680d823b5afc342a713a823395f50fc0ee8c8bc487a81f00b6ca7",
@@ -334,7 +334,7 @@
   {
    "reviewId": "mc1-63a-c9",
    "contextId": "a60d0ff5d58c3a14f",
-   "role": "confirmation",
+   "role": "discovery",
    "candidateFingerprint": "943c95ba9f76439ef276f5099bb9eafdf77f71318b6ba288a64ab66c0dfe8cf6",
    "reviewerModel": "opus",
    "agentId": "a60d0ff5d58c3a14f",
@@ -356,7 +356,7 @@
   {
    "reviewId": "mc1-63a-c10",
    "contextId": "a2f906c596306e88d",
-   "role": "confirmation",
+   "role": "discovery",
    "candidateFingerprint": "943c95ba9f76439ef276f5099bb9eafdf77f71318b6ba288a64ab66c0dfe8cf6",
    "reviewerModel": "sonnet",
    "agentId": "a2f906c596306e88d",
@@ -396,16 +396,83 @@
     "handback": "176fc0c2e27b7413b8c7f7ab93aa350456c5c8cb56f752eb969f9e636a7f8d23"
    },
    "ledgerEntries": 193,
-   "ledgerClaims": 423,
+   "ledgerClaims": 423
+  },
+  {
+   "reviewId": "mc1-63a-c11",
+   "contextId": "a5fec083cec11bd5a",
+   "role": "confirmation",
+   "candidateFingerprint": "7de5dfce0255f74807c0cfab3b68fe68d85f53a012f2cecfd730514bf4cf0f14",
+   "reviewerModel": "opus",
+   "agentId": "a5fec083cec11bd5a",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "2fa414b7807364f34b5de35eab8a694aef07e996bdbfeb7a33d4686670fba81e",
+    "handback": "25524076737c26f9a2b24fca892907b9ea4cd7a39366c072defd809939391485",
+    "key": "2240ff4decbfd1bd489716e8f6583e0a70e2345fc24bb06c121f272d5f064a4d"
+   }
+  },
+  {
+   "reviewId": "mc1-63a-c12",
+   "contextId": "ab0b5b954c53f9069",
+   "role": "confirmation",
+   "candidateFingerprint": "7de5dfce0255f74807c0cfab3b68fe68d85f53a012f2cecfd730514bf4cf0f14",
+   "reviewerModel": "sonnet",
+   "agentId": "ab0b5b954c53f9069",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "1f15bccf9d8a73e4b2411ce051f281b31a97b9820e74dbcf0ea7e1b633e09259",
+    "handback": "d6bc664c2bc9becfe17de3ee82acd0a24df5adb7a962897e8baba2ad4727e190",
+    "key": "a900fa2c00700ec25846edc148624f7cff831d39765f0feb1f607bb2d8d19f54"
+   }
+  },
+  {
+   "reviewId": "mc1-63a-l6",
+   "contextId": "a39d4bb24bb4b987c",
+   "role": "ledger",
+   "candidateFingerprint": "7de5dfce0255f74807c0cfab3b68fe68d85f53a012f2cecfd730514bf4cf0f14",
+   "reviewerModel": "opus",
+   "agentId": "a39d4bb24bb4b987c",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "f7e315b6a96937a4588a6d7f1d827f228a4832d45a4d3a7e3d5012a6a95b6a53",
+    "handback": "36c612ab7fde6df96e7e136953345c847ac7e5fde3c009b3de78c2f3a5be1521"
+   },
+   "ledgerEntries": 193,
+   "ledgerClaims": 416,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "47a055153bf84c04cc1b2a37bd599981badd69d9c41b9bf76c0a2a1918d6edae",
- "independentRulingsSha256": "0e73ce1ea6fac4d852336585ed6440a073f0b8eb8afcc70cc08849316b5a7167",
+ "adjudicationSha256": "c4d2020bf6e3b7ca15933705f1f58e5575af490e69c4e3fb5cc15e1fa1009d87",
+ "independentRulingsSha256": "cbc275ad10221565fd2f38ee0f0d1987313eee3f658e1130a5d3483f3adae8d6",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 3
+  "S3": 0
  },
  "ownerFlaggedFindings": [
   "mc1-63a-d1 F66"
@@ -435,7 +502,8 @@
   "Version 5 is past the four-version limit. Chosen without the owner: the standard's blind escalation adjudicator (mc1-63a-x2 on fable, a model that reviewed none of the page) ruled on every open S1 and S2 finding of version 4, in place of a round-limit waiver, because that route needs no owner decision. An earlier escalation adjudicator (mc1-63a-x1, also fable) had ruled on the two findings of mc1-63a-c5 with the same outcome; x2 repeats them and adds the one of mc1-63a-c7.",
   "Version 5 corrects the Sefaria English of l21 (an overlay confirmed by two blind outside checkers) and three small wordings of the write-up.",
   "Where the lead first rated a finding lower than the independent adjudicator did, the lead's ruling was raised to the independent one and says so (for the shown Sefaria English, the owner's layer, the lead's S3 stands beside the independent ruling and the line is flagged here). Every such finding in the write-up or the Rashi English is on a version that was repaired afterwards.",
-  "The printed text (assets/talmuddev) of this page was compared with two copies of the Vilna print by another thread on 2026-12-22; no word needed a fix."
+  "The printed text (assets/talmuddev) of this page was compared with two copies of the Vilna print by another thread on 2026-12-22; no word needed a fix.",
+  "2026-12-23, sixth version: the owner asked for common terms in our own text in every tractate (decision 2026-12-22, card answered 2026-12-23: all 28 Yoma pages). On this page 'Pesach offering' and its forms became 'korban pesach' in the write-up and in Rashi helper English lines 17, 19, 23, 46 and 53, which land first in their own pull request. Every Rashi comment with a negative whose wording changed was read whole again by two models (each caught 4 of 5 planted errors; both missed the same plant on line 59, a comment whose wording did not change). Two minor points logged on the fifth version in our own text (the hint and the learner question of the first topic left out 'during the rest of the year' and 'for its own sake') were reworded in the same pass. The claim audit of this version found no defect and the independent adjudicator rejected every finding as planted. This is the sixth version, the hard cap under the escalation of this page; it came out clean. Lead rulings of this version were written on fable; leadModel is kept as first recorded."
  ],
  "escalation": {
   "adjudicatorId": "mc1-63a-x2",
@@ -445,9 +513,5 @@
   "date": "2026-12-22",
   "reason": "Version 5 is past the four-version limit: version 4 drew an S2 on the shown Sefaria English at l21 (mc1-63a-c5 F14, mc1-63a-c7 F12). A blind adjudicator on a model that reviewed none of the page ruled on every open finding of that version.",
   "sha256": "19a5ce74b6500cc355cbcb97d17519dccded06e589a7642226f506f2dfe56da4"
- },
- "withdrawn": {
-  "date": "2026-12-23",
-  "reason": "The owner asked for common terms in our own text in every tractate (2026-12-22; all 28 Yoma pages chosen 2026-12-23). This page's wording changes, so the record is withdrawn until the page is measured again on the changed text."
  }
 }

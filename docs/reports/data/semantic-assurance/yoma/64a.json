@@ -3,10 +3,10 @@
  "standardVersion": "1.2",
  "module": "yoma",
  "daf": "64a",
- "candidateFingerprint": "b44e7ef85bb2f0f23a8a9951b643474ed87bac13eae2ca08c3f692374db331d9",
+ "candidateFingerprint": "b6aadf97cf334163af37446cb3bb5c34cd87086580098c801fb0889af254bb74",
  "layerFingerprints": {
-  "writeup": "00e0cf9bd1e3eaddefd52bbe2777dd83f6a1953e617f1653052474f35c95a90b",
-  "rashiEn": "890e975ef51e3f93f94524703152a296e13cadef7466964c6c3fafa9690fb2b7",
+  "writeup": "132e0a510967ead0449806131ec1f8911b03d3e390bb850706796952a1a5fb1c",
+  "rashiEn": "6e2c42ac2243aaadf16e5484e2c4ff7c1f72d7b31fd7f6d0674449b9ec97b24b",
   "rashiLink": "36130b6959235e483423c3af3247e55019d19b9b07d9568caf773d990bc8365e",
   "segmentEn": "f2eb9b99bd00afe545d7dc0a27213501fe322a6ec8e5fdcaf0f6e7121c7832b8",
   "layout": "d1733dc9e2c8eaa282fabd42f8e78e0f420c46c2f82d672448722b56a953aad7",
@@ -60,7 +60,7 @@
   {
    "reviewId": "mc1-64a-c1",
    "contextId": "a99a22a6dca52f3fa",
-   "role": "confirmation",
+   "role": "discovery",
    "candidateFingerprint": "b44e7ef85bb2f0f23a8a9951b643474ed87bac13eae2ca08c3f692374db331d9",
    "reviewerModel": "opus",
    "agentId": "a99a22a6dca52f3fa",
@@ -82,7 +82,7 @@
   {
    "reviewId": "mc1-64a-c2",
    "contextId": "aa5f2feaafe4fcde3",
-   "role": "confirmation",
+   "role": "discovery",
    "candidateFingerprint": "b44e7ef85bb2f0f23a8a9951b643474ed87bac13eae2ca08c3f692374db331d9",
    "reviewerModel": "sonnet",
    "agentId": "aa5f2feaafe4fcde3",
@@ -122,21 +122,103 @@
     "handback": "3b526faa0013f930da9bc3e3e8267ada8faafe3a8e91ff4a046884e273fd3b0f"
    },
    "ledgerEntries": 181,
-   "ledgerClaims": 314,
+   "ledgerClaims": 314
+  },
+  {
+   "reviewId": "mc1-64a-c3",
+   "contextId": "adbb805f201065429",
+   "role": "confirmation",
+   "candidateFingerprint": "b6aadf97cf334163af37446cb3bb5c34cd87086580098c801fb0889af254bb74",
+   "reviewerModel": "opus",
+   "agentId": "adbb805f201065429",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0,
+    "ownerFlagged": 1,
+    "ownerFlaggedIds": [
+     "F15"
+    ]
+   },
+   "evidence": {
+    "findings": "20123184081185580fed2b5aa7b4402545d5813e004229b4a22c7ac5720313cd",
+    "handback": "5726420180e58c61d36808e1730bcee6424d8283ae38a94ac426be0aab41fb2b",
+    "key": "cb5fa7ee6a2be1173fb918e79d15a0b13518b633b71c34b16439dbb17ea7e51d"
+   }
+  },
+  {
+   "reviewId": "mc1-64a-c4",
+   "contextId": "a7b8db49f3dcb5b7a",
+   "role": "confirmation",
+   "candidateFingerprint": "b6aadf97cf334163af37446cb3bb5c34cd87086580098c801fb0889af254bb74",
+   "reviewerModel": "sonnet",
+   "agentId": "a7b8db49f3dcb5b7a",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0,
+    "rejectedBlocking": 1,
+    "ownerFlagged": 1,
+    "ownerFlaggedIds": [
+     "F16"
+    ]
+   },
+   "evidence": {
+    "findings": "7de6ccd76af7fd4863fde1192260ce976bf3ffca8fc60be43457184441530339",
+    "handback": "8525c38577c4341e0a4994a592f5414e42aa53677dd976f27780bb4621f0b29f",
+    "key": "839079e76d435cbb70761ef5a2a81241c34e88a3640aa42d3b9bddefeb4ef770"
+   }
+  },
+  {
+   "reviewId": "mc1-64a-l2",
+   "contextId": "a29cb02c2809ba030",
+   "role": "ledger",
+   "candidateFingerprint": "b6aadf97cf334163af37446cb3bb5c34cd87086580098c801fb0889af254bb74",
+   "reviewerModel": "opus",
+   "agentId": "a29cb02c2809ba030",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "54071a3c09e552a16124deef105837b083daf2650d92d8185a25000790d61943",
+    "handback": "4664ae0a51de620778963fdd59b9d0c71e5b656347dfaa90972a56b9a7ad10e2"
+   },
+   "ledgerEntries": 181,
+   "ledgerClaims": 397,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "819d569e604f069def7bdd2a567e6c2c48c752928847a1c8aff8ab84afc8f63a",
- "independentRulingsSha256": "0f3966fab3230cf1a8a564271fe4ef17a3d8be3cbf9e96253ed1c2781848a0a6",
+ "adjudicationSha256": "63d203aeb24f60b819d34685cb064d38c3f760f40e9ca1dcc9001063595eae5c",
+ "independentRulingsSha256": "fa6e66100032e82bc38876ed915875e119735b781b4d0f6695784754b60f55d4",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 9
+  "S3": 0
  },
+ "ownerFlaggedFindings": [
+  "mc1-64a-c3 F15",
+  "mc1-64a-c4 F16"
+ ],
  "ownerLayerFlags": [
   "mc1-64a-d2 F30 (S2): segments[yoma-064a-l37].en: Not an error after outside sources: The source really is a baraita. The dispute of the Sages and Rabbi Yosei is in the Tosefta, not in Mishnah Pesachim 9:6, which has a different ruling. The bracketed 'ditnan' is a doubtful reading (another text has 'detanya'), so 'in a baraita' is right and 'in a mishna' would be wrong.",
   "mc1-64a-c1 F16 (S3): segments[yoma-064a-l37].en: Not an error after outside sources: The source really is a baraita. The dispute of the Sages and Rabbi Yosei is in the Tosefta, not in Mishnah Pesachim 9:6, which has a different ruling. The bracketed 'ditnan' is a doubtful reading (another text has 'detanya'), so 'in a baraita' is right and 'in a mishna' would be wrong.",
-  "mc1-64a-c2 F16 (S3): segments[yoma-064a-l37].en: Not an error after outside sources: The source really is a baraita. The dispute of the Sages and Rabbi Yosei is in the Tosefta, not in Mishnah Pesachim 9:6, which has a different ruling. The bracketed 'ditnan' is a doubtful reading (another text has 'detanya'), so 'in a baraita' is right and 'in a mishna' would be wrong."
+  "mc1-64a-c2 F16 (S3): segments[yoma-064a-l37].en: Not an error after outside sources: The source really is a baraita. The dispute of the Sages and Rabbi Yosei is in the Tosefta, not in Mishnah Pesachim 9:6, which has a different ruling. The bracketed 'ditnan' is a doubtful reading (another text has 'detanya'), so 'in a baraita' is right and 'in a mishna' would be wrong.",
+  "mc1-64a-c3 F15 (S2): segments[yoma-064a-l37].en: Not an error after outside sources: The source really is a baraita. The dispute of the Sages and Rabbi Yosei is in the Tosefta, not in Mishnah Pesachim 9:6, which has a different ruling. The bracketed 'ditnan' is a doubtful reading (another text has 'detanya'), so 'in a baraita' is right and 'in a mishna' would be wrong.",
+  "mc1-64a-c4 F16 (S2): segments[yoma-064a-l37].en: Not an error after outside sources: The source really is a baraita. The dispute of the Sages and Rabbi Yosei is in the Tosefta, not in Mishnah Pesachim 9:6, which has a different ruling. The bracketed 'ditnan' is a doubtful reading (another text has 'detanya'), so 'in a baraita' is right and 'in a mishna' would be wrong."
  ],
  "limitations": [
   "The Hebrew letters were compared with the Vilna print by one reader, not by the blind reviewers.",
@@ -150,10 +232,7 @@
   "The Rashi helper English of this page was corrected in a batch pull request for 61a to 70b (288 lines, 132 placements; docs/reports/rashi-step6-batch-measured-61a-70b-report.md); every review of a repaired version read that English.",
   "Flagged lines of the shown Sefaria English of 61a to 70b were checked against outside sources on 2026-12-22 (docs/reports/sefaria-english-outside-check-61a-70b-2026-12-22.md).",
   "Where the lead first rated a finding lower than the independent adjudicator did, the lead's ruling was raised to the independent one and says so (for the shown Sefaria English, the owner's layer, the lead's S3 stands beside the independent ruling and the line is flagged here). Every such finding in the write-up or the Rashi English is on a version that was repaired afterwards.",
-  "The printed text (assets/talmuddev) of this page was compared with two copies of the Vilna print by another thread on 2026-12-22; no word needed a fix."
- ],
- "withdrawn": {
-  "date": "2026-12-23",
-  "reason": "The owner asked for common terms in our own text in every tractate (2026-12-22; all 28 Yoma pages chosen 2026-12-23). This page's wording changes, so the record is withdrawn until the page is measured again on the changed text."
- }
+  "The printed text (assets/talmuddev) of this page was compared with two copies of the Vilna print by another thread on 2026-12-22; no word needed a fix.",
+  "2026-12-23, third version: the owner asked for common terms in our own text in every tractate (decision 2026-12-22, card answered 2026-12-23: all 28 Yoma pages). On this page 'Pesach-offering' became 'korban pesach' in Rashi helper English lines 31 and 33; the write-up had no stiff word. Six minor points logged on the second version were fixed in the same pass: Rashi helper English lines 22 (names 'bam' and 'bahem') and 8 (brackets), the summary's last sentence (now gives Rabbi Yosei's own view), the source links of one step and one quiz answer (line 5 added), and one image label. The Rashi lines land first in their own pull request, and every Rashi comment with a negative whose wording changed was read whole again by two models (5 of 5 planted errors each). The claim audit found no defect. Lead rulings of this version were written on fable; leadModel is kept as first recorded."
+ ]
 }

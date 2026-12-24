@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "yoma",
  "daf": "78a",
- "candidateFingerprint": "cd1be572efff4e6dd7a5c875c549b9bcec990328860f6748ca9f65b6fb76445b",
+ "candidateFingerprint": "f61a6c5b5f3da71ee30c096be2559adfda66aea74a98c969a1e1e4cc17a07d0a",
  "layerFingerprints": {
-  "writeup": "6efeb5d7e71e474687204089a01beca4f22e8b8d28dd72ca332802e22b398f21",
+  "writeup": "b1bbb143970ddd6031178e5a324663ad6dbe12b7be548618ff89ea9eaf24f416",
   "rashiEn": "2d4db56485183e5d74a75008cc6f1a2239edbcfece24c1feeae2b4c0bb3cd730",
   "rashiLink": "a287e37747040f75df8246a6a1247c4874ff138bee90a40df9ef6e8bd5d1d893",
   "segmentEn": "011e70bda86df99248b77dfb0e33fbaaec150b1bd10e3c295b4d8d2862871c6a",
@@ -217,7 +217,7 @@
   {
    "reviewId": "mc1-78a-c5",
    "contextId": "a4a945a5b64c997c5",
-   "role": "confirmation",
+   "role": "discovery",
    "candidateFingerprint": "cd1be572efff4e6dd7a5c875c549b9bcec990328860f6748ca9f65b6fb76445b",
    "reviewerModel": "opus",
    "agentId": "a4a945a5b64c997c5",
@@ -244,7 +244,7 @@
   {
    "reviewId": "mc1-78a-c6",
    "contextId": "a9d991b4c40ed1d37",
-   "role": "confirmation",
+   "role": "discovery",
    "candidateFingerprint": "cd1be572efff4e6dd7a5c875c549b9bcec990328860f6748ca9f65b6fb76445b",
    "reviewerModel": "sonnet",
    "agentId": "a9d991b4c40ed1d37",
@@ -288,16 +288,91 @@
     "handback": "0c46f7df3c1bc6e847cc1b70385f24030a158b7cecc1c721602b19a9879f22e3"
    },
    "ledgerEntries": 330,
-   "ledgerClaims": 575,
+   "ledgerClaims": 575
+  },
+  {
+   "reviewId": "mc1-78a-c7",
+   "contextId": "a6a46dc07b64d6055",
+   "role": "confirmation",
+   "candidateFingerprint": "f61a6c5b5f3da71ee30c096be2559adfda66aea74a98c969a1e1e4cc17a07d0a",
+   "reviewerModel": "opus",
+   "agentId": "a6a46dc07b64d6055",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0,
+    "ownerFlagged": 1,
+    "ownerFlaggedIds": [
+     "F13"
+    ]
+   },
+   "evidence": {
+    "findings": "23d26f777a390ffd32e4b211260796e09dc574bd4863807fa4e975c621f66711",
+    "handback": "ef6f9c2c54d62e760de6b8b31edaeeacc3c70005efe14dbd7429370c1c9cd1cd",
+    "key": "b0f52139b463a71aa6a999ff8cd764e8a52e57e01e6968c0aaab84c1fc61f222"
+   }
+  },
+  {
+   "reviewId": "mc1-78a-c8",
+   "contextId": "a0b8ced2c134c51b7",
+   "role": "confirmation",
+   "candidateFingerprint": "f61a6c5b5f3da71ee30c096be2559adfda66aea74a98c969a1e1e4cc17a07d0a",
+   "reviewerModel": "sonnet",
+   "agentId": "a0b8ced2c134c51b7",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1,
+    "ownerFlagged": 1,
+    "ownerFlaggedIds": [
+     "F12"
+    ]
+   },
+   "evidence": {
+    "findings": "39001a5c5f46d43e545a5dcdfc4fdd2342519f67d08b50b805138810364ffd4e",
+    "handback": "e0568fa901d974965b2a08b8dd940c61015da71983d157aae98f2700506775a5",
+    "key": "c79514cb135f5f6a3486378fdd5652ae7c7683489ff531febbb2bf30f66a376c"
+   }
+  },
+  {
+   "reviewId": "mc1-78a-l4",
+   "contextId": "a80da9ebd07240c46",
+   "role": "ledger",
+   "candidateFingerprint": "f61a6c5b5f3da71ee30c096be2559adfda66aea74a98c969a1e1e4cc17a07d0a",
+   "reviewerModel": "opus",
+   "agentId": "a80da9ebd07240c46",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "4b2062c898aebf6efd5b9de82ff6c96cadabd00f75fb4f96d335cb2337b25ded",
+    "handback": "bde52ff833705537d42cc683eeb4f432acc5764e62287ad5f8ec97a0039ca260"
+   },
+   "ledgerEntries": 330,
+   "ledgerClaims": 713,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "6532578ac19631dd8e60663b21073511d3508298cc4c174020423262b22adce4",
- "independentRulingsSha256": "dfd4af09be9996d1ab613fb84eb4bd555f91ddd7a74f77743398e915587ecf41",
+ "adjudicationSha256": "ea8e8934a5d10a27e70bca4134f78de0044da6d044ae6c4399f109a6caf5e7c7",
+ "independentRulingsSha256": "500cb322dcc322908076b4301fa6e2654771180d3e196790fc25e13262ac8269",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 6
+  "S3": 1
  },
  "ownerFlaggedFindings": [
   "mc1-78a-c1 F14",
@@ -310,7 +385,9 @@
   "mc1-78a-c4 F14",
   "mc1-78a-c5 F15",
   "mc1-78a-c5 F16",
-  "mc1-78a-c6 F10"
+  "mc1-78a-c6 F10",
+  "mc1-78a-c7 F13",
+  "mc1-78a-c8 F12"
  ],
  "ownerLayerFlags": [
   "mc1-78a-c1 F14 S1 segments[yoma-078a-l22].en: The Hebrew names Rav (the printed line has 'Rav (Pappa)'). 'Ashi' is on neither line, and it conflicts with the write-up, which names Rav. The outside-source research of 2026-12-22 rated this line minor or a recognised reading, so it was not corrected.",
@@ -324,7 +401,10 @@
   "mc1-78a-c4 F14 S2 segments[yoma-078a-l44].en: להו marks those who were asking; the question is not raised 'before them' (Rashi: it was before R. Elazar). The outside-source research of 2026-12-22 rated this line minor or a recognised reading, so it was not corrected.",
   "mc1-78a-c5 F15 S1 segments[yoma-078a-l22].en: The Hebrew names Rav (the print has 'Rav (Pappa)'), not Rav Ashi. The added 'Ashi' names a different sage and disagrees with the write-up, which says Rav. The outside-source research of 2026-12-22 rated this line minor or a recognised reading, so it was not corrected.",
   "mc1-78a-c5 F16 S2 segments[yoma-078a-l44].en: The gloss has the dilemma raised before the Sages mentioned; Rashi on these words says it was asked before Rabbi Elazar. The write-up follows Rashi. The outside-source research of 2026-12-22 rated this line minor or a recognised reading, so it was not corrected.",
-  "mc1-78a-c6 F10 S1 segments[yoma-078a-l22].en: The Hebrew names Rav (with Pappa in parentheses), not Rav Ashi; the write-up beside it says Rav. The outside-source research of 2026-12-22 rated this line minor or a recognised reading, so it was not corrected."
+  "mc1-78a-c6 F10 S1 segments[yoma-078a-l22].en: The Hebrew names Rav (with Pappa in parentheses), not Rav Ashi; the write-up beside it says Rav. The outside-source research of 2026-12-22 rated this line minor or a recognised reading, so it was not corrected.",
+  "mc1-78a-c7 F13 (S1): segments[yoma-078a-l22].en: The Hebrew names the speaker only as Rav (the printed line has \"Rav (Pappa)\"). Nothing on the page names Rav Ashi here, and the write-up beside it says Rav.",
+  "mc1-78a-c8 F12 (S1): segments[yoma-078a-l22].en: The Hebrew shown names Rav (the print: Rav (Pappa)), not Rav Ashi, who is a different person.",
+  "mc1-78a-c8 F13 (S3): segments[yoma-078a-l44].en: The gloss says the question was put before the same Sages just mentioned; Rashi (line 51) says it was asked before R. Elazar."
  ],
  "limitations": [
   "The Hebrew letters were not compared with a photographed Vilna page.",
@@ -339,10 +419,12 @@
   "The Rashi helper English and placement of 71a to 80b were corrected in a batch pull request (docs/reports/rashi-step6-batch-measured-71a-80b-report.md); every review of a repaired version read that English.",
   "The shown Sefaria English of 71a to 80b was checked against outside sources on 2026-12-22 (docs/reports/sefaria-english-outside-check-71a-80b-2026-12-22.md).",
   "On version 2 one reviewer quoted the shown Sefaria English in a form too short or broken for the owner-layer test, so its true flag counted against the page. The test was not changed. Version 3 fixed the logged minor points and was measured in full by new reviewers.",
-  "Version 4 carries the corrected line 33 of 77b, which this packet shows as context (owner approved 2026-12-22), and one logged wording point."
+  "Version 4 carries the corrected line 33 of 77b, which this packet shows as context (owner approved 2026-12-22), and one logged wording point.",
+  "2026-12-24: the owner asked for common terms in our own text in every tractate (decision 2026-12-22, card answered 2026-12-23: all 28 Yoma pages; full speed asked 2026-12-24). Fifth version of 78a. The owner allowed one more review round for this page on a decision card on 2026-12-23 (cmsg_01S9Qp6SdGLURg9CpaL7vX2KGBAdWnm7zr7bkZc5rqP9Sr); this is that round. 'niddah' replaced 'menstruating woman' in 14 fields of topic 1 and the summary; no Rashi helper English changed. Logged minor points fixed in the same pass: R. Abba retells the same incident (summary), the Ninth of Av half of Rashi's second explanation, the title and glossary entry of the clay teaching, one speaker label, and Rashi's wording of the sandal question. The shown Sefaria English of l22 ('Rav Ashi' where the Hebrew has Rav; the print has Rav (Pappa)) and of l44 is flagged for the owner again. Every Rashi comment with a negative whose wording changed was read whole again by two models (5 of 5 planted errors each). Lead rulings of this version were written on fable; leadModel is kept as first recorded."
  ],
- "withdrawn": {
-  "date": "2026-12-24",
-  "reason": "The owner asked for common terms in our own text in every tractate (2026-12-22; all 28 Yoma pages chosen 2026-12-23). This page's wording changes, so the record is withdrawn until the page is measured again on the changed text."
+ "roundLimitWaiver": {
+  "ownerDecision": "cmsg_01S9Qp6SdGLURg9CpaL7vX2KGBAdWnm7zr7bkZc5rqP9Sr",
+  "date": "2026-12-23",
+  "reason": "Four versions of 78a had gone to reviewers when the owner asked for common terms on all 28 Yoma pages. The change of wording needs a fresh measurement, a fifth version. The owner chose 'Allow one more round each' for 11b, 28b, 62b and 78a on a decision card on 2026-12-23. That one round is this version; it has two clean reviews on two models, a claim audit and an independent ruling on every finding."
  }
 }

@@ -1,0 +1,303 @@
+{
+ "reviewId": "mc1-16a-c5",
+ "daf": "16a",
+ "pageReading": "Lines 1-5 end the Middot list of the chambers begun on 15b: southeast for the shewbread, northeast where the Hasmoneans stored the defiled altar stones, northwest for going down to the immersion room. Lines 5-6: Rav Huna says the tanna of Middot is R. Eliezer ben Yaakov. Lines 6-20 cite the mishna on the Women's Courtyard, 135 by 135, with four corner chambers: nazirs (southeast), woodshed (northeast), lepers (northwest), and the southwest one, whose use R. Eliezer ben Yaakov forgot; Abba Shaul says wine and oil. Lines 20-32: the Gemara supports this from the low eastern wall. Entrances were 20 cubits high; the steps rise 6, 7.5 and 6 cubits, 19.5 in all; R. Eliezer ben Yaakov adds a one-cubit step (Rashi: 20.5) with a platform on it. On his view the entrance is hidden; on the Rabbis' view half a cubit shows; so it is his. Lines 33-34: Rav Adda bar Ahava assigns it to Rabbi Yehuda, citing a baraita that the altar stood in the middle of the courtyard and had 32 cubits. The amud ends inside the baraita; line 35 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "שכחתי מה היתה משמשת"
+   },
+   "problem": "Nothing on the amud speaks of later practice; the lines only report that R. Eliezer ben Yaakov forgot the chamber's use.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "reciting the other four",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "וארבע לשכות היו בד' מקצועותיה"
+   },
+   "problem": "There are four chambers in all, so besides the forgotten one there are three others, not four.",
+   "fix": "reciting the other three"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "recited the first four",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "וארבע לשכות היו בד' מקצועותיה"
+   },
+   "problem": "The forgotten chamber is itself the fourth of four, so the chambers recited before it are three.",
+   "fix": "recited the first three"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "רבי יהודה אומר המזבח ממוצע ועומד באמצע עזרה"
+   },
+   "problem": "The amud ends in the middle of a dispute over which tanna the mishna follows; it says nothing of accepted practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Rabbi Yehuda's Mishnah breaks off",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "דתניא רבי יהודה אומר"
+   },
+   "problem": "Rabbi Yehuda's words are introduced by דתניא, a baraita, not a Mishnah; the rest of the topic also calls it a baraita.",
+   "fix": "Rabbi Yehuda's baraita breaks off"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita (Rabbi Yehuda)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "אי אמרת בשלמא ר\"א בן יעקב היא היינו דאיכסי ליה פיתחא"
+   },
+   "problem": "This is the Gemara's own reasoning. Rabbi Yehuda's baraita is first cited on line 33.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S2",
+   "rule": "P5",
+   "quote": "The Gemara states that this is why the eastern wall had to be low.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "היינו דאיכסי ליה פיתחא"
+   },
+   "problem": "The Gemara's words here say only that the entrance was hidden. The link to the low wall is an inference put in the Gemara's mouth as a statement.",
+   "fix": "Delete the sentence, or word it as an inference: this would explain the low eastern wall."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "רב אדא בר אהבה אמר הא מני רבי יהודה היא"
+   },
+   "problem": "The page gives no halachic ruling; the attribution of a mishna is disputed and left open at the foot of the amud. The field must be empty.",
+   "fix": "Empty the field."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 mistranslation",
+   "quote": "see the open space of the Sanctuary's entrance through",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "הגדולה: שכהן השורף את הפרה"
+   },
+   "problem": "The English is that of Rashi line 45. This line ends 'the great Courtyard' and opens the comment on the priest who burns the heifer.",
+   "fix": "great Courtyard. 'That the priest who burns the heifer"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 mistranslation",
+   "quote": "great Courtyard. 'That the priest who burns the heifer",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "יוכל לראות חלל פתח היכל דרך"
+   },
+   "problem": "The English is that of Rashi line 26. This line says he could not see the open space of the Sanctuary's entrance through that gateway.",
+   "fix": "see the open space of the Sanctuary's entrance through"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 mistranslation",
+   "quote": "except nineteen and a half cubits, and there would remain to him half a cubit",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "הכהן למערב: ומתכוין ורואה. מעל"
+   },
+   "problem": "The English is that of Rashi line 58. This line says that the priest faces west and opens the comment on 'he directs his gaze and sees'.",
+   "fix": "the priest turned westward. 'And he directs his gaze and sees' - from above"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 mistranslation",
+   "quote": "the priest turned westward. 'And he directs his gaze and sees' - from above",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "המעלות אלא י\"ט אמה וחצי ופש ליה פלגא אמתא"
+   },
+   "problem": "The English is that of Rashi line 29. This line gives the Rabbis' count of nineteen and a half cubits, the half cubit left in view, and the opening of Rav Adda bar Ahava's comment.",
+   "fix": "except nineteen and a half cubits, and there would remain to him half a cubit by which the Sanctuary's entrance would appear visible within, to the priest standing on the Mount of Olives. 'Rav Adda bar Ahavah said: whose view is this' -"
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-016a-l29].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 gloss that contradicts Rashi, P10",
+   "quote": "for a total of twenty-two cubits",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-016a-l29",
+    "quote": "וּבוֹ שָׁלֹשׁ מַעֲלוֹת שֶׁל חֲצִי חֲצִי אַמָּה"
+   },
+   "problem": "The gloss adds the platform's three steps to the rise of the floor. Rashi lines 55 to 57 say those steps only go up to the Levites' platform, and that the Sanctuary floor was twenty and a half cubits above the lower floor (כ' אמה וחצי). The write-up's quiz answer also has twenty and a half, so the screen disagrees with itself.",
+   "fix": "Drop the total, or give the floor's rise as twenty and a half cubits as Rashi does.",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-016a-l31].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 gloss that contradicts Rashi, P10",
+   "quote": "who do not add the two and a half cubits of the stair and the platform",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-016a-l31",
+    "quote": "אֶלָּא אִי אָמְרַתְּ רַבָּנַן"
+   },
+   "problem": "Same matter as the previous finding: by Rashi lines 56 and 57 the difference between the views in the height of the floor is the one-cubit step alone (twenty and a half against nineteen and a half), not two and a half cubits.",
+   "fix": "who do not add the one-cubit stair added by Rabbi Eliezer ben Ya'akov",
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-016a-l23].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "was <b>a latticed gate",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-016a-l23",
+    "quote": "לִפְנִים מִמֶּנּוּ סוֹרֵג"
+   },
+   "problem": "The soreg is a lattice partition (Rashi line 48: מחיצה העשויה נקבים נקבים), not a gate.",
+   "fix": "a latticed partition",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 35,
+  "rashiLinesChecked": 61,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "The targets of related topics on 15b, which are not in the packet"
+ ]
+}
