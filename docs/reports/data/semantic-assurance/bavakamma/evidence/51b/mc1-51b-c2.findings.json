@@ -1,0 +1,233 @@
+{
+ "reviewId": "mc1-51b-c2",
+ "daf": "51b",
+ "pageReading": "Lines 1-13: continuing from 51a ('leima'), is one baraita Rabbi and the other the Rabbis? Rav Zevid: both Rabbis (where the first made the measure for death all are liable); objection from plastering, answered that there were no fumes for death (7-8). Second version: both Rabbi, no fumes for death or injuries (9-13). 13-21: Rava, stone at the mouth completing to ten is the Rabbi/Rabbis dispute; obvious? no; Rava asks about stopping a handbreadth or removing stones, teiku. 21-40: Rabba bar bar Hana in Shmuel bar Marta's name, eight with two of water liable; questions nine/one and seven/three, teiku; Rav Sheizvi and Rabba on widening; Rav Ashi two versions; Rabba and Rav Yosef reports on depth equal to width. 40-50: from when is the first exempt; two reports; Tannaim; bereirah; Ravina links to the Mishnah on partners who vowed. 50-54: Rabbi Elazar on selling a pit by handing the bucket, by chazakah; Rabbi Yehoshua ben Levi on selling a house begins; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: an added general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "שלא היה בו הבל למיתה"
+   },
+   "problem": "Neither the Gemara nor Rashi here says anything about a doubt or a rule of stringency. The passage only answers that the pit lacked fumes for death.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "And according to Shmuel, who said that also",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "ולא לחבטו ואליבא דרבי אצטריך"
+   },
+   "problem": "The English belongs to line 25. This line says 'and not for its impact, and according to Rabbi it was necessary'.",
+   "fix": "and not for its impact, and according to Rabbi it was necessary"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "and not for its impact, and according to Rabbi, it was necessary",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "שותף לנזקין ולשמואל דאמר אף"
+   },
+   "problem": "The English belongs to line 22. This line says 'a partner for injuries. And according to Shmuel, who said that also'.",
+   "fix": "a partner for injuries. And according to Shmuel, who said that also"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that the first is then liable for injuries.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "מאי דעבד שקליה"
+   },
+   "problem": "The Gemara says nothing about the first being liable for injuries; that is Rashi (וראשון חייב בנזקין).",
+   "fix": "Rashi explains that the first is then liable for injuries."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "two of them water, one is exempt",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "מים חייב מ\"ט"
+   },
+   "problem": "The Gemara says one is liable for such a pit.",
+   "fix": "two of them water, one is liable"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].visualizableElements[2].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53
+    ],
+    "quote": "שעברו עליו שניהן זה אחר זה"
+   },
+   "problem": "Rashi speaks of the two of them passing one after the other, and neither the Mishnah on the partners nor anything on the page says there are three.",
+   "fix": "the two had just walked by ...; A courtyard shared by partners who vowed not to benefit from each other"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "is the first obligated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54
+    ],
+    "quote": "ראשון פטור הרי גם הוא פשע"
+   },
+   "problem": "The Hebrew (with why from line 53) asks why the first is exempt, not obligated.",
+   "fix": "is the first exempt? He too was negligent."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita, first opinion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47
+    ],
+    "quote": "אמר רבינא ואזדו לטעמייהו"
+   },
+   "problem": "The statement that they follow their own reasoning, citing the Mishnah, is Ravina's, not the baraita's.",
+   "fix": "Ravina"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].learning.learningBlocker",
+    "sugyot[4].argumentFlow[0].speaker",
+    "sugyot[4].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rabbi Yehoshua",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50
+    ],
+    "quote": "א\"ר אלעזר המוכר בור"
+   },
+   "problem": "The statement about selling a pit is Rabbi Elazar's. Rabbi Yehoshua ben Levi is the author of the next statement, about selling a house.",
+   "fix": "Rabbi Elazar"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rabbi Elazar ben Levi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     53
+    ],
+    "quote": "א\"ר יהושע בן לוי המוכר בית"
+   },
+   "problem": "The statement about selling a house is Rabbi Yehoshua ben Levi's. There is no 'Rabbi Elazar ben Levi' on the page.",
+   "fix": "Rabbi Yehoshua ben Levi"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     52,
+     53
+    ],
+    "quote": "ובעי למימר ליה לך חזק"
+   },
+   "problem": "The page states no ruling that the halacha follows this; it is Rabbi Elazar's statement and the Gemara's explanation of its case.",
+   "fix": "Rabbi Elazar's ruling: once the seller of a pit hands the buyer the bucket, the buyer has acquired it."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 200,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 23
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page"
+ ]
+}
