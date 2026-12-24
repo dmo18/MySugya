@@ -337,4 +337,130 @@ export default {
         + [[HOURS, 'Trained to fast for some hours'], [RAB, 'Completes the fast by rabbinic law'], [TORAH, 'Completes the fast by Torah law']].map(([c, s], i) => rect(60, 600 + i * 56, 40, 40, c, { sw: 3 }) + text(120, 632 + i * 56, s, { weight: 600 })).join('');
     },
   },
+
+  'yoma-022a-s02': {
+    alt: 'The race up the ramp, seen from above as a strip: four cubits of ground, the first four cubits of the ramp, the middle of the ramp, and the last four cubits next to the altar. Rav Pappa rules out the first three and says the four cubits next to the altar decide. He then asks whether those four include the cubit of the base and the cubit of the ledge or are besides them; it is left open.',
+    draw() {
+      const zone = (x, w, fill, a, b) => rect(x, 200, w, 150, fill) + lines(x + w / 2, b ? 262 : 286, b ? [a, b] : [a], { size: 30, weight: 700, anchor: 'middle', fill: fill === GREEN ? '#fff' : INK });
+      const row = (y, fill, head, why) => dot(76, y - 11, 14, fill) + text(108, y, head, { weight: 700, size: 32 }) + text(470, y, why, { size: 32 });
+      return title('Which four cubits decide the race?')
+        + zone(60, 180, '#fff', 'Ground', '4 cubits') + zone(240, 180, '#e3dac6', 'Ramp', 'first 4') + zone(420, 330, '#e3dac6', 'Ramp', 'in between') + zone(750, 180, GREEN, 'Ramp', 'last 4') + zone(930, 210, STONE, 'Altar', '')
+        + path('M80 160H700', { stroke: BLUE, sw: 8, arrow: true }) + text(730, 172, 'the priests run up', { fill: BLUE, weight: 700, size: 32 })
+        + row(424, RED, 'Ground: no', '“They run and go up the ramp”')
+        + row(478, RED, 'First four: no', 'First they go up, then “whoever gets ahead”')
+        + row(532, RED, 'In between: no', 'No marker shows where it is')
+        + row(586, GREEN, 'Next to the altar', 'Clear to Rav Pappa: this is what we learned')
+        + lines(60, 672, ['He asks: do those four cubits include the cubit of the base', 'and the cubit of the ledge, or are they besides them? (Left open.)'], { weight: 700, fill: BLUE, gap: 46 });
+    },
+  },
+
+  'yoma-031a-s02': {
+    alt: 'Side view. The courtyard floor is at the bottom. The opening of the Water Gate is twenty cubits high, and three cubits of water for immersion stand above it, twenty-three in all. The spring Ein Eitam is drawn at the same height of twenty-three cubits, because its water reaches the top of the gate.',
+    draw() {
+      const base = 640, u = 19, y20 = base - 20 * u, y23 = base - 23 * u;
+      return title('How high was the spring of Ein Eitam?')
+        + `<path d="M40 ${base}V${y23 + 40}Q90 ${y23 - 10} 190 ${y23}L300 ${base}Z" fill="${GREEN}" stroke="${INK}" stroke-width="4"/>`
+        + text(60, 170, 'Ein Eitam', { weight: 700, fill: GREEN })
+        + path(`M190 ${y23}H606`, { stroke: BLUE, sw: 8, dash: '18 12', arrow: true }) + text(398, y23 - 22, 'its water', { fill: BLUE, weight: 700, anchor: 'middle' })
+        + rect(560, y20, 50, 20 * u, STONE) + rect(790, y20, 50, 20 * u, STONE) + rect(610, y23, 180, 3 * u, '#9fc0d6')
+        + text(700, y23 + 41, 'water', { anchor: 'middle', weight: 700, size: 32 }) + lines(700, 440, ['Water', 'Gate'], { anchor: 'middle', weight: 700 })
+        + path(`M40 ${base}H1160`, { sw: 8 }) + text(1150, base - 20, 'Courtyard floor', { anchor: 'end', size: 32, weight: 600 })
+        + path(`M880 ${base - 6}V${y20 + 6}`, { arrow: true }) + lines(904, 430, ['opening:', '20 cubits'], { weight: 700, size: 32 })
+        + path(`M880 ${y20 - 2}V${y23}`, { stroke: BLUE, sw: 8 }) + text(1150, 160, 'For his first immersion:', { size: 32, anchor: 'end', fill: BLUE }) + text(904, y20 - 18, 'water: 3 cubits', { weight: 700, size: 32, fill: BLUE })
+        + lines(60, 700, ['Abaye: the spring is 23 cubits above the courtyard floor.', 'Rashi: water cannot rise higher than the place it springs from.'], { size: 34, gap: 48, weight: 600 });
+    },
+  },
+
+  'yoma-032a-s02': {
+    alt: 'The five services of the High Priest on Yom Kippur in order, with an immersion and two sanctifications for each: the morning daily offering in gold garments, the service of the day in white, his ram and the people’s ram in gold, taking out the ladle and the fire-pan in white, and the afternoon daily offering in gold. Five immersions and ten sanctifications. In the order the verses are written there would be only three and six.',
+    draw() {
+      const row = (i, name, gold) => {
+        const y = 112 + i * 100;
+        return rect(60, y, 800, 84, gold ? GOLD : '#fff', { sw: 3, rx: 12 }) + badge(108, y + 42, i + 1) + text(160, y + 54, name, { weight: 700 }) + text(840, y + 54, gold ? 'gold' : 'white', { anchor: 'end', weight: 600 });
+      };
+      return title('Five services, five changes of garments')
+        + row(0, 'Morning daily offering', true) + row(1, 'The service of the day', false) + row(2, 'His ram, the people’s ram', true) + row(3, 'Taking out ladle and pan', false) + row(4, 'Afternoon daily offering', true)
+        + card(884, 112, 280, 484) + lines(1024, 172, ['Each service:'], { anchor: 'middle', weight: 700 }) + lines(1024, 226, ['1 immersion', '2 sanctifications'], { anchor: 'middle', size: 32, gap: 44 })
+        + text(1024, 370, 'Together:', { anchor: 'middle', weight: 700 }) + lines(1024, 426, ['5 immersions', '10 sanctifications'], { anchor: 'middle', size: 30, gap: 44, weight: 700, fill: BLUE })
+        + lines(60, 664, ['“And Aaron shall come” (step 4) is written before step 3.', 'Rav Chisda: tradition gives 5 and 10; in the written order', 'there would be only 3 immersions and 6 sanctifications.'], { gap: 48, weight: 600 });
+    },
+  },
+
+  'yoma-045a-s06': {
+    alt: 'Which arrangements of wood burn on the altar. Rabbi Yehuda: the large one and the one for incense, two every day and three on Yom Kippur. Rabbi Yosei adds one for keeping the fire, three and four. Rabbi Meir adds one for limbs and fats not consumed in the evening, four and five. All add one more on Yom Kippur.',
+    draw() {
+      const flame = (x, y, fill) => `<path d="M${x} ${y - 32}C${x + 2} ${y - 14} ${x + 22} ${y - 10} ${x + 20} ${y + 8}C${x + 18} ${y + 22} ${x - 18} ${y + 22} ${x - 20} ${y + 8}C${x - 21} ${y - 4} ${x - 14} ${y - 8} ${x - 13} ${y - 20}C${x - 6} ${y - 16} ${x - 5} ${y - 12} ${x - 5} ${y - 8}C${x + 1} ${y - 14} ${x + 2} ${y - 22} ${x} ${y - 32}Z" fill="${fill}"/>` + path(`M${x - 30} ${y + 28}L${x + 30} ${y + 16}M${x - 30} ${y + 16}L${x + 30} ${y + 28}`, { sw: 8 });
+      const X = [560, 780, 1000];
+      return title('How many arrangements of wood on the altar?')
+        + ['R. Yehuda', 'R. Yosei', 'R. Meir'].map((s, i) => text(X[i], 160, s, { anchor: 'middle', weight: 700, size: 32 })).join('')
+        + [0, 1, 2, 3, 4].map(r => card(36, 184 + r * 84, 1128, 76)).join('')
+        + [['The large arrangement', [1, 1, 1]], ['For the incense', [1, 1, 1]], ['To keep the fire going', [0, 1, 1]], ['For limbs left from evening', [0, 0, 1]], ['Added today, Yom Kippur', [1, 1, 1]]].map(([s, u], r) => text(60, 234 + r * 84, s, { size: 34, weight: 600, fill: r === 4 ? '#8a5f00' : INK })
+          + u.map((v, i) => { const x = X[i], y = 224 + r * 84; return v ? flame(x, y, r === 4 ? GOLD : RED) : text(x, y + 10, 'no', { anchor: 'middle', fill: MUTED, size: 32 }); }).join('')).join('')
+        + text(60, 646, 'Every day', { weight: 700 }) + [2, 3, 4].map((n, i) => text(X[i], 650, n, { anchor: 'middle', size: 44, weight: 700, fill: RED })).join('')
+        + text(60, 700, 'Yom Kippur', { weight: 700, fill: '#8a5f00' }) + [3, 4, 5].map((n, i) => text(X[i], 704, n, { anchor: 'middle', size: 44, weight: 700, fill: '#8a5f00' })).join('')
+        + text(60, 762, 'R. Yehuda and R. Yosei: leftover limbs go back on the large one.', { size: 32, weight: 600 });
+    },
+  },
+
+  'yoma-051b-s03': {
+    alt: 'The Sanctuary from above, west at the left with the curtain, and the entrance from the east. The table is in the north, the menorah in the south and the golden altar between them, drawn slightly toward the east. Rabbi Yehuda: he walks between the altar and the menorah; there are two curtains, the outer open at the south and the inner at the north. Rabbi Meir: between the table and the altar, to an opening in the north. Some say, and Rav Chisda says it is Rabbi Yosei: between the table and the north wall.',
+    draw() {
+      const way = (d, fill) => path(d, { stroke: fill, sw: 8, arrow: true });
+      return title('By which path does he walk to the curtain?')
+        + rect(160, 110, 880, 440, CARD, { sw: 10 }) + rect(1034, 270, 12, 120, CARD, { sw: 0 })
+        + curtain(200, 122, 540) + `<text transform="translate(130 330) rotate(-90)" text-anchor="middle" font-size="32" font-weight="700" fill="${RED}">Curtain</text>`
+        + rect(420, 206, 190, 74, '#c89b5a') + text(515, 255, 'Table', { anchor: 'middle', weight: 700 })
+        + rect(580, 300, 100, 80, GOLD) + text(630, 351, 'Altar', { anchor: 'middle', weight: 700, size: 32 })
+        + rect(420, 430, 190, 60, GOLD) + text(515, 472, 'Menorah', { anchor: 'middle', weight: 700 })
+        + way('M1130 316H960V164H246', GREEN) + way('M1130 330H750Q720 330 700 290H560Q530 318 480 318H300L246 230', BLUE) + way('M1130 346H750Q720 346 700 408H560Q520 390 480 390H300L246 470', RED)
+        + text(1110, 250, 'East', { size: 30, weight: 600, anchor: 'middle' }) + north(1110, 420)
+        + [['Between table and wall: “some say”; Rav Chisda: R. Yosei', GREEN], ['Between table and altar: R. Meir', BLUE], ['Between altar and menorah: R. Yehuda', RED]].map(([s, c], i) => dot(76, 576 + i * 41, 14, c) + text(108, 588 + i * 41, s, { weight: 700, fill: c })).join('')
+        + lines(60, 712, ['R. Yehuda: two curtains, the outer open at the south, the inner north.', 'R. Meir, R. Yosei: north. R. Meir avoids the way by the wall: the', 'tables block it, or it is not proper before the Shechina.'], { weight: 600, size: 31, gap: 34 });
+    },
+  },
+
+  'yoma-052a-s01': {
+    alt: 'The hundred cubits of the Sanctuary building in the order the Mishnah lists them: wall of the Entrance Hall 5, Entrance Hall 11, wall of the Sanctuary 6, its length 40, the partition 1, the Holy of Holies 20, wall of the Sanctuary 6, the chamber 6, and wall of the chamber 5. The one cubit of the partition is marked: the doubt is whether its holiness is like the inside or like the outside.',
+    draw() {
+      const parts = [[5, INK, 'Wall of the Entrance Hall'], [11, SAND, 'Entrance Hall'], [6, INK, 'Wall of the Sanctuary'], [40, '#fff', 'Sanctuary'], [1, RED, 'Partition'], [20, '#cfdce4', 'Holy of Holies'], [6, INK, 'Wall of the Sanctuary'], [6, SAND, 'Chamber'], [5, INK, 'Wall of the chamber']];
+      let x = 60, bar = '';
+      for (const [n, fill] of parts) { const w = n * 10.8; bar += rect(x, 130, w, 150, fill, { sw: 3 }) + (n > 1 ? text(x + w / 2, 219, n, { anchor: 'middle', size: 36, weight: 700, fill: fill === INK ? '#fff' : INK }) : ''); x += w; }
+      const px = 60 + 62.5 * 10.8;
+      return title('A hundred cubits, and one in doubt')
+        + bar + path(`M${px} 360V300`, { stroke: RED, sw: 7, arrow: true }) + text(px, 398, 'The partition: 1 cubit', { anchor: 'middle', weight: 700, fill: RED })
+        + text(395, 326, 'Sanctuary', { anchor: 'middle', weight: 700 }) + text(900, 326, 'Holy of Holies', { anchor: 'middle', weight: 700 })
+        + lines(173, 326, ['Entrance', 'Hall'], { anchor: 'middle', size: 30, weight: 600, gap: 36 }) + text(1050, 366, 'Chamber', { anchor: 'middle', size: 30, weight: 600 }) + text(1140, 420, 'dark: walls', { anchor: 'end', size: 30, fill: MUTED })
+        + lines(60, 476, ['R. Natan: the Sages did not decide about this cubit.', 'Ravina: is it that the verse gives 40 and 20, and we do not', 'know which of them includes it? But the Mishnah counts it', 'separately: 5 + 11 + 6 + 40 + 1 + 20 + 6 + 6 + 5 = 100.'], { gap: 48, weight: 600 })
+        + lines(60, 692, ['So the doubt is its holiness: is it like the inside,', 'or like the outside?'], { gap: 48, weight: 700, fill: RED });
+    },
+  },
+
+  'yoma-055a-s03': {
+    alt: 'How the High Priest counts the sprinklings. Rabbi Meir: one, one and one, one and two, up to one and seven. Rabbi Yehuda: one, one and one, two and one, up to seven and one. They do not disagree: each follows the way of counting in his own place.',
+    draw() {
+      const N = ['one', 'two', 'three', 'four', 'five', 'six', 'seven'];
+      const col = (x, who, say) => card(x, 106, 550, 484) + text(x + 28, 156, who, { weight: 700, size: 38 }) + dot(x + 48, 196, 16, RED) + text(x + 84, 208, 'one', { weight: 700, fill: RED })
+        + N.map((n, i) => dot(x + 48, 246 + i * 50, 16, BLUE) + text(x + 84, 258 + i * 50, say(n), { weight: 600 })).join('');
+      return title('Counting: one sprinkled up, seven down')
+        + col(36, 'R. Meir', n => `one and ${n}`) + col(614, 'R. Yehuda', n => `${n} and one`)
+        + text(60, 646, 'No dispute: each counts the way people count in his place.', { weight: 700, size: 34 })
+        + lines(60, 692, ['Why count the first each time? R. Elazar: so he will not err.', 'R. Yochanan: it is learned from the extra word “he shall sprinkle”.', 'They differ if he did not count and did not err.'], { size: 32, gap: 41, weight: 500 });
+    },
+  },
+
+  'yoma-067a-s01': {
+    alt: 'The road from Jerusalem to the cliff in three opinions. Rabbi Meir: ten booths and twelve mil; Rashi puts the booths one mil apart, with two mil from the last booth to the cliff. Rabbi Yehuda: nine booths and ten mil. Rabbi Yosei: five booths and ten mil.',
+    draw() {
+      const x0 = 80, u = 86;
+      const booth = (x, y) => `<path d="M${x - 24} ${y}V${y - 30}L${x} ${y - 52}L${x + 24} ${y - 30}V${y}Z" fill="${GOLD}" stroke="${INK}" stroke-width="4" stroke-linejoin="round"/>`;
+      const road = (y, who, what, len, at) => text(60, y - 96, who, { weight: 700, size: 38 }) + text(270, y - 96, what, { weight: 600 }) + path(`M${x0} ${y}H${x0 + len * u}`, { sw: 8 })
+        + rect(x0 - 36, y - 46, 36, 50, BLUE, { sw: 3 }) + at.map(a => booth(x0 + a * u, y)).join('') + `<path d="M${x0 + len * u} ${y - 4}V${y + 44}H${x0 + len * u + 34}V${y - 60}Z" fill="${RED}"/>`;
+      return title('How many booths on the way to the cliff?')
+        + road(250, 'R. Meir', '10 booths, 12 mil', 12, [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]) + road(430, 'R. Yehuda', '9 booths, 10 mil', 10, [1, 2, 3, 4, 5, 6, 7, 8, 9]) + road(610, 'R. Yosei', '5 booths, 10 mil', 10, [1, 2, 3, 4, 5].map(i => i * 10 / 6))
+        + text(1026, 296, '2 mil', { anchor: 'middle', weight: 700, fill: RED, size: 32 })
+        + rect(60, 660, 24, 32, BLUE, { sw: 3 }) + text(98, 688, 'Jerusalem', { size: 32 }) + rect(300, 660, 24, 32, RED, { sw: 0 }) + text(338, 688, 'the cliff', { size: 32 })
+        + text(1140, 688, 'R. Meir spaced by Rashi, others drawn evenly', { size: 30, anchor: 'end', fill: MUTED })
+        + text(60, 752, 'R. Yosei: by means of an eiruv. R. Meir: the last escort watches from afar.', { weight: 600, size: 31 });
+    },
+  },
 };

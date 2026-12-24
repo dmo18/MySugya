@@ -1,6 +1,6 @@
 // Kiddushin diagrams, one per sugya id. Every fact is from that sugya's Gemara
 // or from Rashi on it (named in the picture).
-import { INK, CARD, MUTED, RED, BLUE, STONE, text, lines, title, rect, card, dot, path, person, sheep } from './kit.mjs';
+import { INK, CARD, MUTED, RED, BLUE, GREEN, STONE, text, lines, title, rect, card, dot, path, person, sheep } from './kit.mjs';
 
 export default {
   'kiddushin-055a-s01': {
@@ -66,6 +66,20 @@ export default {
         + [16, 18, 20, 22, 24].map(a => path(`M${x(a)} 130V480`, { stroke: STONE, sw: 3 }) + text(x(a), 522, a, { anchor: 'middle', size: 36, weight: 600, fill: MUTED })).join('')
         + bar(180, 16, 22, 'First version', BLUE) + bar(350, 18, 24, 'Second version', RED) + text(60, 522, 'Age', { size: 36, weight: 600, fill: MUTED })
         + lines(60, 590, ['R. Yehuda and R. Nechemya: same two ranges, on “train a child”.', 'Rashi’s main explanation: the years to teach him with reproof.', 'His other explanation: the years to marry him off.'], { size: 34, gap: 56, weight: 600 });
+    },
+  },
+
+  'kiddushin-064b-s02': {
+    alt: 'In each row, four daughters in order of age, as an example: two from the first wife, then two from the second. He betrothed “the elder”: Rabbi Meir forbids all but the youngest of all; Rabbi Yosei permits all but the oldest of all. He betrothed “the younger”: Rabbi Meir forbids all but the oldest of all; Rabbi Yosei permits all but the youngest of all.',
+    draw() {
+      const X = [500, 650, 870, 1020];
+      const row = (y, who, forb) => text(60, y + 12, who, { weight: 700, size: 36 }) + X.map((x, i) => `<g transform="translate(${x} ${y}) scale(.72)">${person(0, 8, forb[i] ? RED : GREEN)}</g>`).join('');
+      const block = (y, quote, m, j) => card(36, y, 1128, 266) + text(60, y + 48, quote, { weight: 700, size: 34 }) + row(y + 118, 'R. Meir', m) + row(y + 212, 'R. Yosei', j);
+      return title('Which daughter did he betroth?')
+        + text(575, 126, 'Older group', { anchor: 'middle', weight: 700, size: 32 }) + text(945, 126, 'Younger group', { anchor: 'middle', weight: 700, size: 32 })
+        + block(144, '“My elder daughter”, and he does not know which', [1, 1, 1, 0], [1, 0, 0, 0]) + block(424, '“My younger daughter”, and he does not know which', [0, 1, 1, 1], [0, 0, 0, 1])
+        + dot(76, 733, 16, RED) + text(106, 745, 'forbidden', { weight: 700, fill: RED }) + dot(306, 733, 16, GREEN) + text(336, 745, 'permitted', { weight: 700, fill: GREEN })
+        + text(1140, 745, 'Example: two in each group, oldest first', { size: 32, anchor: 'end', fill: MUTED });
     },
   },
 };
