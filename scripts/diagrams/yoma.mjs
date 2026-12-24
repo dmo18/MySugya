@@ -463,4 +463,87 @@ export default {
         + text(60, 752, 'R. Yosei: by means of an eiruv. R. Meir: the last escort watches from afar.', { weight: 600, size: 31 });
     },
   },
+
+  'yoma-002a-s04': {
+    alt: 'A square with north at the top. The priest who will burn the red heifer stays in a chamber in the northeast corner: north, because the heifer is called a sin offering and a sin offering needs the north, and east, because of the verse “toward the front of the Tent of Meeting”.',
+    draw() {
+      return title('The red heifer priest: why the northeast?')
+        + rect(330, 150, 400, 330, CARD, { sw: 8 }) + rect(570, 150, 160, 120, RED, { sw: 8 }) + text(650, 222, 'Chamber', { anchor: 'middle', weight: 700, fill: '#fff', size: 30 })
+        + text(530, 136, 'north', { anchor: 'middle', weight: 700, fill: BLUE }) + text(530, 526, 'south', { anchor: 'middle', fill: MUTED, weight: 600 }) + text(312, 326, 'west', { anchor: 'end', fill: MUTED, weight: 600 }) + text(752, 326, 'east', { weight: 700, fill: GREEN })
+        + text(60, 588, 'North:', { weight: 700, fill: BLUE }) + text(190, 588, 'the heifer is called a sin offering, which needs the north.', { weight: 600 })
+        + text(60, 640, 'East:', { weight: 700, fill: GREEN }) + text(190, 640, '“toward the front of the Tent of Meeting”.', { weight: 600 })
+        + lines(60, 706, ['Why? So that he has a reminder. Rashi: the heifer itself', 'is not slaughtered in the north, but on the Mount of Olives.'], { gap: 46, weight: 500 });
+    },
+  },
+
+  'yoma-004b-s02': {
+    alt: 'Two timelines from Sivan to the breaking of the tablets on the 17th of Tammuz. Rabbi Akiva: the Torah was given and Moses went up on the 7th of Sivan; 24 days of Sivan and 16 of Tammuz make forty. Rabbi Yosei HaGelili: the Torah was given on the 6th; the six days of separation are counted inside the forty, so it also ends on the 17th of Tammuz, not on the 23rd.',
+    draw() {
+      const x = d => 80 + (d - 5) * 22.5;
+      const mark = (d, y, s, o = {}) => path(`M${x(d)} ${y}V${y + 26}`, { sw: 5, stroke: o.fill || INK }) + text(x(d), y + 60, s, { anchor: 'middle', weight: 700, size: 32, ...o });
+      const seg = (a, b, y, fill, s, dark) => rect(x(a), y, x(b) - x(a), 70, fill, { sw: 3 }) + text((x(a) + x(b)) / 2, y + 46, s, { anchor: 'middle', weight: 700, size: 32, fill: dark ? '#fff' : INK });
+      return title('Forty days, to the 17th of Tammuz')
+        + text(60, 142, 'R. Akiva: the Torah was given on 7 Sivan', { weight: 700, size: 36 })
+        + seg(7, 31, 166, BLUE, '24 days of Sivan', true) + seg(31, 47, 166, '#cfdce4', '16 of Tammuz') + mark(7, 236, '7 Sivan') + mark(47, 236, '17 Tammuz', { fill: RED })
+        + text(60, 380, 'R. Yosei HaGelili: the Torah was given on 6 Sivan', { weight: 700, size: 36 })
+        + dot(x(6), 439, 13, RED) + text(60, 534, '6 Sivan: given; 7 Sivan: he goes up', { weight: 700, size: 32 }) + path(`M${x(7)} 474V500`, { sw: 5 }) + seg(7, 13, 404, GOLD, '6 days') + seg(13, 47, 404, BLUE, 'the rest of the forty', true) + path(`M${x(6)} 474V500`, { sw: 5, stroke: RED }) + mark(47, 474, '17 Tammuz', { fill: RED })
+        + lines(60, 612, ['Problem: six days of separation and then forty would end', 'on 23 Tammuz, but the tablets were broken on the 17th.'], { gap: 46, weight: 500 })
+        + text(60, 716, 'He answers: the six days are part of the forty.', { weight: 700, fill: RED, size: 38 });
+    },
+  },
+
+  'yoma-15a-s03': {
+    alt: 'The altar from above, twice, with north at the top. The daily offering’s blood goes on the northeast corner and the southwest corner. In the first drawing each corner gets one placement that covers two sides. In the second, Rabbi Shimon Ish HaMitzpa’s, the southwest corner gets two placements, first on the west and then on the south.',
+    draw() {
+      const L = (x, y, dx, dy) => path(`M${x + dx * 90} ${y}H${x}V${y + dy * 90}`, { stroke: RED, sw: 16 });
+      const alt = (x, who, sw) => card(x, 106, 550, 420) + lines(x + 28, 156, who, { weight: 700, size: 34 }) + rect(x + 165, 210, 230, 230, STONE) + text(x + 280, 337, 'Altar', { anchor: 'middle', weight: 700 }) + L(x + 407, 198, -1, 1) + sw(x);
+      return title('Blood of the daily offering, on two corners')
+        + alt(36, ['The mishnah in Tamid'], x => L(x + 153, 452, 1, -1))
+        + alt(614, ['R. Shimon Ish HaMitzpa'], x => path(`M${x + 153} 350V440`, { stroke: RED, sw: 16 }) + path(`M${x + 165} 452H${x + 255}`, { stroke: BLUE, sw: 16 }) + text(x + 132, 402, '1 west', { anchor: 'end', weight: 700, fill: RED, size: 32 }) + text(x + 210, 500, '2 south', { anchor: 'middle', weight: 700, fill: BLUE, size: 32 }))
+        + north(1100, 330)
+        + lines(60, 580, ['Northeast: one placement covers two sides, like a burnt offering.', 'Southwest, by R. Shimon: two placements, like a sin offering.', 'His reason: “one goat for a sin offering … besides the daily burnt', 'offering”. Do with the burnt offering an act of a sin offering.'], { gap: 50, weight: 600, size: 33 });
+    },
+  },
+
+  'yoma-020a-s02': {
+    alt: 'A night divided into three watches. The ashes are removed from the altar on Festivals from the first watch, on Yom Kippur from midnight, and on all other days at the rooster’s crow, or near it, before or after.',
+    draw() {
+      const x0 = 60, w = 1080, third = w / 3;
+      const pin = (x, y, fill) => path(`M${x} ${y}V276`, { stroke: fill, sw: 7, arrow: true });
+      return title('When are the ashes removed from the altar?')
+        + [0, 1, 2].map(i => rect(x0 + i * third, 130, third, 130, ['#4a5a78', '#39455f', '#4a5a78'][i], { sw: 3 }) + text(x0 + (i + .5) * third, 206, ['First watch', 'Second watch', 'Third watch'][i], { anchor: 'middle', weight: 700, fill: '#fff' })).join('')
+        + pin(x0 + third, 360, RED) + pin(x0 + w / 2, 460, GOLD) + pin(x0 + w - 60, 360, BLUE)
+        + lines(x0 + third - 20, 404, ['Festivals:', 'the first watch'], { weight: 700, fill: RED, anchor: 'end' }) + lines(x0 + w / 2, 506, ['Yom Kippur:', 'midnight'], { weight: 700, fill: '#8a5f00', anchor: 'middle' }) + lines(1140, 404, ['Other days:', 'the rooster’s crow,', 'or near it'], { weight: 700, fill: BLUE, anchor: 'end' })
+        + lines(60, 634, ['On Festivals the courtyard was full of Israel before the rooster crowed.', 'Rashi: the first watch is a third of the night.'], { gap: 50, weight: 600, size: 32 })
+        + text(60, 744, 'The rooster’s place on the bar is only for illustration.', { fill: MUTED, size: 30 });
+    },
+  },
+
+  'yoma-043a-s01': {
+    alt: 'Who may do each stage with the ashes of the red heifer. Gathering the ashes: a woman may, a minor may not. Putting the ashes in water: by the Sages a woman may and a minor may not; by Rabbi Yehuda a minor may and a woman may not. Sprinkling: by the Sages a minor may and a woman may not; by Rabbi Yehuda a woman may and a minor may not.',
+    draw() {
+      const cell = (x, y, on) => on ? dot(x, y, 24, GREEN) + path(`M${x - 11} ${y}l8 10l15 -19`, { stroke: '#fff', sw: 6 }) : text(x, y + 12, 'no', { anchor: 'middle', fill: RED, weight: 700, size: 34 });
+      const row = (y, who, w, m) => (who && text(520, y + 12, who, { weight: 600 })) + cell(860, y, w) + cell(1050, y, m);
+      return title('The red heifer’s ashes: who may do it?')
+        + text(860, 146, 'Woman', { anchor: 'middle', weight: 700 }) + text(1050, 146, 'Minor', { anchor: 'middle', weight: 700 })
+        + card(36, 166, 1128, 90) + text(60, 223, '1. Gathering the ashes', { weight: 700 }) + row(211, '', true, false)
+        + card(36, 270, 1128, 160) + lines(60, 340, ['2. Putting the ashes', 'in the water'], { weight: 700 }) + row(312, 'The Sages', true, false) + row(388, 'R. Yehuda', false, true)
+        + card(36, 444, 1128, 160) + lines(60, 514, ['3. Sprinkling', 'the water'], { weight: 700 }) + row(486, 'The Sages', false, true) + row(562, 'R. Yehuda', true, false)
+        + lines(60, 660, ['In the first two a non-priest is fit too; a deaf-mute and one', 'not of sound mind are not.'], { gap: 44, weight: 600, size: 32 })
+        + text(60, 756, 'The Gemara goes on to question the third stage.', { fill: MUTED, size: 32 });
+    },
+  },
+
+  'yoma-055a-s02': {
+    alt: 'A table of the sprinklings above and below for the bull and the goat. The verses give the goat one above and the bull seven below. From “as he did”, that all his acts be equal, the bull also gets one above and the goat also seven below.',
+    draw() {
+      const cell = (x, y, n, known) => rect(x, y, 330, 140, known ? CARD : '#cfdce4', { sw: 4, rx: 12 }) + text(x + 165, y + 66, n, { anchor: 'middle', size: 52, weight: 700, fill: known ? INK : BLUE }) + text(x + 165, y + 116, known ? 'from the verse' : 'learned', { anchor: 'middle', size: 32, weight: 600, fill: known ? MUTED : BLUE });
+      return title('How many above, and how many below?')
+        + text(465, 154, 'Bull', { anchor: 'middle', weight: 700, size: 40 }) + text(935, 154, 'Goat', { anchor: 'middle', weight: 700, size: 40 })
+        + text(60, 256, 'Above', { weight: 700, size: 38 }) + cell(300, 176, 'one', false) + cell(770, 176, 'one', true) + text(60, 442, 'Below', { weight: 700, size: 38 }) + cell(300, 362, 'seven', true) + cell(770, 362, 'seven', false)
+        + path('M758 246H646', { stroke: BLUE, sw: 8, arrow: true }) + path('M642 432H754', { stroke: BLUE, sw: 8, arrow: true })
+        + lines(60, 574, ['Why not learn within one animal, one place from the other?', 'Then the goat’s “below” would be one, and the bull’s “above” seven.'], { gap: 48, weight: 500, size: 33 })
+        + lines(60, 684, ['The verse says “as he did with the blood of the bull”:', 'all that he does with the two must be equal.'], { gap: 48, weight: 700, fill: BLUE });
+    },
+  },
 };
