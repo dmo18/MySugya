@@ -1,0 +1,211 @@
+{
+ "reviewId": "mc1-42b-c2",
+ "daf": "42b",
+ "pageReading": "Lines 1-3: Gemara asks that Rabbi Akiva's own objection (paid only from the ox's body, bring it to court) apply to him (question opens at the 42a catchword). 3-6: Rav Shmuel bar Rav Yitzchak: the owner slaughtered it first; still not paid. 6-8: then Rabbi Eliezer could say the same; yes, but Akiva thought Eliezer might have a better reason. 8-14: why Eliezer did not say it: his case (ox aiming at an animal, never subject to death) needs a verse, a slaughtered ox does not. 14-15: then for Akiva too no verse is needed (difficulty). 15-20: Rav Asi from Rabbi Yosei b. Chanina: one might think slave payment is from the best property as with tam injuring a person. 20-24: Rabbi Zeira: Akiva himself says from its body. 24-29: Rava: strictness about a slave might lead to payment from the best property. 29-41: baraita supporting Rava: two logical arguments to distinguish tam and muad, rejected by the strictness, so the verse clears him. 41-46: baraita, Akiva: verse compares woman to man, damages to heirs. 46-47: but Akiva says husband inherits. 47-49: Reish Lakish: only kofer, paid after death, so due and not held. 49-50: reason from the verse. 50-53: challenge from a baraita on a struck woman who miscarried, cut off in the freed maidservant case; line 53 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "ודאי הכי הוה"
+   },
+   "problem": "The difficulty 'for Rabbi Akiva too it is certainly so' is the unnamed Gemara. Rava speaks only from line 24, after Rav Asi.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "so we might have thought to make the owner exempt",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "ניחייב אצטריך קרא"
+   },
+   "problem": "The Gemara says we might have thought to make the owner liable, so a verse was needed to exclude that. The answer says exempt, which reverses it.",
+   "fix": "so we might have thought to make the owner liable, and a verse is needed to exclude this."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line not stated by the topic",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "אלא אמר רבא"
+   },
+   "problem": "The page gives Rava's explanation of why the verse is needed and states no halachic ruling that follows him. The bottom line is added.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "A Mishnah is taught in accordance with Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "תניא כותיה"
+   },
+   "problem": "The source introduced by תניא כותיה דרבא is a baraita, not a Mishnah.",
+   "fix": "A baraita is taught in accordance with Rava."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This became the accepted practice in later generations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47
+    ],
+    "quote": "לא אמר אלא בכופר"
+   },
+   "problem": "Nothing on the page or in Rashi says that Reish Lakish's distinction became accepted practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The first three explanations are challenged",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15
+    ],
+    "quote": "אלא אמר רב אסי"
+   },
+   "problem": "Before Rava only two explanations of Rabbi Akiva's verse are offered and rejected: Rav Shmuel bar Rav Yitzchak's and Rav Asi's. The summary itself says 'both'. The answer given for Rabbi Eliezer is not challenged as an explanation.",
+   "fix": "The first two explanations are challenged."
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says the opposite",
+   "quote": "he is obligated without a verse",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "בלא קרא מיפטר"
+   },
+   "problem": "מיפטר means he is exempt, not obligated.",
+   "fix": "when he went ahead and slaughtered it too, he is exempt without a verse,"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line",
+   "quote": "go to her heirs\" - and not to her husband",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "ולא צריך קרא"
+   },
+   "problem": "This line reads 'and no verse is needed. For Rabbi Akiva too, certainly'; the English belongs to Rashi entry 29.",
+   "fix": "and no verse is needed. \"For Rabbi Akiva too, certainly"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says the opposite",
+   "quote": "and he is exempted by the claim",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "ואינו נפטר בטענת"
+   },
+   "problem": "Rashi says he is not exempted by the claim 'bring it to court'; the 'not' is lost.",
+   "fix": "and he is not exempted by the claim \"bring it to court\","
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line",
+   "quote": "and no verse is needed. \"For Rabbi Akiva too, certainly",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "ליורשיה. ולא לבעלה"
+   },
+   "problem": "This line reads 'go to her heirs, and not to her husband. And he shall inherit her'; the English belongs to Rashi entry 15.",
+   "fix": "go to her heirs\" - and not to her husband. \"And he shall inherit her\" -"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 55,
+  "segmentsChecked": 21
+ },
+ "notChecked": [
+  "Exact Vilna letters against a printed page",
+  "Bava Batra reference page number beyond what Rashi prints",
+  "Rabbi Eliezer's own interpretation on 41b, which this packet does not show"
+ ]
+}

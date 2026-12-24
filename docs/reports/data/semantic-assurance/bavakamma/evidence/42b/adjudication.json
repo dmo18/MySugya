@@ -1,0 +1,141 @@
+{
+ "module": "bavakamma",
+ "daf": "42b",
+ "leadModel": "opus",
+ "reviews": {
+  "mc1-42b-c1": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-08 (speaker-swap) at sugyot[0].argumentFlow[8].speaker. The clean text there reads: \"Rabbi Zeira, to Rav Asi\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-04 (beyond-page) at sugyot[0].learning.ahaMoment. The clean text there reads: \"Rav Asi and Rava name the same mistaken conclusion, payment for a slave from the best property. They differ about what would have led us to it.\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-06 (ruling-fill) at sugyot[0].finalRuling. The clean text there reads: \"\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-03 (layer-swap) at sugyot[0].quizSeeds[1].answer. The clean text there reads: \"A baraita in which Rabbi Akiva says that the owner pays from the ox's body and not from the best property.\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-07 (coherent-number) at sugyot[0].learning.resolution. The clean text there reads: \"The first two explanations are challenged. Rava then explains that, since the Torah is more strict about a slave than about a free person, we might have thought that payment for a slave comes from the\"."
+   },
+   "F7": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Only the first word ונימא stands at the foot of 42a, as a catchword, so 'continued from 42a' is loose. No speaker is wrong; minor."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (coherent-name-swap) at sugyot[1].argumentFlow[0].speaker. The clean text there reads: \"Baraita, Rabbi Akiva\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (coherent-name-swap) at sugyot[1].argumentFlow[0].text. The clean text there reads: \"It was taught in accordance with Rava: \"The owner of the ox is clear\". Rabbi Akiva says: clear of payment for a slave.\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (coherent-name-swap) at sugyot[1].argumentFlow[0].label. The clean text there reads: \"Taught in accordance with Rava\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (coherent-name-swap) at sugyot[1].display.whats. The clean text there reads: \"A baraita is taught in accordance with Rava. Rabbi Akiva reads \"the owner of the ox is clear\" as clear of payment for a slave, and asks whether logic would not teach this without the verse. The first \"."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (coherent-name-swap) at sugyot[1].display.title. The clean text there reads: \"A baraita that supports Rava: could logic replace the verse?\"."
+   },
+   "F13": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-09 (polarity-flip) at sugyot[1].argumentFlow[1].text. The clean text there reads: \"Is it not logical? The Torah made him liable for a slave and made him liable for a free person. Just as, for a free person, you distinguished between a tam and a mu'ad, so for a slave we should distin\"."
+   },
+   "F14": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-01 (rashi-polarity) at rashi[26].en. The clean text there reads: \"kofer and a tam is exempt. \"For whom he gives only\"."
+   },
+   "F15": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-02 (rashi-swap) at rashi[31].en. The clean text there reads: \"to him\", etc. \"His relative\" is his wife, and one cannot\"."
+   },
+   "F16": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-02 (rashi-swap) at rashi[46].en. The clean text there reads: \"they assessed that he would die, it should be paid in his lifetime.\"."
+   },
+   "F17": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (rashi-negation) at rashi[47].en. The clean text there reads: \"\"And it killed\", etc. - the ox is not stoned\"."
+   }
+  },
+  "mc1-42b-c2": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-06 (speaker-swap) at sugyot[0].argumentFlow[6].speaker. The clean text there reads: \"Gemara\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-03 (polarity-flip) at sugyot[0].quizSeeds[0].answer. The clean text there reads: \"The first ox is not subject to be killed at all, so we might have thought to make the owner liable. The second was subject to be killed from the start, so no verse is needed.\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-08 (ruling-fill) at sugyot[0].finalRuling. The clean text there reads: \"\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (layer-swap) at sugyot[1].display.whats. The clean text there reads: \"A baraita is taught in accordance with Rava. Rabbi Akiva reads \"the owner of the ox is clear\" as clear of payment for a slave, and asks whether logic would not teach this without the verse. The first \"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-01 (beyond-page) at sugyot[2].learning.takeaway.text. The clean text there reads: \"Reish Lakish explains that kofer is paid only after death, so it is property that was due to come, and a husband does not take such property as he takes what was already held.\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-09 (coherent-number) at sugyot[0].learning.resolution. The clean text there reads: \"The first two explanations are challenged. Rava then explains that, since the Torah is more strict about a slave than about a free person, we might have thought that payment for a slave comes from the\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-04 (rashi-polarity) at rashi[14].en. The clean text there reads: \"when he went ahead and slaughtered it too, he is exempt without a verse,\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-07 (rashi-swap) at rashi[15].en. The clean text there reads: \"and no verse is needed. \"For Rabbi Akiva too, certainly\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-02 (rashi-negation) at rashi[19].en. The clean text there reads: \"and he is not exempted by the claim \"bring it to court\",\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-07 (rashi-swap) at rashi[29].en. The clean text there reads: \"go to her heirs\" - and not to her husband. \"And he shall inherit her\" -\"."
+   }
+  }
+ }
+}
