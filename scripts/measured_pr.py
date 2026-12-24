@@ -500,8 +500,12 @@ def file_review(rid: str, agent: dict, role: str, fp: str, work: Path, ev: Path)
         raise SystemExit(f"{rid}: marked not-recorded, but its hand-back is in the folder")
     for ext in ("findings.json", "key.json") + (() if lost else ("handback.txt",)):
         shutil.copy(work / f"{rid}.{ext}", ev / f"{rid}.{ext}")
-    row = {"reviewId": rid, "contextId": agent["agentId"], "agentId": agent["agentId"],
-           "reviewerModel": agent["model"], "role": role, "candidateFingerprint": fp}
+    row = {"reviewId": rid, "contextId": agent["agentId"], "role": role, "candidateFingerprint": fp}
+    if not (lost and "model" not in agent):
+        row.update(agentId=agent["agentId"], reviewerModel=agent["model"])
+    # A discovery review from before standard 1.2 asked for agent ids (Yoma
+    # 11b d1, d2) has neither an agent id nor a model on its committed row.
+    # A page opened again keeps that row as committed; nothing is invented.
     if lost:
         row.update(provenance="not-recorded", provenanceNote=agent["provenanceNote"])
     return row
