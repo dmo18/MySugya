@@ -1,0 +1,11 @@
+Ledger audit of Bava Kamma 61a, five topics. Ledger: /tmp/w/r/mc1-61a-l1/ledger.json
+Entries filled: 325 of 325 (277 semantic with quotes, 48 metadata with a note each).
+Claims quoted: 490, from the Vilna Gemara lines, Rashi entries and, for the background item and the continued speaker of topic 1 only, 60b lines 38 to 50.
+Defects recorded: S1 none, S2 none, S3 none, so there is no defect path to list. Stale content sweep: nothing found in any of the five topics.
+Checker result: PASS (ledger check run after the last edit).
+Remark 1, not a defect: "the part of the crop left for the poor" (glossary[4].en, summary, s05 display.whats, s05 prerequisiteKnowledge[0]) is a plain gloss of pe'ah; the words "for the poor" are not printed on this amud. Three of these four entries carry a note saying so; the summary entry does not.
+Remark 2, not a defect: s05 relatedSugyot[0].reason speaks of a baraita that stands on lines 30 to 31, in topic 3; the ledger quotes the shared word shelulit from inside topic 5 and says so in the note.
+Remark 3: topic 1's continuity field was empty in the template; I filled it (from 60b, lines 38 to 51) because the checker requires it before it accepts quotes from the previous amud.
+Remark 4: topics 1 to 4 end inside the amud and are marked COMPLETE; topic 5 is MID_SENTENCE, because line 40 breaks off at "for those" and line 41 is the catchword.
+Owner layers: I noticed no problem in the Sefaria English or the Hebrew layout, but this was a read for the ledger and not a full check of those layers.
+mc1-61a-l1
