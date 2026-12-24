@@ -1,0 +1,251 @@
+{
+ "reviewId": "mc1-54a-c1",
+ "daf": "54a",
+ "pageReading": "1-2: end of the exchange from 53b: for the Rabbis \"or\" is needed to separate ox from donkey; Rabbi Yehuda separates from the singular \"and falls\"; the Rabbis say \"and falls\" can mean many. 3-5: suggestion: general term and detail, so only ox and donkey. 5-8: \"the owner of the pit shall pay\" is a second general term, so all living things. 8-11: but then only what makes impure by contact and carrying, not birds. 11-16: reply that one detail would then do; refuted, since ox alone (altar) or donkey alone (firstborn) would mislead. 16-17: rather, \"the dead animal shall be his\": anything that can die. 17-19: can vessels die, for the Rabbis or Rabbi Yehuda? Breaking is their death. 20-23: and for Rav (fumes, not impact)? New vessels crack from fumes. 23-27: but the verse is needed for Rava's exemption for a disqualified consecrated ox. 27-29: rather, \"money he shall return to its owner\": anything with an owner; then vessels and people too? 29-33: ox and not a person, donkey and not vessels; for Rabbi Yehuda, who includes vessels, what does donkey exclude? 33-34: Rava: donkey of the pit for Rabbi Yehuda and sheep of lost property for everyone are difficult. 35-38: Mishnah: deaf, deranged or young ox, liable. If it means the owner's condition, is he exempt for a competent person's ox (said in surprise)? 38-39: Rabbi Yochanan: the ox itself is so. 40: catchword; what follows is left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew; P7",
+   "quote": "so that you do not say that he is not exempt until an ox and a donkey fall there together",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "דלא תימא אינו חייב עד שיפול שם שור וחמור ביחד"
+   },
+   "problem": "Rashi says \"not liable until\"; the English says \"not exempt until\", which reverses it.",
+   "fix": "so that you do not say that he is not liable until an ox and a donkey fall there together"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "so that you do not say that he is not exempt until an ox and a donkey fall there together",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "אינו חייב עד שיפול"
+   },
+   "problem": "The step reports Rashi with \"exempt\" where Rashi has \"liable\".",
+   "fix": "Rashi explains: so that you do not say that he is not liable until an ox and a donkey fall there together."
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation for the line; P7",
+   "quote": "why do I need it? \"New ones\" - new [vessels]. \"A disqualified",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     3
+    ],
+    "quote": "ובא האות והמופת"
+   },
+   "problem": "The English belongs to Rashi line 42. Line 3 gives the verse references: (Exodus 36), the sign and the wonder, the lion and the bear.",
+   "fix": "(Exodus 36), \"and the sign and the wonder comes\" (Deuteronomy 13), \"and the lion and the bear came\""
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation for the line; P7",
+   "quote": "(Exodus 36), \"and the sign and the wonder comes\" (Deuteronomy 13), \"and the lion and the bear came\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42,
+     42
+    ],
+    "quote": "למה לי: בחדתי. חדשים: שור"
+   },
+   "problem": "The English belongs to Rashi line 3. Line 42 ends the question about \"donkey\", explains \"new ones\" and opens the comment on the disqualified ox.",
+   "fix": "why do I need it? \"New ones\" - new [vessels]. \"A disqualified"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negative; P7",
+   "quote": "\"What is holy as a firstborn, no\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18,
+     18
+    ],
+    "quote": "שאין קדוש בבכורה לא"
+   },
+   "problem": "The Hebrew is \"what is NOT holy as a firstborn, no\"; the next line gives horses and camels as examples. The negative was dropped.",
+   "fix": "\"What is not holy as a firstborn, no\" -"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     11
+    ],
+    "quote": "אבל עופות לא"
+   },
+   "problem": "Nothing on the page speaks of doubts being treated stringently or of a general rule derived from here.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three questions about vessels are answered.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     23
+    ],
+    "quote": "כלים בני הבלא נינהו אמרי בחדתי"
+   },
+   "problem": "There are two questions about vessels on these lines (can vessels die; for Rav, can fumes harm them), each with its answer, not three. The topic's own account and steps also give two.",
+   "fix": "The two questions about vessels are answered."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     27
+    ],
+    "quote": "האי והמת יהיה לו מבעי ליה לכדרבא"
+   },
+   "problem": "The page states no halacha here. The topic is a search for a source, left unresolved on these lines, and the field only repeats an open question as a ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].display.hint",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].argumentFlow[3].label",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; two sages exchanged through the topic",
+   "quote": "For Rava, who includes vessels, \"ox\" still excludes a person, but the Gemara asks what \"donkey\" excludes. Rabbi Yehuda says that two words are difficult",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     34
+    ],
+    "quote": "אלא אמר רבא חמור דבור לרבי יהודה"
+   },
+   "problem": "Rava and Rabbi Yehuda are exchanged throughout the topic. Rabbi Yehuda is the one who includes vessels, and Rava is the one who says that \"donkey\" (for Rabbi Yehuda) and \"sheep\" (for everyone) are difficult. The page summary and the shown English have it right.",
+   "fix": "Exchange the two names in every listed field: Rabbi Yehuda includes vessels; Rava says the two words are difficult; the last step's speaker is Rava."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     29
+    ],
+    "quote": "א\"ה אפילו כלים ואדם נמי"
+   },
+   "problem": "The objection \"if so, even vessels and people\" is the unnamed Gemara's. Rava speaks only from line 33.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The baraita: if a deaf, deranged or young ox fell into the pit",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     35
+    ],
+    "quote": "נפל לתוכו שור חרש שוטה וקטן חייב"
+   },
+   "problem": "The line is a heading quoted from the Mishnah, as the topic's other fields and the shown English say, not a baraita.",
+   "fix": "The Mishnah: if a deaf, deranged or young ox fell into the pit, the owner of the pit is liable."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 421,
+  "rashiLinesChecked": 53,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page",
+  "What Elu Metziot and Bekhorot say, beyond what Rashi on this page reports"
+ ]
+}
