@@ -1,0 +1,126 @@
+{
+ "module": "bavakamma",
+ "daf": "52b",
+ "leadModel": "opus",
+ "reviews": {
+  "mc1-52b-c1": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-10 (ruling-fill) at sugyot[0].finalRuling. The clean text there reads: \"\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-03 (beyond-page) at sugyot[1].display.whats. The clean text there reads: \"Some say that the case of camels that come from time to time was never in doubt: he is negligent. The question was about a cover that can hold oxen but not came\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-04 (polarity-flip) at sugyot[1].display.hint. The clean text there reads: \"Can negligence about one danger make a person liable when the harm came in a different way?\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-07 (coherent-number) at sugyot[1].learning.coreMove. The clean text there reads: \"The Gemara tests the word \"since\" against each clause. The two clauses about the cover can be explained in other ways, but the teaching about the oxen shows one\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-05 (layer-swap) at sugyot[2].display.whats. The clean text there reads: \"The Gemara quotes the words \"it fell forward\" from the Mishnah. Rav says that \"forward\" means literally forward, and \"backward\" means literally backward. Rashi \"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-06 (speaker-swap) at sugyot[2].argumentFlow[1].speaker. The clean text there reads: \"Rav\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-02 (ruling-fill) at sugyot[2].finalRuling. The clean text there reads: \"\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-09 (rashi-negation) at rashi[2].en. The clean text there reads: \"etc., and camels are common\" - but the camels did not weaken it. Rather, it rotted from the inside,\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-01 (rashi-swap) at rashi[4].en. The clean text there reads: \"with your feet, hard, and checked that it had not rotted. \"And if camels are common\" - and they came\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-08 (rashi-polarity) at rashi[7].en. The clean text there reads: \"walking at night: even if it has sound senses, he is liable.\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-01 (rashi-swap) at rashi[8].en. The clean text there reads: \"\"One with sound senses\" - and it fell into it by day, he is exempt (this\"."
+   },
+   "F12": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Owner layer (Sefaria's English). The bold \"he is liable\" has no Hebrew word of its own in this segment, which quotes only לא כסהו כראוי; the law is right. Logged as minor; the page is not opened again for it."
+   }
+  },
+  "mc1-52b-c2": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-09 (rashi-negation) at rashi[2].en. The clean text there reads: \"etc., and camels are common\" - but the camels did not weaken it. Rather, it rotted from the inside,\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-03 (rashi-swap) at rashi[3].en. The clean text there reads: \"and an ox passed over it and it broke. \"You should have gone\" - regularly, and knocked on it\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-03 (rashi-swap) at rashi[7].en. The clean text there reads: \"walking at night: even if it has sound senses, he is liable.\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-01 (rashi-polarity) at rashi[8].en. The clean text there reads: \"\"One with sound senses\" - and it fell into it by day, he is exempt (this\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-07 (beyond-page) at sugyot[0].display.whats. The clean text there reads: \"The amud opens in the middle of a proof about a cover that was good enough for oxen but not for camels. If camels are common there, he is negligent. If they are\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (coherent-number) at sugyot[0].learning.ahaMoment. The clean text there reads: \"The two clauses are used to prove opposite things about the very same case: the first that he is exempt, and the second that he is liable.\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-04 (ruling-fill) at sugyot[0].finalRuling. The clean text there reads: \"\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-08 (polarity-flip) at sugyot[1].display.whats. The clean text there reads: \"Some say that the case of camels that come from time to time was never in doubt: he is negligent. The question was about a cover that can hold oxen but not came\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-02 (layer-swap) at sugyot[1].argumentFlow[6].text. The clean text there reads: \"Rather, is it not that the cover was good enough for oxen but not for camels? If camels are common, he is negligent, and if they are not common, it was beyond h\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-10 (layer-swap) at sugyot[2].display.whats. The clean text there reads: \"The Gemara quotes the words \"it fell forward\" from the Mishnah. Rav says that \"forward\" means literally forward, and \"backward\" means literally backward. Rashi \"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-06 (speaker-swap) at sugyot[2].argumentFlow[2].speaker. The clean text there reads: \"Rav\"."
+   }
+  }
+ }
+}
