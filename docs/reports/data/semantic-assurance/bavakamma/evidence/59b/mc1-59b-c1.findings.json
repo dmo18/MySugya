@@ -1,0 +1,276 @@
+{
+ "reviewId": "mc1-59b-c1",
+ "daf": "59b",
+ "pageReading": "Lines 1-15: The man (Eliezer Ze'eira, named at the foot of 59a) wears black shoes in Neharde'a and says he mourns for Jerusalem. The Exilarch's household take it for arrogance and lock him up. He asks what one pays for cutting kufra; he rejects both the value of kufra and the value of dates, and says \"by sixty\". Shmuel agrees and they release him. Lines 15-18: Rabbi Shimon's reason: appraisal on the field is for what needs the field; ripe produce does not, so it is paid as it is. Lines 18-23: Rav Huna bar Chiyya in the name of Rabbi Yirmeya bar Abba: Rav judged a case like Rabbi Meir (a wife who did not sign for the first buyer and signed for the second lost her ketubah; Rabbi Yehuda says she can claim she did it to please her husband) and ruled the halakha like Rabbi Shimon on ripe produce. Lines 23-25: Mishnah on a stack in another's field: without permission the field owner is exempt and the stack owner liable for injury; with permission the field owner is liable. Lines 25-27: Is this not like Rabbi? Rav Pappa: it is the guard of the threshing floors. Lines 28-31: Mishnah on fire: sent with a deaf-mute, shoteh or minor, exempt in human law and liable to Heaven; with a competent person, he is liable; of two who bring fire and wood the later is liable; the fanner is liable; if the wind fanned it all are exempt. Lines 32-34: Reish Lakish in the name of Chizkiyah: exempt only for a coal that the deaf-mute fanned, but liable for a flame, since his acts caused it. Rabbi Yochanan: exempt even for a flame, since the deaf-mute's tongs caused it, and not liable until he hands over gavza. The sentence is cut off; line 35 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, wrong line translated",
+   "quote": "done it for the first. Rather, she certainly made up her mind",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     3
+    ],
+    "quote": "בששים. עם הקרקע דהכל בכלל"
+   },
+   "problem": "This is the English of Rashi 10 (the ketubah). Rashi 3 says: after a time; by sixty, with the ground, since everything is included, for one who buys land with its fruit.",
+   "fix": "a time. \"By sixty\" - with the ground, for everything is included, since one who buys land with its fruit"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, wrong line translated",
+   "quote": "with the ground, for everything is included, since one who buys land with its fruit",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10,
+     10
+    ],
+    "quote": "למעבד לראשון אלא ודאי גמרה"
+   },
+   "problem": "This is the English of Rashi 3 (the unripe dates). Rashi 10 says she should have done it for the first; rather she certainly made up her mind.",
+   "fix": "done it for the first. Rather, she certainly made up her mind"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, says the opposite of the Hebrew",
+   "quote": "\"She did sign for him\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7,
+     7
+    ],
+    "quote": "לא חתמה לו"
+   },
+   "problem": "The Hebrew is negative: she did not sign for him.",
+   "fix": "\"She did not sign for him\" - a field that is set aside for [her] ketubah."
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, says the opposite of the Hebrew",
+   "quote": "the wood is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16,
+     16
+    ],
+    "quote": "את העצים חייב"
+   },
+   "problem": "The Hebrew says that the one who brought the wood is liable.",
+   "fix": "the wood is liable\" - for if not for the last one,"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].argumentFlow[6].label",
+    "sugyot[1].argumentFlow[6].speaker",
+    "sugyot[1].argumentFlow[6].text",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[1].answer",
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav judged a case like Rabbi Shimon, and ruled that the halakha is like Rabbi Meir",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "דן רב כר\"מ ופסק הלכתא כר\"ש"
+   },
+   "problem": "Rabbi Meir and Rabbi Shimon are exchanged through the whole topic. The ripe produce view is Rabbi Shimon's (lines 15, 22) and the ketubah view is Rabbi Meir's (line 20). Rav judged a case like Rabbi Meir and ruled the halakha like Rabbi Shimon. The page summary and the source link notes have it right.",
+   "fix": "Exchange the two names back in every listed field: Rabbi Shimon for ripe produce and the halakha, Rabbi Meir for the ketubah and the case Rav judged."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].visualizableElements[0].item",
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Of three who brought fire and wood, the second is liable",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     31
+    ],
+    "quote": "אחד הביא את האור ואחד הביא את העצים המביא את העצים חייב"
+   },
+   "problem": "The Mishnah speaks of two people, one who brought the fire and one who brought the wood. \"Three people\" (and \"the same three acts\") is wrong; there are two people and two acts.",
+   "fix": "Two in every place: \"a fire that two people make\", \"With two people\", \"the second of the two\", \"the same two acts\", \"Of two who brought fire and wood\"."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page, later practice",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     31
+    ],
+    "quote": "המביא את העצים חייב"
+   },
+   "problem": "Nothing on the page mentions the Rambam or a later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that without the last one, the first did nothing.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "דאי לאו אחרון קמא לא עביד מידי"
+   },
+   "problem": "This reason is Rashi's, not the Gemara's. Step 3 of the same topic credits Rashi.",
+   "fix": "Rashi explains that without the last one, the first did nothing."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "אמר ר\"ל משמיה דחזקיה לא שנו אלא שמסר לו גחלת וליבה אבל מסר לו שלהבת חייב"
+   },
+   "problem": "The words \"if he handed him a flame, he is liable\" continue the statement of Reish Lakish in the name of Chizkiyah. Rabbi Yochanan holds the opposite.",
+   "fix": "Reish Lakish, in the name of Chizkiyah"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "Even if he handed him a flame, he is obligated.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "אפילו מסר לו שלהבת פטור"
+   },
+   "problem": "Rabbi Yochanan says he is exempt.",
+   "fix": "Even if he handed him a flame, he is exempt."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "ורבי יוחנן אמר אפילו מסר לו שלהבת פטור"
+   },
+   "problem": "The dispute is undecided on this amud and the sentence is cut off, as the topic's own resolution says. The field must be empty; it also calls an open question a conclusion that the halakha follows.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-059b-l33].en"
+   ],
+   "severity": "S3",
+   "rule": "P10",
+   "quote": "unless he conveys branches",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-059b-l33",
+    "quote": "עַד שֶׁיִּמְסוֹר לוֹ גְּווֹזָא"
+   },
+   "problem": "The shown English gives gavza as branches, while Rashi on this amud (Rashi 18) explains it as thorns, and the write-up follows Rashi. The two may be the same material described differently.",
+   "fix": "thorns, if Rashi is followed",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 340,
+  "rashiLinesChecked": 19,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page; for example the pointed segment bavakamma-059b-l12 ends with the odd spelling וְשַׁבְקוּהּו where the printed line has ושבקוהו.",
+  "Statements about 59a beyond the context lines in the packet."
+ ]
+}
