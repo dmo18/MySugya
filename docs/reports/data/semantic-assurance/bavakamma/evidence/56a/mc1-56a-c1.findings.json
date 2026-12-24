@@ -1,0 +1,229 @@
+{
+ "reviewId": "mc1-56a-c1",
+ "daf": "56a",
+ "pageReading": "Line 1 ends the answer from 55b: the breached fence is an unstable wall. 1-6: bending a fellow's grain before a fire; if a common wind would reach it he should be liable in human law too, so it is an uncommon wind; Rav Ashi: it is about a concealed item, since he made it concealed in a fire. 6-8: hiring false witnesses; for himself he must pay, so it is for his fellow. 9-12: withholding testimony; two witnesses is obvious from the verse, so it is one witness. 12-24: are there no more cases? Purification water and cow, poison before an animal, fire sent with a deaf-mute, incompetent or minor, frightening a person, and the jug and camel (Rabbi Meir liable, the Sages exempt in human law and liable in the law of Heaven). 24-26: yes, there are many, but these were needed, since one might have said no liability even in the law of Heaven. 26-40: that thought is spelled out for the fence, the grain (uncommon wind, and Rav Ashi's covering), the false witnesses (teacher and student) and the silent witness (perhaps the other would have sworn falsely). 41-47: Mishnah, breached at night; Rabbah: provided it tunneled. If not, would he be liable? A sound wall: what should he have done? An unstable wall: then even tunneling is negligence at the start and accident at the end, which fits only the view that exempts. 47-49: so the Mishnah is a sound wall even without tunneling, and Rabbah spoke on the later clause (left in the sun or handed to a deaf-mute, incompetent or minor, liable), even if it tunneled. 50-53: it is all negligence, for he knew it would use any trick to get out. 53: Mishnah, robbers who took it out are liable. 54: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 says the opposite of the Hebrew (P7)",
+   "quote": "for he did cause him a loss, since it stands to be torn down",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "דלא אפסדיה דלמסתר קאי"
+   },
+   "problem": "Rashi says he did NOT cause him a loss, because the wall stands to be torn down. The English drops the negative.",
+   "fix": "for he did not cause him a loss, since it stands to be torn down"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation of the line (P7)",
+   "quote": "(Bava Metzia 42a), two versions in the Gemara of the view",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "ולפטור את המבעיר דפטור על טמון"
+   },
+   "problem": "The English does not belong to this line; it translates Rashi line 44. This line says that the one who lit the fire is exempted, since he is exempt for what is concealed.",
+   "fix": "and the one who lit the fire to be exempt, for he is exempt for what is concealed"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation of the line (P7)",
+   "quote": "and the one who lit the fire to be exempt, for he is exempt for what is concealed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "תרי לישני"
+   },
+   "problem": "The English does not belong to this line; it translates Rashi line 7. This line cites Bava Metzia 42a, two versions in the Gemara of Rav Yosef's view.",
+   "fix": "(Bava Metzia 42a), two versions in the Gemara of the view"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 says the opposite of the Hebrew (P7)",
+   "quote": "\"it was breached at night\", liable, is for example when the animal",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "נפרצה בלילה פטור כגון שחתרה"
+   },
+   "problem": "The Hebrew says exempt (פטור). The English says liable, and the next line gives the reason for an exemption (it was beyond his control).",
+   "fix": "\"it was breached at night\", exempt, is for example when the animal"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "אלא דמטיא ברוח שאינה מצויה ורב אשי אמר טמון אתמר"
+   },
+   "problem": "The uncommon-wind answer is the Gemara's own. Rav Ashi speaks only afterwards and gives a different explanation, a concealed item.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "The Gemara accepts two of its suggestions because human law would apply too.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "בדיני אדם נמי נחייב אלא דמטיא ברוח שאינה מצויה"
+   },
+   "problem": "The Gemara rejects these two suggestions (a common wind, hiring for himself) because human law would apply too. It does not accept them.",
+   "fix": "The Gemara rejects two of its suggestions because human law would apply too."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "Rashi explains that the Mishnah speaks of two.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "אם לא יגיד בתרי קא משתעי"
+   },
+   "problem": "Rashi's words are about the verse \"If he does not tell\", which speaks of two witnesses. No Mishnah is being explained here; the case itself is from a baraita.",
+   "fix": "Rashi explains that the verse speaks of two."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: The listed cases are not the whole number.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "אין מיהא איכא טובא והני אצטריכא ליה"
+   },
+   "problem": "The page states no halachic ruling here. The Gemara only explains why these cases were listed, so a bottom line claiming that the halacha follows it is invented.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "ובדיני שמים נמי לא ליחייב"
+   },
+   "problem": "Nothing in lines 26 to 40 speaks of later practice. The topic ends with \"it teaches us\".",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     53
+    ],
+    "quote": "הוציאוה לסטים לסטים חייבין"
+   },
+   "problem": "Nothing in lines 41 to 54 speaks of later practice. The amud ends with the quotation about robbers.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rabbah's statement appears in three forms.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     49
+    ],
+    "quote": "והוא שחתרה"
+   },
+   "problem": "The page gives Rabbah's statement in two forms only: \"provided that it tunneled\" (line 42) and \"even if it tunneled\" (line 49). The field itself goes on to list only two.",
+   "fix": "Rabbah's statement appears in two forms."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 658,
+  "rashiLinesChecked": 54,
+  "segmentsChecked": 25
+ },
+ "notChecked": [
+  "References to other tractates in Rashi (Gittin 53a, Sotah 2b, Bava Metzia 42a, page 29a) were compared with the printed Hebrew only, not looked up.",
+  "The countings of write-up fields include ids, types and link values."
+ ]
+}
