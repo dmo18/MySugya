@@ -1,0 +1,295 @@
+{
+ "reviewId": "mc1-58b-c1",
+ "daf": "58b",
+ "pageReading": "Line 1: end of a question continued from 58a (she should have been guarded), teiku. Lines 1-4: source of the Mishnah's assessment; Rav Mattana from 'and it feeds in another field'. Lines 4-5: needed to exclude the public domain. Lines 5-7: then it should have said 'his fellow's field' or 'another field'; 'in another field' teaches the assessment. Lines 7-8: perhaps all of it is for that. Lines 8-11: then it should be written with the payment; learn two things. Lines 11-14: how do we assess: Rabbi Yosei bar Chanina a se'ah in sixty, Rabbi Yannai a tarkav in sixty, Chizkiyah a stalk in sixty. Lines 14-18: objection from a baraita (a kav or two, as a small bed), answered 'in sixty'. Lines 18-19: baraita, not a kav, not a beit kor. Lines 19-22: Rav Pappa: kav in sixty kav benefits the damager, kor in sixty kor harms him. Lines 22-23: Rav Huna bar Manoach objects to the wording. Lines 23-27: he explains in the name of Rav Acha son of Rav Ika: a kav by itself benefits the injured party, a kav in a beit kor harms him, rather in sixty. Lines 28-33: cut palm: the Exilarch says 33 1/3 of 100 zuz, Rav Nachman says in sixty. Lines 33-34: Rava: said about damage by property, not by body. Lines 34-39: Abaye: is it from the vineyard baraita, which lacks 'sixty'? Lines 39-45: about an animal too it is taught so: sapling, first year two silver, two years old four (Rabbi Yosei, those who issue decrees in Jerusalem); young grain, Rabbi Yosei HaGelili by what is left, Sages before and after. Line 46: catchword; the discussion is open at the end.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "ש\"מ תרתי"
+   },
+   "problem": "The amud states no halacha here; it only derives two things from a verse, and the topic is analytical. The bottom line presents the write-up's own takeaway as a ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].argumentFlow[7].speaker",
+    "sugyot[1].argumentFlow[7].text",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Ika",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "א\"ר פפא ה\"ק אין שמין קב בששים קבים"
+   },
+   "problem": "The first explanation of the second baraita (kav in sixty kav, kor in sixty kor) is Rav Pappa's. Rav Ika is only named as the father of Rav Acha. The page summary says Rav Pappa correctly.",
+   "fix": "Rav Pappa"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].argumentFlow[9].speaker",
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name, P8",
+   "quote": "Rav Acha son of Rav Pappa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "משמיה דרב אחא בריה דרב איקא"
+   },
+   "problem": "Rav Huna bar Manoach speaks in the name of Rav Acha son of Rav Ika, not son of Rav Pappa.",
+   "fix": "Rav Acha son of Rav Ika"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "accepts one assessment because it benefits",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "אין שמין קב מפני שמשביחו ולא בית כור מפני שפוגמו"
+   },
+   "problem": "The baraita rejects both assessments: we do not assess a kav and not a beit kor. It accepts neither of them.",
+   "fix": "The second baraita rejects one assessment because it benefits \"him\" and another because it harms \"him\"."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "אלא בששים"
+   },
+   "problem": "Nothing on the amud speaks about the practice of later generations.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "the beit se'ah of the baraita",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "האי בית סאה דקתני במתני'"
+   },
+   "problem": "Rashi says the question is about the beit se'ah taught in our Mishnah, not in a baraita.",
+   "fix": "Rashi explains that the question is about the beit se'ah of the Mishnah."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "א\"ר יוסי בר חנינא סאה בששים סאין"
+   },
+   "problem": "The position 'a se'ah in sixty se'ah' is stated by Rabbi Yosei bar Chanina, not by the Gemara.",
+   "fix": "Rabbi Yosei bar Chanina"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "for a sapling in its first year, three silver coins; for one three years old, four silver coins",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     43
+    ],
+    "quote": "נטיעה בת שנתה שתי כסף בת שתי שנים ארבעה כסף"
+   },
+   "problem": "A first-year sapling is two silver coins, and the four silver coins are for a two-year-old sapling, not a three-year-old one.",
+   "fix": "for a sapling in its first year, two silver coins; for one two years old, four silver coins"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[1].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three and four silver coins",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "שתי כסף בת שתי שנים ארבעה כסף"
+   },
+   "problem": "The sums are two and four silver coins.",
+   "fix": "The two and four silver coins"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "in its first year or three years old",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42
+    ],
+    "quote": "בת שתי שנים"
+   },
+   "problem": "The older sapling is two years old.",
+   "fix": "in its first year or two years old"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "\"Because this harms the one who did the damage\" - because a person",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "אכלה קב אין שמין בששים קבים"
+   },
+   "problem": "The English belongs to Rashi line 36. This line says: it ate a kav, we do not assess in sixty kav.",
+   "fix": "it ate a kav, we do not assess in sixty kav."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "it ate a kav, we do not assess in sixty kav.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "מפני שפוגם מזיק. לפי שאדם"
+   },
+   "problem": "The English belongs to Rashi line 29. This line opens the comment on why a kor in sixty kor harms the one who did the damage.",
+   "fix": "\"Because this harms the one who did the damage\" - because a person"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 opposite of the Hebrew",
+   "quote": "the bare patch of a kav is noticeable in sixty kav",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "שאין קרחת קב ניכרת בששים קבים"
+   },
+   "problem": "The negative is dropped. Rashi says the bare patch of a kav is not noticeable in sixty kav, which is why this benefits the one who did the damage.",
+   "fix": "the bare patch of a kav is not noticeable in sixty kav."
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 opposite of the Hebrew",
+   "quote": "to be stringent with the one who did the damage",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49
+    ],
+    "quote": "להקל על המזיק"
+   },
+   "problem": "The Hebrew means to be lenient with the one who did the damage. The write-up of Rava's objection says leniency correctly.",
+   "fix": "to be lenient with the one who did the damage"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 478,
+  "rashiLinesChecked": 60,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "Hebrew letters against a scan of the printed page; outside sources for the shown English"
+ ]
+}
