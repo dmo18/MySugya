@@ -1,6 +1,6 @@
 // Kiddushin diagrams, one per sugya id. Every fact is from that sugya's Gemara
 // or from Rashi on it (named in the picture).
-import { INK, CARD, MUTED, RED, BLUE, text, lines, title, rect, card, dot, path, sheep } from './kit.mjs';
+import { INK, CARD, MUTED, RED, BLUE, STONE, text, lines, title, rect, card, dot, path, person, sheep } from './kit.mjs';
 
 export default {
   'kiddushin-055a-s01': {
@@ -33,6 +33,39 @@ export default {
       return title('A second man betroths her within the thirty days')
         + row(110, '“after thirty days”', false, 'She is betrothed to the second man', '', BLUE)
         + row(456, '“from now and after thirty days”', true, 'She is betrothed and not betrothed', 'Rashi: to both men', INK);
+    },
+  },
+
+  'kiddushin-007a-s01': {
+    alt: 'Three cases of a maneh. She says: give it to someone else and I am betrothed to you; betrothed to the giver, learned from a guarantor. He says: here is a maneh, be betrothed to someone else, whose agent he is (Rashi); betrothed to that other man, learned from a Canaanite slave. She says: give it to someone else and I am betrothed to him; betrothed to the one who received it, learned from both.',
+    draw() {
+      const row = (i, quote, [from, fill1], [to, fill2], res, law, note = '') => {
+        const y = 104 + i * 224;
+        return card(36, y, 1128, 212) + text(60, y + 44, quote, { weight: 700, size: 32 })
+          + person(110, y + 126, fill1) + text(156, y + 146, from, { size: 32, weight: 600, fill: fill1 })
+          + path(`M330 ${y + 136}H500`, { arrow: true }) + text(410, y + 118, 'maneh', { size: 30, anchor: 'middle' })
+          + person(556, y + 126, fill2) + text(602, y + 146, to, { size: 32, weight: 600, fill: fill2 })
+          + text(1140, y + 110, 'Betrothed to:', { size: 30, anchor: 'end', fill: MUTED }) + text(1140, y + 150, res, { size: 36, weight: 700, anchor: 'end', fill: RED })
+          + text(1140, y + 194, `From: ${law}`, { size: 30, anchor: 'end', fill: MUTED })
+          + (note && text(156, y + 192, note, { size: 30, fill: MUTED }));
+      };
+      return title('Who gives, who receives, who is betrothed?')
+        + row(0, 'She says: “Give a maneh to so-and-so, and I am betrothed to you”', ['the man', RED], ['so-and-so', BLUE], 'the man who gave', 'a guarantor')
+        + row(1, 'He says: “Here is a maneh, be betrothed to so-and-so”', ['the giver', BLUE], ['the woman', INK], 'so-and-so', 'a Canaanite slave', 'Rashi: so-and-so’s agent')
+        + row(2, 'She says: “Give a maneh to so-and-so, and I am betrothed to him”', ['the giver', BLUE], ['so-and-so', RED], 'so-and-so', 'both together');
+    },
+  },
+
+  'kiddushin-030a-s01': {
+    alt: 'Two bars of ages for “while your hand is on your son’s neck”. One version: from sixteen until twenty-two. Another version: from eighteen until twenty-four.',
+    draw() {
+      const x = a => 366 + (a - 16) * 95;
+      const bar = (y, from, to, name, fill) => text(60, y - 18, name, { weight: 700, size: 36, fill }) + rect(x(from), y, x(to) - x(from), 76, fill, { sw: 0, rx: 10 })
+        + text((x(from) + x(to)) / 2, y + 52, `${from} until ${to}`, { anchor: 'middle', fill: '#fff', weight: 700, size: 40 });
+      return title('“While your hand is on your son’s neck”')
+        + [16, 18, 20, 22, 24].map(a => path(`M${x(a)} 130V480`, { stroke: STONE, sw: 3 }) + text(x(a), 522, a, { anchor: 'middle', size: 36, weight: 600, fill: MUTED })).join('')
+        + bar(180, 16, 22, 'First version', BLUE) + bar(350, 18, 24, 'Second version', RED) + text(60, 522, 'Age', { size: 36, weight: 600, fill: MUTED })
+        + lines(60, 590, ['R. Yehuda and R. Nechemya: same two ranges, on “train a child”.', 'Rashi’s main explanation: the years to teach him with reproof.', 'His other explanation: the years to marry him off.'], { size: 34, gap: 56, weight: 600 });
     },
   },
 };

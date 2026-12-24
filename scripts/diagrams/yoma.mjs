@@ -1,11 +1,21 @@
 // Yoma diagrams, one per sugya id. Every fact is from that sugya's Gemara or
 // from Rashi on it (named in the picture); directions follow the text.
-import { INK, CARD, MUTED, RED, BLUE, GREEN, GOLD, STONE, text, lines, title, rect, card, dot, badge, path, north, curtain, person, walker, sun } from './kit.mjs';
+import { INK, CARD, MUTED, RED, BLUE, GREEN, SAND, GOLD, STONE, text, lines, title, rect, card, dot, badge, path, north, curtain, person, walker, sun, goat, crown } from './kit.mjs';
 
 const drop = (x, y, on) => `<path d="M${x} ${y - 30}C${x + 8} ${y - 14} ${x + 20} ${y - 4} ${x + 20} ${y + 9}A20 20 0 0 1 ${x - 20} ${y + 9}C${x - 20} ${y - 4} ${x - 8} ${y - 14} ${x} ${y - 30}Z" fill="${on ? BLUE : 'none'}" stroke="${on ? BLUE : '#b9ac93'}" stroke-width="3"/>`;
 const ramp = (x, y, w, h) => rect(x, y, w, h, '#e3dac6') + text(x - 14, y + h - 40, 'Ramp', { size: 32, weight: 600, anchor: 'end' });
 // A bull seen from above, tail at (x, y), body running down the page.
 const bull = (x, y, head) => `<g fill="${RED}"><path d="M${x} ${y + 24}q-16 -22 2 -44" stroke="${RED}" stroke-width="8" fill="none"/><ellipse cx="${x}" cy="${y + 110}" rx="46" ry="92"/>${head}</g>`;
+
+// The outer or golden altar from above with corner numbers, for two views side by side.
+const corners = (x, y, w, order, skip) => {
+  const at = { NE: [x + w, y], NW: [x, y], SW: [x, y + w], SE: [x + w, y + w] };
+  const legs = order.slice(1).map((c, i) => {
+    const [x1, y1] = at[order[i]], [x2, y2] = at[c], dx = Math.sign(x2 - x1), dy = Math.sign(y2 - y1);
+    return path(`M${x1 + dx * 36} ${y1 + dy * 36}L${x2 - dx * 38} ${y2 - dy * 38}`, { arrow: true });
+  }).join('');
+  return rect(x, y, w, w, GOLD) + legs + order.map((c, i) => badge(...at[c], i + 1, c === skip ? RED : INK)).join('');
+};
 
 export default {
   'yoma-008a-s02': {
@@ -199,6 +209,132 @@ export default {
         + sun(190, 480) + lines(190, 590, ['Afternoon sun,', 'from the west'], { anchor: 'middle', fill: RED, weight: 600, size: 32 })
         + north(1110, 270)
         + lines(60, 706, ['“Two for the day”: opposite the day.', 'Rashi: in the morning, far from the high east wall and its shadow.'], { gap: 50, weight: 600 });
+    },
+  },
+
+  'yoma-025a-s01': {
+    alt: 'The Chamber of Hewn Stone from above, split in two. The lottery circle is in the east, in the sacred half; the elder sits in the west, in the non-sacred half. One doorway opens to each side.',
+    draw() {
+      let ring = '';
+      for (let i = 0; i < 12; i++) ring += dot(760 + 88 * Math.cos(i * Math.PI / 6), 350 + 88 * Math.sin(i * Math.PI / 6), 17, BLUE);
+      return title('Abaye: a chamber half sacred, half not')
+        + rect(200, 140, 400, 410, CARD, { sw: 0 }) + rect(600, 140, 400, 410, '#dfe7ec', { sw: 0 })
+        + path('M200 290V140H1000V290M1000 410V550H200V410', { sw: 14 }) + path('M600 147V543', { stroke: MUTED, dash: '14 10' })
+        + text(400, 200, 'Not sacred', { anchor: 'middle', weight: 700, size: 36, fill: RED }) + text(800, 200, 'Sacred', { anchor: 'middle', weight: 700, size: 36, fill: BLUE })
+        + person(420, 350, RED) + lines(420, 440, ['The elder sits', 'in the west'], { anchor: 'middle', weight: 600 })
+        + ring + lines(760, 340, ['The', 'lottery'], { anchor: 'middle', weight: 600, size: 32, gap: 38 }) + text(790, 500, 'in the east', { anchor: 'middle', weight: 600 })
+        + path('M190 350H70', { stroke: RED, sw: 7, arrow: true }) + lines(60, 410, ['Doorway'], { size: 30, fill: RED, weight: 600 })
+        + path('M1010 350H1130', { stroke: BLUE, sw: 7, arrow: true }) + lines(1020, 410, ['Doorway'], { size: 30, fill: BLUE, weight: 600 })
+        + lines(60, 612, ['All sacred? No: only kings of David’s house may sit in the courtyard.', 'All non-sacred? No: the lottery must be “in the house of God”.'], { size: 32, gap: 48, weight: 600 })
+        + text(60, 752, 'The walls the doorways are in are only for illustration.', { size: 30, fill: MUTED });
+    },
+  },
+
+  'yoma-037a-s05': {
+    alt: 'Three ways to put lots on the two goats. Two lots on each: no. Both the Lord’s and Azazel’s lot on each: no. One lot for the Lord on one goat and one lot for Azazel on the other: yes.',
+    draw() {
+      const tile = (x, y, s) => rect(x, y, 134, 50, '#e9d3a4', { sw: 3, rx: 8 }) + (s ? text(x + 67, y + 36, s, { anchor: 'middle', size: 30, weight: 600 }) : '');
+      const panel = (i, head, lots, res, fill) => {
+        const x = 36 + i * 382;
+        return card(x, 110, 364, 540) + lines(x + 182, 160, head, { anchor: 'middle', weight: 700, gap: 40 })
+          + lots.map((l, j) => goat(x + 120, 310 + j * 170, 0.95) + l.map((s, k) => tile(x + 208, 292 + j * 170 + (k - (l.length - 1) / 2) * 60 - 6, s)).join('')).join('')
+          + text(x + 182, 620, res, { anchor: 'middle', weight: 700, fill, size: 40 });
+      };
+      return title('How are the two lots placed?')
+        + panel(0, ['Two lots', 'on each goat?'], [['', ''], ['', '']], 'No', RED)
+        + panel(1, ['Both kinds', 'on each goat?'], [['Lord', 'Azazel'], ['Lord', 'Azazel']], 'No', RED)
+        + panel(2, ['One lot', 'on each goat'], [['Lord'], ['Azazel']], 'Yes', GREEN)
+        + lines(60, 704, ['“One lot for the Lord and one lot for Azazel.”', '“Lots”: the two are alike in material and in size.'], { gap: 50, weight: 600 });
+    },
+  },
+
+  'yoma-039a-s02': {
+    alt: 'Table. In the forty years of Shimon HaTzaddik the lot came up in the right hand, the crimson strip turned white, the western lamp burned, the altar fire grew strong, and there was blessing in the omer, the two loaves and the showbread. From then onward the first four happened only sometimes, and a curse was sent into the omer, the loaves and the showbread.',
+    draw() {
+      const rows = [['The lot', 'in the right hand', 'sometimes right,', 'sometimes left'], ['Crimson strip', 'turned white', 'sometimes white,', 'sometimes not'], ['Western lamp', 'kept burning', 'sometimes burned,', 'sometimes went out'], ['Altar fire', 'grew strong', 'sometimes strong,', 'sometimes not'], ['Omer, two loaves,', 'blessing', 'curse', '']];
+      return title('Shimon HaTzaddik’s forty years, and after')
+        + rect(396, 112, 366, 660, '#e4ebdc', { sw: 0, rx: 16 }) + rect(778, 112, 386, 660, '#f1dfd6', { sw: 0, rx: 16 })
+        + text(579, 164, 'His forty years', { anchor: 'middle', weight: 700, size: 36, fill: GREEN }) + text(971, 164, 'From then onward', { anchor: 'middle', weight: 700, size: 36, fill: RED })
+        + rows.map(([a, b, c, d], i) => {
+          const y = 190 + i * 116;
+          return path(`M40 ${y}H1160`, { stroke: STONE, sw: 3 }) + (i === 4 ? lines(48, y + 52, [a, 'showbread'], { weight: 700, size: 32 }) : text(48, y + 70, a, { weight: 700, size: 36 }))
+            + text(579, y + 70, b, { anchor: 'middle', weight: 600, size: 34 }) + (d ? lines(971, y + 50, [c, d], { anchor: 'middle', weight: 600, size: 34 }) : text(971, y + 70, c, { anchor: 'middle', weight: 600, size: 34 }));
+        }).join('');
+    },
+  },
+
+  'yoma-058b-s02': {
+    alt: 'Two routes around the golden altar, seen from above. Rabbi Akiva: southeast, southwest, northwest, northeast. Rabbi Yosei HaGelili: northeast, northwest, southwest, southeast. Neither starts at the corner he meets first, which Rashi says is the southwest for Rabbi Akiva and the northwest for Rabbi Yosei HaGelili.',
+    draw() {
+      const half = (x, name, order, first, way) => card(x, 110, 548, 500) + text(x + 24, 162, name, { size: 36, weight: 700 })
+        + curtain(x + 50, 200, 510) + corners(x + 190, 240, 230, order, first)
+        + text(x + 24, 582, way, { size: 31, weight: 600, fill: BLUE });
+      return title('Which corner of the golden altar is first?')
+        + half(36, 'R. Akiva', ['SE', 'SW', 'NW', 'NE'], 'SW', 'Rashi: he goes around to the left')
+        + half(616, 'R. Yosei HaGelili', ['NE', 'NW', 'SW', 'SE'], 'NW', 'Rashi: he goes around to the right')
+        + north(1110, 270)
+        + dot(76, 656, 20, RED) + text(110, 668, 'The corner he meets first, by Rashi. He does not start there:', { size: 32, weight: 600 })
+        + text(110, 712, '“and he shall go out to the altar”, until he is past the whole altar.', { size: 32 })
+        + text(110, 760, 'The curtain is on the west side.', { size: 32, fill: MUTED });
+    },
+  },
+
+  'yoma-059a-s07': {
+    alt: 'Pouring the leftover blood. The outer altar from above, with the Sanctuary to its west and the ramp to its south. First baraita: coming out of the Sanctuary he pours on the near western base, and coming down the ramp on the near southern base. Rabbi Yishmael: both on the west. Rabbi Shimon ben Yochai: both on the south; Rav Ashi explains that he holds the entrance is south of the altar. In his school they taught that Rabbi Yishmael too said both south.',
+    draw() {
+      const view = (y, who, a, b) => card(690, y, 474, 150) + text(714, y + 46, who, { weight: 700 }) + text(714, y + 90, `Inner blood: ${a}`, { size: 32, fill: BLUE, weight: 600 }) + text(714, y + 132, `Outer blood: ${b}`, { size: 32, fill: RED, weight: 600 });
+      return title('On which base is the leftover blood poured?')
+        + rect(40, 190, 90, 300, '#e3dac6') + `<text transform="translate(97 340) rotate(-90)" text-anchor="middle" font-size="34" font-weight="700" fill="${INK}">Sanctuary</text>`
+        + rect(320, 210, 270, 270, STONE) + text(455, 356, 'Outer altar', { anchor: 'middle', weight: 700 })
+        + rect(400, 480, 110, 150, '#e3dac6') + text(528, 566, 'Ramp', { size: 32, weight: 600 })
+        + path('M140 340H308', { stroke: BLUE, sw: 8, arrow: true }) + lines(148, 262, ['west', 'base'], { fill: BLUE, weight: 700 })
+        + path('M455 505V596H360V494', { stroke: RED, sw: 8, arrow: true }) + lines(228, 540, ['south', 'base'], { fill: RED, weight: 700 })
+        + north(84, 526)
+        + view(110, 'First baraita', 'west', 'south') + view(276, 'R. Yishmael', 'west', 'west') + view(442, 'R. Shimon ben Yochai', 'south', 'south')
+        + lines(60, 690, ['Drawn: the first baraita. Each time he pours on the base nearest him.', 'R. Shimon (Rav Ashi): the entrance is south of the altar, not as drawn.', 'In his school they taught that R. Yishmael too said: both south.'], { size: 32, gap: 41, weight: 600 });
+    },
+  },
+
+  'yoma-072b-s02': {
+    alt: 'Three crowns. The altar’s, which Rashi explains as priesthood: Aaron merited it and took it. The table’s, kingship: David merited it and took it. The ark’s, Torah: it still lies there, and whoever wishes may come and take it.',
+    draw() {
+      const col = (i, name, sign, who, fill) => {
+        const x = 36 + i * 382;
+        return card(x, 110, 364, 520) + crown(x + 182, 260, fill) + text(x + 182, 326, name, { anchor: 'middle', size: 40, weight: 700 })
+          + text(x + 182, 382, `Rashi: ${sign}`, { anchor: 'middle', size: 34, fill: MUTED, weight: 600 }) + lines(x + 182, 460, who, { anchor: 'middle', size: 34, weight: 600, gap: 46 });
+      };
+      return title('R. Yochanan: three crowns')
+        + col(0, 'The altar', 'priesthood', ['Aaron merited it', 'and took it'], '#d9d4c8') + col(1, 'The table', 'kingship', ['David merited it', 'and took it'], '#d9d4c8')
+        + col(2, 'The ark', 'Torah', ['Still lying there:', 'whoever wishes', 'may come', 'and take it'], GOLD)
+        + lines(60, 700, ['Is the ark’s crown worth less? No: “By me kings reign.”', 'Rashi: the one who makes kings is greater than the king.'], { gap: 50, weight: 600 });
+    },
+  },
+
+  'yoma-081a-s02': {
+    alt: 'Rabbi Yehoshua’s rule as a grid. Same impurity and same measure: they combine. Same impurity but different measure, same measure but different impurity, or neither the same: they do not combine.',
+    draw() {
+      const cell = (x, y, yes, eg) => rect(x, y, 440, 190, yes ? '#e4ebdc' : CARD, { stroke: SAND, sw: 3, rx: 12 })
+        + text(x + 220, y + 60, yes ? 'Combine' : 'Do not combine', { anchor: 'middle', size: 40, weight: 700, fill: yes ? GREEN : RED })
+        + lines(x + 220, y + 114, eg, { anchor: 'middle', size: 30, gap: 40 });
+      return title('R. Yehoshua: when do two halves combine?')
+        + text(480, 152, 'Same measure', { anchor: 'middle', size: 36, weight: 700 }) + text(940, 152, 'Different measure', { anchor: 'middle', size: 36, weight: 700 })
+        + lines(48, 262, ['Same', 'impurity'], { size: 36, weight: 700 }) + lines(48, 462, ['Different', 'impurity'], { size: 36, weight: 700 })
+        + cell(260, 176, true, ['half an olive’s bulk', 'from each of two corpses']) + cell(720, 176, false, ['a creeping creature', 'and an animal carcass'])
+        + cell(260, 380, false, ['a human corpse', 'and an animal carcass']) + cell(720, 380, false, [])
+        + text(260, 610, 'The examples are Rashi’s.', { size: 30, fill: MUTED })
+        + lines(48, 668, ['Eating and drinking on Yom Kippur do not combine. Rav Chisda: that is', 'R. Yehoshua’s view. Rav Nachman: the Rabbis agree here, since the two', 'together do not settle a person’s mind.'], { size: 32, gap: 44, weight: 600 });
+    },
+  },
+
+  'yoma-082a-s01': {
+    alt: 'Ages for training children to fast. Rav Huna, a girl: 8 and 9 trained for hours, 10 and 11 complete the fast by rabbinic law, 12 by Torah law. Rav Nachman, a boy: 9 and 10 for hours, 11 and 12 by rabbinic law, 13 by Torah law. Rabbi Yochanan: 10 and 11 for hours, 12 by Torah law, with no rabbinic stage.',
+    draw() {
+      const HOURS = '#f0d9a0', RAB = '#a9c1d0', TORAH = BLUE, x0 = 330, w = 134;
+      const row = (y, who, note, from, stages) => text(48, y + 46, who, { size: 36, weight: 700 }) + text(48, y + 88, note, { size: 32, fill: MUTED })
+        + stages.map((c, i) => rect(x0 + (from + i - 8) * w, y, w, 100, c, { sw: 3 }) + text(x0 + (from + i - 7.5) * w, y + 64, from + i, { anchor: 'middle', size: 40, weight: 700, fill: c === TORAH ? '#fff' : INK })).join('');
+      return title('At what age does a child fast on Yom Kippur?')
+        + row(140, 'Rav Huna', 'a girl', 8, [HOURS, HOURS, RAB, RAB, TORAH]) + row(290, 'Rav Nachman', 'a boy', 9, [HOURS, HOURS, RAB, RAB, TORAH]) + row(440, 'R. Yochanan', 'no rabbinic stage', 10, [HOURS, HOURS, TORAH])
+        + [[HOURS, 'Trained to fast for some hours'], [RAB, 'Completes the fast by rabbinic law'], [TORAH, 'Completes the fast by Torah law']].map(([c, s], i) => rect(60, 600 + i * 56, 40, 40, c, { sw: 3 }) + text(120, 632 + i * 56, s, { weight: 600 })).join('');
     },
   },
 };
