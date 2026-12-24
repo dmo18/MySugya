@@ -1,0 +1,232 @@
+{
+ "reviewId": "mc1-53a-c1",
+ "daf": "53a",
+ "pageReading": "Lines 1-3: end of Rav's statement from 52b, both falls are into the pit; he follows his view that the Torah's pit liability is for fumes, not impact (Rashi: backward is exempt, death came from the impact of public ground). Lines 3-7: Shmuel holds one liable in the pit either way, for fumes and all the more so impact; his exempt backward case is an ox that tripped on the pit and fell behind it, outside. Lines 7-9: a baraita (liable either way) is raised to refute Rav. Lines 9-12 Rav Chisda: Rav concedes for a pit on his own property. Lines 12-15 Rabbah: the ox turned over in falling and the fumes worked on it. Lines 15-18 Rav Yosef: damage by an ox to a pit, spoiled water. Lines 18-21: Rav Chananya teaches a baraita supporting Rav from 'and falls'. Lines 21-26: why is he liable for a forward fall, let us blame the digger; Rav Shimi bar Ashi: this is Rabbi Natan. Lines 26-29: baraita, ox pushed another into a pit: first opinion, ox's owner liable and pit's owner exempt; Rabbi Natan, half and half. Lines 29-32: other baraita, three parts and a quarter; tam against mu'ad. Lines 32-36: neither all-and-all nor half-and-half explains the tam division. Lines 36-39: Rava, all-and-all, with the partnership claim of the pushing ox's owner. Lines 39-44: alternatively half-and-half, with the claim of the killed ox's owner against the pit's owner. Lines 44-48: Rava, a stone at the pit's mouth falls under the dispute of Rabbi Natan and the Rabbis; obvious; one might have distinguished it since without the pit the ox would have fallen and gotten up; answer, without the stone it would not have fallen in. Lines 48-49: 'It was stated' and the catchword 'ox', left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "three explanations of the Mishnah raised against Rav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "איתיביה בבור בין לפניו בין לאחריו חייב תיובתא"
+   },
+   "problem": "The text raised against Rav with איתיביה, which Rav Chisda, Rabbah and Rav Yosef explain, is a baraita (as the topic itself says elsewhere), not the Mishnah.",
+   "fix": "It gives three explanations of the baraita raised against Rav"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite ruling",
+   "quote": "one is obligated for the backward fall",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "אשמועינן מתניתין דפטור"
+   },
+   "problem": "Rashi says the Mishnah teaches that he is exempt; the step says he is obligated.",
+   "fix": "even so one is exempt for the backward fall"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Chananya, teaching a baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "אמר רב חסדא מודה רב בבור ברשותו"
+   },
+   "problem": "The statement that Rav concedes for a pit on his own property is Rav Chisda's own statement, not a baraita taught by Rav Chananya.",
+   "fix": "Rav Chisda"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "אמר רב שימי בר אשי הא מני רבי נתן היא"
+   },
+   "problem": "The answer that the liability follows Rabbi Natan is given by Rav Shimi bar Ashi, not Rava. The two names are exchanged through the topic; the page summary has them right.",
+   "fix": "Rav Shimi bar Ashi"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].speaker",
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Shimi bar Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "אמר רבא רבי נתן דיינא הוא ונחית לעומקא דדינא"
+   },
+   "problem": "The explanation that Rabbi Natan is a judge who goes to the depth of the law, with the partnership claim, is Rava's, not Rav Shimi bar Ashi's.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "הא מני רבי נתן היא"
+   },
+   "problem": "The page never says that the halacha follows this. Rav Shimi bar Ashi only identifies whose view the ruling follows, and the dispute of Rabbi Natan and the Rabbis is left undecided.",
+   "fix": "Leave finalRuling empty"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "for Rabbi Natan the three of them pay between them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     67
+    ],
+    "quote": "ולרבי נתן בין שניהם משלמי"
+   },
+   "problem": "Rashi says the two of them, the stone's owner and the pit's owner, pay between them, not three.",
+   "fix": "for Rabbi Natan the two of them pay between them"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48
+    ],
+    "quote": "אי לאו אבן לא הוה נפיל לבירא"
+   },
+   "problem": "Nothing on the page speaks of doubt or of a general rule of stringency; the lines only answer the stone owner's claim.",
+   "fix": "Delete the sentence"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "he pays for what he did, since it is a mu'ad.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "בין שהשור הניזק שוטה בין שהוא"
+   },
+   "problem": "The English belongs to Rashi line 45. This line says the pit's owner is exempt whether the injured ox is witless or of sound senses; it says nothing of paying or a mu'ad.",
+   "fix": "whether the injured ox is witless or whether it is"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "whether the injured ox is witless or whether it is",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "מאי דעבד משלם דהא מועד הוא"
+   },
+   "problem": "The English belongs to Rashi line 30. This line says he pays for what he did, since it is a mu'ad.",
+   "fix": "he pays for what he did, since it is a mu'ad."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 opposite",
+   "quote": "which is exempt for full damage",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "דמיחייב נ\"ש דכל חד משלם מחצה"
+   },
+   "problem": "דמיחייב נ\"ש means that a mu'ad is liable for full damage; the English says exempt.",
+   "fix": "which is liable for full damage"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 509,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "Whether passages cited from elsewhere (Horayot, chapter 3 page 28b) read there as Rashi quotes them"
+ ]
+}
