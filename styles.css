@@ -1567,7 +1567,7 @@ body::before {
 }
 .sugya-figure img { display: block; width: 100%; height: auto; background: var(--bg-soft); }
 .sugya-figure-hint {
-  position: absolute; right: 10px; bottom: 10px; padding: 4px 10px; border-radius: 999px;
+  display: block; padding: 6px 10px; text-align: center; border-top: 1px solid var(--rule-strong);
   background: var(--bg-elev); color: var(--ink); font-size: 12px; font-weight: 600;
 }
 .sugya-lightbox {
