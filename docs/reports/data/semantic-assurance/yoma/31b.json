@@ -3,10 +3,10 @@
  "standardVersion": "1.2",
  "module": "yoma",
  "daf": "31b",
- "candidateFingerprint": "fbc5eea4696c826f5e81d6ab18f402fe00908dc8d88c66cc83483f5f6efcc540",
+ "candidateFingerprint": "5013339fd94999f8867ccfbcf45e22621ff0a2289bbdfbd62b29f92d79fd1811",
  "layerFingerprints": {
-  "writeup": "6ba2c10af9548363b2a68dd90bec9e30b3d120eb2427ca1e269b3a7f613d2b4a",
-  "rashiEn": "ccfc39680e1a13ae1d30ceb8faad22cef645dca6eddf80d105322507f904d7ad",
+  "writeup": "6c445f915f43c109a468ac794e1c961fe9d73beb9a394af56843594bc530f2d3",
+  "rashiEn": "de041a86a4868378964c1550d03e9872efc4891d1316c1253f5aa2f7a132109d",
   "rashiLink": "1e9a1d982d0d9294cf8dd98de6f67989c405e41d21a1c5cf856f741dc3b1e6b3",
   "segmentEn": "e326b507b5fac87b1e639595ca1bec6a86f61e2c40d3b7d161ea0fd5a9bff652",
   "layout": "46064f9ba727c353a06a8dbe03f34d9bf4774d53f0822fc2772d77a376f35291",
@@ -60,7 +60,7 @@
   {
    "reviewId": "mc1-31b-c1",
    "contextId": "a1b6cf481abd1c808",
-   "role": "confirmation",
+   "role": "discovery",
    "candidateFingerprint": "fbc5eea4696c826f5e81d6ab18f402fe00908dc8d88c66cc83483f5f6efcc540",
    "reviewerModel": "opus",
    "agentId": "a1b6cf481abd1c808",
@@ -82,7 +82,7 @@
   {
    "reviewId": "mc1-31b-c2",
    "contextId": "a7885356ef22d9afa",
-   "role": "confirmation",
+   "role": "discovery",
    "candidateFingerprint": "fbc5eea4696c826f5e81d6ab18f402fe00908dc8d88c66cc83483f5f6efcc540",
    "reviewerModel": "sonnet",
    "agentId": "a7885356ef22d9afa",
@@ -122,16 +122,83 @@
     "handback": "d79afadd51b50becfb186adcad6472a4667d40a353ee2669e18fb98deb82edb4"
    },
    "ledgerEntries": 152,
-   "ledgerClaims": 304,
+   "ledgerClaims": 304
+  },
+  {
+   "reviewId": "mc1-31b-c3",
+   "contextId": "a68eea5b2134c2eba",
+   "role": "confirmation",
+   "candidateFingerprint": "5013339fd94999f8867ccfbcf45e22621ff0a2289bbdfbd62b29f92d79fd1811",
+   "reviewerModel": "opus",
+   "agentId": "a68eea5b2134c2eba",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "00c5feca0a31219e8eb1886bde7be56608242bea10bc5967932f4b2643fc895c",
+    "handback": "3db849b59f863a6cd5061db6a07c6380eb43794c12d4ef948c729fe72a0ec111",
+    "key": "54bcd688d7e65d12171bbab7244f365b20051c01614b9e7f59b5f2db0ced658c"
+   }
+  },
+  {
+   "reviewId": "mc1-31b-c4",
+   "contextId": "a958dab4703cb435d",
+   "role": "confirmation",
+   "candidateFingerprint": "5013339fd94999f8867ccfbcf45e22621ff0a2289bbdfbd62b29f92d79fd1811",
+   "reviewerModel": "sonnet",
+   "agentId": "a958dab4703cb435d",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "17cf5e976965232493a40d8b99fc2f232c51a32e2b8d291a062bae524457200f",
+    "handback": "74d72b32d1ca79cc2f15eab65d1a4d944fe62ae0e333553814f8df4b791588c1",
+    "key": "5c8d44cfbf1679c817c0ada6b99adef031fd585a6ff42e834afe88a53c1c7daf"
+   }
+  },
+  {
+   "reviewId": "mc1-31b-l2",
+   "contextId": "af3c51b77583c9adf",
+   "role": "ledger",
+   "candidateFingerprint": "5013339fd94999f8867ccfbcf45e22621ff0a2289bbdfbd62b29f92d79fd1811",
+   "reviewerModel": "opus",
+   "agentId": "af3c51b77583c9adf",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "3e6b337dc146ebf18820eb7f23937e1abdf1b34a2f77b0721f2aa9dcdfa62cd0",
+    "handback": "c939ff393dbeb70431754813e375c16c1746ceb0b9e09861c590404c5cb86edd"
+   },
+   "ledgerEntries": 152,
+   "ledgerClaims": 311,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "2d33c15d10d5d8b9582dbbe7d337a10e3ea56dcf397a16b25301a857fb9dc086",
- "independentRulingsSha256": "495545ce909c49f05548fb5711a700dcc7bae440111c46b86a7ca19fab7e3328",
+ "adjudicationSha256": "c7219dbf5ac328926d573e6e469f6703e5074b3a3017250451ee4e160c461aee",
+ "independentRulingsSha256": "d6d8fc450f2e9d7c02cd53e30f8c6807f85c36acda3985735ecdfa81a7c7da1c",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 4
+  "S3": 0
  },
  "ownerLayerFlags": [],
  "limitations": [
@@ -144,10 +211,7 @@
  "notes": [
   "The Rashi helper English of this page was corrected in a batch pull request for 31a to 40b (docs/reports/rashi-step6-batch-measured-31a-40b-report.md); every review of a repaired version read that English and those links.",
   "The shown Sefaria English of 31a to 40b was checked against outside sources on 2026-12-22 (docs/reports/sefaria-english-outside-check-31a-40b-2026-12-22.md).",
-  "The rewritten page had a second full read against the Hebrew by another author before the final reviews; that read is not counted as a review."
- ],
- "withdrawn": {
-  "date": "2026-12-23",
-  "reason": "The owner asked for common terms in our own text in every tractate (2026-12-22; all 28 Yoma pages chosen 2026-12-23). This page's wording changes, so the record is withdrawn until the page is measured again on the changed text."
- }
+  "The rewritten page had a second full read against the Hebrew by another author before the final reviews; that read is not counted as a review.",
+  "2026-12-23, third version: the owner asked for common terms in our own text in every tractate (decision 2026-12-22, card answered 2026-12-23: all 28 Yoma pages). On this page one stiff word became its common term in the write-up. Three minor points logged on the second version were reworded in the same pass: the glossary entry on the sanctifications now gives Rashi's exception for the first immersion, the aha moment names Rav Pappa's account, and Rashi helper English line 27 ('to change it from its coldness'), which lands first in its own pull request. Every Rashi comment with a negative whose wording changed was read whole again by two models (5 of 5 planted errors each). The logged point on Rashi line 62 ('an explicit mishnah') was left: the Hebrew has מתני'. The claim audit found no defect and the independent adjudicator rejected every finding as planted. Lead rulings of this version were written on fable; leadModel is kept as first recorded."
+ ]
 }

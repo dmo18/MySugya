@@ -1,0 +1,326 @@
+{
+ "reviewId": "mc1-12a-c3",
+ "daf": "12a",
+ "pageReading": "Line 1 ends an answer from 11b: one baraita on synagogues speaks of cities, the other of villages. Lines 1 to 6 object from a baraita: your possession becomes impure, Jerusalem does not; Rabbi Yehuda heard this only of the Temple site, so synagogues in a city do become impure. Lines 6 to 8 emend to a sanctified site. Lines 8 to 10: the first tanna holds Jerusalem was not divided among the tribes, Rabbi Yehuda that it was. Lines 10 to 19: a baraita gives Judah the Temple Mount, chambers and courtyards, Benjamin the Ulam, Heikhal and Holy of Holies, with the altar on a strip from Judah's portion into Benjamin's; Benjamin was pained and merited being host. Lines 19 to 24: another tanna holds it was not divided, so houses are not rented; Rabbi Elazar bar Tzadok adds not even beds; hosts take the hides by force. Lines 24 to 26: Abaye learns to leave the jug and hide for the host. Lines 26 to 32: villages are challenged from a baraita excluding what is not designated to its owner, and the Gemara returns to its first answers. Lines 33 to 36: the Mishnah's replacement priest; before the morning tamid he is initiated by it, but after it by what? Lines 36 to 41: Rav Adda bar Ahava says the belt, which works on only one view of the belts. Lines 42 to 44: Abaye says he dons eight garments and turns with a fork, as Rav Huna holds a non-priest who does so liable to death. Lines 44 to 45: Rav Pappa's statement begins and is left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "'and Jerusalem does not become pure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "ואין ירושלים מטמאה"
+   },
+   "problem": "The Hebrew says Jerusalem does not become impure; the English says pure, the opposite.",
+   "fix": "'and Jerusalem does not become impure"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi says the opposite, P7",
+   "quote": "he holds it was divided to the tribe of Judah and Benjamin",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "קסבר לא נתחלקה לשבט יהודה ובנימין"
+   },
+   "problem": "Rashi says the first tanna holds it was NOT divided; the English drops the negative and contradicts the next line, where all tribes are equal in it.",
+   "fix": "he holds it was not divided to the tribe of Judah and Benjamin"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 wrong line's English",
+   "quote": "the chagiga and simcha peace-offerings that festival pilgrims",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "אלא מקום מקדש בלבד"
+   },
+   "problem": "This English belongs to Rashi line 27. Line 7 says: except the place of the Temple alone, for when [David] bought.",
+   "fix": "'except the place of the Temple alone' - for when"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 wrong line's English",
+   "quote": "'except the place of the Temple alone' - for when",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "שלמי חגיגה ושמחה שעולי רגלים"
+   },
+   "problem": "This English belongs to Rashi line 7. Line 27 speaks of the chagiga and simcha peace-offerings that pilgrims slaughter.",
+   "fix": "the chagiga and simcha peace-offerings that festival pilgrims"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.shortSummary",
+    "sugyot[0].argumentFlow[6].text",
+    "sugyot[0].quizSeeds[3].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Abaye bar Tzadok",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "ר' אלעזר בר (צדוק) אומר"
+   },
+   "problem": "The sage who says not even beds is Rabbi Elazar bar Tzadok, not 'Abaye bar Tzadok'.",
+   "fix": "Rabbi Elazar bar Tzadok says"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.shortSummary",
+    "sugyot[0].argumentFlow[7].speaker",
+    "sugyot[0].argumentFlow[7].label",
+    "sugyot[0].argumentFlow[7].text",
+    "sugyot[0].quizSeeds[4].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Elazar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "אמר אביי שמע מינה"
+   },
+   "problem": "The inference about leaving the jug and the hide for the host is Abaye's, not Rabbi Elazar's.",
+   "fix": "Abaye"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "במאי קא מיפלגי תנא קמא סבר"
+   },
+   "problem": "The Gemara itself asks and explains the dispute here; Abaye does not speak on these lines.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "village synagogues become pure",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "ודכפרים מי מטמא בנגעים"
+   },
+   "problem": "The answer being undone is that village synagogues become impure with tzaraat, not pure.",
+   "fix": "village synagogues become impure"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "splits the Temple between three tribes",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     13
+    ],
+    "quote": "בחלקו של יהודה הר הבית הלשכות והעזרות ומה היה בחלקו של בנימין"
+   },
+   "problem": "The baraita divides the Temple between two tribes only, Judah and Benjamin.",
+   "fix": "splits the Temple between two tribes"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "a dispute it finds between three other baraitot",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "סבר ירושלים לא נתחלקה לשבטים דתניא"
+   },
+   "problem": "The Gemara brings two baraitot for this dispute: the portions of Judah and Benjamin (line 11) and the renting of houses (line 20). The page summary also says two.",
+   "fix": "a dispute it finds between two other baraitot"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "meets three baraitot",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "והתניא לאחוזה עד שיכבשו אותה"
+   },
+   "problem": "The city/village answer is challenged from two baraitot, the one with Rabbi Yehuda (line 2) and this one (line 27); the field itself lists only two.",
+   "fix": "meets two baraitot"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number, P9",
+   "quote": "three baraitot disagree on whether a synagogue becomes impure",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "והא דכרכים והא דכפרים"
+   },
+   "problem": "The answer reconciles two baraitot, 'this one' and 'that one'. The context lines of 11b likewise show two on this question (lines 31 to 32 and 36 to 38).",
+   "fix": "two baraitot disagree on whether a synagogue becomes impure"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "אלא מחוורתא כדשנין מעיקרא"
+   },
+   "problem": "No line states a halachic ruling. The topic is analytical, the Jerusalem dispute stays undecided, and the text is the takeaway presented as a ruling.",
+   "fix": "Leave finalRuling empty (null)."
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44
+    ],
+    "quote": "ורב פפא אמר"
+   },
+   "problem": "Nothing on the page speaks of the Rambam or of a ruling; the discussion is still going when the amud ends.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.shortSummary"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "the baraita's words 'and they prepare another priest for him'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "ומתקינין לו כהן אחר"
+   },
+   "problem": "These are the Mishnah's words, as the topic's own step 1, 'whats' and background item say; they are not from a baraita.",
+   "fix": "the Mishnah's words 'and they prepare another priest for him'"
+  },
+  {
+   "id": "F16",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-012a-l17].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 gloss against Rashi",
+   "quote": "like one who is unable to abide something stuck between his shoulders",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-012a-l17",
+    "quote": "חוֹפֵף עָלָיו כׇּל הַיּוֹם"
+   },
+   "problem": "Rashi (lines 21 to 22) explains chofef as a person who rubs himself because he does not attain his desire, not because something is stuck between his shoulders.",
+   "fix": "like one who rubs himself because he does not attain his desire",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 325,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page, and Rashi's outside citations (Sifrei, Zevachim, Nazir), which are not in the packet."
+ ]
+}

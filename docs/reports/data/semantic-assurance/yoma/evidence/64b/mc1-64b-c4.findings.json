@@ -1,0 +1,298 @@
+{
+ "reviewId": "mc1-64b-c4",
+ "daf": "64b",
+ "pageReading": "L1: end of the previous amud's ruling (second if superior). L1-3: Rava: Mishnah reads like Rav, baraita like R. Yochanan. L3-5: Mishnah: new goat stands in place of the dead one, the other stays as it stood. L5-9: baraita: which 'second'; 'shall be stood alive' excludes the one whose partner died; Gemara asks how, not one that already stood. L9-14: R. Yehuda's 'if the blood spilled the scapegoat dies' fits R. Yochanan, hard for Rav. L14-16: Rav: I spoke according to the Rabbis. L16-18: what do R. Yehuda and Rabbis dispute per R. Yochanan; Rava: we said the Mishnah reads like Rav. L18-21: Mishnah 'communal sin offering does not die', so an individual's does; fits R. Yochanan per R. Abba citing Rav, cut off. L22 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "מאי משמע יעמד חי ולא שכבר עמד"
+   },
+   "problem": "The question how this is implied, and its reply, are the Gemara's explanation of the baraita for Rabbi Yochanan. No formula names Rav, whose view this reading opposes.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].text",
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "one standing, not three",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8,
+     8
+    ],
+    "quote": "חי עמידה אחת ולא שתי עמידות"
+   },
+   "problem": "Rashi says one standing and not two standings; the write-up says three (also 'one standing, and not three standings' in ahaMoment).",
+   "fix": "one standing, not two"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three sources turn on small wordings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "מתניתין כוותיה דרב וברייתא כוותיה"
+   },
+   "problem": "Only two sources are read here, the Mishnah and a baraita.",
+   "fix": "The two sources turn on small wordings"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[1].item"
+   ],
+   "severity": "S2",
+   "rule": "S1 wrong number",
+   "quote": "as Rashi explains the three views",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "אלא לרב דאמר בעלי חיים אינן"
+   },
+   "problem": "Only two views, Rav's and Rabbi Yochanan's, are set out, and the item itself lists only those two.",
+   "fix": "as Rashi explains the two views",
+   "doubt": true
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[2].item"
+   ],
+   "severity": "S2",
+   "rule": "S1 wrong number",
+   "quote": "Rabbi Yehuda's three cases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "נשפך הדם ימות המשתלח מת"
+   },
+   "problem": "Rabbi Yehuda states two cases here (blood spilled, scapegoat died), and the item lists only two.",
+   "fix": "Rabbi Yehuda's two cases",
+   "doubt": true
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "do the baraita and the baraita treat",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "מתניתין כוותיה דרב וברייתא כוותיה"
+   },
+   "problem": "The two sources compared are the Mishnah and a baraita; the hint names the baraita twice and drops the Mishnah.",
+   "fix": "do the Mishnah and the baraita treat"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     18
+    ],
+    "quote": "רבא הא אמרינן דייקא מתני' כוותיה דרב"
+   },
+   "problem": "Nothing on the page mentions the Rambam or any later ruling, and 'this view' has no clear referent since the amud decides nothing.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "מתניתין כוותיה דרב וברייתא כוותיה"
+   },
+   "problem": "The page states no halachic ruling and the topic's own resolution says it does not decide between Rav and Rabbi Yochanan.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[9].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker and wrong layer",
+   "quote": "Rava, citing a baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "תנן שאין חטאת צבור מתה"
+   },
+   "problem": "Rava's reply ends before תנן. This is the Gemara quoting the Mishnah, not Rava citing a baraita.",
+   "fix": "Gemara, citing the Mishnah"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[2].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "infers the opposite about an communal",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     19
+    ],
+    "quote": "שאין חטאת צבור מתה הא דיחיד"
+   },
+   "problem": "The inference of the opposite is about an individual's sin-offering; a communal one does not die.",
+   "fix": "infers the opposite about an individual's"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "Rabbi Yehuda disagree with them in this latter clause that states",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6,
+     6
+    ],
+    "quote": "ונדחה על ידי מיתת חבירו"
+   },
+   "problem": "This line says the goat stood and was rejected through its partner's death; the English belongs to another line (entry 25).",
+   "fix": "stood' - and then became rejected through its partner's death,"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "stood' - and then became rejected through its partner's death,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25,
+     25
+    ],
+    "quote": "ר' יהודה עלייהו בהך סיפא דקתני"
+   },
+   "problem": "This line says Rabbi Yehuda [disagrees] with them in this latter clause that states; the English belongs to entry 6.",
+   "fix": "Rabbi Yehuda disagree with them in this latter clause that states"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "in the corresponding communal case",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28,
+     28
+    ],
+    "quote": "קאמר משכחת לה דאילו דיחיד"
+   },
+   "problem": "Rashi speaks of the individual's case, not the communal one.",
+   "fix": "you find that in the corresponding case of an individual,"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed negation",
+   "quote": "a communal sin-offering does die",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42,
+     42
+    ],
+    "quote": "משום דאין חטאת צבור מתה"
+   },
+   "problem": "Rashi says a communal sin-offering does not die.",
+   "fix": "the reason that a communal sin-offering does not die"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 60,
+  "rashiLinesChecked": 44,
+  "segmentsChecked": 7
+ },
+ "notChecked": [
+  "Rashi's reference to Temurah 23a and the verse numbering were not verified against outside texts."
+ ]
+}

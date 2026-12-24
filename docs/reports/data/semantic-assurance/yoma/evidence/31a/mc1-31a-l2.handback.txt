@@ -1,0 +1,5 @@
+1. Entries filled: 116 of 116 (yoma-031a-s01: 77, including 19 page-level; yoma-031a-s02: 39), plus both sweeps (nothing found). End states: s01 COMPLETE, s02 MID_ARGUMENT. Background continuity is declared to 30b lines 7 to 38.
+2. Claims quoted: 235, from the Vilna lines, the pointed segments, Rashi and, for background items only, 30b. The 20 metadata entries each have their own note.
+3. Defects recorded: S1 0, S2 0, S3 0. Remarks noted, not filed as defects: the summary's "Abaye (continued from 30b)" is a P15 label that the checker lets only background item 1 quote; Rashi's "no person requires immersion" is a literal rendering of כל אדם; "the discussion continues" rests only on the catchword והא, which P1 allows. I have no problem to report in the Sefaria English or the layout, but did not audit either separately.
+4. Checker result: ledger check PASS. The first run failed on previous-amud quotes. I fixed it by adding the continuity declaration and replacing one summary quote with a note. The ledger is /tmp/yt/31a/mc1-31a-l2/ledger.json; my working files claims.txt and fill.py are beside it, and I wrote no leadRuling.
+5. mc1-31a-l2

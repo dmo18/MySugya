@@ -1,0 +1,205 @@
+{
+ "reviewId": "mc1-28b-c8",
+ "daf": "28b",
+ "pageReading": "Lines 1-7: baraita with five dawn formulas: R. Yishmael barak barkai, R. Akiva alah barkai, Nachuma ben Apakshiyon af barkai bechevron, Matya ben Shmuel the whole east as far as Hebron, R. Yehuda ben Beteira the same plus the people went out. Lines 7-8: too light; answer hiring workers. Lines 8-37: Rav Safra, Rav Yosef, Rava, erev Pesach mishna, three answers, yeshiva verses, Eliezer, Rav and Rav Shimi bar Chiya, Rav or Rav Ashi on eruv tavshilin. Lines 37-42: who says yes, two arrangements. Lines 42-46: moon versus sun column, cloudy day, Rav Pappa, two results, Rav Nachman; line 47 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title",
+    "sugyot[0].display.whats",
+    "sugyot[0].display.hint",
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].misconceptions[1].misconception",
+    "sugyot[0].quizSeeds[0].answer",
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8",
+   "quote": "R. Yishmael",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "רבי יהודה בן בתירא אומר האיר"
+   },
+   "problem": "R. Yishmael and R. Yehuda ben Beteira are exchanged through the topic. On the page R. Yishmael says 'barak barkai', and R. Yehuda ben Beteira says the whole east is lit up as far as Hebron and all the people went out, which is the version the Gemara questions.",
+   "fix": "Give 'barak barkai' to R. Yishmael and the version with 'all the people went out' (and the Gemara's question) to R. Yehuda ben Beteira in every listed field."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "A Mishnah: five versions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "תניא ר' ישמעאל אומר"
+   },
+   "problem": "The five versions are a baraita (תניא) quoted in the Gemara, not a Mishnah.",
+   "fix": "A baraita: five versions of the dawn saying"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "ליה טובא לשכור פועלים קאמרינן"
+   },
+   "problem": "The page states no halachic ruling; this only explains one tanna's wording, so the bottom line must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "הך דקאי אארעא ואיבעית אימא הך דקאי אאיגרא"
+   },
+   "problem": "The exchange has two people (on the roof and on the ground) and the Gemara gives two arrangements, not three; the topic's own resolution says 'Both'.",
+   "fix": "A two-person exchange; the Gemara divides the words between the two and offers two arrangements."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added statement beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "עד שבחברון וא\"ל"
+   },
+   "problem": "Nothing on the page or in Rashi says either arrangement became accepted practice; the Gemara leaves both.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added ruling beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44
+    ],
+    "quote": "יומא דעיבא כוליה שמשא"
+   },
+   "problem": "Neither the page nor Rashi mentions the Rambam or any ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en",
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of the wrong line",
+   "quote": "walls blacken, because the sun glints only",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "הכתלים לפי שאין חמה"
+   },
+   "problem": "The English of Rashi lines 4 and 9 is exchanged. Line 4 is the lemma and the east-facing walls that whitened from sunrise; line 9 is 'the walls, because the sun glints only'.",
+   "fix": "rashi[4]: From when the walls darken - walls that face east, which had whitened from the rising sun. rashi[9]: the walls blacken, because the sun glints only"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 negation dropped",
+   "quote": "and does come out through one window opposite",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60
+    ],
+    "quote": "ואינה יוצאת דרך חלון"
+   },
+   "problem": "Rashi says the sun does not come out through a single window; the English reverses it.",
+   "fix": "and does not come out through one window opposite"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[79].en"
+   ],
+   "severity": "S3",
+   "rule": "P14 catchword is not a comment",
+   "quote": "it is a comment of its own",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     79
+    ],
+    "quote": "הרהורי"
+   },
+   "problem": "The word at the foot of the page is the Rashi catchword, not a comment.",
+   "fix": "Catchword: the first word of the next amud."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 79,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Bava Batra 16b and Jerusalem Talmud references in Rashi were not looked up; verse numbers in the shown English were checked from memory only."
+ ]
+}

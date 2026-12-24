@@ -1,0 +1,248 @@
+{
+ "reviewId": "mc1-63a-c11",
+ "daf": "63a",
+ "pageReading": "Lines 1-3: the end of a statement begun on the previous amud: slaughtered outside before the Heichal doors opened, exempt, since lacking opening is like lacking an action. Lines 3-9: does Rav Chisda hold 'since'? He exempts a Pesach slaughtered outside during the year for its own sake and makes liable when not for its own sake; unspecified counts as for its own sake, so why not say 'since it is fit' otherwise? Answer: the Pesach needs uprooting, this one (the goat) does not. Lines 9-10: Rabbah bar Shimi teaches both in Rabbah's name with the same problem and answer. Lines 10-17: Rav Dimi, R. Yirmeya, R. Yochanan: exempt either way; Rav Dimi asks R. Yirmeya and is told uprooting outside is not uprooting. Lines 17-20: Ravin, same chain: liable either way. Lines 20-29: objection from the mishnah on lacking time with Rav Chilkiya bar Tovi's limit; answer: there uprooting is needed, a Pesach during the year is a peace offering. Lines 30-33: Rav Ashi liable; Rav Yirmeya of Difti exempt, which disagrees with Rav Chilkiya. Lines 33-35: the Master's statement on the goats after the lots. Lines 35-38: a baraita quotes Leviticus 17:3-4 and is cut off. Line 39: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].argumentFlow[5].text",
+    "sugyot[0].quizSeeds[2].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three statements",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "הני תרתי שמעתתא"
+   },
+   "problem": "There are two statements of Rav Chisda (two cases), not three. Rashi says \"these two teachings\", and the summary and the resolution say \"both\". The same wrong number stands in all listed fields (\"the three cases\" in learningBlocker).",
+   "fix": "Read \"both statements\", \"two statements\" and \"the two cases\" in the listed fields."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[1]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number (background contradicts the context lines)",
+   "quote": "on the three goats of Yom Kippur",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "משהגריל עליהן חייב על של שם ופטור על"
+   },
+   "problem": "There are two goats under the lots, one for God and one for Azazel. The context line 62b:38 reads \"two goats of Yom Kippur\".",
+   "fix": "on the two goats of Yom Kippur"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[0].label",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[10].text",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].visualizableElements[0].item",
+    "sugyot[1].visualizableElements[2].item",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "R. Yochanan, citing R. Yirmeya in the name of Rav Dimi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "אתא רב דימי אמר ר' ירמיה אמר ר' יוחנן"
+   },
+   "problem": "Rav Dimi and R. Yochanan are exchanged through the whole topic. Rav Dimi is the one who came, reported and asked R. Yirmeya; R. Yirmeya spoke in the name of R. Yochanan. Ravin likewise cites R. Yirmeya in the name of R. Yochanan (line 18).",
+   "fix": "Exchange the names in every listed field: Rav Dimi came and reported R. Yirmeya in the name of R. Yochanan; Rav Dimi asked R. Yirmeya; Ravin cites R. Yirmeya in the name of R. Yochanan."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[11].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states, says that uprooting done outside is called uprooting",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "דאמר עקירת חוץ שמה עקירה"
+   },
+   "problem": "The Gemara says only that this disagrees with Rav Chilkiya bar Tovi. That he holds uprooting outside is called uprooting is stated by Rashi.",
+   "fix": "who, Rashi explains, says that uprooting done outside is called uprooting"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "רב אשי מתני חייב כדאמרינן רב ירמיה מדפתי מתני פטור"
+   },
+   "problem": "The page states no halachic decision. Rav Ashi and Rav Yirmeya of Difti remain in dispute and the topic's own resolution says it is undecided.",
+   "fix": "Leave finalRuling empty"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "משהגריל עליהן חייב על של שם ופטור על"
+   },
+   "problem": "Nothing on these lines mentions doubt or such a rule; after the lots each goat has a definite status.",
+   "fix": "Delete the sentence"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "The Master (quoted by the Gemara)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "תנו רבנן איש איש מבית ישראל"
+   },
+   "problem": "This step is a baraita opened by \"the Sages taught\"; the Master's statement ended before it.",
+   "fix": "Baraita (cited by the Gemara)"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "since it is fit for its own sake inside",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "דאינו ראוי לשמו בפנים"
+   },
+   "problem": "Rashi says it is NOT fit for its own sake inside, which is why he is exempt. The negative was dropped.",
+   "fix": "since it is not fit for its own sake inside"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "by one lacking time because of its owner is exempt only when for its own sake,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39
+    ],
+    "quote": "דלא מטא זימנייהו ולנדבה שאין חטאת"
+   },
+   "problem": "The English is not of this line; it belongs to Rashi line 50.",
+   "fix": "their time has not yet arrived, and not voluntary, since a sin-offering"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "their time has not yet arrived, and not voluntary, since a sin-offering",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50
+    ],
+    "quote": "מחוסר זמן בבעלים פטור אלא לשמו"
+   },
+   "problem": "The English is not of this line; it belongs to Rashi line 39.",
+   "fix": "by one lacking time because of its owner is exempt only when for its own sake,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "'Rav Ashi teaches: exempt'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56
+    ],
+    "quote": "רב אשי מתני חייב"
+   },
+   "problem": "Rav Ashi teaches liable, not exempt.",
+   "fix": "'Rav Ashi teaches: liable'"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 355,
+  "rashiLinesChecked": 59,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "Rashi's references to Zevachim and Pesachim, which are not in the packet"
+ ]
+}

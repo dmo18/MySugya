@@ -1,0 +1,271 @@
+{
+ "reviewId": "mc1-45b-c3",
+ "daf": "45b",
+ "pageReading": "Lines 1-4: end of the baraita begun on 45a: they are arranged on the altar, or on the ramp or ledge until the great arrangement is made, from 'which the fire consumes'. Lines 4-9: R. Meir uses the verse to return consumed burnt-offering but not incense, as R. Chananya bar Minyomi taught. Lines 9-12: all agree one is added on that day, from 'and the fire'. Lines 12-16: 'a perpetual fire' is needed for a baraita: the second arrangement, of incense, is only on the outer altar. Lines 16-23: the baraita asks about coal pan and menorah fire, compares to incense both ways (outer altar, or nearby altar), and the verse decides for the menorah. Lines 23-29: still the baraita: the coal pan is compared to the menorah, then to the incense, and 'from upon the altar from before the Lord' decides for the outer altar, partly before the Lord. Lines 29-31: the Gemara explains why both phrases are needed; the second half is cut off. Line 32: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 says the opposite of the Hebrew; P7",
+   "quote": "if it is needed to teach about its beginning",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "אם אינו ענין לתחילתה"
+   },
+   "problem": "Rashi says the phrase is NOT needed for the beginning of the burnt-offering, which is why it is applied to its end. The English drops the negative.",
+   "fix": "if it is not needed to teach about its beginning"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation; P7",
+   "quote": "Catchword: 'But' - printed at the foot of the page",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "דכתיב יקטירנה ואין הקטרה בלא"
+   },
+   "problem": "This line is a real comment (the proof that fire is said of the incense), not the catchword. The catchword is entry 29.",
+   "fix": "as it is written, 'he shall burn it,' and there is no burning without"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation; P7, P1",
+   "quote": "as it is written, 'he shall burn it,' and there is no burning without",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "אבל"
+   },
+   "problem": "The Hebrew is only the catchword 'But'. The English is the translation of entry 11.",
+   "fix": "Catchword: 'But' - printed at the foot of the page to show how the next amud begins; it is not a comment of its own."
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation; P7",
+   "quote": "the full fire-pan from upon the altar (Leviticus 16) -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "נקטר אף מחתה ומנורה נוטל מן"
+   },
+   "problem": "The Hebrew says 'is burned, so too for the fire-pan and the lampstand he takes from'. The English belongs to entry 20.",
+   "fix": "is burned, so too for the fire-pan and the lampstand he takes from what is"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation; P7",
+   "quote": "is burned, so too for the fire-pan and the lampstand he takes from what is",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "מלא המחתה מעל המזבח"
+   },
+   "problem": "The Hebrew is the verse heading 'the full fire-pan from upon the altar'. The English belongs to entry 14.",
+   "fix": "the full fire-pan from upon the altar (Leviticus 16) -"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: invented general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "אש תמיד שאמרתי לך לא תהא אלא בראשו של מזבח החיצון"
+   },
+   "problem": "Nothing on the page speaks of doubts or stringency. The verses only fix which altar the fire is taken from.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: invented general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "אש תמיד שאמרתי לך לא תהא אלא בראשו של מזבח החיצון"
+   },
+   "problem": "Nothing on the page speaks of doubts or stringency. The verses only fix which altar the fire is taken from.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that for the incense the nearby altar is the outer one",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "מה להלן בסמוך לו. במזבח החיצון הסמוך לפנימי"
+   },
+   "problem": "The Gemara says only 'near it'. It is Rashi who identifies the outer altar as near the inner one, and the inner altar as near the menorah and the innermost chamber.",
+   "fix": "Rashi explains that for the incense the nearby altar is the outer one"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "איזהו מזבח שמקצתו לפני ה'"
+   },
+   "problem": "No line of the topic states a halachic ruling or says the halacha follows this baraita. The field copies the takeaway of an analytical derivation and presents it as decided halacha.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong source credited",
+   "quote": "Rashi: the Mishnah is written about the altar of the burnt-offering.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "דהאי קרא במזבח העולה כתיב"
+   },
+   "problem": "Rashi says 'this verse' (קרא) is written about the altar of the burnt-offering, not the Mishnah.",
+   "fix": "Rashi: the verse is written about the altar of the burnt-offering."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "למדנו אש למנורה אש למחתה מניין ודין הוא"
+   },
+   "problem": "This is the continuing Hebrew text of the baraita that began on line 13, with no new speaker. The write-up's own coreMove and the neighbouring steps give it to the baraita.",
+   "fix": "Baraita"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[10].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "ואיצטריך למיכתב מלפני ה' דאי כתב רחמנא מעל המזבח הוה אמינא"
+   },
+   "problem": "The Aramaic necessity discussion (ואיצטריך, הוה אמינא) is the Gemara's analysis after the baraita ends. The summary itself says 'The Gemara begins to explain'.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S3",
+   "rule": "P16",
+   "quote": "(the limbs and fats of 45a)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "שסודרן על גבי מזבח"
+   },
+   "problem": "What 'them' refers to is named only on the previous amud and is given outside the background item. It identifies the pronoun of the opening line, so it is close to mere placing of the text.",
+   "fix": "Leave 'them' without identification, or keep the identification to the background item.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 87,
+  "rashiLinesChecked": 29,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page; no outside source was consulted. Verse references were checked from memory only."
+ ]
+}

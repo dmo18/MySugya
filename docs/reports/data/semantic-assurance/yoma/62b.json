@@ -3,10 +3,10 @@
  "standardVersion": "1.2",
  "module": "yoma",
  "daf": "62b",
- "candidateFingerprint": "ad8be8e6b3a36cc1471c91038eaa204e3bad9f1c54f3410297b32fcfd48cd2ce",
+ "candidateFingerprint": "40648cb6b342809d171740085cd7b780695259c545c2fa7f0130875e9013d324",
  "layerFingerprints": {
-  "writeup": "8c7d90e65393b9db36822e8ce5a3291610f527fabb085ac00b0c538614fc41c9",
-  "rashiEn": "720feaa7e85ce14b94bdee8d7a584c361db5d9e3e71f10f804bd5b5299f351fa",
+  "writeup": "b5fe9d2e531741856b618904b26e3198a62fce8911ceedf11ee43f086470188d",
+  "rashiEn": "39e8154da0dfad4411a913cbb16a337f4ca1d36a9bf0bd04cf7b006a6d4c7afc",
   "rashiLink": "2d3042610466879eeeb99b69e3d34bee02c058721a3968a4ccfd4dce6fbfd09e",
   "segmentEn": "8878ce86b4f31ecf5e1d85c5fde627a7f7d6b347b6afa0b3e70f86384324a17d",
   "layout": "fa318f010da34c906b0d0e3e4add5b7260d3a04f2683399cef0354e66556de8b",
@@ -198,7 +198,7 @@
   {
    "reviewId": "mc1-62b-c5",
    "contextId": "ae0ae0e1e6e939163",
-   "role": "confirmation",
+   "role": "discovery",
    "candidateFingerprint": "ad8be8e6b3a36cc1471c91038eaa204e3bad9f1c54f3410297b32fcfd48cd2ce",
    "reviewerModel": "opus",
    "agentId": "ae0ae0e1e6e939163",
@@ -220,7 +220,7 @@
   {
    "reviewId": "mc1-62b-c6",
    "contextId": "ab0f1ce80ea48caff",
-   "role": "confirmation",
+   "role": "discovery",
    "candidateFingerprint": "ad8be8e6b3a36cc1471c91038eaa204e3bad9f1c54f3410297b32fcfd48cd2ce",
    "reviewerModel": "sonnet",
    "agentId": "ab0f1ce80ea48caff",
@@ -260,23 +260,97 @@
     "handback": "4cd889b12695988776e4d4daa0f3af34c30b3170fb9b86cdf9f4b809c3de18e4"
    },
    "ledgerEntries": 155,
-   "ledgerClaims": 350,
+   "ledgerClaims": 350
+  },
+  {
+   "reviewId": "mc1-62b-c7",
+   "contextId": "aa342a3e5cf6166fb",
+   "role": "confirmation",
+   "candidateFingerprint": "40648cb6b342809d171740085cd7b780695259c545c2fa7f0130875e9013d324",
+   "reviewerModel": "opus",
+   "agentId": "aa342a3e5cf6166fb",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0,
+    "ownerFlagged": 1,
+    "ownerFlaggedIds": [
+     "F13"
+    ]
+   },
+   "evidence": {
+    "findings": "0c80766b04820226ae4a9db92ca6f3c56b8cd9ed1c1198487228c15166459c8b",
+    "handback": "d78d5fac0893157663be7eb61f726f5d10c3f7d5908ffbb94de04811d14d2317",
+    "key": "a3b9cdfc644e4f2adf2c3009530b2d958d3df081c1939dafc7e1f1622783e855"
+   }
+  },
+  {
+   "reviewId": "mc1-62b-c9",
+   "contextId": "af76014cbf4eb52c3",
+   "role": "confirmation",
+   "candidateFingerprint": "40648cb6b342809d171740085cd7b780695259c545c2fa7f0130875e9013d324",
+   "reviewerModel": "sonnet",
+   "agentId": "af76014cbf4eb52c3",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "4ae2d0f5d9d16e7ea42074fdc7d2200e6ba3494a2473a2abe4a6a9020da8435d",
+    "handback": "1e0574432f2cf2ad0c34fd34011716d824deabc12dff5624ef15b4b0e72a1f5f",
+    "key": "2697e6117a206c20a026c3ca26a4b66915def91f89be3e88ef1ffbfa108c0ba4"
+   }
+  },
+  {
+   "reviewId": "mc1-62b-l4",
+   "contextId": "a3ee5eaa393b712f6",
+   "role": "ledger",
+   "candidateFingerprint": "40648cb6b342809d171740085cd7b780695259c545c2fa7f0130875e9013d324",
+   "reviewerModel": "opus",
+   "agentId": "a3ee5eaa393b712f6",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "077cfcf3e631f760db5803193d23d3515680adbf85470330a3767d0276e163d7",
+    "handback": "ac229e695011627b5d37c1150714fad2feafe733a4682e692fe433d78ff32a14"
+   },
+   "ledgerEntries": 155,
+   "ledgerClaims": 336,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "08751887af1465b67f84c23aa8a141a1b679f4081ba38567bc6679091d94a757",
- "independentRulingsSha256": "efe62877219921a891c624ccbd3b9daa86a0c72455c671a414198071095096e5",
+ "adjudicationSha256": "bac106888b23d16626a37ba435ca9bb962b88a769991b7523584cfb701ded4a2",
+ "independentRulingsSha256": "2437158412f30dd1969050d22b11f9f0b1fe86de7d11e3fcc7828ecc25d7fba0",
  "openFindings": {
   "S1": 0,
   "S2": 0,
   "S3": 1
  },
  "ownerFlaggedFindings": [
-  "mc1-62b-c3 F14"
+  "mc1-62b-c3 F14",
+  "mc1-62b-c7 F13"
  ],
  "ownerLayerFlags": [
   "mc1-62b-c3 F14 (S2): segments[yoma-062b-l38].en: The Hebrew names no subject and the law applies to anyone; Soncino also supplies 'the High Priest'. It does not change the ruling. Two blind outside checkers on two models rejected a correction. Minor; left as is.",
-  "mc1-62b-c4 F12 (S2): segments[yoma-062b-l38].en: The Hebrew names no subject and the law applies to anyone; Soncino also supplies 'the High Priest'. It does not change the ruling. Two blind outside checkers on two models rejected a correction. Minor; left as is."
+  "mc1-62b-c4 F12 (S2): segments[yoma-062b-l38].en: The Hebrew names no subject and the law applies to anyone; Soncino also supplies 'the High Priest'. It does not change the ruling. Two blind outside checkers on two models rejected a correction. Minor; left as is.",
+  "mc1-62b-c7 F13 (S2): segments[yoma-062b-l32].en: The question and its answer are the baraita's own words, continuing the quotation opened by kid'tanya in the segment before; the added gloss gives them to the Gemara.",
+  "mc1-62b-c9 F11 (S3): segments[yoma-062b-l38].en: The baraita names no High Priest; it speaks of whoever slaughtered the two goats outside."
  ],
  "limitations": [
   "The Hebrew letters were compared with the Vilna print by one reader, not by the blind reviewers.",
@@ -291,10 +365,13 @@
   "Flagged lines of the shown Sefaria English of 61a to 70b were checked against outside sources on 2026-12-22 (docs/reports/sefaria-english-outside-check-61a-70b-2026-12-22.md).",
   "Version 3 had two clean reviews. Both reviewers noted that the Sefaria English of line l38 names \"the High Priest\"; one note had no Hebrew quote, so it could not be filed in the layer kept for the owner. Two blind outside checkers on two models rejected a correction of that line, so it stands. Version 4 fixes two minor points (the wording of the key insight and one quiz source link) and was measured in full again.",
   "Where the lead first rated a finding lower than the independent adjudicator did, the lead's ruling was raised to the independent one and says so (for the shown Sefaria English, the owner's layer, the lead's S3 stands beside the independent ruling and the line is flagged here). Every such finding in the write-up or the Rashi English is on a version that was repaired afterwards.",
-  "The printed text (assets/talmuddev) of this page was compared with two copies of the Vilna print by another thread on 2026-12-22; no word needed a fix."
+  "The printed text (assets/talmuddev) of this page was compared with two copies of the Vilna print by another thread on 2026-12-22; no word needed a fix.",
+  "2026-12-24: the owner asked for common terms in our own text in every tractate (decision 2026-12-22, card answered 2026-12-23: all 28 Yoma pages; full speed asked 2026-12-24). Fifth version of 62b. The owner allowed one more review round for this page on a decision card on 2026-12-23 (cmsg_01S9Qp6SdGLURg9CpaL7vX2KGBAdWnm7zr7bkZc5rqP9Sr); this is that round. 'Shabbat' spelled the common way in Rashi helper English line 37; 'Another baraita' for 'A second baraita' in the summary, a logged minor point. The shown Sefaria English of l32 (S2) and l38 (S3) is flagged for the owner. Every Rashi comment with a negative whose wording changed was read whole again by two models (5 of 5 planted errors each). Lead rulings of this version were written on fable; leadModel is kept as first recorded.",
+  "2026-12-24: review mc1-62b-c8 of this same final version (sonnet) ran and was clean on our own text, but its closing message was shorter than the 200 characters the record rule asks of a kept hand-back, so it cannot be listed and is not counted. Nothing was added to its message. A fresh blind review of the same version on the same model, mc1-62b-c9, replaced it, and independent adjudicator mc1-62b-i5 ruled on its findings. Decision made by the lead without the owner."
  ],
- "withdrawn": {
-  "date": "2026-12-24",
-  "reason": "The owner asked for common terms in our own text in every tractate (2026-12-22; all 28 Yoma pages chosen 2026-12-23). This page's wording changes, so the record is withdrawn until the page is measured again on the changed text."
+ "roundLimitWaiver": {
+  "ownerDecision": "cmsg_01S9Qp6SdGLURg9CpaL7vX2KGBAdWnm7zr7bkZc5rqP9Sr",
+  "date": "2026-12-23",
+  "reason": "Four versions of 62b had gone to reviewers when the owner asked for common terms on all 28 Yoma pages. The change of wording needs a fresh measurement, a fifth version. The owner chose 'Allow one more round each' for 11b, 28b, 62b and 78a on a decision card on 2026-12-23. That one round is this version; it has two clean reviews on two models, a claim audit and an independent ruling on every finding."
  }
 }

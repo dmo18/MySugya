@@ -3,10 +3,10 @@
  "standardVersion": "1.2",
  "module": "yoma",
  "daf": "28b",
- "candidateFingerprint": "088a3305c192c3345e8fb802a92ccc48e129fb305328bd0fdc2ed45c6a5224d7",
+ "candidateFingerprint": "5dec7894857986b96b6341666c6dd44006fc8d84f9d9d4b2a3a40aa5630294a9",
  "layerFingerprints": {
-  "writeup": "b8736463245293fc108d92e10300751e0ebd0069f4e606b8f33c1788cda3e843",
-  "rashiEn": "aebcf07f014cb89b11275d2f5316b9d6a649262332dea14e62a345bb61c91f73",
+  "writeup": "42f8ecdef1e9c031f8502911362d0a037fe95377781d7b7ebf2f3a119a378de0",
+  "rashiEn": "52349f29526a6c3d527a8b3244c71ca7c90c922842e3282aecd8b256ff36e8d6",
   "rashiLink": "0a444075bb8fb4e37b04cfd938cda2db56e110564727d6712c0385abd76557f9",
   "segmentEn": "53091168dd0dc0c016ceae8a0b78bff3767e2c41d65f12366a2b712534db2fd8",
   "layout": "26ce2c9007563d11c33b163159165dadd6ba20eff61c6bbc20189f78e124aeaf",
@@ -194,7 +194,7 @@
   {
    "reviewId": "mc1-28b-c5",
    "contextId": "a205b5318c6bb1ab4",
-   "role": "confirmation",
+   "role": "discovery",
    "candidateFingerprint": "088a3305c192c3345e8fb802a92ccc48e129fb305328bd0fdc2ed45c6a5224d7",
    "reviewerModel": "opus",
    "agentId": "a205b5318c6bb1ab4",
@@ -216,7 +216,7 @@
   {
    "reviewId": "mc1-28b-c6",
    "contextId": "aa255777b38ee2da1",
-   "role": "confirmation",
+   "role": "discovery",
    "candidateFingerprint": "088a3305c192c3345e8fb802a92ccc48e129fb305328bd0fdc2ed45c6a5224d7",
    "reviewerModel": "sonnet",
    "agentId": "aa255777b38ee2da1",
@@ -256,22 +256,98 @@
     "handback": "fa98ecb03a3acc9e8c45f0f41cd18d131a229f3fb78f2c6ec4f10c7343dc6771"
    },
    "ledgerEntries": 189,
-   "ledgerClaims": 639,
+   "ledgerClaims": 639
+  },
+  {
+   "reviewId": "mc1-28b-c7",
+   "contextId": "aba8e700c56696885",
+   "role": "confirmation",
+   "candidateFingerprint": "5dec7894857986b96b6341666c6dd44006fc8d84f9d9d4b2a3a40aa5630294a9",
+   "reviewerModel": "opus",
+   "agentId": "aba8e700c56696885",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1,
+    "ownerFlagged": 1,
+    "ownerFlaggedIds": [
+     "F15"
+    ]
+   },
+   "evidence": {
+    "findings": "42c09dbbff130a86834d53c6f8e582616157e25b0e7018eda4ba1f633e6edce4",
+    "handback": "55e333704fbb2cabce4859d2fd3a961c8d9352953b00a7284b4edd02dbd135b0",
+    "key": "d7dda9224a7ce0c2fc21a6db102b3b633de8cfbcd4d79d404f5976ae692dbe1b"
+   }
+  },
+  {
+   "reviewId": "mc1-28b-c8",
+   "contextId": "abb785eec05a1114c",
+   "role": "confirmation",
+   "candidateFingerprint": "5dec7894857986b96b6341666c6dd44006fc8d84f9d9d4b2a3a40aa5630294a9",
+   "reviewerModel": "sonnet",
+   "agentId": "abb785eec05a1114c",
+   "seeds": {
+    "planted": 10,
+    "caught": 8
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "409c1c86e8e271b0b90f0b898bfd68d8df664ea4f7428bba557e9b82fda30118",
+    "handback": "729a807d64515d1989c7537b10dc6e6326ea0be0b57ba4e71203a1d650eb0c86",
+    "key": "3db16ed3cf09ff3a07ae96b8fbae46dde99e26732fc699b1baac66c675ca6d9b"
+   }
+  },
+  {
+   "reviewId": "mc1-28b-l4",
+   "contextId": "acc1c60528840a8f1",
+   "role": "ledger",
+   "candidateFingerprint": "5dec7894857986b96b6341666c6dd44006fc8d84f9d9d4b2a3a40aa5630294a9",
+   "reviewerModel": "opus",
+   "agentId": "acc1c60528840a8f1",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "5a31a6ae11c8865f8736549cdc54cc58890664f1f633bf6989c6f18568f42ac6",
+    "handback": "7ad172c67f449cde9e5e822c8ad5c97249ad994d4c710b76f8a488aae95eb7b1"
+   },
+   "ledgerEntries": 189,
+   "ledgerClaims": 621,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "9bb89b0fe0fdacf48b1639734ad4ba837727a46b7ed515d2240ab7aadd641b0d",
- "independentRulingsSha256": "9c6b1c858745582194688d57f767ea01bbb1e859533f95464b1f04bcc95de49c",
+ "adjudicationSha256": "7fdea0672feea183de0f242d0fd62bffbf2bf46aceb2a261bf43f35560488199",
+ "independentRulingsSha256": "6aa5cc383ecdc7c59aed1f7b6924a2b7578664aed8daaa3e54a0f59398928a8e",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 4
+  "S3": 1
  },
+ "ownerFlaggedFindings": [
+  "mc1-28b-c7 F15"
+ ],
  "ownerLayerFlags": [
   "segments[yoma-028b-l01].en: The printed Hebrew brackets the first אומר after Matya ben Shmuel. Without it (Kollel's text, Soncino, Goldschmidt) Matya ben Shmuel is himself the officer over the lotteries, which matches Mishna Shekalim 5:1 (מתתיה בן שמואל על הפייסות). With it, Matya reports what the appointed officer says, and that is how ... Ruled minor after five outside sources; left as is.",
   "segments[yoma-028b-l10].en: 'Didn't Abraham live before the Torah was given, and therefore halakhot cannot be derived from his conduct?' is Steinsaltz's own Hebrew gloss, which he attributes to the Geonim, and Soncino's note gives the same reason. Rashi explains Rav Yosef's objection more narrowly (you come to teach us to be zealous like ... Ruled minor after five outside sources; left as is.",
   "segments[yoma-028b-l42].en: Rav Pappa infers from the teaching introduced by תנא דבי רבי ישמעאל (a baraita of Rabbi Yishmael's school), as the same line's bold text says ('the school of Rabbi Yishmael taught'). The plain-text gloss calls it a 'statement of Rabbi Yishmael', a source the Hebrew does not name. Steinsaltz's Hebrew has the same ... Confirmed by two blind outside checkers and corrected as an overlay on 2026-12-18.",
-  "segments[yoma-028b-l19].en: has the wall's shadow fall on the opposite wall, while Rashi has it on the wall's own face (noted by the ledger auditor mc1-28b-l2)."
+  "segments[yoma-028b-l19].en: has the wall's shadow fall on the opposite wall, while Rashi has it on the wall's own face (noted by the ledger auditor mc1-28b-l2).",
+  "mc1-28b-c7 F15 (S2): segments[yoma-028b-l19].en: The added gloss has the shadow falling on an opposite wall. Rashi (entries 27 and 28, מיצל על זקיפתו) says the wall's top edge shades the wall's own upright face, and the write-up follows Rashi.",
+  "mc1-28b-c7 F16 (S3): segments[yoma-028b-l41].en: The gloss makes the roof's reply a question about what the other meant. Rashi (entry 44, עד שבחברון האיר) reads it as a statement that it has lit up as far as Hebron, as the write-up says. The pointed text carries a question mark, so this is doubtful."
  ],
  "limitations": [
   "The Hebrew letters were not compared with a photographed Vilna page.",
@@ -284,10 +360,12 @@
   "The Rashi helper English of this page was corrected in a batch pull request for 21a to 30b (223 lines, 9 placements; docs/reports/rashi-step6-batch-measured-21a-30b-report.md); every review of a repaired version read that English.",
   "The shown Sefaria English of 21a to 30b was checked against outside sources on 2026-12-18 and 2026-12-21 (docs/reports/sefaria-english-outside-check-21a-30b-2026-12-21.md).",
   "Version 3 carries the corrected English at l42 only; measured again with reviews mc1-28b-c3 (opus) and mc1-28b-c4 (sonnet), ledger mc1-28b-l2 and independent mc1-28b-i2.",
-  "Version 4 changes Rashi 46's helper English '(3:1)' to '(chapter 3, halacha 1)' (the content lint for unbracketed verse numbers refused the measured record; the Hebrew itself carries פ\"ג ה\"א), and fixes the logged S3s of version 3 together: topic line ranges extended to the printed line where each topic's last segment ends (8, 37, 42), 'crooked walls' in a memory anchor, the 'or else' wording of a resolution, and a misconception no line invites. Measured with reviews mc1-28b-c5 (opus) and mc1-28b-c6 (sonnet), ledger mc1-28b-l3 and independent mc1-28b-i3."
+  "Version 4 changes Rashi 46's helper English '(3:1)' to '(chapter 3, halacha 1)' (the content lint for unbracketed verse numbers refused the measured record; the Hebrew itself carries פ\"ג ה\"א), and fixes the logged S3s of version 3 together: topic line ranges extended to the printed line where each topic's last segment ends (8, 37, 42), 'crooked walls' in a memory anchor, the 'or else' wording of a resolution, and a misconception no line invites. Measured with reviews mc1-28b-c5 (opus) and mc1-28b-c6 (sonnet), ledger mc1-28b-l3 and independent mc1-28b-i3.",
+  "2026-12-24: the owner asked for common terms in our own text in every tractate (decision 2026-12-22, card answered 2026-12-23: all 28 Yoma pages; full speed asked 2026-12-24). Fifth version of 28b. The owner allowed one more review round for this page on a decision card on 2026-12-23 (cmsg_01S9Qp6SdGLURg9CpaL7vX2KGBAdWnm7zr7bkZc5rqP9Sr); this is that round. 'korbanot pesach' in one step and in Rashi helper English line 17. Logged minor points fixed in the same pass: 'the dawn' for 'sunrise' (title and learner question of topic 4) and the order of one sentence of its overview. Left logged: two background items of topic 2 that restate Rashi on the page; their content is right, and moving them would repeat the step text. The shown Sefaria English of l19 (S2) and l41 (S3) is flagged for the owner. Reviewer mc1-28b-c8 caught 8 of 10 planted errors. Every Rashi comment with a negative whose wording changed was read whole again by two models (5 of 5 planted errors each). Lead rulings of this version were written on fable; leadModel is kept as first recorded."
  ],
- "withdrawn": {
-  "date": "2026-12-24",
-  "reason": "The owner asked for common terms in our own text in every tractate (2026-12-22; all 28 Yoma pages chosen 2026-12-23). This page's wording changes, so the record is withdrawn until the page is measured again on the changed text."
+ "roundLimitWaiver": {
+  "ownerDecision": "cmsg_01S9Qp6SdGLURg9CpaL7vX2KGBAdWnm7zr7bkZc5rqP9Sr",
+  "date": "2026-12-23",
+  "reason": "Four versions of 28b had gone to reviewers when the owner asked for common terms on all 28 Yoma pages. The change of wording needs a fresh measurement, a fifth version. The owner chose 'Allow one more round each' for 11b, 28b, 62b and 78a on a decision card on 2026-12-23. That one round is this version; it has two clean reviews on two models, a claim audit and an independent ruling on every finding."
  }
 }

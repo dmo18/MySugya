@@ -1,0 +1,239 @@
+{
+ "reviewId": "mc1-11b-c12",
+ "daf": "11b",
+ "pageReading": "Lines 1-9 end a baraita on mezuza: 'house' excludes places not designated for dwelling, not made for honor, and sacred. Line 10 refutation. Lines 10-15: Rav Shmuel bar Yehuda teaches before Rava six exempt gates but lists seven; reply: the Median gate is a tannaitic dispute. Lines 16-18: baraita on a dome, R. Meir obligates, Rabbis exempt, all agree with ten at its foot. Lines 18-24: Abaye limits the dispute to ten high, three at foot, under four wide with room to carve; R. Meir carves to complete, Rabbis do not. Lines 24-31: baraita obligating synagogue, woman's and partners' house; 'your house' answered by long life verse and applied to Rava's entry teaching. Lines 31-36: baraita on plague impurity for the same three; 'his' applied to one who will not lend. Lines 36-38: challenge from baraita excluding synagogues. Lines 38-42: answers: R. Meir vs Rabbis; both Rabbis with or without residence; third answer begins and is cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "End of the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "ת\"ל בית מה בית מיוחד לדירה"
+   },
+   "problem": "The amud opens at the end of a baraita (on the previous amud it is introduced by והתניא), not a Mishnah. The same topic's other fields call it a baraita.",
+   "fix": "End of a baraita: three exclusions from 'house', and a refutation"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (added later practice)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "מה בית שהוא חול אף כל שהוא חול"
+   },
+   "problem": "Nothing on the page says anything about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (liable for exempt)",
+   "quote": "are liable from mezuza according to everyone",
+   "hebrew": {
+    "src": "p",
+    "lines": [
+     49,
+     49
+    ],
+    "quote": "יהודה סתמא דברי הכל פטור"
+   },
+   "problem": "On the previous amud Rav Yehuda holds that the unspecified case is exempt according to all, the opposite of liable.",
+   "fix": "... are exempt from mezuza according to everyone"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.oneLine",
+    "sugyot[1].display.shortSummary",
+    "sugyot[1].display.whats",
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.reasoningPattern.notes",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[4].label",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[1].question",
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (Abaye and R. Meir exchanged)",
+   "quote": "R. Meir explains that Abaye and the Rabbis disagree",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     18
+    ],
+    "quote": "כיפה ר\"מ מחייב במזוזה וחכמים"
+   },
+   "problem": "Throughout the topic the two names are exchanged. R. Meir is the one who obligates a dome and holds one carves to complete (line 23, ר\"מ סבר חוקקין להשלים), and Abaye is the one who limits the dispute (line 18, אמר אביי); Rashi's 'even he concedes' is about R. Meir.",
+   "fix": "Swap the names back: R. Meir obligates and holds חוקקין להשלים against the Rabbis; Abaye limits the dispute."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.shortSummary",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].argumentFlow[0].label",
+    "sugyot[2].argumentFlow[3].label",
+    "sugyot[2].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the same four houses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "הכנסת ובית השותפין ובית האשה מטמאין בנגעים"
+   },
+   "problem": "Each baraita names three houses (synagogue, woman's house, partners' house), not four.",
+   "fix": "three houses"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     26
+    ],
+    "quote": "ת\"ר בית הכנסת ובית האשה ובית השותפין חייבת"
+   },
+   "problem": "The step's statement is a baraita (תנו רבנן), labelled 'Baraita' in its own label, but the speaker is given as the Gemara.",
+   "fix": "Baraita"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     26
+    ],
+    "quote": "חייבת במזוזה פשיטא מהו דתימא"
+   },
+   "problem": "The bottom line states a halakhic conclusion about the Gemara's method of reading words, which the page never states; it is a copy of the takeaway.",
+   "fix": "Leave finalRuling empty, or state only the baraitot's rulings as theirs."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en",
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English exchanged between two lines)",
+   "quote": "room in it to carve and widen the hollow above",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10,
+     10
+    ],
+    "quote": "שיתחיל העיגול ותתמעט רחבה"
+   },
+   "problem": "The English of Rashi 10 and Rashi 25 is exchanged: line 10 says the curve begins and its width diminishes, line 25 (בה לחוק ולהרחיב החלל למעלה) says there is room in it to carve and widen the hollow above.",
+   "fix": "rashi[10]: the curve begins and its width diminishes; rashi[25]: room in it to carve and widen the hollow above"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negative",
+   "quote": "and it is ten high in all",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21,
+     21
+    ],
+    "quote": "ואינה גבוהה יו\"ד בין הכל"
+   },
+   "problem": "The Hebrew says it is not ten high in all; the English says it is.",
+   "fix": "from four, and it is not ten high in all, and it is"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (exempt for obligated)",
+   "quote": "is implied as exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34,
+     34
+    ],
+    "quote": "חייב משמע"
+   },
+   "problem": "Rashi says whoever desires life is implied to be obligated, not exempt.",
+   "fix": "is implied as obligated"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 39,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "The attribution of the reply at line 15 (amar leih) beyond what the page shows",
+  "Page layout and printed scan"
+ ]
+}

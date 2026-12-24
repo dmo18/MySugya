@@ -1,0 +1,5 @@
+1. Entries filled: 155 of 155 across both topics (yoma-062b-s01 and yoma-062b-s02), plus all 32 sweep rows (none found) and `dafEndState`. The state is MID_SENTENCE for both topics, following the brief's "how the amud's last line ends"; topic s01 itself finishes at line 38.
+2. Claims quoted: 336, each with its Hebrew from the Gemara lines, Rashi or pointed segments. Four of them, all in `prerequisiteKnowledge[0]` of s01, quote 62a lines 21 to 24. The checker required a `continuity` declaration for those, so I added one to s01.
+3. Defects recorded: S1 0, S2 0, S3 0. No `leadRuling` was written.
+4. Checker result: `ledger check: PASS`. The first run failed only on the missing continuity declaration. The ledger is at /tmp/yt/62b/mc1-62b-l4/ledger.json.
+5. Owner layers (Sefaria English, Hebrew layout): I have nothing to report, but I read them only alongside the write-up, not as a separate review. mc1-62b-l4

@@ -1,0 +1,257 @@
+{
+ "reviewId": "mc1-45b-c6",
+ "daf": "45b",
+ "pageReading": "Lines 1-4: end of the baraita from 45a (arrange unburnt pieces on altar, ramp or ledge until the great arrangement; verse 'which the fire consumes'). 4-9: R. Meir learns burnt-offering consumed pieces are returned, incense not (R. Chananya bar Minyomi). 9-12: Gemara: all add an arrangement that day, from 'and the fire'. 12-16: 'perpetual fire' is for a baraita: second arrangement for incense is on the outer altar. 16-23: same baraita: menorah and coal pan fire, comparison to incense gives outer altar or nearby; verse decides for menorah. 23-29: coal pan: compare to menorah, or to incense; verse 'before the Lord' gives outer altar. 29-31: Gemara: why both phrases are needed; ends mid-sentence. 32: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "if it is needed to teach about its beginning",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "אם אינו ענין לתחילתה"
+   },
+   "problem": "Rashi says the phrase is NOT needed for the beginning; the English drops the 'not' and reverses it.",
+   "fix": "Which [the fire] consumes of the burnt-offering - if it is not needed to teach about its beginning, since it is written 'the burnt-offering"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English of another line)",
+   "quote": "that is outer, since the inner one is entirely before the Lord.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     4
+    ],
+    "quote": "למאי אתא. כיון דדרשת כל מוקדות דענינא"
+   },
+   "problem": "Line 4 asks what the verse comes to teach once all the hearth references are expounded; the English shown is that of line 27.",
+   "fix": "for what purpose does this come, since you have already expounded all the hearth-references in this passage? That it should only be upon"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English of another line)",
+   "quote": "for what purpose does this come, since you have already expounded all the hearth-references",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27,
+     27
+    ],
+    "quote": "החיצון דאילו פנימי כולו לפני ה"
+   },
+   "problem": "Line 27 says it is the outer altar, since the inner is wholly before the Lord; the English shown is that of line 4.",
+   "fix": "that is outer, since the inner one is entirely before the Lord."
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English of another line)",
+   "quote": "the full fire-pan from upon the altar (Leviticus 16)",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12,
+     12
+    ],
+    "quote": "מה להלן בסמוך לו. במזבח"
+   },
+   "problem": "Line 12 reads 'fire. Just as there it is near it - at the altar'; the English shown is that of line 20.",
+   "fix": "fire. Just as there it is near it - from the altar"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English of another line)",
+   "quote": "fire. Just as there it is near it - from the altar",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20,
+     20
+    ],
+    "quote": "מלא המחתה מעל המזבח"
+   },
+   "problem": "Line 20 reads 'the full fire-pan from upon the altar (Leviticus 16)'; the English shown is that of line 12.",
+   "fix": "the full fire-pan from upon the altar (Leviticus 16) -"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the second of the three explanations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     29
+    ],
+    "quote": "ואיצטריך למיכתב מעל המזבח ואיצטריך למיכתב מלפני ה"
+   },
+   "problem": "The page gives two explanations (one for each phrase) and two ways of drawing the comparison to the incense (outer altar, or near it), not three. coreTension says 'drawn in three ways'.",
+   "fix": "'the second of the two explanations'; 'can be drawn in two ways'"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "מיהת מוסיפין בו ביום אית להו מנא להו"
+   },
+   "problem": "Lines 9 to 12 (all agree an arrangement is added; its source) are the Gemara's own discussion, not a baraita.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "אש תמיד תוקד על המזבח לא תכבה אש תמיד שאמרתי"
+   },
+   "problem": "The verse answer for the menorah is part of the baraita, which continues with 'we have learned' and 'I told you'; it is not the Gemara.",
+   "fix": "Baraita"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "In this Mishnah a comparison alone does not settle",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "לכדתניא אש תמיד תוקד על"
+   },
+   "problem": "The passage is a baraita (כדתניא), not a Mishnah.",
+   "fix": "In this baraita a comparison alone does not settle ..."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "לא תהא אלא בראשו של מזבח החיצון"
+   },
+   "problem": "Nothing on the page or Rashi mentions the Rambam; later practice is added.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that for the incense the nearby altar is the outer one",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     13
+    ],
+    "quote": "החיצון הסמוך לפנימי שעליו הקטורת"
+   },
+   "problem": "The Gemara says only 'near it'; identifying the outer and inner altars as the nearby ones is Rashi.",
+   "fix": "Rashi explains that for the incense the nearby altar is the outer one ..."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "הוי אומר זה מזבח החיצון"
+   },
+   "problem": "The page states no halachic ruling; this is an analytical derivation and the claim that the halacha follows it is added.",
+   "fix": "Leave finalRuling empty."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 60,
+  "rashiLinesChecked": 29,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "Next-amud continuation of the final sentence beyond the context lines shown",
+  "Verse chapter numbers checked from memory only"
+ ]
+}

@@ -1,0 +1,5 @@
+1. Entries filled: 197 of 197 (126 in yoma-073a-s01, 71 in yoma-073a-s02). Both stale-content sweeps are written, with nothing found. The end state is COMPLETE for s01 (it ends on line 32, before the foot of the amud) and MID_SENTENCE for s02.
+2. Claims quoted: 393, from the Gemara lines, the pointed segments and Rashi. Five claims quote 72b, and only in the first step's continued speaker and the background item. The s01 `continuity` block covers 72b lines 48 to 51.
+3. Defects recorded: S1: 0, S2: 0, S3: 0. I also read the Rashi helper English, Rashi links, source links and line ranges and have no findings there. Nothing to flag in the Sefaria English or the Hebrew layout. No leadRuling was written.
+4. Checker result: PASS, on the second run. The first run failed on the missing continuity block and on one display.title claim quoted from 72b. I added the block and re-based that claim on Rashi 60, whose words are "לאו משמש בהן איתמר אלא נשאל".
+5. The ledger is at /tmp/yt/73a/mc1-73a-l3/ledger.json. My script fill.py, in the same folder, only writes down the claims, quotes and notes I decided. mc1-73a-l3

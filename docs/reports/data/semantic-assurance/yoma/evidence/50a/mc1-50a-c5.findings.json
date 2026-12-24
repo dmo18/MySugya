@@ -1,0 +1,298 @@
+{
+ "reviewId": "mc1-50a-c5",
+ "daf": "50a",
+ "pageReading": "Lines 1-2: R. Yitzchak Nappacha objects to R. Ami from \"the entire bull\"; answer: he takes out all of it. 2-6: second verse; Rav Pappa: all agree about hide, flesh and dung, the dispute is about blood. 6-9: Rav Ashi favours \"blood is called bull\" from Aaron's entry with a bull. 10-11: the other view: the bull is what makes Aaron fit to enter. Undecided. 11-15: derive it from a sin-offering whose owners died; Ravin bar Rav Adda to Rava, citing Rav Amram: it is a communal sin-offering. 15-19: attempted proof from R. Meir in a mishna. 19-23: by that reasoning R. Yaakov's words would imply the reverse. 23-34: both answer the first tanna's rule. 34-38: the rule is fixed time. 38-45: Abaye objects from a baraita: R. Yehuda, all die; R. (Eliezer) and R. Shimon, graze, sold, freewill offering, since a communal sin-offering does not die. 45-47: the bull is that of a communal error, \"of Yom Kippur\" is about the goat. 47-52: a baraita names the bull of Yom Kippur. 52-54: read \"of partners\" (Rashi: Rava is the one replying). 54-55: the difference: priests bring no bull for a ruling. 55: \"come and hear\", a question of R. (Eliezer) opens and is cut off. 56: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "since a partnership's offering does not undergo substitution,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "תירוצא הוא כלומר לאו דאיקרי פר"
+   },
+   "problem": "This English belongs to Rashi 46. The Hebrew of line 2 says that this is the answer: it is not that it is called bull, but he takes out all that remains.",
+   "fix": "all of it' - this is the answer, meaning: it is not that it is called 'bull', but this is what it says: he shall take out"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "all of it' - this is the answer, meaning: it is not that it is called 'bull', but this is what it says: he shall take out",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "שאין קרבן השותפות עושה תמורה"
+   },
+   "problem": "This English belongs to Rashi 2. The Hebrew of line 46 says that an offering of a partnership does not make a substitute.",
+   "fix": "since a partnership's offering does not undergo substitution,"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says the opposite",
+   "quote": "for a partnership's sin-offering does die",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "שאין חטאת השותפין מתה"
+   },
+   "problem": "The negative is missing: the Hebrew says that a sin-offering of partners does not die.",
+   "fix": "'for a partnership's sin-offering does not die' - for Rabbi"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "Rava to call them individual",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61
+    ],
+    "quote": "לרבא לקרותן צבור"
+   },
+   "problem": "The Hebrew says communal: Rava did not want to call them communal, so that the students should not say that priests bring the bull for a ruling.",
+   "fix": "Rava to call them communal, so that the students should not say"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "במה הוכשר אהרן לבא אל הקדש בפר בן בקר לחטאת"
+   },
+   "problem": "Nothing on the page speaks of later practice, and the dispute is left undecided here.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three verses about taking out the bull",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "ואת פר החטאת ואת שעיר החטאת"
+   },
+   "problem": "Only two verses about taking out the bull are quoted (lines 1 to 2 and 2 to 3), as coreMove says. The third verse on the page is about Aaron entering.",
+   "fix": "the two verses about taking out the bull"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "about hide, flesh and dung nobody agrees",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "דכולי עלמא לא פליגי"
+   },
+   "problem": "The Hebrew says that nobody disagrees; the text says the reverse of the Hebrew it quotes.",
+   "fix": "Rav Pappa says that about hide, flesh and dung nobody disagrees"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Ravin bar Rav Adda, citing Rav Amram",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "אלא נקוט האי כללא בידך"
+   },
+   "problem": "The rule of fixed time closes the explanation of the exchange with the first tanna. It is not part of the report of Ravin bar Rav Adda in the name of Rav Amram, which ended at line 15.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].argumentFlow[8].text",
+    "sugyot[2].misconceptions[1].correction",
+    "sugyot[2].visualizableElements[0].item",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[0].answer",
+    "sugyot[2].glossary[0].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P8",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "רבי (אליעזר) ורבי שמעון אומרים"
+   },
+   "problem": "The view beside R. Shimon in both baraitot, and the question that opens at line 55, belong to R. (Eliezer), not to Rava. Rava is the one answering Abaye.",
+   "fix": "R. Eliezer (the print has his name in parentheses)"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[5].speaker",
+    "sugyot[2].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P8",
+   "quote": "R. Eliezer",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54,
+     55
+    ],
+    "quote": "מאי נפקא ליה לרבא לסלוקיה לרב"
+   },
+   "problem": "Rashi names Rava as the one who gives the replies and moves the bull from communal to partners; R. (Eliezer) is a tanna in the baraita.",
+   "fix": "Rava (named by Rashi); in the question step: why did Rava need to call it a sin-offering of partners?"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that it matters for another case: if a court of priests ruled in error",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62,
+     64
+    ],
+    "quote": "כהנים לעבור על אחת מן המצות"
+   },
+   "problem": "The Gemara says only that priests do not bring a bull for a ruling. The case of a court of priests, the comparison to a tribe and the reason about a congregation are Rashi.",
+   "fix": "Rashi explains that it matters for another case: ..."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     53,
+     54
+    ],
+    "quote": "אלא אימא שאין חטאת השותפין מתה"
+   },
+   "problem": "No halachic ruling is stated in these lines. This is a reworded reason in a reply to an objection, and the text repeats the takeaway as a ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-050a-l38].en"
+   ],
+   "severity": "S3",
+   "rule": "speaker named differently from the Hebrew (P8)",
+   "quote": "Rabbi Elazar and Rabbi Shimon say: They shall",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-050a-l38",
+    "quote": "רַבִּי (אֱלִיעֶזֶר)"
+   },
+   "problem": "The Hebrew shown has Eliezer (in parentheses), while the English has Elazar. The same happens in segments l47 and l55. The parentheses may mark a corrected reading, so this is doubtful.",
+   "fix": "Rabbi Eliezer, or a note that the reading Elazar is a correction of the print",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-050a-l52].en"
+   ],
+   "severity": "S3",
+   "rule": "added gloss that differs from Rashi",
+   "quote": "Since some of the partners are still alive, the sin-offering is not left to die.",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-050a-l52",
+    "quote": "שֶׁאֵין חַטַּאת\nהַשּׁוּתָּפִין מֵתָה"
+   },
+   "problem": "The gloss gives a reason the Hebrew does not have. Rashi 43 to 49 gives another: the five sin-offerings that die were taught together, and as a substitute does not exist for partners, none of the five die for partners.",
+   "fix": "Give the reason of Rashi, or omit the reason.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 396,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "The parallel texts in Temurah and Horayot, including who states the fixed-time rule in the mishna in Temurah",
+  "Whether Eliezer or Elazar is the right reading where the print has parentheses"
+ ]
+}

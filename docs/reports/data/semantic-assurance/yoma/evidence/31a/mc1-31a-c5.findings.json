@@ -1,0 +1,232 @@
+{
+ "reviewId": "mc1-31a-c5",
+ "daf": "31a",
+ "pageReading": "Lines 1-2: end of Abaye's question to Rav Yosef from 30b (does it interpose); Rav Yosef: whatever the Sages instituted is like Torah law. Lines 2-5: Abaye asks Rav Yosef whether partial entry is entry; Rav Yosef: the thumbs prove it, with the baraita that a leper immerses and stands at Nicanor Gate. Lines 6-14: question of slaughtering with a long knife, asked for Ben Zoma (inside only, or lest he be drawn in) and for the Rabbis (service or no difference); teiku. Lines 14-18: mishnah lemma and baraita on five immersions and ten sanctifications, all in Parva except the first above the Water Gate. Lines 18-25: Abaye infers Ein Eitam is 23 cubits above the courtyard; mishnah on 20 cubit entrances, baraita on 1x1x3 cubits and 40 se'ah. Line 26 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].misconceptions[1].correction",
+    "sugyot[0].argumentFlow[0].label",
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].argumentFlow[1].label",
+    "sugyot[0].argumentFlow[2].label",
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].argumentFlow[3].label",
+    "sugyot[0].quizSeeds[0].question",
+    "sugyot[0].quizSeeds[1].question",
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yosef asks him: is partial entry called entry?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "אמר ליה אביי לרב יוסף ביאה במקצת"
+   },
+   "problem": "Abaye and Rav Yosef are exchanged through the whole first topic. Line 2-3 says Abaye asks Rav Yosef, and Rav Yosef answers (both questions; the first, from 30b, is also Abaye's to Rav Yosef). The page summary has it correctly, so the screen contradicts itself.",
+   "fix": "Abaye is the asker (both questions, including the one continued from 30b) and Rav Yosef gives both answers, in every listed field."
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en",
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; Rashi English exchanged",
+   "quote": "or perhaps he still requires immersion? And regarding the validity",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "פסלה בה חציצה כשאר טבילות"
+   },
+   "problem": "The English of Rashi lines 2 and 9 is exchanged. Line 2 says an interposition invalidates it like other immersions, or perhaps since it comes only; line 9 (או דילמא בעי טבילה ולענין הכשירה) says or perhaps he requires immersion, and regarding the validity.",
+   "fix": "rashi[2]: 'does an interposition invalidate it like other immersions, or perhaps, since it comes only'; rashi[9]: 'or perhaps he still requires immersion? And regarding the validity'."
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "it is invalid,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "ושחט כשירה"
+   },
+   "problem": "Rashi says the offering is valid (כשירה) even though he stood outside; the English says invalid.",
+   "fix": "though he stood outside and slaughtered, it is valid,"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negation",
+   "quote": "but he did explain",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "ולא פריש מנא ליה"
+   },
+   "problem": "Rashi says it did not explain there from where this is known, and Abaye explains it here; the English drops the 'not'.",
+   "fix": "that it is higher than everything, but he did not explain"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: later ruling added",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "אמר אביי שמע מיניה עין עיטם"
+   },
+   "problem": "Nothing on the amud or its Rashi mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line on an analytical topic",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "שמע מיניה עין עיטם"
+   },
+   "problem": "The page states no halachic ruling; Abaye draws an inference about the height of a spring.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Mishnah puts the first in the non-sacred area on top of the Water Gate",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "ת\"ר חמש טבילות ועשרה קידושין"
+   },
+   "problem": "On this amud the statement of the places is a baraita (תנו רבנן), not the Mishnah; the other fields of the topic say baraita.",
+   "fix": "The baraita puts the first in the non-sacred area on top of the Water Gate and the rest in the sacred area, in the Hall of Parva."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].quizSeeds[1].question",
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S2",
+   "rule": "S1/S2 wrong number",
+   "quote": "joins three sources",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     22
+    ],
+    "quote": "דתנן כל הפתחים שהיו"
+   },
+   "problem": "Two sources support the measure: the mishnah on the entrances (20 cubits) and the baraita on the water (3 cubits). coreMove and the quiz say three, then list only two; resolution speaks of three supports.",
+   "fix": "'joins two sources', 'Which two measures add up', 'with its two supports'.",
+   "doubt": true
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[2].correction"
+   ],
+   "severity": "S3",
+   "rule": "reversed term: obligated for exempt",
+   "quote": "whether he is obligated from immersion",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "מי מיפטר בהכי מן הטבילה"
+   },
+   "problem": "Rashi's question is whether he is exempted from immersion this way; 'obligated from immersion' uses the opposite word and is garbled.",
+   "fix": "The question is whether he is exempt from immersion this way.",
+   "doubt": true
+  },
+  {
+   "id": "F10",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-031a-l20].en"
+   ],
+   "severity": "S3",
+   "rule": "verse citation",
+   "quote": "(Leviticus 15:13)",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-031a-l20",
+    "quote": "וְרָחַץ בְּשָׂרוֹ בְּמַיִם"
+   },
+   "problem": "Leviticus 15:13 reads 'wash his flesh in running water' (מים חיים), so the English cuts the verse short and cites a verse about spring water for a mikveh derivation. The reference may be wrong.",
+   "fix": "Check the citation against the verse the baraita expounds.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 100,
+  "rashiLinesChecked": 37,
+  "segmentsChecked": 6
+ },
+ "notChecked": [
+  "relatedSugyot targets on other amudim",
+  "The Rashi word הגבול in lines 23 against other editions"
+ ]
+}

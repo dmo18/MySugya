@@ -1,0 +1,300 @@
+{
+ "reviewId": "mc1-31b-c3",
+ "daf": "31b",
+ "pageReading": "Lines 1-4: objection that the ceiling and plaster add a cubit each; answer that the marble gates were made with a tiny thickness; objection that a tiny amount remains; answer that less than a cubit is not counted. Lines 4-8: why was the sheet of linen? As Rav Kahana said, so that he recognize that the day's service is in linen garments. Lines 8-18, Mishnah: he undresses, immerses, dries, puts on gold garments, sanctifies hands and feet once; cuts the daily offering, another completes the slaughter, he receives and throws the blood; morning incense, lamps, head, limbs, griddle-cakes, wine; times of the two incense offerings; warm water for an old or delicate High Priest. Lines 18-21: Rav Pappa's disciples say this is not like Rabbi Meir, who has two sanctifications for donning. Lines 22-29: Rav Pappa: for both sides one is for removing sacred garments and one for donning; they differ on whether the first comes after removal (Rabbi Meir) or while still dressed (Rabbis), each comparing removal to donning. Lines 29-36: objection from a baraita where Rabbi Meir has two sanctifications at the first change too; Rav Pappa: if it was taught, it was taught. Lines 37-38: 'granted for Rabbi Meir, this is how you find' is cut off, with the catchword ten.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (added later practice)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "כיון דלא הואי אמתא לא חשיב לה"
+   },
+   "problem": "The Gemara says only that less than a cubit is not counted in this reckoning. Nothing on the page speaks of later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Gemara answers in three steps",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     4
+    ],
+    "quote": "במשהו עבדי להו"
+   },
+   "problem": "The Gemara gives two answers (made with a tiny thickness; not a cubit so not counted), and the field itself lists only First and Second.",
+   "fix": "The Gemara answers in two steps"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "What three thicknesses does the opening objection raise?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "אמה תקרה ואמה מעזיבה"
+   },
+   "problem": "The objection raises two thicknesses, ceiling and plaster, as the answer to this same question says.",
+   "fix": "What two thicknesses does the opening objection raise?"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Rashi given as Gemara)",
+   "quote": "The Gemara states why he needs this",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "לפי שאינו רגיל לשרת בלא"
+   },
+   "problem": "That he is not accustomed to serve without the eight garments, some of gold, is said by Rashi only. The Gemara gives only Rav Kahana's reason.",
+   "fix": "Rashi explains why he needs this"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: The fine linen of the sheet serves as a sign to him",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "כדי שיכיר שעבודת"
+   },
+   "problem": "The topic explains why the sheet was linen. No halachic ruling is stated on its lines, and the words \"the halacha follows\" are nowhere on the page.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.learnerQuestion",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].argumentFlow[5].text",
+    "sugyot[2].argumentFlow[8].label",
+    "sugyot[2].misconceptions[1].correction",
+    "sugyot[2].visualizableElements[2].label",
+    "sugyot[2].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "תרי קידושי אלבישה"
+   },
+   "problem": "Rabbi Meir requires two sanctifications (תרי), not three. The baraita has him sanctify twice at this change, and Rashi says the verse yields two. The summary and \"sanctify twice\" in display.whats also say two.",
+   "fix": "Replace \"three\" with \"two\" for the sanctifications in every listed field."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "On this account the three sides differ only on what they learn",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "בין לרבנן בין לר\"מ"
+   },
+   "problem": "The dispute has two sides, Rabbi Meir and the Rabbis.",
+   "fix": "On this account the two sides differ only on what they learn"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The word 'Rabbis' names three groups here",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "רבנן. תלמידי דרב"
+   },
+   "problem": "Only two groups are called Rabbis: Rav Pappa's disciples, and the disputants of Rabbi Meir. The field itself lists two.",
+   "fix": "The word 'Rabbis' names two groups here"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (added general rule)",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     27
+    ],
+    "quote": "מקיש פשיטה"
+   },
+   "problem": "The lines compare removal to donning. Nothing on the page concerns doubt or treating a doubt stringently.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: In Rav Pappa's account Rabbi Meir and the Rabbis both compare removal to donning",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "אי תניא תניא"
+   },
+   "problem": "The page states no halachic decision here. The field presents an undecided dispute as a ruling, and Rav Pappa himself gives way to the baraita on his account of Rabbi Meir.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "he did need a sanctification for the undressing",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "לא הוצרך לקדש על הפשיטה"
+   },
+   "problem": "Rashi says he did NOT need to sanctify for the undressing, because ordinary garments were being removed.",
+   "fix": "he did not need a sanctification for the undressing."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "the receiving of the blood is invalid only by the High Priest",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "קבלת הדם כשירה אלא בכהן גדול"
+   },
+   "problem": "With אין at the end of the previous line, Rashi says receiving the blood is valid only by the High Priest. The English reverses this.",
+   "fix": "the receiving of the blood is valid only by the High Priest,"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7 (English of another line)",
+   "quote": "Pappa said this before him. This - our mishnah,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "וצריך למהר ולקבל"
+   },
+   "problem": "This is the English of Rashi line 32. The Hebrew here says he must hurry and receive it, and then explains על ידו as \"for his sake\".",
+   "fix": "and he must hurry to receive it. On his behalf - for his sake,"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7 (English of another line)",
+   "quote": "and he must hurry to receive it. On his behalf - for his sake,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "פפא אמרו כך לפניו"
+   },
+   "problem": "This is the English of Rashi line 18. The Hebrew here says that Rav Pappa's disciples said this before him, and that הא means our Mishnah.",
+   "fix": "Pappa said this before him. This - our mishnah,"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 51,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 10
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page",
+  "relatedSugyot targets on other amudim, which are not in the packet",
+  "Citations in Rashi to other tractates (Bava Metzia 93a, Beitza 14a), whose text is not in the packet",
+  "The stored kind of the two later Mishnah segments (l12, l16) is gemara; under P17 it does not reach the reader, so it is noted here and not filed"
+ ]
+}
