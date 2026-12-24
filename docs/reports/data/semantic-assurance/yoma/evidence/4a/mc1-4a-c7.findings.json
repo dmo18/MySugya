@@ -1,0 +1,276 @@
+{
+ "reviewId": "mc1-4a-c7",
+ "daf": "4a",
+ "pageReading": "Line 1 finishes the previous amud's clause (concern for the impurity of his house). Lines 1-5: R. Yochanan to Reish Lakish: from the inauguration I can explain sprinkling both priests all seven days, but was there sprinkling at Sinai? Lines 6-7: Reish Lakish: there blood, here water. Lines 7-9: R. Yochanan cites R. Chiyya, water entered in place of blood, and repeats the Sinai question; Reish Lakish: merely a higher standard. Lines 9-10: headers, a baraita for each side. Lines 10-28: baraita for R. Yochanan: bezot points to the inauguration; Aaron withdrew seven and served one, Moses trained him; so for the generations, with two scholars of Moses' disciples, excluding Sadducees; from here they said both priests are separated and sprinkled; water in place of blood; to do is the parah, to atone is Yom Kippur. Lines 28-31: bezot is needed for the offerings; answer, bezeh or be'eleh would do, so learn two. Lines 31-35: the added verse excludes limiting separation to the first Yom Kippur or first High Priest. Lines 35-40: baraita for Reish Lakish: Moses in the cloud; R. Yose HaGelili dates it after the Ten Commandments, at the start of the forty days. Lines 40-41: R. Akiva: from Rosh Chodesh, left open. Line 42: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "he would be pure seven days",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "טמא שבעת ימים"
+   },
+   "problem": "Rashi says he would be impure (tamei) seven days, which is why he could not serve. The text says pure.",
+   "fix": "he would be impure seven days"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "אמר ליה ולטעמיך מי ניחא במלואים"
+   },
+   "problem": "This objection is Reish Lakish's reply to R. Yochanan, as the step's own label says. It is not the Gemara speaking.",
+   "fix": "Reish Lakish"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "מי הואי אמר ליה מעלה בעלמא"
+   },
+   "problem": "The lines hold an exchange between two amoraim about sources and state no halachic ruling. The field presents an undecided dispute as a ruling and adds a halacha the page does not state.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.oneLine",
+    "sugyot[1].display.shortSummary",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[1].label",
+    "sugyot[1].argumentFlow[7].label",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].visualizableElements[2].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 names exchanged",
+   "quote": "A baraita supports Reish Lakish: 'bezot' refers to the inauguration",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     12
+    ],
+    "quote": "תניא כוותיה דר' יוחנן בזאת יבא אהרן אל הקדש"
+   },
+   "problem": "The two sages are exchanged through the topic. The bezot / inauguration baraita supports R. Yochanan, and the baraita of Moses in the cloud (lines 35-36, תניא כוותיה דריש לקיש) supports Reish Lakish. The page summary has it right, so the screen also contradicts itself.",
+   "fix": "Exchange the names back everywhere in the topic: the bezot baraita is for R. Yochanan, the cloud baraita is for Reish Lakish."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "A Mishnah for each side",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "תניא כוותי' דרבי יוחנן תניא כוותיה דריש לקיש"
+   },
+   "problem": "The word tanya introduces baraitot, and the step's own text calls them baraitot. No Mishnah is cited for each side.",
+   "fix": "A baraita for each side"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "בזאת שמעת מינה תרתי"
+   },
+   "problem": "Nothing on the page mentions the Rambam or a later ruling; the Gemara only says that two things are learned from bezot.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that 'bezot' is feminine while bull and ram are not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "לשון נקבה פר ואיל דכתיבי בתריה לאו נקיבות הן"
+   },
+   "problem": "The gender explanation is Rashi's. The Gemara says only that the verse could have written bezeh or be'eleh. Other fields of the topic credit it to Rashi.",
+   "fix": "Rashi explains that 'bezot' is feminine while bull and ram are not"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "only Aaron is stated. 'This was an incident,' etc. -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "טמא שבעת ימים כמשפט בועל נדה"
+   },
+   "problem": "The English does not translate this line; it belongs to Rashi line 37. The Hebrew says he is impure seven days like one who has relations with a niddah and cannot serve on Yom Kippur.",
+   "fix": "he is impure for seven days like one who has relations with a niddah, and he would be unable to serve on Yom Kippur"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "he is impure for seven days like one who has relations with a niddah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "נאמר אלא אהרן: זה מעשה כו'"
+   },
+   "problem": "The English belongs to Rashi line 2. The Hebrew here ends the thought that only Aaron is stated and opens the comment on 'this was an incident'.",
+   "fix": "only Aaron is stated. 'This was an incident,' etc. -"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "'R. Akiva says' - it was before the Ten Commandments,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "האפר בחיל כך שנינו במסכת פרה"
+   },
+   "problem": "The English belongs to Rashi line 50. The Hebrew speaks of the ashes kept in the Chel, as learned in tractate Parah.",
+   "fix": "the ashes, in the Chel; so we learned in tractate Parah"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "the ashes, in the Chel; so we learned in tractate Parah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50
+    ],
+    "quote": "קודם עשרת הדברות"
+   },
+   "problem": "The English belongs to Rashi line 5. The Hebrew says that for R. Akiva this was before the Ten Commandments.",
+   "fix": "'R. Akiva says' - it was before the Ten Commandments,"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 dropped negation",
+   "quote": "are feminine. 'Learn from it'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "לאו נקיבות הן"
+   },
+   "problem": "Rashi says the bull and ram are NOT feminine. The English drops the negative and reverses the point of the whole comment (lines 31-33).",
+   "fix": "are not feminine. 'Learn from it' - [it refers] to the matter of"
+  },
+  {
+   "id": "F13",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].quizSeeds[0].sourceRefs[0].vilnaLine"
+   ],
+   "severity": "S3",
+   "rule": "P2",
+   "quote": "15",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "מתלמידיו של משה לאפוקי צדוקין"
+   },
+   "problem": "The quoted phrase and the exclusion of Sadducees stand on line 17. The link names the right segment but gives its first line, 15.",
+   "fix": "vilnaLine 17"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 95,
+  "rashiLinesChecked": 56,
+  "segmentsChecked": 13
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page.",
+  "The count of write-up fields is approximate; every field in the packet was read.",
+  "Contents of linked topics on other amudim."
+ ]
+}

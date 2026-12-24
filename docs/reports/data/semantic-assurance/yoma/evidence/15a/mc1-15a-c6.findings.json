@@ -1,0 +1,288 @@
+{
+ "reviewId": "mc1-15a-c6",
+ "daf": "15a",
+ "pageReading": "Lines 1-12: the Gemara completes the Rabbanan's reading of the morning verse (at the time of tending burn the incense), proven from the afternoon verse and a baraita on evening until morning; Abba Shaul (12-13) says the afternoon differs because of oto. Lines 13-27: Rav Pappa assigns the mishnayot to different tannaim, is challenged from the latter clause (Rabbanan) and accepts it; Abaye's approach is contrasted: two lamps before five; Abaye says the first mishna is general instruction. Lines 27-47: Tamid placements and Rabbi Shimon Ish HaMitzpa's change; R. Yochanan cites the verse; a fuller combination refused (no double atonement), Rabbi Shimon's is only a division; a split by height refused, challenged by two mishnayot (matzlif; tohoro), Rabba bar Sheila begins to answer at the foot.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "You have no service that is invalid",
+   "problem": "The Hebrew says there is no service that is valid; the English says invalid, the opposite.",
+   "fix": "'You have no service that is valid' - meaning there is no",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "אין לך עבודה שכשירה"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "about the order; rather it speaks only of instruction in general,",
+   "problem": "This English does not translate the line; it belongs to entry 40. The line says you have no daytime service valid after their lighting.",
+   "fix": "daytime service that remains valid after their lighting,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "לך עבודת יום כשירה אחר הדלקתן"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "daytime service that remains valid after their lighting,",
+   "problem": "This English does not translate the line; it belongs to entry 5. The line says it is not particular about order but speaks only of general instruction.",
+   "fix": "about the order; rather it speaks only of instruction in general,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "אלא אורויי בעלמא מיירי"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[63].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning (negative dropped)",
+   "quote": "since he does strike in one",
+   "problem": "Rashi says the court officer does not strike in one place; the English says he does.",
+   "fix": "since he does not strike in one",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     63
+    ],
+    "quote": "שאינו מכה במקום"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abba Shaul (as the Gemara answers for him)",
+   "problem": "This is the Gemara giving the Rabbanan's reading of the morning verse; Abba Shaul answers only from line 12.",
+   "fix": "Gemara (for the Rabbanan)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "בעידן הטבה תהא מקטר קטורת"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "as the Mishnah teaches",
+   "problem": "The teaching that no other service is valid from evening to morning is a baraita (והתניא), not a Mishnah.",
+   "fix": "as the baraita teaches",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "והתניא מערב עד בקר תן לה מדתה"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line on an undecided dispute",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The page states no ruling; the two views stand, and the field itself says the Gemara does not decide.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "ואבא שאול אמר לך שאני"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later authority)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "Nothing on the page or in its Rashi mentions the Rambam or any ruling.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "ואבא שאול אמר לך שאני"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.oneLine"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of the argument",
+   "quote": "and rejects that the order-of-the-day mishna is again the Rabbanan",
+   "problem": "Rav Pappa accepts (אין, yes) that the order-of-the-day clause is the Rabbanan; he does not reject it.",
+   "fix": "and accepts that the order-of-the-day mishna is again the Rabbanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "לך רב פפא אין רישא וסיפא רבנן"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice)",
+   "quote": "This became the accepted practice in later generations.",
+   "problem": "The page says nothing about later practice.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "אורויי בעלמא הוא דקא מורי"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].quizSeeds[1].answer",
+    "sugyot[2].visualizableElements[2].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "one placement that is three",
+   "problem": "The Gemara's counts are one that is two, two that are two, and two that are four; the topic says three in their place.",
+   "fix": "one that is two, two that are two; two that are four; one that is two below, two that are two above",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "נותן אחת שהיא שתים כמעשה עולה שתים"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].glossary[0].en",
+    "sugyot[2].prerequisiteKnowledge[0]",
+    "sugyot[2].visualizableElements[0].item",
+    "sugyot[2].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three opposite corners",
+   "problem": "The burnt-offering's blood goes on two opposite corners (northeast and southwest), each placement reaching two sides, not three corners, sides or placements.",
+   "fix": "two opposite corners, each placement reaching two sides; two placements",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "מזרחית צפונית נותן מזרחית צפונית מערבית דרומית"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "of the three mishnayot raised against that",
+   "problem": "Only two mishnayot are raised against the refusal of a split by height (lines 43-45).",
+   "fix": "of the two mishnayot raised against that",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44
+    ],
+    "quote": "ולא והתנן הזה"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "lineRange",
+   "paths": [
+    "sugyot[0].lineRange"
+   ],
+   "severity": "S3",
+   "rule": "P11 tail of a segment on the next line",
+   "quote": "12",
+   "problem": "The last words of the first topic (התם דכתיב אותו) stand at the head of line 13, outside its declared range 1-12.",
+   "fix": "Note the shared line 13."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 110,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Whether the cited Tosefta attribution in the shown English of line 27 is correct (not shown on the page).",
+  "Rashi's chapter and daf references were read as printed, not looked up."
+ ]
+}

@@ -1,0 +1,310 @@
+{
+ "reviewId": "mc1-31a-c3",
+ "daf": "31a",
+ "pageReading": "Line 1 finishes Abaye's question from 30b: does an interposition matter in this immersion (Rashi: for R. Yehuda)? Lines 1-2: Rav Yosef, all rabbinic enactments follow the Torah model. Lines 2-3: Abaye asks if partial entry is entry; lines 4-5 Rav Yosef proves it from the thumbs and the baraita of the leper at the Gate of Nicanor. Lines 6-7: anonymous question, a long knife used from outside (Rashi: is he exempt from immersion; the offering itself is valid). Lines 7-10: asked for Ben Zoma (only inside, or outside too lest he be drawn in). Lines 10-14: asked for the Rabbis who disagree with R. Yehuda (only where no service, or no difference). Line 14 teiku, then the lemma of five immersions and ten sanctifications. Lines 15-18: baraita, all in the sacred area in Beit HaParva except the first, on the Water Gate in the non-sacred area beside his chamber. Lines 18-20: Abaye infers Ein Eitam is 23 cubits above the courtyard floor. Lines 20-22: mishnah, entrances 20 by 10 except the Ulam. Lines 22-25: baraita, mikveh water of 1 by 1 by 3 cubits, forty se'ah. Rashi joins 20 plus a 3 cubit vessel, since water cannot rise above its source. Line 26 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "a long knife - to exempt himself from immersion",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "להזכירו על הטומאה ישנה"
+   },
+   "problem": "The Hebrew line says the immersion comes only to remind him of old impurity and not to purify, so an interposition does not invalidate it. The English belongs to Rashi line 6; the two lines are exchanged.",
+   "fix": "to remind him of old impurity, and it does not come to purify him, it is not invalidated by"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "to remind him of old impurity, and it does not come to purify him, it is not invalidated by",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "לפטור עצמו מן הטבילה"
+   },
+   "problem": "The Hebrew line reads 'a long knife - to exempt himself from immersion'. The English belongs to Rashi line 3.",
+   "fix": "a long knife - to exempt himself from immersion"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "though he stood outside and slaughtered, it is invalid",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "דעמד מבחוץ ושחט כשירה"
+   },
+   "problem": "Rashi says the offering is valid (kesherah) even when he stood outside; the English says invalid.",
+   "fix": "though he stood outside and slaughtered, it is valid,"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "since it is possible",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "סאה שאי אפשר"
+   },
+   "problem": "Rashi says it is impossible for water to rise to a place higher than its source; the English drops the negative.",
+   "fix": "to hold forty se'ah, since it is impossible"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[2].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicted by Rashi",
+   "quote": "since it is invalid even if he stood outside and slaughtered",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "דעמד מבחוץ ושחט כשירה"
+   },
+   "problem": "Rashi says the offering is valid even though he stood outside and slaughtered. That is why validity is not in question.",
+   "fix": "since it is valid even if he stood outside and slaughtered"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "with the Mishnah that a leper immerses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "ותניא מצורע טובל"
+   },
+   "problem": "The source is introduced by vetanya, a baraita, not a Mishnah. The other fields of the topic also call it a baraita.",
+   "fix": "with the baraita that a leper immerses and stands at the Gate of Nicanor"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "תיקו"
+   },
+   "problem": "No later ruling is on the page, and the topic ends in teiku, so there is no single view to follow.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "אמר אביי שמע מיניה עין עיטם"
+   },
+   "problem": "The page gives only Abaye's inference about the height of a spring; no later ruling is stated.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "שמע מיניה עין עיטם גבוה"
+   },
+   "problem": "Abaye's words are an inference about a height, not a halachic ruling, and no line says the halacha follows it. The discussion also goes on past this amud.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The support for Abaye joins three sources",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     22
+    ],
+    "quote": "דתנן כל הפתחים"
+   },
+   "problem": "Two sources are brought: one mishnah (ditnan, line 20) and one baraita (vetanya, line 22). The sentence itself lists only two.",
+   "fix": "The support for Abaye joins two sources"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "with its three supports",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "חוץ משל אולם ותניא"
+   },
+   "problem": "The inference has two supports on this amud, the mishnah of the entrances and the baraita of the mikveh water.",
+   "fix": "with its two supports"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Which three measures add up",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "גובהן עשרים אמה"
+   },
+   "problem": "Two measures add up to twenty-three: twenty cubits and three cubits. The answer to this question gives only two.",
+   "fix": "Which two measures add up to the twenty-three cubits of Ein Eitam?"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[0].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "(as The Gemara states)",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "ובנין כלי של שלש אמות"
+   },
+   "problem": "The three-cubit vessel on top of the Water Gate is Rashi's explanation. The Gemara gives only the measures of the entrances and of the water.",
+   "fix": "(as Rashi explains)"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].text",
+    "rashi[16].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording, P7",
+   "quote": "no person requires immersion",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "כל אדם לא בעו טבילה"
+   },
+   "problem": "Here kol adam means other people as opposed to a leper: the topic's own background item says the Rabbis distinguish the leper from other people. 'No person' can be read as including the leper.",
+   "fix": "that people in general (other than a leper) do not require immersion",
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].type"
+   ],
+   "severity": "S3",
+   "rule": "P4 step type",
+   "quote": "question",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "תיקו"
+   },
+   "problem": "The step records that the question is left standing; it does not ask a new question. The type fits loosely.",
+   "fix": "A type for an unresolved conclusion, if the schema has one.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 85,
+  "rashiLinesChecked": 37,
+  "segmentsChecked": 6
+ },
+ "notChecked": [
+  "Targets of relatedSugyot (30b, 31b, 32a, 34b): those topics are not in the packet.",
+  "Rashi's citations of Zevachim 32b and 54b: not in the packet.",
+  "Verse numbers in the shown English of yoma-031a-l20 (Leviticus 15:13 and 15:16): the words quoted fit 15:13, but that verse speaks of living water, so the source meant may be another verse; this cannot be settled from the page.",
+  "The Hebrew letters against a printed Vilna page."
+ ]
+}

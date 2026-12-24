@@ -1,0 +1,270 @@
+{
+ "reviewId": "mc1-16a-c4",
+ "daf": "16a",
+ "pageReading": "Lines 1-5: end of the Middot mishna on chambers (southeast shewbread, northeast altar stones hidden by the Hasmoneans, northwest down to the immersion room). Line 5-6: Rav Huna, the tanna of Middot is R. Eliezer ben Yaakov. Lines 6-20: mishna on the four chambers of the Women's Courtyard (nazirites, woodshed, lepers; R. Eliezer ben Yaakov forgot the southwest one, Abba Shaul: wine and oil, House of Oils). Lines 20-32: the Gemara supports from the low eastern wall for the red heifer priest, counting entrances, soreg, cheil and steps and R. Eliezer ben Yaakov's extra step and platform; on the Rabbis half a cubit would stay visible, so it is R. Eliezer ben Yaakov. Lines 33-35: Rav Adda bar Ahava: it is Rabbi Yehuda, baraita that the altar was centered, thirty-two cubits, continuing on 16b; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abba Shaul (in the mishna)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "אמר ר\"א בן יעקב שכחתי"
+   },
+   "problem": "The step is R. Eliezer ben Yaakov's 'I forgot'; Abba Shaul speaks only afterwards.",
+   "fix": "R. Eliezer ben Yaakov (in the mishna)"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Adda bar Ahava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "אלא לאו שמע מינה"
+   },
+   "problem": "'Learn from it that it is R. Eliezer ben Yaakov' is the Gemara's conclusion; Rav Adda bar Ahava begins only after it and says the opposite.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "baraita (Middot)",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "הא מתניתין דמסכת מדות היא"
+   },
+   "problem": "The list is the mishna of Middot (the step type is also 'mishna'), not a baraita.",
+   "fix": "Mishnah (Middot)"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "recited the first four",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "וארבע לשכות"
+   },
+   "problem": "There are four chambers in all, so the one who forgot one of them recited the other three, not four ('the other four', 'the first four').",
+   "fix": "the other three / the first three"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added rule beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "שכחתי מה היתה משמשת"
+   },
+   "problem": "Nothing on the page derives any rule about treating doubt stringently from R. Eliezer ben Yaakov's forgetting.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "הונא מאן תנא"
+   },
+   "problem": "The page states no halachic ruling; this is an identification of the tanna in an analytical topic.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "citing his Mishnah that the altar was centered",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "דתניא רבי יהודה אומר"
+   },
+   "problem": "Rabbi Yehuda's statement is a baraita (דתניא), not a Mishnah; the same field then says the amud ends inside that baraita.",
+   "fix": "citing his baraita that the altar was centered"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 English of another line",
+   "quote": "of the mount, according to the Rabbis. 'Within it, a lattice-fence (soreg)'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "קאמר לה: ה\"נ מסתברא"
+   },
+   "problem": "The English belongs to another line (the soreg comment); this line reads 'states it. So too it stands to reason, for the unattributed'.",
+   "fix": "own statement. 'So too it stands to reason' - for the unattributed"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 English of another line",
+   "quote": "own statement. 'So too it stands to reason' - for the unattributed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48
+    ],
+    "quote": "לפנים ממנו סורג"
+   },
+   "problem": "The English belongs to another line; this line closes 'according to the Rabbis' and opens the soreg comment.",
+   "fix": "of the mount, according to the Rabbis. 'Within it, a lattice-fence (soreg)' - it stood there within the eastern wall..."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 English of another line",
+   "quote": "opposite the gate of the Women's Courtyard, and the gate of the Women's",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "פתחים שבהן גבוהין"
+   },
+   "problem": "The line says the doorways among them were twenty cubits high; the English is that of the gate-alignment line.",
+   "fix": "the doorways among them were twenty cubits high, aside from"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 English of another line",
+   "quote": "the doorways among them were twenty cubits high, aside from",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "כנגד שער עזרת נשים"
+   },
+   "problem": "The line says 'opposite the gate of the Women's Courtyard'; the English is that of the doorway-height line.",
+   "fix": "opposite the gate of the Women's Courtyard, and the gate of the Women's"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "summary"
+   ],
+   "severity": "S3",
+   "rule": "P16 previous amud named outside background",
+   "quote": "names them as the chambers of the Hall of the Hearth",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "דרומית מזרחית היא לשכה"
+   },
+   "problem": "A non-background field states what only 15b shows (the Hall of the Hearth heading); nothing on 16a names the Hall of the Hearth.",
+   "fix": "Say only that the list of chambers begun on 15b ends here.",
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S3",
+   "rule": "S3; same screen agreement",
+   "quote": "the Sanctuary floor stood twenty and a half cubits above the lower floor",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "וגבוה אמה ודוכן"
+   },
+   "problem": "The page's own counts (19.5 plus a one-cubit step and three half-cubit steps) give 22, as the English shown says; 20.5 follows the Rashi wording as printed here, so this is flagged as doubtful.",
+   "fix": "Omit the figure or give the Gemara's total of twenty-two cubits.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 110,
+  "rashiLinesChecked": 61,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "Whether Rashi's figure of twenty and a half cubits (rashi 56-57) is a misprint; no outside edition consulted."
+ ]
+}

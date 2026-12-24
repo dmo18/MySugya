@@ -1,7 +1,7 @@
 {
  "module": "yoma",
  "daf": "31a",
- "candidateFingerprint": "4ab2e807759b00035c5c20bd4908d47b9784af55ff5df88af2b6d5bb79dfc6a5",
+ "candidateFingerprint": "97852bb6eaa6b9488cce1d04266835e260a76c07191c3603493ebbc0762c6828",
  "topics": [
   {
    "sugyaId": "yoma-031a-s01",
@@ -9,94 +9,94 @@
     "startVilnaLine": 1,
     "endVilnaLine": 14
    },
-   "dafEndState": "MID_ARGUMENT",
+   "dafEndState": "COMPLETE",
    "continuity": {
     "continuesFromPreviousAmud": true,
     "previousAmud": "30b",
-    "startVilnaLine": 8,
+    "startVilnaLine": 7,
     "endVilnaLine": 38,
-    "justification": "Line 1 opens with the end of Abaye's question begun at the foot of 30b; the background items rest on 30b lines 8 to 9, 31 to 32 and 36 to 37."
+    "justification": "31a opens on the last words of Abaye's question to Rav Yosef, begun on 30b lines 36 to 38; the two views used for the long knife (Ben Zoma, and the Rabbis who disagree with R. Yehuda) are set out on 30b lines 7 to 9 and 30 to 33."
    },
    "staleContentSweep": [
     {
      "category": "stale_original_error",
      "found": false,
-     "note": "Read all fields of this topic against the Hebrew; no leftover wrong claim seen."
+     "note": "Compared the answer steps l01b and l04 with lines 1 to 5; both report the Hebrew reply and no older wrong reading is left."
     },
     {
      "category": "stale_speaker_or_attribution",
      "found": false,
-     "note": "Checked every named speaker and Rashi attribution against the lines."
+     "note": "Checked Abaye and Rav Yosef against lines 2 and 3, and Abaye continued from 30b against 30b lines 36 to 37."
     },
     {
      "category": "contradictory_speaker_attribution",
      "found": false,
-     "note": "Compared speakers across steps, summary and prerequisites; they agree."
+     "note": "The label of step l01, display.whats and background item 1 all give the opening question to Abaye, continued from 30b."
     },
     {
      "category": "old_conclusion_in_secondary_field",
      "found": false,
-     "note": "Compared takeaway, memory anchor and quizzes with the resolution."
+     "note": "Memory anchor, blocker, takeaway and quiz all keep two answers and one teiku, as lines 1 to 14 do."
     },
     {
      "category": "false_closure",
      "found": false,
-     "note": "Checked resolution, takeaway and finalRuling for claims of closure beyond the lines."
+     "note": "Resolution and takeaway leave the long knife as teiku (line 14); nothing decides it."
     },
     {
      "category": "next_daf_content_leaked_backward",
      "found": false,
-     "note": "Compared fields with the next amud's first lines; no content from 31b stated."
+     "note": "Every field ends by line 14 with teiku; nothing from 31b appears."
     },
     {
      "category": "claim_unsupported_by_physical_daf",
      "found": false,
-     "note": "Each claim quoted from page, Rashi or marked previous-amud background."
+     "note": "Each claim is quoted from lines 1 to 14 or Rashi 1 to 17; only the background items and the continued speaker use 30b."
     },
     {
      "category": "stale_quiz_question_or_answer",
      "found": false,
-     "note": "Checked each quiz question and answer against the lines."
+     "note": "The three quiz answers match lines 1 to 2, 4 to 5 and 11 to 14."
     },
     {
      "category": "stale_final_ruling",
      "found": false,
-     "note": "finalRuling is empty for this topic."
+     "note": "finalRuling is empty, which suits a topic ending in teiku."
     },
     {
      "category": "stale_summary",
      "found": false,
-     "note": "Read page summary and display text against the lines."
+     "note": "The summary sentences on interposition, partial entry and the knife follow lines 1 to 14 in order."
     },
     {
      "category": "stale_learning_field",
      "found": false,
-     "note": "Read all learning fields against the lines."
+     "note": "coreTension and ahaMoment give outside to Ben Zoma and service to the Rabbis, as lines 8 to 13 do."
     },
     {
      "category": "stale_misconception",
      "found": false,
-     "note": "Checked each misconception and correction."
+     "note": "The third correction (validity is not in question) matches Rashi 9 to 11; the other two match lines 1 to 5."
     },
     {
      "category": "stale_related_sugya_description",
      "found": false,
-     "note": "Related sugyot are ids only, with no authored prose."
+     "note": "The one related topic (30b s01) has an id only and no prose to go stale."
     },
     {
      "category": "stale_visualizable_element_prose",
      "found": false,
-     "note": "Checked visualizable item and label text."
+     "note": "The knife scene matches Rashi 7 to 8 and the three-outcome comparison matches lines 1 to 14."
     },
     {
      "category": "source_refs_no_longer_supporting_claim",
      "found": false,
-     "note": "Checked source line numbers of steps and quiz answers in the packet."
+     "note": "Step refs for l01 to l14a were compared line by line with the words they report; each lands on those words."
     },
     {
      "category": "reference_outside_declared_line_range",
      "found": false,
-     "note": "Compared references with the topic's line range."
+     "note": "All step and quiz refs fall on lines 1 to 14."
     }
    ],
    "entries": [
@@ -106,7 +106,7 @@
      "value": "Interposes; the amud opens by asking whether something interposes in this immersion. Rashi: whether an interposition (chatzitza) invalidates it like other immersions.",
      "claims": [
       {
-       "claim": "amud opens asking whether something interposes",
+       "claim": "the amud opens by asking whether it interposes",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -117,7 +117,7 @@
        }
       },
       {
-       "claim": "Rashi: invalidates like other immersions",
+       "claim": "Rashi: does an interposition invalidate it like other immersions",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -137,27 +137,7 @@
      "value": "חוֹצֵץ",
      "claims": [
       {
-       "claim": "headword on page",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         1,
-         1
-        ],
-        "quote": "אינו חוצץ"
-       }
-      }
-     ],
-     "importsNextDafConclusion": false,
-     "note": ""
-    },
-    {
-     "path": "dafLevel.glossary[0].translit",
-     "class": "SEMANTIC",
-     "value": "chotzetz",
-     "claims": [
-      {
-       "claim": "chotzetz transliterates the word",
+       "claim": "the headword stands at the top of the amud",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -172,30 +152,47 @@
      "note": ""
     },
     {
+     "path": "dafLevel.glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "chotzetz",
+     "claims": [
+      {
+       "claim": "chotzetz renders the pointed active participle",
+       "hebrew": {
+        "src": "s",
+        "lines": "yoma-031a-l01",
+        "quote": "חוֹצֵץ, אוֹ אֵינוֹ חוֹצֵץ"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
      "path": "dafLevel.glossary[1].en",
      "class": "SEMANTIC",
      "value": "Partial entry; Rashi's case is one who comes to put one of his limbs into the courtyard.",
      "claims": [
       {
-       "claim": "partial entry",
+       "claim": "partial entry is the term asked about",
        "hebrew": {
         "src": "g",
         "lines": [
          3,
          3
         ],
-        "quote": "ביאה במקצת שמה ביאה או לא"
+        "quote": "ביאה במקצת שמה ביאה"
        }
       },
       {
-       "claim": "Rashi: putting a limb into the courtyard",
+       "claim": "Rashi's case: he comes to put one of his limbs into the courtyard",
        "hebrew": {
         "src": "r",
         "lines": [
          4,
          5
         ],
-        "quote": "וצריך לטבול אם בא להכניס אחד מאיבריו לעזרה"
+        "quote": "אם בא להכניס אחד מאיבריו לעזרה"
        }
       }
      ],
@@ -208,14 +205,11 @@
      "value": "בִּיאָה בְּמִקְצָת",
      "claims": [
       {
-       "claim": "headword on page",
+       "claim": "the headword as Abaye uses it",
        "hebrew": {
-        "src": "g",
-        "lines": [
-         3,
-         3
-        ],
-        "quote": "ביאה במקצת"
+        "src": "s",
+        "lines": "yoma-031a-l02",
+        "quote": "בִּיאָה בְּמִקְצָת"
        }
       }
      ],
@@ -228,14 +222,11 @@
      "value": "bi'ah bemiktzat",
      "claims": [
       {
-       "claim": "bi'ah bemiktzat",
+       "claim": "bi'ah bemiktzat renders the pointed phrase",
        "hebrew": {
-        "src": "g",
-        "lines": [
-         3,
-         3
-        ],
-        "quote": "ביאה במקצת"
+        "src": "s",
+        "lines": "yoma-031a-l02",
+        "quote": "בִּיאָה בְּמִקְצָת, שְׁמָהּ בִּיאָה"
        }
       }
      ],
@@ -248,18 +239,18 @@
      "value": "Let it stand; said here of the question about the long knife, which is left unresolved.",
      "claims": [
       {
-       "claim": "teiku leaves the long knife question open",
+       "claim": "teiku closes the discussion that began with the long knife",
        "hebrew": {
         "src": "g",
         "lines": [
-         14,
+         13,
          14
         ],
-        "quote": "תיקו"
+        "quote": "או דילמא לא שנא תיקו"
        }
       },
       {
-       "claim": "question is the long knife",
+       "claim": "the question it closes is the long knife",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -279,14 +270,11 @@
      "value": "תֵּיקוּ",
      "claims": [
       {
-       "claim": "headword",
+       "claim": "the headword is the last word of the topic",
        "hebrew": {
-        "src": "g",
-        "lines": [
-         14,
-         14
-        ],
-        "quote": "תיקו"
+        "src": "s",
+        "lines": "yoma-031a-l10",
+        "quote": "תֵּיקוּ"
        }
       }
      ],
@@ -299,14 +287,11 @@
      "value": "teiku",
      "claims": [
       {
-       "claim": "teiku",
+       "claim": "teiku renders the pointed word",
        "hebrew": {
-        "src": "g",
-        "lines": [
-         14,
-         14
-        ],
-        "quote": "תיקו"
+        "src": "s",
+        "lines": "yoma-031a-l10",
+        "quote": "תֵּיקוּ"
        }
       }
      ],
@@ -319,25 +304,25 @@
      "value": "Sanctifications; here the ten that the High Priest performs on that day. The English shown explains them as sanctifying his hands and feet.",
      "claims": [
       {
-       "claim": "ten sanctifications of the High Priest that day",
+       "claim": "there are ten sanctifications",
        "hebrew": {
         "src": "g",
         "lines": [
          15,
-         16
+         15
         ],
-        "quote": "חמש טבילות ועשרה קידושין טובל כ\"ג ומקדש בו ביום"
+        "quote": "ועשרה קידושין"
        }
       },
       {
-       "claim": "kiddushin are what he sanctifies (app English glosses hands and feet)",
+       "claim": "the High Priest performs them on that day",
        "hebrew": {
         "src": "g",
         "lines": [
          16,
          16
         ],
-        "quote": "ומקדש בו ביום"
+        "quote": "כ\"ג ומקדש בו ביום"
        }
       }
      ],
@@ -350,14 +335,11 @@
      "value": "קִידּוּשִׁין",
      "claims": [
       {
-       "claim": "headword",
+       "claim": "the headword follows the number ten",
        "hebrew": {
-        "src": "g",
-        "lines": [
-         14,
-         14
-        ],
-        "quote": "ועשרה קידושין"
+        "src": "s",
+        "lines": "yoma-031a-l14",
+        "quote": "וַעֲשָׂרָה קִידּוּשִׁין"
        }
       }
      ],
@@ -370,14 +352,11 @@
      "value": "kiddushin",
      "claims": [
       {
-       "claim": "kiddushin",
+       "claim": "kiddushin renders the pointed plural noun",
        "hebrew": {
-        "src": "g",
-        "lines": [
-         15,
-         15
-        ],
-        "quote": "ועשרה קידושין"
+        "src": "s",
+        "lines": "yoma-031a-l14",
+        "quote": "וַעֲשָׂרָה קִידּוּשִׁין טוֹבֵל"
        }
       }
      ],
@@ -390,7 +369,7 @@
      "value": "The Hall of Parva, in the sacred area; the baraita places all there except the first immersion.",
      "claims": [
       {
-       "claim": "Hall of Parva in the sacred area",
+       "claim": "the Hall of Parva is in the sacred area and all are there",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -401,14 +380,14 @@
        }
       },
       {
-       "claim": "all but the first there",
+       "claim": "the first immersion is the exception",
        "hebrew": {
         "src": "g",
         "lines": [
          17,
-         18
+         17
         ],
-        "quote": "חוץ מראשונה שהיתה בחול ע\"ג שער המים"
+        "quote": "חוץ מראשונה שהיתה בחול"
        }
       }
      ],
@@ -421,14 +400,11 @@
      "value": "בֵּית הַפַּרְוָה",
      "claims": [
       {
-       "claim": "headword",
+       "claim": "the headword as the baraita names the place",
        "hebrew": {
-        "src": "g",
-        "lines": [
-         17,
-         17
-        ],
-        "quote": "הפרוה"
+        "src": "s",
+        "lines": "yoma-031a-l14",
+        "quote": "בְּבֵית הַפַּרְוָה"
        }
       }
      ],
@@ -441,14 +417,11 @@
      "value": "Beit HaParva",
      "claims": [
       {
-       "claim": "Beit HaParva",
+       "claim": "Beit HaParva renders the pointed place name",
        "hebrew": {
-        "src": "g",
-        "lines": [
-         16,
-         16
-        ],
-        "quote": "בקודש בבית"
+        "src": "s",
+        "lines": "yoma-031a-l14",
+        "quote": "בַּקּוֹדֶשׁ בְּבֵית הַפַּרְוָה"
        }
       }
      ],
@@ -461,36 +434,36 @@
      "value": "A spring. Rashi: a water channel came from it to the immersion place of the Water Gate. Abaye: it is twenty-three cubits higher than the courtyard floor.",
      "claims": [
       {
-       "claim": "Ein Eitam is a spring",
+       "claim": "it is a spring",
        "hebrew": {
         "src": "r",
         "lines": [
          20,
          20
         ],
-        "quote": "נראה לי שהוא מעיין מי"
+        "quote": "נראה לי שהוא מעיין"
        }
       },
       {
-       "claim": "channel to Water Gate immersion place",
+       "claim": "Rashi: a water channel came from it to the immersion place of the Water Gate",
        "hebrew": {
         "src": "r",
         "lines": [
          17,
-         18
+         19
         ],
-        "quote": "ממנו באה אמת המים לבית טבילת שער"
+        "quote": "ממנו באה אמת המים לבית טבילת שער המים"
        }
       },
       {
-       "claim": "Abaye: 23 cubits above courtyard",
+       "claim": "Abaye: twenty-three cubits higher than the courtyard floor",
        "hebrew": {
         "src": "g",
         "lines": [
          19,
          20
         ],
-        "quote": "שמע מיניה עין עיטם גבוה מקרקע עזרה עשרים ושלש אמות"
+        "quote": "עין עיטם גבוה מקרקע עזרה עשרים ושלש אמות"
        }
       }
      ],
@@ -503,14 +476,11 @@
      "value": "עֵין עֵיטָם",
      "claims": [
       {
-       "claim": "headword",
+       "claim": "the headword as Abaye names the spring",
        "hebrew": {
-        "src": "g",
-        "lines": [
-         19,
-         19
-        ],
-        "quote": "עין עיטם"
+        "src": "s",
+        "lines": "yoma-031a-l14",
+        "quote": "עֵין עֵיטָם"
        }
       }
      ],
@@ -523,14 +493,11 @@
      "value": "Ein Eitam",
      "claims": [
       {
-       "claim": "Ein Eitam",
+       "claim": "Ein Eitam renders the pointed name",
        "hebrew": {
-        "src": "g",
-        "lines": [
-         19,
-         19
-        ],
-        "quote": "עין עיטם"
+        "src": "s",
+        "lines": "yoma-031a-l14",
+        "quote": "עֵין עֵיטָם גָּבוֹהַּ"
        }
       }
      ],
@@ -543,7 +510,7 @@
      "value": "The amud opens with a question of Abaye (continued from 30b): does an interposition invalidate this immersion? Rashi: the question is according to R. Yehuda. Rav Yosef answers that all that the Sages instituted, they instituted on the model of Torah law. Abaye then asks him whether partial entry is called entry, and Rav Yosef answers from the thumbs, which are partial entry, and from the baraita that a leper immerses and stands at the Gate of Nicanor. A question is then raised: what if one makes a long knife and slaughters? Rashi: he stands outside the courtyard and reaches his hand inside, to exempt himself from immersion. It is asked both according to Ben Zoma and according to the Rabbis who disagree with R. Yehuda, and it stands unresolved (teiku). The next topic is the High Priest's five immersions and ten sanctifications. A baraita says that all are in the sacred area, in the Hall of Parva, except the first, which was in the non-sacred area on top of the Water Gate, beside his chamber. Abaye infers that Ein Eitam is twenty-three cubits higher than the courtyard floor. The support is a mishnah that the entrances were twenty cubits high, and a baraita that the water needed for immersion is one cubit by one cubit by a height of three cubits.",
      "claims": [
       {
-       "claim": "opens with interposition question",
+       "claim": "the amud opens with the end of Abaye's question about interposition",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -554,7 +521,7 @@
        }
       },
       {
-       "claim": "Rashi: according to R. Yehuda",
+       "claim": "Rashi: the question is according to R. Yehuda",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -565,7 +532,7 @@
        }
       },
       {
-       "claim": "Rav Yosef: modelled on Torah law",
+       "claim": "the answer: the Sages instituted on the model of Torah law",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -576,18 +543,18 @@
        }
       },
       {
-       "claim": "partial entry asked",
+       "claim": "Abaye asks Rav Yosef whether partial entry is called entry",
        "hebrew": {
         "src": "g",
         "lines": [
-         3,
+         2,
          3
         ],
-        "quote": "ביאה במקצת שמה ביאה או לא"
+        "quote": "אמר ליה אביי לרב יוסף ביאה במקצת שמה ביאה או לא"
        }
       },
       {
-       "claim": "thumbs",
+       "claim": "Rav Yosef answers from the thumbs",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -598,84 +565,73 @@
        }
       },
       {
-       "claim": "leper at Nicanor Gate",
+       "claim": "the baraita of the leper at the Gate of Nicanor",
        "hebrew": {
         "src": "g",
         "lines": [
          5,
          5
         ],
-        "quote": "מצורע טובל ועומד בשער ניקנור"
+        "quote": "ותניא מצורע טובל ועומד בשער ניקנור"
        }
       },
       {
-       "claim": "long knife question",
+       "claim": "a question is raised about making a long knife and slaughtering",
        "hebrew": {
         "src": "g",
         "lines": [
          6,
          7
         ],
-        "quote": "מהו שיעשה סכין ארוכה וישחוט"
+        "quote": "איבעיא להו מהו שיעשה סכין ארוכה וישחוט"
        }
       },
       {
-       "claim": "Rashi: stands outside and reaches in",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         7,
-         7
-        ],
-        "quote": "ויעמוד חוץ לעזרה ויושיט ידו לפנים"
-       }
-      },
-      {
-       "claim": "to exempt from immersion",
+       "claim": "Rashi: to exempt himself he stands outside and reaches his hand inside",
        "hebrew": {
         "src": "r",
         "lines": [
          6,
-         6
+         7
         ],
-        "quote": "לפטור עצמו מן הטבילה"
+        "quote": "לפטור עצמו מן הטבילה ויעמוד חוץ לעזרה ויושיט ידו לפנים"
        }
       },
       {
-       "claim": "asked per Ben Zoma and Rabbis",
+       "claim": "it is asked according to Ben Zoma and according to the disagreeing Rabbis",
        "hebrew": {
         "src": "g",
         "lines": [
          7,
-         7
+         8
         ],
-        "quote": "תיבעי לבן זומא תיבעי לרבנן דפליגי"
+        "quote": "תיבעי לבן זומא תיבעי לרבנן דפליגי עליה דר' יהודה"
        }
       },
       {
-       "claim": "teiku",
+       "claim": "it stands unresolved",
        "hebrew": {
         "src": "g",
         "lines": [
-         14,
+         13,
          14
         ],
-        "quote": "תיקו"
+        "quote": "לא שנא תיקו"
        }
       },
       {
-       "claim": "five immersions, ten sanctifications",
+       "claim": "next topic: the High Priest's five immersions and ten sanctifications",
        "hebrew": {
         "src": "g",
         "lines": [
          15,
          16
         ],
-        "quote": "חמש טבילות ועשרה קידושין טובל כ\"ג ומקדש בו ביום"
+        "quote": "חמש טבילות ועשרה קידושין טובל כ\"ג"
        }
       },
       {
-       "claim": "all in Hall of Parva",
+       "claim": "all in the sacred area in the Hall of Parva",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -686,51 +642,40 @@
        }
       },
       {
-       "claim": "first on Water Gate by his chamber",
+       "claim": "except the first, in the non-sacred area on top of the Water Gate beside his chamber",
        "hebrew": {
         "src": "g",
         "lines": [
          17,
          18
         ],
-        "quote": "חוץ מראשונה שהיתה בחול ע\"ג שער המים"
+        "quote": "חוץ מראשונה שהיתה בחול ע\"ג שער המים ובצד לשכתו היתה"
        }
       },
       {
-       "claim": "beside chamber",
+       "claim": "Abaye infers the height of Ein Eitam",
        "hebrew": {
         "src": "g",
         "lines": [
          18,
-         18
-        ],
-        "quote": "ובצד לשכתו היתה"
-       }
-      },
-      {
-       "claim": "Abaye: 23 cubits",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         19,
          20
         ],
-        "quote": "שמע מיניה עין עיטם גבוה מקרקע עזרה עשרים ושלש אמות"
+        "quote": "אמר אביי שמע מיניה עין עיטם גבוה מקרקע עזרה עשרים ושלש אמות"
        }
       },
       {
-       "claim": "mishnah: entrances 20",
+       "claim": "a mishnah: the entrances were twenty cubits high",
        "hebrew": {
         "src": "g",
         "lines": [
          20,
          21
         ],
-        "quote": "כל הפתחים שהיו שם גובהן עשרים אמה ורחבן עשר אמות"
+        "quote": "דתנן כל הפתחים שהיו שם גובהן עשרים אמה"
        }
       },
       {
-       "claim": "baraita: cube of water",
+       "claim": "a baraita: the water is one by one by a height of three cubits",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -742,7 +687,7 @@
       }
      ],
      "importsNextDafConclusion": false,
-     "note": ""
+     "note": "The name Abaye for the opening question is marked as continued from 30b (P15); it stands on 30b lines 36 to 37, and background item 1 quotes it there."
     },
     {
      "path": "argumentFlow[yoma-031a-l01].label",
@@ -750,7 +695,7 @@
      "value": "Abaye (continued from 30b): does it interpose?",
      "claims": [
       {
-       "claim": "interposition question",
+       "claim": "the question whether it interposes",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -762,7 +707,7 @@
       }
      ],
      "importsNextDafConclusion": false,
-     "note": "Continued speaker Abaye is the P15 label; its 30b support is quoted under prerequisiteKnowledge[0]."
+     "note": ""
     },
     {
      "path": "argumentFlow[yoma-031a-l01].text",
@@ -770,7 +715,7 @@
      "value": "Abaye's (continued from 30b) question ends: does it interpose or does it not interpose? Rashi: according to R. Yehuda, does an interposition invalidate this immersion like other immersions, or perhaps not, since it comes only to remind him of old impurity and not to purify him?",
      "claims": [
       {
-       "claim": "question ends here",
+       "claim": "the question ends: does it interpose or not",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -781,18 +726,18 @@
        }
       },
       {
-       "claim": "Rashi: per R. Yehuda",
+       "claim": "Rashi: it is asked according to R. Yehuda",
        "hebrew": {
         "src": "r",
         "lines": [
          1,
          1
         ],
-        "quote": "לר' יהודה דאמר מפני סרך טבילה"
+        "quote": "לר' יהודה דאמר"
        }
       },
       {
-       "claim": "invalidates like other immersions",
+       "claim": "Rashi, first side: invalid like other immersions",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -803,19 +748,19 @@
        }
       },
       {
-       "claim": "only reminds of old impurity, not to purify",
+       "claim": "Rashi, second side: it only reminds him of old impurity and does not purify",
        "hebrew": {
         "src": "r",
         "lines": [
-         3,
+         2,
          3
         ],
-        "quote": "להזכירו על הטומאה ישנה ולא לטהר בה היא באה"
+        "quote": "כיון דאינה באה אלא להזכירו על הטומאה ישנה ולא לטהר בה"
        }
       }
      ],
      "importsNextDafConclusion": false,
-     "note": "Continued speaker Abaye is the P15 label; its 30b support is quoted under prerequisiteKnowledge[0]."
+     "note": ""
     },
     {
      "path": "argumentFlow[yoma-031a-l01].type",
@@ -823,7 +768,7 @@
      "value": "question",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "The line closes Abaye's either-or question about interposition, so question fits."
+     "note": "Line 1 is the closing half of an either-or query (interposes or does not), which the next words answer, so question fits."
     },
     {
      "path": "argumentFlow[yoma-031a-l01b].label",
@@ -831,14 +776,14 @@
      "value": "Rav Yosef: on the model of Torah law",
      "claims": [
       {
-       "claim": "modelled on Torah law",
+       "claim": "the reply is that the ordinance follows Torah law",
        "hebrew": {
         "src": "g",
         "lines": [
-         1,
+         2,
          2
         ],
-        "quote": "כל דתקון רבנן כעין דאורייתא תקון"
+        "quote": "רבנן כעין דאורייתא תקון"
        }
       }
      ],
@@ -851,14 +796,14 @@
      "value": "He said to him: all that the Sages instituted, they instituted on the model of Torah law (כעין דאורייתא תקון).",
      "claims": [
       {
-       "claim": "all rabbinic enactments follow Torah model",
+       "claim": "he said to him: all that the Sages instituted is on the model of Torah law",
        "hebrew": {
         "src": "g",
         "lines": [
          1,
          2
         ],
-        "quote": "כל דתקון רבנן כעין דאורייתא תקון"
+        "quote": "אמר ליה כל דתקון רבנן כעין דאורייתא תקון"
        }
       }
      ],
@@ -871,7 +816,7 @@
      "value": "answer",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Rav Yosef replies to the question with a general rule, so answer fits."
+     "note": "The words 'he said to him: all that the Sages instituted' reply directly to the interposition query, so answer fits."
     },
     {
      "path": "argumentFlow[yoma-031a-l02].label",
@@ -879,25 +824,14 @@
      "value": "Abaye: is partial entry called entry?",
      "claims": [
       {
-       "claim": "partial entry question",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         3,
-         3
-        ],
-        "quote": "ביאה במקצת שמה ביאה או לא"
-       }
-      },
-      {
-       "claim": "Abaye asks",
+       "claim": "Abaye asks whether partial entry is called entry",
        "hebrew": {
         "src": "g",
         "lines": [
          2,
-         2
+         3
         ],
-        "quote": "אמר ליה אביי"
+        "quote": "אמר ליה אביי לרב יוסף ביאה במקצת שמה ביאה או לא"
        }
       }
      ],
@@ -910,29 +844,18 @@
      "value": "Abaye said to Rav Yosef: partial entry, is it called entry or not? Rashi: regarding this immersion, so that he must immerse if he comes to put one of his limbs into the courtyard.",
      "claims": [
       {
-       "claim": "Abaye to Rav Yosef",
+       "claim": "Abaye puts the partial entry question to Rav Yosef",
        "hebrew": {
         "src": "g",
         "lines": [
          2,
          3
         ],
-        "quote": "אמר ליה אביי לרב יוסף"
+        "quote": "אביי לרב יוסף ביאה במקצת שמה ביאה או לא"
        }
       },
       {
-       "claim": "is partial entry entry",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         3,
-         3
-        ],
-        "quote": "ביאה במקצת שמה ביאה או לא"
-       }
-      },
-      {
-       "claim": "Rashi: regarding this immersion, limb into courtyard",
+       "claim": "Rashi: it concerns this immersion, which he needs if he comes to put a limb into the courtyard",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -952,7 +875,7 @@
      "value": "question",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Abaye asks whether partial entry counts as entry, so question fits."
+     "note": "Abaye asks a new either-or query of Rav Yosef, 'is it called entry or not', so question fits."
     },
     {
      "path": "argumentFlow[yoma-031a-l04].label",
@@ -960,14 +883,14 @@
      "value": "Rav Yosef: the thumbs prove it",
      "claims": [
       {
-       "claim": "thumbs prove it",
+       "claim": "the thumbs prove it",
        "hebrew": {
         "src": "g",
         "lines": [
          4,
          4
         ],
-        "quote": "בהונות יוכיחו שהן ביאה במקצת"
+        "quote": "א\"ל בהונות יוכיחו"
        }
       }
      ],
@@ -980,25 +903,25 @@
      "value": "He said to him: the thumbs prove it, for they are partial entry, and it was taught in a baraita: a leper immerses and stands at the Gate of Nicanor.",
      "claims": [
       {
-       "claim": "thumbs are partial entry",
+       "claim": "the thumbs prove it because they are partial entry",
        "hebrew": {
         "src": "g",
         "lines": [
          4,
          4
         ],
-        "quote": "בהונות יוכיחו שהן ביאה במקצת"
+        "quote": "א\"ל בהונות יוכיחו שהן ביאה במקצת"
        }
       },
       {
-       "claim": "baraita: leper at Nicanor Gate",
+       "claim": "it was taught that a leper immerses and stands at the Gate of Nicanor",
        "hebrew": {
         "src": "g",
         "lines": [
          5,
          5
         ],
-        "quote": "מצורע טובל ועומד בשער ניקנור"
+        "quote": "ותניא מצורע טובל ועומד בשער ניקנור"
        }
       }
      ],
@@ -1011,7 +934,7 @@
      "value": "answer",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Rav Yosef replies with the thumbs and a baraita, so answer fits."
+     "note": "Rav Yosef replies to the partial entry query with the case of the thumbs and its baraita, so answer fits."
     },
     {
      "path": "argumentFlow[yoma-031a-l06].label",
@@ -1019,7 +942,7 @@
      "value": "A question is raised: a long knife",
      "claims": [
       {
-       "claim": "question raised about long knife",
+       "claim": "a question is raised about a long knife",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1039,51 +962,29 @@
      "value": "A question was raised before them: what if one makes a long knife and slaughters? Rashi: to exempt himself from immersion he stands outside the courtyard, reaches his hand inside and slaughters. Is he exempt in this way, or does he need immersion? The validity of the offering is not in question.",
      "claims": [
       {
-       "claim": "question raised before them",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         6,
-         6
-        ],
-        "quote": "איבעיא להו"
-       }
-      },
-      {
-       "claim": "long knife and slaughter",
+       "claim": "what if one makes a long knife and slaughters",
        "hebrew": {
         "src": "g",
         "lines": [
          6,
          7
         ],
-        "quote": "מהו שיעשה סכין ארוכה וישחוט"
+        "quote": "איבעיא להו מהו שיעשה סכין ארוכה וישחוט"
        }
       },
       {
-       "claim": "Rashi: to exempt, stands outside and reaches in",
+       "claim": "Rashi: to exempt himself he stands outside, reaches in and slaughters",
        "hebrew": {
         "src": "r",
         "lines": [
          6,
-         6
+         8
         ],
-        "quote": "לפטור עצמו מן הטבילה"
+        "quote": "לפטור עצמו מן הטבילה ויעמוד חוץ לעזרה ויושיט ידו לפנים וישחוט"
        }
       },
       {
-       "claim": "reaches hand inside",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         7,
-         7
-        ],
-        "quote": "ויעמוד חוץ לעזרה ויושיט ידו לפנים"
-       }
-      },
-      {
-       "claim": "exempt or still needs immersion",
+       "claim": "Rashi: is he exempt this way or does he need immersion",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -1094,7 +995,7 @@
        }
       },
       {
-       "claim": "validity not in question",
+       "claim": "Rashi: the validity of the offering is not in question",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -1114,7 +1015,7 @@
      "value": "question",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "The line opens with a formal dilemma about a long knife, so question fits."
+     "note": "The formula איבעיא להו opens a fresh query about the long knife, so question fits."
     },
     {
      "path": "argumentFlow[yoma-031a-l08].label",
@@ -1122,14 +1023,25 @@
      "value": "According to Ben Zoma: inside only, or outside too?",
      "claims": [
       {
-       "claim": "Ben Zoma inside or outside",
+       "claim": "Ben Zoma may require it only for inside",
        "hebrew": {
         "src": "g",
         "lines": [
          8,
+         9
+        ],
+        "quote": "עד כאן לא מחייב בן זומא אלא לגואי"
+       }
+      },
+      {
+       "claim": "or outside too, lest he be drawn in",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
          10
         ],
-        "quote": "תבעי לבן זומא עד כאן לא מחייב בן זומא אלא לגואי אבל לבראי לא"
+        "quote": "או דילמא אתי לאימשוכי"
        }
       }
      ],
@@ -1142,7 +1054,7 @@
      "value": "It may be asked according to Ben Zoma: perhaps Ben Zoma requires it only for inside, but for outside not; or perhaps he may come to be drawn in.",
      "claims": [
       {
-       "claim": "asked per Ben Zoma",
+       "claim": "it may be asked according to Ben Zoma",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1153,18 +1065,18 @@
        }
       },
       {
-       "claim": "only inside, not outside",
+       "claim": "perhaps he requires it only for inside and not for outside",
        "hebrew": {
         "src": "g",
         "lines": [
          8,
          10
         ],
-        "quote": "תבעי לבן זומא עד כאן לא מחייב בן זומא אלא לגואי אבל לבראי לא"
+        "quote": "עד כאן לא מחייב בן זומא אלא לגואי אבל לבראי לא"
        }
       },
       {
-       "claim": "or may be drawn in",
+       "claim": "or perhaps he may come to be drawn in",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1184,7 +1096,7 @@
      "value": "explanation",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "The lines spell out the two sides of the doubt for Ben Zoma, so explanation fits."
+     "note": "These lines spell out both sides of the knife query inside Ben Zoma's view without settling it, so explanation fits."
     },
     {
      "path": "argumentFlow[yoma-031a-l10].label",
@@ -1192,7 +1104,7 @@
      "value": "According to the Rabbis who disagree with R. Yehuda: does service change it?",
      "claims": [
       {
-       "claim": "Rabbis disagreeing with R. Yehuda; service",
+       "claim": "it is asked according to the Rabbis who disagree with R. Yehuda",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1203,14 +1115,14 @@
        }
       },
       {
-       "claim": "does service change it",
+       "claim": "the point in doubt is whether doing a service changes it",
        "hebrew": {
         "src": "g",
         "lines": [
-         11,
+         12,
          13
         ],
-        "quote": "ע\"כ לא קאמרי רבנן התם דלא קא עביד עבודה אבל הכא דקא עביד עבודה לא"
+        "quote": "אבל הכא דקא עביד עבודה"
        }
       }
      ],
@@ -1223,7 +1135,7 @@
      "value": "It may be asked according to the Rabbis who disagree with R. Yehuda: perhaps the Rabbis said what they said only there, where he is not doing a service, but not here, where he is doing a service; or perhaps there is no difference. Rashi: these Rabbis said that no person requires immersion.",
      "claims": [
       {
-       "claim": "asked per the Rabbis",
+       "claim": "it may be asked according to the Rabbis who disagree with R. Yehuda",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1234,18 +1146,29 @@
        }
       },
       {
-       "claim": "only where no service",
+       "claim": "perhaps they spoke only where he does no service",
        "hebrew": {
         "src": "g",
         "lines": [
          11,
-         13
+         12
         ],
-        "quote": "ע\"כ לא קאמרי רבנן התם דלא קא עביד עבודה אבל הכא דקא עביד עבודה לא"
+        "quote": "ע\"כ לא קאמרי רבנן התם דלא קא עביד עבודה"
        }
       },
       {
-       "claim": "or no difference",
+       "claim": "but not here, where he does a service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "אבל הכא דקא עביד עבודה לא"
+       }
+      },
+      {
+       "claim": "or perhaps there is no difference",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1256,7 +1179,7 @@
        }
       },
       {
-       "claim": "Rashi: these Rabbis require no immersion of people",
+       "claim": "Rashi: these Rabbis said that no person requires immersion",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -1268,12 +1191,7 @@
       }
      ],
      "importsNextDafConclusion": false,
-     "note": "",
-     "defect": "S3: 'no person requires immersion' renders Rashi's kol adam flatly; in this sugya kol adam means ordinary people as against the leper, who per these Rabbis does immerse (line 5 baraita and 30b); the same wording stands in rashi[16].en.",
-     "leadRuling": {
-      "severity": "S3",
-      "ruling": "P9 and precision: the statement is the Rabbis' about anyone entering for service, and the topic states the leper's immersion in its own steps; a wording that could be tighter."
-     }
+     "note": "Rashi's כל אדם is rendered literally; it is his gloss on the disagreement with R. Yehuda, not on the leper."
     },
     {
      "path": "argumentFlow[yoma-031a-l10].type",
@@ -1281,7 +1199,7 @@
      "value": "explanation",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "The lines spell out the two sides of the doubt for the Rabbis, so explanation fits."
+     "note": "These lines set out both sides of the knife query inside the view of R. Yehuda's opponents (service or no difference), so explanation fits."
     },
     {
      "path": "argumentFlow[yoma-031a-l14a].label",
@@ -1289,14 +1207,11 @@
      "value": "Teiku: the question stands",
      "claims": [
       {
-       "claim": "teiku",
+       "claim": "the matter is left standing",
        "hebrew": {
-        "src": "g",
-        "lines": [
-         14,
-         14
-        ],
-        "quote": "תיקו"
+        "src": "s",
+        "lines": "yoma-031a-l10",
+        "quote": "לָא שְׁנָא. תֵּיקוּ"
        }
       }
      ],
@@ -1309,7 +1224,7 @@
      "value": "The question of the long knife stands unresolved (תיקו).",
      "claims": [
       {
-       "claim": "long knife unresolved",
+       "claim": "the question ends in teiku",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1320,7 +1235,7 @@
        }
       },
       {
-       "claim": "question concerns long knife",
+       "claim": "the question that stands is the long knife",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1340,7 +1255,7 @@
      "value": "question",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Teiku records that the question remains open, so question fits adequately."
+     "note": "Teiku leaves the knife query open with no ruling, so keeping it as a question claims no resolution."
     },
     {
      "path": "difficulty",
@@ -1348,7 +1263,7 @@
      "value": "advanced",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "The lines stack a doubt over two opinions with two sides each, so advanced fits."
+     "note": "The topic runs three queries and splits the last one by two opposing views with opposite doubts, which suits advanced."
     },
     {
      "path": "display.hint",
@@ -1356,25 +1271,25 @@
      "value": "Can one avoid the immersion by standing outside the courtyard and slaughtering with a long knife?",
      "claims": [
       {
-       "claim": "can one avoid immersion with long knife from outside",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         6,
-         6
-        ],
-        "quote": "לפטור עצמו מן הטבילה"
-       }
-      },
-      {
-       "claim": "long knife",
+       "claim": "the device is a long knife used to slaughter",
        "hebrew": {
         "src": "g",
         "lines": [
          6,
          7
         ],
-        "quote": "מהו שיעשה סכין ארוכה וישחוט"
+        "quote": "שיעשה סכין ארוכה וישחוט"
+       }
+      },
+      {
+       "claim": "standing outside to avoid the immersion",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "לפטור עצמו מן הטבילה ויעמוד חוץ לעזרה"
        }
       }
      ],
@@ -1405,29 +1320,29 @@
          3,
          3
         ],
-        "quote": "ביאה במקצת שמה ביאה או לא"
+        "quote": "ביאה במקצת"
        }
       },
       {
-       "claim": "long knife from outside",
+       "claim": "slaughtering with a long knife",
        "hebrew": {
         "src": "g",
         "lines": [
          6,
          7
         ],
-        "quote": "מהו שיעשה סכין ארוכה וישחוט"
+        "quote": "סכין ארוכה וישחוט"
        }
       },
       {
-       "claim": "outside",
+       "claim": "from outside",
        "hebrew": {
         "src": "r",
         "lines": [
          7,
          7
         ],
-        "quote": "ויעמוד חוץ לעזרה ויושיט ידו לפנים"
+        "quote": "ויעמוד חוץ לעזרה"
        }
       }
      ],
@@ -1440,7 +1355,7 @@
      "value": "Abaye's question (continued from 30b): does something interpose in this immersion or not? Rav Yosef: all that the Sages instituted, they instituted on the model of Torah law. Abaye asks him: is partial entry called entry? Rav Yosef: the thumbs prove it, for they are partial entry, and a baraita teaches that a leper immerses and stands at the Gate of Nicanor. Then a question is raised: what if one makes a long knife and slaughters? Rashi: he stands outside the courtyard and reaches his hand inside, to exempt himself from immersion. According to Ben Zoma, perhaps only one who goes inside must immerse, or perhaps one outside must too, since he may come to be drawn in. According to the Rabbis who disagree with R. Yehuda, perhaps they waived immersion only where no service is done, or perhaps there is no difference. Teiku.",
      "claims": [
       {
-       "claim": "interposition question",
+       "claim": "the question whether something interposes in this immersion",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1451,29 +1366,29 @@
        }
       },
       {
-       "claim": "Torah model",
+       "claim": "all that the Sages instituted is on the model of Torah law",
        "hebrew": {
         "src": "g",
         "lines": [
          1,
          2
         ],
-        "quote": "כל דתקון רבנן כעין דאורייתא תקון"
+        "quote": "אמר ליה כל דתקון רבנן כעין דאורייתא תקון"
        }
       },
       {
-       "claim": "partial entry",
+       "claim": "Abaye asks whether partial entry is called entry",
        "hebrew": {
         "src": "g",
         "lines": [
-         3,
+         2,
          3
         ],
-        "quote": "ביאה במקצת שמה ביאה או לא"
+        "quote": "אמר ליה אביי לרב יוסף ביאה במקצת שמה ביאה או לא"
        }
       },
       {
-       "claim": "thumbs",
+       "claim": "the thumbs prove it, being partial entry",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1484,62 +1399,51 @@
        }
       },
       {
-       "claim": "leper baraita",
+       "claim": "the baraita of the leper",
        "hebrew": {
         "src": "g",
         "lines": [
          5,
          5
         ],
-        "quote": "מצורע טובל ועומד בשער ניקנור"
+        "quote": "ותניא מצורע טובל ועומד בשער ניקנור"
        }
       },
       {
-       "claim": "long knife",
+       "claim": "the long knife question is raised",
        "hebrew": {
         "src": "g",
         "lines": [
          6,
          7
         ],
-        "quote": "מהו שיעשה סכין ארוכה וישחוט"
+        "quote": "איבעיא להו מהו שיעשה סכין ארוכה וישחוט"
        }
       },
       {
-       "claim": "Rashi: outside to exempt",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         7,
-         7
-        ],
-        "quote": "ויעמוד חוץ לעזרה ויושיט ידו לפנים"
-       }
-      },
-      {
-       "claim": "exempt",
+       "claim": "Rashi: standing outside, reaching in, to exempt himself",
        "hebrew": {
         "src": "r",
         "lines": [
          6,
-         6
+         7
         ],
-        "quote": "לפטור עצמו מן הטבילה"
+        "quote": "לפטור עצמו מן הטבילה ויעמוד חוץ לעזרה ויושיט ידו לפנים"
        }
       },
       {
-       "claim": "Ben Zoma inside only",
+       "claim": "Ben Zoma: perhaps only for inside",
        "hebrew": {
         "src": "g",
         "lines": [
-         8,
+         9,
          10
         ],
-        "quote": "תבעי לבן זומא עד כאן לא מחייב בן זומא אלא לגואי אבל לבראי לא"
+        "quote": "לא מחייב בן זומא אלא לגואי אבל לבראי לא"
        }
       },
       {
-       "claim": "drawn in",
+       "claim": "Ben Zoma: or outside too, since he may be drawn in",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1550,36 +1454,25 @@
        }
       },
       {
-       "claim": "Rabbis: only without service",
+       "claim": "the Rabbis: perhaps immersion is waived only where no service is done",
        "hebrew": {
         "src": "g",
         "lines": [
          11,
          13
         ],
-        "quote": "ע\"כ לא קאמרי רבנן התם דלא קא עביד עבודה אבל הכא דקא עביד עבודה לא"
+        "quote": "לא קאמרי רבנן התם דלא קא עביד עבודה אבל הכא דקא עביד עבודה לא"
        }
       },
       {
-       "claim": "or no difference",
+       "claim": "or no difference, and teiku",
        "hebrew": {
         "src": "g",
         "lines": [
          13,
-         13
-        ],
-        "quote": "או דילמא לא שנא"
-       }
-      },
-      {
-       "claim": "teiku",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         14,
          14
         ],
-        "quote": "תיקו"
+        "quote": "או דילמא לא שנא תיקו"
        }
       }
      ],
@@ -1592,36 +1485,36 @@
      "value": "The same case is doubtful for opposite reasons. For Ben Zoma, who requires immersion, standing outside may be a reason not to require it; for the Rabbis who disagree with R. Yehuda, doing a service may be a reason to require it.",
      "claims": [
       {
-       "claim": "Ben Zoma requires immersion",
+       "claim": "Ben Zoma requires immersion, but standing outside may remove the requirement",
        "hebrew": {
         "src": "g",
         "lines": [
          9,
-         9
-        ],
-        "quote": "לא מחייב בן זומא"
-       }
-      },
-      {
-       "claim": "outside may not require",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         8,
          10
         ],
-        "quote": "תבעי לבן זומא עד כאן לא מחייב בן זומא אלא לגואי אבל לבראי לא"
+        "quote": "לא מחייב בן זומא אלא לגואי אבל לבראי לא"
        }
       },
       {
-       "claim": "Rabbis: service may require it",
+       "claim": "for the Rabbis, who do not require it, doing a service may bring it in",
        "hebrew": {
         "src": "g",
         "lines": [
-         11,
+         12,
          13
         ],
-        "quote": "ע\"כ לא קאמרי רבנן התם דלא קא עביד עבודה אבל הכא דקא עביד עבודה לא"
+        "quote": "אבל הכא דקא עביד עבודה לא"
+       }
+      },
+      {
+       "claim": "the starting point of those Rabbis is that immersion is not required",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "כל אדם לא בעו טבילה"
        }
       }
      ],
@@ -1634,7 +1527,7 @@
      "value": "Rav Yosef answers the first two questions: what the Sages instituted follows the model of Torah law, and the thumbs prove that partial entry is called entry. The question of the long knife is then asked twice. Ben Zoma: does he require immersion only for inside, or also for outside, since one may come to be drawn in? The Rabbis: did they waive immersion only where no service is done, or is there no difference?",
      "claims": [
       {
-       "claim": "Torah model answer",
+       "claim": "the Sages' ordinance follows the model of Torah law",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1645,7 +1538,7 @@
        }
       },
       {
-       "claim": "thumbs prove partial entry",
+       "claim": "the thumbs prove that partial entry is called entry",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1656,40 +1549,40 @@
        }
       },
       {
-       "claim": "Ben Zoma: inside or also outside",
+       "claim": "the knife question is asked twice, by two views",
        "hebrew": {
         "src": "g",
         "lines": [
-         8,
+         7,
+         8
+        ],
+        "quote": "תיבעי לבן זומא תיבעי לרבנן דפליגי עליה דר' יהודה"
+       }
+      },
+      {
+       "claim": "Ben Zoma: inside only, or outside lest he be drawn in",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
          10
         ],
-        "quote": "תבעי לבן זומא עד כאן לא מחייב בן זומא אלא לגואי אבל לבראי לא"
+        "quote": "אלא לגואי אבל לבראי לא או דילמא אתי לאימשוכי"
        }
       },
       {
-       "claim": "drawn in",
+       "claim": "the Rabbis: only where no service is done",
        "hebrew": {
         "src": "g",
         "lines": [
-         10,
-         10
+         12,
+         12
         ],
-        "quote": "או דילמא אתי לאימשוכי"
+        "quote": "רבנן התם דלא קא עביד עבודה"
        }
       },
       {
-       "claim": "Rabbis: service or no difference",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         11,
-         13
-        ],
-        "quote": "ע\"כ לא קאמרי רבנן התם דלא קא עביד עבודה אבל הכא דקא עביד עבודה לא"
-       }
-      },
-      {
-       "claim": "no difference",
+       "claim": "or there is no difference",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1709,47 +1602,47 @@
      "value": "One who slaughters with a long knife stands outside, but he is doing a service. According to Ben Zoma the doubt is about standing outside; according to the Rabbis who disagree with R. Yehuda the doubt is about doing a service.",
      "claims": [
       {
-       "claim": "stands outside",
+       "claim": "he stands outside",
        "hebrew": {
         "src": "r",
         "lines": [
          7,
          7
         ],
-        "quote": "ויעמוד חוץ לעזרה ויושיט ידו לפנים"
+        "quote": "ויעמוד חוץ לעזרה"
        }
       },
       {
-       "claim": "is doing a service",
+       "claim": "yet he does a service",
        "hebrew": {
         "src": "g",
         "lines": [
-         13,
+         12,
          13
         ],
-        "quote": "דקא עביד עבודה"
+        "quote": "הכא דקא עביד עבודה"
        }
       },
       {
-       "claim": "Ben Zoma doubt is outside",
+       "claim": "Ben Zoma's doubt is about outside",
        "hebrew": {
         "src": "g",
         "lines": [
-         8,
+         9,
          10
         ],
-        "quote": "תבעי לבן זומא עד כאן לא מחייב בן זומא אלא לגואי אבל לבראי לא"
+        "quote": "אלא לגואי אבל לבראי לא"
        }
       },
       {
-       "claim": "Rabbis doubt is service",
+       "claim": "the Rabbis' doubt is about doing a service",
        "hebrew": {
         "src": "g",
         "lines": [
          11,
-         13
+         12
         ],
-        "quote": "ע\"כ לא קאמרי רבנן התם דלא קא עביד עבודה אבל הכא דקא עביד עבודה לא"
+        "quote": "דפליגי עליה דרבי יהודה ע\"כ לא קאמרי רבנן התם דלא קא עביד עבודה"
        }
       }
      ],
@@ -1762,18 +1655,18 @@
      "value": "Does an interposition invalidate this immersion, does partial entry count as entry, and must one immerse if he slaughters with a long knife from outside the courtyard?",
      "claims": [
       {
-       "claim": "interposition",
+       "claim": "does an interposition invalidate this immersion",
        "hebrew": {
-        "src": "g",
+        "src": "r",
         "lines": [
-         1,
-         1
+         2,
+         2
         ],
-        "quote": "חוצץ או אינו חוצץ"
+        "quote": "פסלה בה חציצה"
        }
       },
       {
-       "claim": "partial entry",
+       "claim": "does partial entry count as entry",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1784,25 +1677,14 @@
        }
       },
       {
-       "claim": "long knife from outside",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         6,
-         7
-        ],
-        "quote": "מהו שיעשה סכין ארוכה וישחוט"
-       }
-      },
-      {
-       "claim": "immersion obligation",
+       "claim": "does slaughtering with a long knife from outside require immersion",
        "hebrew": {
         "src": "r",
         "lines": [
-         6,
-         6
+         8,
+         9
         ],
-        "quote": "לפטור עצמו מן הטבילה"
+        "quote": "מי מיפטר בהכי מן הטבילה או דילמא בעי טבילה"
        }
       }
      ],
@@ -1815,36 +1697,36 @@
      "value": "Learners may take the teiku as covering all three questions. It is said only of the long knife; Rav Yosef answers the other two.",
      "claims": [
       {
-       "claim": "teiku only on long knife",
+       "claim": "teiku follows the two sides of the long knife question",
        "hebrew": {
         "src": "g",
         "lines": [
-         14,
+         13,
          14
         ],
-        "quote": "תיקו"
+        "quote": "עביד עבודה לא או דילמא לא שנא תיקו"
        }
       },
       {
-       "claim": "interposition answered",
+       "claim": "Rav Yosef answers the interposition question",
        "hebrew": {
         "src": "g",
         "lines": [
          1,
          2
         ],
-        "quote": "כל דתקון רבנן כעין דאורייתא תקון"
+        "quote": "אמר ליה כל דתקון רבנן"
        }
       },
       {
-       "claim": "partial entry answered",
+       "claim": "Rav Yosef answers the partial entry question",
        "hebrew": {
         "src": "g",
         "lines": [
          4,
          4
         ],
-        "quote": "בהונות יוכיחו שהן ביאה במקצת"
+        "quote": "א\"ל בהונות יוכיחו"
        }
       }
      ],
@@ -1857,29 +1739,40 @@
      "value": "Interposition: like Torah law. Partial entry: the thumbs prove it. Long knife: teiku.",
      "claims": [
       {
-       "claim": "interposition like Torah law",
+       "claim": "interposition: like Torah law",
        "hebrew": {
         "src": "g",
         "lines": [
-         1,
+         2,
          2
         ],
-        "quote": "כל דתקון רבנן כעין דאורייתא תקון"
+        "quote": "כעין דאורייתא תקון"
        }
       },
       {
-       "claim": "thumbs",
+       "claim": "partial entry: the thumbs",
        "hebrew": {
         "src": "g",
         "lines": [
          4,
          4
         ],
-        "quote": "בהונות יוכיחו שהן ביאה במקצת"
+        "quote": "בהונות יוכיחו"
        }
       },
       {
-       "claim": "long knife teiku",
+       "claim": "long knife",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "סכין ארוכה"
+       }
+      },
+      {
+       "claim": "it ends in teiku",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1899,36 +1792,36 @@
      "value": "Rav Yosef answers the questions of interposition and of partial entry. The question of the long knife stands unresolved (teiku).",
      "claims": [
       {
-       "claim": "interposition answered",
+       "claim": "the interposition question is answered",
        "hebrew": {
         "src": "g",
         "lines": [
          1,
          2
         ],
-        "quote": "כל דתקון רבנן כעין דאורייתא תקון"
+        "quote": "אמר ליה כל דתקון רבנן כעין דאורייתא תקון"
        }
       },
       {
-       "claim": "partial entry answered",
+       "claim": "the partial entry question is answered",
        "hebrew": {
         "src": "g",
         "lines": [
          4,
          4
         ],
-        "quote": "בהונות יוכיחו שהן ביאה במקצת"
+        "quote": "א\"ל בהונות יוכיחו שהן ביאה במקצת"
        }
       },
       {
-       "claim": "long knife teiku",
+       "claim": "the knife question stands",
        "hebrew": {
         "src": "g",
         "lines": [
-         14,
+         13,
          14
         ],
-        "quote": "תיקו"
+        "quote": "לא שנא תיקו"
        }
       }
      ],
@@ -1941,29 +1834,40 @@
      "value": "Rav Yosef answers that this immersion follows the model of Torah law and that partial entry is called entry; whether one who slaughters with a long knife from outside must immerse is left as teiku.",
      "claims": [
       {
-       "claim": "Torah model",
+       "claim": "the immersion follows the model of Torah law",
        "hebrew": {
         "src": "g",
         "lines": [
-         1,
+         2,
          2
         ],
-        "quote": "כל דתקון רבנן כעין דאורייתא תקון"
+        "quote": "רבנן כעין דאורייתא תקון"
        }
       },
       {
-       "claim": "partial entry is entry",
+       "claim": "partial entry is called entry, proved by the thumbs",
        "hebrew": {
         "src": "g",
         "lines": [
-         4,
+         3,
          4
         ],
-        "quote": "בהונות יוכיחו שהן ביאה במקצת"
+        "quote": "שמה ביאה או לא א\"ל בהונות יוכיחו"
        }
       },
       {
-       "claim": "long knife from outside is teiku",
+       "claim": "whether the knife user must immerse is the doubt",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "מי מיפטר בהכי מן הטבילה או דילמא בעי טבילה"
+       }
+      },
+      {
+       "claim": "it is left as teiku",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1971,17 +1875,6 @@
          14
         ],
         "quote": "תיקו"
-       }
-      },
-      {
-       "claim": "long knife",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         6,
-         7
-        ],
-        "quote": "מהו שיעשה סכין ארוכה וישחוט"
        }
       }
      ],
@@ -1994,7 +1887,7 @@
      "value": "open_question",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "The central new question ends in teiku, so open question fits."
+     "note": "The topic closes with teiku on the long knife, its longest question, so open_question claims no false resolution."
     },
     {
      "path": "misconceptions[0].correction",
@@ -2002,7 +1895,7 @@
      "value": "Rav Yosef answers that all that the Sages instituted, they instituted on the model of Torah law.",
      "claims": [
       {
-       "claim": "Torah model",
+       "claim": "the Sages' ordinances follow Torah law",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2022,14 +1915,14 @@
      "value": "Because this immersion was instituted by the Sages, an interposition does not matter in it.",
      "claims": [
       {
-       "claim": "interposition in rabbinic immersion",
+       "claim": "the false idea is one side of Rashi's question: it only reminds, so interposition does not invalidate",
        "hebrew": {
-        "src": "g",
+        "src": "r",
         "lines": [
-         1,
-         1
+         2,
+         4
         ],
-        "quote": "חוצץ או אינו חוצץ"
+        "quote": "כיון דאינה באה אלא להזכירו על הטומאה ישנה ולא לטהר בה היא באה לא פסלה בה חציצה"
        }
       }
      ],
@@ -2042,7 +1935,7 @@
      "value": "Rav Yosef answers it: the thumbs prove it, for they are partial entry, and a baraita teaches that a leper immerses and stands at the Gate of Nicanor. Teiku is said only of the long knife.",
      "claims": [
       {
-       "claim": "thumbs",
+       "claim": "the thumbs prove it, being partial entry",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2053,7 +1946,7 @@
        }
       },
       {
-       "claim": "leper baraita",
+       "claim": "the baraita of the leper",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2064,14 +1957,14 @@
        }
       },
       {
-       "claim": "teiku only on long knife",
+       "claim": "teiku comes only after the knife question",
        "hebrew": {
         "src": "g",
         "lines": [
-         14,
+         13,
          14
         ],
-        "quote": "תיקו"
+        "quote": "או דילמא לא שנא תיקו"
        }
       }
      ],
@@ -2084,14 +1977,14 @@
      "value": "The question whether partial entry is called entry is left unresolved.",
      "claims": [
       {
-       "claim": "partial entry question",
+       "claim": "the question it wrongly calls open was answered at once",
        "hebrew": {
         "src": "g",
         "lines": [
          3,
-         3
+         4
         ],
-        "quote": "ביאה במקצת שמה ביאה או לא"
+        "quote": "ביאה במקצת שמה ביאה או לא א\"ל בהונות יוכיחו"
        }
       }
      ],
@@ -2104,7 +1997,7 @@
      "value": "Rashi: the validity of the offering is not in question, since it is valid even if he stood outside and slaughtered. The question is whether he is exempt from immersion.",
      "claims": [
       {
-       "claim": "validity not in question",
+       "claim": "Rashi: validity is not the question",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -2115,18 +2008,18 @@
        }
       },
       {
-       "claim": "valid even if outside",
+       "claim": "Rashi: it is valid even if he stood outside and slaughtered",
        "hebrew": {
         "src": "r",
         "lines": [
-         11,
+         10,
          11
         ],
-        "quote": "על גב דעמד מבחוץ ושחט כשירה"
+        "quote": "דאף על גב דעמד מבחוץ ושחט כשירה"
        }
       },
       {
-       "claim": "question is exemption from immersion",
+       "claim": "the question is exemption from immersion",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -2146,14 +2039,14 @@
      "value": "The question of the long knife is whether an offering slaughtered from outside is valid.",
      "claims": [
       {
-       "claim": "long knife question",
+       "claim": "Rashi rules out validity as the subject of the question",
        "hebrew": {
-        "src": "g",
+        "src": "r",
         "lines": [
-         6,
-         7
+         9,
+         11
         ],
-        "quote": "מהו שיעשה סכין ארוכה וישחוט"
+        "quote": "הכשירה דקרבן לא קא מיבעיא ליה דאף על גב דעמד מבחוץ ושחט כשירה"
        }
       }
      ],
@@ -2166,19 +2059,19 @@
      "value": "Background from 30b: Abaye says to Rav Yosef that, according to R. Yehuda, who calls it an ancillary immersion (serekh tevila), there is a question about interposition. The question's words 'does it interpose or does it not interpose' stand at the top of 31a (Abaye, continued from 30b).",
      "claims": [
       {
-       "claim": "Abaye to Rav Yosef per R. Yehuda serekh",
+       "claim": "Abaye speaks to Rav Yosef about R. Yehuda, who calls it an ancillary immersion",
        "hebrew": {
         "src": "p",
         "lines": [
          36,
          37
         ],
-        "quote": "א\"ל אביי לרב יוסף (לר\"י דאמר סרך) טבילה"
+        "quote": "א\"ל אביי לרב יוסף (לר\"י דאמר סרך) טבילה (היא) זו"
        },
        "previousAmudContext": true
       },
       {
-       "claim": "words stand atop 31a",
+       "claim": "the words of the question stand at the top of 31a",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2198,14 +2091,26 @@
      "value": "Background from 30b: the Gemara says that Ben Zoma and R. Yehuda differ on whether one stands under a positive commandment: according to Ben Zoma he does, according to R. Yehuda he does not.",
      "claims": [
       {
-       "claim": "Ben Zoma and R. Yehuda differ on positive commandment",
+       "claim": "they differ about standing under a positive commandment; Ben Zoma: he does",
        "hebrew": {
         "src": "p",
         "lines": [
-         8,
+         7,
+         8
+        ],
+        "quote": "אלא למיקם בעשה קא מיפלגי לבן זומא קאי בעשה"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "R. Yehuda: he does not",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         9,
          9
         ],
-        "quote": "בעשה קא מיפלגי לבן זומא קאי בעשה לר' יהודה לא קאי בעשה"
+        "quote": "לר' יהודה לא קאי בעשה"
        },
        "previousAmudContext": true
       }
@@ -2219,14 +2124,26 @@
      "value": "Background from 30b: the Rabbis distinguish a leper, who is used to impurity, from other people, who are not.",
      "claims": [
       {
-       "claim": "leper used to impurity, others not",
+       "claim": "the Rabbis: a leper is used to impurity",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "ורבנן מצורע דייש בטומאה"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "other people are not used to it",
        "hebrew": {
         "src": "p",
         "lines": [
          31,
          32
         ],
-        "quote": "מצורע דייש בטומאה כל אדם לא דיישי בטומאה"
+        "quote": "כל אדם לא דיישי בטומאה"
        },
        "previousAmudContext": true
       }
@@ -2240,7 +2157,7 @@
      "value": "All that the Sages instituted, they instituted on the model of Torah law.",
      "claims": [
       {
-       "claim": "Torah model",
+       "claim": "all that the Sages instituted follows the model of Torah law",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2260,14 +2177,14 @@
      "value": "How does Rav Yosef answer the question whether something interposes in this immersion?",
      "claims": [
       {
-       "claim": "Rav Yosef answers interposition",
+       "claim": "the question asked is whether it interposes, and a reply follows",
        "hebrew": {
         "src": "g",
         "lines": [
          1,
-         2
+         1
         ],
-        "quote": "כל דתקון רבנן כעין דאורייתא תקון"
+        "quote": "חוצץ או אינו חוצץ אמר ליה"
        }
       }
      ],
@@ -2280,7 +2197,7 @@
      "value": "The thumbs, which are partial entry, with the baraita that a leper immerses and stands at the Gate of Nicanor.",
      "claims": [
       {
-       "claim": "thumbs",
+       "claim": "the thumbs, which are partial entry",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2291,14 +2208,14 @@
        }
       },
       {
-       "claim": "leper baraita",
+       "claim": "with the baraita of the leper at the Gate of Nicanor",
        "hebrew": {
         "src": "g",
         "lines": [
          5,
          5
         ],
-        "quote": "מצורע טובל ועומד בשער ניקנור"
+        "quote": "ותניא מצורע טובל ועומד בשער ניקנור"
        }
       }
      ],
@@ -2311,14 +2228,14 @@
      "value": "What does Rav Yosef bring to show that partial entry is called entry?",
      "claims": [
       {
-       "claim": "support for partial entry",
+       "claim": "Rav Yosef is asked about partial entry and brings a proof",
        "hebrew": {
         "src": "g",
         "lines": [
          3,
-         3
+         4
         ],
-        "quote": "ביאה במקצת שמה ביאה או לא"
+        "quote": "לרב יוסף ביאה במקצת שמה ביאה או לא א\"ל בהונות יוכיחו"
        }
       }
      ],
@@ -2331,36 +2248,36 @@
      "value": "Perhaps they spoke only of a case where he is not doing a service, while here he is doing a service; or perhaps there is no difference. It is left as teiku.",
      "claims": [
       {
-       "claim": "only without service",
+       "claim": "perhaps they spoke only where he does no service",
        "hebrew": {
         "src": "g",
         "lines": [
          11,
-         13
+         12
         ],
-        "quote": "ע\"כ לא קאמרי רבנן התם דלא קא עביד עבודה אבל הכא דקא עביד עבודה לא"
+        "quote": "לא קאמרי רבנן התם דלא קא עביד עבודה"
        }
       },
       {
-       "claim": "or no difference",
+       "claim": "here he does a service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "אבל הכא דקא עביד עבודה"
+       }
+      },
+      {
+       "claim": "or no difference, left as teiku",
        "hebrew": {
         "src": "g",
         "lines": [
          13,
-         13
-        ],
-        "quote": "או דילמא לא שנא"
-       }
-      },
-      {
-       "claim": "teiku",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         14,
          14
         ],
-        "quote": "תיקו"
+        "quote": "או דילמא לא שנא תיקו"
        }
       }
      ],
@@ -2373,14 +2290,14 @@
      "value": "Why is the long knife a question even according to the Rabbis who disagree with R. Yehuda?",
      "claims": [
       {
-       "claim": "long knife per Rabbis",
+       "claim": "the knife question is asked also according to these Rabbis",
        "hebrew": {
         "src": "g",
         "lines": [
-         10,
-         11
+         7,
+         8
         ],
-        "quote": "תיבעי לרבנן דפליגי"
+        "quote": "תיבעי לרבנן דפליגי עליה דר' יהודה"
        }
       }
      ],
@@ -2393,25 +2310,25 @@
      "value": "A man standing outside the courtyard, reaching his hand inside and slaughtering with a long knife (Rashi's description of the case)",
      "claims": [
       {
-       "claim": "outside, reaching in",
+       "claim": "a man stands outside, reaches his hand in and slaughters",
        "hebrew": {
         "src": "r",
         "lines": [
          7,
-         7
+         8
         ],
-        "quote": "ויעמוד חוץ לעזרה ויושיט ידו לפנים"
+        "quote": "ויעמוד חוץ לעזרה ויושיט ידו לפנים וישחוט"
        }
       },
       {
-       "claim": "slaughter with long knife",
+       "claim": "the tool is a long knife",
        "hebrew": {
         "src": "g",
         "lines": [
          6,
-         7
+         6
         ],
-        "quote": "מהו שיעשה סכין ארוכה וישחוט"
+        "quote": "שיעשה סכין ארוכה"
        }
       }
      ],
@@ -2424,7 +2341,7 @@
      "value": "The long knife",
      "claims": [
       {
-       "claim": "long knife",
+       "claim": "the long knife",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2444,7 +2361,7 @@
      "value": "scene",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "The item is a physical scene of a man slaughtering from outside."
+     "note": "Rashi describes a physical position (outside, hand reaching in with the knife), so scene fits."
     },
     {
      "path": "visualizableElements[1].item",
@@ -2452,29 +2369,40 @@
      "value": "Three questions and their outcomes: interposition (answered: on the model of Torah law), partial entry (answered: the thumbs prove it), long knife (teiku)",
      "claims": [
       {
-       "claim": "interposition answered",
+       "claim": "interposition is answered on the model of Torah law",
        "hebrew": {
         "src": "g",
         "lines": [
          1,
          2
         ],
-        "quote": "כל דתקון רבנן כעין דאורייתא תקון"
+        "quote": "חוצץ או אינו חוצץ אמר ליה כל דתקון רבנן כעין דאורייתא תקון"
        }
       },
       {
-       "claim": "partial entry answered",
+       "claim": "partial entry is answered from the thumbs",
        "hebrew": {
         "src": "g",
         "lines": [
-         4,
+         3,
          4
         ],
-        "quote": "בהונות יוכיחו שהן ביאה במקצת"
+        "quote": "ביאה במקצת שמה ביאה או לא א\"ל בהונות יוכיחו"
        }
       },
       {
-       "claim": "long knife teiku",
+       "claim": "the long knife",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "סכין ארוכה וישחוט"
+       }
+      },
+      {
+       "claim": "its outcome is teiku",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2494,14 +2422,25 @@
      "value": "Two answers and a teiku",
      "claims": [
       {
-       "claim": "two answered questions",
+       "claim": "first answer",
        "hebrew": {
         "src": "g",
         "lines": [
          1,
          2
         ],
-        "quote": "כל דתקון רבנן כעין דאורייתא תקון"
+        "quote": "אמר ליה כל דתקון רבנן"
+       }
+      },
+      {
+       "claim": "second answer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "א\"ל בהונות יוכיחו"
        }
       },
       {
@@ -2525,7 +2464,7 @@
      "value": "comparison",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "The item sets three questions side by side with their outcomes, so comparison fits."
+     "note": "The item sets the outcomes of three questions side by side (two answered, one teiku), so comparison fits."
     }
    ]
   },
@@ -2541,82 +2480,82 @@
     {
      "category": "stale_original_error",
      "found": false,
-     "note": "Read all fields of this topic against the Hebrew; no leftover wrong claim seen."
+     "note": "Compared step l14 with lines 14 to 18; it keeps the heading, the baraita and the exception of the first immersion apart."
     },
     {
      "category": "stale_speaker_or_attribution",
      "found": false,
-     "note": "Checked every named speaker and Rashi attribution against the lines."
+     "note": "Abaye is named on line 18; the mishnah (דתנן, line 20) and the baraita (ותניא, line 22) are credited correctly."
     },
     {
      "category": "contradictory_speaker_attribution",
      "found": false,
-     "note": "Compared speakers across steps, summary and prerequisites; they agree."
+     "note": "Channel, vessel and rising water are credited to Rashi in whats, coreMove, ahaMoment and step l18 alike."
     },
     {
      "category": "old_conclusion_in_secondary_field",
      "found": false,
-     "note": "Compared takeaway, memory anchor and quizzes with the resolution."
+     "note": "Memory anchor, takeaway and second quiz all use twenty plus three, matching lines 20 to 25."
     },
     {
      "category": "false_closure",
      "found": false,
-     "note": "Checked resolution, takeaway and finalRuling for claims of closure beyond the lines."
+     "note": "Resolution says only that the inference stands with two supports and that the discussion continues; it does not call it final."
     },
     {
      "category": "next_daf_content_leaked_backward",
      "found": false,
-     "note": "Compared fields with the next amud's first lines; no content from 31b stated."
+     "note": "The ceiling and plaster objection of 31b is not mentioned; the resolution says only that the discussion goes on."
     },
     {
      "category": "claim_unsupported_by_physical_daf",
      "found": false,
-     "note": "Each claim quoted from page, Rashi or marked previous-amud background."
+     "note": "Each claim is quoted from lines 14 to 25 or Rashi 17 to 36."
     },
     {
      "category": "stale_quiz_question_or_answer",
      "found": false,
-     "note": "Checked each quiz question and answer against the lines."
+     "note": "The places quiz matches lines 16 to 18 and the measures quiz matches lines 21 and 24 to 25."
     },
     {
      "category": "stale_final_ruling",
      "found": false,
-     "note": "finalRuling is empty for this topic."
+     "note": "finalRuling is empty, which suits a derivation of a height."
     },
     {
      "category": "stale_summary",
      "found": false,
-     "note": "Read page summary and display text against the lines."
+     "note": "The summary sentences from the five immersions on follow lines 15 to 25."
     },
     {
      "category": "stale_learning_field",
      "found": false,
-     "note": "Read all learning fields against the lines."
+     "note": "coreTension separates what the baraita states (places) from what Abaye derives (height), as lines 16 to 20 do."
     },
     {
      "category": "stale_misconception",
      "found": false,
-     "note": "Checked each misconception and correction."
+     "note": "Both corrections match the text: the exception on line 17 and the height difference on lines 19 to 20."
     },
     {
      "category": "stale_related_sugya_description",
      "found": false,
-     "note": "Related sugyot are ids only, with no authored prose."
+     "note": "The four related topics (32a, two on 31b, 34b) are ids only and carry no prose."
     },
     {
      "category": "stale_visualizable_element_prose",
      "found": false,
-     "note": "Checked visualizable item and label text."
+     "note": "The height diagram matches Rashi 31 to 36 and the places contrast matches lines 16 to 18."
     },
     {
      "category": "source_refs_no_longer_supporting_claim",
      "found": false,
-     "note": "Checked source line numbers of steps and quiz answers in the packet."
+     "note": "Refs of steps l14, l18, l20 and l22 were compared with lines 14 to 25; each lands on the words reported."
     },
     {
      "category": "reference_outside_declared_line_range",
      "found": false,
-     "note": "Compared references with the topic's line range."
+     "note": "All refs fall on lines 14 to 25; the catchword on line 26 is not referenced."
     }
    ],
    "entries": [
@@ -2626,25 +2565,25 @@
      "value": "Baraita: the numbers and the places",
      "claims": [
       {
-       "claim": "numbers",
+       "claim": "the numbers: five and ten",
        "hebrew": {
         "src": "g",
         "lines": [
          15,
-         16
+         15
         ],
-        "quote": "חמש טבילות ועשרה קידושין טובל כ\"ג ומקדש בו ביום"
+        "quote": "ת\"ר חמש טבילות ועשרה קידושין"
        }
       },
       {
-       "claim": "places",
+       "claim": "the places: Hall of Parva, the first excepted",
        "hebrew": {
         "src": "g",
         "lines": [
          16,
          17
         ],
-        "quote": "וכולן בקודש בבית הפרוה"
+        "quote": "בבית הפרוה חוץ מראשונה"
        }
       }
      ],
@@ -2657,7 +2596,7 @@
      "value": "The Gemara quotes the words 'five immersions and ten sanctifications he immerses' and brings a baraita: five immersions and ten sanctifications the High Priest immerses and sanctifies on that day, all in the sacred area, in the Hall of Parva, except the first, which was in the non-sacred area on top of the Water Gate, and it was beside his chamber.",
      "claims": [
       {
-       "claim": "quotes the mishnah words",
+       "claim": "the Gemara first quotes the words on five immersions and ten sanctifications",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2668,18 +2607,18 @@
        }
       },
       {
-       "claim": "baraita numbers on that day",
+       "claim": "then a baraita: the High Priest immerses and sanctifies on that day",
        "hebrew": {
         "src": "g",
         "lines": [
          15,
          16
         ],
-        "quote": "חמש טבילות ועשרה קידושין טובל כ\"ג ומקדש בו ביום"
+        "quote": "ת\"ר חמש טבילות ועשרה קידושין טובל כ\"ג ומקדש בו ביום"
        }
       },
       {
-       "claim": "all in Hall of Parva",
+       "claim": "all in the sacred area in the Hall of Parva",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2690,7 +2629,7 @@
        }
       },
       {
-       "claim": "first on Water Gate",
+       "claim": "except the first, in the non-sacred area on top of the Water Gate",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2701,7 +2640,7 @@
        }
       },
       {
-       "claim": "beside his chamber",
+       "claim": "it was beside his chamber",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2721,7 +2660,7 @@
      "value": "ruling",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "The baraita lays down how many immersions there are and where, so ruling fits."
+     "note": "The baraita fixes how many immersions and sanctifications there are and where each is done, so ruling fits."
     },
     {
      "path": "argumentFlow[yoma-031a-l18].label",
@@ -2729,25 +2668,14 @@
      "value": "Abaye: Ein Eitam is twenty-three cubits higher",
      "claims": [
       {
-       "claim": "Abaye: 23 cubits",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         19,
-         20
-        ],
-        "quote": "שמע מיניה עין עיטם גבוה מקרקע עזרה עשרים ושלש אמות"
-       }
-      },
-      {
-       "claim": "Abaye speaks",
+       "claim": "Abaye: Ein Eitam is twenty-three cubits higher",
        "hebrew": {
         "src": "g",
         "lines": [
          18,
-         18
+         20
         ],
-        "quote": "אמר אביי"
+        "quote": "אמר אביי שמע מיניה עין עיטם גבוה מקרקע עזרה עשרים ושלש אמות"
        }
       }
      ],
@@ -2760,29 +2688,29 @@
      "value": "Abaye said: learn from this that Ein Eitam is twenty-three cubits higher than the courtyard floor. Rashi: a water channel comes from it to the immersion place of the Water Gate, and water cannot rise to a place higher than where it springs.",
      "claims": [
       {
-       "claim": "Abaye's inference",
+       "claim": "Abaye learns that Ein Eitam is twenty-three cubits above the courtyard floor",
        "hebrew": {
         "src": "g",
         "lines": [
-         19,
+         18,
          20
         ],
-        "quote": "שמע מיניה עין עיטם גבוה מקרקע עזרה עשרים ושלש אמות"
+        "quote": "אמר אביי שמע מיניה עין עיטם גבוה מקרקע עזרה עשרים ושלש אמות"
        }
       },
       {
-       "claim": "channel to Water Gate",
+       "claim": "Rashi: a water channel comes from it to the immersion place of the Water Gate",
        "hebrew": {
         "src": "r",
         "lines": [
          17,
-         18
+         19
         ],
-        "quote": "ממנו באה אמת המים לבית טבילת שער"
+        "quote": "ממנו באה אמת המים לבית טבילת שער המים"
        }
       },
       {
-       "claim": "water cannot rise above source",
+       "claim": "Rashi: water cannot rise to a place higher than where it springs",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -2802,7 +2730,7 @@
      "value": "derivation",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Abaye draws a height from the baraita with shema minah, so derivation fits."
+     "note": "Abaye's formula שמע מיניה draws the height of the spring out of the baraita, so derivation fits."
     },
     {
      "path": "argumentFlow[yoma-031a-l20].label",
@@ -2810,14 +2738,14 @@
      "value": "Mishnah: entrances twenty cubits high",
      "claims": [
       {
-       "claim": "mishnah entrances 20",
+       "claim": "a mishnah: entrances twenty cubits high",
        "hebrew": {
         "src": "g",
         "lines": [
          20,
          21
         ],
-        "quote": "כל הפתחים שהיו שם גובהן עשרים אמה ורחבן עשר אמות"
+        "quote": "דתנן כל הפתחים שהיו שם גובהן עשרים אמה"
        }
       }
      ],
@@ -2830,29 +2758,18 @@
      "value": "As we learned in a mishnah: all the entrances that were there, their height is twenty cubits and their width ten cubits, except that of the Entrance Hall. Rashi: its height was forty and its width twenty.",
      "claims": [
       {
-       "claim": "as we learned",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         20,
-         20
-        ],
-        "quote": "דתנן כל הפתחים"
-       }
-      },
-      {
-       "claim": "20 by 10",
+       "claim": "a mishnah: all entrances were twenty cubits high and ten wide",
        "hebrew": {
         "src": "g",
         "lines": [
          20,
          21
         ],
-        "quote": "כל הפתחים שהיו שם גובהן עשרים אמה ורחבן עשר אמות"
+        "quote": "דתנן כל הפתחים שהיו שם גובהן עשרים אמה ורחבן עשר אמות"
        }
       },
       {
-       "claim": "except Ulam",
+       "claim": "except that of the Entrance Hall",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2863,7 +2780,7 @@
        }
       },
       {
-       "claim": "Rashi: 40 by 20",
+       "claim": "Rashi: that one was forty high and twenty wide",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -2883,7 +2800,7 @@
      "value": "proof",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "The mishnah is cited with ditnan to support the figure of twenty, so proof fits."
+     "note": "The word דתנן brings the mishnah on entrance heights as support for Abaye's figure, so proof fits."
     },
     {
      "path": "argumentFlow[yoma-031a-l22].label",
@@ -2891,25 +2808,25 @@
      "value": "Baraita: three cubits of water",
      "claims": [
       {
-       "claim": "baraita: three cubits of water",
+       "claim": "the water stands three cubits high",
        "hebrew": {
         "src": "g",
         "lines": [
          24,
          25
         ],
-        "quote": "אמה על אמה ברום ג' אמות"
+        "quote": "ברום ג' אמות"
        }
       },
       {
-       "claim": "taught",
+       "claim": "it is taught in a baraita",
        "hebrew": {
         "src": "g",
         "lines": [
          22,
          22
         ],
-        "quote": "ותניא ורחץ בשרו במים"
+        "quote": "ותניא ורחץ בשרו"
        }
       }
      ],
@@ -2919,21 +2836,21 @@
     {
      "path": "argumentFlow[yoma-031a-l22].text",
      "class": "SEMANTIC",
-     "value": "And it was taught in a baraita: 'and he shall wash his flesh in water', in the water of a ritual bath; 'all his flesh', water that his whole body goes into. How much is that? One cubit by one cubit by a height of three cubits; and the Sages measured the water of a ritual bath as forty se'ah.",
+     "value": "And it was taught in a baraita: 'and he shall wash his flesh in water', in the water of a mikveh; 'all his flesh', water that his whole body goes into. How much is that? One cubit by one cubit by a height of three cubits; and the Sages measured the water of a mikveh as forty se'ah.",
      "claims": [
       {
-       "claim": "wash in water of mikveh",
+       "claim": "'and he shall wash his flesh in water' means the water of a mikveh",
        "hebrew": {
         "src": "g",
         "lines": [
          22,
          23
         ],
-        "quote": "ורחץ בשרו במים במי מקוה"
+        "quote": "ותניא ורחץ בשרו במים במי מקוה"
        }
       },
       {
-       "claim": "all his flesh: water body enters",
+       "claim": "'all his flesh' means water his whole body goes into",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2944,18 +2861,18 @@
        }
       },
       {
-       "claim": "cube measure",
+       "claim": "the measure is one by one by three cubits high",
        "hebrew": {
         "src": "g",
         "lines": [
          24,
          25
         ],
-        "quote": "אמה על אמה ברום ג' אמות"
+        "quote": "וכמה הן אמה על אמה ברום ג' אמות"
        }
       },
       {
-       "claim": "Sages: forty seah",
+       "claim": "the Sages measured the water of a mikveh as forty se'ah",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2975,7 +2892,7 @@
      "value": "proof",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "The baraita is cited to support the three cubits of water, so proof fits."
+     "note": "This baraita supplies the three-cubit water height that completes Abaye's twenty-three, so proof fits."
     },
     {
      "path": "difficulty",
@@ -2983,7 +2900,7 @@
      "value": "intro",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "The passage is a short inference with two cited supports, and intro is an acceptable label."
+     "note": "One baraita, one inference and a simple sum of twenty and three from two sources make an intro-level topic."
     },
     {
      "path": "display.hint",
@@ -2991,7 +2908,7 @@
      "value": "What does the place of the High Priest's first immersion show about the height of Ein Eitam?",
      "claims": [
       {
-       "claim": "first immersion place",
+       "claim": "the first immersion was on top of the Water Gate",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3002,14 +2919,14 @@
        }
       },
       {
-       "claim": "height of Ein Eitam",
+       "claim": "from it the height of Ein Eitam is learned",
        "hebrew": {
         "src": "g",
         "lines": [
          19,
-         20
+         19
         ],
-        "quote": "שמע מיניה עין עיטם גבוה מקרקע עזרה עשרים ושלש אמות"
+        "quote": "שמע מיניה עין עיטם גבוה"
        }
       }
      ],
@@ -3022,25 +2939,25 @@
      "value": "Five immersions, ten sanctifications, and the height of Ein Eitam",
      "claims": [
       {
-       "claim": "five and ten",
+       "claim": "five immersions and ten sanctifications",
        "hebrew": {
         "src": "g",
         "lines": [
-         15,
-         16
+         14,
+         14
         ],
-        "quote": "חמש טבילות ועשרה קידושין טובל כ\"ג ומקדש בו ביום"
+        "quote": "חמש טבילות ועשרה קידושין"
        }
       },
       {
-       "claim": "height of Ein Eitam",
+       "claim": "the height of Ein Eitam",
        "hebrew": {
         "src": "g",
         "lines": [
          19,
-         20
+         19
         ],
-        "quote": "שמע מיניה עין עיטם גבוה מקרקע עזרה עשרים ושלש אמות"
+        "quote": "עין עיטם גבוה מקרקע עזרה"
        }
       }
      ],
@@ -3053,7 +2970,7 @@
      "value": "A baraita: the High Priest immerses five immersions and sanctifies ten sanctifications on that day (Yom Kippur), all in the sacred area, in the Hall of Parva, except the first, which was in the non-sacred area on top of the Water Gate, beside his chamber. Abaye: learn from this that Ein Eitam is twenty-three cubits higher than the courtyard floor. A mishnah gives the entrances as twenty cubits high and ten wide, except that of the Entrance Hall, and a baraita gives the water needed as one cubit by one cubit by a height of three cubits, which the Sages measured as forty se'ah. Rashi: twenty-three is the height of the Water Gate with a vessel of three cubits on top of it, and water cannot rise to a place higher than its source.",
      "claims": [
       {
-       "claim": "five and ten on that day",
+       "claim": "the High Priest immerses five times and sanctifies ten times on that day",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3064,7 +2981,7 @@
        }
       },
       {
-       "claim": "all in Hall of Parva",
+       "claim": "all in the sacred area in the Hall of Parva",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3075,73 +2992,51 @@
        }
       },
       {
-       "claim": "first on Water Gate",
+       "claim": "the first in the non-sacred area on the Water Gate beside his chamber",
        "hebrew": {
         "src": "g",
         "lines": [
          17,
          18
         ],
-        "quote": "חוץ מראשונה שהיתה בחול ע\"ג שער המים"
+        "quote": "חוץ מראשונה שהיתה בחול ע\"ג שער המים ובצד לשכתו היתה"
        }
       },
       {
-       "claim": "Abaye 23",
+       "claim": "Abaye's inference about Ein Eitam",
        "hebrew": {
         "src": "g",
         "lines": [
-         19,
+         18,
          20
         ],
-        "quote": "שמע מיניה עין עיטם גבוה מקרקע עזרה עשרים ושלש אמות"
+        "quote": "אמר אביי שמע מיניה עין עיטם גבוה מקרקע עזרה עשרים ושלש אמות"
        }
       },
       {
-       "claim": "entrances 20 by 10 except Ulam",
+       "claim": "the mishnah: twenty high, ten wide, except the Entrance Hall's",
        "hebrew": {
         "src": "g",
         "lines": [
          20,
-         21
-        ],
-        "quote": "כל הפתחים שהיו שם גובהן עשרים אמה ורחבן עשר אמות"
-       }
-      },
-      {
-       "claim": "except Ulam",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         22,
          22
         ],
-        "quote": "חוץ משל אולם"
+        "quote": "דתנן כל הפתחים שהיו שם גובהן עשרים אמה ורחבן עשר אמות חוץ משל אולם"
        }
       },
       {
-       "claim": "cube of water",
+       "claim": "the baraita: one by one by three cubits, measured as forty se'ah",
        "hebrew": {
         "src": "g",
         "lines": [
          24,
          25
         ],
-        "quote": "אמה על אמה ברום ג' אמות"
+        "quote": "אמה על אמה ברום ג' אמות ושיערו חכמים מי מקוה ארבעים סאה"
        }
       },
       {
-       "claim": "forty seah",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         25,
-         25
-        ],
-        "quote": "ושיערו חכמים מי מקוה ארבעים סאה"
-       }
-      },
-      {
-       "claim": "Rashi: gate plus 3 cubit vessel",
+       "claim": "Rashi: twenty-three is the gate's height with a three-cubit vessel on top",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -3152,7 +3047,7 @@
        }
       },
       {
-       "claim": "water cannot rise above source",
+       "claim": "Rashi: water cannot rise above its source",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -3172,18 +3067,18 @@
      "value": "Rashi supplies the link between the bath and the spring: the water channel to the immersion place of the Water Gate came from Ein Eitam, and water cannot rise higher than its source.",
      "claims": [
       {
-       "claim": "channel from Ein Eitam",
+       "claim": "Rashi: the channel to the immersion place of the Water Gate came from Ein Eitam",
        "hebrew": {
         "src": "r",
         "lines": [
          17,
-         18
+         19
         ],
-        "quote": "ממנו באה אמת המים לבית טבילת שער"
+        "quote": "עין עיטם. ממנו באה אמת המים לבית טבילת שער המים"
        }
       },
       {
-       "claim": "water cannot rise above source",
+       "claim": "water cannot rise higher than its source",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -3203,18 +3098,18 @@
      "value": "The support for Abaye joins two sources: a mishnah that the entrances were twenty cubits high, and a baraita that the water needed is one cubit by one cubit by a height of three. Rashi joins them: a gate of twenty cubits with a three-cubit vessel on top reaches twenty-three, and water cannot rise to a place higher than where it springs.",
      "claims": [
       {
-       "claim": "mishnah entrances 20",
+       "claim": "the mishnah gives twenty-cubit entrances",
        "hebrew": {
         "src": "g",
         "lines": [
          20,
          21
         ],
-        "quote": "כל הפתחים שהיו שם גובהן עשרים אמה ורחבן עשר אמות"
+        "quote": "כל הפתחים שהיו שם גובהן עשרים אמה"
        }
       },
       {
-       "claim": "baraita cube",
+       "claim": "the baraita gives one by one by three cubits",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3225,25 +3120,25 @@
        }
       },
       {
-       "claim": "Rashi: vessel of 3 on gate",
+       "claim": "Rashi joins the gate's height with a three-cubit vessel on top",
        "hebrew": {
         "src": "r",
         "lines": [
-         32,
+         31,
          33
         ],
-        "quote": "כמדת גובה שער המים ובנין כלי של שלש אמות מלמעלה"
+        "quote": "עשרים ושלש אמות. כמדת גובה שער המים ובנין כלי של שלש אמות מלמעלה"
        }
       },
       {
-       "claim": "water cannot rise above source",
+       "claim": "Rashi: water does not rise above the place it springs from",
        "hebrew": {
         "src": "r",
         "lines": [
          34,
          36
         ],
-        "quote": "שאי אפשר למים לעלות להר שהוא גבוה ממקום שנובעין שם"
+        "quote": "אפשר למים לעלות להר שהוא גבוה ממקום שנובעין שם"
        }
       }
      ],
@@ -3253,21 +3148,21 @@
     {
      "path": "learning.coreTension",
      "class": "SEMANTIC",
-     "value": "The baraita speaks only of places: the first immersion was on top of the Water Gate and the rest in the Hall of Parva. Abaye draws from it a measure that it does not state, the height of Ein Eitam above the courtyard floor.",
+     "value": "The baraita names the places: the first immersion was on top of the Water Gate and the rest in the Hall of Parva. Abaye draws from it a measure that it does not state, the height of Ein Eitam above the courtyard floor.",
      "claims": [
       {
-       "claim": "first on Water Gate",
+       "claim": "the first immersion was on top of the Water Gate",
        "hebrew": {
         "src": "g",
         "lines": [
          17,
          18
         ],
-        "quote": "חוץ מראשונה שהיתה בחול ע\"ג שער המים"
+        "quote": "מראשונה שהיתה בחול ע\"ג שער המים"
        }
       },
       {
-       "claim": "others in Hall of Parva",
+       "claim": "the rest in the Hall of Parva",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3278,24 +3173,19 @@
        }
       },
       {
-       "claim": "Abaye derives height",
+       "claim": "Abaye draws out a measure, the spring's height above the courtyard floor",
        "hebrew": {
         "src": "g",
         "lines": [
-         19,
-         20
+         18,
+         19
         ],
-        "quote": "שמע מיניה עין עיטם גבוה מקרקע עזרה עשרים ושלש אמות"
+        "quote": "אמר אביי שמע מיניה עין עיטם גבוה מקרקע עזרה"
        }
       }
      ],
      "importsNextDafConclusion": false,
-     "note": "",
-     "defect": "S3: 'The baraita speaks only of places' is loose, since it also states the numbers of immersions and sanctifications.",
-     "leadRuling": {
-      "severity": "S3",
-      "ruling": "Loose wording: the topic lists the numbers in its other fields; the tension is about the places."
-     }
+     "note": ""
     },
     {
      "path": "learning.learnerQuestion",
@@ -3303,25 +3193,25 @@
      "value": "Where did the five immersions take place, and how does Abaye learn from this how high Ein Eitam is?",
      "claims": [
       {
-       "claim": "places",
+       "claim": "where the immersions took place",
        "hebrew": {
         "src": "g",
         "lines": [
          16,
-         17
+         18
         ],
-        "quote": "וכולן בקודש בבית הפרוה"
+        "quote": "וכולן בקודש בבית הפרוה חוץ מראשונה שהיתה בחול ע\"ג שער המים"
        }
       },
       {
-       "claim": "Abaye derives height",
+       "claim": "how Abaye learns the height of Ein Eitam",
        "hebrew": {
         "src": "g",
         "lines": [
-         19,
+         18,
          20
         ],
-        "quote": "שמע מיניה עין עיטם גבוה מקרקע עזרה עשרים ושלש אמות"
+        "quote": "אביי שמע מיניה עין עיטם גבוה מקרקע עזרה עשרים ושלש אמות"
        }
       }
      ],
@@ -3334,7 +3224,7 @@
      "value": "Learners may think all five immersions were in one place. The baraita puts the first in the non-sacred area on top of the Water Gate and the rest in the sacred area, in the Hall of Parva.",
      "claims": [
       {
-       "claim": "first non-sacred on Water Gate",
+       "claim": "the first is separate, in the non-sacred area on the Water Gate",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3345,7 +3235,7 @@
        }
       },
       {
-       "claim": "rest in Hall of Parva",
+       "claim": "the rest are in the sacred area in the Hall of Parva",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3365,58 +3255,58 @@
      "value": "First immersion: on top of the Water Gate. The rest: Hall of Parva. 20 (gate) + 3 (water) = 23 (Ein Eitam).",
      "claims": [
       {
-       "claim": "first on Water Gate",
+       "claim": "first immersion on the Water Gate",
        "hebrew": {
         "src": "g",
         "lines": [
          17,
          18
         ],
-        "quote": "חוץ מראשונה שהיתה בחול ע\"ג שער המים"
+        "quote": "מראשונה שהיתה בחול ע\"ג שער המים"
        }
       },
       {
-       "claim": "rest Parva",
+       "claim": "the rest in the Hall of Parva",
        "hebrew": {
         "src": "g",
         "lines": [
          16,
          17
         ],
-        "quote": "וכולן בקודש בבית הפרוה"
+        "quote": "בקודש בבית הפרוה"
        }
       },
       {
-       "claim": "20",
+       "claim": "twenty for the gate",
        "hebrew": {
         "src": "g",
         "lines": [
-         20,
+         21,
          21
         ],
-        "quote": "כל הפתחים שהיו שם גובהן עשרים אמה ורחבן עשר אמות"
+        "quote": "גובהן עשרים אמה"
        }
       },
       {
-       "claim": "3",
+       "claim": "three for the water",
        "hebrew": {
         "src": "g",
         "lines": [
          24,
          25
         ],
-        "quote": "אמה על אמה ברום ג' אמות"
+        "quote": "ברום ג' אמות"
        }
       },
       {
-       "claim": "23",
+       "claim": "twenty-three for Ein Eitam",
        "hebrew": {
         "src": "g",
         "lines": [
          19,
          20
         ],
-        "quote": "שמע מיניה עין עיטם גבוה מקרקע עזרה עשרים ושלש אמות"
+        "quote": "עין עיטם גבוה מקרקע עזרה עשרים ושלש אמות"
        }
       }
      ],
@@ -3429,52 +3319,41 @@
      "value": "On this amud Abaye's inference is stated with its two supports. The discussion continues on the next amud.",
      "claims": [
       {
-       "claim": "inference stated",
+       "claim": "Abaye's inference is stated",
        "hebrew": {
         "src": "g",
         "lines": [
-         19,
-         20
+         18,
+         19
         ],
-        "quote": "שמע מיניה עין עיטם גבוה מקרקע עזרה עשרים ושלש אמות"
+        "quote": "אמר אביי שמע מיניה עין עיטם גבוה"
        }
       },
       {
-       "claim": "support: entrances",
+       "claim": "its first support, the mishnah",
        "hebrew": {
         "src": "g",
         "lines": [
          20,
          21
         ],
-        "quote": "כל הפתחים שהיו שם גובהן עשרים אמה ורחבן עשר אמות"
+        "quote": "דתנן כל הפתחים שהיו שם גובהן עשרים אמה"
        }
       },
       {
-       "claim": "support: water",
+       "claim": "its second support, the baraita, with which the topic's lines end",
        "hebrew": {
         "src": "g",
         "lines": [
          24,
          25
         ],
-        "quote": "אמה על אמה ברום ג' אמות"
-       }
-      },
-      {
-       "claim": "continues next amud (catchword)",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         37,
-         37
-        ],
-        "quote": "והאיכא"
+        "quote": "אמה על אמה ברום ג' אמות ושיערו חכמים מי מקוה ארבעים סאה"
        }
       }
      ],
      "importsNextDafConclusion": false,
-     "note": ""
+     "note": "That the discussion continues rests only on the catchword והא at the foot of the page (line 26, outside the range); the field does not say what follows, which P1 allows."
     },
     {
      "path": "learning.takeaway.text",
@@ -3482,7 +3361,7 @@
      "value": "From the first immersion's place on top of the Water Gate, Abaye learns that Ein Eitam is twenty-three cubits higher than the courtyard floor: twenty for the gate and three for the water.",
      "claims": [
       {
-       "claim": "first on Water Gate",
+       "claim": "the first immersion was on top of the Water Gate",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3493,7 +3372,7 @@
        }
       },
       {
-       "claim": "23 cubits",
+       "claim": "Abaye learns twenty-three cubits above the courtyard floor",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3504,18 +3383,18 @@
        }
       },
       {
-       "claim": "20 gate",
+       "claim": "twenty is the gate's height and three the vessel's",
        "hebrew": {
-        "src": "g",
+        "src": "r",
         "lines": [
-         20,
-         21
+         32,
+         33
         ],
-        "quote": "כל הפתחים שהיו שם גובהן עשרים אמה ורחבן עשר אמות"
+        "quote": "כמדת גובה שער המים ובנין כלי של שלש אמות"
        }
       },
       {
-       "claim": "3 water",
+       "claim": "three cubits is the height of the water",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3535,7 +3414,7 @@
      "value": "conceptual",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "The point is an inference about a height rather than a ruling, so conceptual fits."
+     "note": "The takeaway explains how Abaye's figure is built from gate and water, not a practice to follow, so conceptual fits."
     },
     {
      "path": "misconceptions[0].correction",
@@ -3543,7 +3422,7 @@
      "value": "The baraita excepts the first, which was in the non-sacred area on top of the Water Gate.",
      "claims": [
       {
-       "claim": "first excepted, on Water Gate",
+       "claim": "the first is excepted, in the non-sacred area on the Water Gate",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3563,14 +3442,14 @@
      "value": "All five immersions were in the Hall of Parva.",
      "claims": [
       {
-       "claim": "Hall of Parva placement",
+       "claim": "the baraita's 'all in the Hall of Parva' has an exception, so the statement is false",
        "hebrew": {
         "src": "g",
         "lines": [
          16,
          17
         ],
-        "quote": "וכולן בקודש בבית הפרוה"
+        "quote": "וכולן בקודש בבית הפרוה חוץ מראשונה"
        }
       }
      ],
@@ -3583,36 +3462,36 @@
      "value": "It is how much higher Ein Eitam is than the courtyard floor. The entrances were twenty cubits high, and the water adds a height of three cubits.",
      "claims": [
       {
-       "claim": "Ein Eitam above courtyard",
+       "claim": "twenty-three is how much higher Ein Eitam is than the courtyard floor",
        "hebrew": {
         "src": "g",
         "lines": [
          19,
          20
         ],
-        "quote": "שמע מיניה עין עיטם גבוה מקרקע עזרה עשרים ושלש אמות"
+        "quote": "עין עיטם גבוה מקרקע עזרה עשרים ושלש אמות"
        }
       },
       {
-       "claim": "entrances 20",
+       "claim": "the entrances were twenty cubits high",
        "hebrew": {
         "src": "g",
         "lines": [
          20,
          21
         ],
-        "quote": "כל הפתחים שהיו שם גובהן עשרים אמה ורחבן עשר אמות"
+        "quote": "כל הפתחים שהיו שם גובהן עשרים אמה"
        }
       },
       {
-       "claim": "water 3 high",
+       "claim": "the water adds three cubits of height",
        "hebrew": {
         "src": "g",
         "lines": [
          24,
          25
         ],
-        "quote": "אמה על אמה ברום ג' אמות"
+        "quote": "ברום ג' אמות"
        }
       }
      ],
@@ -3625,14 +3504,14 @@
      "value": "Twenty-three cubits is the height of the Water Gate.",
      "claims": [
       {
-       "claim": "23 figure",
+       "claim": "the statement is false: the entrances are twenty cubits, not twenty-three",
        "hebrew": {
         "src": "g",
         "lines": [
-         19,
-         20
+         21,
+         21
         ],
-        "quote": "שמע מיניה עין עיטם גבוה מקרקע עזרה עשרים ושלש אמות"
+        "quote": "שם גובהן עשרים אמה"
        }
       }
      ],
@@ -3645,29 +3524,18 @@
      "value": "The first was in the non-sacred area, on top of the Water Gate, beside his chamber; the others were in the sacred area, in the Hall of Parva.",
      "claims": [
       {
-       "claim": "first on Water Gate",
+       "claim": "the first: non-sacred area, on the Water Gate, beside his chamber",
        "hebrew": {
         "src": "g",
         "lines": [
          17,
          18
         ],
-        "quote": "חוץ מראשונה שהיתה בחול ע\"ג שער המים"
+        "quote": "מראשונה שהיתה בחול ע\"ג שער המים ובצד לשכתו היתה"
        }
       },
       {
-       "claim": "by chamber",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         18,
-         18
-        ],
-        "quote": "ובצד לשכתו היתה"
-       }
-      },
-      {
-       "claim": "others Parva",
+       "claim": "the others: sacred area, Hall of Parva",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3687,25 +3555,14 @@
      "value": "Where was the High Priest's first immersion, and where were the others?",
      "claims": [
       {
-       "claim": "first and others",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         17,
-         18
-        ],
-        "quote": "חוץ מראשונה שהיתה בחול ע\"ג שער המים"
-       }
-      },
-      {
-       "claim": "others",
+       "claim": "the baraita separates the first immersion from the others by place",
        "hebrew": {
         "src": "g",
         "lines": [
          16,
          17
         ],
-        "quote": "וכולן בקודש בבית הפרוה"
+        "quote": "וכולן בקודש בבית הפרוה חוץ מראשונה"
        }
       }
      ],
@@ -3718,18 +3575,29 @@
      "value": "The twenty-cubit height of the entrances (a mishnah) and the three-cubit height of the water needed for immersion (a baraita).",
      "claims": [
       {
-       "claim": "mishnah entrances 20",
+       "claim": "twenty cubits is the entrances' height in a mishnah",
        "hebrew": {
         "src": "g",
         "lines": [
          20,
          21
         ],
-        "quote": "כל הפתחים שהיו שם גובהן עשרים אמה ורחבן עשר אמות"
+        "quote": "דתנן כל הפתחים שהיו שם גובהן עשרים אמה"
        }
       },
       {
-       "claim": "baraita 3 cubits",
+       "claim": "a baraita is the source for the water",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "ותניא ורחץ בשרו במים במי מקוה"
+       }
+      },
+      {
+       "claim": "three cubits is the water's height",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3749,14 +3617,14 @@
      "value": "Which two measures add up to the twenty-three cubits of Ein Eitam?",
      "claims": [
       {
-       "claim": "23 of Ein Eitam",
+       "claim": "the figure given for Ein Eitam is twenty-three cubits",
        "hebrew": {
         "src": "g",
         "lines": [
          19,
          20
         ],
-        "quote": "שמע מיניה עין עיטם גבוה מקרקע עזרה עשרים ושלש אמות"
+        "quote": "עין עיטם גבוה מקרקע עזרה עשרים ושלש אמות"
        }
       }
      ],
@@ -3769,36 +3637,36 @@
      "value": "The Water Gate, twenty cubits high, with a three-cubit vessel of water on top of it, compared with the spring Ein Eitam at twenty-three cubits above the courtyard floor (as Rashi explains)",
      "claims": [
       {
-       "claim": "gate 20",
+       "claim": "the entrances, and so the Water Gate, twenty cubits high",
        "hebrew": {
         "src": "g",
         "lines": [
          20,
          21
         ],
-        "quote": "כל הפתחים שהיו שם גובהן עשרים אמה ורחבן עשר אמות"
+        "quote": "כל הפתחים שהיו שם גובהן עשרים אמה"
        }
       },
       {
-       "claim": "vessel of 3 on top (Rashi)",
+       "claim": "Rashi: a three-cubit vessel on top of the gate to hold the water",
        "hebrew": {
         "src": "r",
         "lines": [
          32,
-         33
+         34
         ],
-        "quote": "כמדת גובה שער המים ובנין כלי של שלש אמות מלמעלה"
+        "quote": "שער המים ובנין כלי של שלש אמות מלמעלה להחזיק ארבעים סאה"
        }
       },
       {
-       "claim": "spring 23 above courtyard",
+       "claim": "the spring at twenty-three cubits above the courtyard floor",
        "hebrew": {
         "src": "g",
         "lines": [
          19,
          20
         ],
-        "quote": "שמע מיניה עין עיטם גבוה מקרקע עזרה עשרים ושלש אמות"
+        "quote": "עין עיטם גבוה מקרקע עזרה עשרים ושלש אמות"
        }
       }
      ],
@@ -3811,14 +3679,25 @@
      "value": "Twenty plus three",
      "claims": [
       {
-       "claim": "20 plus 3",
+       "claim": "twenty",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "גובהן עשרים אמה"
+       }
+      },
+      {
+       "claim": "plus three",
        "hebrew": {
         "src": "r",
         "lines": [
-         32,
+         33,
          33
         ],
-        "quote": "כמדת גובה שער המים ובנין כלי של שלש אמות מלמעלה"
+        "quote": "כלי של שלש אמות"
        }
       }
      ],
@@ -3831,7 +3710,7 @@
      "value": "diagram",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "The item is a measured vertical arrangement, so diagram fits."
+     "note": "The item stacks measured heights (gate, vessel, spring) against the courtyard floor, so diagram fits."
     },
     {
      "path": "visualizableElements[1].item",
@@ -3839,7 +3718,7 @@
      "value": "Places of the immersions: the first on top of the Water Gate (non-sacred area), the rest in the Hall of Parva (sacred area)",
      "claims": [
       {
-       "claim": "first on Water Gate",
+       "claim": "the first on the Water Gate in the non-sacred area",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3850,7 +3729,7 @@
        }
       },
       {
-       "claim": "rest Parva",
+       "claim": "the rest in the Hall of Parva in the sacred area",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3870,14 +3749,14 @@
      "value": "Where he immersed",
      "claims": [
       {
-       "claim": "immersion places",
+       "claim": "he immerses, in the places the baraita lists",
        "hebrew": {
         "src": "g",
         "lines": [
-         16,
+         15,
          17
         ],
-        "quote": "וכולן בקודש בבית הפרוה"
+        "quote": "טובל כ\"ג ומקדש בו ביום וכולן בקודש בבית הפרוה"
        }
       }
      ],
@@ -3890,7 +3769,7 @@
      "value": "contrast",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "The item contrasts the first place with the others, so contrast fits."
+     "note": "The item opposes one place to another (non-sacred gate roof, sacred hall), so contrast fits."
     }
    ]
   }

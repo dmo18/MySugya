@@ -3,10 +3,10 @@
  "standardVersion": "1.2",
  "module": "yoma",
  "daf": "15a",
- "candidateFingerprint": "c2ca1c147fc5c3d823396ecbc7737aca8340f3ace0f7289145ea80a074616f3f",
+ "candidateFingerprint": "0e8d9aa38de75258911cfe74abc1d22e1cdc091f22fbb67cb9260c74eb1f67d0",
  "layerFingerprints": {
   "writeup": "c8f6e501cc61cf4fe687c92e376d4aaa515340bf8b333fcfd7d56fe3909d5bf5",
-  "rashiEn": "12ff8ce0d3d0ea0b7891c7d5c83a495f8470eb79641c11bc24c42508f11f87e1",
+  "rashiEn": "987e2bb4da7717bb6bda0a7020259c0380c26a9d970285c8a523a5721a16a86c",
   "rashiLink": "54d553b71d031704fe2aabd511729b1309acc9fd4ec50f030579e8b7f2a4846c",
   "segmentEn": "0f9ab9bf7e5925625d9d35e13dee5568dfe2432dc194aa3ad026063c0c427e4b",
   "layout": "db3f7c9bbefdc6a6d874d6ad02f518c130bed1a69862fe45f88b9c588c00ea18",
@@ -125,7 +125,7 @@
   {
    "reviewId": "mc1-15a-c3",
    "contextId": "afc55c3cff36e33b7",
-   "role": "confirmation",
+   "role": "discovery",
    "candidateFingerprint": "c2ca1c147fc5c3d823396ecbc7737aca8340f3ace0f7289145ea80a074616f3f",
    "reviewerModel": "opus",
    "agentId": "afc55c3cff36e33b7",
@@ -147,7 +147,7 @@
   {
    "reviewId": "mc1-15a-c4",
    "contextId": "a1e19a03de69f804b",
-   "role": "confirmation",
+   "role": "discovery",
    "candidateFingerprint": "c2ca1c147fc5c3d823396ecbc7737aca8340f3ace0f7289145ea80a074616f3f",
    "reviewerModel": "sonnet",
    "agentId": "a1e19a03de69f804b",
@@ -187,24 +187,90 @@
     "handback": "e85a60566d323148f3d95a965edc034e4f21cd4a1d082614d2904ac0a8f8aa26"
    },
    "ledgerEntries": 208,
-   "ledgerClaims": 569,
+   "ledgerClaims": 569
+  },
+  {
+   "reviewId": "mc1-15a-c5",
+   "contextId": "a28df40b63e182bf4",
+   "role": "confirmation",
+   "candidateFingerprint": "0e8d9aa38de75258911cfe74abc1d22e1cdc091f22fbb67cb9260c74eb1f67d0",
+   "reviewerModel": "opus",
+   "agentId": "a28df40b63e182bf4",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 2
+   },
+   "evidence": {
+    "findings": "4ba1755702487993f7c97d20c783da980dd8500423b8f75c74a5dfe401e8d1e6",
+    "handback": "f608e346f52345f1f3050578a6009decd795f585b7bd0807e566d21b5decc7e8",
+    "key": "c6938f28f1bababf510279264623e22b62fa9684eb650ba27bd6a4505798754c"
+   }
+  },
+  {
+   "reviewId": "mc1-15a-c6",
+   "contextId": "a46708b809a080d5e",
+   "role": "confirmation",
+   "candidateFingerprint": "0e8d9aa38de75258911cfe74abc1d22e1cdc091f22fbb67cb9260c74eb1f67d0",
+   "reviewerModel": "sonnet",
+   "agentId": "a46708b809a080d5e",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "2e2bbb1ef134acf82042eb30d8b254bdbeaae4fd097afd8d132e18b6d7fa1c1a",
+    "handback": "e8ad4a9364f6ae31e41488c2c90c9db79dc615b35152595d91cc6aa012389903",
+    "key": "51cdb9bd8c812a0935856c971a71890565d586c01b077ff1316fad6b47fcda8f"
+   }
+  },
+  {
+   "reviewId": "mc1-15a-l3",
+   "contextId": "a766b3144273cabbb",
+   "role": "ledger",
+   "candidateFingerprint": "0e8d9aa38de75258911cfe74abc1d22e1cdc091f22fbb67cb9260c74eb1f67d0",
+   "reviewerModel": "opus",
+   "agentId": "a766b3144273cabbb",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "c2b14ffb399c663224434faf0d3cea03f0a6ed300142ab44315395ec8c302735",
+    "handback": "ac6631c17f3ef1a663daba2dc268677ca5bc3a63d713b068bd52b7fed5a4e260"
+   },
+   "ledgerEntries": 208,
+   "ledgerClaims": 499,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "4955bae2908e0f4329318a6fae9b9f43dff4a8d7dc3b4da2f34956884b5ac1b9",
- "independentRulingsSha256": "5646af936c9ba018280fc0bc1ba40a2dfb909a9b4db84ffd9b769d07d465c0b7",
+ "adjudicationSha256": "0ba7e2b0681de257c10ad86ad43f3cef8649258c4349588dfeb0c1c43e4cac6c",
+ "independentRulingsSha256": "33f521a54e40cf18826c302281d69c2948fc4c18219fc878eea5370ee885315a",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 0
+  "S3": 3
  },
  "limitations": [
   "The Hebrew letters were not compared with a photographed Vilna page.",
   "The shown Sefaria English (owner layer) and the Hebrew layout were read by the reviewers but are flagged for the owner, not certified.",
   "Discovery reviews of the page as found (d1, d2) ran before harness agent ids and hand-backs were kept."
  ],
- "withdrawn": {
-  "date": "2026-12-24",
-  "reason": "The owner asked for common terms in our own text in every tractate (2026-12-22; all 28 Yoma pages chosen 2026-12-23). This page's wording changes, so the record is withdrawn until the page is measured again on the changed text."
- }
+ "notes": [
+  "2026-12-24: the owner asked for common terms in our own text in every tractate (decision 2026-12-22, card answered 2026-12-23: all 28 Yoma pages; full speed asked 2026-12-24). Fourth version of 15a: 'Yom Kippur' in Rashi helper English line 25; no write-up field changed. Logged as minor: a repeated subject in Rashi helper English line 4 and the last words of topic 1 standing on line 13. Every Rashi comment with a negative whose wording changed was read whole again by two models (5 of 5 planted errors each). Lead rulings of this version were written on fable; leadModel is kept as first recorded."
+ ]
 }

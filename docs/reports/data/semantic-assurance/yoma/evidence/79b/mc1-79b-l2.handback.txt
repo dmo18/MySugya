@@ -1,0 +1,5 @@
+1. Entries filled: 115 of 115 (94 SEMANTIC with claims, 21 METADATA with specific notes), in /tmp/yt/79b/mc1-79b-l2/ledger.json. The end state is MID_SENTENCE and all 16 sweep categories have a note, none found true. I also filled the `continuity` block (79a lines 8 to 17), because the checker requires it for the background item's previous-amud quotes.
+2. Claims quoted: 287, each with its own Hebrew quote from the Gemara, Rashi or pointed segments. Seven of them quote 79a, and only for the background prerequisite.
+3. Defects recorded: S1 0, S2 0, S3 0. No importsNextDafConclusion flags and no leadRuling written. I noticed no problem in the shown Sefaria English or the layout; neither was audited line by line.
+4. Checker result: PASS. The first run failed only on the seven previous-amud quotes, until the continuity block was filled.
+5. My helper script, w/fill.py, is left in the folder; it only writes down the claims, quotes and notes I decided. mc1-79b-l2

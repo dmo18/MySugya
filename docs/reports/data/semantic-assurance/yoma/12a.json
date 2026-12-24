@@ -3,10 +3,10 @@
  "standardVersion": "1.2",
  "module": "yoma",
  "daf": "12a",
- "candidateFingerprint": "14e3f1d33f5b59d48ca3334c995ca5ead5ca71004483f65e7f48e7f1bab47f6f",
+ "candidateFingerprint": "287d9f564d945566f082a67a985ae87af6c500ee126d428f0b2123d045b6fdb2",
  "layerFingerprints": {
-  "writeup": "6ae888cc7d670663827ca0ab6b8e07c16a2e8cf90da96a19b57117da1d3aed7b",
-  "rashiEn": "256e15be674304d64ff3e8417f628d4f6d322a3d99d20ead470a8f702a16a212",
+  "writeup": "258989305127c816849bcb8d89035a5a9accf4b09f7f9cc7c2b535cb0f05c2f5",
+  "rashiEn": "fee14ef488d278d9100f14e2b478b9a74ea12381b63e8edf2ea4027e43ce0796",
   "rashiLink": "eb84275bdd18e1a772430fed393e5f20e14237afcc7d80f807f2afa371228d64",
   "segmentEn": "278c599ad6acbeddd6e3cd4f4a0e55fb060aad446e0ef464eccc67b063b7c653",
   "layout": "74e9dc5fa3578594b45b73ee3caa7aabf6b129ed9fc5b80ed307ace4637fb00c",
@@ -58,7 +58,7 @@
   {
    "reviewId": "mc1-12a-c1",
    "contextId": "af875f7cd613b2078",
-   "role": "confirmation",
+   "role": "discovery",
    "candidateFingerprint": "14e3f1d33f5b59d48ca3334c995ca5ead5ca71004483f65e7f48e7f1bab47f6f",
    "reviewerModel": "opus",
    "agentId": "af875f7cd613b2078",
@@ -80,7 +80,7 @@
   {
    "reviewId": "mc1-12a-c2",
    "contextId": "a6eca0f7042d58f56",
-   "role": "confirmation",
+   "role": "discovery",
    "candidateFingerprint": "14e3f1d33f5b59d48ca3334c995ca5ead5ca71004483f65e7f48e7f1bab47f6f",
    "reviewerModel": "sonnet",
    "agentId": "a6eca0f7042d58f56",
@@ -120,24 +120,93 @@
     "handback": "96ef118e3e980371f6cd36ef10a6e934bcb5935bbdd8767b300ed4842a6251f7"
    },
    "ledgerEntries": 184,
-   "ledgerClaims": 365,
+   "ledgerClaims": 365
+  },
+  {
+   "reviewId": "mc1-12a-c3",
+   "contextId": "a451959aaa53e44f0",
+   "role": "confirmation",
+   "candidateFingerprint": "287d9f564d945566f082a67a985ae87af6c500ee126d428f0b2123d045b6fdb2",
+   "reviewerModel": "opus",
+   "agentId": "a451959aaa53e44f0",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "50e13d9c933e799e2ce5e59dce3e42f09073a9a31175a79853e652a6df8f4cc9",
+    "handback": "9d69da1aae8a876e7af7fa64634262c9fc99b7a0c1c98d69acdefd90a10ad8a3",
+    "key": "110a68f260fa965b50685b2063e82c7a171b6797a2ee76e531df8aa9ec430e11"
+   }
+  },
+  {
+   "reviewId": "mc1-12a-c4",
+   "contextId": "a0dd508adc255748d",
+   "role": "confirmation",
+   "candidateFingerprint": "287d9f564d945566f082a67a985ae87af6c500ee126d428f0b2123d045b6fdb2",
+   "reviewerModel": "sonnet",
+   "agentId": "a0dd508adc255748d",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "1d0b8f13b8be4cffdcb952943dd667141abe46449cb21b79e76fdd55308325ca",
+    "handback": "fe9462adae4542a456166d1270c4733920312a6d7984e38f62221a8619f94f02",
+    "key": "0077a0eacaf836da3d164e8129416f98eed8ecf4af871dd116ab6bb347831ff7"
+   }
+  },
+  {
+   "reviewId": "mc1-12a-l2",
+   "contextId": "aca6d867dc1a8b011",
+   "role": "ledger",
+   "candidateFingerprint": "287d9f564d945566f082a67a985ae87af6c500ee126d428f0b2123d045b6fdb2",
+   "reviewerModel": "opus",
+   "agentId": "aca6d867dc1a8b011",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 3
+   },
+   "evidence": {
+    "ledger": "f63ec2e4402c63f9a00ad4f865eb1d30e43ffa7a9edb1e4a5ae5edfaecb22ef7",
+    "handback": "ea7017a85cfd4ab776cbcb9bd5d5836836e9f54fde5b7cdc33f138e76506dd7c"
+   },
+   "ledgerEntries": 184,
+   "ledgerClaims": 441,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "b012dad09bfa416c298d75ca82452146ff446d656c6d17d9b32cc04068990932",
- "independentRulingsSha256": "4d443d3bd9517372384fcc36c40581ef023cc850f062f655c937a379af0faa90",
+ "adjudicationSha256": "cd40707f25bb99b443928d81e8122b8e29151a2fbd9f62bec79a408d3c3fd9b0",
+ "independentRulingsSha256": "6127e2e3322a35454acda442084e57587e81526be509a438ec2eb325813da1c3",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 1
+  "S3": 5
  },
+ "ownerLayerFlags": [
+  "mc1-12a-c3 F16 (S3): segments[yoma-012a-l17].en: Rashi (lines 21 to 22) explains chofef as a person who rubs himself because he does not attain his desire, not because something is stuck between his shoulders."
+ ],
  "limitations": [
   "The Hebrew letters were not compared with a photographed Vilna page.",
   "The shown Sefaria English (owner layer) and the Hebrew layout were read by the reviewers but are flagged for the owner, not certified.",
   "Discovery reviews of the page as found (d1, d2) ran before harness agent ids and hand-backs were kept."
  ],
- "withdrawn": {
-  "date": "2026-12-24",
-  "reason": "The owner asked for common terms in our own text in every tractate (2026-12-22; all 28 Yoma pages chosen 2026-12-23). This page's wording changes, so the record is withdrawn until the page is measured again on the changed text."
- }
+ "notes": [
+  "2026-12-24: the owner asked for common terms in our own text in every tractate (decision 2026-12-22, card answered 2026-12-23: all 28 Yoma pages; full speed asked 2026-12-24). Third version of 12a: 'nazir' in Rashi helper English line 22; 'only' taken out of one learning blocker, a logged minor point. Logged as minor: the previous amud named to place line 1 (three fields, P16) and 'base' in Rashi helper English line 19. Every Rashi comment with a negative whose wording changed was read whole again by two models (5 of 5 planted errors each). Lead rulings of this version were written on fable; leadModel is kept as first recorded."
+ ]
 }

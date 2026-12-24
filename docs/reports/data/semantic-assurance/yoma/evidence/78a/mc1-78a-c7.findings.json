@@ -1,0 +1,293 @@
+{
+ "reviewId": "mc1-78a-c7",
+ "daf": "78a",
+ "pageReading": "Lines 1-7: end of R. Eliezer ben Yaakov's words from 77b (waters bubbling out from under the threshold), then the waters grow until at the opening of the house of David they are a flowing river where zavim, zavot, niddot and women after childbirth bathe, with Zechariah 13:1. 7-9: Rav Yosef finds a hint that a niddah sits in water to her neck; the halakha is not like him. 9-13: Shabbat with a shoe: Nechemya saw R. Ami and R. Asi cross water in their shoes; a sandal: Rav Richumi saw Ravina cross, Rav Ashi says not at the outset. 14-19: Rafram questions Ravina about missing the Exilarch's lecture; the foot, the back of the foot, the pool, Rav Ashi's statement. 19-22: Yehuda bar Gerogarot forbids sitting on clay on Yom Kippur; R. Yehoshua ben Levi: dripping; Abaye: wet enough to wet something else; Rav Yehuda permits cooling with fruit and used a gourd. 22-25: Rabba with a child, Rava with a silver cup; Rav Pappa: silver full forbidden, not full permitted, pottery forbidden either way; Rav (Pappa): silver not full also forbidden because it slips. 25-30: Ze'eira's report of R. Yehoshua ben Levi's cloth (Yom Kippur wiping, Ninth of Av eyes). 30-33: Rabba bar Mari's report, the reverse. 34: R. Ya'akov to R. Yirmeya: you told us the opposite, and we objected about wringing. 35-39: R. Elazar is asked whether an elder of the yeshiva needs permission to permit firstborns; two sides. 39-41: R. Tzadok saw R. Yosei ben Zimra take permission. 41-44: R. Abba: he was a priest and asked whether the halakha is like R. Meir or Rabban Shimon ben Gamliel, and was answered like the latter. 44: a further question about a sandal of ..., cut off; 45 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].argumentFlow[8].label",
+    "sugyot[1].argumentFlow[8].text",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[1].misconception",
+    "sugyot[1].misconceptions[1].correction",
+    "sugyot[1].visualizableElements[2].item",
+    "sugyot[1].quizSeeds[0].answer",
+    "sugyot[1].quizSeeds[2].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Ami",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "רב אשי אמר סנדל לכתחלה לא"
+   },
+   "problem": "The statement that one should not cross in a sandal at the outset is Rav Ashi's, and Ravina cites it in his name on line 19. The topic gives it to R. Ami, against the Hebrew, the page summary and the shown English.",
+   "fix": "Rav Ashi"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].argumentFlow[1].label",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].visualizableElements[0].item",
+    "sugyot[1].quizSeeds[0].answer",
+    "sugyot[1].glossary[0].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker or name",
+   "quote": "Rav Ashi and R. Asi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "חזיתיה לרבי אמי ורבי אסי"
+   },
+   "problem": "Nechemya saw R. Ami and R. Asi cross the pool in their shoes, not Rav Ashi and R. Asi.",
+   "fix": "R. Ami and R. Asi"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Ya'akov, to R. Yirmeya bar Tachlifa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "אמר אביי ובטופח על מנת להטפיח"
+   },
+   "problem": "The measure \"wet enough to make something else wet\" is Abaye's. R. Ya'akov speaks only on line 34, about the cloth.",
+   "fix": "Abaye"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].glossary[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "why Rav permits even a silver cup that is not full",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "חסר נמי אסור משום דמזדריב"
+   },
+   "problem": "Rav forbids the silver cup that is not full, because it slips. \"Permits\" reverses his ruling.",
+   "fix": "It slips; why Rav forbids even a silver cup that is not full."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states the clay by its moisture, a pleasure close to washing, and the full cup by water that may spill on one's flesh",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "שלחלוח הטיט הוי עונג קרוב לרחיצה"
+   },
+   "problem": "Both reasons, the pleasure close to washing and water spilling on the flesh, are Rashi's. The Gemara gives no reason for the clay or for the full cup.",
+   "fix": "Rashi explains the clay by its moisture, a pleasure close to washing, and the full cup by water that may spill on one's flesh."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].argumentFlow[1].label",
+    "sugyot[3].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "צריך ליטול רשות או דילמא כיון דזקן ויושב בישיבה אין צריך"
+   },
+   "problem": "The question has two sides (he needs permission, or he does not), and R. Yosei ben Zimra's case is told twice, by R. Tzadok and by R. Abba. \"Three\" is wrong in each place.",
+   "fix": "two (two sides of the question; two tellings)"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "והכי קא מיבעיא ליה הלכה כר\"מ"
+   },
+   "problem": "The Gemara states no final ruling on whether an elder needs permission, and the topic's own resolution says so. The field presents two competing accounts of an incident as a halachic conclusion.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44
+    ],
+    "quote": "ותו קא מבעיא להו מהו לצאת בסנדל של"
+   },
+   "problem": "Nothing on the page mentions the Rambam or a ruling. The question breaks off here unanswered, so there is no view to rule by.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "reed [sha'am] on Yom Kippur.' 'this matter' - taking",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "לדרשא דריש גלותא: מדעתיה דריש"
+   },
+   "problem": "The English belongs to Rashi line 41. This line explains \"to the lecture\" as the discourse of the Exilarch and opens the comment on \"from the mind of the Exilarch\".",
+   "fix": "to the discourse of the Reish Galuta. 'from the mind of the Reish"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "to the discourse of the Reish Galuta. 'from the mind of the Reish Galuta'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "שעם ביוה\"כ: דבר זה. נטילת"
+   },
+   "problem": "The English belongs to Rashi line 6. This line ends the quoted question (a sandal of sha'am on Yom Kippur) and opens the comment on \"this matter\": taking the permission.",
+   "fix": "reed [sha'am] on Yom Kippur.' 'this matter' - taking"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 negation dropped",
+   "quote": "that a Sage may permit",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33,
+     35
+    ],
+    "quote": "שאין חכם מתיר את הבכור ביחיד לראות את מומו אלא אם כן נטל רשות"
+   },
+   "problem": "Rashi says that a sage may not permit a firstborn on his own unless he has taken permission. The English drops the \"not\".",
+   "fix": "in Tractate Sanhedrin (5a) that a Sage may not permit"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "to permit what is permitted",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "להתיר את האסור"
+   },
+   "problem": "Rashi says that the priests are suspected of permitting what is forbidden. The English has \"permitted\" for האסור.",
+   "fix": "blemishes of the firstborn, to permit what is forbidden, and even"
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-078a-l22].en"
+   ],
+   "severity": "S2",
+   "rule": "S2, speaker the Hebrew names differently",
+   "quote": "<b>Rav</b> Ashi <b>said: A silver cup that is not full",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-078a-l22",
+    "quote": "רַב אָמַר: כָּסָא דְכַסְפָּא"
+   },
+   "problem": "The Hebrew names the speaker only as Rav (the printed line has \"Rav (Pappa)\"). Nothing on the page names Rav Ashi here, and the write-up beside it says Rav.",
+   "fix": "<b>Rav said: A silver cup that is not full ...</b>",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 355,
+  "rashiLinesChecked": 52,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "Sources outside the packet: Rashi's references to Sanhedrin 5a and Bekhorot 35a, and which sage 'Rav (Pappa)' on line 24 is in other editions"
+ ]
+}

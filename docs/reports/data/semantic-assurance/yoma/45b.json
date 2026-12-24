@@ -3,10 +3,10 @@
  "standardVersion": "1.2",
  "module": "yoma",
  "daf": "45b",
- "candidateFingerprint": "ab268851da23155e49e1fc1e55327477fafb7ac306c8e24c562a7e221467645d",
+ "candidateFingerprint": "e7a3878a725ee3b74168f0eed88d96ce9883a6f9ebe2a711879196229ee7b73a",
  "layerFingerprints": {
-  "writeup": "6546afac46327b153ae8c3b002cfa2022076b865d40d933eecbd03ed611cceb6",
-  "rashiEn": "21ae03e1606cd4889250a2be7368814d5891fd7f930584cf553d6217edfc8c1f",
+  "writeup": "8ebac7493f99a37b286193e2484a6b62c3d806174d95be4d0b130765327411b9",
+  "rashiEn": "3bc09dd4f311ad5fed24bc410f482e81daf15e90ab830f50c186c614d5165881",
   "rashiLink": "04a92ab0748a1aa0abf0582c9c001e4cc05e454bdbae27411aac0c3ef7b04156",
   "segmentEn": "7cf3809267cd1316bb84c913e563aa60ec1fd58c2b48aec4dadd78530cfe8453",
   "layout": "1b84b4bb5d696274920eb74ea8cd3de90ef1c7339379a6f99b2b01e81f2bdb00",
@@ -60,7 +60,7 @@
   {
    "reviewId": "mc1-45b-c1",
    "contextId": "ad442b16a79176f7f",
-   "role": "confirmation",
+   "role": "discovery",
    "candidateFingerprint": "ab268851da23155e49e1fc1e55327477fafb7ac306c8e24c562a7e221467645d",
    "reviewerModel": "opus",
    "agentId": "ad442b16a79176f7f",
@@ -82,7 +82,7 @@
   {
    "reviewId": "mc1-45b-c2",
    "contextId": "ac088147d6c37a04f",
-   "role": "confirmation",
+   "role": "discovery",
    "candidateFingerprint": "ab268851da23155e49e1fc1e55327477fafb7ac306c8e24c562a7e221467645d",
    "reviewerModel": "sonnet",
    "agentId": "ac088147d6c37a04f",
@@ -122,16 +122,150 @@
     "handback": "1f8709b7f47bf38c7ce38d021f6bb0cbd3671ba7607a15574503d6082758d876"
    },
    "ledgerEntries": 88,
-   "ledgerClaims": 184,
+   "ledgerClaims": 184
+  },
+  {
+   "reviewId": "mc1-45b-c3",
+   "contextId": "adc9d629a829b4a9f",
+   "role": "discovery",
+   "candidateFingerprint": "fdbd84d30408fc8f0b0b1016531401ded44884aadb5531f3fa245ffdd6cf2ea9",
+   "reviewerModel": "opus",
+   "agentId": "adc9d629a829b4a9f",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 1,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "099b1e56f926023ed0fd16b22c42794e93e251adabe92b36cb250f42c45b5b9b",
+    "handback": "2b4b88b6208dc6685a6e6ce1ecb9de4e65b45aed62d433c85bbb38f2030e6fc2",
+    "key": "a1ef35bdeffcf7e20fb49ecff89d16a6cdf1551d443dc0d262aa73cd3bb29fdb"
+   }
+  },
+  {
+   "reviewId": "mc1-45b-c4",
+   "contextId": "ab81f200c28308358",
+   "role": "discovery",
+   "candidateFingerprint": "fdbd84d30408fc8f0b0b1016531401ded44884aadb5531f3fa245ffdd6cf2ea9",
+   "reviewerModel": "sonnet",
+   "agentId": "ab81f200c28308358",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 1,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "98e147c129332bd74671ee52cffff5c54a82fe97127653aca45af47ad704eaac",
+    "handback": "072d69f434b16776480e0693a7ed7e138b6fb6fd0b9a2cabd6a835e9f853a934",
+    "key": "192eec7a7589a4dd563fe1201bf8f72d085ed201c078685b423003ab297cdcc0"
+   }
+  },
+  {
+   "reviewId": "mc1-45b-l2",
+   "contextId": "ad8e34ef29f571a1a",
+   "role": "ledger",
+   "candidateFingerprint": "fdbd84d30408fc8f0b0b1016531401ded44884aadb5531f3fa245ffdd6cf2ea9",
+   "reviewerModel": "opus",
+   "agentId": "ad8e34ef29f571a1a",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "9d190f2227e81b81690ec5df1be7692a3438893262ee6d6770c485c887865af7",
+    "handback": "7e43ff86bd90f187086c39a78afc735bbf22d2acc626c31f01cdfdef19532bac"
+   },
+   "ledgerEntries": 88,
+   "ledgerClaims": 190
+  },
+  {
+   "reviewId": "mc1-45b-c5",
+   "contextId": "a497a58e2c4b4abfb",
+   "role": "confirmation",
+   "candidateFingerprint": "e7a3878a725ee3b74168f0eed88d96ce9883a6f9ebe2a711879196229ee7b73a",
+   "reviewerModel": "opus",
+   "agentId": "a497a58e2c4b4abfb",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "caabca8ad574fa892b48df6329818b05817e2bc26e586e7caa3fa75d60e3a82f",
+    "handback": "f26d142acb9bd246e2d6db5f86fcd4475e147a6b207562cb70a1f383618847d5",
+    "key": "02c67fa194bb70f509b72368d9fa5cebc9b308a87d3b2017b5d722070ae02bf2"
+   }
+  },
+  {
+   "reviewId": "mc1-45b-c6",
+   "contextId": "a3e897882aa72d19a",
+   "role": "confirmation",
+   "candidateFingerprint": "e7a3878a725ee3b74168f0eed88d96ce9883a6f9ebe2a711879196229ee7b73a",
+   "reviewerModel": "sonnet",
+   "agentId": "a3e897882aa72d19a",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "b6d28bd19fdd4444f02a9982580e5c4f965300ac181672ca5a76c60f22d7d003",
+    "handback": "ff75acc1d150b9fb8f66dcfbeab2781de65ab8404a5297e85fbbb0f8d95f5675",
+    "key": "efaf53eba10589b70b8212cc83cc6fea704e030fe100fbb6d1895ec06c43137c"
+   }
+  },
+  {
+   "reviewId": "mc1-45b-l3",
+   "contextId": "aabf12825f53b3af1",
+   "role": "ledger",
+   "candidateFingerprint": "e7a3878a725ee3b74168f0eed88d96ce9883a6f9ebe2a711879196229ee7b73a",
+   "reviewerModel": "opus",
+   "agentId": "aabf12825f53b3af1",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "5de6013ee45e91c2e87155fba91524e63e23ada7abb636d79417573bce57183a",
+    "handback": "566045ef65781ca70571a7f37627fc17755cf64dd22c118051e2aed27f40ab8f"
+   },
+   "ledgerEntries": 88,
+   "ledgerClaims": 194,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "83a5cdf52d4c6ce8e9528b79870f243b547f15ca2e403708b2be4a3349744370",
- "independentRulingsSha256": "1085116c73af4913998860d914c95eeec6046be807cd21e5a9bc8bdbbdfb20e5",
+ "adjudicationSha256": "bf38a3790119e09489269818fde84af2199a1daaf6e39d1eb46184aa35bf9f7b",
+ "independentRulingsSha256": "0b2bfec45549425b1a30daff6efff7296380473b9b5a5a0e8dd50676ab77d449",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 3
+  "S3": 1
  },
  "ownerLayerFlags": [],
  "limitations": [
@@ -144,10 +278,8 @@
  "notes": [
   "The page as found largely described material that is not on this amud; it was rewritten from the Hebrew before the first repaired version was reviewed.",
   "The Rashi helper English of 41a to 50b was corrected in one batch pull request (docs/reports/rashi-step6-batch-measured-41a-50b-report.md); every review of a repaired version read that English.",
-  "The shown Sefaria English of 41a to 50b was checked against outside sources on 2026-12-22 (docs/reports/sefaria-english-outside-check-41a-50b-2026-12-22.md)."
- ],
- "withdrawn": {
-  "date": "2026-12-24",
-  "reason": "The owner asked for common terms in our own text in every tractate (2026-12-22; all 28 Yoma pages chosen 2026-12-23). This page's wording changes, so the record is withdrawn until the page is measured again on the changed text."
- }
+  "The shown Sefaria English of 41a to 50b was checked against outside sources on 2026-12-22 (docs/reports/sefaria-english-outside-check-41a-50b-2026-12-22.md).",
+  "2026-12-24: the owner asked for common terms in our own text in every tractate (decision 2026-12-22, card answered 2026-12-23: all 28 Yoma pages; full speed asked 2026-12-24). Third version of 45b: one Rashi helper English line took the common term Yom Kippur, and the lead reworded the logged minor points. A parenthesis added to say what is arranged took its content from 45a outside a background item, which the claim audit and the independent adjudicator rated S2 (P16). This version therefore failed and was repaired. Lead rulings of this version were written on fable; leadModel is kept as first recorded.",
+  "2026-12-24: the owner asked for common terms in our own text in every tractate (decision 2026-12-22, card answered 2026-12-23: all 28 Yoma pages; full speed asked 2026-12-24). Fourth version of 45b: the parenthesis is taken out; the overview now says 'the second of the two explanations is cut off'. Rashi helper English line 7 has 'Yom Kippur'. Logged as minor: 'lampstand' in the Rashi helper English beside 'menorah' in the write-up, proposed for the terminology list. Every Rashi comment with a negative whose wording changed was read whole again by two models (5 of 5 planted errors each). Lead rulings of this version were written on fable; leadModel is kept as first recorded."
+ ]
 }

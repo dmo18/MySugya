@@ -1,0 +1,307 @@
+{
+ "reviewId": "mc1-64a-c3",
+ "daf": "64a",
+ "pageReading": "Lines 1-2: Rava's case for the time-lacking scapegoat (question from 63b): a sick person at home and its mother slaughtered on Yom Kippur. Rashi: the one who sells to the public, permitted desecration, after the lot. Lines 2-4: objection, the Torah forbade slaughter and this is not slaughter. Lines 4-5: the West says the push to the cliff is its slaughter.\nLines 5-6: quotation 'if the one of the Name died'. Lines 6-9: Rav offers the second of the first pair and the second of the second pair grazes; Rabbi Yochanan the reverse. Lines 9-11: the Gemara explains, are living animals rejected (Rav no, Rabbi Yochanan yes). Lines 12-15: Rav from an animal lacking its time, challenged since it was never fit. Lines 15-21: rather from a passing blemish, by the verse. Lines 21-23: Rabbi Yochanan limits by bahem. Lines 23-29: Rav uses bahem for mixtures, with the teaching of Rabbi Eliezer and the Sages on limbs. Lines 29-30: Rabbi Yochanan learns mixtures from bam and bahem, Rav does not expound this. Lines 30-31: for Rav let him offer either. Lines 31-36: Rava, Rav holds like Rabbi Yosei, mitzvah with the first; is it the baskets? Lines 36-37: perhaps different there. Lines 37-39: rather the lost and found Pesach, Sages either one, Rabbi Yosei the first. Line 40: catchword. Rav against Rabbi Yochanan is left undecided.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew (P7)",
+   "quote": "for whom it is forbidden to desecrate Yom",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "שמותר לחלל עליו יום"
+   },
+   "problem": "Rashi says it is permitted to desecrate Yom Kippur for the sick person; the English says forbidden.",
+   "fix": "for whom it is permitted to desecrate Yom"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "Rashi explains that it is forbidden to desecrate Yom Kippur for that person",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "שמותר לחלל עליו יום"
+   },
+   "problem": "Rashi says it is permitted. The reversal also defeats the correction, which is meant to show the owner did no wrong.",
+   "fix": "Rashi explains that it is permitted to desecrate Yom Kippur for that person"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line (P7)",
+   "quote": "midday, and before that the first one was lost and a second",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "בהן איברי בעלת מום אחת"
+   },
+   "problem": "The English belongs to Rashi line 34 (the Pesach). This line says that the limbs of one blemished animal were mixed with them, and opens the next comment.",
+   "fix": "together with the limbs of one blemished animal. 'If"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line (P7)",
+   "quote": "together with the limbs of one blemished animal. 'If",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "חצות וקודם לכן אבד ראשון והופרש"
+   },
+   "problem": "The English belongs to Rashi line 12 (mixed limbs). This line says: midday, and before that the first was lost and a second was set aside.",
+   "fix": "midday, and before that the first one was lost and a second"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew (P7)",
+   "quote": "it is fit to be slaughtered",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "אינו ראוי לישחט"
+   },
+   "problem": "Rashi says the goat is NOT fit to be slaughtered until after the bull's blood is applied. The English drops the negative, which reverses the comment.",
+   "fix": "though the lottery had fallen upon it, it is not fit to be slaughtered"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "הא אמרי במערבא דחייתו לצוק זו היא שחיטתו"
+   },
+   "problem": "The lines give an answer to an objection, a saying of the West. No halachic ruling is stated, and nothing says the halacha follows it.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "רב סבר לה כרבי יוסי דאמר מצוה בראשון"
+   },
+   "problem": "Nothing on the page derives a general rule about doubts from this. The Gemara speaks only of the mitzvah being with the first; Rashi on the mixed limbs even attributes leniently.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "רב סבר בעלי חיים אינן נידחין ורבי יוחנן סבר בעלי חיים נידחין"
+   },
+   "problem": "The dispute is about rejected living animals. No rule about doubt being treated stringently is stated or derived here.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "turns to the goats of three pairs",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "שני שבזוג ראשון יקרב שני שבזוג שני ירעה"
+   },
+   "problem": "The Gemara speaks of two pairs, a first and a second. The topic's own title and the summary also say two.",
+   "fix": "turns to the goats of two pairs"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "When there are three pairs of goats",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "שני שבזוג ראשון יקרב שני שבזוג שני ירעה"
+   },
+   "problem": "There are two pairs, not three.",
+   "fix": "When there are two pairs of goats"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Gemara speaks of three pairs, and Rashi says that when the first goat's partner died they brought three and cast lots on them.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "מת חבירו והביאו שנים והגרילו"
+   },
+   "problem": "Rashi says they brought two (שנים), and the Gemara speaks of two pairs.",
+   "fix": "The Gemara speaks of two pairs, and Rashi says that when the first goat's partner died they brought two and cast lots on them."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "its three words for 'in them' are 'bahem' and 'bam'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "כי משחתם בהם מום בם"
+   },
+   "problem": "The verse has two words for 'in them', bahem and bam, and the sentence itself lists only two.",
+   "fix": "its two words for 'in them' are 'bahem' and 'bam'"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "במאי קא מיפלגי רב סבר"
+   },
+   "problem": "The question and its explanation are the anonymous Gemara's. Rava speaks in this topic only from line 31.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong source (verse called a Mishnah)",
+   "quote": "since the Mishnah 'a blemish is in them' implies",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "דכתיב כי משחתם בהם מום"
+   },
+   "problem": "The words are a verse (דכתיב, Leviticus 22:25), not a Mishnah.",
+   "fix": "since the verse 'a blemish is in them' implies"
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-064a-l37].en"
+   ],
+   "severity": "S3",
+   "rule": "P19 (outside check needed)",
+   "quote": "As we learned</b> in a <i>baraita</i>: With regard to",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-064a-l37",
+    "quote": "(דִּתְנַן:) הַמַּפְרִישׁ"
+   },
+   "problem": "The print has the Mishnah formula דתנן, in parentheses, and the gloss calls the passage a baraita. The page alone cannot decide which is right, so the line goes to the outside check.",
+   "fix": "Settle by the outside check; keep 'baraita' only if the passage is in no Mishnah.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 401,
+  "rashiLinesChecked": 38,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Whether the passage on lines 37 to 39 is a Mishnah or a baraita: needs an outside source.",
+  "The Hebrew letters against a printed Vilna page."
+ ]
+}

@@ -7043,8 +7043,8 @@ const DAF_CONTENT = {
               {
                 sourceType: "gemara",
                 lineId: "yoma-004a-l06",
-                vilnaLine: 8,
-                note: "Answer at the end of the segment, physically on line 9"
+                vilnaLine: 9,
+                note: "Reish Lakish's answer, at the end of the segment"
               }
             ]
           }
@@ -7136,7 +7136,7 @@ const DAF_CONTENT = {
               {
                 sourceType: "gemara",
                 lineId: "yoma-004a-l06",
-                vilnaLine: 8
+                vilnaLine: 9
               }
             ]
           }
@@ -7249,7 +7249,7 @@ const DAF_CONTENT = {
               {
                 sourceType: "gemara",
                 lineId: "yoma-004a-l09",
-                vilnaLine: 9,
+                vilnaLine: 11,
                 note: "Opening of baraita for R. Yochanan"
               }
             ]
@@ -7315,7 +7315,7 @@ const DAF_CONTENT = {
               {
                 sourceType: "gemara",
                 lineId: "yoma-004a-l28",
-                vilnaLine: 28,
+                vilnaLine: 29,
                 note: "'Bezeh or be'eleh' - learn two from bezot"
               }
             ]
@@ -25043,7 +25043,7 @@ const DAF_CONTENT = {
   "11b": {
     canonicalRef: "Yoma 11b",
     daf: "11b",
-    summary: "The amud opens in the middle of a baraita on mezuza: from the word 'house' it excludes places not designated for dwelling (a gatehouse, a portico, a balcony), places not made for honor (a bathroom, a tannery, a bathhouse, a ritual bath) and sacred places (the Temple Mount, its chambers and courtyards). The Gemara declares a refutation; Rashi: perforce the unspecified case is a tannaitic dispute. Rav Shmuel bar Yehuda then teaches before Rava that six gates are exempt but names seven; Rava objects, and the reply is that the Median gate is a tannaitic dispute: for a dome, R. Meir obligates and the Rabbis exempt. Abaye limits their dispute to a dome ten handbreadths high with three at its foot that is under four wide but could be carved out to four: R. Meir holds one carves to complete, the Rabbis hold one does not. A baraita obligates a synagogue, a woman's house and a partners' house in mezuza; the Gemara rejects reading 'your house' as excluding a woman or partners, citing 'so that your days and the days of your children be multiplied', and applies 'your house' to Rava's teaching 'the way of your entering'. A parallel baraita makes the same three houses subject to plague impurity; 'in the house of the land of your possession' includes them, and 'his' is read as the man who keeps his house to himself and will not lend his vessels, whom God exposes when he empties his house. The Gemara then challenges the synagogue ruling from a baraita that excludes synagogues and study halls. It answers that one baraita is R. Meir and the other the Rabbis (citing their dispute over mezuza on a synagogue without a residence), or that both are the Rabbis, one speaking of a synagogue with a residence and one without. A third answer begins, that both speak of a synagogue without a residence, and the amud ends in the middle of it.",
+    summary: "The amud opens in the middle of a baraita on mezuza: from the word 'house' it excludes places not designated for dwelling (a gatehouse, a portico, a balcony), places not made for honor (a bathroom, a tannery, a bathhouse, a mikveh) and sacred places (the Temple Mount, its chambers and courtyards). The Gemara declares a refutation; Rashi: perforce the unspecified case is a tannaitic dispute. Rav Shmuel bar Yehuda then teaches before Rava that six gates are exempt but names seven; Rava objects, and the reply is that the Median gate is a tannaitic dispute: for a dome, R. Meir obligates and the Rabbis exempt. Abaye limits their dispute to a dome ten handbreadths high with three at its foot that is under four wide but could be carved out to four: R. Meir holds one carves to complete, the Rabbis hold one does not. A baraita obligates a synagogue, a woman's house and a partners' house in mezuza; the Gemara rejects reading 'your house' as excluding a woman or partners, citing 'so that your days and the days of your children be multiplied', and applies 'your house' to Rava's teaching 'the way of your entering'. A parallel baraita makes the same three houses subject to plague impurity; 'in the house of the land of your possession' includes them, and 'his' is read as the man who keeps his house to himself and will not lend his vessels, whom God exposes when he empties his house. The Gemara then challenges the synagogue ruling from a baraita that excludes synagogues and study halls. It answers that one baraita is R. Meir and the other the Rabbis (citing their dispute over mezuza on a synagogue without a residence), or that both are the Rabbis, one speaking of a synagogue with a residence and one without. A third answer begins, that both speak of a synagogue without a residence, and the amud ends in the middle of it.",
     sugyot: [
       {
         id: "yoma-011b-s01",
@@ -25059,7 +25059,7 @@ const DAF_CONTENT = {
         display: {
           title: "End of the baraita: three exclusions from 'house', and a refutation",
           oneLine: "The amud opens at the end of a baraita, with three exclusions drawn from the word 'house' (not for dwelling, not made for honor, sacred), and the Gemara declares a refutation (teyuvta).",
-          shortSummary: "The amud opens in the middle of a baraita on mezuza, which continues with three proposals, each answered from the word 'house' (bayit). One might include a gatehouse, a portico and a balcony: but a house is designated for dwelling, so places not designated for dwelling are excluded. One might include a bathroom, a tannery, a bathhouse and a ritual bath: but a house is made for honor, so places not made for honor are excluded. One might include the Temple Mount, its chambers and its courtyards: but a house is non-sacred, so sacred places are excluded. The Gemara then says: a refutation (teyuvta). Rashi explains: perforce the unspecified case is a tannaitic dispute.",
+          shortSummary: "The amud opens in the middle of a baraita on mezuza, which continues with three proposals, each answered from the word 'house' (bayit). One might include a gatehouse, a portico and a balcony: but a house is designated for dwelling, so places not designated for dwelling are excluded. One might include a bathroom, a tannery, a bathhouse and a mikveh: but a house is made for honor, so places not made for honor are excluded. One might include the Temple Mount, its chambers and its courtyards: but a house is non-sacred, so sacred places are excluded. The Gemara then says: a refutation (teyuvta). Rashi explains: perforce the unspecified case is a tannaitic dispute.",
           whats: "Lines 1 to 9 end a baraita on mezuza. Each proposal is answered by 'the verse says house' (ת\"ל בית): a house is designated for dwelling (מיוחד לדירה), made for honor (העשוי לכבוד), and non-sacred (שהוא חול). Line 10 opens with תיובתא, a refutation; Rashi: perforce the unspecified case is a tannaitic dispute (ועל כרחך סתמא תנאי היא). Who is refuted is set out on the previous amud (see Before you start).",
           hint: "What three things does the baraita learn from the word 'house', and what does Rashi say the refutation on line 10 forces?"
         },
@@ -25113,7 +25113,7 @@ const DAF_CONTENT = {
             type: "derivation",
             label: "Not made for honor: excluded",
             speaker: "Baraita",
-            text: "One might include even a bathroom, a tannery, a bathhouse and a ritual bath; the verse says 'house': as a house is made for honor, all that is made for honor is included, and places not made for honor are excluded.",
+            text: "One might include even a bathroom, a tannery, a bathhouse and a mikveh; the verse says 'house': as a house is made for honor, all that is made for honor is included, and places not made for honor are excluded.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -25175,7 +25175,7 @@ const DAF_CONTENT = {
         misconceptions: [
           {
             misconception: "The Temple Mount is excluded from mezuza because it is not a place of honor.",
-            correction: "The baraita gives it a different test: a house is non-sacred (שהוא חול), so sacred places are excluded. The honor test is the one that excludes the bathroom, the tannery, the bathhouse and the ritual bath."
+            correction: "The baraita gives it a different test: a house is non-sacred (שהוא חול), so sacred places are excluded. The honor test is the one that excludes the bathroom, the tannery, the bathhouse and the mikveh."
           }
         ],
         relatedSugyot: [],
@@ -25190,7 +25190,7 @@ const DAF_CONTENT = {
         quizSeeds: [
           {
             question: "Why does the baraita exclude a bathroom from mezuza?",
-            answer: "Because a 'house' is made for honor (העשוי לכבוד), and a bathroom, like a tannery, a bathhouse and a ritual bath, is not made for honor."
+            answer: "Because a 'house' is made for honor (העשוי לכבוד), and a bathroom, like a tannery, a bathhouse and a mikveh, is not made for honor."
           },
           {
             question: "What does the Gemara declare at the start of line 10, and what does Rashi say follows from it?",
@@ -25809,7 +25809,7 @@ const DAF_CONTENT = {
       {
         he: "הֶעָשׂוּי לְכָבוֹד",
         translit: "He'asui lekhavod",
-        en: "Made for honor. The baraita learns from 'house' that a place for mezuza must be made for honor, and so excludes a bathroom, a tannery, a bathhouse and a ritual bath."
+        en: "Made for honor. The baraita learns from 'house' that a place for mezuza must be made for honor, and so excludes a bathroom, a tannery, a bathhouse and a mikveh."
       },
       {
         he: "חוֹקְקִין לְהַשְׁלִים",
@@ -26810,7 +26810,7 @@ const DAF_CONTENT = {
             notes: "An answer is tested against both views of a disputed fact (whether the High Priest's belt is the common priest's), and a second answer is supplied for the view on which the first fails."
           },
           ahaMoment: "Abaye's fork is not an extra garment: it is the tool for turning a limb on the altar. Turning counts as service, as Rav Huna shows from the death penalty for a non-priest who does it, so performing it in the eight garments initiates the replacement (Rashi).",
-          learningBlocker: "A learner may think Abaye adds a requirement to Rav Adda bar Ahava's answer. Abaye answers only for the view on which the belts of the High Priest and the common priest are alike on Yom Kippur (Rashi), so the belt cannot mark anything.",
+          learningBlocker: "A learner may think Abaye adds a requirement to Rav Adda bar Ahava's answer. Abaye answers the question just asked, for the view on which the belts of the High Priest and the common priest are alike on Yom Kippur (Rashi), so the belt cannot mark anything.",
           memoryAnchor: "Before the tamid: the tamid itself. After it: the belt (Rav Adda bar Ahava), or eight garments and a turn with the fork (Abaye)."
         },
         lines: [
@@ -37824,7 +37824,7 @@ const DAF_CONTENT = {
   "16a": {
     canonicalRef: "Yoma 16a",
     daf: "16a",
-    summary: "Lines 1 to 5 finish the mishna in Middot, begun on the previous amud, on the chambers of the Hall of the Hearth: the southeast chamber where the shewbread was made, the northeast chamber where the Hasmoneans stored away the altar stones the gentile kings had defiled, and the northwest chamber from which one went down to the immersion room. Rav Huna says that the tanna of Middot is R. Eliezer ben Yaakov, and a Middot mishna on the four corner chambers of the Women's Courtyard is cited, in which R. Eliezer ben Yaakov says he forgot what the southwest chamber was used for and Abba Shaul says wine and oil were kept there. The Gemara adds support from a mishna that the eastern wall was low so that the priest burning the red heifer on the Mount of Anointing could see the Sanctuary entrance: counting the steps cited from other mishnayot, the entrance is hidden only with R. Eliezer ben Yaakov's extra step and platform, while on the Rabbis' count half a cubit of it stays in view. Rav Adda bar Ahava answers that the mishna is Rabbi Yehuda's, citing his baraita that the altar was centered in the middle of the courtyard and had thirty-two cubits; the baraita breaks off at the foot of the amud.",
+    summary: "Lines 1 to 5 finish a mishna in Middot, begun on the previous amud, that lists corner chambers: the southeast chamber where the shewbread was made, the northeast chamber where the Hasmoneans stored away the altar stones the gentile kings had defiled, and the northwest chamber from which one went down to the immersion room. Rav Huna says that the tanna of Middot is R. Eliezer ben Yaakov, and a Middot mishna on the four corner chambers of the Women's Courtyard is cited, in which R. Eliezer ben Yaakov says he forgot what the southwest chamber was used for and Abba Shaul says wine and oil were kept there. The Gemara adds support from a mishna that the eastern wall was low so that the priest burning the red heifer on the Mount of Anointing could see the Sanctuary entrance: counting the steps cited from other mishnayot, the entrance is hidden only with R. Eliezer ben Yaakov's extra step and platform, while on the Rabbis' count half a cubit of it stays in view. Rav Adda bar Ahava answers that the mishna is Rabbi Yehuda's, citing his baraita that the altar was centered in the middle of the courtyard and had thirty-two cubits; the baraita breaks off at the foot of the amud.",
     sugyot: [
       {
         id: "yoma-16a-s01",
@@ -37839,14 +37839,14 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Rav Huna: the tanna of Middot is R. Eliezer ben Yaakov",
-          whats: "The Middot list of the chambers of the Hall of the Hearth ends on lines 1 to 5. Rav Huna says that the tanna of Middot is R. Eliezer ben Yaakov. A Middot mishna on the four corner chambers of the Women's Courtyard is cited in support: of the southwest chamber R. Eliezer ben Yaakov says he forgot what it was used for, and Abba Shaul says wine and oil were kept there.",
+          whats: "The Middot list of chambers begun on the previous amud ends on lines 1 to 5. Rav Huna says that the tanna of Middot is R. Eliezer ben Yaakov. A Middot mishna on the four corner chambers of the Women's Courtyard is cited in support: of the southwest chamber R. Eliezer ben Yaakov says he forgot what it was used for, and Abba Shaul says wine and oil were kept there.",
           hint: "Why would a mishna in which R. Eliezer ben Yaakov says he forgot one chamber's use point to him as the tanna of Middot?"
         },
         learning: {
           learnerQuestion: "What in the mishna on the Women's Courtyard chambers points to R. Eliezer ben Yaakov as the tanna of Middot?",
           coreTension: "Rav Huna names a single tanna for Middot, and the mishna cited in support has R. Eliezer ben Yaakov speak in the first person about one of the chambers.",
-          coreMove: "Rav Huna says that Middot is taught by R. Eliezer ben Yaakov. The support is the Middot mishna on the Women's Courtyard: after the chambers of the nazirites, the wood and the lepers, R. Eliezer ben Yaakov says he forgot the use of the southwest chamber. Rashi explains that it follows that the earlier clauses are his statement too.",
-          resolution: "Rav Huna's identification is not challenged on this amud: Middot is taught by R. Eliezer ben Yaakov, or as Rashi puts it, the unattributed mishna of Middot follows his view.",
+          coreMove: "Rav Huna says that Middot is taught by R. Eliezer ben Yaakov. The support is the Middot mishna on the Women's Courtyard: after the chambers of the nazirs, the wood and the lepers, R. Eliezer ben Yaakov says he forgot the use of the southwest chamber. Rashi explains that it follows that the earlier clauses are his statement too.",
+          resolution: "Rav Huna's identification stands in this topic: Middot is taught by R. Eliezer ben Yaakov, or as Rashi puts it, the unattributed mishna of Middot follows his view.",
           takeaway: {
             type: "logical_principle",
             text: "In this mishna, R. Eliezer ben Yaakov's 'I forgot' about the fourth chamber is the sign that he is the one reciting the list (Rashi: the first clause is his statement too)."
@@ -37870,7 +37870,7 @@ const DAF_CONTENT = {
           {
             id: "step-01",
             type: "mishna",
-            label: "Middot ends its list of the Hall of the Hearth chambers",
+            label: "Middot ends its list of chambers",
             speaker: "Mishnah (Middot)",
             text: "The southeast chamber was where the shewbread was made; in the northeast chamber the Hasmoneans stored away the altar stones that the gentile kings had defiled; from the northwest chamber one went down to the immersion room.",
             sourceRefs: [
@@ -37908,7 +37908,7 @@ const DAF_CONTENT = {
             type: "support",
             label: "The Women's Courtyard and its corner chambers",
             speaker: "Mishnah (Middot), cited in support",
-            text: "The Women's Courtyard measured 135 by 135 cubits, with a chamber in each of its four corners: in the southeast the chamber of the nazirites, where they cooked their peace offerings, shaved their hair and cast it under the pot; in the northeast the woodshed, where blemished priests checked the wood for worms, since wood with a worm is unfit for the altar; in the northwest the chamber of the lepers.",
+            text: "The Women's Courtyard measured 135 by 135 cubits, with a chamber in each of its four corners: in the southeast the chamber of the nazirs, where they cooked their peace offerings, shaved their hair and cast it under the pot; in the northeast the woodshed, where blemished priests checked the wood for worms, since wood with a worm is unfit for the altar; in the northwest the chamber of the lepers.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -37920,7 +37920,7 @@ const DAF_CONTENT = {
                 sourceType: "gemara",
                 lineId: "yoma-016a-l06",
                 vilnaLine: 10,
-                note: "Chamber of the nazirites"
+                note: "Chamber of the nazirs"
               },
               {
                 sourceType: "gemara",
@@ -37993,7 +37993,7 @@ const DAF_CONTENT = {
         ],
         visualizableElements: [
           {
-            item: "Corner plans of the chambers of the Hall of the Hearth named on lines 1 to 5 and of the four corner chambers of the Women's Courtyard on lines 6 to 20",
+            item: "Corner plans of the chambers named on lines 1 to 5 and of the four corner chambers of the Women's Courtyard on lines 6 to 20",
             type: "diagram"
           }
         ],
@@ -38168,7 +38168,7 @@ const DAF_CONTENT = {
               {
                 sourceType: "gemara",
                 lineId: "yoma-016a-l30",
-                vilnaLine: 30,
+                vilnaLine: 31,
                 note: "The entrance was hidden"
               }
             ]
@@ -38241,7 +38241,7 @@ const DAF_CONTENT = {
         ],
         requiresUnderstanding: [],
         prerequisiteKnowledge: [
-          "Rav Huna's statement, earlier on this amud, that Middot is taught by R. Eliezer ben Yaakov.",
+          "Rav Huna's statement, earlier on this amud (line 5), that Middot is taught by R. Eliezer ben Yaakov.",
           "The gates of the Temple Mount, the Women's Courtyard and the great Courtyard stood in a line with the Sanctuary entrance (Rashi on lines 20 to 23)."
         ],
         misconceptions: [
@@ -72394,7 +72394,7 @@ const DAF_CONTENT = {
             id: "yoma-028b-l16",
             type: "objection",
             label: "Rava: Rav Yosef's real difficulty, the tamid at six and a half",
-            text: "Rather, Rava says, this is Rav Yosef's difficulty: a mishna teaches that when erev Pesach falls on erev Shabbat it is slaughtered at six and a half and offered at seven and a half; let it be slaughtered from when the walls blacken. Rashi: the afternoon tamid had to be hastened as much as possible, since the Pesach offerings were slaughtered after it and had to be roasted while it was still day; the walls blacken from the start of the seventh hour.",
+            text: "Rather, Rava says, this is Rav Yosef's difficulty: a mishna teaches that when erev Pesach falls on erev Shabbat it is slaughtered at six and a half and offered at seven and a half; let it be slaughtered from when the walls blacken. Rashi: the afternoon tamid had to be hastened as much as possible, since the korbanot pesach were slaughtered after it and had to be roasted while it was still day; the walls blacken from the start of the seventh hour.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -72843,12 +72843,12 @@ const DAF_CONTENT = {
           endVilnaLine: 46
         },
         display: {
-          title: "Can moonlight pass for sunrise? A cloudy day, Rav Pappa and Rav Nachman",
-          whats: "On the quoted words 'and why did they need this etc.', the Gemara asks whether the two are confused (Rashi: the rising column of the sun with that of the moon), since Rebbi taught that the moon's column rises like a staff while the sun's spreads to here and to there. The school of R. Yishmael: it was a cloudy day, and it spread to here and to there. Rav Pappa infers that a cloudy day is entirely sun; the practical result is spreading hides, or Rava's teaching that a woman may not knead in the sun or with sun-heated water. Rav Nachman: the sun's haze (Rashi: the heat of a cloudy day) is harsher than the sun, with the sign of a jar of vinegar; the sun's glare is harsher than the sun, with the sign of a drip. The text runs on to the next amud.",
+          title: "Can moonlight pass for the dawn? A cloudy day, Rav Pappa and Rav Nachman",
+          whats: "On the quoted words 'and why did they need this etc.', the Gemara asks whether the rising column of the sun is confused with that of the moon (so Rashi names the two), since Rebbi taught that the moon's column rises like a staff while the sun's spreads to here and to there. The school of R. Yishmael: it was a cloudy day, and it spread to here and to there. Rav Pappa infers that a cloudy day is entirely sun; the practical result is spreading hides, or Rava's teaching that a woman may not knead in the sun or with sun-heated water. Rav Nachman: the sun's haze (Rashi: the heat of a cloudy day) is harsher than the sun, with the sign of a jar of vinegar; the sun's glare is harsher than the sun, with the sign of a drip. The text runs on to the next amud.",
           hint: "If the moon's column rises like a staff and the sun's spreads to both sides, how could one be taken for the other?"
         },
         learning: {
-          learnerQuestion: "How could the light of the moon be taken for sunrise, when Rebbi says their columns look different?",
+          learnerQuestion: "How could the light of the moon be taken for the dawn, when Rebbi says their columns look different?",
           coreTension: "Rebbi's baraita says the moon's column rises like a staff while the sun's spreads to here and to there, so the two should not be confused (ומי מיחלף).",
           coreMove: "The school of R. Yishmael answers that it was a cloudy day, when it too spread to here and to there (Rashi: the column is seen only where the clouds part, in many places). Rav Pappa infers that a cloudy day is entirely sun (Rashi: the sun breaks through every gap, even into a shaded place). The Gemara asks what difference this makes and gives two: spreading hides (Rashi: to dry them), or Rava's teaching that a woman may not knead in the sun or with sun-heated water (Rashi: on Passover). Rav Nachman then says the sun's haze is harsher than the sun (sign: a jar of vinegar; Rashi: a small hole in a sealed jar lets out a strong smell) and the sun's glare is harsher than the sun (sign: a drip; Rashi: a drip on a person is harsher than immersing the whole body).",
           resolution: "The question is answered by the school of R. Yishmael: it was a cloudy day, when it too spreads to here and to there. Rav Pappa's inference and its practical results follow, and Rav Nachman's sayings run to the foot of the amud, where the text continues on the next amud.",
@@ -79832,7 +79832,7 @@ const DAF_CONTENT = {
         },
         learning: {
           learnerQuestion: "Where did the five immersions take place, and how does Abaye learn from this how high Ein Eitam is?",
-          coreTension: "The baraita speaks only of places: the first immersion was on top of the Water Gate and the rest in the Hall of Parva. Abaye draws from it a measure that it does not state, the height of Ein Eitam above the courtyard floor.",
+          coreTension: "The baraita names the places: the first immersion was on top of the Water Gate and the rest in the Hall of Parva. Abaye draws from it a measure that it does not state, the height of Ein Eitam above the courtyard floor.",
           coreMove: "The support for Abaye joins two sources: a mishnah that the entrances were twenty cubits high, and a baraita that the water needed is one cubit by one cubit by a height of three. Rashi joins them: a gate of twenty cubits with a three-cubit vessel on top reaches twenty-three, and water cannot rise to a place higher than where it springs.",
           resolution: "On this amud Abaye's inference is stated with its two supports. The discussion continues on the next amud.",
           takeaway: {
@@ -79935,7 +79935,7 @@ const DAF_CONTENT = {
             id: "yoma-031a-l22",
             type: "proof",
             label: "Baraita: three cubits of water",
-            text: "And it was taught in a baraita: 'and he shall wash his flesh in water', in the water of a ritual bath; 'all his flesh', water that his whole body goes into. How much is that? One cubit by one cubit by a height of three cubits; and the Sages measured the water of a ritual bath as forty se'ah.",
+            text: "And it was taught in a baraita: 'and he shall wash his flesh in water', in the water of a mikveh; 'all his flesh', water that his whole body goes into. How much is that? One cubit by one cubit by a height of three cubits; and the Sages measured the water of a mikveh as forty se'ah.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -80726,7 +80726,7 @@ const DAF_CONTENT = {
         conceptRefs: [],
         requiresUnderstanding: [],
         prerequisiteKnowledge: [
-          "Background from 31a: a baraita says the first immersion was on top of the Water Gate. Abaye infers that Ein Eitam is twenty-three cubits higher than the floor of the courtyard: the openings there, except that of the Entrance Hall, were twenty cubits high, and the water of the immersion pool is three cubits deep."
+          "Background from 31a: a baraita says the first immersion was on top of the Water Gate. Abaye infers that Ein Eitam is twenty-three cubits higher than the floor of the courtyard: the openings there, except that of the Entrance Hall, were twenty cubits high, and the water of the mikveh is three cubits deep."
         ],
         misconceptions: [
           {
@@ -80972,7 +80972,7 @@ const DAF_CONTENT = {
             type: "derivation_principle",
             text: "In Rav Pappa's account Rabbi Meir and the Rabbis both compare removal to donning: Rabbi Meir learns 'he removes and then sanctifies', and the Rabbis learn 'he sanctifies while he is dressed'."
           },
-          ahaMoment: "Both sides start from the same fact, that at donning he sanctifies once he is dressed. Rabbi Meir takes from it that the sanctification comes after the act; the Rabbis take from it that he is dressed when he sanctifies.",
+          ahaMoment: "Both sides start from the same fact, that at donning he sanctifies once he is dressed. In Rav Pappa's account, Rabbi Meir takes from it that the sanctification comes after the act; the Rabbis take from it that he is dressed when he sanctifies.",
           learningBlocker: "The word 'Rabbis' names two groups here. The Rabbis who speak before Rav Pappa are, Rashi says, his disciples; the Rabbis who differ with Rabbi Meir are the other side of the dispute.",
           memoryAnchor: "Rabbi Meir: undress, then sanctify. The Rabbis: sanctify while dressed. The baraita: Rabbi Meir has two even at the first change."
         },
@@ -81468,7 +81468,7 @@ const DAF_CONTENT = {
       {
         he: "קִידּוּשׁ יָדַיִם וְרַגְלַיִם",
         translit: "kiddush yadayim veraglayim",
-        en: "Sanctification of the hands and feet; Rashi: from the basin, with one for undressing and one for dressing at every change of the day's garments."
+        en: "Sanctification of the hands and feet; Rashi: from the basin, with one for undressing and one for dressing at every change of the day's garments, except that at the first immersion none was needed for the undressing."
       },
       {
         he: "אִיסְטְנִיס",
@@ -125030,7 +125030,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Fire from the outer altar: the incense arrangement, the menorah and the coal pan",
-          whats: "The amud opens mid-sentence with a rule about arranging them on the altar, or on the ramp or the ledge until a great arrangement is made, drawn from 'which the fire consumes of the burnt-offering on the altar'. R. Meir learns from that verse that consumed pieces of a burnt-offering are returned but consumed incense is not. Everyone derives the arrangement added on that day from 'and the fire'. What, then, is 'a perpetual fire' for? A baraita: it teaches that the second arrangement, for the incense, is only on the outer altar. The baraita then asks about the fire for the coal pan and the menorah. Comparing them to the incense could give the outer altar, or it could give the altar near them, so a verse decides each case: 'a perpetual fire' for the menorah, and 'from upon the altar from before the Lord' for the coal pan. Both phrases of the second verse are needed; the explanation of the second one is cut off at the foot of the amud.",
+          whats: "The amud opens mid-sentence with a rule about arranging them on the altar, or on the ramp or the ledge until a great arrangement is made, drawn from 'which the fire consumes of the burnt-offering on the altar'. R. Meir learns from that verse that consumed pieces of a burnt-offering are returned but consumed incense is not. Everyone derives the arrangement added on that day from 'and the fire'. What, then, is 'a perpetual fire' for? A baraita: it teaches that the second arrangement, for the incense, is only on the outer altar. The baraita then asks about the fire for the coal pan and the menorah. Comparing them to the incense could give the outer altar, or it could give the altar near them, so a verse decides each case: 'a perpetual fire' for the menorah, and 'from upon the altar from before the Lord' for the coal pan. Both phrases of the second verse are needed; the second of the two explanations is cut off at the foot of the amud.",
           hint: "Is the fire for the menorah and the coal pan taken from the outer altar, or from the inner altar that is near them?"
         },
         learning: {
@@ -133761,7 +133761,7 @@ const DAF_CONTENT = {
           {
             type: "ruling",
             speaker: "Rav Chisda",
-            text: "Rav Chisda answered that it is valid, 'and a verse supports me': 'And they slaughtered the Passover offering, and the priests tossed from their hand, and the Levites were flaying.' Rashi: 'from their hand' means from the slaughterers, who are non-priests and who carried the blood from the receiving priest to the one who tossed it.",
+            text: "Rav Chisda answered that it is valid, 'and a verse supports me': 'And they slaughtered the korban pesach, and the priests tossed from their hand, and the Levites were flaying.' Rashi: 'from their hand' means from the slaughterers, who are non-priests and who carried the blood from the receiving priest to the one who tossed it.",
             id: "yoma-049a-l06",
             label: "Carrying by a non-priest is valid, from a verse",
             sourceRefs: [
@@ -134248,6 +134248,11 @@ const DAF_CONTENT = {
                 sourceType: "gemara",
                 lineId: "yoma-049a-l27",
                 vilnaLine: 29
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-049a-l27",
+                vilnaLine: 30
               }
             ]
           },
@@ -136341,7 +136346,7 @@ const DAF_CONTENT = {
   "50a": {
     canonicalRef: "Yoma 50a",
     daf: "50a",
-    summary: "R. Yitzchak Nappacha objects to R. Ami from 'and he shall take out the entire bull', which Rashi reads as showing that the animal is called 'bull' even after slaughter; the answer is that the verse means he takes out all of it. Rav Pappa says that about the hide, flesh and dung nobody disagrees; the dispute is whether the blood is called 'bull'. Rav Ashi finds the view that blood is called 'bull' more reasonable, from 'with this shall Aaron come into the holy, with a young bull', and the other view reads that verse as what makes Aaron fit to enter. The Gemara then asks why the matter is not settled by the bull being a sin-offering whose owner died, which goes to its death; Rav Amram is quoted as saying that it is a communal sin-offering and does not. A proof for this from R. Meir's words in a mishna is rejected, and a rule is given: an offering with a fixed time overrides Shabbat and impurity even if it is an individual's, and one without a fixed time does not even if it is communal. Abaye objects from a teaching about a lost bull and goat of Yom Kippur; the final answer is to read 'a sin-offering of partners' instead of 'a communal sin-offering', and the difference is that priests do not bring a bull for a ruling. The amud ends as a 'come and hear' begins.",
+    summary: "R. Yitzchak Nappacha objects to R. Ami from 'and he shall take out the entire bull', which Rashi reads as showing that the animal is called 'bull' even after slaughter; the answer is that the verse means he takes out all of it. Rav Pappa says that about the hide, flesh and dung nobody disagrees; the dispute is whether the blood is called 'bull'. Rav Ashi finds the view that blood is called 'bull' more reasonable, from 'with this shall Aaron come into the holy, with a young bull', and the other view reads that verse as what makes Aaron fit to enter. The Gemara then asks why the question of another priest entering with the blood is not settled by the bull being a sin-offering whose owner died, which goes to its death; Rav Amram is quoted as saying that it is a communal sin-offering and does not. A proof for this from R. Meir's words in a mishna is rejected, and a rule is given: an offering with a fixed time overrides Shabbat and impurity even if it is an individual's, and one without a fixed time does not even if it is communal. Abaye objects from a teaching about a lost bull and goat of Yom Kippur; the final answer is to read 'a sin-offering of partners' instead of 'a communal sin-offering', and the difference is that priests do not bring a bull for a ruling. The amud ends as a 'come and hear' begins.",
     sugyot: [
       {
         id: "yoma-050a-s01",
@@ -136366,7 +136371,7 @@ const DAF_CONTENT = {
           resolution: "Rav Pappa's distinction limits the dispute to blood. Rav Ashi calls the view that blood is called 'bull' reasonable, but the other view has its own reading of his verse, and these lines do not decide between them.",
           takeaway: {
             type: "conceptual",
-            text: "According to Rav Pappa, nobody disagrees about hide, flesh and dung; the dispute is only whether the blood is called 'bull'. Both views can read 'with this shall Aaron come into the holy, with a young bull': as naming the blood, or as naming what makes him fit to enter."
+            text: "According to Rav Pappa, nobody disagrees about hide, flesh and dung; the dispute is only whether the blood is called 'bull'. Each view has its own reading of 'with this shall Aaron come into the holy, with a young bull': one as naming the blood, the other as naming what makes him fit to enter."
           },
           ahaMoment: "Rav Ashi's question is about horns: surely Aaron does not bring the bull into the holy with its horns. He comes with the blood, so on Rav Ashi's reading the verse itself calls the blood 'bull'.",
           learningBlocker: "Learners may think that the two verses about taking out the bull settle the dispute about blood. Rav Pappa says that nobody disagrees about hide, flesh and dung; the disagreement is only about blood.",
@@ -136587,7 +136592,7 @@ const DAF_CONTENT = {
           endVilnaLine: 38
         },
         display: {
-          whats: "The Gemara asks: let the matter be derived from the fact that the bull is a sin-offering whose owners have died, and such a sin-offering goes to its death. Ravin bar Rav Adda tells Rava that his students say in the name of Rav Amram: it is a communal sin-offering and does not go to its death. Rashi: it is brought for the High Priest and for his fellow priests. A proof is offered from a mishna in which R. Meir calls the bull of Yom Kippur, the High Priest's griddle-cakes and the Pesach offering individual offerings: does this not imply that someone calls them communal? The Gemara rejects the inference. By that reasoning R. Yaakov's words in the same exchange, that the bull for a communal error, the goats of idolatry and the chagigah are communal, would imply that someone calls them individual. Rather, both answer the first tanna, who said that communal offerings override Shabbat and impurity and individual ones do not. The rule given instead: whatever has a fixed time overrides both, even for an individual, and whatever has no fixed time overrides neither, even for the community.",
+          whats: "The Gemara asks: let the question, whether another priest may enter with the blood, be derived from the fact that the bull is a sin-offering whose owners have died, and such a sin-offering goes to its death. Ravin bar Rav Adda tells Rava that his students say in the name of Rav Amram: it is a communal sin-offering and does not go to its death. Rashi: it is brought for the High Priest and for his fellow priests. A proof is offered from a mishna in which R. Meir calls the bull of Yom Kippur, the High Priest's griddle-cakes and the korban pesach individual offerings: does this not imply that someone calls them communal? The Gemara rejects the inference. By that reasoning R. Yaakov's words in the same exchange, that the bull for a communal error, the goats of idolatry and the chagigah are communal, would imply that someone calls them individual. Rather, both answer the first tanna, who said that communal offerings override Shabbat and impurity and individual ones do not. The rule given instead: whatever has a fixed time overrides both, even for an individual, and whatever has no fixed time overrides neither, even for the community.",
           hint: "When R. Meir stresses that the bull of Yom Kippur is an individual offering, is he answering someone who called it communal, or someone who made a rule about individual offerings?",
           title: "A sin-offering whose owner died, or a communal one? Rav Amram's answer and the rule of fixed time"
         },
@@ -136671,7 +136676,7 @@ const DAF_CONTENT = {
           {
             type: "proof",
             speaker: "Gemara",
-            text: "In a mishna R. Meir said to him: are not the bull of Yom Kippur, the High Priest's griddle-cakes and the Pesach offering each an individual offering, and it overrides Shabbat and impurity? Does this not imply that someone says they are communal?",
+            text: "In a mishna R. Meir said to him: are not the bull of Yom Kippur, the High Priest's griddle-cakes and the korban pesach each an individual offering, and it overrides Shabbat and impurity? Does this not imply that someone says they are communal?",
             id: "yoma-050a-l15",
             label: "An inference from R. Meir's words in a mishna",
             sourceRefs: [
@@ -136714,7 +136719,7 @@ const DAF_CONTENT = {
           {
             type: "resolution",
             speaker: "Gemara",
-            text: "Rather, he is answering the first tanna, whom he heard say that a communal offering overrides Shabbat and impurity and an individual offering overrides neither. R. Meir said to him: is 'individual offering' a rule? The bull of Yom Kippur, the High Priest's griddle-cakes and the Pesach offering are individual offerings, and they override Shabbat and impurity.",
+            text: "Rather, he is answering the first tanna, whom he heard say that a communal offering overrides Shabbat and impurity and an individual offering overrides neither. R. Meir said to him: is 'individual offering' a rule? The bull of Yom Kippur, the High Priest's griddle-cakes and the korban pesach are individual offerings, and they override Shabbat and impurity.",
             id: "yoma-050a-l23",
             label: "R. Meir answers the first tanna's rule",
             sourceRefs: [
@@ -136802,7 +136807,7 @@ const DAF_CONTENT = {
         ],
         visualizableElements: [
           {
-            item: "R. Meir's three individual offerings that override Shabbat and impurity: the bull of Yom Kippur, the High Priest's griddle-cakes, the Pesach offering",
+            item: "R. Meir's three individual offerings that override Shabbat and impurity: the bull of Yom Kippur, the High Priest's griddle-cakes, the korban pesach",
             type: "list"
           },
           {
@@ -136833,7 +136838,7 @@ const DAF_CONTENT = {
           },
           {
             question: "Which offerings does R. Meir bring against the first tanna's rule, and which does R. Yaakov bring?",
-            answer: "R. Meir: the bull of Yom Kippur, the High Priest's griddle-cakes and the Pesach offering, individual offerings that override Shabbat and impurity. R. Yaakov: the bull for a communal error, the goats of idolatry and the chagigah, communal offerings that override neither.",
+            answer: "R. Meir: the bull of Yom Kippur, the High Priest's griddle-cakes and the korban pesach, individual offerings that override Shabbat and impurity. R. Yaakov: the bull for a communal error, the goats of idolatry and the chagigah, communal offerings that override neither.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -141018,7 +141023,7 @@ const DAF_CONTENT = {
         conceptRefs: [],
         requiresUnderstanding: [],
         prerequisiteKnowledge: [
-          "Background from 51a: the previous amud discusses which offerings make a substitute (temura). It suggests the Passover offering, which overrides Shabbat and impurity and makes a substitute, because it is an individual's offering."
+          "Background from 51a: the previous amud discusses which offerings make a substitute (temura). It suggests the korban pesach, which overrides Shabbat and impurity and makes a substitute, because it is an individual's offering."
         ],
         misconceptions: [
           {
@@ -174313,7 +174318,7 @@ const DAF_CONTENT = {
   "62b": {
     canonicalRef: "Yoma 62b",
     daf: "62b",
-    summary: "A baraita reads 'He shall take two goats': the plural 'goats' already means two, so 'two' teaches that the pair should be alike, and the repeated 'goat', 'goat' teaches that they are valid even if they are not. The Gemara asks why anyone would have thought unlike goats invalid, answers that 'two' is written three times, and then uses the three for likeness in appearance, height and value. The same derivation is taught for the metzora's two lambs and two birds, where 'shall be' is what might have made likeness indispensable. The Gemara asks whether the lambs of the daily offerings should then also have to be alike as a mitzvah, and answers that their 'two' is needed for a baraita: 'two for the day' means opposite the day, so the morning lamb was slaughtered at the northwest corner and the afternoon lamb at the northeast corner, each at the second ring. The two of the Shabbat additional offerings certainly need to be alike. A second baraita rules on one who slaughtered the two Yom Kippur goats outside: before the lottery he is liable for both; after it he is liable for the one for God and exempt for the one for Azazel. Rav Chisda explains that before the lottery they are fit for the goat done outside, and the Gemara adds that he holds that what lacks only time is not lacking on its own day. Ravina begins to link Rav Chisda's view that lacking the lottery is like lacking an act with Shmuel's law, cited by Rav Yehuda, that peace-offerings slaughtered before the Sanctuary doors were opened are invalid; his sentence continues on the next amud.",
+    summary: "A baraita reads 'He shall take two goats': the plural 'goats' already means two, so 'two' teaches that the pair should be alike, and the repeated 'goat', 'goat' teaches that they are valid even if they are not. The Gemara asks why anyone would have thought unlike goats invalid, answers that 'two' is written three times, and then uses the three for likeness in appearance, height and value. The same derivation is taught for the metzora's two lambs and two birds, where 'shall be' is what might have made likeness indispensable. The Gemara asks whether the lambs of the daily offerings should then also have to be alike as a mitzvah, and answers that their 'two' is needed for a baraita: 'two for the day' means opposite the day, so the morning lamb was slaughtered at the northwest corner and the afternoon lamb at the northeast corner, each at the second ring. The two of the Shabbat additional offerings certainly need to be alike. Another baraita rules on one who slaughtered the two Yom Kippur goats outside: before the lottery he is liable for both; after it he is liable for the one for God and exempt for the one for Azazel. Rav Chisda explains that before the lottery they are fit for the goat done outside, and the Gemara adds that he holds that what lacks only time is not lacking on its own day. Ravina begins to link Rav Chisda's view that lacking the lottery is like lacking an act with Shmuel's law, cited by Rav Yehuda, that peace-offerings slaughtered before the Sanctuary doors were opened are invalid; his sentence continues on the next amud.",
     sugyot: [
       {
         id: "yoma-062b-s01",
@@ -175909,7 +175914,7 @@ const DAF_CONTENT = {
   "63a": {
     canonicalRef: "Yoma 63a",
     daf: "63a",
-    summary: "The amud opens with a ruling that one who slaughtered them (this amud does not name the offering) outside before the doors of the Heichal were opened is exempt, because lacking the opening is like lacking an action. It then asks whether Rav Chisda accepts the reasoning 'since it is fit' (hoil), given his ruling on a Pesach offering slaughtered outside during the rest of the year: for its own sake, exempt; not for its own sake, liable. The Gemara answers that the Pesach requires uprooting of its designation and 'this one' (Rashi: the goat) does not. Rabbah bar Shimi taught both statements in Rabbah's name, with the same difficulty and the same answer. Two reports of R. Yirmeya citing R. Yochanan follow on the same Pesach case: Rav Dimi reports exempt either way, since uprooting done outside is not called uprooting; Ravin reports liable either way. Ravin's report is challenged from a mishnah on offerings lacking time, with Rav Chilkiya bar Tovi's comment on it, and the Gemara answers that a Pesach during the rest of the year is a peace offering. Rav Ashi teaches liable and Rav Yirmeya of Difti teaches exempt. Finally the Master's statement about the two goats is quoted, that after the lots one is liable for the goat for God and exempt for the one for Azazel, and a baraita opens by quoting the verses on slaughtering outside. The baraita continues on the next amud.",
+    summary: "The amud opens with a ruling that one who slaughtered them (this amud does not name the offering) outside before the doors of the Heichal were opened is exempt, because lacking the opening is like lacking an action. It then asks whether Rav Chisda accepts the reasoning 'since it is fit' (hoil), given his ruling on a korban pesach slaughtered outside during the rest of the year: for its own sake, exempt; not for its own sake, liable. The Gemara answers that the Pesach requires uprooting of its designation and 'this one' (Rashi: the goat) does not. Rabbah bar Shimi taught both statements in Rabbah's name, with the same difficulty and the same answer. Two reports of R. Yirmeya citing R. Yochanan follow on the same Pesach case: Rav Dimi reports exempt either way, since uprooting done outside is not called uprooting; Ravin reports liable either way. Ravin's report is challenged from a mishnah on offerings lacking time, with Rav Chilkiya bar Tovi's comment on it, and the Gemara answers that a Pesach during the rest of the year is a peace offering. Rav Ashi teaches liable and Rav Yirmeya of Difti teaches exempt. Finally the Master's statement about the two goats is quoted, that after the lots one is liable for the goat for God and exempt for the one for Azazel, and a baraita opens by quoting the verses on slaughtering outside. The baraita continues on the next amud.",
     sugyot: [
       {
         id: "yoma-063a-s01",
@@ -175924,11 +175929,11 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Does Rav Chisda accept 'since it is fit'? The Pesach slaughtered outside",
-          whats: "The amud opens with a ruling: if he slaughtered them (this amud does not name the offering) outside before the doors of the Heichal were opened, he is exempt, because lacking the opening is like lacking an action. The Gemara then asks whether Rav Chisda accepts the reasoning 'since it is fit' (hoil). He said that one who slaughters a Pesach offering outside during the rest of the year is exempt if it was for its own sake and liable if it was not. The Gemara infers that an unspecified slaughter counts as for its own sake and is exempt, and asks why: let us say 'since it is fit inside not for its own sake'. It answers that the Pesach requires uprooting and 'this one' does not; Rashi explains that this one is the goat, since the goat offered inside and the goat offered outside are both sin offerings. Rabbah bar Shimi taught the two statements in the name of Rabbah, raised the difficulty of Rabbah against Rabbah, and answered it in the same way.",
-          hint: "If a Pesach offering is fit inside as a peace offering, why does Rav Chisda not make a person liable for slaughtering it outside for its own sake?"
+          whats: "The amud opens with a ruling: if he slaughtered them (this amud does not name the offering) outside before the doors of the Heichal were opened, he is exempt, because lacking the opening is like lacking an action. The Gemara then asks whether Rav Chisda accepts the reasoning 'since it is fit' (hoil). He said that one who slaughters a korban pesach outside during the rest of the year is exempt if it was for its own sake and liable if it was not. The Gemara infers that an unspecified slaughter counts as for its own sake and is exempt, and asks why: let us say 'since it is fit inside not for its own sake'. It answers that the Pesach requires uprooting and 'this one' does not; Rashi explains that this one is the goat, since the goat offered inside and the goat offered outside are both sin offerings. Rabbah bar Shimi taught the two statements in the name of Rabbah, raised the difficulty of Rabbah against Rabbah, and answered it in the same way.",
+          hint: "If a korban pesach during the rest of the year is fit inside as a peace offering, why does Rav Chisda not make a person liable for slaughtering it outside for its own sake?"
         },
         learning: {
-          learnerQuestion: "How can Rav Chisda use the reasoning 'since it is fit' in one case and not apply it to a Pesach slaughtered outside during the rest of the year?",
+          learnerQuestion: "How can Rav Chisda use the reasoning 'since it is fit' in one case and not apply it to a Pesach slaughtered outside for its own sake during the rest of the year?",
           coreTension: "Rashi explains 'since it is fit' as making one liable for an offering that is not fit inside for its own purpose, because it is fit for another offering. Rav Chisda is said to use this reasoning, yet he exempts one who slaughters a Pesach outside for its own sake during the rest of the year, although it is fit inside not for its own sake.",
           coreMove: "The Gemara infers from Rav Chisda's words that he is liable only when the slaughter was expressly not for its own sake; an unspecified slaughter counts as for its own sake and is exempt. It asks why 'since it is fit' does not make him liable, and answers by separating the cases: there, the Pesach requires uprooting; this one does not. Rashi: a Pesach is not fit inside as a peace offering unless he uprooted the name of Pesach from it when slaughtering it, while the goat, even though it was taken for the goat offered inside, shares its name with the other goat, since both are sin offerings.",
           resolution: "The difficulty is answered: the Pesach requires uprooting and this one does not. Rabbah bar Shimi, who taught both statements in Rabbah's name, gave the same answer.",
@@ -176160,7 +176165,7 @@ const DAF_CONTENT = {
           "slaughter-outside",
           "hoil",
           "rav-chisda",
-          "pesach-offering",
+          "korban-pesach",
           "uprooting-designation",
           "rabbah"
         ],
@@ -176574,7 +176579,7 @@ const DAF_CONTENT = {
         difficulty: "advanced",
         alternateAngles: [],
         topicTags: [
-          "pesach-offering",
+          "korban-pesach",
           "slaughter-outside",
           "uprooting-designation",
           "hoil",
@@ -178880,7 +178885,7 @@ const DAF_CONTENT = {
   "64a": {
     canonicalRef: "Yoma 64a",
     daf: "64a",
-    summary: "Rava gives a case of a scapegoat that is lacking its time on Yom Kippur: its owner had a sick person in his house and slaughtered its mother that day. The Gemara objects that the Torah said 'you shall not slaughter', and this is not slaughter; it answers that in the West they say pushing it to the cliff is its slaughter. The Gemara then quotes the words 'if the one of the Name died, this one that came up', and Rav and Rabbi Yochanan dispute two pairs of goats: Rav says the second goat of the first pair is offered and the second goat of the second pair grazes; Rabbi Yochanan says the reverse. Rav holds that living animals are not rejected, Rabbi Yochanan that they are. A first source for Rav, an animal lacking its time, is challenged, since it was never fit; the Gemara turns instead to an animal with a passing blemish, and the two read the word 'bahem' in its verse differently. Asked why Rav does not let either goat be offered, Rava answers that Rav holds like Rabbi Yosei, that the mitzvah is with the first. Rabbi Yosei's words about the three baskets may be different, so the Gemara points to his words about a lost and found Pesach, where the Sages let the owner offer whichever he wants.",
+    summary: "Rava gives a case of a scapegoat that is lacking its time on Yom Kippur: its owner had a sick person in his house and slaughtered its mother that day. The Gemara objects that the Torah said 'you shall not slaughter', and this is not slaughter; it answers that in the West they say pushing it to the cliff is its slaughter. The Gemara then quotes the words 'if the one of the Name died, this one that came up', and Rav and Rabbi Yochanan dispute two pairs of goats: Rav says the second goat of the first pair is offered and the second goat of the second pair grazes; Rabbi Yochanan says the reverse. Rav holds that living animals are not rejected, Rabbi Yochanan that they are. A first source for Rav, an animal lacking its time, is challenged, since it was never fit; the Gemara turns instead to an animal with a passing blemish, and the two read the word 'bahem' in its verse differently. Asked why Rav does not let either goat be offered, Rava answers that Rav holds like Rabbi Yosei, that the mitzvah is with the first. Rabbi Yosei's words about the three baskets may be different, so the Gemara points to his words about a lost and found Pesach, where Rabbi Yosei says the mitzvah is with the first (the Sages let the owner offer whichever he wants).",
     sugyot: [
       {
         id: "yoma-064a-s01",
@@ -178974,6 +178979,11 @@ const DAF_CONTENT = {
                 sourceType: "gemara",
                 lineId: "yoma-064a-l02",
                 vilnaLine: 4
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-064a-l02",
+                vilnaLine: 5
               }
             ]
           }
@@ -179035,6 +179045,11 @@ const DAF_CONTENT = {
                 sourceType: "gemara",
                 lineId: "yoma-064a-l02",
                 vilnaLine: 4
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-064a-l02",
+                vilnaLine: 5
               }
             ]
           }
@@ -179501,7 +179516,7 @@ const DAF_CONTENT = {
             type: "contrast"
           },
           {
-            item: "Two possible sources for Rav: an animal lacking its time (never fit until now) and an animal with a passing blemish (unfit now, acceptable when fit again)",
+            item: "Two possible sources for Rav: an animal lacking its time (not fit at all until its time comes) and an animal with a passing blemish (unfit now, acceptable when fit again)",
             type: "contrast"
           },
           {
@@ -180207,7 +180222,7 @@ const DAF_CONTENT = {
           endVilnaLine: 21
         },
         display: {
-          whats: "Rava says the Mishnah reads precisely like Rav and a baraita like Rabbi Yochanan. The Mishnah: the goat with the lot for God stands in place of the one that died, and the other stays as it stood. The baraita: 'it shall be stood alive', and not the one whose partner died. The Gemara then tests each view. If living animals are not rejected, as Rav says, why does Rabbi Yehuda have the scapegoat die when the blood spilled? Rav: I spoke according to the Rabbis. And according to Rabbi Yochanan, what do Rabbi Yehuda and the Rabbis dispute? Rava: we said that the Mishnah reads like Rav. A last test begins from 'a communal sin-offering does not die'; Rabbi Yochanan's side is given, and the statement cited for it is cut off at the foot of the amud.",
+          whats: "Rava says the Mishnah reads precisely like Rav and a baraita like Rabbi Yochanan. The Mishnah: the goat with the lot for God stands in place of the one that died; the Gemara adds: and the other stays as it stood. The baraita: 'it shall be stood alive', and not the one whose partner died. The Gemara then tests each view. If living animals are not rejected, as Rav says, why does Rabbi Yehuda have the scapegoat die when the blood spilled? Rav: I spoke according to the Rabbis. And according to Rabbi Yochanan, what do Rabbi Yehuda and the Rabbis dispute? Rava: we said that the Mishnah reads like Rav. A last test begins from 'a communal sin-offering does not die'; Rabbi Yochanan's side is given, and the statement cited for it is cut off at the foot of the amud.",
           hint: "When one goat of the first pair died and a second pair was brought, do the Mishnah and the baraita treat the surviving goat as still fit or as rejected?",
           title: "Rav and Rabbi Yochanan tested: is the goat whose partner died rejected?"
         },
@@ -180222,7 +180237,7 @@ const DAF_CONTENT = {
           },
           ahaMoment: "The two sources turn on small wordings. The Mishnah says the new goat stands 'in its place', in place of the dead one only; the baraita hears in 'it shall be stood alive' that a goat that already stood is not meant. Rashi: one standing, and not two standings.",
           learningBlocker: "It is easy to lose track of which goat is 'the second'. The baraita itself asks: the second of the first pair, whose partner died, or the second of the second pair? According to Rashi, the baraita is asking about the 'second' of which the Mishnah taught 'it shall graze'.",
-          memoryAnchor: "Mishnah like Rav: 'the other stays as it stood'. Baraita like Rabbi Yochanan: 'it shall be stood alive', and not one that already stood."
+          memoryAnchor: "Mishnah like Rav: the new goat stands in its place, and, the Gemara adds, 'the other stays as it stood'. Baraita like Rabbi Yochanan: 'it shall be stood alive', and not one that already stood."
         },
         lines: [
           { id: "yoma-064b-l01a", kind: "gemara", he: "וְאִם הָיָה הַשֵּׁנִי מוּבְחָר מִמֶּנּוּ — יְבִיאֶנּוּ.",
@@ -180396,6 +180411,11 @@ const DAF_CONTENT = {
                 sourceType: "gemara",
                 lineId: "yoma-064b-l16",
                 vilnaLine: 17
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-064b-l16",
+                vilnaLine: 18
               }
             ]
           },
@@ -180437,7 +180457,7 @@ const DAF_CONTENT = {
         requiresUnderstanding: [],
         prerequisiteKnowledge: [
           "Background from 64a: Rav said that the second goat of the first pair is offered and the second of the second pair grazes; Rabbi Yochanan said that the second of the first pair grazes and the second of the second pair is offered. The Gemara there explained that Rav holds living animals are not rejected and Rabbi Yochanan holds they are.",
-          "Background from 64a: Rava said that Rav holds like Rabbi Yosei, who says the mitzvah is with the first. The Gemara there cited Rabbi Yosei's ruling about one who set aside a Passover offering, lost it, set aside another and then found the first. Line 1 of this amud is the end of that ruling."
+          "Background from 64a: Rava said that Rav holds like Rabbi Yosei, who says the mitzvah is with the first. The Gemara there cited Rabbi Yosei's ruling about one who set aside a korban pesach, lost it, set aside another and then found the first. Line 1 of this amud is the end of that ruling."
         ],
         misconceptions: [
           {
@@ -208822,7 +208842,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "How one consults: facing, wording, voice, and one question at a time",
-          whats: "A baraita: the one who asks faces the one who is asked, and the one who is asked faces the Divine Presence (Rashi: the Urim VeTummim and the Explicit Name inside the breastplate). The asker says, 'Shall I pursue after this troop?', and the one asked says, 'Thus said the Lord: go up and succeed'. Rabbi Yehuda: he need not say 'Thus said the Lord', only 'go up and succeed'. One does not ask aloud, and one does not only think it in his heart, but asks the way Hannah spoke in her prayer. One does not ask two things at once; if he did, only one is answered, and only the first, as in David's questions about Keilah and Saul. The Gemara objects: you said that only the first is answered! The amud ends in the middle of a sentence that begins 'David asked', which continues on the next amud.",
+          whats: "A baraita: the one who asks faces the one who is asked, and the one who is asked faces the Divine Presence (Rashi: the Urim VeTummim and the Explicit Name inside the breastplate). The asker says, 'Shall I pursue after this troop?', and the one asked says, 'Thus said the Lord: go up and succeed'. Rabbi Yehuda: he need not say 'Thus said the Lord', only 'go up and succeed'. One does not ask aloud, and one does not only think it in his heart, but asks the way Hannah spoke in her prayer. One does not ask two things at once; if he did, only one is answered, and only the first; the baraita cites the verse of David's questions about Keilah and Saul. The Gemara objects: you said that only the first is answered! The amud ends in the middle of a sentence that begins 'David asked', which continues on the next amud.",
           hint: "How loudly does one ask, and if David's verse is the source that only the first question is answered, why is the reply in it about Saul coming down?"
         },
         learning: {
@@ -226064,7 +226084,7 @@ const DAF_CONTENT = {
   "78a": {
     canonicalRef: "Yoma 78a",
     daf: "78a",
-    summary: "The amud's opening lines speak of bubbling waters that are destined to come out from under the threshold of the House, grow stronger, and at the opening of the house of David become like a flowing river in which zavim, zavot, menstruating women and women after childbirth bathe, as a verse about a fountain says. Rav Yosef finds a hint here that a menstruating woman must sit in water up to her neck; the Gemara says the halakha is not like him. The Gemara then asks about Shabbat, when one wears a shoe (Rashi: may one cross water, or might it come off and be carried?). R. Ami and R. Asi were seen crossing with their shoes on, and Ravina with a sandal, but Rav Ashi says that with a sandal one should not do so at the outset. Ravina, asked by Rafram why he missed the Exilarch's lecture, cites that statement of Rav Ashi. Next come ways of cooling off: sitting on wet clay on Yom Kippur is forbidden; Rav Yehuda permits cooling off with fruit; a silver cup and a pottery cup are discussed; and two reports tell of a cloth soaked before Yom Kippur and before the Ninth of Av, followed by an objection about wringing. R. Elazar was asked whether an elder who sits in the yeshiva must take permission to permit firstborn animals; R. Tzadok tells of R. Yosei ben Zimra taking permission, and R. Abba says that the incident was a different one, a priest's question that was answered with the halakha like Rabban Shimon ben Gamliel. The amud ends in the middle of a further question, about going out in a certain kind of sandal.",
+    summary: "The amud's opening lines speak of bubbling waters that are destined to come out from under the threshold of the House, grow stronger, and at the opening of the house of David become like a flowing river in which zavim, zavot, niddot and women after childbirth bathe, as a verse about a fountain says. Rav Yosef finds a hint here that a niddah must sit in water up to her neck; the Gemara says the halakha is not like him. The Gemara then asks about Shabbat, when one wears a shoe (Rashi: may one cross water, or might it come off and be carried?). R. Ami and R. Asi were seen crossing with their shoes on, and Ravina with a sandal, but Rav Ashi says that with a sandal one should not do so at the outset. Ravina, asked by Rafram why he missed the Exilarch's lecture, cites that statement of Rav Ashi. Next: sitting on wet clay on Yom Kippur is forbidden; Rav Yehuda permits cooling off with fruit; a silver cup and a pottery cup are discussed; and two reports tell of a cloth soaked before Yom Kippur and before the Ninth of Av, followed by an objection about wringing. R. Elazar was asked whether an elder who sits in the yeshiva must take permission to permit firstborn animals; R. Tzadok tells of R. Yosei ben Zimra taking permission, and R. Abba retells the incident differently: R. Yosei ben Zimra was a priest, and his question was answered with the halakha like Rabban Shimon ben Gamliel. The amud ends in the middle of a further question, about going out in a certain kind of sandal.",
     sugyot: [
       {
         id: "yoma-078a-s01",
@@ -226079,17 +226099,17 @@ const DAF_CONTENT = {
         },
         display: {
           title: "The waters from under the threshold, and Rav Yosef's hint about immersion",
-          whats: "Bubbling waters are destined to come out from under the threshold of the House. From there on they grow stronger and rise until they reach the opening of the house of David, where they become like a flowing river in which zavim, zavot, menstruating women and women after childbirth bathe. The verse: 'On that day there shall be a fountain opened for the house of David and for the inhabitants of Jerusalem, for purification and for niddah' (Zechariah 13:1). Rav Yosef says that here is a hint that a menstruating woman must sit in water up to her neck. The Gemara says the halakha is not like him.",
-          hint: "What does Rav Yosef learn about a menstruating woman's immersion from waters that become a flowing river, and does the halakha follow him?"
+          whats: "Bubbling waters are destined to come out from under the threshold of the House. From there on they grow stronger and rise until they reach the opening of the house of David, where they become like a flowing river in which zavim, zavot, niddot and women after childbirth bathe. The verse: 'On that day there shall be a fountain opened for the house of David and for the inhabitants of Jerusalem, for purification and for niddah' (Zechariah 13:1). Rav Yosef says that here is a hint that a niddah must sit in water up to her neck. The Gemara says the halakha is not like him.",
+          hint: "What does Rav Yosef learn about a niddah's immersion from waters that become a flowing river, and does the halakha follow him?"
         },
         learning: {
-          learnerQuestion: "How do waters that come out bubbling from under the threshold come to hint, for Rav Yosef, at how deep a menstruating woman must sit in water?",
-          coreTension: "The lines describe waters that will one day flow from the House, and Rav Yosef takes from them a hint about how a menstruating woman must sit in water.",
-          coreMove: "The waters begin under the threshold and grow until, at the opening of the house of David, they are like a flowing river where those listed bathe. Rav Yosef takes 'from here' a hint that a menstruating woman must sit in water up to her neck. Rashi explains the hint: the waters are not called fit for a menstruating woman until they have grown like a flowing river, so she needs deep water; the verse does not hint at 'up to her neck' itself, but it does hint at a fitting depth. The Gemara then says the halakha is not like him.",
+          learnerQuestion: "How do waters that come out bubbling from under the threshold come to hint, for Rav Yosef, at how deep a niddah must sit in water?",
+          coreTension: "The lines describe waters that will one day flow from the House, and Rav Yosef takes from them a hint about how a niddah must sit in water.",
+          coreMove: "The waters begin under the threshold and grow until, at the opening of the house of David, they are like a flowing river where those listed bathe. Rav Yosef takes 'from here' a hint that a niddah must sit in water up to her neck. Rashi explains the hint: the waters are not called fit for a niddah until they have grown like a flowing river, so she needs deep water; the verse does not hint at 'up to her neck' itself, but it does hint at a fitting depth. The Gemara then says the halakha is not like him.",
           resolution: "The Gemara states that the halakha is not in accordance with Rav Yosef. It gives no reason here.",
           takeaway: {
             type: "conceptual",
-            text: "Rav Yosef hears in the flowing river a hint that a menstruating woman must sit in water up to her neck, and the Gemara says that the halakha is not like him."
+            text: "Rav Yosef hears in the flowing river a hint that a niddah must sit in water up to her neck, and the Gemara says that the halakha is not like him."
           },
           ahaMoment: "By Rashi's explanation, the hint lies in where the bathing is mentioned: not at the threshold, but only once the waters have become like a flowing river.",
           learningBlocker: "Learners may take 'up to her neck' as the words of the verse. The verse speaks of a fountain opened 'for purification and for niddah'; Rashi says that 'up to her neck' is not hinted in it.",
@@ -226128,7 +226148,7 @@ const DAF_CONTENT = {
             type: "teaching",
             label: "They grow into a flowing river",
             speaker: "R. Pinchas in the name of Rav Huna of Tzippori (continued from 77b)",
-            text: "From there on they would grow stronger and rise until they reach the opening of the house of David. Once they reach it, they become like a flowing river in which zavim, zavot, menstruating women and women after childbirth bathe.",
+            text: "From there on they would grow stronger and rise until they reach the opening of the house of David. Once they reach it, they become like a flowing river in which zavim, zavot, niddot and women after childbirth bathe.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -226181,7 +226201,7 @@ const DAF_CONTENT = {
             type: "teaching",
             label: "Rav Yosef: a hint about immersion",
             speaker: "Rav Yosef",
-            text: "From here there is a hint that a menstruating woman must sit in water up to her neck. Rashi: the waters are not called fit for a menstruating woman until they grow like a flowing river, which hints that she needs deep water.",
+            text: "From here there is a hint that a niddah must sit in water up to her neck. Rashi: the waters are not called fit for a niddah until they grow like a flowing river, which hints that she needs deep water.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -226222,7 +226242,7 @@ const DAF_CONTENT = {
         ],
         misconceptions: [
           {
-            misconception: "The halakha follows Rav Yosef that a menstruating woman must sit in water up to her neck.",
+            misconception: "The halakha follows Rav Yosef that a niddah must sit in water up to her neck.",
             correction: "The Gemara says right after his statement that the halakha is not like him (ולית הילכתא כוותיה, lines 8 to 9)."
           },
           {
@@ -226244,7 +226264,7 @@ const DAF_CONTENT = {
         quizSeeds: [
           {
             question: "Who bathes in the flowing river, and where does it become a flowing river?",
-            answer: "Zavim, zavot, menstruating women and women after childbirth. It becomes like a flowing river when it reaches the opening of the house of David.",
+            answer: "Zavim, zavot, niddot and women after childbirth. It becomes like a flowing river when it reaches the opening of the house of David.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -226265,7 +226285,7 @@ const DAF_CONTENT = {
           },
           {
             question: "What does Rav Yosef find hinted here, and does the halakha follow him?",
-            answer: "That a menstruating woman must sit in water up to her neck. The Gemara says the halakha is not like him.",
+            answer: "That a niddah must sit in water up to her neck. The Gemara says the halakha is not like him.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -226285,7 +226305,7 @@ const DAF_CONTENT = {
             ]
           }
         ],
-        finalRuling: "The Gemara (lines 8 to 9): the halakha is not in accordance with Rav Yosef, who said that there is a hint here that a menstruating woman must sit in water up to her neck.",
+        finalRuling: "The Gemara (lines 8 to 9): the halakha is not in accordance with Rav Yosef, who said that there is a hint here that a niddah must sit in water up to her neck.",
         difficulty: "intermediate",
         alternateAngles: [],
         topicTags: [
@@ -226629,7 +226649,7 @@ const DAF_CONTENT = {
           endVilnaLine: 34
         },
         display: {
-          title: "Cooling off: wet clay, fruit, cups, and the soaked cloth",
+          title: "Wet clay, cooling off with fruit and cups, and the soaked cloth",
           whats: "Yehuda bar Gerogarot taught that it is forbidden to sit on clay on Yom Kippur. R. Yehoshua ben Levi says this is dripping clay, and Abaye, clay wet enough to make something else wet. Rav Yehuda says it is permitted to cool off with fruit, and he cooled off with a gourd, Rabba with a small child, Rava with a silver cup. Rav Pappa forbids a full silver cup and permits one that is not full; a pottery cup is forbidden either way, because it exudes. Rav forbids even a silver cup that is not full, because it slips. Ze'eira bar Chama then tells how R. Yehoshua ben Levi soaked a cloth before Yom Kippur and before the Ninth of Av, and Rabba bar Mari gives a report with the wiping and the passing over the eyes the other way around. R. Ya'akov tells R. Yirmeya bar Tachlifa: you told us the opposite, and we objected to you about wringing.",
           hint: "Which ways of cooling off do these Sages forbid and which do they use or permit, and what objection is raised about the soaked cloth?"
         },
@@ -226876,7 +226896,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "'You told us the opposite': wringing",
             speaker: "R. Ya'akov, to R. Yirmeya bar Tachlifa",
-            text: "You told us the opposite, and we objected to you: wringing. Rashi gives two explanations. First: you told us that the cloth is made like dried cloths for the Ninth of Av, and did not say so for Yom Kippur eve. In the version Rashi heard: you told us that for Yom Kippur eve it is soaked and made like dried cloths, and even such a cloth still has enough in it to wring out.",
+            text: "You told us the opposite, and we objected to you: wringing. Rashi gives two explanations. First: you told us that the cloth is made like dried cloths for the Ninth of Av, and did not say so for Yom Kippur eve. In the version Rashi heard: you told us that on the eve of the Ninth of Av he wipes his hands with it and the next day spreads it out, and that for Yom Kippur eve it is soaked and made like dried cloths, and even such a cloth still has enough in it to wring out.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -227164,7 +227184,7 @@ const DAF_CONTENT = {
             id: "yoma-078a-l44",
             type: "answer",
             label: "Like Rabban Shimon ben Gamliel",
-            speaker: "R. Abba",
+            speaker: "In R. Abba's account",
             text: "He was answered: the halakha is like Rabban Shimon ben Gamliel.",
             sourceRefs: [
               {
@@ -227285,7 +227305,7 @@ const DAF_CONTENT = {
         },
         learning: {
           learnerQuestion: "What is the further question at the foot of the amud, and before whom was it asked?",
-          coreTension: "The Gemara's sentence stops at 'a sandal of', before it names what the sandal is made of.",
+          coreTension: "The Gemara's sentence stops at 'a sandal of', before it names what the sandal is made of; Rashi quotes the question as about a sandal of sha'am on Yom Kippur.",
           coreMove: "The words 'and they further asked' add a second question to the one about an elder and firstborn animals. Rashi says it too was put before R. Elazar, and that the earlier question was mentioned here because the Gemara wants to go on to this one.",
           resolution: "The question is not answered on this amud. It breaks off in the middle and continues on the next amud.",
           takeaway: {
@@ -230885,7 +230905,7 @@ const DAF_CONTENT = {
             id: "yoma-079b-l28",
             type: "proof",
             label: "If the large date were more than an egg-bulk, say 'egg-bulk'",
-            text: "If it enters your mind that the large date is more than an egg-bulk: since Beit Shammai are looking for a measure greater than an olive-bulk, let it teach 'egg-bulk'. And if the two are equal, let it teach 'egg-bulk'. Rather, conclude from this that a date is less than an egg-bulk. Rashi: if they had found a measure less than a date-bulk and more than an olive-bulk, they would have used it; and if the two are equal, 'egg-bulk' is the more common term in the Mishnah, regarding the impurity of foods.",
+            text: "If it enters your mind that the large date is more than an egg-bulk: since Beit Shammai are looking for a measure greater than an olive-bulk, let it teach 'egg-bulk'. And if the two are equal, let it teach 'egg-bulk'. Rather, conclude from this that the large date is less than an egg-bulk. Rashi: if they had found a measure less than a date-bulk and more than an olive-bulk, they would have used it; and if the two are equal, 'egg-bulk' is the more common term in the Mishnah, regarding the impurity of foods.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -231178,7 +231198,7 @@ const DAF_CONTENT = {
       {
         he: "חָמֵץ",
         translit: "chametz",
-        en: "Leavened bread, whose leavening is not strong; Beit Shammai give its measure as a date-bulk."
+        en: "Chametz, whose leavening is not strong; Beit Shammai give its measure as a date-bulk."
       },
       {
         he: "מְזַמְּנִין",
@@ -255823,7 +255843,7 @@ const DAF_CONTENT = {
             text: "In these sayings repentance overrides a prohibition of the Torah, brings the redemption near, changes how deliberate sins are counted, and lengthens a person's years."
           },
           ahaMoment: "In 'you have stumbled in your iniquity' the verse calls a deliberate sin a stumbling. Rashi: your iniquity is counted as a stumbling, which is an unwitting act.",
-          learningBlocker: "Learners may take 'overrides a prohibition of the Torah' as a rule for people. The verse R. Yochanan brings speaks of a return to God after straying: 'and you have strayed with many companions, and return to Me, says the Lord'.",
+          learningBlocker: "Learners may take 'overrides a prohibition of the Torah' as a rule for people. The verse R. Yochanan brings speaks of a return to God after straying: 'and you have played the harlot with many companions, and return to Me, says the Lord'.",
           memoryAnchor: "Great is repentance: it overrides, it brings near, it changes how sins are counted, it lengthens the years."
         },
         lines: [
@@ -255845,7 +255865,7 @@ const DAF_CONTENT = {
             id: "yoma-086b-l01",
             type: "claim",
             label: "R. Yochanan: it overrides a prohibition of the Torah",
-            text: "Great is repentance, for it overrides a prohibition of the Torah. The verse asks: if a man sends away his wife and she goes from him and becomes another man's, may he return to her again? Yet it goes on: 'and you have strayed with many companions, and return to Me, says the Lord'. Rashi names the prohibition: 'her first husband may not'.",
+            text: "Great is repentance, for it overrides a prohibition of the Torah. The verse asks: if a man sends away his wife and she goes from him and becomes another man's, may he return to her again? Yet it goes on: 'and you have played the harlot with many companions, and return to Me, says the Lord'. Rashi names the prohibition: 'her first husband may not'.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -255977,6 +255997,11 @@ const DAF_CONTENT = {
             label: "R. Shmuel bar Nachmani: it lengthens a person's years",
             text: "R. Shmuel bar Nachmani said in the name of R. Yonatan: great is repentance, for it lengthens a person's years, as it is stated: 'When the wicked man turns from his wickedness, he shall surely live'.",
             sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-086b-l17",
+                vilnaLine: 17
+              },
               {
                 sourceType: "gemara",
                 lineId: "yoma-086b-l17",
@@ -256974,7 +256999,7 @@ const DAF_CONTENT = {
         conceptRefs: [],
         requiresUnderstanding: [],
         prerequisiteKnowledge: [
-          "Unripe figs of the Sabbatical Year: Rashi here explains that they are figs that have not fully ripened, and that the verse gives the land's Sabbath produce 'to eat', and not to waste."
+          "Unripe figs of the Sabbatical Year: Rashi here explains that they are figs that have not fully ripened, and that the verse gives the land's Sabbatical-year produce 'to eat', and not to waste."
         ],
         misconceptions: [
           {
@@ -257136,7 +257161,7 @@ const DAF_CONTENT = {
       {
         he: "הַמּוּחְלָטִין",
         translit: "hamuchlatin",
-        en: "Rashi: the utterly wicked; their repentance holds back punishment."
+        en: "Rashi: the utterly wicked. The Gemara says their repentance holds back punishment."
       },
       {
         he: "רְשׁוּת",

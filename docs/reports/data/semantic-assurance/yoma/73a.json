@@ -3,10 +3,10 @@
  "standardVersion": "1.2",
  "module": "yoma",
  "daf": "73a",
- "candidateFingerprint": "032baf724342910092ea68e227b58dfb479665dc7f940d90a6a7bcd269fef9fe",
+ "candidateFingerprint": "e3213ec178de4c810c66f17395756bd52a0da16a993aba136b7363d6cb55833b",
  "layerFingerprints": {
-  "writeup": "f844102319674f5b42495f877f2abe4415f19cbcab2254a62f7486ca777a1c5e",
-  "rashiEn": "4f1480ab5faffe172d1b367fbc8caab3c0cc13697d2232337dc7286ebb87ac49",
+  "writeup": "ca50f8cc13e063b396262e6a1a7415950e4b4df5aa9d82d8b0ea1ff341a77080",
+  "rashiEn": "aeeb4d59eba279028962c11ca79b5140dd48a91f40456b530e908bf69907abdd",
   "rashiLink": "380605de977c6e5a7eaabba5319853a24b43c17c5c3c0d02b228817adf5df4d3",
   "segmentEn": "5c78a9cfcfccbb162c65f5459eb84816f9c12db8517dbb6798ebae750f47015f",
   "layout": "fd22d9abd81e9d794616bb8a579fd0c05fe337f60b357dcb7d6ac30a8e2b53cc",
@@ -129,7 +129,7 @@
   {
    "reviewId": "mc1-73a-c3",
    "contextId": "a2d87fba5638585be",
-   "role": "confirmation",
+   "role": "discovery",
    "candidateFingerprint": "032baf724342910092ea68e227b58dfb479665dc7f940d90a6a7bcd269fef9fe",
    "reviewerModel": "opus",
    "agentId": "a2d87fba5638585be",
@@ -152,7 +152,7 @@
   {
    "reviewId": "mc1-73a-c4",
    "contextId": "a8a43b3369960e524",
-   "role": "confirmation",
+   "role": "discovery",
    "candidateFingerprint": "032baf724342910092ea68e227b58dfb479665dc7f940d90a6a7bcd269fef9fe",
    "reviewerModel": "sonnet",
    "agentId": "a8a43b3369960e524",
@@ -192,16 +192,83 @@
     "handback": "ea9e85e567b8b845e7f8feda6845b0c87ebef261c403474914c479178d8e9d48"
    },
    "ledgerEntries": 197,
-   "ledgerClaims": 463,
+   "ledgerClaims": 463
+  },
+  {
+   "reviewId": "mc1-73a-c5",
+   "contextId": "a9e37c42c8050f95c",
+   "role": "confirmation",
+   "candidateFingerprint": "e3213ec178de4c810c66f17395756bd52a0da16a993aba136b7363d6cb55833b",
+   "reviewerModel": "opus",
+   "agentId": "a9e37c42c8050f95c",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "414fb35788812a7468b0d2f08fdbc6d3d17fc1740883f517a66db6863e03a9ef",
+    "handback": "b6e71073e69ddea67e49cff3fcca1dce9c22dd29305f235303721e94e4b62976",
+    "key": "c41e182d2a63182b89b6b5c6a01138e35c9b3731835cc8aa18a6256b881d8373"
+   }
+  },
+  {
+   "reviewId": "mc1-73a-c6",
+   "contextId": "a1ff544f51b8289c7",
+   "role": "confirmation",
+   "candidateFingerprint": "e3213ec178de4c810c66f17395756bd52a0da16a993aba136b7363d6cb55833b",
+   "reviewerModel": "sonnet",
+   "agentId": "a1ff544f51b8289c7",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "d683dbc6180ff0ee52d01eb5ba77e5c91d9296430364da58f175a534ec0cc21e",
+    "handback": "f166b6e76ef92ea6ab5cebd5606e026d8a7e965fde01c76fd3617e9374ca99dc",
+    "key": "3a8163e4298e1425c00d9b1f8b7e98df6157c33f9e8cd115f2121b1a52a94365"
+   }
+  },
+  {
+   "reviewId": "mc1-73a-l3",
+   "contextId": "af2b290ea8adc9cd7",
+   "role": "ledger",
+   "candidateFingerprint": "e3213ec178de4c810c66f17395756bd52a0da16a993aba136b7363d6cb55833b",
+   "reviewerModel": "opus",
+   "agentId": "af2b290ea8adc9cd7",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "0faa478ff667ae0587147831554aaa221db89fe4d5dec5dc1068ff4b5a7e231a",
+    "handback": "47b60a652b31bac305d82a3ae064ca39b69e087ba5063a4f405696bced13e28f"
+   },
+   "ledgerEntries": 197,
+   "ledgerClaims": 393,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "e392d5c01f085a2708833269110849143e98dd918fa620c5bb866540aff30b1d",
- "independentRulingsSha256": "6b069885177c3ebc49996b5665db2f4994e620b2278cd31e2117555cee3880dd",
+ "adjudicationSha256": "5229b0826fc81e3a4a0a63581a0d22c6666ceff7c42756376304e6d2914d5275",
+ "independentRulingsSha256": "30f8d5a011d387016618b4d27fbafbbd5aa1141f1abfa75dea4528cf27ad9177",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 2
+  "S3": 0
  },
  "ownerLayerFlags": [
   "mc1-73a-d2 F30 S2 segments[yoma-073a-l16].en: A common priest is barred from more than a divorcee (Leviticus 21:7). The shown English was corrected on 2026-12-22 after two blind outside checks, so the final page no longer has it."
@@ -218,10 +285,7 @@
   "The hand-back texts of the two discovery reviews were lost before they were filed; their findings, seed keys and agent ids are kept (provenance not-recorded).",
   "The Rashi helper English and placement of 71a to 80b were corrected in a batch pull request (docs/reports/rashi-step6-batch-measured-71a-80b-report.md); every review of a repaired version read that English.",
   "The shown Sefaria English of 71a to 80b was checked against outside sources on 2026-12-22 (docs/reports/sefaria-english-outside-check-71a-80b-2026-12-22.md).",
-  "Version 3 repaired what the audits and the independent rulings confirmed on version 2, and was then measured in full by new reviewers."
- ],
- "withdrawn": {
-  "date": "2026-12-24",
-  "reason": "The owner asked for common terms in our own text in every tractate (2026-12-22; all 28 Yoma pages chosen 2026-12-23). This page's wording changes, so the record is withdrawn until the page is measured again on the changed text."
- }
+  "Version 3 repaired what the audits and the independent rulings confirmed on version 2, and was then measured in full by new reviewers.",
+  "2026-12-24: the owner asked for common terms in our own text in every tractate (decision 2026-12-22, card answered 2026-12-23: all 28 Yoma pages; full speed asked 2026-12-24). Fourth version of 73a: 'karet' in Rashi helper English line 9. Logged minor points fixed in the same pass: the bracket in Rashi helper English line 62 and one sentence of the second topic's overview. Every Rashi comment with a negative whose wording changed was read whole again by two models (5 of 5 planted errors each). Lead rulings of this version were written on fable; leadModel is kept as first recorded."
+ ]
 }

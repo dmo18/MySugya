@@ -1,0 +1,253 @@
+{
+ "reviewId": "mc1-51b-c7",
+ "daf": "51b",
+ "pageReading": "Lines 1 to 12: the Gemara suggests deriving the matter from 'asher lo', he brings it from his own (Rashi: R. Elazar's dilemma, that the priests are atoned for only incidentally). A baraita (2 to 8) excludes the community, then the fellow priests, then repeats the phrase to make it indispensable. The Gemara replies (8 to 12): by your reasoning how does it atone for the priests? Aaron's treasury is different, made ownerless for his fellow priests, and so too for temura. Lines 13 to 18, Mishnah: he walks in the Sanctuary until between the two curtains, a cubit between them; R. Yosei: only one curtain, from the verse. Lines 18 to 23, Gemara: R. Yosei speaks well; the Rabbis answer that the verse is about the Tabernacle, while in the Second Temple the cubit teraksin of the First Temple was missing, its sanctity was in doubt, and two curtains were made. Lines 23 to 26, baraita: between altar and menorah (R. Yehuda), between table and altar (R. Meir), between table and wall (some say). Lines 26 to 29: Rav Chisda says 'some say' is R. Yosei, entrance in the north; R. Yehuda: entrance in the south. Lines 29 to 34: R. Meir holds like R. Yosei, but the tables stood north to south and block him. Lines 34 to 35: or they stood east to west, and because of the Divine Presence it is not proper conduct; cut off. Line 36 is the catchword. No ruling is stated.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "שאני בי גזא דאהרן דאפקריה רחמנא"
+   },
+   "problem": "The page says nothing about later practice. It ends with the reply that Aaron's treasury is different.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "the phrase is repeated to make this dispensable",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "שנה הכתוב עליו לעכב"
+   },
+   "problem": "The baraita says the repetition makes the requirement indispensable (le'akev). \"Dispensable\" is the opposite and contradicts the rest of the sentence.",
+   "fix": "the phrase is repeated to make this indispensable"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].display.whats",
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].argumentFlow[0].label",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[4].label",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].visualizableElements[0].item",
+    "sugyot[1].visualizableElements[1].item",
+    "sugyot[1].quizSeeds[0].answer",
+    "sugyot[1].glossary[0].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     14
+    ],
+    "quote": "שתי הפרוכת המבדילות"
+   },
+   "problem": "The Mishnah and the Gemara (line 23, two curtains) speak of two curtains; the whole topic says three, against the summary and the page glossary too. The visual item also counts three views in the Mishnah where there are two (the first view and R. Yosei).",
+   "fix": "Replace \"three\" with \"two\" in every listed field, including \"The two views in the Mishnah\"."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "ואיסתפקא להו לרבנן בקדושתיה"
+   },
+   "problem": "The lines give an explanation of the Rabbis' view and state no halachic ruling; learning.resolution says the Gemara does not decide between them.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "ומשום שכינה לאו אורח ארעא"
+   },
+   "problem": "The page mentions no Rambam and no later ruling; the dispute is left undecided and the last sentence is cut off.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer credited",
+   "quote": "R. Yosei says in the baraita that there was only one curtain",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "דאמר במתני' לא היתה שם אלא פרוכת אחת"
+   },
+   "problem": "Rashi says R. Yosei states this in the Mishnah, not in a baraita. The statement stands in the Mishnah on lines 15 and 16.",
+   "fix": "R. Yosei says in the Mishnah that there was only one curtain"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "לעולם כרבי יוסי סבירא ליה"
+   },
+   "problem": "No ruling is stated on these lines. They explain the tannaim, and the topic's own resolution says the dispute is not decided on this amud and that the second answer is cut off.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "for any of the table to be in the south; therefore the tables block the path,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28,
+     28
+    ],
+    "quote": "אלא פרוכת אחת ואצל הכותל הצפוני"
+   },
+   "problem": "This English belongs to Rashi line 55. The Hebrew here says there was only one curtain, and by the northern wall.",
+   "fix": "only one curtain there, and near the northern wall"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "only one curtain there, and near the northern wall",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55,
+     55
+    ],
+    "quote": "להיות כלום מן השולחן בדרום הלכך מפסקי שולחנות את הדרך"
+   },
+   "problem": "This English belongs to Rashi line 28. The Hebrew here says that none of the table may be in the south, so the tables block the path.",
+   "fix": "for any of the table to be in the south; therefore the tables block the path,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement, P7",
+   "quote": "who says there is not only one curtain there,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33,
+     33
+    ],
+    "quote": "ורבי יוסי דאמר אין שם אלא אחת"
+   },
+   "problem": "אין אלא means \"there is only\". Rashi says R. Yosei holds there is only one curtain; the English says the opposite.",
+   "fix": "and Rabbi Yosei, who says there is only one curtain there,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement, P7",
+   "quote": "for regarding this he does disagree,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34,
+     34
+    ],
+    "quote": "דבהא לא פליג"
+   },
+   "problem": "Rashi says R. Yosei does not disagree that the entry into the Holy of Holies was in the north. The negative was dropped.",
+   "fix": "for regarding this he does not disagree,"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 364,
+  "rashiLinesChecked": 60,
+  "segmentsChecked": 10
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page.",
+  "The cross references in Rashi to Menachot 98b and Yoma 33b, which are not in the packet."
+ ]
+}

@@ -1,0 +1,257 @@
+{
+ "reviewId": "mc1-62b-c9",
+ "daf": "62b",
+ "pageReading": "Lines 1-9: baraita on the two goats: 'goats' is two, 'two' means alike, 'goat goat' includes unlike; Gemara asks what made likeness indispensable ('two' three times), then uses the three for appearance, height, value. Lines 9-18: same for metzora's two lambs, with 'shall be' as the source of indispensability, then applied to the rest of the metzora's rite. Lines 18-26: same for the two birds. Lines 26-31: should the daily lambs be alike too; that 'two' is needed for a baraita. Lines 31-37: 'two for the day' is opposite the day, morning lamb northwest, afternoon northeast, second ring. Lines 37-38: Shabbat additional lambs need to be alike. Lines 38-46: baraita on the two Yom Kippur goats slaughtered outside; Rav Chisda (fit for the goat done outside), objection, answer (no lack of time on the day); Ravina begins with Shmuel via Rav Yehuda on peace-offerings before the doors opened, cut off; line 47 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].display.hint",
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].argumentFlow[0].label",
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].argumentFlow[2].label",
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].argumentFlow[3].label",
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].argumentFlow[5].label",
+    "sugyot[0].argumentFlow[5].text",
+    "sugyot[0].argumentFlow[7].text",
+    "sugyot[0].argumentFlow[8].text",
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].misconceptions[1].misconception",
+    "sugyot[0].misconceptions[1].correction",
+    "sugyot[0].visualizableElements[0].item",
+    "sugyot[0].quizSeeds[0].question",
+    "sugyot[0].quizSeeds[2].question",
+    "sugyot[0].quizSeeds[2].answer",
+    "sugyot[0].finalRuling",
+    "sugyot[0].glossary[3].en",
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "He shall take three goats",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "יקח שני שעירי עזים"
+   },
+   "problem": "Throughout topic 1 the pair is called three (three goats, three lambs, three birds, the word 'three', 'three for the day', 'that there be three for each day', the three Yom Kippur goats of 62a). The Hebrew says two (שני, שתי, שנים) everywhere.",
+   "fix": "Read 'two' for every such 'three' (for example 'He shall take two goats', 'two for the day'); keep only 'three times' and the three kinds of likeness."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "what would have made likeness dispensable for the lambs",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "עיכובא מנא לן"
+   },
+   "problem": "The Gemara asks from where we would have known that likeness is indispensable, not dispensable.",
+   "fix": "what would have made likeness indispensable for the lambs"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Mishnah says in the next breath that they are valid even if they are not alike",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "ת\"ר יקח שני שעירי עזים"
+   },
+   "problem": "On this amud the statement that unlike goats are valid belongs to a baraita (תנו רבנן) and its verse derivation; crediting a Mishnah points outside this topic's lines.",
+   "fix": "The baraita says in the next breath that they are valid even if they are not alike."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "before the lottery he is exempt for both",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "עד שלא הגריל עליהם חייב על שניהם"
+   },
+   "problem": "Before the lottery he is liable for both goats, not exempt.",
+   "fix": "before the lottery he is liable for both"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added later ruling, beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "אמר רבינא השתא דאמר רב חסדא"
+   },
+   "problem": "Nothing on the amud or in its Rashi says anything about the Rambam's ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added later practice, beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "משהגריל עליהן חייב על של שם ופטור על של עזאזל"
+   },
+   "problem": "The page says nothing about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line while the discussion is still open",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "אמר רבינא השתא דאמר רב חסדא"
+   },
+   "problem": "No line states that the halacha follows this; the ruling is derived by the write-up and Ravina's statement is cut off on this amud.",
+   "fix": "Leave empty, or state only the baraita's ruling, named as the baraita's."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en",
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; Rashi English exchanged between two lines",
+   "quote": "are sanctified, since they came from the terumah of the treasury chamber,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "המזבח אלא בשניה לה המשוכה לצד"
+   },
+   "problem": "The English of Rashi 27 and Rashi 47 is swapped: line 27 speaks of the second ring from the altar, line 47 of the goats being sacred because they came from the chamber collection.",
+   "fix": "rashi[27]: 'the altar, but the one next to it, drawn toward'; rashi[47]: 'are sanctified, since they came from the terumah of the treasury chamber,'"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 negation dropped",
+   "quote": "the animal's legs so it does overturn",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "רגלי הבהמה שלא תהפך"
+   },
+   "problem": "Rashi says so that the animal does not overturn.",
+   "fix": "the animal's legs so it does not overturn"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "the rising of the lot from the container is what is dispensable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62
+    ],
+    "quote": "עליית גורל מתוך קלפי היא מעכבת"
+   },
+   "problem": "מעכבת means indispensable; the English says dispensable.",
+   "fix": "the rising of the lot from the container is indispensable"
+  },
+  {
+   "id": "F11",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-062b-l38].en"
+   ],
+   "severity": "S3",
+   "rule": "added subject not in the Hebrew",
+   "quote": "If the High Priest",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-062b-l38",
+    "quote": "שְׁנֵי שְׂעִירֵי יוֹם הַכִּיפּוּרִים שֶׁשְּׁחָטָן"
+   },
+   "problem": "The baraita names no High Priest; it speaks of whoever slaughtered the two goats outside.",
+   "fix": "If one slaughtered the two Yom Kippur goats outside"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 100,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Verse references checked from memory, not from a text.",
+  "Layout and printed line breaks not compared with a scan."
+ ]
+}
