@@ -49,8 +49,14 @@ if echo "$CHANGED" | grep -qE '^(modules|verification)/kiddushin/'; then
   npm run --silent validate:offline:kiddushin
 fi
 
+# And for Bava Kamma
+if echo "$CHANGED" | grep -qE '^(modules|verification)/bavakamma/'; then
+  echo "pre-commit: running offline Bava Kamma gates (v$VER)..."
+  npm run --silent validate:offline:bavakamma
+fi
+
 # Run smoke tests if UI files changed
-if echo "$CHANGED" | grep -qE '^(app\.jsx|manifest\.js|modules/(yoma|kiddushin)/learning_data\.js|styles\.css|index\.html|tweaks-panel\.jsx)$'; then
+if echo "$CHANGED" | grep -qE '^(app\.jsx|manifest\.js|modules/(yoma|kiddushin|bavakamma)/learning_data\.js|styles\.css|index\.html|tweaks-panel\.jsx)$'; then
   echo "pre-commit: running smoke tests (v$VER)..."
   python3 tests/smoke/render_check.py
 fi

@@ -106,7 +106,7 @@ test(`the home page says that Kiddushin is here ${WHOLE ? 'in full' : 'in part'}
   const note = page.locator('.landing-beta-note');
   if (WHOLE) {
     await expect(card).not.toContainText('In part');
-    await expect(note).toContainText('All of Yoma and Kiddushin are live.');
+    await expect(note).toContainText(/All of Yoma\b.*\bKiddushin\b.* are live/);
   } else {
     await expect(card).toContainText('In part');
     await expect(note).toContainText('All of Yoma is live.');

@@ -20,17 +20,17 @@ WORKFLOW = ROOT / ".github" / "workflows" / "deploy-pages.yml"
 
 # Every command the job ran when its suites still ran one after another (2026-12-22).
 REQUIRED = [
-    "npm run lint", "npm run validate:offline:yoma", "npm run validate:offline:kiddushin",
+    "npm run lint", "npm run validate:offline:yoma", "npm run validate:offline:kiddushin", "npm run validate:offline:bavakamma",
     "test_semantic_certification.py", "test_semantic_self_heal.py", "test_semantic_certification_v2.py",
     "test_semantic_trust_policy.py", "test_campaign_packet.py", "test_measured_cert.py", "test_measured_batch.py",
-    "content_lints.py --module yoma", "content_lints.py --module kiddushin",
-    "measured_cert.py validate --module yoma", "measured_cert.py validate --module kiddushin",
-    "measured_cert.py history-check --module yoma", "measured_cert.py history-check --module kiddushin",
+    "content_lints.py --module yoma", "content_lints.py --module kiddushin", "content_lints.py --module bavakamma",
+    "measured_cert.py validate --module yoma", "measured_cert.py validate --module kiddushin", "measured_cert.py validate --module bavakamma",
+    "measured_cert.py history-check --module yoma", "measured_cert.py history-check --module kiddushin", "measured_cert.py history-check --module bavakamma",
     "npm run check:rashi-pr-scope:yoma", "semantic_repair_scope_v2.py --base", "worker_pipeline.py ci-check --base",
     "test_check_snapshot_changes.py", "test_ci_check_guards.py", "check_snapshot_changes.py --base",
-    "--module yoma --ratchet", "--module kiddushin --ratchet", "npm run build:site", "npm run check:deploy-html",
+    "--module yoma --ratchet", "--module kiddushin --ratchet", "--module bavakamma --ratchet", "npm run build:site", "npm run check:deploy-html",
     "npm run test:quick", "npm run test:worker-pipeline-integration", "SCHEMA_FIELDS_DAF=all npm run test:browser",
-    "npm run test:browser:kiddushin", "npm run test:fixture-onboarding", "npm run test:module-scaffold",
+    "npm run test:browser:kiddushin", "npm run test:browser:bavakamma", "npm run test:fixture-onboarding", "npm run test:module-scaffold",
 ]
 
 

@@ -3460,7 +3460,7 @@ const SHAS = [
   { seder: "Zeraim",   he: "זְרָעִים",  masechtot: [["Berakhot","berakhot"]] },
   { seder: "Moed",     he: "מוֹעֵד",   masechtot: [["Shabbat","shabbat"],["Eruvin","eruvin"],["Pesachim","pesachim"],["Rosh Hashanah","rosh-hashanah"],["Yoma","yoma"],["Sukkah","sukkah"],["Beitzah","beitzah"],["Taanit","taanit"],["Megillah","megillah"],["Moed Katan","moed-katan"],["Chagigah","chagigah"]] },
   { seder: "Nashim",   he: "נָשִׁים",  masechtot: [["Yevamot","yevamot"],["Ketubot","ketubot"],["Nedarim","nedarim"],["Nazir","nazir"],["Sotah","sotah"],["Gittin","gittin"],["Kiddushin","kiddushin"]] },
-  { seder: "Nezikin",  he: "נְזִיקִין", masechtot: [["Bava Kamma","bava-kamma"],["Bava Metzia","bava-metzia"],["Bava Batra","bava-batra"],["Sanhedrin","sanhedrin"],["Makkot","makkot"],["Shevuot","shevuot"],["Avodah Zarah","avodah-zarah"],["Horayot","horayot"]] },
+  { seder: "Nezikin",  he: "נְזִיקִין", masechtot: [["Bava Kamma","bavakamma"],["Bava Metzia","bava-metzia"],["Bava Batra","bava-batra"],["Sanhedrin","sanhedrin"],["Makkot","makkot"],["Shevuot","shevuot"],["Avodah Zarah","avodah-zarah"],["Horayot","horayot"]] },
   { seder: "Kodashim", he: "קֳדָשִׁים", masechtot: [["Zevachim","zevachim"],["Menachot","menachot"],["Chullin","chullin"],["Bekhorot","bekhorot"],["Arakhin","arakhin"],["Temurah","temurah"],["Keritot","keritot"],["Meilah","meilah"],["Tamid","tamid"]] },
   { seder: "Taharot",  he: "טָהֳרוֹת",  masechtot: [["Niddah","niddah"]] },
 ];

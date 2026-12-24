@@ -25,7 +25,8 @@ from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
 # module: (Sefaria title, first daf number, last amud of the tractate)
-TRACTATE = {"yoma": ("Yoma", 2, "88a"), "kiddushin": ("Kiddushin", 2, "82b")}
+TRACTATE = {"yoma": ("Yoma", 2, "88a"), "kiddushin": ("Kiddushin", 2, "82b"),
+            "bavakamma": ("Bava Kamma", 2, "119b")}
 
 
 def daf_list(module: str) -> list[str]:
