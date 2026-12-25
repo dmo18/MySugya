@@ -33,8 +33,9 @@ function paintBars() {
   if (!/^#[0-9a-f]{6}$/i.test(color) || shown === color + dark) return;
   shown = color + dark;
   if (Capacitor.isNativePlatform()) {
-    ThemeBars.setColor({ color });
+    // The style first: setting it also resets the color behind the bars.
     SystemBars.setStyle({ style: dark ? SystemBarsStyle.Dark : SystemBarsStyle.Light });
+    ThemeBars.setColor({ color });
   }
 }
 new MutationObserver(paintBars).observe(document.documentElement, { attributes: true });

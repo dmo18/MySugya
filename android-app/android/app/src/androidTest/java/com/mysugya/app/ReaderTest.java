@@ -56,12 +56,16 @@ public class ReaderTest {
     }
 
     private void waitFor(String condition) {
-        long end = SystemClock.elapsedRealtime() + 90_000;
+        waitFor(condition, 90);
+    }
+
+    private void waitFor(String condition, int seconds) {
+        long end = SystemClock.elapsedRealtime() + seconds * 1000L;
         while (SystemClock.elapsedRealtime() < end) {
             if ("true".equals(js(condition))) return;
             SystemClock.sleep(250);
         }
-        throw new AssertionError("never true: " + condition + " at " + js("location.href") + "\n" + js("document.body.innerText.slice(0, 300)"));
+        throw new AssertionError("never true: " + condition + " at " + js("location.href") + ", files read: " + js("window.__read") + "\n" + js("document.body.innerText.slice(0, 300)"));
     }
 
     private void go(String address) {
@@ -72,13 +76,14 @@ public class ReaderTest {
         waitFor("location.search === '?module=" + module + "&daf=" + daf + "' && document.querySelectorAll('.sugya[id]').length > 0");
     }
 
-    private void picture(String name) throws Exception {
+    private Bitmap picture(String name) throws Exception {
         SystemClock.sleep(1500);
         Bitmap shot = InstrumentationRegistry.getInstrumentation().getUiAutomation().takeScreenshot();
         File dir = InstrumentationRegistry.getInstrumentation().getTargetContext().getExternalFilesDir(null);
         try (FileOutputStream out = new FileOutputStream(new File(dir, name + ".png"))) {
             shot.compress(Bitmap.CompressFormat.PNG, 100, out);
         }
+        return shot;
     }
 
     @Test
@@ -90,7 +95,9 @@ public class ReaderTest {
         picture("home");
         go("?module=yoma&daf=2a");
         waitForDaf("yoma", "2a");
-        picture("yoma-2a");
+        Bitmap page = picture("yoma-2a").copy(Bitmap.Config.ARGB_8888, false);
+        String color = js("getComputedStyle(document.documentElement).getPropertyValue('--bg').trim()");
+        assertEquals("the status bar has the page's color", color, String.format("#%06x", page.getPixel(4, 4) & 0xffffff));
         go("?module=kiddushin&daf=40b");
         waitForDaf("kiddushin", "40b");
         picture("kiddushin-40b");
@@ -106,18 +113,21 @@ public class ReaderTest {
                 .getBridge()
                 .getWebView()
                 .evaluateJavascript(
-                    "window.__pages = 'working';" +
-                    "(async () => { let n = 0; const bad = [];" +
+                    "window.__pages = 'working'; window.__read = 0;" +
+                    "(async () => { let n = 0; const files = [], bad = [];" +
                     "for (const m of MYSUGYA_MANIFEST) { if (!m.split) continue;" +
                     "const index = await (await fetch('modules/' + m.id + '/index.json')).json();" +
                     "for (const d of Object.keys(index.dapim)) { n++;" +
-                    "for (const f of ['daf/', 'assets/talmuddev/', 'assets/tosafot/']) {" +
-                    "try { JSON.parse(await (await fetch('modules/' + m.id + '/' + f + d + '.json')).text()); } catch (e) { bad.push(m.id + ' ' + f + d); } } } }" +
+                    "for (const f of ['daf/', 'assets/talmuddev/', 'assets/tosafot/']) files.push('modules/' + m.id + '/' + f + d + '.json'); } }" +
+                    "const reader = async () => { for (let f; (f = files.pop()); window.__read++) {" +
+                    "try { JSON.parse(await (await fetch(f)).text()); } catch (e) { bad.push(f); } } };" +
+                    "await Promise.all([1, 2, 3, 4, 5, 6].map(reader));" +
                     "window.__pages = n >= 335 && !bad.length ? 'all' : n + ' pages, unreadable: ' + bad.join(', '); })()",
                     null
                 )
         );
-        waitFor("window.__pages !== 'working'");
+        // About a thousand files, and the emulator in CI is slow.
+        waitFor("window.__pages !== 'working'", 300);
         assertEquals("all", js("window.__pages"));
     }
 
